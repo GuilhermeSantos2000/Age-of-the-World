@@ -1,0 +1,7 @@
+<animfile>
+  <definebone>bone_camel1</definebone>
+  <definebone>bone_camel2</definebone>
+  <attachment>camel<include>buildings\native_settlement\africa\prop_animal_camel.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\egyptian_war_camp\camelAttachment_Model</file></assetreference><attach a="camel" frombone="MASTER" tobone="bone_camel1" syncanims="0"></attach><attach a="camel" frombone="MASTER" tobone="bone_camel2" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

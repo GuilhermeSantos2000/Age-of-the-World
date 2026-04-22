@@ -1,0 +1,10 @@
+<animfile>
+  <definebone>bone_signalfire</definebone>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <attachment>tree<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_palm_b</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>fire<component>fire<assetreference type="GrannyModel"><file>buildings\dock\polynesian\logpile</file></assetreference></component><anim>Idle<component>fire</component></anim></attachment>
+  <component>Props<logic type="Tech"><none><assetreference type="GrannyModel"><file>buildings\dock\polynesian\props_deathmodel</file></assetreference><attach a="fire" frombone="MASTER" tobone="bone_signalfire" syncanims="0"></attach></none><colonialize><assetreference type="GrannyModel"><file>buildings\dock\polynesian\props_deathmodel</file></assetreference><attach a="tree" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="fire" frombone="MASTER" tobone="bone_signalfire" syncanims="0"></attach></colonialize></logic></component>
+  <anim>Idle<component>Props</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file>buildings\dock\polynesian\props_deathanim</file></assetreference><component>Props</component></anim>
+</animfile>
