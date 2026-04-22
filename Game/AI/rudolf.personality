@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>605081</nameID>
+   <tooltipID>605082</tooltipID>
+   <forcedciv>Bohemians</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_bohemians.png</icon>
+   <chatset>Rudolf</chatset>
+   <playerNames>
+      <nameID>605081<civ>Bohemians</civ></nameID> 
+    </playerNames>
+</AI>

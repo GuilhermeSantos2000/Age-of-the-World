@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>600266</nameID>
+   <tooltipID>600267</tooltipID>
+   <forcedciv>moroccans</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_moroccans.png</icon>
+   <chatset>Moulay</chatset>
+   <playerNames>
+      <nameID>600266<civ>moroccans</civ></nameID> 
+	</playerNames>
+</AI>

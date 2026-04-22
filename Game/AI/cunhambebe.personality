@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>600270</nameID>
+   <tooltipID>600271</tooltipID>
+   <forcedciv>tupimain</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_tupi.png</icon>
+   <chatset>Cunhambebe</chatset>
+   <playerNames>
+      <nameID>600270<civ>tupi</civ></nameID> 
+	</playerNames>
+</AI>

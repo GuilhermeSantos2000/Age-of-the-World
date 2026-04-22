@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>600260</nameID>
+   <tooltipID>600261</tooltipID>
+   <forcedciv>caribsmain</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_caribs.png</icon>
+   <chatset>Delores</chatset>
+   <playerNames>
+      <nameID>600260<civ>caribsmain</civ></nameID> 
+	</playerNames>
+</AI>

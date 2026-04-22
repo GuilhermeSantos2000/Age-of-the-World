@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>604362</nameID>
+   <tooltipID>604363</tooltipID>
+   <forcedciv>knightsofstjohn</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_knightsofstjohn.png</icon>
+   <chatset>MorganBlack</chatset>
+   <playerNames>
+      <nameID>604362<civ>knightsofstjohn</civ></nameID> 
+	</playerNames>
+</AI>

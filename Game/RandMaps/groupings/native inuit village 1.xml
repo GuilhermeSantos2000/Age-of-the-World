@@ -1,0 +1,139 @@
+<?xml version="1.0"?>
+
+<grouping>
+	<width>19</width>
+	<height>17</height>
+	<ignoreplacementrules>1</ignoreplacementrules>
+	<selectassingleunit>1</selectassingleunit>
+	<workOnAsSingleUnit>1</workOnAsSingleUnit>
+	<units>
+		<unit variation="73" posx="-5.0060" posz="-14.3845" orientx="-0.3827" orienty="0.0000" orientz="0.9239">FenceRock</unit>
+		<unit variation="73" posx="-7.6434" posz="-14.9273" orientx="0.0000" orienty="0.0000" orientz="1.0000">FenceRock</unit>
+		<unit variation="73" posx="-10.2846" posz="-14.4630" orientx="0.3827" orienty="0.0000" orientz="0.9239">FenceRock</unit>
+		<unit variation="73" posx="-12.6590" posz="-12.8992" orientx="0.7071" orienty="0.0000" orientz="0.7071">FenceRock</unit>
+		<unit variation="149" posx="-6.8651" posz="-13.3614" orientx="0.3827" orienty="0.0000" orientz="0.9239">InuitVilProp</unit>
+		<unit variation="73" posx="-2.2151" posz="-13.1252" orientx="-0.3827" orienty="0.0000" orientz="0.9239">FenceRock</unit>
+		<unit variation="140" posx="-6.0000" posz="-12.0000" orientx="0.9330" orienty="0.0000" orientz="-0.3599">PropNativeSnowTrees</unit>
+		<unit variation="148" posx="-8.3401" posz="-13.1301" orientx="0.7071" orienty="0.0000" orientz="0.7071">NativeHouseInuit</unit>
+		<unit variation="25" posx="-12.5080" posz="-10.7794" orientx="0.9239" orienty="0.0000" orientz="-0.3827">UnderbrushSnow</unit>
+		<unit variation="73" posx="-14.6800" posz="-10.9516" orientx="0.7071" orienty="0.0000" orientz="0.7071">FenceRock</unit>
+		<unit variation="73" posx="0.3004" posz="-11.3907" orientx="-0.7071" orienty="0.0000" orientz="0.7071">FenceRock</unit>
+		<unit variation="86" posx="-2.6434" posz="-11.1289" orientx="-0.3827" orienty="0.0000" orientz="0.9239">NativeHouseInuit</unit>
+		<unit variation="73" posx="-16.2879" posz="-8.6078" orientx="0.9239" orienty="0.0000" orientz="0.3827">FenceRock</unit>
+		<unit variation="1" posx="-13.5038" posz="-9.2446" orientx="-0.3827" orienty="0.0000" orientz="0.9239">InuitVilProp</unit>
+		<unit variation="73" posx="2.4750" posz="-9.1548" orientx="-0.7071" orienty="0.0000" orientz="0.7071">FenceRock</unit>
+		<unit variation="77" posx="3.7731" posz="-7.7851" orientx="0.7071" orienty="0.0000" orientz="-0.7071">FenceRock</unit>
+		<unit variation="21" posx="-14.0000" posz="-8.0000" orientx="-0.8833" orienty="0.0000" orientz="0.4687">PropNativeSnowTrees</unit>
+		<unit variation="170" posx="-8.7271" posz="-8.6645" orientx="0.7071" orienty="0.0000" orientz="0.7071">NativeHouseInuit</unit>
+		<unit variation="88" posx="0.1226" posz="-8.5712" orientx="-0.3827" orienty="0.0000" orientz="-0.9239">NativeHouseInuit</unit>
+		<unit variation="78" posx="9.8206" posz="-8.4643" orientx="-0.3827" orienty="0.0000" orientz="-0.9239">NativeHouseInuit</unit>
+		<unit variation="68" posx="11.8795" posz="-4.0108" orientx="0.7071" orienty="0.0000" orientz="-0.7071">SocketInuit</unit>
+		<unit variation="246" posx="1.9186" posz="-7.1655" orientx="-0.7071" orienty="0.0000" orientz="0.7071">NativeHouseInuit</unit>
+		<unit variation="73" posx="-16.9287" posz="-5.7180" orientx="1.0000" orienty="0.0000" orientz="0.0000">FenceRock</unit>
+		<unit variation="14" posx="-1.2773" posz="-5.6570" orientx="-0.0000" orienty="-0.0000" orientz="-1.0000">SnowPropsMisc</unit>
+		<unit variation="73" posx="-16.4565" posz="-2.9597" orientx="0.9239" orienty="0.0000" orientz="-0.3827">FenceRock</unit>
+		<unit variation="22" posx="-12.2185" posz="-2.5747" orientx="0.9239" orienty="0.0000" orientz="-0.3827">UnderbrushSnow</unit>
+		<unit variation="22" posx="-14.6983" posz="-3.6445" orientx="0.9239" orienty="0.0000" orientz="-0.3827">UnderbrushSnow</unit>
+		<unit variation="166" posx="-0.7629" posz="-3.5043" orientx="-0.3827" orienty="0.0000" orientz="0.9239">InuitVilProp</unit>
+		<unit variation="128" posx="5.8903" posz="-2.5829" orientx="-0.3827" orienty="0.0000" orientz="-0.9239">NativeHouseInuit</unit>
+		<unit variation="148" posx="-7.8275" posz="-2.3176" orientx="0.7071" orienty="0.0000" orientz="0.7071">NativeHouseInuit</unit>
+		<unit variation="55" posx="-3.1601" posz="-3.1488" orientx="-0.9239" orienty="0.0000" orientz="0.3827">NativeHouseInuit</unit>
+		<unit variation="73" posx="-15.4389" posz="-0.2351" orientx="0.9239" orienty="0.0000" orientz="-0.3827">FenceRock</unit>
+		<unit variation="13" posx="-14.1567" posz="-1.9378" orientx="-0.0000" orienty="-0.0000" orientz="-1.0000">SnowPropsMisc</unit>
+		<unit variation="15" posx="-12.9421" posz="-2.0985" orientx="-0.9239" orienty="0.0000" orientz="0.3827">InuitVilProp</unit>
+		<unit variation="156" posx="-6.6444" posz="-0.8456" orientx="1.0000" orienty="0.0000" orientz="0.0000">InuitVilProp</unit>
+		<unit variation="205" posx="6.0170" posz="-0.8658" orientx="0.9239" orienty="0.0000" orientz="0.3827">InuitVilProp</unit>
+		<unit variation="209" posx="8.0000" posz="0.0000" orientx="-0.9530" orienty="0.0000" orientz="-0.3031">PropNativeSnowTrees</unit>
+		<unit variation="24" posx="14.8441" posz="1.7184" orientx="0.9239" orienty="0.0000" orientz="0.3827">UnderbrushSnow</unit>
+		<unit variation="178" posx="13.0029" posz="2.0324" orientx="-0.7071" orienty="0.0000" orientz="0.7071">FenceRock</unit>
+		<unit variation="18" posx="4.7187" posz="0.3337" orientx="-0.0000" orienty="-0.0000" orientz="-1.0000">SnowPropsMisc</unit>
+		<unit variation="15" posx="1.6649" posz="1.2311" orientx="-0.7071" orienty="-0.0000" orientz="-0.7071">NativeHouseInuit</unit>
+		<unit variation="127" posx="-10.1844" posz="0.9142" orientx="0.9239" orienty="0.0000" orientz="-0.3827">NativeHouseInuit</unit>
+		<unit variation="73" posx="-14.3759" posz="2.5062" orientx="0.9239" orienty="0.0000" orientz="-0.3827">FenceRock</unit>
+		<unit variation="234" posx="0.3352" posz="3.2427" orientx="1.0000" orienty="0.0000" orientz="-0.0000">InuitVilProp</unit>
+		<unit variation="67" posx="-2.2407" posz="3.7920" orientx="-0.0000" orienty="-0.0000" orientz="-1.0000">SnowPropsMisc</unit>
+		<unit variation="142" posx="-12.7783" posz="4.9024" orientx="0.7071" orienty="0.0000" orientz="-0.7071">FenceRock</unit>
+		<unit variation="178" posx="14.4751" posz="4.4112" orientx="-0.9239" orienty="0.0000" orientz="0.3827">FenceRock</unit>
+		<unit variation="110" posx="8.5748" posz="4.1525" orientx="-1.0000" orienty="0.0000" orientz="0.0000">NativeHouseInuit</unit>
+		<unit variation="43" posx="-5.3649" posz="7.8026" orientx="-0.0000" orienty="-0.0000" orientz="-1.0000">Campfire</unit>
+		<unit variation="96" posx="3.9167" posz="6.0800" orientx="-0.3827" orienty="-0.0000" orientz="-0.9239">InuitVilProp</unit>
+		<unit variation="118" posx="14.4311" posz="6.9462" orientx="-0.9239" orienty="0.0000" orientz="-0.3827">FenceRock</unit>
+		<unit variation="23" posx="-11.6248" posz="7.0477" orientx="0.9239" orienty="0.0000" orientz="0.3827">UnderbrushSnow</unit>
+		<unit variation="168" posx="3.9264" posz="7.1811" orientx="-0.3827" orienty="0.0000" orientz="-0.9239">NativeHouseInuit</unit>
+		<unit variation="108" posx="12.9230" posz="9.0787" orientx="-0.7071" orienty="0.0000" orientz="-0.7071">FenceRock</unit>
+		<unit variation="140" posx="1.8217" posz="9.9271" orientx="-0.3827" orienty="0.0000" orientz="-0.9239">NativeHouseInuit</unit>
+		<unit variation="116" posx="10.0000" posz="10.0000" orientx="-0.4918" orienty="0.0000" orientz="0.8707">PropNativeSnowTrees</unit>
+		<unit variation="44" posx="8.1553" posz="8.6065" orientx="-0.7071" orienty="-0.0000" orientz="-0.7071">NativeHouseInuit</unit>
+		<unit variation="22" posx="-1.6586" posz="10.7330" orientx="0.9239" orienty="0.0000" orientz="-0.3827">UnderbrushSnow</unit>
+		<unit variation="51" posx="-1.2369" posz="11.2303" orientx="-0.3827" orienty="0.0000" orientz="0.9239">InuitVilProp</unit>
+		<unit variation="108" posx="10.6656" posz="10.9939" orientx="-0.7071" orienty="0.0000" orientz="-0.7071">FenceRock</unit>
+		<unit variation="13" posx="-1.6187" posz="12.2232" orientx="-0.0000" orienty="-0.0000" orientz="-1.0000">SnowPropsMisc</unit>
+		<unit variation="17" posx="-1.9058" posz="14.1222" orientx="-0.7071" orienty="0.0000" orientz="0.7071">FenceRock</unit>
+		<unit variation="168" posx="4.3965" posz="12.6722" orientx="-0.0000" orienty="-0.0000" orientz="-1.0000">SnowPropsMisc</unit>
+		<unit variation="108" posx="8.4985" posz="12.9904" orientx="-0.7071" orienty="0.0000" orientz="-0.7071">FenceRock</unit>
+		<unit variation="26" posx="1.7253" posz="13.3856" orientx="1.0000" orienty="0.0000" orientz="0.0000">UnderbrushSnow</unit>
+		<unit variation="108" posx="3.2700" posz="15.1280" orientx="0.0000" orienty="0.0000" orientz="-1.0000">FenceRock</unit>
+		<unit variation="108" posx="0.4302" posz="14.9949" orientx="0.0000" orienty="0.0000" orientz="-1.0000">FenceRock</unit>
+		<unit variation="108" posx="5.9466" posz="14.5265" orientx="-0.3827" orienty="0.0000" orientz="-0.9239">FenceRock</unit>
+	</units>
+	<tiles>
+		<tilegroup type="PassableLand" subtype="yukon\groundforestsnow_yuk">
+			<block startx="-8" startz="-3" endx="-8" endz="-2"></block>
+			<block startx="-7" startz="-4" endx="-7" endz="-2"></block>
+			<block startx="-6" startz="-6" endx="-6" endz="-2"></block>
+			<block startx="-5" startz="-7" endx="-5" endz="-2"></block>
+			<block startx="-4" startz="-7" endx="-4" endz="-2"></block>
+			<block startx="-8" startz="2" endx="-8" endz="3"></block>
+			<block startx="-7" startz="-1" endx="-7" endz="4"></block>
+			<block startx="-6" startz="-1" endx="-6" endz="5"></block>
+			<block startx="-5" startz="-1" endx="-5" endz="5"></block>
+			<block startx="-4" startz="-1" endx="-4" endz="4"></block>
+			<block startx="-3" startz="-1" endx="-3" endz="2"></block>
+			<block startx="-2" startz="-1" endx="-2" endz="2"></block>
+			<block startx="-1" startz="-1" endx="-1" endz="6"></block>
+			<block startx="0" startz="0" endx="0" endz="6"></block>
+			<block startx="1" startz="1" endx="1" endz="6"></block>
+			<block startx="2" startz="-1" endx="2" endz="6"></block>
+			<block startx="3" startz="0" endx="3" endz="6"></block>
+			<block startx="4" startz="-1" endx="4" endz="1"></block>
+			<block startx="4" startz="3" endx="4" endz="5"></block>
+			<block startx="0" startz="7" endx="0" endz="7"></block>
+			<block startx="1" startz="7" endx="1" endz="7"></block>
+			<block startx="2" startz="7" endx="2" endz="7"></block>
+			<block startx="5" startz="-1" endx="5" endz="1"></block>
+			<block startx="5" startz="4" endx="5" endz="5"></block>
+			<block startx="6" startz="-1" endx="6" endz="4"></block>
+			<block startx="7" startz="-1" endx="7" endz="0"></block>
+			<block startx="8" startz="-1" endx="8" endz="-1"></block>
+			<block startx="-3" startz="-6" endx="-3" endz="-3"></block>
+			<block startx="-2" startz="-6" endx="-2" endz="-3"></block>
+			<block startx="-1" startz="-6" endx="-1" endz="-3"></block>
+			<block startx="0" startz="-6" endx="0" endz="-6"></block>
+			<block startx="0" startz="-3" endx="0" endz="-2"></block>
+			<block startx="1" startz="-5" endx="1" endz="-5"></block>
+			<block startx="1" startz="-2" endx="1" endz="-2"></block>
+			<block startx="2" startz="-5" endx="2" endz="-2"></block>
+			<block startx="3" startz="-5" endx="3" endz="-3"></block>
+			<block startx="4" startz="-3" endx="4" endz="-2"></block>
+			<block startx="5" startz="-3" endx="5" endz="-2"></block>
+			<block startx="6" startz="-4" endx="6" endz="-2"></block>
+			<block startx="7" startz="-3" endx="7" endz="-2"></block>
+			<block startx="8" startz="-2" endx="8" endz="-2"></block>
+		</tilegroup>
+		<tilegroup type="PassableLand" subtype="yukon\ground3_yuk">
+			<block startx="0" startz="-1" endx="0" endz="-1"></block>
+			<block startx="1" startz="-1" endx="1" endz="0"></block>
+			<block startx="3" startz="-1" endx="3" endz="-1"></block>
+			<block startx="4" startz="2" endx="4" endz="2"></block>
+			<block startx="5" startz="2" endx="5" endz="2"></block>
+			<block startx="0" startz="-5" endx="0" endz="-4"></block>
+			<block startx="1" startz="-4" endx="1" endz="-3"></block>
+			<block startx="3" startz="-2" endx="3" endz="-2"></block>
+			<block startx="4" startz="-4" endx="4" endz="-4"></block>
+			<block startx="5" startz="-4" endx="5" endz="-4"></block>
+		</tilegroup>
+		<tilegroup type="PassableLand" subtype="yukon\ground3x_yuk">
+			<block startx="5" startz="3" endx="5" endz="3"></block>
+		</tilegroup>
+	</tiles>
+</grouping>

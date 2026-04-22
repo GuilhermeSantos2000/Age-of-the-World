@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>606020</nameID>
+   <tooltipID>606021</tooltipID>
+   <forcedciv>Danes</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_danes.png</icon>
+   <chatset>FrederickVI</chatset>
+   <playerNames>
+      <nameID>606020<civ>Danes</civ></nameID> 
+	</playerNames>
+</AI>

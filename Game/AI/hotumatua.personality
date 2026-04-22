@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>600328</nameID>
+   <tooltipID>600329</tooltipID>
+   <forcedciv>rapanuy</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_rapanuy.png</icon>
+   <chatset>Hotumatua</chatset>
+   <playerNames>
+      <nameID>600328<civ>rapanuy</civ></nameID> 
+	</playerNames>
+</AI>

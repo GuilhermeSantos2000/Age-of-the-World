@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>600256</nameID>
+   <tooltipID>600257</tooltipID>
+   <forcedciv>jesuits</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_jesuits.png</icon>
+   <chatset>Pierresmet</chatset>
+   <playerNames>
+      <nameID>600256<civ>jesuits</civ></nameID> 
+	</playerNames>
+</AI>

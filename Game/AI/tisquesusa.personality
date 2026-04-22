@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>605859</nameID>
+   <tooltipID>605860</tooltipID>
+   <forcedciv>Muisca</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_muisca.png</icon>
+   <chatset>Tisquesusa</chatset>
+   <playerNames>
+      <nameID>605859<civ>Muisca</civ></nameID> 
+	</playerNames>
+</AI>

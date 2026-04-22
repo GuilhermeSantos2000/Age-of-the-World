@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>600843</nameID>
+   <tooltipID>600844</tooltipID>
+   <forcedciv>Finnish</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_finnish.png</icon>
+   <chatset>CarlGustaf</chatset>
+   <playerNames>
+      <nameID>600843<civ>Finnish</civ></nameID> 
+	</playerNames>
+</AI>

@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>603319</nameID>
+   <tooltipID>603332</tooltipID>
+   <forcedciv>circleofossus</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_circleofossus.png</icon>
+   <chatset>PierreBeaumont</chatset>
+   <playerNames>
+      <nameID>603319<civ>circleofossus</civ></nameID> 
+	</playerNames>
+</AI>

@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>604701</nameID>
+   <tooltipID>604702</tooltipID>
+   <forcedciv>georgians</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_georgians.png</icon>
+   <chatset>Tamar</chatset>
+   <playerNames>
+      <nameID>604701<civ>georgians</civ></nameID> 
+	</playerNames>
+</AI>

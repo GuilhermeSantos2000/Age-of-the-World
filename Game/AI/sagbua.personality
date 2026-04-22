@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>600264</nameID>
+   <tooltipID>600265</tooltipID>
+   <forcedciv>yorubamain</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_yoruba.png</icon>
+   <chatset>Sagbua</chatset>
+   <playerNames>
+      <nameID>600264<civ>yorubamain</civ></nameID> 
+	</playerNames>
+</AI>

@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>604022</nameID>
+   <tooltipID>604023</tooltipID>
+   <forcedciv>calusa</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_calusa.png</icon>
+   <chatset>KingCaalus</chatset>
+   <playerNames>
+      <nameID>604022<civ>calusa</civ></nameID> 
+	</playerNames>
+</AI>

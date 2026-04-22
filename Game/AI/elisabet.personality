@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>600258</nameID>
+   <tooltipID>600259</tooltipID>
+   <forcedciv>pirates</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_pirates.png</icon>
+   <chatset>Elisabet</chatset>
+   <playerNames>
+      <nameID>600258<civ>pirates</civ></nameID> 
+	</playerNames>
+</AI>
