@@ -1,0 +1,110 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_details">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="buildings\khmer_retextures\market\khmer_market_age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\khmer_retextures\market\khmer_market_age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_masks">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_masks">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="destructible_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_details">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="buildings\khmer_retextures\market\khmer_market_age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\khmer_retextures\market\khmer_market_age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\trade_market\japan\age_2\textures\japan_market_age2_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="destructible_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

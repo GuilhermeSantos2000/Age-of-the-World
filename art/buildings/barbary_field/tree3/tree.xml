@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>tree<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_damage_farm_01</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\yoruba_field\tree3\attachment_Model</file></assetreference><attach a="tree" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

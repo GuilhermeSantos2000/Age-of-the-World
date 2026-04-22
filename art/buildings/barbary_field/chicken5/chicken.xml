@@ -1,0 +1,7 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>tree<include>units\animals\chicken\chicken.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\yoruba_field\chicken5\attachment_Model</file></assetreference><attach a="tree" frombone="MASTER" tobone="ashanti_prop" syncanims="1"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+  <anim>Death<component>attachment</component></anim>
+</animfile>
