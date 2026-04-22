@@ -1,0 +1,25 @@
+<animfile>
+  <definebone>bone_main</definebone>
+  <definebone>bone_farmer_age1</definebone>
+  <definebone>bone_farmer_age2</definebone>
+  <definebone>bone_farmer_age3</definebone>
+  <definebone>bone_cattle_age1</definebone>
+  <definebone>bone_cattle_age2</definebone>
+  <definebone>bone_cattle_age3</definebone>
+  <definebone>bone_Launchpoint00</definebone>
+  <definebone>bone_hitpointbar</definebone>
+  <attachment>cattle<include>units\artillery\zulu_bull_ram\cattle.xml</include></attachment>
+  <attachment>farmer<include>units\artillery\zulu_bull_ram\farmer.xml</include></attachment>
+  <component>ModelComp<logic type="Tech"><none><assetreference type="GrannyModel"><file>units\artillery\zulu_bull_ram\ramattachment</file></assetreference><attach a="farmer" frombone="MASTER" tobone="bone_farmer_age1" syncanims="1"></attach><attach a="cattle" frombone="MASTER" tobone="bone_cattle_age2" syncanims="1"></attach></none><elitesiegezulu><assetreference type="GrannyModel"><file>units\artillery\zulu_bull_ram\ramattachment</file></assetreference><attach a="farmer" frombone="MASTER" tobone="bone_farmer_age1" syncanims="1"></attach><attach a="cattle" frombone="MASTER" tobone="bone_cattle_age2" syncanims="1"></attach></elitesiegezulu><championsiegezulu><assetreference type="GrannyModel"><file>units\artillery\zulu_bull_ram\ramattachment</file></assetreference><attach a="farmer" frombone="MASTER" tobone="bone_farmer_age1" syncanims="1"></attach><attach a="cattle" frombone="MASTER" tobone="bone_cattle_age2" syncanims="1"></attach></championsiegezulu></logic><decal><effecttype>default</effecttype><texture isfakeshadow="1">shadows_selections\shadow_circle_128x128</texture><selectedtexture>shadows_selections\selection_oval_32x64</selectedtexture><width>2.50</width><height>2.50</height></decal></component>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\infantry\Cover\swordmen_cover_walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>Jog<assetreference type="GrannyAnim"><file>animation_library\infantry\Cover\swordmen_cover_jog</file></assetreference><component>ModelComp</component></anim>
+  <anim>Run<assetreference type="GrannyAnim"><file>animation_library\infantry\Cover\swordmen_cover_run</file></assetreference><component>ModelComp</component></anim>
+  <anim>idle<assetreference type="GrannyAnim"><file>animation_library\natives\warrior_priest\idle</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\spc\morgan\idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>bored<assetreference type="GrannyAnim"><file>animation_library\infantry\Cover\swordmen_cover_bored</file></assetreference><component>ModelComp</component></anim>
+  <anim>Death_by_melee<assetreference type="GrannyAnim"><file>animation_library\shared\human_sword_death_a</file><tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.87</tag></assetreference><component>ModelComp</component></anim>
+  <anim>Death_by_range<assetreference type="GrannyAnim"><file>animation_library\shared\human_death_shot_front_a</file><tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.59</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\human_death_shot_back_a</file><tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.82</tag></assetreference><component>ModelComp</component></anim>
+  <anim>Cheer<assetreference type="GrannyAnim"><file>animation_library\shared\cheer_A</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\cheer_B</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\cheer_C</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\cheer_D</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\cheer_E</file></assetreference><component>ModelComp</component></anim>
+  <anim>Attack<assetreference type="GrannyAnim"><file>animation_library\natives\puma_lord\alt\charge_attack1</file><tag type="Attack">0.45</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\natives\puma_lord\alt\charge_attack2</file><tag type="Attack">0.57</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\natives\puma_lord\alt\charge_attack3</file><tag type="Attack">0.47</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\natives\puma_lord\alt\charge_attack4</file><tag type="Attack">0.50</tag></assetreference><component>ModelComp</component></anim>
+  <anim>BuildingAttack<assetreference type="GrannyAnim"><file>animation_library\natives\inca\maceman_attack_2</file><tag type="Attack">0.50</tag><tag type="SpecificSoundSet" checkvisible="1" set="RamImpact">0.46</tag></assetreference><component>ModelComp</component></anim>
+</animfile>
+  

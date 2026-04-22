@@ -1,0 +1,35 @@
+<animfile>
+  <definebone>bone_launchpoint</definebone>
+  <definebone>bone_fuse</definebone>
+  <definebone>bone_cart</definebone>
+  <definebone>bone_wheelcannonR</definebone>
+  <definebone>bone_wheelcannonL</definebone>
+  <definebone>bone_hat</definebone>
+  <definebone>Bip01 Head</definebone>
+  <definebone>Bip01 Head2</definebone>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\artillery\captured_spanish_cannon\captured_falconet_guy</file></assetreference></component>
+  <anim>Walk<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>Jog<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>Run<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>idle<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>bored<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>Death_by_melee<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_combatdeath</file></assetreference><component>ModelComp</component></anim>
+  <anim>Death_by_range<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_combatdeath</file></assetreference><component>ModelComp</component></anim>
+  <anim>Cheer<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_cheer</file></assetreference><component>ModelComp</component></anim>
+  <anim>Limber<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_limber</file></assetreference><component>ModelComp</component></anim>
+  <anim>Unlimber<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_unlimber</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_ranged_idle<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_combatidle</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_ranged_attack<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_attack</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_case_shot_attack<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_attack</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_aim<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_combatidle</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_reload<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_reload</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_bored<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_bombard_bored</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_walk<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_bombard_walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_jog<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_bombard_walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_run<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_bombard_walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_limber<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_limber</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_unlimber<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_unlimber</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_cheer<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_cheer</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_Recoil<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_recoil1</file></assetreference><assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_recoil2</file></assetreference><assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_recoil3</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bombard_death<assetreference type="GrannyAnim"><file>units\artillery\falconet\falconet_combatdeath</file></assetreference><component>ModelComp</component></anim>
+</animfile>

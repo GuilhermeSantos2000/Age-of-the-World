@@ -1,0 +1,15 @@
+<animfile>
+  <definebone>bone_shield</definebone>
+  <definebone>bone_spear</definebone>
+  <definebone>Bip01 Prop1</definebone>
+  <attachment>torch<include>effects\projectiles\torch.xml</include></attachment>
+  <attachment>shield<component>shield<assetreference type="GrannyModel"><file>units\natives\attachment_holcan_shield</file></assetreference></component><anim>None<component>shield</component></anim></attachment>
+  <component>ModelComp<logic type="LowPoly"><normal><assetreference type="GrannyModel"><file>units\artillery\iroquois_falconet\iroquois_guy2</file></assetreference><attach a="shield" frombone="bone_shield" tobone="L FOREARM" syncanims="0"></attach></normal><lowpoly><assetreference type="GrannyModel"><file>units\natives\lp_holcan_spearman</file></assetreference></lowpoly></logic><decal><effecttype>default</effecttype><texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture><selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture><width>1.0</width><height>1.0</height></decal></component>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\artillery\iroquois_falconet\guy2\walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>Jog<assetreference type="GrannyAnim"><file>animation_library\artillery\iroquois_falconet\guy2\walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>Run<assetreference type="GrannyAnim"><file>animation_library\artillery\iroquois_falconet\guy2\walk</file></assetreference><component>ModelComp</component></anim>
+  <anim>idle<assetreference type="GrannyAnim"><file>animation_library\artillery\iroquois_falconet\guy2\idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>bored<assetreference type="GrannyAnim"><file>animation_library\artillery\iroquois_falconet\guy2\idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file>animation_library\artillery\iroquois_falconet\guy2\death</file></assetreference><component>ModelComp</component></anim>
+  <anim>RangedAttack<assetreference type="GrannyAnim"><file>animation_library\artillery\iroquois_falconet\guy2\bombard_attack</file><tag type="Attack">0.50</tag><tag type="SpecificSoundSet" checkvisible="1" set="CulverinShoot">0.40</tag></assetreference><component>ModelComp</component><attach a="attachment_smoke_puff" frombone="ATTACHPOINT" tobone="MASTER" syncanims="0"></attach></anim>
+</animfile>

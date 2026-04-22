@@ -1,0 +1,5 @@
+<animfile>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\animals\swallow\swallow</file></assetreference><decal><effecttype>default</effecttype><selectedtexture>shadows_selections\shadow_circle_32x32</selectedtexture><width>1.00</width><height>1.00</height></decal></component>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\air\macaw_walkA</file></assetreference><component>ModelComp</component></anim>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\air\macaw_walkA</file></assetreference><component>ModelComp</component></anim>
+</animfile>

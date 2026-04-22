@@ -1,0 +1,5 @@
+<animfile>
+  <attachment>attachment_cannon_ball_trail<component>cannon_ball_trail<assetreference type="ParticleSystem"><file>effects\projectiles\cannon_ball_trail.particle</file></assetreference></component><anim>Idle<component>cannon_ball_trail</component></anim></attachment>
+  <component>log<assetreference type="GrannyModel"><file>units\artillery\polynesian_slingshot\log</file></assetreference><watersplash><texture>effects\projectiles\cannonball_splash</texture><width>3.5</width><height>3.5</height></watersplash></component>
+  <anim>Idle<component>log</component><attach a="attachment_cannon_ball_trail" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach></anim>
+</animfile>
