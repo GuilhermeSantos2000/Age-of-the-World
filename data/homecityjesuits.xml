@@ -1,0 +1,1561 @@
+<homecity>
+  <civ>Jesuits</civ>
+  <name>$$599970$$</name>
+  <heroname>$$32416$$</heroname>
+  <gatherpointunit>HomeCityGatherFlag</gatherpointunit>
+  <visual>jesuits\jesuit_homecity.xml</visual>
+  <watervisual>jesuits\jesuit_homecity_water.xml</watervisual>
+  <backgroundvisual>sioux\sioux_background.xml</backgroundvisual>
+  <pathdata>st_louis\pathable_area_object.gr2</pathdata>
+  <camera>sioux\sioux_homecity_camera.cam</camera>
+  <widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
+  <transportroundtriptime>1</transportroundtriptime>
+  <transportactivationtime>0</transportactivationtime>
+  <level>1</level>
+  <lightset>St_Louis</lightset>
+  <watertype>Paris</watertype>
+  <levelmodifier>0.7</levelmodifier>
+  <maxcardsperdeck>25</maxcardsperdeck>
+  <numpropunlocksearned>0</numpropunlocksearned>
+  <ambientsounds>homecity\spcact3ambientsounds.xml</ambientsounds>
+  <xsai>generic_city</xsai>
+  <heroprotounits>
+    <protounit>Explorer</protounit>
+  </heroprotounits>
+  <coffers>
+    <current>
+      <food>0</food>
+      <wood>0</wood>
+      <gold>0</gold>
+      <fame>0</fame>
+      <ships>0</ships>
+      <skillpoints>0</skillpoints>
+      <xp>0</xp>
+    </current>
+    <maximum>
+      <food>0</food>
+      <wood>0</wood>
+      <gold>0</gold>
+      <fame>0</fame>
+      <ships>0</ships>
+      <skillpoints>-1</skillpoints>
+      <xp>-1</xp>
+    </maximum>
+  </coffers>
+  <cards>
+    <card>
+      <name>HCJesuitsShipSettlers1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipSettlers2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCJesuitsShipSettlers1</prereqtech>
+      <age>1</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipSettlers3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCJesuitsShipSettlers2</prereqtech>
+      <age>0</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipSettlers4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCJesuitsShipSettlers3</prereqtech>
+      <age>1</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipSettlers5</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCJesuitsShipSettlers1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>300</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipFoodCrates1</prereqtech>
+      <age>1</age>
+      <displayunitcount>600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipFoodCrates2</prereqtech>
+      <age>1</age>
+      <displayunitcount>700</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipFoodCrates3</prereqtech>
+      <age>2</age>
+      <displayunitcount>1000</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>300</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipWoodCrates1</prereqtech>
+      <age>1</age>
+      <displayunitcount>600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipwoodCrates2</prereqtech>
+      <age>1</age>
+      <displayunitcount>700</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipWoodCrates3</prereqtech>
+      <age>2</age>
+      <displayunitcount>1000</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCShipWoodCrates4</prereqtech>
+      <age>3</age>
+      <displayunitcount>1600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>300</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipCoinCrates1</prereqtech>
+      <age>1</age>
+      <displayunitcount>600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipCoinCrates2</prereqtech>
+      <age>1</age>
+      <displayunitcount>700</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipCoinCrates3</prereqtech>
+      <age>2</age>
+      <displayunitcount>1000</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCShipCoinCrates4</prereqtech>
+      <age>3</age>
+      <displayunitcount>1600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates6</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>1200</displayunitcount>
+    </card>
+    <card>
+      <name>HCNativeLore</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCNativeTreaties</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCNativeWarriors</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCNativeTreaties</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCXPBloodBrothers</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCNativeCombat</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCNativeCombat</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCXPKinshipTies</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCJesuitsShipJesuitExpansion</name>
+      <maxcount>2</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCPioneers</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCFrontierDefenses</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCHeavyFortifications</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>DEHCExtensiveFortificationsEuropean</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCAdvancedArsenal</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCColonialMilitia</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCFrontierDefenses2</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCAdvancedArsenal</prereqtech>
+      <age>2</age>
+      <displayunitcount>3</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitsShipJesuitPacifism</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCJesuitsShipJesuitDivineInspiration</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCNativeChampionsDutchTeam</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCNativeWarriors</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCAdvancedTradingPost</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCNativeChampionsDutchTeam</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCJesuitsShipTithe</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCFencingSchool</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCXPCheapWarHuts</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCRidingSchool</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCEngineeringSchool</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCImprovedBuildings</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCXPTownDance</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCInquisition</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCRoyalDecreeSpanish</prereqtech>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCAdvancedMill</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCAdvancedPlantations</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCAdvancedMarket</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCAdvancedDock</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCFishMarket</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <bindtotech>HCFishMarket</bindtotech>
+    </card>
+    <card>
+      <name>HCRenderingPlant</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCFishMarket</prereqtech>
+      <age>1</age>
+      <bindtotech>HCRenderingPlant</bindtotech>
+    </card>
+    <card>
+      <name>HCSchooners</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCFishMarket</prereqtech>
+      <age>0</age>
+      <bindtotech>HCSchooners</bindtotech>
+    </card>
+    <card>
+      <name>HCXPWhaleOil</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>HCSchooners</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCSawmills</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCExoticHardwoods</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCSawmills</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCRoyalMint</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCSilversmith</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCSustainableAgriculture</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCRefrigeration</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCSustainableAgriculture</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCStockyards</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCFurrier</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCSpiceTrade</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCFurrier</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCMedicine</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCRumDistillery</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCCigarRoller</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCRumDistillery</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCTextileMills</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCCigarRoller</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCStonemasons</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCXPLandGrab</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCStonemasons</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCJesuitsPublicSermons</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCJesuitsShipJesuitMissionary</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitsShipConsquistadorsRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitsShipConsquistadors1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>3</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitsShipConsquistadors2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCXPCavalryDamageSioux</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCXPShipAxeRiders3</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCXPCavalryCombatSioux</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCXPCavalryHitpointsSioux</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorArchers1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorArchers2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorArchers3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorArchers4</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>16</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorSwordsmen1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorSwordsmen2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorSwordsmen3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorSwordsmen4</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>15</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorCannoneers1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipConquistadorCannoneers2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>7</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCAotWInfantryDamage</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCAotWInfantryHitpoints</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCAotWInfantryDamage</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCAotWInfantryCombat</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCAotWInfantryHitpoints</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCShipOrganGuns1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipOrganGuns2</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipOrganGuns1</prereqtech>
+      <age>3</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipOrganGuns3</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>HCShipCulverins1</prereqtech>
+      <age>3</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsColonialMissionSoldiers</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsFortressMissionSoldiers</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsIndustrialMissionSoldiers</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCNavalCombat</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipFrigates</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCJesuitsShipJesuitAtonement</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCMercsHessians2</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCShipCaravels1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCaravels2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipCaravels1</prereqtech>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCaravels3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipCaravels2</prereqtech>
+      <age>2</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipGalleons</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipCaravels1</prereqtech>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFrigates</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipGalleons</prereqtech>
+      <age>2</age>
+      <displayunitcount>1</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCMercsMediterranean</name>
+      <maxcount>-1</maxcount>
+      <level>25</level>
+      <prereqtech>HCMercsMamelukes</prereqtech>
+      <age>3</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipBattleshipRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitsShipMercInquisitors1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipMercInquisitors2</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitsShipMercInquisitors3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>10</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipMercPlagueDoctors1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitsShipMercPlagueDoctors2</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>13</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitsShipMercPlagueDoctors3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>22</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitShaolinAllies1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>12</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitShaolinAlliesRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>19</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitShaolinAllies2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>23</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitUdasiAllies1</name>
+      <maxcount>2</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>14</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitUdasiAlliesRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>15</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitZenAllies1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>12</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCJesuitZenAlliesRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>19</displayunitcount>
+    </card>
+    <card>
+      <name>HCJesuitZenAllies2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>23</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+  </cards>
+  <decks>
+    <deck>
+      <name>$$20310$$Land</name>
+      <cards>
+        <card dbid="3521">HCShipCoinCrates5</card>
+        <card dbid="2216">HCShipCoinCrates4</card>
+        <card dbid="950289">HCJesuitsShipSettlers1</card>
+        <card dbid="950292">HCJesuitsShipSettlers4</card>
+        <card dbid="950293">HCJesuitsShipSettlers5</card>
+        <card dbid="6073">HCShipWoodCrates6</card>
+        <card dbid="2572">HCShipFoodCrates1</card>
+        <card dbid="950296">HCJesuitsShipJesuitExpansion</card>
+        <card dbid="950297">HCJesuitsShipJesuitPacifism</card>
+        <card dbid="950298">HCJesuitsShipJesuitDivineInspiration</card>
+        <card dbid="950295">HCJesuitsShipJesuitMissionary</card>
+        <card dbid="2095">HCSustainableAgriculture</card>
+        <card dbid="2041">HCRefrigeration</card>
+        <card dbid="3389">HCXPWhaleOil</card>
+        <card dbid="2091">HCExoticHardwoods</card>
+        <card dbid="2090">HCSawmills</card>
+        <card dbid="950320">HCJesuitsShipMercInquisitors2</card>
+        <card dbid="950323">HCJesuitsShipMercPlagueDoctors2</card>
+        <card dbid="950324">HCJesuitsShipMercPlagueDoctors3</card>
+        <card dbid="950321">HCJesuitsShipMercInquisitors3</card>
+        <card dbid="3378">HCShipOrganGuns3</card>
+        <card dbid="2235">HCShipFalconets2</card>
+        <card dbid="2236">HCShipFalconets3</card>
+        <card dbid="2035">HCMedicine</card>
+        <card dbid="950294">HCJesuitsShipTithe</card>
+      </cards>
+    </deck>
+    <deck>
+      <name>$$71333$$Naval</name>
+      <cards>
+        <card dbid="3521">HCShipCoinCrates5</card>
+        <card dbid="2216">HCShipCoinCrates4</card>
+        <card dbid="950289">HCJesuitsShipSettlers1</card>
+        <card dbid="950292">HCJesuitsShipSettlers4</card>
+        <card dbid="950293">HCJesuitsShipSettlers5</card>
+        <card dbid="6073">HCShipWoodCrates6</card>
+        <card dbid="2572">HCShipFoodCrates1</card>
+        <card dbid="950296">HCJesuitsShipJesuitExpansion</card>
+        <card dbid="950297">HCJesuitsShipJesuitPacifism</card>
+        <card dbid="950298">HCJesuitsShipJesuitDivineInspiration</card>
+        <card dbid="950295">HCJesuitsShipJesuitMissionary</card>
+        <card dbid="2095">HCSustainableAgriculture</card>
+        <card dbid="2041">HCRefrigeration</card>
+        <card dbid="3389">HCXPWhaleOil</card>
+        <card dbid="2091">HCExoticHardwoods</card>
+        <card dbid="2090">HCSawmills</card>
+        <card dbid="950320">HCJesuitsShipMercInquisitors2</card>
+        <card dbid="950323">HCJesuitsShipMercPlagueDoctors2</card>
+        <card dbid="950324">HCJesuitsShipMercPlagueDoctors3</card>
+        <card dbid="950321">HCJesuitsShipMercInquisitors3</card>
+        <card dbid="3378">HCShipOrganGuns3</card>
+        <card dbid="2235">HCShipFalconets2</card>
+        <card dbid="2236">HCShipFalconets3</card>
+        <card dbid="2035">HCMedicine</card>
+        <card dbid="950294">HCJesuitsShipTithe</card>
+      </cards>
+    </deck>
+  </decks>
+  <building>
+    <name>Mansion</name>
+    <visual>
+      <file>st_louis\st_louis_estate.xml</file>
+      <bone>bone_estate</bone>
+    </visual>
+    <uix>150</uix>
+    <uiy>200</uiy>
+    <camera>st_louis\st_louis_homecity_estate_camera.cam</camera>
+    <widescreencamera>st_louis\st_louis_homecity_estate_camera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>ui\home_city\tower_of_london_icon</portrait>
+    <displaynamestringid>28993</displaynamestringid>
+    <rolloverstringid>28994</rolloverstringid>
+    <obtainabletechs>
+    </obtainabletechs>
+    <activetechs>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <mercbuilding>1</mercbuilding>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>Market</name>
+    <visual>
+      <file>st_louis\st_louis_tradecenter.xml</file>
+      <bone>bone_market</bone>
+    </visual>
+    <uix>250</uix>
+    <uiy>375</uiy>
+    <camera>st_louis\st_louis_homecity_market_camera.cam</camera>
+    <widescreencamera>st_louis\st_louis_homecity_market_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>ui\home_city\nw_trading_company_icon</portrait>
+    <displaynamestringid>601356</displaynamestringid>
+    <rolloverstringid>25536</rolloverstringid>
+    <obtainabletechs>
+      <tech x="0.7" y="1.0">HCJesuitsShipSettlers1</tech>
+      <tech x="0.7" y="2.0">HCJesuitsShipSettlers2</tech>
+      <tech x="0.7" y="3.0">HCJesuitsShipSettlers3</tech>
+      <tech x="0.7" y="4.0">HCJesuitsShipSettlers4</tech>
+      <tech x="0.7" y="5.0">HCJesuitsShipSettlers5</tech>
+      <tech x="1.0" y="1.0">HCShipFoodCrates1</tech>
+      <tech x="1.7" y="1.0">HCShipWoodCrates1</tech>
+      <tech x="2.4" y="1.0">HCShipCoinCrates1</tech>
+      <tech x="1.0" y="2.0">HCShipFoodCrates2</tech>
+      <tech x="1.7" y="2.0">HCShipWoodCrates2</tech>
+      <tech x="2.4" y="2.0">HCShipCoinCrates2</tech>
+      <tech x="1.0" y="3.0">HCShipFoodCrates3</tech>
+      <tech x="1.7" y="3.0">HCShipWoodCrates3</tech>
+      <tech x="2.4" y="3.0">HCShipCoinCrates3</tech>
+      <tech x="1.0" y="4.0">HCShipFoodCrates4</tech>
+      <tech x="1.7" y="4.0">HCShipWoodCrates4</tech>
+      <tech x="2.4" y="4.0">HCShipCoinCrates4</tech>
+      <tech x="1.7" y="5.0">HCShipFoodCrates5</tech>
+      <tech x="2.4" y="5.0">HCShipCoinCrates5</tech>
+      <tech x="0.2" y="3.0">HCShipWoodCrates6</tech>
+      <tech x="0.2" y="3.0">HCJesuitsShipJesuitMissionary</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="0.7" y="1.0">HCJesuitsShipSettlers1</tech>
+      <tech x="0.7" y="2.0">HCJesuitsShipSettlers2</tech>
+      <tech x="0.7" y="3.0">HCJesuitsShipSettlers3</tech>
+      <tech x="0.7" y="4.0">HCJesuitsShipSettlers4</tech>
+      <tech x="0.7" y="5.0">HCJesuitsShipSettlers5</tech>
+      <tech x="1.0" y="1.0">HCShipFoodCrates1</tech>
+      <tech x="1.7" y="1.0">HCShipWoodCrates1</tech>
+      <tech x="2.4" y="1.0">HCShipCoinCrates1</tech>
+      <tech x="1.0" y="2.0">HCShipFoodCrates2</tech>
+      <tech x="1.7" y="2.0">HCShipWoodCrates2</tech>
+      <tech x="2.4" y="2.0">HCShipCoinCrates2</tech>
+      <tech x="1.0" y="3.0">HCShipFoodCrates3</tech>
+      <tech x="1.7" y="3.0">HCShipWoodCrates3</tech>
+      <tech x="2.4" y="3.0">HCShipCoinCrates3</tech>
+      <tech x="1.0" y="4.0">HCShipFoodCrates4</tech>
+      <tech x="1.7" y="4.0">HCShipWoodCrates4</tech>
+      <tech x="2.4" y="4.0">HCShipCoinCrates4</tech>
+      <tech x="1.7" y="5.0">HCShipFoodCrates5</tech>
+      <tech x="2.4" y="5.0">HCShipCoinCrates5</tech>
+      <tech x="0.2" y="3.0">HCShipWoodCrates6</tech>
+      <tech x="0.2" y="3.0">HCJesuitsShipJesuitMissionary</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>Academy</name>
+    <visual>
+      <file>st_louis\st_louis_academy.xml</file>
+      <bone>bone_academy</bone>
+    </visual>
+    <uix>460</uix>
+    <uiy>125</uiy>
+    <camera>st_louis\st_louis_homecity_academy_camera.cam</camera>
+    <widescreencamera>st_louis\st_louis_homecity_academy_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>ui\home_city\military_academy_icon</portrait>
+    <displaynamestringid>601357</displaynamestringid>
+    <rolloverstringid>25533</rolloverstringid>
+    <obtainabletechs>
+      <tech x="0.0" y="2.0">HCJesuitsShipConsquistadorsRepeat</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConsquistadors1</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConsquistadors2</tech>
+      <tech x="0.0" y="3.0">HCXPCavalryDamageSioux</tech>
+      <tech x="0.0" y="3.0">HCXPCavalryCombatSioux</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorArchers1</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorArchers2</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorArchers3</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorArchers4</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorSwordsmen1</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorSwordsmen2</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorSwordsmen3</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorSwordsmen4</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorCannoneers1</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorCannoneers2</tech>
+      <tech x="0.0" y="3.0">HCAotWInfantryDamage</tech>
+      <tech x="0.0" y="3.0">HCAotWInfantryHitpoints</tech>
+      <tech x="0.0" y="3.0">HCAotWInfantryCombat</tech>
+      <tech x="0.0" y="3.0">HCShipOrganGuns1</tech>
+      <tech x="0.0" y="3.0">HCShipOrganGuns2</tech>
+      <tech x="0.0" y="3.0">HCShipOrganGuns3</tech>
+      <tech x="0.0" y="3.0">HCJesuitsColonialMissionSoldiers</tech>
+      <tech x="0.0" y="3.0">HCJesuitsFortressMissionSoldiers</tech>
+      <tech x="0.0" y="3.0">HCJesuitsIndustrialMissionSoldiers</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="0.0" y="2.0">HCJesuitsShipConsquistadorsRepeat</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConsquistadors1</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConsquistadors2</tech>
+      <tech x="0.0" y="3.0">HCXPCavalryDamageSioux</tech>
+      <tech x="0.0" y="3.0">HCXPCavalryCombatSioux</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorArchers1</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorArchers2</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorArchers3</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorArchers4</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorSwordsmen1</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorSwordsmen2</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorSwordsmen3</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorSwordsmen4</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorCannoneers1</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipConquistadorCannoneers2</tech>
+      <tech x="0.0" y="3.0">HCAotWInfantryDamage</tech>
+      <tech x="0.0" y="3.0">HCAotWInfantryHitpoints</tech>
+      <tech x="0.0" y="3.0">HCAotWInfantryCombat</tech>
+      <tech x="0.0" y="3.0">HCShipOrganGuns1</tech>
+      <tech x="0.0" y="3.0">HCShipOrganGuns2</tech>
+      <tech x="0.0" y="3.0">HCShipOrganGuns3</tech>
+      <tech x="0.0" y="3.0">HCJesuitsColonialMissionSoldiers</tech>
+      <tech x="0.0" y="3.0">HCJesuitsFortressMissionSoldiers</tech>
+      <tech x="0.0" y="3.0">HCJesuitsIndustrialMissionSoldiers</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>Cathedral</name>
+    <visual>
+      <file>st_louis\st_louis_cathedral.xml</file>
+      <bone>bone_cathedral</bone>
+    </visual>
+    <uix>80</uix>
+    <uiy>475</uiy>
+    <camera>st_louis\st_louis_homecity_cathedral_camera.cam</camera>
+    <widescreencamera>st_louis\st_louis_homecity_cathedral_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>ui\home_city\cathedral_icon</portrait>
+    <displaynamestringid>601358</displaynamestringid>
+    <rolloverstringid>25538</rolloverstringid>
+    <obtainabletechs>
+      <tech x="0.0" y="2.0">HCNativeLore</tech>
+      <tech x="3.2" y="2.0">HCNativeTreaties</tech>
+      <tech x="2.8" y="1.0">HCNativeWarriors</tech>
+      <tech x="3.2" y="1.0">HCXPBloodBrothers</tech>
+      <tech x="3.2" y="1.0">HCNativeCombat</tech>
+      <tech x="0.0" y="3.0">HCXPKinshipTies</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipJesuitExpansion</tech>
+      <tech x="0.0" y="3.0">HCPioneers</tech>
+      <tech x="0.0" y="3.0">HCFrontierDefenses</tech>
+      <tech x="0.0" y="3.0">HCHeavyFortifications</tech>
+      <tech x="0.0" y="3.0">HCAdvancedArsenal</tech>
+      <tech x="0.0" y="2.0">HCFrontierDefenses2</tech>
+      <tech x="3.2" y="2.0">HCJesuitsShipJesuitPacifism</tech>
+      <tech x="2.8" y="1.0">HCJesuitsShipJesuitDivineInspiration</tech>
+      <tech x="3.2" y="1.0">HCNativeChampionsDutchTeam</tech>
+      <tech x="3.2" y="1.0">HCAdvancedTradingPost</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipTithe</tech>
+      <tech x="0.0" y="3.0">HCFencingSchool</tech>
+      <tech x="0.0" y="3.0">HCRidingSchool</tech>
+      <tech x="0.0" y="3.0">HCEngineeringSchool</tech>
+      <tech x="0.0" y="3.0">HCImprovedBuildings</tech>
+      <tech x="0.0" y="3.0">HCInquisition</tech>
+      <tech x="0.0" y="3.0">HCAdvancedMill</tech>
+      <tech x="0.0" y="3.0">HCAdvancedPlantations</tech>
+      <tech x="0.0" y="3.0">HCAdvancedMarket</tech>
+      <tech x="0.0" y="3.0">HCAdvancedDock</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="0.0" y="2.0">HCNativeLore</tech>
+      <tech x="3.2" y="2.0">HCNativeTreaties</tech>
+      <tech x="2.8" y="1.0">HCNativeWarriors</tech>
+      <tech x="3.2" y="1.0">HCXPBloodBrothers</tech>
+      <tech x="3.2" y="1.0">HCNativeCombat</tech>
+      <tech x="0.0" y="3.0">HCXPKinshipTies</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipJesuitExpansion</tech>
+      <tech x="0.0" y="3.0">HCPioneers</tech>
+      <tech x="0.0" y="3.0">HCFrontierDefenses</tech>
+      <tech x="0.0" y="3.0">HCHeavyFortifications</tech>
+      <tech x="0.0" y="3.0">HCAdvancedArsenal</tech>
+      <tech x="0.0" y="2.0">HCFrontierDefenses2</tech>
+      <tech x="3.2" y="2.0">HCJesuitsShipJesuitPacifism</tech>
+      <tech x="2.8" y="1.0">HCJesuitsShipJesuitDivineInspiration</tech>
+      <tech x="3.2" y="1.0">HCNativeChampionsDutchTeam</tech>
+      <tech x="3.2" y="1.0">HCAdvancedTradingPost</tech>
+      <tech x="0.0" y="3.0">HCJesuitsShipTithe</tech>
+      <tech x="0.0" y="3.0">HCFencingSchool</tech>
+      <tech x="0.0" y="3.0">HCRidingSchool</tech>
+      <tech x="0.0" y="3.0">HCEngineeringSchool</tech>
+      <tech x="0.0" y="3.0">HCImprovedBuildings</tech>
+      <tech x="0.0" y="3.0">HCInquisition</tech>
+      <tech x="0.0" y="3.0">HCAdvancedMill</tech>
+      <tech x="0.0" y="3.0">HCAdvancedPlantations</tech>
+      <tech x="0.0" y="3.0">HCAdvancedMarket</tech>
+      <tech x="0.0" y="3.0">HCAdvancedDock</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>ManufacturingPlant</name>
+    <visual>
+      <file>st_louis\st_louis_manufacturingplant.xml</file>
+      <bone>bone_plant</bone>
+    </visual>
+    <uix>450</uix>
+    <uiy>275</uiy>
+    <camera>st_louis\st_louis_homecity_manufacturing_plant_camera.cam</camera>
+    <widescreencamera>st_louis\st_louis_homecity_plant_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>ui\home_city\manufacturing_plant_icon</portrait>
+    <displaynamestringid>601359</displaynamestringid>
+    <rolloverstringid>25535</rolloverstringid>
+    <obtainabletechs>
+      <tech x="0.0" y="7.0">HCFishMarket</tech>
+      <tech x="1.3" y="1.0">HCRenderingPlant</tech>
+      <tech x="1.3" y="1.0">HCSchooners</tech>
+      <tech x="0.9" y="3.0">HCXPWhaleOil</tech>
+      <tech x="2.5" y="3.0">HCSawmills</tech>
+      <tech x="3.4" y="1.0">HCExoticHardwoods</tech>
+      <tech x="3.4" y="1.0">HCRoyalMint</tech>
+      <tech x="2.7" y="5.0">HCSustainableAgriculture</tech>
+      <tech x="2.7" y="5.0">HCRefrigeration</tech>
+      <tech x="2.7" y="5.0">HCStockyards</tech>
+      <tech x="2.7" y="5.0">HCRumDistillery</tech>
+      <tech x="2.7" y="5.0">HCCigarRoller</tech>
+      <tech x="2.7" y="5.0">HCTextileMills</tech>
+      <tech x="2.7" y="5.0">HCStonemasons</tech>
+      <tech x="2.7" y="5.0">HCXPLandGrab</tech>
+      <tech x="2.7" y="5.0">HCFurrier</tech>
+      <tech x="2.7" y="5.0">HCSpiceTrade</tech>
+      <tech x="3.4" y="7.0">HCMedicine</tech>
+      <tech x="3.4" y="7.0">HCJesuitsPublicSermons</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="0.0" y="7.0">HCFishMarket</tech>
+      <tech x="1.3" y="1.0">HCRenderingPlant</tech>
+      <tech x="1.3" y="1.0">HCSchooners</tech>
+      <tech x="0.9" y="3.0">HCXPWhaleOil</tech>
+      <tech x="2.5" y="3.0">HCSawmills</tech>
+      <tech x="3.4" y="1.0">HCExoticHardwoods</tech>
+      <tech x="3.4" y="1.0">HCRoyalMint</tech>
+      <tech x="2.7" y="5.0">HCSustainableAgriculture</tech>
+      <tech x="2.7" y="5.0">HCRefrigeration</tech>
+      <tech x="2.7" y="5.0">HCStockyards</tech>
+      <tech x="2.7" y="5.0">HCRumDistillery</tech>
+      <tech x="2.7" y="5.0">HCCigarRoller</tech>
+      <tech x="2.7" y="5.0">HCTextileMills</tech>
+      <tech x="2.7" y="5.0">HCStonemasons</tech>
+      <tech x="2.7" y="5.0">HCXPLandGrab</tech>
+      <tech x="2.7" y="5.0">HCFurrier</tech>
+      <tech x="2.7" y="5.0">HCSpiceTrade</tech>
+      <tech x="3.4" y="7.0">HCMedicine</tech>
+      <tech x="3.4" y="7.0">HCJesuitsPublicSermons</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>Dock</name>
+    <visual>
+      <file>st_louis\st_louis_dock.xml</file>
+      <bone>bone_dock</bone>
+    </visual>
+    <uix>200</uix>
+    <uiy>250</uiy>
+    <camera>st_louis\st_louis_homecity_dock_camera.cam</camera>
+    <widescreencamera>st_louis\st_louis_homecity_dock_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>ui\home_city\harbor_icon</portrait>
+    <displaynamestringid>601360</displaynamestringid>
+    <rolloverstringid>35746</rolloverstringid>
+    <obtainabletechs>
+      <tech x="1.3" y="1.0">HCShipCaravels1</tech>
+      <tech x="1.3" y="1.0">HCShipCaravels2</tech>
+      <tech x="1.3" y="1.0">HCShipCaravels3</tech>
+      <tech x="1.3" y="1.0">HCShipGalleons</tech>
+      <tech x="1.3" y="1.0">HCShipFrigates</tech>
+      <tech x="1.3" y="1.0">HCNavalCombat</tech>
+      <tech x="1.3" y="1.0">HCMercsMediterranean</tech>
+      <tech x="1.3" y="1.0">HCJesuitsShipMercInquisitors1</tech>
+      <tech x="1.3" y="1.0">HCJesuitsShipMercInquisitors2</tech>
+      <tech x="1.3" y="1.0">HCJesuitsShipMercInquisitors3</tech>
+      <tech x="4.4" y="1.0">HCJesuitsShipMercPlagueDoctors1</tech>
+      <tech x="4.4" y="1.0">HCJesuitsShipMercPlagueDoctors2</tech>
+      <tech x="4.4" y="1.0">HCJesuitsShipMercPlagueDoctors3</tech>
+      <tech x="4.4" y="1.0">HCJesuitsShipJesuitAtonement</tech>
+      <tech x="4.4" y="1.0">DEHCShipBattleshipRepeat</tech>
+      <tech x="4.4" y="1.0">HCJesuitShaolinAllies1</tech>
+      <tech x="4.4" y="1.0">HCJesuitShaolinAlliesRepeat</tech>
+      <tech x="4.4" y="1.0">HCJesuitShaolinAllies2</tech>
+      <tech x="4.4" y="1.0">HCJesuitUdasiAllies1</tech>
+      <tech x="4.4" y="1.0">HCJesuitUdasiAlliesRepeat</tech>
+      <tech x="4.4" y="1.0">HCJesuitZenAllies1</tech>
+      <tech x="4.4" y="1.0">HCJesuitZenAlliesRepeat</tech>
+      <tech x="4.4" y="1.0">HCJesuitZenAllies2</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="1.3" y="1.0">HCShipCaravels1</tech>
+      <tech x="1.3" y="1.0">HCShipCaravels2</tech>
+      <tech x="1.3" y="1.0">HCShipCaravels3</tech>
+      <tech x="1.3" y="1.0">HCShipGalleons</tech>
+      <tech x="1.3" y="1.0">HCShipFrigates</tech>
+      <tech x="1.3" y="1.0">HCNavalCombat</tech>
+      <tech x="1.3" y="1.0">HCMercsMediterranean</tech>
+      <tech x="1.3" y="1.0">HCJesuitsShipMercInquisitors1</tech>
+      <tech x="1.3" y="1.0">HCJesuitsShipMercInquisitors2</tech>
+      <tech x="1.3" y="1.0">HCJesuitsShipMercInquisitors3</tech>
+      <tech x="4.4" y="1.0">HCJesuitsShipMercPlagueDoctors1</tech>
+      <tech x="4.4" y="1.0">HCJesuitsShipMercPlagueDoctors2</tech>
+      <tech x="4.4" y="1.0">HCJesuitsShipMercPlagueDoctors3</tech>
+      <tech x="4.4" y="1.0">HCJesuitsShipJesuitAtonement</tech>
+      <tech x="4.4" y="1.0">DEHCShipBattleshipRepeat</tech>
+      <tech x="4.4" y="1.0">HCJesuitShaolinAllies1</tech>
+      <tech x="4.4" y="1.0">HCJesuitShaolinAlliesRepeat</tech>
+      <tech x="4.4" y="1.0">HCJesuitShaolinAllies2</tech>
+      <tech x="4.4" y="1.0">HCJesuitUdasiAllies1</tech>
+      <tech x="4.4" y="1.0">HCJesuitUdasiAlliesRepeat</tech>
+      <tech x="4.4" y="1.0">HCJesuitZenAllies1</tech>
+      <tech x="4.4" y="1.0">HCJesuitZenAlliesRepeat</tech>
+      <tech x="4.4" y="1.0">HCJesuitZenAllies2</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <waypoints>
+    <waypoint>
+      <bone>bone_pathnode_01</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_02</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_03</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_04</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_05</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_06</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_07</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_08</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_09</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_10</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_11</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_12</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_13</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_14</bone>
+      <dock>1</dock>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_15</bone>
+      <dock>1</dock>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_16</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_17</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_academy_doorway</bone>
+      <door>1</door>
+    </waypoint>
+    <waypoint>
+      <bone>bone_plant_doorway</bone>
+      <door>1</door>
+    </waypoint>
+    <waypoint>
+      <bone>bone_estate_doorway</bone>
+      <door>1</door>
+    </waypoint>
+    <waypoint>
+      <bone>bone_cathedral_doorway</bone>
+      <door>1</door>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dock_doorway</bone>
+      <door>1</door>
+    </waypoint>
+    <waypoint>
+      <bone>bone_fishing01</bone>
+      <fishingarea>1</fishingarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_fishing02</bone>
+      <fishingarea>1</fishingarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_shipment_start</bone>
+      <shipmentstart>1</shipmentstart>
+    </waypoint>
+    <waypoint>
+      <bone>bone_shipment_end</bone>
+      <shipmentend>1</shipmentend>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs01</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs02</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs03</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs04</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs05</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor01</bone>
+      <vendorarea>1&gt;</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor02</bone>
+      <vendorarea>1&gt;</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor03</bone>
+      <vendorarea>1&gt;</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor04</bone>
+      <vendorarea>1&gt;</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor05</bone>
+      <vendorarea>1&gt;</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor06</bone>
+      <vendorarea>1&gt;</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor07</bone>
+      <vendorarea>1&gt;</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor08</bone>
+      <vendorarea>1&gt;</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework01</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework02</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework03</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework04</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework05</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework06</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+  </waypoints>
+</homecity>

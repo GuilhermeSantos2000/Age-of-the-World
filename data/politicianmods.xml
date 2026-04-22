@@ -1,0 +1,966 @@
+<politicianmods>
+  <wonderkhmerangkorwat2 wondername="WCAngkorWat2" techslot="0" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\angkorwat_portrait" destructiontech="wonderkhmerangkorwatDisable" portraitfilenamewpf="resources\art\buildings\wonders\angkorwat_portrait.png">
+  </wonderkhmerangkorwat2>
+  <wonderkhmerbakseichamkrong2 wondername="WCBakseiChamkrong2" techslot="1" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\bakseichamkrong_portrait" destructiontech="wonderkhmerbakseichamkrongDisable" portraitfilenamewpf="resources\art\buildings\wonders\bakseichamkrong_portrait.png">
+  </wonderkhmerbakseichamkrong2>
+  <wonderkhmervictorygate2 wondername="WCVictoryGates2" techslot="2" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\victorygates_portrait" destructiontech="wonderkhmervictorygateDisable" portraitfilenamewpf="resources\art\buildings\wonders\victorygates_portrait.png">
+  </wonderkhmervictorygate2>
+  <wonderkhmerloleitemple2 wondername="WCLoleiTemple2" techslot="3" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\loleitemple_portrait" destructiontech="wonderkhmerloleitempleDisable" portraitfilenamewpf="resources\art\buildings\wonders\loleitemple_portrait.png">
+  </wonderkhmerloleitemple2>
+  <wonderkhmerphnomyat2 wondername="WCPhnomYat2" techslot="4" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\phnomyat_portrait" destructiontech="wonderkhmerphnomyatDisable" portraitfilenamewpf="resources\art\buildings\wonders\phnomyat_portrait.png">
+  </wonderkhmerphnomyat2>
+  <wonderkhmerangkorwat3 wondername="WCAngkorWat3" techslot="0" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\angkorwat_portrait" destructiontech="wonderkhmerangkorwatDisable" portraitfilenamewpf="resources\art\buildings\wonders\angkorwat_portrait.png">
+  </wonderkhmerangkorwat3>
+  <wonderkhmerbakseichamkrong3 wondername="WCBakseiChamkrong3" techslot="1" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\bakseichamkrong_portrait" destructiontech="wonderkhmerbakseichamkrongDisable" portraitfilenamewpf="resources\art\buildings\wonders\bakseichamkrong_portrait.png">
+  </wonderkhmerbakseichamkrong3>
+  <wonderkhmervictorygate3 wondername="WCVictoryGates3" techslot="2" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\victorygates_portrait" destructiontech="wonderkhmervictorygateDisable" portraitfilenamewpf="resources\art\buildings\wonders\victorygates_portrait.png">
+  </wonderkhmervictorygate3>
+  <wonderkhmerloleitemple3 wondername="WCLoleiTemple3" techslot="3" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\loleitemple_portrait" destructiontech="wonderkhmerloleitempleDisable" portraitfilenamewpf="resources\art\buildings\wonders\loleitemple_portrait.png">
+  </wonderkhmerloleitemple3>
+  <wonderkhmerphnomyat3 wondername="WCPhnomYat3" techslot="4" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\phnomyat_portrait" destructiontech="wonderkhmerphnomyatDisable" portraitfilenamewpf="resources\art\buildings\wonders\phnomyat_portrait.png">
+  </wonderkhmerphnomyat3>
+  <wonderkhmerangkorwat4 wondername="WCAngkorWat4" techslot="0" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\angkorwat_portrait" destructiontech="wonderkhmerangkorwatDisable" portraitfilenamewpf="resources\art\buildings\wonders\angkorwat_portrait.png">
+  </wonderkhmerangkorwat4>
+  <wonderkhmerbakseichamkrong4 wondername="WCBakseiChamkrong4" techslot="1" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\bakseichamkrong_portrait" destructiontech="wonderkhmerbakseichamkrongDisable" portraitfilenamewpf="resources\art\buildings\wonders\bakseichamkrong_portrait.png">
+  </wonderkhmerbakseichamkrong4>
+  <wonderkhmervictorygate4 wondername="WCVictoryGates4" techslot="2" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\victorygates_portrait" destructiontech="wonderkhmervictorygateDisable" portraitfilenamewpf="resources\art\buildings\wonders\victorygates_portrait.png">
+  </wonderkhmervictorygate4>
+  <wonderkhmerloleitemple4 wondername="WCLoleiTemple4" techslot="3" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\loleitemple_portrait" destructiontech="wonderkhmerloleitempleDisable" portraitfilenamewpf="resources\art\buildings\wonders\loleitemple_portrait.png">
+  </wonderkhmerloleitemple4>
+  <wonderkhmerphnomyat4 wondername="WCPhnomYat4" techslot="4" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\phnomyat_portrait" destructiontech="wonderkhmerphnomyatDisable" portraitfilenamewpf="resources\art\buildings\wonders\phnomyat_portrait.png">
+  </wonderkhmerphnomyat4>
+  <wonderkhmerangkorwat5 wondername="WCAngkorWat5" techslot="0" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\angkorwat_portrait" destructiontech="wonderkhmerangkorwatDisable" portraitfilenamewpf="resources\art\buildings\wonders\angkorwat_portrait.png">
+  </wonderkhmerangkorwat5>
+  <wonderkhmerbakseichamkrong5 wondername="WCBakseiChamkrong5" techslot="1" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\bakseichamkrong_portrait" destructiontech="wonderkhmerbakseichamkrongDisable" portraitfilenamewpf="resources\art\buildings\wonders\bakseichamkrong_portrait.png">
+  </wonderkhmerbakseichamkrong5>
+  <wonderkhmervictorygate5 wondername="WCVictoryGates5" techslot="2" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\victorygates_portrait" destructiontech="wonderkhmervictorygateDisable" portraitfilenamewpf="resources\art\buildings\wonders\victorygates_portrait.png">
+  </wonderkhmervictorygate5>
+  <wonderkhmerloleitemple5 wondername="WCLoleiTemple5" techslot="3" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\loleitemple_portrait" destructiontech="wonderkhmerloleitempleDisable" portraitfilenamewpf="resources\art\buildings\wonders\loleitemple_portrait.png">
+  </wonderkhmerloleitemple5>
+  <wonderkhmerphnomyat5 wondername="WCPhnomYat5" techslot="4" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\phnomyat_portrait" destructiontech="wonderkhmerphnomyatDisable" portraitfilenamewpf="resources\art\buildings\wonders\phnomyat_portrait.png">
+  </wonderkhmerphnomyat5>
+  <tribalinuitchief2 portraitfilename="ui\ingame\politicians\politician_inuit_elder" nativeciv="Inuit" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_elder.png">
+  </tribalinuitchief2>
+  <tribalinuitchief3 portraitfilename="ui\ingame\politicians\politician_inuit_elder" nativeciv="Inuit" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_elder.png">
+  </tribalinuitchief3>
+  <tribalinuitchief4 portraitfilename="ui\ingame\politicians\politician_inuit_elder" nativeciv="Inuit" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_elder.png">
+  </tribalinuitchief4>
+  <tribalinuitchief5 portraitfilename="ui\ingame\politicians\politician_inuit_elder" nativeciv="Inuit" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_elder.png">
+  </tribalinuitchief5>
+  <tribalinuitshaman2 portraitfilename="ui\ingame\politicians\politician_inuit_shaman" nativeciv="Inuit" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_shaman.png">
+  </tribalinuitshaman2>
+  <tribalinuitshaman3 portraitfilename="ui\ingame\politicians\politician_inuit_shaman" nativeciv="Inuit" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_shaman.png">
+  </tribalinuitshaman3>
+  <tribalinuitshaman4 portraitfilename="ui\ingame\politicians\politician_inuit_shaman" nativeciv="Inuit" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_shaman.png">
+  </tribalinuitshaman4>
+  <tribalinuitshaman5 portraitfilename="ui\ingame\politicians\politician_inuit_shaman" nativeciv="Inuit" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_shaman.png">
+  </tribalinuitshaman5>
+  <tribalinuitwisewoman2 portraitfilename="ui\ingame\politicians\politician_inuit_wisewoman" nativeciv="Inuit" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_wisewoman.png">
+  </tribalinuitwisewoman2>
+  <tribalinuitwisewoman3 portraitfilename="ui\ingame\politicians\politician_inuit_wisewoman" nativeciv="Inuit" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_wisewoman.png">
+  </tribalinuitwisewoman3>
+  <tribalinuitwisewoman4 portraitfilename="ui\ingame\politicians\politician_inuit_wisewoman" nativeciv="Inuit" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_wisewoman.png">
+  </tribalinuitwisewoman4>
+  <tribalinuitwisewoman5 portraitfilename="ui\ingame\politicians\politician_inuit_wisewoman" nativeciv="Inuit" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_wisewoman.png">
+  </tribalinuitwisewoman5>
+  <tribalinuitwarrior2 portraitfilename="ui\ingame\politicians\politician_inuit_warrior" nativeciv="Inuit" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_warrior.png">
+  </tribalinuitwarrior2>
+  <tribalinuitwarrior3 portraitfilename="ui\ingame\politicians\politician_inuit_warrior" nativeciv="Inuit" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_warrior.png">
+  </tribalinuitwarrior3>
+  <tribalinuitwarrior4 portraitfilename="ui\ingame\politicians\politician_inuit_warrior" nativeciv="Inuit" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_warrior.png">
+  </tribalinuitwarrior4>
+  <tribalinuitwarrior5 portraitfilename="ui\ingame\politicians\politician_inuit_warrior" nativeciv="Inuit" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_warrior.png">
+  </tribalinuitwarrior5>
+  <tribalinuityouth2 portraitfilename="ui\ingame\politicians\politician_inuit_messenger" nativeciv="Inuit" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_messenger.png">
+  </tribalinuityouth2>
+  <tribalinuityouth3 portraitfilename="ui\ingame\politicians\politician_inuit_messenger" nativeciv="Inuit" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_messenger.png">
+  </tribalinuityouth3>
+  <tribalinuityouth4 portraitfilename="ui\ingame\politicians\politician_inuit_messenger" nativeciv="Inuit" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_messenger.png">
+  </tribalinuityouth4>
+  <tribalinuityouth5 portraitfilename="ui\ingame\politicians\politician_inuit_messenger" nativeciv="Inuit" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_messenger.png">
+  </tribalinuityouth5>
+  <tribalcaribchief2 portraitfilename="ui\ingame\politicians\politician_carib_elder" nativeciv="Caribs" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_elder.png">
+  </tribalcaribchief2>
+  <tribalcaribchief3 portraitfilename="ui\ingame\politicians\politician_carib_elder" nativeciv="Caribs" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_elder.png">
+  </tribalcaribchief3>
+  <tribalcaribchief4 portraitfilename="ui\ingame\politicians\politician_carib_elder" nativeciv="Caribs" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_elder.png">
+  </tribalcaribchief4>
+  <tribalcaribchief5 portraitfilename="ui\ingame\politicians\politician_carib_elder" nativeciv="Caribs" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_elder.png">
+  </tribalcaribchief5>
+  <tribalcaribshaman2 portraitfilename="ui\ingame\politicians\politician_carib_shaman" nativeciv="Caribs" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_shaman.png">
+  </tribalcaribshaman2>
+  <tribalcaribshaman3 portraitfilename="ui\ingame\politicians\politician_carib_shaman" nativeciv="Caribs" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_shaman.png">
+  </tribalcaribshaman3>
+  <tribalcaribshaman4 portraitfilename="ui\ingame\politicians\politician_carib_shaman" nativeciv="Caribs" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_shaman.png">
+  </tribalcaribshaman4>
+  <tribalcaribshaman5 portraitfilename="ui\ingame\politicians\politician_carib_shaman" nativeciv="Caribs" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_shaman.png">
+  </tribalcaribshaman5>
+  <tribalcaribwisewoman2 portraitfilename="ui\ingame\politicians\politician_carib_wisewoman" nativeciv="Caribs" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_wisewoman.png">
+  </tribalcaribwisewoman2>
+  <tribalcaribwisewoman3 portraitfilename="ui\ingame\politicians\politician_carib_wisewoman" nativeciv="Caribs" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_wisewoman.png">
+  </tribalcaribwisewoman3>
+  <tribalcaribwisewoman4 portraitfilename="ui\ingame\politicians\politician_carib_wisewoman" nativeciv="Caribs" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_wisewoman.png">
+  </tribalcaribwisewoman4>
+  <tribalcaribwisewoman5 portraitfilename="ui\ingame\politicians\politician_carib_wisewoman" nativeciv="Caribs" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_wisewoman.png">
+  </tribalcaribwisewoman5>
+  <tribalcaribwarrior2 portraitfilename="ui\ingame\politicians\politician_carib_warrior" nativeciv="Caribs" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_warrior.png">
+  </tribalcaribwarrior2>
+  <tribalcaribwarrior3 portraitfilename="ui\ingame\politicians\politician_carib_warrior" nativeciv="Caribs" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_warrior.png">
+  </tribalcaribwarrior3>
+  <tribalcaribwarrior4 portraitfilename="ui\ingame\politicians\politician_carib_warrior" nativeciv="Caribs" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_warrior.png">
+  </tribalcaribwarrior4>
+  <tribalcaribwarrior5 portraitfilename="ui\ingame\politicians\politician_carib_warrior" nativeciv="Caribs" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_warrior.png">
+  </tribalcaribwarrior5>
+  <tribalcaribyouth2 portraitfilename="ui\ingame\politicians\politician_carib_messenger" nativeciv="Caribs" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_messenger.png">
+  </tribalcaribyouth2>
+  <tribalcaribyouth3 portraitfilename="ui\ingame\politicians\politician_carib_messenger" nativeciv="Caribs" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_messenger.png">
+  </tribalcaribyouth3>
+  <tribalcaribyouth4 portraitfilename="ui\ingame\politicians\politician_carib_messenger" nativeciv="Caribs" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_messenger.png">
+  </tribalcaribyouth4>
+  <tribalcaribyouth5 portraitfilename="ui\ingame\politicians\politician_carib_messenger" nativeciv="Caribs" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_carib_messenger.png">
+  </tribalcaribyouth5>
+  <tribalcherokeechief2 portraitfilename="ui\ingame\politicians\politician_cherokee_elder" nativeciv="CherokeeMain" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_elder.png">
+  </tribalcherokeechief2>
+  <tribalcherokeechief3 portraitfilename="ui\ingame\politicians\politician_cherokee_elder" nativeciv="CherokeeMain" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_elder.png">
+  </tribalcherokeechief3>
+  <tribalcherokeechief4 portraitfilename="ui\ingame\politicians\politician_cherokee_elder" nativeciv="CherokeeMain" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_elder.png">
+  </tribalcherokeechief4>
+  <tribalcherokeechief5 portraitfilename="ui\ingame\politicians\politician_cherokee_elder" nativeciv="CherokeeMain" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_elder.png">
+  </tribalcherokeechief5>
+  <tribalcherokeeshaman2 portraitfilename="ui\ingame\politicians\politician_cherokee_shaman" nativeciv="CherokeeMain" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_shaman.png">
+  </tribalcherokeeshaman2>
+  <tribalcherokeeshaman3 portraitfilename="ui\ingame\politicians\politician_cherokee_shaman" nativeciv="CherokeeMain" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_shaman.png">
+  </tribalcherokeeshaman3>
+  <tribalcherokeeshaman4 portraitfilename="ui\ingame\politicians\politician_cherokee_shaman" nativeciv="CherokeeMain" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_shaman.png">
+  </tribalcherokeeshaman4>
+  <tribalcherokeeshaman5 portraitfilename="ui\ingame\politicians\politician_cherokee_shaman" nativeciv="CherokeeMain" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_shaman.png">
+  </tribalcherokeeshaman5>
+  <tribalcherokeewisewoman2 portraitfilename="ui\ingame\politicians\politician_cherokee_wisewoman" nativeciv="CherokeeMain" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_wisewoman.png">
+  </tribalcherokeewisewoman2>
+  <tribalcherokeewisewoman3 portraitfilename="ui\ingame\politicians\politician_cherokee_wisewoman" nativeciv="CherokeeMain" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_wisewoman.png">
+  </tribalcherokeewisewoman3>
+  <tribalcherokeewisewoman4 portraitfilename="ui\ingame\politicians\politician_cherokee_wisewoman" nativeciv="CherokeeMain" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_wisewoman.png">
+  </tribalcherokeewisewoman4>
+  <tribalcherokeewisewoman5 portraitfilename="ui\ingame\politicians\politician_cherokee_wisewoman" nativeciv="CherokeeMain" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_wisewoman.png">
+  </tribalcherokeewisewoman5>
+  <tribalcherokeewarrior2 portraitfilename="ui\ingame\politicians\politician_cherokee_warrior" nativeciv="CherokeeMain" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_warrior.png">
+  </tribalcherokeewarrior2>
+  <tribalcherokeewarrior3 portraitfilename="ui\ingame\politicians\politician_cherokee_warrior" nativeciv="CherokeeMain" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_warrior.png">
+  </tribalcherokeewarrior3>
+  <tribalcherokeewarrior4 portraitfilename="ui\ingame\politicians\politician_cherokee_warrior" nativeciv="CherokeeMain" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_warrior.png">
+  </tribalcherokeewarrior4>
+  <tribalcherokeewarrior5 portraitfilename="ui\ingame\politicians\politician_cherokee_warrior" nativeciv="CherokeeMain" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_warrior.png">
+  </tribalcherokeewarrior5>
+  <tribalcherokeeyouth2 portraitfilename="ui\ingame\politicians\politician_cherokee_messenger" nativeciv="CherokeeMain" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_messenger.png">
+  </tribalcherokeeyouth2>
+  <tribalcherokeeyouth3 portraitfilename="ui\ingame\politicians\politician_cherokee_messenger" nativeciv="CherokeeMain" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_messenger.png">
+  </tribalcherokeeyouth3>
+  <tribalcherokeeyouth4 portraitfilename="ui\ingame\politicians\politician_cherokee_messenger" nativeciv="CherokeeMain" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_messenger.png">
+  </tribalcherokeeyouth4>
+  <tribalcherokeeyouth5 portraitfilename="ui\ingame\politicians\politician_cherokee_messenger" nativeciv="CherokeeMain" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_cherokee_messenger.png">
+  </tribalcherokeeyouth5>
+  <tribaltupichief2 portraitfilename="ui\ingame\politicians\politician_tupi_elder" nativeciv="Tupi" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_elder.png">
+  </tribaltupichief2>
+  <tribaltupichief3 portraitfilename="ui\ingame\politicians\politician_tupi_elder" nativeciv="Tupi" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_elder.png">
+  </tribaltupichief3>
+  <tribaltupichief4 portraitfilename="ui\ingame\politicians\politician_tupi_elder" nativeciv="Tupi" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_elder.png">
+  </tribaltupichief4>
+  <tribaltupichief5 portraitfilename="ui\ingame\politicians\politician_tupi_elder" nativeciv="Tupi" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_elder.png">
+  </tribaltupichief5>
+  <tribaltupishaman2 portraitfilename="ui\ingame\politicians\politician_tupi_shaman" nativeciv="Tupi" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_shaman.png">
+  </tribaltupishaman2>
+  <tribaltupishaman3 portraitfilename="ui\ingame\politicians\politician_tupi_shaman" nativeciv="Tupi" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_shaman.png">
+  </tribaltupishaman3>
+  <tribaltupishaman4 portraitfilename="ui\ingame\politicians\politician_tupi_shaman" nativeciv="Tupi" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_shaman.png">
+  </tribaltupishaman4>
+  <tribaltupishaman5 portraitfilename="ui\ingame\politicians\politician_tupi_shaman" nativeciv="Tupi" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_shaman.png">
+  </tribaltupishaman5>
+  <tribaltupiwisewoman2 portraitfilename="ui\ingame\politicians\politician_tupi_wisewoman" nativeciv="Tupi" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_wisewoman.png">
+  </tribaltupiwisewoman2>
+  <tribaltupiwisewoman3 portraitfilename="ui\ingame\politicians\politician_tupi_wisewoman" nativeciv="Tupi" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_wisewoman.png">
+  </tribaltupiwisewoman3>
+  <tribaltupiwisewoman4 portraitfilename="ui\ingame\politicians\politician_tupi_wisewoman" nativeciv="Tupi" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_wisewoman.png">
+  </tribaltupiwisewoman4>
+  <tribaltupiwisewoman5 portraitfilename="ui\ingame\politicians\politician_tupi_wisewoman" nativeciv="Tupi" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_wisewoman.png">
+  </tribaltupiwisewoman5>
+  <tribaltupiwarrior2 portraitfilename="ui\ingame\politicians\politician_tupi_warrior" nativeciv="Tupi" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_warrior.png">
+  </tribaltupiwarrior2>
+  <tribaltupiwarrior3 portraitfilename="ui\ingame\politicians\politician_tupi_warrior" nativeciv="Tupi" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_warrior.png">
+  </tribaltupiwarrior3>
+  <tribaltupiwarrior4 portraitfilename="ui\ingame\politicians\politician_tupi_warrior" nativeciv="Tupi" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_warrior.png">
+  </tribaltupiwarrior4>
+  <tribaltupiwarrior5 portraitfilename="ui\ingame\politicians\politician_tupi_warrior" nativeciv="Tupi" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_warrior.png">
+  </tribaltupiwarrior5>
+  <tribaltupiyouth2 portraitfilename="ui\ingame\politicians\politician_tupi_messenger" nativeciv="Tupi" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_messenger.png">
+  </tribaltupiyouth2>
+  <tribaltupiyouth3 portraitfilename="ui\ingame\politicians\politician_tupi_messenger" nativeciv="Tupi" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_messenger.png">
+  </tribaltupiyouth3>
+  <tribaltupiyouth4 portraitfilename="ui\ingame\politicians\politician_tupi_messenger" nativeciv="Tupi" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_messenger.png">
+  </tribaltupiyouth4>
+  <tribaltupiyouth5 portraitfilename="ui\ingame\politicians\politician_tupi_messenger" nativeciv="Tupi" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_tupi_messenger.png">
+  </tribaltupiyouth5>
+  <tribalmayanchief2 portraitfilename="ui\ingame\politicians\politician_mayan_elder" nativeciv="Mayans" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_elder.png">
+  </tribalmayanchief2>
+  <tribalmayanchief3 portraitfilename="ui\ingame\politicians\politician_mayan_elder" nativeciv="Mayans" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_elder.png">
+  </tribalmayanchief3>
+  <tribalmayanchief4 portraitfilename="ui\ingame\politicians\politician_mayan_elder" nativeciv="Mayans" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_elder.png">
+  </tribalmayanchief4>
+  <tribalmayanchief5 portraitfilename="ui\ingame\politicians\politician_mayan_elder" nativeciv="Mayans" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_elder.png">
+  </tribalmayanchief5>
+  <tribalmayanshaman2 portraitfilename="ui\ingame\politicians\politician_mayan_shaman" nativeciv="Mayans" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_shaman.png">
+  </tribalmayanshaman2>
+  <tribalmayanshaman3 portraitfilename="ui\ingame\politicians\politician_mayan_shaman" nativeciv="Mayans" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_shaman.png">
+  </tribalmayanshaman3>
+  <tribalmayanshaman4 portraitfilename="ui\ingame\politicians\politician_mayan_shaman" nativeciv="Mayans" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_shaman.png">
+  </tribalmayanshaman4>
+  <tribalmayanshaman5 portraitfilename="ui\ingame\politicians\politician_mayan_shaman" nativeciv="Mayans" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_shaman.png">
+  </tribalmayanshaman5>
+  <tribalmayanwisewoman2 portraitfilename="ui\ingame\politicians\politician_mayan_wisewoman" nativeciv="Mayans" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_wisewoman.png">
+  </tribalmayanwisewoman2>
+  <tribalmayanwisewoman3 portraitfilename="ui\ingame\politicians\politician_mayan_wisewoman" nativeciv="Mayans" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_wisewoman.png">
+  </tribalmayanwisewoman3>
+  <tribalmayanwisewoman4 portraitfilename="ui\ingame\politicians\politician_mayan_wisewoman" nativeciv="Mayans" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_wisewoman.png">
+  </tribalmayanwisewoman4>
+  <tribalmayanwisewoman5 portraitfilename="ui\ingame\politicians\politician_mayan_wisewoman" nativeciv="Mayans" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_wisewoman.png">
+  </tribalmayanwisewoman5>
+  <tribalmayanwarrior2 portraitfilename="ui\ingame\politicians\politician_mayan_warrior" nativeciv="Mayans" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_warrior.png">
+  </tribalmayanwarrior2>
+  <tribalmayanwarrior3 portraitfilename="ui\ingame\politicians\politician_mayan_warrior" nativeciv="Mayans" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_warrior.png">
+  </tribalmayanwarrior3>
+  <tribalmayanwarrior4 portraitfilename="ui\ingame\politicians\politician_mayan_warrior" nativeciv="Mayans" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_warrior.png">
+  </tribalmayanwarrior4>
+  <tribalmayanwarrior5 portraitfilename="ui\ingame\politicians\politician_mayan_warrior" nativeciv="Mayans" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_warrior.png">
+  </tribalmayanwarrior5>
+  <tribalmayanyouth2 portraitfilename="ui\ingame\politicians\politician_mayan_messenger" nativeciv="Mayans" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_messenger.png">
+  </tribalmayanyouth2>
+  <tribalmayanyouth3 portraitfilename="ui\ingame\politicians\politician_mayan_messenger" nativeciv="Mayans" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_messenger.png">
+  </tribalmayanyouth3>
+  <tribalmayanyouth4 portraitfilename="ui\ingame\politicians\politician_mayan_messenger" nativeciv="Mayans" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_messenger.png">
+  </tribalmayanyouth4>
+  <tribalmayanyouth5 portraitfilename="ui\ingame\politicians\politician_mayan_messenger" nativeciv="Mayans" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_mayan_messenger.png">
+  </tribalmayanyouth5>
+  <jesuitbuilder2 portraitfilename="ui\ingame\politicians\politician_jesuit_builder" nativeciv="Jesuits" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_builder.png">
+  </jesuitbuilder2>
+  <jesuitbuilder3 portraitfilename="ui\ingame\politicians\politician_jesuit_builder" nativeciv="Jesuits" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_builder.png">
+  </jesuitbuilder3>
+  <jesuitbuilder4 portraitfilename="ui\ingame\politicians\politician_jesuit_builder" nativeciv="Jesuits" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_builder.png">
+  </jesuitbuilder4>
+  <jesuitbuilder5 portraitfilename="ui\ingame\politicians\politician_jesuit_builder" nativeciv="Jesuits" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_builder.png">
+  </jesuitbuilder5>
+  <jesuithighcleric2 portraitfilename="ui\ingame\politicians\politician_jesuit_highcleric" nativeciv="Jesuits" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_highcleric.png">
+  </jesuithighcleric2>
+  <jesuithighcleric3 portraitfilename="ui\ingame\politicians\politician_jesuit_highcleric" nativeciv="Jesuits" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_highcleric.png">
+  </jesuithighcleric3>
+  <jesuithighcleric4 portraitfilename="ui\ingame\politicians\politician_jesuit_highcleric" nativeciv="Jesuits" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_highcleric.png">
+  </jesuithighcleric4>
+  <jesuithighcleric5 portraitfilename="ui\ingame\politicians\politician_jesuit_highcleric" nativeciv="Jesuits" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_highcleric.png">
+  </jesuithighcleric5>
+  <jesuitpreacher2 portraitfilename="ui\ingame\politicians\politician_jesuit_preacher" nativeciv="Jesuits" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_preacher.png">
+  </jesuitpreacher2>
+  <jesuitpreacher3 portraitfilename="ui\ingame\politicians\politician_jesuit_preacher" nativeciv="Jesuits" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_preacher.png">
+  </jesuitpreacher3>
+  <jesuitpreacher4 portraitfilename="ui\ingame\politicians\politician_jesuit_preacher" nativeciv="Jesuits" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_preacher.png">
+  </jesuitpreacher4>
+  <jesuitpreacher5 portraitfilename="ui\ingame\politicians\politician_jesuit_preacher" nativeciv="Jesuits" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_preacher.png">
+  </jesuitpreacher5>
+  <jesuitcartographer2 portraitfilename="ui\ingame\politicians\politician_jesuit_cartographer" nativeciv="Jesuits" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_cartographer.png">
+  </jesuitcartographer2>
+  <jesuitcartographer3 portraitfilename="ui\ingame\politicians\politician_jesuit_cartographer" nativeciv="Jesuits" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_cartographer.png">
+  </jesuitcartographer3>
+  <jesuitcartographer4 portraitfilename="ui\ingame\politicians\politician_jesuit_cartographer" nativeciv="Jesuits" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_cartographer.png">
+  </jesuitcartographer4>
+  <jesuitcartographer5 portraitfilename="ui\ingame\politicians\politician_jesuit_cartographer" nativeciv="Jesuits" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_cartographer.png">
+  </jesuitcartographer5>
+  <jesuitconquistadorgeneral2 portraitfilename="ui\ingame\politicians\politician_jesuit_conquistadorgeneral" nativeciv="Jesuits" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_conquistadorgeneral.png">
+  </jesuitconquistadorgeneral2>
+  <jesuitconquistadorgeneral3 portraitfilename="ui\ingame\politicians\politician_jesuit_conquistadorgeneral" nativeciv="Jesuits" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_conquistadorgeneral.png">
+  </jesuitconquistadorgeneral3>
+  <jesuitconquistadorgeneral4 portraitfilename="ui\ingame\politicians\politician_jesuit_conquistadorgeneral" nativeciv="Jesuits" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_conquistadorgeneral.png">
+  </jesuitconquistadorgeneral4>
+  <jesuitconquistadorgeneral5 portraitfilename="ui\ingame\politicians\politician_jesuit_conquistadorgeneral" nativeciv="Jesuits" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_jesuit_conquistadorgeneral.png">
+  </jesuitconquistadorgeneral5>
+  <lagos2 portraitfilename="ui\ingame\politicians\politician_yoruba_lagos" nativeciv="Yoruba" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_lagos.png">
+  </lagos2>
+  <lagos3 portraitfilename="ui\ingame\politicians\politician_yoruba_lagos" nativeciv="Yoruba" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_lagos.png">
+  </lagos3>
+  <lagos4 portraitfilename="ui\ingame\politicians\politician_yoruba_lagos" nativeciv="Yoruba" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_lagos.png">
+  </lagos4>
+  <lagos5 portraitfilename="ui\ingame\politicians\politician_yoruba_lagos" nativeciv="Yoruba" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_lagos.png">
+  </lagos5>
+  <ijebu2 portraitfilename="ui\ingame\politicians\politician_yoruba_ijebu" nativeciv="Yoruba" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_ijebu.png">
+  </ijebu2>
+  <ijebu3 portraitfilename="ui\ingame\politicians\politician_yoruba_ijebu" nativeciv="Yoruba" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_ijebu.png">
+  </ijebu3>
+  <ijebu4 portraitfilename="ui\ingame\politicians\politician_yoruba_ijebu" nativeciv="Yoruba" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_ijebu.png">
+  </ijebu4>
+  <ijebu5 portraitfilename="ui\ingame\politicians\politician_yoruba_ijebu" nativeciv="Yoruba" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_ijebu.png">
+  </ijebu5>
+  <ileife2 portraitfilename="ui\ingame\politicians\politician_yoruba_ileife" nativeciv="Yoruba" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_ileife.png">
+  </ileife2>
+  <ileife3 portraitfilename="ui\ingame\politicians\politician_yoruba_ileife" nativeciv="Yoruba" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_ileife.png">
+  </ileife3>
+  <ileife4 portraitfilename="ui\ingame\politicians\politician_yoruba_ileife" nativeciv="Yoruba" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_ileife.png">
+  </ileife4>
+  <ileife5 portraitfilename="ui\ingame\politicians\politician_yoruba_ileife" nativeciv="Yoruba" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_ileife.png">
+  </ileife5>
+  <oyo2 portraitfilename="ui\ingame\politicians\politician_yoruba_oyo" nativeciv="Yoruba" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_oyo.png">
+  </oyo2>
+  <oyo3 portraitfilename="ui\ingame\politicians\politician_yoruba_oyo" nativeciv="Yoruba" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_oyo.png">
+  </oyo3>
+  <oyo4 portraitfilename="ui\ingame\politicians\politician_yoruba_oyo" nativeciv="Yoruba" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_oyo.png">
+  </oyo4>
+  <oyo5 portraitfilename="ui\ingame\politicians\politician_yoruba_oyo" nativeciv="Yoruba" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_oyo.png">
+  </oyo5>
+  <amaros2 portraitfilename="ui\ingame\politicians\politician_yoruba_amaros" nativeciv="Yoruba" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_amaros.png">
+  </amaros2>
+  <amaros3 portraitfilename="ui\ingame\politicians\politician_yoruba_amaros" nativeciv="Yoruba" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_amaros.png">
+  </amaros3>
+  <amaros4 portraitfilename="ui\ingame\politicians\politician_yoruba_amaros" nativeciv="Yoruba" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_amaros.png">
+  </amaros4>
+  <amaros5 portraitfilename="ui\ingame\politicians\politician_yoruba_amaros" nativeciv="Yoruba" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_yoruba_amaros.png">
+  </amaros5>
+  <tribalrapanuyfoodgod2 portraitfilename="ui\ingame\politicians\politician_rapanuy_foodgod" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_foodgod.png">
+  </tribalrapanuyfoodgod2>
+  <tribalrapanuyfoodgod3 portraitfilename="ui\ingame\politicians\politician_rapanuy_foodgod" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_foodgod.png">
+  </tribalrapanuyfoodgod3>
+  <tribalrapanuyfoodgod4 portraitfilename="ui\ingame\politicians\politician_rapanuy_foodgod" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_foodgod.png">
+  </tribalrapanuyfoodgod4>
+  <tribalrapanuyfoodgod5 portraitfilename="ui\ingame\politicians\politician_rapanuy_foodgod" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_foodgod.png">
+  </tribalrapanuyfoodgod5>
+  <tribalrapanuywoodgod2 portraitfilename="ui\ingame\politicians\politician_rapanuy_woodgod" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_woodgod.png">
+  </tribalrapanuywoodgod2>
+  <tribalrapanuywoodgod3 portraitfilename="ui\ingame\politicians\politician_rapanuy_woodgod" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_woodgod.png">
+  </tribalrapanuywoodgod3>
+  <tribalrapanuywoodgod4 portraitfilename="ui\ingame\politicians\politician_rapanuy_woodgod" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_woodgod.png">
+  </tribalrapanuywoodgod4>
+  <tribalrapanuywoodgod5 portraitfilename="ui\ingame\politicians\politician_rapanuy_woodgod" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_woodgod.png">
+  </tribalrapanuywoodgod5>
+  <tribalrapanuygoldgod2 portraitfilename="ui\ingame\politicians\politician_rapanuy_goldgod" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_goldgod.png">
+  </tribalrapanuygoldgod2>
+  <tribalrapanuygoldgod3 portraitfilename="ui\ingame\politicians\politician_rapanuy_goldgod" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_goldgod.png">
+  </tribalrapanuygoldgod3>
+  <tribalrapanuygoldgod4 portraitfilename="ui\ingame\politicians\politician_rapanuy_goldgod" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_goldgod.png">
+  </tribalrapanuygoldgod4>
+  <tribalrapanuygoldgod5 portraitfilename="ui\ingame\politicians\politician_rapanuy_goldgod" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_goldgod.png">
+  </tribalrapanuygoldgod5>
+  <tribalrapanuywargod2 portraitfilename="ui\ingame\politicians\politician_rapanuy_wargod" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_wargod.png">
+  </tribalrapanuywargod2>
+  <tribalrapanuywargod3 portraitfilename="ui\ingame\politicians\politician_rapanuy_wargod" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_wargod.png">
+  </tribalrapanuywargod3>
+  <tribalrapanuywargod4 portraitfilename="ui\ingame\politicians\politician_rapanuy_wargod" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_wargod.png">
+  </tribalrapanuywargod4>
+  <tribalrapanuywargod5 portraitfilename="ui\ingame\politicians\politician_rapanuy_wargod" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_wargod.png">
+  </tribalrapanuywargod5>
+  <tribalrapanuyuniquegod2 portraitfilename="ui\ingame\politicians\politician_rapanuy_uniquegod" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_uniquegod.png">
+  </tribalrapanuyuniquegod2>
+  <tribalrapanuyuniquegod3 portraitfilename="ui\ingame\politicians\politician_rapanuy_uniquegod" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_uniquegod.png">
+  </tribalrapanuyuniquegod3>
+  <tribalrapanuyuniquegod4 portraitfilename="ui\ingame\politicians\politician_rapanuy_uniquegod" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_uniquegod.png">
+  </tribalrapanuyuniquegod4>
+  <tribalrapanuyuniquegod5 portraitfilename="ui\ingame\politicians\politician_rapanuy_uniquegod" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_rapanuy_uniquegod.png">
+  </tribalrapanuyuniquegod5>
+  <bulawayo2 portraitfilename="ui\ingame\politicians\politician_zulu_bulawayo" nativeciv="Zulu" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_bulawayo.png">
+  </bulawayo2>
+  <bulawayo3 portraitfilename="ui\ingame\politicians\politician_zulu_bulawayo" nativeciv="Zulu" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_bulawayo.png">
+  </bulawayo3>
+  <bulawayo4 portraitfilename="ui\ingame\politicians\politician_zulu_bulawayo" nativeciv="Zulu" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_bulawayo.png">
+  </bulawayo4>
+  <bulawayo5 portraitfilename="ui\ingame\politicians\politician_zulu_bulawayo" nativeciv="Zulu" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_bulawayo.png">
+  </bulawayo5>
+  <thaba2 portraitfilename="ui\ingame\politicians\politician_zulu_thaba" nativeciv="Zulu" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_thaba.png">
+  </thaba2>
+  <thaba3 portraitfilename="ui\ingame\politicians\politician_zulu_thaba" nativeciv="Zulu" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_thaba.png">
+  </thaba3>
+  <thaba4 portraitfilename="ui\ingame\politicians\politician_zulu_thaba" nativeciv="Zulu" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_thaba.png">
+  </thaba4>
+  <thaba5 portraitfilename="ui\ingame\politicians\politician_zulu_thaba" nativeciv="Zulu" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_thaba.png">
+  </thaba5>
+  <kwadukuza2 portraitfilename="ui\ingame\politicians\politician_zulu_kwadukuza" nativeciv="Zulu" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_kwadukuza.png">
+  </kwadukuza2>
+  <kwadukuza3 portraitfilename="ui\ingame\politicians\politician_zulu_kwadukuza" nativeciv="Zulu" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_kwadukuza.png">
+  </kwadukuza3>
+  <kwadukuza4 portraitfilename="ui\ingame\politicians\politician_zulu_kwadukuza" nativeciv="Zulu" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_kwadukuza.png">
+  </kwadukuza4>
+  <kwadukuza5 portraitfilename="ui\ingame\politicians\politician_zulu_kwadukuza" nativeciv="Zulu" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_kwadukuza.png">
+  </kwadukuza5>
+  <portnatal2 portraitfilename="ui\ingame\politicians\politician_zulu_portnatal" nativeciv="Zulu" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_portnatal.png">
+  </portnatal2>
+  <portnatal3 portraitfilename="ui\ingame\politicians\politician_zulu_portnatal" nativeciv="Zulu" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_portnatal.png">
+  </portnatal3>
+  <portnatal4 portraitfilename="ui\ingame\politicians\politician_zulu_portnatal" nativeciv="Zulu" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_portnatal.png">
+  </portnatal4>
+  <portnatal5 portraitfilename="ui\ingame\politicians\politician_zulu_portnatal" nativeciv="Zulu" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_portnatal.png">
+  </portnatal5>
+  <lourencomarques2 portraitfilename="ui\ingame\politicians\politician_zulu_lourenco" nativeciv="Zulu" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_lourenco.png">
+  </lourencomarques2>
+  <lourencomarques3 portraitfilename="ui\ingame\politicians\politician_zulu_lourenco" nativeciv="Zulu" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_lourenco.png">
+  </lourencomarques3>
+  <lourencomarques4 portraitfilename="ui\ingame\politicians\politician_zulu_lourenco" nativeciv="Zulu" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_lourenco.png">
+  </lourencomarques4>
+  <lourencomarques5 portraitfilename="ui\ingame\politicians\politician_zulu_lourenco" nativeciv="Zulu" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_zulu_lourenco.png">
+  </lourencomarques5>
+  <ypbigconsulatejapaneseallies portraitfilename="ui\ingame\politicians\consulate_japanese" portraitfilenamewpf="resources/images/icons/politicians/consulate_japanese.png">
+  </ypbigconsulatejapaneseallies>
+  <pirateraidgambiacastle2 techslot="0" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_gambiacastle_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_gambiacastle_raid.png">
+  </pirateraidgambiacastle2>
+  <pirateraidportcharleston2 techslot="1" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_portcharleston_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_portcharleston_raid.png">
+  </pirateraidportcharleston2>
+  <pirateraidportobello2 techslot="2" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_portobello_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_portobello_raid.png">
+  </pirateraidportobello2>
+  <pirateraidganjisawai2 techslot="3" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_ganjisawai_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_ganjisawai_raid.png">
+  </pirateraidganjisawai2>
+  <pirateraidlakemaracaibo2 techslot="4" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_lakemaracaibo_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_lakemaracaibo_raid.png">
+  </pirateraidlakemaracaibo2>
+  <pirateraidgambiacastle3 techslot="0" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_gambiacastle_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_gambiacastle_raid.png">
+  </pirateraidgambiacastle3>
+  <pirateraidportcharleston3 techslot="1" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_portcharleston_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_portcharleston_raid.png">
+  </pirateraidportcharleston3>
+  <pirateraidportobello3 techslot="2" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_portobello_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_portobello_raid.png">
+  </pirateraidportobello3>
+  <pirateraidganjisawai3 techslot="3" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_ganjisawai_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_ganjisawai_raid.png">
+  </pirateraidganjisawai3>
+  <pirateraidlakemaracaibo3 techslot="4" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_lakemaracaibo_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_lakemaracaibo_raid.png">
+  </pirateraidlakemaracaibo3>
+  <pirateraidgambiacastle4 techslot="0" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_gambiacastle_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_gambiacastle_raid.png">
+  </pirateraidgambiacastle4>
+  <pirateraidportcharleston4 techslot="1" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_portcharleston_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_portcharleston_raid.png">
+  </pirateraidportcharleston4>
+  <pirateraidportobello4 techslot="2" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_portobello_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_portobello_raid.png">
+  </pirateraidportobello4>
+  <pirateraidganjisawai4 techslot="3" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_ganjisawai_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_ganjisawai_raid.png">
+  </pirateraidganjisawai4>
+  <pirateraidlakemaracaibo4 techslot="4" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_lakemaracaibo_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_lakemaracaibo_raid.png">
+  </pirateraidlakemaracaibo4>
+  <pirateraidgambiacastle5 techslot="0" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_gambiacastle_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_gambiacastle_raid.png">
+  </pirateraidgambiacastle5>
+  <pirateraidportcharleston5 techslot="1" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_portcharleston_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_portcharleston_raid.png">
+  </pirateraidportcharleston5>
+  <pirateraidportobello5 techslot="2" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_portobello_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_portobello_raid.png">
+  </pirateraidportobello5>
+  <pirateraidganjisawai5 techslot="3" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_ganjisawai_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_ganjisawai_raid.png">
+  </pirateraidganjisawai5>
+  <pirateraidlakemaracaibo5 techslot="4" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_lakemaracaibo_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_lakemaracaibo_raid.png">
+  </pirateraidlakemaracaibo5>
+  <aotwallegianceboer2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_boer.png" unlocktech1="aotwallegianceboerUnlock1" unlocktech2="aotwallegianceboerUnlock2" unlocktech3="-1">
+  </aotwallegianceboer2>
+  <aotwallegianceboer3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_boer.png" unlocktech1="aotwallegianceboerUnlock1" unlocktech2="aotwallegianceboerUnlock2" unlocktech3="-1">
+  </aotwallegianceboer3>
+  <aotwallegianceboer4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_boer.png" unlocktech1="aotwallegianceboerUnlock1" unlocktech2="aotwallegianceboerUnlock2" unlocktech3="-1">
+  </aotwallegianceboer4>
+  <aotwallegianceboer5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_boer.png" unlocktech1="aotwallegianceboerUnlock1" unlocktech2="aotwallegianceboerUnlock2" unlocktech3="-1">
+  </aotwallegianceboer5>
+  <aotwallegiancendebele2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_ndebele.png" unlocktech1="aotwallegiancendebeleUnlock1" unlocktech2="aotwallegiancendebeleUnlock2" unlocktech3="-1">
+  </aotwallegiancendebele2>
+  <aotwallegiancendebele3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_ndebele.png" unlocktech1="aotwallegiancendebeleUnlock1" unlocktech2="aotwallegiancendebeleUnlock2" unlocktech3="-1">
+  </aotwallegiancendebele3>
+  <aotwallegiancendebele4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_ndebele.png" unlocktech1="aotwallegiancendebeleUnlock1" unlocktech2="aotwallegiancendebeleUnlock2" unlocktech3="-1">
+  </aotwallegiancendebele4>
+  <aotwallegiancendebele5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_ndebele.png" unlocktech1="aotwallegiancendebeleUnlock1" unlocktech2="aotwallegiancendebeleUnlock2" unlocktech3="-1">
+  </aotwallegiancendebele5>
+  <aotwallegiancenguni2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_nguni.png" unlocktech1="aotwallegiancenguniUnlock1" unlocktech2="aotwallegiancenguniUnlock2" unlocktech3="-1">
+  </aotwallegiancenguni2>
+  <aotwallegiancenguni3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_nguni.png" unlocktech1="aotwallegiancenguniUnlock1" unlocktech2="aotwallegiancenguniUnlock2" unlocktech3="-1">
+  </aotwallegiancenguni3>
+  <aotwallegiancenguni4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_nguni.png" unlocktech1="aotwallegiancenguniUnlock1" unlocktech2="aotwallegiancenguniUnlock2" unlocktech3="-1">
+  </aotwallegiancenguni4>
+  <aotwallegiancenguni5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_nguni.png" unlocktech1="aotwallegiancenguniUnlock1" unlocktech2="aotwallegiancenguniUnlock2" unlocktech3="-1">
+  </aotwallegiancenguni5>
+  <aotwallegiancezulu2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_zulu.png" unlocktech1="aotwallegiancezuluUnlock2" unlocktech2="aotwallegiancezuluUnlock1" unlocktech3="-1">
+  </aotwallegiancezulu2>
+  <aotwallegiancezulu3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_zulu.png" unlocktech1="aotwallegiancezuluUnlock2" unlocktech2="aotwallegiancezuluUnlock1" unlocktech3="-1">
+  </aotwallegiancezulu3>
+  <aotwallegiancezulu4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_zulu.png" unlocktech1="aotwallegiancezuluUnlock2" unlocktech2="aotwallegiancezuluUnlock1" unlocktech3="-1">
+  </aotwallegiancezulu4>
+  <aotwallegiancezulu5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_zulu.png" unlocktech1="aotwallegiancezuluUnlock2" unlocktech2="aotwallegiancezuluUnlock1" unlocktech3="-1">
+  </aotwallegiancezulu5>
+  <aotwallegianceswazi2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_swazi.png" unlocktech1="aotwallegianceswaziUnlock1" unlocktech2="aotwallegianceswaziUnlock2" unlocktech3="-1">
+  </aotwallegianceswazi2>
+  <aotwallegianceswazi3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_swazi.png" unlocktech1="aotwallegianceswaziUnlock1" unlocktech2="aotwallegianceswaziUnlock2" unlocktech3="-1">
+  </aotwallegianceswazi3>
+  <aotwallegianceswazi4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_swazi.png" unlocktech1="aotwallegianceswaziUnlock1" unlocktech2="aotwallegianceswaziUnlock2" unlocktech3="-1">
+  </aotwallegianceswazi4>
+  <aotwallegianceswazi5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_swazi.png" unlocktech1="aotwallegianceswaziUnlock1" unlocktech2="aotwallegianceswaziUnlock2" unlocktech3="-1">
+  </aotwallegianceswazi5>
+  <aotwallegiancexhosa3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_xhosa.png" unlocktech1="aotwallegiancexhosaUnlock2" unlocktech2="aotwallegiancexhosaUnlock1" unlocktech3="-1">
+  </aotwallegiancexhosa3>
+  <aotwallegiancexhosa4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_xhosa.png" unlocktech1="aotwallegiancexhosaUnlock2" unlocktech2="aotwallegiancexhosaUnlock1" unlocktech3="-1">
+  </aotwallegiancexhosa4>
+  <aotwallegiancexhosa5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_xhosa.png" unlocktech1="aotwallegiancexhosaUnlock2" unlocktech2="aotwallegiancexhosaUnlock1" unlocktech3="-1">
+  </aotwallegiancexhosa5>
+  <aotwallegiancesotho4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_sotho.png" unlocktech1="aotwallegiancesothoUnlock2" unlocktech2="aotwallegiancesothoUnlock1" unlocktech3="-1">
+  </aotwallegiancesotho4>
+  <aotwallegiancesotho5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_sotho.png" unlocktech1="aotwallegiancesothoUnlock2" unlocktech2="aotwallegiancesothoUnlock1" unlocktech3="-1">
+  </aotwallegiancesotho5>
+  <aotwallegiancebenim2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_benim.png" unlocktech1="aotwallegiancebenimUnlock1" unlocktech2="aotwallegiancebenimUnlock2" unlocktech3="-1">
+  </aotwallegiancebenim2>
+  <aotwallegiancebenim3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_benim.png" unlocktech1="aotwallegiancebenimUnlock1" unlocktech2="aotwallegiancebenimUnlock2" unlocktech3="-1">
+  </aotwallegiancebenim3>
+  <aotwallegiancebenim4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_benim.png" unlocktech1="aotwallegiancebenimUnlock1" unlocktech2="aotwallegiancebenimUnlock2" unlocktech3="-1">
+  </aotwallegiancebenim4>
+  <aotwallegiancebenim5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_benim.png" unlocktech1="aotwallegiancebenimUnlock1" unlocktech2="aotwallegiancebenimUnlock2" unlocktech3="-1">
+  </aotwallegiancebenim5>
+  <aotwallegianceamaros2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_amaros.png" unlocktech1="aotwallegianceamarosUnlock1" unlocktech2="aotwallegianceamarosUnlock2" unlocktech3="-1">
+  </aotwallegianceamaros2>
+  <aotwallegianceamaros3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_amaros.png" unlocktech1="aotwallegianceamarosUnlock1" unlocktech2="aotwallegianceamarosUnlock2" unlocktech3="-1">
+  </aotwallegianceamaros3>
+  <aotwallegianceamaros4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_amaros.png" unlocktech1="aotwallegianceamarosUnlock1" unlocktech2="aotwallegianceamarosUnlock2" unlocktech3="-1">
+  </aotwallegianceamaros4>
+  <aotwallegianceamaros5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_amaros.png" unlocktech1="aotwallegianceamarosUnlock1" unlocktech2="aotwallegianceamarosUnlock2" unlocktech3="-1">
+  </aotwallegianceamaros5>
+  <aotwallegiancedahomey2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_dahomey.png" unlocktech1="aotwallegiancedahomeyUnlock2" unlocktech2="aotwallegiancedahomeyUnlock1" unlocktech3="-1">
+  </aotwallegiancedahomey2>
+  <aotwallegiancedahomey3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_dahomey.png" unlocktech1="aotwallegiancedahomeyUnlock2" unlocktech2="aotwallegiancedahomeyUnlock1" unlocktech3="-1">
+  </aotwallegiancedahomey3>
+  <aotwallegiancedahomey4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_dahomey.png" unlocktech1="aotwallegiancedahomeyUnlock2" unlocktech2="aotwallegiancedahomeyUnlock1" unlocktech3="-1">
+  </aotwallegiancedahomey4>
+  <aotwallegiancedahomey5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_dahomey.png" unlocktech1="aotwallegiancedahomeyUnlock2" unlocktech2="aotwallegiancedahomeyUnlock1" unlocktech3="-1">
+  </aotwallegiancedahomey5>
+  <aotwallegiancefulani3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_fulani.png" unlocktech1="aotwallegiancefulaniUnlock1" unlocktech2="DEAllegianceFulaniUnlock2" unlocktech3="-1">
+  </aotwallegiancefulani3>
+  <aotwallegiancefulani4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_fulani.png" unlocktech1="aotwallegiancefulaniUnlock1" unlocktech2="DEAllegianceFulaniUnlock2" unlocktech3="-1">
+  </aotwallegiancefulani4>
+  <aotwallegiancefulani5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_fulani.png" unlocktech1="aotwallegiancefulaniUnlock1" unlocktech2="DEAllegianceFulaniUnlock2" unlocktech3="-1">
+  </aotwallegiancefulani5>
+  <aotwallegianceyoruba4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_yoruba.png" unlocktech1="aotwallegianceyorubaUnlock1" unlocktech2="aotwallegianceyorubaUnlock2" unlocktech3="-1">
+  </aotwallegianceyoruba4>
+  <aotwallegianceyoruba5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_yoruba.png" unlocktech1="aotwallegianceyorubaUnlock1" unlocktech2="aotwallegianceyorubaUnlock2" unlocktech3="-1">
+  </aotwallegianceyoruba5>
+  <aotwallegiancedutch5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_dutch.png" unlocktech1="aotwallegiancedutchUnlock1" unlocktech2="aotwallegiancedutchUnlock2" unlocktech3="-1">
+  </aotwallegiancedutch5>
+  <aotwallegiancefrench2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_french.png" unlocktech1="aotwallegiancefrenchUnlock1" unlocktech2="aotwallegiancefrenchUnlock2" unlocktech3="-1">
+  </aotwallegiancefrench2>
+  <aotwallegiancefrench3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_french.png" unlocktech1="aotwallegiancefrenchUnlock1" unlocktech2="aotwallegiancefrenchUnlock2" unlocktech3="-1">
+  </aotwallegiancefrench3>
+  <aotwallegiancefrench4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_french.png" unlocktech1="aotwallegiancefrenchUnlock1" unlocktech2="aotwallegiancefrenchUnlock2" unlocktech3="-1">
+  </aotwallegiancefrench4>
+  <aotwallegiancefrench5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_french.png" unlocktech1="aotwallegiancefrenchUnlock1" unlocktech2="aotwallegiancefrenchUnlock2" unlocktech3="-1">
+  </aotwallegiancefrench5>
+  <aotwallegiancegreeks2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_greeks.png" unlocktech1="aotwallegiancegreeksUnlock1" unlocktech2="aotwallegiancegreeksUnlock2" unlocktech3="-1">
+  </aotwallegiancegreeks2>
+  <aotwallegiancegreeks3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_greeks.png" unlocktech1="aotwallegiancegreeksUnlock1" unlocktech2="aotwallegiancegreeksUnlock2" unlocktech3="-1">
+  </aotwallegiancegreeks3>
+  <aotwallegiancegreeks4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_greeks.png" unlocktech1="aotwallegiancegreeksUnlock1" unlocktech2="aotwallegiancegreeksUnlock2" unlocktech3="-1">
+  </aotwallegiancegreeks4>
+  <aotwallegiancegreeks5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_greeks.png" unlocktech1="aotwallegiancegreeksUnlock1" unlocktech2="aotwallegiancegreeksUnlock2" unlocktech3="-1">
+  </aotwallegiancegreeks5>
+  <aotwallegiancehashemites2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_hashemites.png" unlocktech1="aotwallegiancehashemitesUnlock2" unlocktech2="aotwallegiancehashemitesUnlock1" unlocktech3="-1">
+  </aotwallegiancehashemites2>
+  <aotwallegiancehashemites3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_hashemites.png" unlocktech1="aotwallegiancehashemitesUnlock2" unlocktech2="aotwallegiancehashemitesUnlock1" unlocktech3="-1">
+  </aotwallegiancehashemites3>
+  <aotwallegiancehashemites4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_hashemites.png" unlocktech1="aotwallegiancehashemitesUnlock2" unlocktech2="aotwallegiancehashemitesUnlock1" unlocktech3="-1">
+  </aotwallegiancehashemites4>
+  <aotwallegiancehashemites5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_hashemites.png" unlocktech1="aotwallegiancehashemitesUnlock2" unlocktech2="aotwallegiancehashemitesUnlock1" unlocktech3="-1">
+  </aotwallegiancehashemites5>
+  <aotwallegiancemisri2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_misri.png" unlocktech1="aotwallegiancemisriUnlock2" unlocktech2="aotwallegiancemisriUnlock1" unlocktech3="-1">
+  </aotwallegiancemisri2>
+  <aotwallegiancemisri3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_misri.png" unlocktech1="aotwallegiancemisriUnlock2" unlocktech2="aotwallegiancemisriUnlock1" unlocktech3="-1">
+  </aotwallegiancemisri3>
+  <aotwallegiancemisri4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_misri.png" unlocktech1="aotwallegiancemisriUnlock2" unlocktech2="aotwallegiancemisriUnlock1" unlocktech3="-1">
+  </aotwallegiancemisri4>
+  <aotwallegiancemisri5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_misri.png" unlocktech1="aotwallegiancemisriUnlock2" unlocktech2="aotwallegiancemisriUnlock1" unlocktech3="-1">
+  </aotwallegiancemisri5>
+  <aotwallegianceottomans3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_ottomans.png" unlocktech1="aotwallegianceottomansUnlock1" unlocktech2="aotwallegianceottomansUnlock2" unlocktech3="-1">
+  </aotwallegianceottomans3>
+  <aotwallegianceottomans4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_ottomans.png" unlocktech1="aotwallegianceottomansUnlock1" unlocktech2="aotwallegianceottomansUnlock2" unlocktech3="-1">
+  </aotwallegianceottomans4>
+  <aotwallegianceottomans5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_ottomans.png" unlocktech1="aotwallegianceottomansUnlock1" unlocktech2="aotwallegianceottomansUnlock2" unlocktech3="-1">
+  </aotwallegianceottomans5>
+  <aotwallegiancebedouin4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_bedouin.png" unlocktech1="aotwallegiancebedouinUnlock1" unlocktech2="aotwallegiancebedouinUnlock2" unlocktech3="-1">
+  </aotwallegiancebedouin4>
+  <aotwallegiancebedouin5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_bedouin.png" unlocktech1="aotwallegiancebedouinUnlock1" unlocktech2="aotwallegiancebedouinUnlock2" unlocktech3="-1">
+  </aotwallegiancebedouin5>
+  <aotwallegiancemaltese5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_maltese.png" unlocktech1="aotwallegiancemalteseUnlock1" unlocktech2="aotwallegiancemalteseUnlock2" unlocktech3="-1">
+  </aotwallegiancemaltese5>
+  <aotwallegianceunitedstates2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_united_states.png" unlocktech1="aotwallegianceunitedstatesUnlock1" unlocktech2="aotwallegianceunitedstatesUnlock2" unlocktech3="-1">
+  </aotwallegianceunitedstates2>
+  <aotwallegianceunitedstates3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_united_states.png" unlocktech1="aotwallegianceunitedstatesUnlock1" unlocktech2="aotwallegianceunitedstatesUnlock2" unlocktech3="-1">
+  </aotwallegianceunitedstates3>
+  <aotwallegianceunitedstates4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_united_states.png" unlocktech1="aotwallegianceunitedstatesUnlock1" unlocktech2="aotwallegianceunitedstatesUnlock2" unlocktech3="-1">
+  </aotwallegianceunitedstates4>
+  <aotwallegianceunitedstates5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_united_states.png" unlocktech1="aotwallegianceunitedstatesUnlock1" unlocktech2="aotwallegianceunitedstatesUnlock2" unlocktech3="-1">
+  </aotwallegianceunitedstates5>
+  <aotwallegiancebarbarypirates2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_barbary_pirates.png" unlocktech1="aotwallegiancebarbarypiratesUnlock1" unlocktech2="aotwallegiancebarbarypiratesUnlock2" unlocktech3="-1">
+  </aotwallegiancebarbarypirates2>
+  <aotwallegiancebarbarypirates3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_barbary_pirates.png" unlocktech1="aotwallegiancebarbarypiratesUnlock1" unlocktech2="aotwallegiancebarbarypiratesUnlock2" unlocktech3="-1">
+  </aotwallegiancebarbarypirates3>
+  <aotwallegiancebarbarypirates4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_barbary_pirates.png" unlocktech1="aotwallegiancebarbarypiratesUnlock1" unlocktech2="aotwallegiancebarbarypiratesUnlock2" unlocktech3="-1">
+  </aotwallegiancebarbarypirates4>
+  <aotwallegiancebarbarypirates5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_barbary_pirates.png" unlocktech1="aotwallegiancebarbarypiratesUnlock1" unlocktech2="aotwallegiancebarbarypiratesUnlock2" unlocktech3="-1">
+  </aotwallegiancebarbarypirates5>
+  <aotwallegiancespanish2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_spanish.png" unlocktech1="aotwallegiancespanishUnlock2" unlocktech2="aotwallegiancespanishUnlock1" unlocktech3="-1">
+  </aotwallegiancespanish2>
+  <aotwallegiancespanish3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_spanish.png" unlocktech1="aotwallegiancespanishUnlock2" unlocktech2="aotwallegiancespanishUnlock1" unlocktech3="-1">
+  </aotwallegiancespanish3>
+  <aotwallegiancespanish4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_spanish.png" unlocktech1="aotwallegiancespanishUnlock2" unlocktech2="aotwallegiancespanishUnlock1" unlocktech3="-1">
+  </aotwallegiancespanish4>
+  <aotwallegiancespanish5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/allegiance_spanish.png" unlocktech1="aotwallegiancespanishUnlock2" unlocktech2="aotwallegiancespanishUnlock1" unlocktech3="-1">
+  </aotwallegiancespanish5>
+  <tribalcharruachief2 portraitfilename="ui\ingame\politicians\politician_charrua_elder" nativeciv="Charrua" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_elder.png">
+  </tribalcharruachief2>
+  <tribalcharruachief3 portraitfilename="ui\ingame\politicians\politician_charrua_elder" nativeciv="Charrua" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_elder.png">
+  </tribalcharruachief3>
+  <tribalcharruachief4 portraitfilename="ui\ingame\politicians\politician_charrua_elder" nativeciv="Charrua" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_elder.png">
+  </tribalcharruachief4>
+  <tribalcharruachief5 portraitfilename="ui\ingame\politicians\politician_charrua_elder" nativeciv="Charrua" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_elder.png">
+  </tribalcharruachief5>
+  <tribalcharruashaman2 portraitfilename="ui\ingame\politicians\politician_charrua_shaman" nativeciv="Charrua" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_shaman.png">
+  </tribalcharruashaman2>
+  <tribalcharruashaman3 portraitfilename="ui\ingame\politicians\politician_charrua_shaman" nativeciv="Charrua" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_shaman.png">
+  </tribalcharruashaman3>
+  <tribalcharruashaman4 portraitfilename="ui\ingame\politicians\politician_charrua_shaman" nativeciv="Charrua" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_shaman.png">
+  </tribalcharruashaman4>
+  <tribalcharruashaman5 portraitfilename="ui\ingame\politicians\politician_charrua_shaman" nativeciv="Charrua" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_shaman.png">
+  </tribalcharruashaman5>
+  <tribalcharruawisewoman2 portraitfilename="ui\ingame\politicians\politician_charrua_wisewoman" nativeciv="Charrua" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_wisewoman.png">
+  </tribalcharruawisewoman2>
+  <tribalcharruawisewoman3 portraitfilename="ui\ingame\politicians\politician_charrua_wisewoman" nativeciv="Charrua" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_wisewoman.png">
+  </tribalcharruawisewoman3>
+  <tribalcharruawisewoman4 portraitfilename="ui\ingame\politicians\politician_charrua_wisewoman" nativeciv="Charrua" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_wisewoman.png">
+  </tribalcharruawisewoman4>
+  <tribalcharruawisewoman5 portraitfilename="ui\ingame\politicians\politician_charrua_wisewoman" nativeciv="Charrua" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_wisewoman.png">
+  </tribalcharruawisewoman5>
+  <tribalcharruawarrior2 portraitfilename="ui\ingame\politicians\politician_charrua_warrior" nativeciv="Charrua" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_warrior.png">
+  </tribalcharruawarrior2>
+  <tribalcharruawarrior3 portraitfilename="ui\ingame\politicians\politician_charrua_warrior" nativeciv="Charrua" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_warrior.png">
+  </tribalcharruawarrior3>
+  <tribalcharruawarrior4 portraitfilename="ui\ingame\politicians\politician_charrua_warrior" nativeciv="Charrua" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_warrior.png">
+  </tribalcharruawarrior4>
+  <tribalcharruawarrior5 portraitfilename="ui\ingame\politicians\politician_charrua_warrior" nativeciv="Charrua" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_warrior.png">
+  </tribalcharruawarrior5>
+  <tribalcharruayouth2 portraitfilename="ui\ingame\politicians\politician_charrua_messenger" nativeciv="Charrua" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_messenger.png">
+  </tribalcharruayouth2>
+  <tribalcharruayouth3 portraitfilename="ui\ingame\politicians\politician_charrua_messenger" nativeciv="Charrua" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_messenger.png">
+  </tribalcharruayouth3>
+  <tribalcharruayouth4 portraitfilename="ui\ingame\politicians\politician_charrua_messenger" nativeciv="Charrua" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_messenger.png">
+  </tribalcharruayouth4>
+  <tribalcharruayouth5 portraitfilename="ui\ingame\politicians\politician_charrua_messenger" nativeciv="Charrua" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_charrua_messenger.png">
+  </tribalcharruayouth5>
+  <cowboyraidwilcoxtrain2 techslot="0" portraitfilename="resources/images/icons/politicians/politician_wilcoxtrain_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_wilcoxtrain_raid.png" hccardtech1="AgeUpHCFreeBoarding" hccardtech2="AgeUpHCJewelryTheft">
+  </cowboyraidwilcoxtrain2>
+  <cowboyraidfortapache2 techslot="1" portraitfilename="resources/images/icons/politicians/politician_fortapache_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_fortapache_raid.png" hccardtech1="AgeUpHCNativeAlliance" hccardtech2="AgeUpHCPeyoteCeremony">
+  </cowboyraidfortapache2>
+  <cowboyraidcoffeyville2 techslot="2" portraitfilename="resources/images/icons/politicians/politician_coffeyville_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_coffeyville_raid.png" hccardtech1="AgeUpHCDecoys" hccardtech2="AgeUpHCForcefulWithdrawal">
+  </cowboyraidcoffeyville2>
+  <cowboyraidanimasvalleyranch2 techslot="3" portraitfilename="resources/images/icons/politicians/politician_animasvalleyranch_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_animasvalleyranch_raid.png" hccardtech1="AgeUpHCStolenFertilizer" hccardtech2="AgeUpHCCattleHeist">
+  </cowboyraidanimasvalleyranch2>
+  <cowboyraidsonorabank2 techslot="4" portraitfilename="resources/images/icons/politicians/politician_sonorabank_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_sonorabank_raid.png" hccardtech1="AgeUpHCSonoraOutlawBands" hccardtech2="AgeUpHCMexicanMiners">
+  </cowboyraidsonorabank2>
+  <cowboyraidwilcoxtrain3 techslot="0" portraitfilename="resources/images/icons/politicians/politician_wilcoxtrain_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_wilcoxtrain_raid.png" hccardtech1="AgeUpHCFreeBoarding" hccardtech2="AgeUpHCJewelryTheft">
+  </cowboyraidwilcoxtrain3>
+  <cowboyraidfortapache3 techslot="1" portraitfilename="resources/images/icons/politicians/politician_fortapache_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_fortapache_raid.png" hccardtech1="AgeUpHCNativeAlliance" hccardtech2="AgeUpHCPeyoteCeremony">
+  </cowboyraidfortapache3>
+  <cowboyraidcoffeyville3 techslot="2" portraitfilename="resources/images/icons/politicians/politician_coffeyville_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_coffeyville_raid.png" hccardtech1="AgeUpHCDecoys" hccardtech2="AgeUpHCForcefulWithdrawal">
+  </cowboyraidcoffeyville3>
+  <cowboyraidanimasvalleyranch3 techslot="3" portraitfilename="resources/images/icons/politicians/politician_animasvalleyranch_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_animasvalleyranch_raid.png" hccardtech1="AgeUpHCStolenFertilizer" hccardtech2="AgeUpHCCattleHeist">
+  </cowboyraidanimasvalleyranch3>
+  <cowboyraidsonorabank3 techslot="4" portraitfilename="resources/images/icons/politicians/politician_sonorabank_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_sonorabank_raid.png" hccardtech1="AgeUpHCSonoraOutlawBands" hccardtech2="AgeUpHCMexicanMiners">
+  </cowboyraidsonorabank3>
+  <cowboyraidwilcoxtrain4 techslot="0" portraitfilename="resources/images/icons/politicians/politician_wilcoxtrain_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_wilcoxtrain_raid.png" hccardtech1="AgeUpHCFreeBoarding" hccardtech2="AgeUpHCJewelryTheft">
+  </cowboyraidwilcoxtrain4>
+  <cowboyraidfortapache4 techslot="1" portraitfilename="resources/images/icons/politicians/politician_fortapache_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_fortapache_raid.png" hccardtech1="AgeUpHCNativeAlliance" hccardtech2="AgeUpHCPeyoteCeremony">
+  </cowboyraidfortapache4>
+  <cowboyraidcoffeyville4 techslot="2" portraitfilename="resources/images/icons/politicians/politician_coffeyville_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_coffeyville_raid.png" hccardtech1="AgeUpHCDecoys" hccardtech2="AgeUpHCForcefulWithdrawal">
+  </cowboyraidcoffeyville4>
+  <cowboyraidanimasvalleyranch4 techslot="3" portraitfilename="resources/images/icons/politicians/politician_animasvalleyranch_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_animasvalleyranch_raid.png" hccardtech1="AgeUpHCStolenFertilizer" hccardtech2="AgeUpHCCattleHeist">
+  </cowboyraidanimasvalleyranch4>
+  <cowboyraidsonorabank4 techslot="4" portraitfilename="resources/images/icons/politicians/politician_sonorabank_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_sonorabank_raid.png" hccardtech1="AgeUpHCSonoraOutlawBands" hccardtech2="AgeUpHCMexicanMiners">
+  </cowboyraidsonorabank4>
+  <cowboyraidwilcoxtrain5 techslot="0" portraitfilename="resources/images/icons/politicians/politician_wilcoxtrain_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_wilcoxtrain_raid.png" hccardtech1="AgeUpHCFreeBoarding" hccardtech2="AgeUpHCJewelryTheft">
+  </cowboyraidwilcoxtrain5>
+  <cowboyraidfortapache5 techslot="1" portraitfilename="resources/images/icons/politicians/politician_fortapache_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_fortapache_raid.png" hccardtech1="AgeUpHCNativeAlliance" hccardtech2="AgeUpHCPeyoteCeremony">
+  </cowboyraidfortapache5>
+  <cowboyraidcoffeyville5 techslot="2" portraitfilename="resources/images/icons/politicians/politician_coffeyville_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_coffeyville_raid.png" hccardtech1="AgeUpHCDecoys" hccardtech2="AgeUpHCForcefulWithdrawal">
+  </cowboyraidcoffeyville5>
+  <cowboyraidanimasvalleyranch5 techslot="3" portraitfilename="resources/images/icons/politicians/politician_animasvalleyranch_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_animasvalleyranch_raid.png" hccardtech1="AgeUpHCStolenFertilizer" hccardtech2="AgeUpHCCattleHeist">
+  </cowboyraidanimasvalleyranch5>
+  <cowboyraidsonorabank5 techslot="4" portraitfilename="resources/images/icons/politicians/politician_sonorabank_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_sonorabank_raid.png" hccardtech1="AgeUpHCSonoraOutlawBands" hccardtech2="AgeUpHCMexicanMiners">
+  </cowboyraidsonorabank5>
+  <pirateageup1ai techslot="0" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_gambiacastle_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_gambiacastle_raid.png">
+  </pirateageup1ai>
+  <pirateageup2ai techslot="0" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_gambiacastle_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_gambiacastle_raid.png">
+  </pirateageup2ai>
+  <cowboyageup1ai techslot="0" portraitfilename="resources/images/icons/politicians/politician_sonorabank_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_sonorabank_raid.png" hccardtech1="AgeUpHCSonoraOutlawBands" hccardtech2="AgeUpHCMexicanMiners">
+  </cowboyageup1ai>
+  <cowboyageup2ai techslot="0" portraitfilename="resources/images/icons/politicians/politician_sonorabank_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_sonorabank_raid.png" hccardtech1="AgeUpHCSonoraOutlawBands" hccardtech2="AgeUpHCMexicanMiners">
+  </cowboyageup2ai>
+  <outlawageup3ai techslot="0" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_gambiacastle_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_gambiacastle_raid.png">
+  </outlawageup3ai>
+  <outlawageup4ai techslot="0" nativeciv="Pirates" portraitfilename="resources/images/icons/politicians/politician_gambiacastle_raid" portraitfilenamewpf="resources/images/icons/politicians/politician_gambiacastle_raid.png">
+  </outlawageup4ai>
+  <ossusbritishenclave2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_British_Enclave.png" hccardtech1="DEHCSiegeArchery" hccardtech2="DEHCGreenwichTime">
+  </ossusbritishenclave2>
+  <ossusbritishenclave3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_British_Enclave.png" hccardtech1="DEHCSiegeArchery" hccardtech2="DEHCGreenwichTime">
+  </ossusbritishenclave3>
+  <ossusbritishenclave4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_British_Enclave.png" hccardtech1="DEHCSiegeArchery" hccardtech2="DEHCGreenwichTime">
+  </ossusbritishenclave4>
+  <ossusbritishenclave5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_British_Enclave.png" hccardtech1="DEHCSiegeArchery" hccardtech2="DEHCGreenwichTime">
+  </ossusbritishenclave5>
+  <ossusportugueseenclave2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Portuguese_Enclave.png" hccardtech1="DEHCFeitorias" hccardtech2="DEHCEstremozGuns">
+  </ossusportugueseenclave2>
+  <ossusportugueseenclave3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Portuguese_Enclave.png" hccardtech1="DEHCFeitorias" hccardtech2="DEHCEstremozGuns">
+  </ossusportugueseenclave3>
+  <ossusportugueseenclave4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Portuguese_Enclave.png" hccardtech1="DEHCFeitorias" hccardtech2="DEHCEstremozGuns">
+  </ossusportugueseenclave4>
+  <ossusportugueseenclave5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Portuguese_Enclave.png" hccardtech1="DEHCFeitorias" hccardtech2="DEHCEstremozGuns">
+  </ossusportugueseenclave5>
+  <ossusspanishenclave2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Spanish_Enclave.png" hccardtech1="DEHCHouseOfTrastamara" hccardtech2="DEHCLiberationMarch">
+  </ossusspanishenclave2>
+  <ossusspanishenclave3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Spanish_Enclave.png" hccardtech1="DEHCHouseOfTrastamara" hccardtech2="DEHCLiberationMarch">
+  </ossusspanishenclave3>
+  <ossusspanishenclave4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Spanish_Enclave.png" hccardtech1="DEHCHouseOfTrastamara" hccardtech2="DEHCLiberationMarch">
+  </ossusspanishenclave4>
+  <ossusspanishenclave5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Spanish_Enclave.png" hccardtech1="DEHCHouseOfTrastamara" hccardtech2="DEHCLiberationMarch">
+  </ossusspanishenclave5>
+  <ossusgermanenclave2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_German_Enclave.png" hccardtech1="DEHCMercenaryCampsGerman" hccardtech2="HCTeamTeutonTownCenter">
+  </ossusgermanenclave2>
+  <ossusgermanenclave3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_German_Enclave.png" hccardtech1="DEHCMercenaryCampsGerman" hccardtech2="HCTeamTeutonTownCenter">
+  </ossusgermanenclave3>
+  <ossusgermanenclave4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_German_Enclave.png" hccardtech1="DEHCMercenaryCampsGerman" hccardtech2="HCTeamTeutonTownCenter">
+  </ossusgermanenclave4>
+  <ossusgermanenclave5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_German_Enclave.png" hccardtech1="DEHCMercenaryCampsGerman" hccardtech2="HCTeamTeutonTownCenter">
+  </ossusgermanenclave5>
+  <ossusfrenchenclave2 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_French_Enclave.png" hccardtech1="HCShipRichelieuRegiment" hccardtech2="HCCheapChurchTeam">
+  </ossusfrenchenclave2>
+  <ossusfrenchenclave3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_French_Enclave.png" hccardtech1="HCShipRichelieuRegiment" hccardtech2="HCCheapChurchTeam">
+  </ossusfrenchenclave3>
+  <ossusfrenchenclave4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_French_Enclave.png" hccardtech1="HCShipRichelieuRegiment" hccardtech2="HCCheapChurchTeam">
+  </ossusfrenchenclave4>
+  <ossusfrenchenclave5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_French_Enclave.png" hccardtech1="HCShipRichelieuRegiment" hccardtech2="HCCheapChurchTeam">
+  </ossusfrenchenclave5>
+  <ossusitalianenclave3 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Italian_Enclave.png" hccardtech1="DEHCMonteDiPieta" hccardtech2="DEHCGuardiaFinanza">
+  </ossusitalianenclave3>
+  <ossusitalianenclave4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Italian_Enclave.png" hccardtech1="DEHCMonteDiPieta" hccardtech2="DEHCGuardiaFinanza">
+  </ossusitalianenclave4>
+  <ossusitalianenclave5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Italian_Enclave.png" hccardtech1="DEHCMonteDiPieta" hccardtech2="DEHCGuardiaFinanza">
+  </ossusitalianenclave5>
+  <ossusrussianenclave4 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Russian_Enclave.png" hccardtech1="HCRansack" hccardtech2="HCXPSevastopol">
+  </ossusrussianenclave4>
+  <ossusrussianenclave5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Russian_Enclave.png" hccardtech1="HCRansack" hccardtech2="HCXPSevastopol">
+  </ossusrussianenclave5>
+  <ossusmalteseenclave5 portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/Ossus_Maltese_Enclave.png" hccardtech1="DEHCBarrakkaGardens" hccardtech2="DEHCFireTowers">
+  </ossusmalteseenclave5>
+  <tribalcalusachief2 portraitfilename="ui\ingame\politicians\politician_calusa_elder" nativeciv="Calusa" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_elder.png">
+  </tribalcalusachief2>
+  <tribalcalusachief3 portraitfilename="ui\ingame\politicians\politician_calusa_elder" nativeciv="Calusa" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_elder.png">
+  </tribalcalusachief3>
+  <tribalcalusachief4 portraitfilename="ui\ingame\politicians\politician_calusa_elder" nativeciv="Calusa" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_elder.png">
+  </tribalcalusachief4>
+  <tribalcalusachief5 portraitfilename="ui\ingame\politicians\politician_calusa_elder" nativeciv="Calusa" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_elder.png">
+  </tribalcalusachief5>
+  <tribalcalusashaman2 portraitfilename="ui\ingame\politicians\politician_calusa_shaman" nativeciv="Calusa" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_shaman.png">
+  </tribalcalusashaman2>
+  <tribalcalusashaman3 portraitfilename="ui\ingame\politicians\politician_calusa_shaman" nativeciv="Calusa" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_shaman.png">
+  </tribalcalusashaman3>
+  <tribalcalusashaman4 portraitfilename="ui\ingame\politicians\politician_calusa_shaman" nativeciv="Calusa" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_shaman.png">
+  </tribalcalusashaman4>
+  <tribalcalusashaman5 portraitfilename="ui\ingame\politicians\politician_calusa_shaman" nativeciv="Calusa" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_shaman.png">
+  </tribalcalusashaman5>
+  <tribalcalusawisewoman2 portraitfilename="ui\ingame\politicians\politician_calusa_wisewoman" nativeciv="Calusa" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_wisewoman.png">
+  </tribalcalusawisewoman2>
+  <tribalcalusawisewoman3 portraitfilename="ui\ingame\politicians\politician_calusa_wisewoman" nativeciv="Calusa" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_wisewoman.png">
+  </tribalcalusawisewoman3>
+  <tribalcalusawisewoman4 portraitfilename="ui\ingame\politicians\politician_calusa_wisewoman" nativeciv="Calusa" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_wisewoman.png">
+  </tribalcalusawisewoman4>
+  <tribalcalusawisewoman5 portraitfilename="ui\ingame\politicians\politician_calusa_wisewoman" nativeciv="Calusa" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_wisewoman.png">
+  </tribalcalusawisewoman5>
+  <tribalcalusawarrior2 portraitfilename="ui\ingame\politicians\politician_calusa_warrior" nativeciv="Calusa" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_warrior.png">
+  </tribalcalusawarrior2>
+  <tribalcalusawarrior3 portraitfilename="ui\ingame\politicians\politician_calusa_warrior" nativeciv="Calusa" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_warrior.png">
+  </tribalcalusawarrior3>
+  <tribalcalusawarrior4 portraitfilename="ui\ingame\politicians\politician_calusa_warrior" nativeciv="Calusa" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_warrior.png">
+  </tribalcalusawarrior4>
+  <tribalcalusawarrior5 portraitfilename="ui\ingame\politicians\politician_calusa_warrior" nativeciv="Calusa" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_warrior.png">
+  </tribalcalusawarrior5>
+  <tribalcalusayouth2 portraitfilename="ui\ingame\politicians\politician_calusa_messenger" nativeciv="Calusa" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_messenger.png">
+  </tribalcalusayouth2>
+  <tribalcalusayouth3 portraitfilename="ui\ingame\politicians\politician_calusa_messenger" nativeciv="Calusa" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_messenger.png">
+  </tribalcalusayouth3>
+  <tribalcalusayouth4 portraitfilename="ui\ingame\politicians\politician_calusa_messenger" nativeciv="Calusa" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_messenger.png">
+  </tribalcalusayouth4>
+  <tribalcalusayouth5 portraitfilename="ui\ingame\politicians\politician_calusa_messenger" nativeciv="Calusa" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_calusa_messenger.png">
+  </tribalcalusayouth5>
+  <politicianknightofdevotion portraitfilename="ui\ingame\politicians\politician_knight_of_devotion" portraitfilenamewpf="resources/images/icons/politicians/politician_knight_of_devotion.png">
+  </politicianknightofdevotion>
+  <politicianadventurerknights portraitfilename="ui\ingame\politicians\politician_adventurer" portraitfilenamewpf="resources/images/icons/politicians/politician_adventurer.png">
+  </politicianadventurerknights>
+  <politicianservingbrother portraitfilename="ui\ingame\politicians\politician_serving_brother" portraitfilenamewpf="resources/images/icons/politicians/politician_serving_brother.png">
+  </politicianservingbrother>
+  <politiciansergeantknights portraitfilename="ui\ingame\politicians\politician_sergeant_arms" portraitfilenamewpf="resources/images/icons/politicians/politician_sergeant_arms.png">
+  </politiciansergeantknights>
+  <politicianhospitallergeneral portraitfilename="ui\ingame\politicians\politician_hospitaller_general" portraitfilenamewpf="resources/images/icons/politicians/politician_hospitaller_general.png">
+  </politicianhospitallergeneral>
+  <politiciancavalierknights portraitfilename="ui\ingame\politicians\politician_cavalier" portraitfilenamewpf="resources/images/icons/politicians/politician_cavalier.png">
+  </politiciancavalierknights>
+  <politicianpriory portraitfilename="ui\ingame\politicians\politician_priory" portraitfilenamewpf="resources/images/icons/politicians/politician_priory.png">
+  </politicianpriory>
+  <politiciangreatcommander portraitfilename="ui\ingame\politicians\politician_great_commander" portraitfilenamewpf="resources/images/icons/politicians/politician_great_commander.png">
+  </politiciangreatcommander>
+  <politicianpaladin portraitfilename="ui\ingame\politicians\politician_paladin" portraitfilenamewpf="resources/images/icons/politicians/politician_paladin.png">
+  </politicianpaladin>
+  <politicianadmiralknights portraitfilename="ui\ingame\politicians\politician_admiral" portraitfilenamewpf="resources/images/icons/politicians/politician_admiral.png">
+  </politicianadmiralknights>
+  <politicianlandedaristocrat portraitfilename="ui\ingame\politicians\politician_landed_aristocrat" portraitfilenamewpf="resources/images/icons/politicians/politician_landed_aristocrat.png">
+  </politicianlandedaristocrat>
+  <politicianadventurergeorgians portraitfilename="ui\ingame\politicians\politician_adventurer" portraitfilenamewpf="resources/images/icons/politicians/politician_adventurer.png">
+  </politicianadventurergeorgians>
+  <politicianadventurerarmenians portraitfilename="ui\ingame\politicians\politician_adventurer" portraitfilenamewpf="resources/images/icons/politicians/politician_adventurer.png">
+  </politicianadventurerarmenians>
+  <politicianmarksmangeorgians portraitfilename="ui\ingame\politicians\politician_marksman" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman.png">
+  </politicianmarksmangeorgians>
+  <politiciannoblemangeorgians portraitfilename="ui\ingame\politicians\politician_nobleman" portraitfilenamewpf="resources/images/icons/politicians/politician_nobleman.png">
+  </politiciannoblemangeorgians>
+  <politiciannoblemanarmenians portraitfilename="ui\ingame\politicians\politician_nobleman" portraitfilenamewpf="resources/images/icons/politicians/politician_nobleman.png">
+  </politiciannoblemanarmenians>
+  <politicianviceroycaucasus portraitfilename="ui\ingame\politicians\politician_viceroy" portraitfilenamewpf="resources/images/icons/politicians/politician_viceroy.png">
+  </politicianviceroycaucasus>
+  <politicianchiefapostle portraitfilename="ui\ingame\politicians\politician_chief_apostle" portraitfilenamewpf="resources/images/icons/politicians/politician_chief_apostle.png">
+  </politicianchiefapostle>
+  <politiciangeorgianqueen portraitfilename="ui\ingame\politicians\politician_georgian_queen" portraitfilenamewpf="resources/images/icons/politicians/politician_georgian_queen.png">
+  </politiciangeorgianqueen>
+  <politicianarmenianking portraitfilename="ui\ingame\politicians\politician_armenian_king" portraitfilenamewpf="resources/images/icons/politicians/politician_armenian_king.png">
+  </politicianarmenianking>
+  <politicianroyalistcaucasus portraitfilename="ui\ingame\politicians\politician_royalist" portraitfilenamewpf="resources/images/icons/politicians/politician_royalist.png">
+  </politicianroyalistcaucasus>
+  <politiciangeneralcaucasus portraitfilename="ui\ingame\politicians\politician_general" portraitfilenamewpf="resources/images/icons/politicians/politician_general.png">
+  </politiciangeneralcaucasus>
+  <politicianarchitect portraitfilename="ui\ingame\politicians\politician_court_architect" portraitfilenamewpf="resources/images/icons/politicians/politician_court_architect.png">
+  </politicianarchitect>
+  <politiciannaturalistbohemians portraitfilename="ui\ingame\politicians\politician_naturalist" portraitfilenamewpf="resources/images/icons/politicians/politician_naturalist.png">
+  </politiciannaturalistbohemians>
+  <politicianmarksmanbohemians portraitfilename="ui\ingame\politicians\politician_marksman" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman.png">
+  </politicianmarksmanbohemians>
+  <politicianartisan portraitfilename="ui\ingame\politicians\politician_artisan" portraitfilenamewpf="resources/images/icons/politicians/politician_artisan.png">
+  </politicianartisan>
+  <politicianchemist portraitfilename="ui\ingame\politicians\politician_chemist" portraitfilenamewpf="resources/images/icons/politicians/politician_chemist.png">
+  </politicianchemist>
+  <politiciancurator portraitfilename="ui\ingame\politicians\politician_curator" portraitfilenamewpf="resources/images/icons/politicians/politician_curator.png">
+  </politiciancurator>
+  <politicianantipope portraitfilename="ui\ingame\politicians\politician_antipope" portraitfilenamewpf="resources/images/icons/politicians/politician_antipope.png">
+  </politicianantipope>
+  <tribalcomanchechief2 portraitfilename="ui\ingame\politicians\politician_comanche_elder" nativeciv="ComancheMain" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_elder.png">
+  </tribalcomanchechief2>
+  <tribalcomanchechief3 portraitfilename="ui\ingame\politicians\politician_comanche_elder" nativeciv="ComancheMain" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_elder.png">
+  </tribalcomanchechief3>
+  <tribalcomanchechief4 portraitfilename="ui\ingame\politicians\politician_comanche_elder" nativeciv="ComancheMain" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_elder.png">
+  </tribalcomanchechief4>
+  <tribalcomanchechief5 portraitfilename="ui\ingame\politicians\politician_comanche_elder" nativeciv="ComancheMain" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_elder.png">
+  </tribalcomanchechief5>
+  <tribalcomancheshaman2 portraitfilename="ui\ingame\politicians\politician_comanche_shaman" nativeciv="ComancheMain" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_shaman.png">
+  </tribalcomancheshaman2>
+  <tribalcomancheshaman3 portraitfilename="ui\ingame\politicians\politician_comanche_shaman" nativeciv="ComancheMain" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_shaman.png">
+  </tribalcomancheshaman3>
+  <tribalcomancheshaman4 portraitfilename="ui\ingame\politicians\politician_comanche_shaman" nativeciv="ComancheMain" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_shaman.png">
+  </tribalcomancheshaman4>
+  <tribalcomancheshaman5 portraitfilename="ui\ingame\politicians\politician_comanche_shaman" nativeciv="ComancheMain" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_shaman.png">
+  </tribalcomancheshaman5>
+  <tribalcomanchewisewoman2 portraitfilename="ui\ingame\politicians\politician_comanche_wisewoman" nativeciv="ComancheMain" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_wisewoman.png">
+  </tribalcomanchewisewoman2>
+  <tribalcomanchewisewoman3 portraitfilename="ui\ingame\politicians\politician_comanche_wisewoman" nativeciv="ComancheMain" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_wisewoman.png">
+  </tribalcomanchewisewoman3>
+  <tribalcomanchewisewoman4 portraitfilename="ui\ingame\politicians\politician_comanche_wisewoman" nativeciv="ComancheMain" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_wisewoman.png">
+  </tribalcomanchewisewoman4>
+  <tribalcomanchewisewoman5 portraitfilename="ui\ingame\politicians\politician_comanche_wisewoman" nativeciv="ComancheMain" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_wisewoman.png">
+  </tribalcomanchewisewoman5>
+  <tribalcomanchewarrior2 portraitfilename="ui\ingame\politicians\politician_comanche_warrior" nativeciv="ComancheMain" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_warrior.png">
+  </tribalcomanchewarrior2>
+  <tribalcomanchewarrior3 portraitfilename="ui\ingame\politicians\politician_comanche_warrior" nativeciv="ComancheMain" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_warrior.png">
+  </tribalcomanchewarrior3>
+  <tribalcomanchewarrior4 portraitfilename="ui\ingame\politicians\politician_comanche_warrior" nativeciv="ComancheMain" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_warrior.png">
+  </tribalcomanchewarrior4>
+  <tribalcomanchewarrior5 portraitfilename="ui\ingame\politicians\politician_comanche_warrior" nativeciv="ComancheMain" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_warrior.png">
+  </tribalcomanchewarrior5>
+  <tribalcomancheyouth2 portraitfilename="ui\ingame\politicians\politician_comanche_messenger" nativeciv="ComancheMain" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_messenger.png">
+  </tribalcomancheyouth2>
+  <tribalcomancheyouth3 portraitfilename="ui\ingame\politicians\politician_comanche_messenger" nativeciv="ComancheMain" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_messenger.png">
+  </tribalcomancheyouth3>
+  <tribalcomancheyouth4 portraitfilename="ui\ingame\politicians\politician_comanche_messenger" nativeciv="ComancheMain" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_messenger.png">
+  </tribalcomancheyouth4>
+  <tribalcomancheyouth5 portraitfilename="ui\ingame\politicians\politician_comanche_messenger" nativeciv="ComancheMain" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_comanche_messenger.png">
+  </tribalcomancheyouth5>  
+  <politicianLogisticianFinnish portraitfilename="ui\ingame\politicians\politician_engineer" nativeciv="Finnish" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_logistician.png">
+  </politicianLogisticianFinnish>
+  <politicianBotanistFinnish portraitfilename="ui\ingame\politicians\politician_botanist_finnish" nativeciv="Finnish" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_botanist_finnish.png">
+  </politicianBotanistFinnish>
+  <politicianGovernorFinnish portraitfilename="ui\ingame\politicians\politician_governor" nativeciv="Finnish" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_governor.png">
+  </politicianGovernorFinnish>
+  <politicianPhilosopherPrinceFinnish portraitfilename="ui\ingame\politicians\politician_philosopher_prince" nativeciv="Finnish" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_philosopher_prince.png">
+  </politicianPhilosopherPrinceFinnish>
+  <politicianInventorFinnish portraitfilename="ui\ingame\politicians\politician_philosopher_prince" nativeciv="Finnish" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_inventor.png">
+  </politicianInventorFinnish>
+  <politicianMercContractorFinnish portraitfilename="ui\ingame\politicians\politician_gentlemen_pirate" nativeciv="Finnish" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_mercenary_contractor.png">
+  </politicianMercContractorFinnish>
+  <politicianFarmlandLordFinnish portraitfilename="ui\ingame\politicians\politician_farmland_lord_finnish" nativeciv="Finnish" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_farmland_lord_finnish.png">
+  </politicianFarmlandLordFinnish>
+  <politicianMarksmanFinnish portraitfilename="ui\ingame\politicians\politician_marksman" nativeciv="Finnish" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman.png">
+  </politicianMarksmanFinnish>
+  <politicianBishopFinnish portraitfilename="ui\ingame\politicians\politician_bishop" nativeciv="Finnish" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_bishop.png">
+  </politicianBishopFinnish>
+  <politicianExiledPrinceFinnish portraitfilename="ui\ingame\politicians\politician_exiled_prince" nativeciv="Finnish" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_exiled_prince.png">
+  </politicianExiledPrinceFinnish>
+  <politicianKarelianEmbassadorFinnish portraitfilename="ui\ingame\politicians\politician_karelian_embassador" nativeciv="Finnish" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_karelian_embassador.png">
+  </politicianKarelianEmbassadorFinnish>
+  <politicianCavalierFinnish portraitfilename="ui\ingame\politicians\politician_cavalier" nativeciv="Finnish" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_cavalier.png">
+  </politicianCavalierFinnish>
+  <politicianLogisticianFinnishIndustrial portraitfilename="ui\ingame\politicians\politician_engineer" nativeciv="Finnish" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_logistician.png">
+  </politicianLogisticianFinnishIndustrial>
+  <politicianEngineerFinnish portraitfilename="ui\ingame\politicians\politician_engineer" nativeciv="Finnish" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_engineer.png">
+  </politicianEngineerFinnish>
+  <politicianSeaAdmiralFinnish portraitfilename="ui\ingame\politicians\politician_sea_admiral_finnish" nativeciv="Finnish" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_sea_admiral_finnish.png">
+  </politicianSeaAdmiralFinnish>
+  <politicianWhiteGeneralFinnish portraitfilename="ui\ingame\politicians\politician_white_general_finnish" nativeciv="Finnish" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_white_general_finnish.png">
+  </politicianWhiteGeneralFinnish>
+  <politicianPresidenteFinnish portraitfilename="ui\ingame\politicians\politician_el_presidente" nativeciv="Finnish" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_el_presidente.png">
+  </politicianPresidenteFinnish>
+  <politicianKnightFinnish portraitfilename="ui\ingame\politicians\politician_sergeant_arms" nativeciv="Finnish" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_knight.png">
+  </politicianKnightFinnish>
+  <politicianRoyalistFinnish portraitfilename="ui\ingame\politicians\politician_sergeant_arms" nativeciv="Finnish" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_royalist.png">
+  </politicianRoyalistFinnish>
+  <politicianInventorImperialFinnish portraitfilename="ui\ingame\politicians\politician_philosopher_prince" nativeciv="Finnish" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_inventor.png">
+  </politicianInventorImperialFinnish>
+  <tribalmuiscachief2 portraitfilename="ui\ingame\politicians\politician_muisca_elder" nativeciv="Muisca" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_elder.png">
+  </tribalmuiscachief2>
+  <tribalmuiscachief3 portraitfilename="ui\ingame\politicians\politician_muisca_elder" nativeciv="Muisca" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_elder.png">
+  </tribalmuiscachief3>
+  <tribalmuiscachief4 portraitfilename="ui\ingame\politicians\politician_muisca_elder" nativeciv="Muisca" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_elder.png">
+  </tribalmuiscachief4>
+  <tribalmuiscachief5 portraitfilename="ui\ingame\politicians\politician_muisca_elder" nativeciv="Muisca" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_elder.png">
+  </tribalmuiscachief5>
+  <tribalmuiscashaman2 portraitfilename="ui\ingame\politicians\politician_muisca_shaman" nativeciv="Muisca" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_shaman.png">
+  </tribalmuiscashaman2>
+  <tribalmuiscashaman3 portraitfilename="ui\ingame\politicians\politician_muisca_shaman" nativeciv="Muisca" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_shaman.png">
+  </tribalmuiscashaman3>
+  <tribalmuiscashaman4 portraitfilename="ui\ingame\politicians\politician_muisca_shaman" nativeciv="Muisca" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_shaman.png">
+  </tribalmuiscashaman4>
+  <tribalmuiscashaman5 portraitfilename="ui\ingame\politicians\politician_muisca_shaman" nativeciv="Muisca" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_shaman.png">
+  </tribalmuiscashaman5>
+  <tribalmuiscawisewoman2 portraitfilename="ui\ingame\politicians\politician_muisca_wisewoman" nativeciv="Muisca" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_wisewoman.png">
+  </tribalmuiscawisewoman2>
+  <tribalmuiscawisewoman3 portraitfilename="ui\ingame\politicians\politician_muisca_wisewoman" nativeciv="Muisca" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_wisewoman.png">
+  </tribalmuiscawisewoman3>
+  <tribalmuiscawisewoman4 portraitfilename="ui\ingame\politicians\politician_muisca_wisewoman" nativeciv="Muisca" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_wisewoman.png">
+  </tribalmuiscawisewoman4>
+  <tribalmuiscawisewoman5 portraitfilename="ui\ingame\politicians\politician_muisca_wisewoman" nativeciv="Muisca" techslot="4" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_wisewoman.png">
+  </tribalmuiscawisewoman5>
+  <tribalmuiscawarrior2 portraitfilename="ui\ingame\politicians\politician_muisca_warrior" nativeciv="Muisca" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_warrior.png">
+  </tribalmuiscawarrior2>
+  <tribalmuiscawarrior3 portraitfilename="ui\ingame\politicians\politician_muisca_warrior" nativeciv="Muisca" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_warrior.png">
+  </tribalmuiscawarrior3>
+  <tribalmuiscawarrior4 portraitfilename="ui\ingame\politicians\politician_muisca_warrior" nativeciv="Muisca" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_warrior.png">
+  </tribalmuiscawarrior4>
+  <tribalmuiscawarrior5 portraitfilename="ui\ingame\politicians\politician_muisca_warrior" nativeciv="Muisca" techslot="0" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_warrior.png">
+  </tribalmuiscawarrior5>
+  <tribalmuiscayouth2 portraitfilename="ui\ingame\politicians\politician_muisca_messenger" nativeciv="Muisca" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_messenger.png">
+  </tribalmuiscayouth2>
+  <tribalmuiscayouth3 portraitfilename="ui\ingame\politicians\politician_muisca_messenger" nativeciv="Muisca" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_messenger.png">
+  </tribalmuiscayouth3>
+  <tribalmuiscayouth4 portraitfilename="ui\ingame\politicians\politician_muisca_messenger" nativeciv="Muisca" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_messenger.png">
+  </tribalmuiscayouth4>
+  <tribalmuiscayouth5 portraitfilename="ui\ingame\politicians\politician_muisca_messenger" nativeciv="Muisca" techslot="2" portraitfilenamewpf="resources/images/icons/politicians/politician_muisca_messenger.png">
+  </tribalmuiscayouth5>
+  <politicianadmiraldanish portraitfilename="ui\ingame\politicians\politician_admiral" portraitfilenamewpf="resources/images/icons/politicians/politician_admiral.png">
+  </politicianadmiraldanish>
+  <politicianengineerdanish portraitfilename="ui\ingame\politicians\politician_engineer" portraitfilenamewpf="resources/images/icons/politicians/politician_engineer.png">
+  </politicianengineerdanish>
+  <politicianroyalistdanish portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/politician_royalist.png">
+  </politicianroyalistdanish>
+</politicianmods>

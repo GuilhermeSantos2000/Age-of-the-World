@@ -1,0 +1,1874 @@
+<homecity>
+  <civ>YorubaMain</civ>
+  <name>$$599897$$</name>
+  <heroname>$$101003$$</heroname>
+  <gatherpointunit>HomeCityGatherFlag</gatherpointunit>
+  <visual>yoruba\yoruba_homecity.xml</visual>
+  <watervisual>yoruba\yoruba_homecity_water.xml</watervisual>
+  <backgroundvisual>yoruba\yoruba_background.xml</backgroundvisual>
+  <pathdata>sioux\sioux_pathable_area.gr2</pathdata>
+  <camera>sioux\sioux_homecity_camera.cam</camera>
+  <widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
+  <transportroundtriptime>1</transportroundtriptime>
+  <transportactivationtime>0</transportactivationtime>
+  <level>1</level>
+  <skillpoints>9</skillpoints>
+  <lightset>Amsterdam</lightset>
+  <watertype>Amsterdam</watertype>
+  <ambientsounds>homecity\ottomanambientsounds.xml</ambientsounds>
+  <xsai>generic_city</xsai>
+  <coffers>
+    <current>
+      <food>0</food>
+      <wood>0</wood>
+      <gold>0</gold>
+      <fame>0</fame>
+      <ships>0</ships>
+      <skillpoints>0</skillpoints>
+      <xp>0</xp>
+    </current>
+    <maximum>
+      <food>0</food>
+      <wood>0</wood>
+      <gold>0</gold>
+      <fame>0</fame>
+      <ships>0</ships>
+      <skillpoints>-1</skillpoints>
+      <xp>-1</xp>
+    </maximum>
+  </coffers>
+  <cards>
+    <card>
+      <name>DEHCShipVillagers1Repeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipVillagers3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipVillagers2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipVillagerRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>10</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipZebu2</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>300</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipFoodCrates1</prereqtech>
+      <age>1</age>
+      <displayunitcount>600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipFoodCrates2</prereqtech>
+      <age>1</age>
+      <displayunitcount>700</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipFoodCrates3</prereqtech>
+      <age>2</age>
+      <displayunitcount>1000</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>300</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipWoodCrates1</prereqtech>
+      <age>1</age>
+      <displayunitcount>600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipwoodCrates2</prereqtech>
+      <age>1</age>
+      <displayunitcount>700</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipWoodCrates3</prereqtech>
+      <age>2</age>
+      <displayunitcount>1000</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipFoodCrates5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCShipWoodCrates4</prereqtech>
+      <age>3</age>
+      <displayunitcount>1600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>300</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipCoinCrates1</prereqtech>
+      <age>1</age>
+      <displayunitcount>600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipCoinCrates2</prereqtech>
+      <age>1</age>
+      <displayunitcount>700</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipCoinCrates3</prereqtech>
+      <age>2</age>
+      <displayunitcount>1000</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCoinCrates5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCShipCoinCrates4</prereqtech>
+      <age>3</age>
+      <displayunitcount>1600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipWoodCrates6</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>1200</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipInfluenceInfinite</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>300</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipInfluence</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>600</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipInfluence1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>700</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipInfluence2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>1000</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipInfluence3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>1600</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipZebu3</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipChonkyCattle</name>
+      <maxcount>2</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipCoveredWagonsAfrica</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCDonatarios</prereqtech>
+      <age>2</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCNativeTreaties</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCNativeLore</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCYorubaEsusu</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCYorubaWrestling</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCYorubaMajele</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>DEHCShipTradeCarts</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCAdvancedPort</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCYorubaIvoryCarvings</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaLeatherworking</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaMarketwomen</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>DEHCMassLeviesAfrican</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>DEHCFasterTrainingUnitsAfrican</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaObaTownship</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCYorubaIfaIfeDivination</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCYorubaMythology</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCYorubaExpertBlacksmithing</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>DEHCAdvancedLivestockMarket</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>DEHCShipCampWagonsRepeat2</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCExtensiveFortificationsHausa</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>5</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaEshuCharms</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>DEHCExpandedTradingPost</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>YPHCNativeTradeTax</prereqtech>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaAbokeBadan</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaZuluShipAfricanHealers1</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaZuluShipAfricanHealers2</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaCocoaCrops</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCYorubaBasketry</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCFishMarket</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCRenderingPlant</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCFishMarket</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCSawmills</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>DEHCIronmongerEthiopians</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCExoticHardwoods</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCSpiceTrade</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCXPWoodcrafting</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCExoticHardwoods</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCMedicine</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>DEHCDraftOxen</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCYorubaSwidden</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaAroAssociation</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaOwoNina</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCFurrier</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>DEHCKolaNutCultivation</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCYorubaHerbalism</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCYorubaTobaccoTrade</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>DEHCLoyalWarriors</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>DEHCShipDesertWarriors</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCZuluShipDesertWarriors</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>18</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipDesertArchers</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>10</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCZuluShipDesertArchers</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>20</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+	<card>
+      <name>DEHCMercsCannoneers</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <displayunitcount>7</displayunitcount>
+      <age>1</age>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCMercsCannoneers2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <displayunitcount>12</displayunitcount>
+      <age>2</age>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCMercsAskari</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <displayunitcount>11</displayunitcount>
+      <age>3</age>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipBattleCanoesRepeat1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipBattleCanoes2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipBattleCanoes3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipBattleCanoesRepeat2</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipCannonBoats1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipAfricanCanoes1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipMercWarDhow</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>1</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipMercWarDhows2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <displayunitcount>2</displayunitcount>
+      <age>3</age>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCNavalCombat</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipFrigates</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>YPHCEuropeanCannons</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>HCNavalCombat</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>DEHCCanoeCrafting</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCShipNupeAllies1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipNupeAllies2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>15</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipNupeAllies3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCAotWFulaniAllies1</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCAotWFulaniAllies2</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>22</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCAotWFulaniAlliesRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>40</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>13</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaSpearmen1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaSpearmen2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaSpearmen3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaSpearmen4</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>15</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaAgedengbe</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaLegionaries1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaLegionaries2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaLegionaries3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaLegionaries4</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>16</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaJavelinDamage</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCYorubaJavelinHitpoints</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCYorubaJavelinDamage</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCYorubaJavelinCombat</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCYorubaJavelinHitpoints</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaShipOyoWarriors1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>7</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipOyoWarriors2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>12</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipOyoWarriorsRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaSokoto</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaSnyderRifles</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaHunters1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>7</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaHunters2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>12</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaHuntersRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+    </card>	
+    <card>
+      <name>HCYorubaIlorin</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>18</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaKishiBussa</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>10</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaRidersRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaRiders1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>3</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaRiders2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipJavelinRidersRepeat1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>6</displayunitcount>
+    </card>
+    <card>
+      <name>DEHCShipJavelinRiders2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCShipJavelinRiders1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>14</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipJavelinRiders1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>14</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaRifleRidersRepeat1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaRifleRiders1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaRifleRiders2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>7</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaLabankaga</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaCannoneers1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaCannoneers2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>7</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaShipYorubaCannoneers3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCYorubaAreOnaKakanfo</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCYorubaBalogun</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCAfricansShipCapturedMortars1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+	<card>
+      <name>HCAfricansShipCapturedMortars2</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCAfricansShipCapturedMortars3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCAfricansShipCapturedMortarsTeam</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+  </cards>
+  <decks>
+    <deck>
+      <name>$$20310$$Land</name>
+      <cards>
+        <card dbid="2090">HCSawmills</card>
+        <card dbid="6732">DEHCAdvancedAgriculture</card>
+        <card dbid="8281">DEHCShipInfluenceInfinite</card>
+        <card dbid="950123">HCDirtAfricanShipVillagers1</card>
+        <card dbid="2572">HCShipFoodCrates1</card>
+        <card dbid="2573">HCShipWoodCrates1</card>
+        <card dbid="2574">HCShipCoinCrates1</card>
+        <card dbid="6879">DEHCShipVillagers2</card>
+        <card dbid="8359">DEHCShipChonkyCattle</card>
+        <card dbid="2209">HCShipFoodCrates3</card>
+        <card dbid="6773">HCAfricansShipCapturedMortars1</card>
+        <card dbid="8269">DEHCShipZebu3</card>
+        <card dbid="8300">DEHCShipInfluence2</card>
+        <card dbid="2216">HCShipCoinCrates4</card>
+        <card dbid="6073">HCShipWoodCrates6</card>
+        <card dbid="8301">DEHCShipInfluence3</card>
+        <card dbid="8418">HCAfricansShipCapturedMortars3</card>
+        <card dbid="6774">HCAfricansShipCapturedMortars2</card>
+        <card dbid="2212">HCShipWoodCrates3</card>
+        <card dbid="950135">HCYorubaShipYorubaSpearmen1</card>
+        <card dbid="950131">HCYorubaShipYorubaLegionaries1</card>
+        <card dbid="950139">HCYorubaShipOyoWarriors1</card>
+        <card dbid="950129">DEHCShipJavelinRidersRepeat1</card>
+        <card dbid="950134">HCYorubaShipYorubaLegionaries4</card>
+        <card dbid="950128">HCYorubaShipYorubaRifleRiders1</card>
+      </cards>
+    </deck>
+    <deck>
+      <name>$$71333$$Naval</name>
+      <cards>
+        <card dbid="2090">HCSawmills</card>
+        <card dbid="6732">DEHCAdvancedAgriculture</card>
+        <card dbid="8281">DEHCShipInfluenceInfinite</card>
+        <card dbid="950123">HCDirtAfricanShipVillagers1</card>
+        <card dbid="2572">HCShipFoodCrates1</card>
+        <card dbid="2573">HCShipWoodCrates1</card>
+        <card dbid="2574">HCShipCoinCrates1</card>
+        <card dbid="6879">DEHCShipVillagers2</card>
+        <card dbid="8359">DEHCShipChonkyCattle</card>
+        <card dbid="2209">HCShipFoodCrates3</card>
+        <card dbid="6773">HCAfricansShipCapturedMortars1</card>
+        <card dbid="8269">DEHCShipZebu3</card>
+        <card dbid="8300">DEHCShipInfluence2</card>
+        <card dbid="2216">HCShipCoinCrates4</card>
+        <card dbid="6073">HCShipWoodCrates6</card>
+        <card dbid="8301">DEHCShipInfluence3</card>
+        <card dbid="8418">HCAfricansShipCapturedMortars3</card>
+        <card dbid="6774">HCAfricansShipCapturedMortars2</card>
+        <card dbid="2212">HCShipWoodCrates3</card>
+        <card dbid="950135">HCYorubaShipYorubaSpearmen1</card>
+        <card dbid="950131">HCYorubaShipYorubaLegionaries1</card>
+        <card dbid="950139">HCYorubaShipOyoWarriors1</card>
+        <card dbid="950129">DEHCShipJavelinRidersRepeat1</card>
+        <card dbid="950134">HCYorubaShipYorubaLegionaries4</card>
+        <card dbid="950128">HCYorubaShipYorubaRifleRiders1</card>
+      </cards>
+    </deck>
+    <revoltdeck>
+      <name>$$45518$$</name>
+      <cards>
+        <card>HCREVShipGatlingGuns</card>
+        <card>HCREVShipColonialMilitia</card>
+        <card>HCREVShipIronclads</card>
+        <card>HCREVShipFortWagon</card>
+      </cards>
+    </revoltdeck>
+  </decks>
+  <building>
+    <name>Estate</name>
+    <visual>
+      <file>portuguese\portuguese estate.xml</file>
+      <bone>bone_estate</bone>
+    </visual>
+    <uix>150</uix>
+    <uiy>200</uiy>
+    <camera>portuguese\portuguese_homecity_estate_camera.cam</camera>
+    <widescreencamera>portuguese\portuguese_homecity_estate_camera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>homecity\buildings_west\estate_icon</portrait>
+    <displaynamestringid>24968</displaynamestringid>
+    <rolloverstringid>25537</rolloverstringid>
+    <obtainabletechs>
+    </obtainabletechs>
+    <activetechs>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <mercbuilding>1</mercbuilding>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>Market</name>
+    <visual>
+		<file>ambassadors\zulu.xml</file>
+		<bone>bone_market</bone>
+		<animstatemachine>SM_IRO_Chief</animstatemachine>
+    </visual>
+    <uix>250</uix>
+    <uiy>375</uiy>
+	<camera>sioux\sioux_homecity_market_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_market_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>homecity\buildings_west\market_icon</portrait>
+    <displaynamestringid>605870</displaynamestringid>
+    <rolloverstringid>25536</rolloverstringid>
+    <obtainabletechs>
+      <tech x="1.0" y="1.0">DEHCShipVillagers1Repeat</tech>
+      <tech x="1.0" y="1.0">DEHCShipVillagers3</tech>
+      <tech x="1.0" y="1.0">DEHCShipVillagers2</tech>
+      <tech x="1.0" y="1.0">DEHCShipVillagerRepeat</tech>
+      <tech x="1.0" y="1.0">DEHCShipZebu2</tech>
+      <tech x="1.0" y="1.0">DEHCOromoMigrations</tech>
+      <tech x="1.0" y="1.0">HCShipFoodCrates1</tech>
+      <tech x="1.7" y="1.0">HCShipWoodCrates1</tech>
+      <tech x="2.4" y="1.0">HCShipCoinCrates1</tech>
+      <tech x="1.0" y="2.0">HCShipFoodCrates2</tech>
+      <tech x="1.7" y="2.0">HCShipWoodCrates2</tech>
+      <tech x="2.4" y="2.0">HCShipCoinCrates2</tech>
+      <tech x="1.0" y="3.0">HCShipFoodCrates3</tech>
+      <tech x="1.7" y="3.0">HCShipWoodCrates3</tech>
+      <tech x="2.4" y="3.0">HCShipCoinCrates3</tech>
+      <tech x="1.0" y="4.0">HCShipFoodCrates4</tech>
+      <tech x="1.7" y="4.0">HCShipWoodCrates4</tech>
+      <tech x="2.4" y="4.0">HCShipCoinCrates4</tech>
+      <tech x="1.7" y="5.0">HCShipFoodCrates5</tech>
+      <tech x="2.4" y="5.0">HCShipCoinCrates5</tech>
+      <tech x="0.2" y="3.0">HCShipWoodCrates6</tech>
+      <tech x="0.2" y="3.0">DEHCShipInfluence2</tech>
+      <tech x="0.2" y="3.0">DEHCShipInfluence3</tech>
+      <tech x="0.2" y="3.0">DEHCShipInfluence1</tech>
+      <tech x="0.2" y="2.95">DEHCShipInfluence</tech>
+      <tech x="0.2" y="2.9">DEHCShipInfluenceInfinite</tech>
+      <tech x="0.0" y="3.0">DEHCJesuitInfluence</tech>
+      <tech x="3.3" y="2.0">DEHCShipZebu3</tech>
+      <tech x="3.3" y="2.0">DEHCShipChonkyCattle</tech>
+      <tech x="4.9" y="2.0">HCShipSurgeons</tech>
+      <tech x="4.9" y="3.0">HCXPMasterSurgeons</tech>
+      <tech x="4.9" y="5.0">HCXPAdvancedBalloon</tech>
+      <tech x="4.9" y="5.0">HCShipBalloons</tech>
+      <tech x="5.6" y="3.0">HCDonatarios</tech>
+      <tech x="5.6" y="4.0">DEHCShipCoveredWagonsAfrica</tech>
+      <tech x="6.5" y="1.0">HCExplorerPortuguese</tech>
+      <tech x="6.5" y="5.0">HCShipBandeirantes</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="1.0" y="1.0">DEHCShipVillagers1Repeat</tech>
+      <tech x="1.0" y="1.0">DEHCShipVillagers3</tech>
+      <tech x="1.0" y="1.0">DEHCShipVillagers2</tech>
+      <tech x="1.0" y="1.0">DEHCShipVillagerRepeat</tech>
+      <tech x="1.0" y="1.0">DEHCShipZebu2</tech>
+      <tech x="1.0" y="1.0">DEHCOromoMigrations</tech>
+      <tech x="1.0" y="1.0">HCShipFoodCrates1</tech>
+      <tech x="1.7" y="1.0">HCShipWoodCrates1</tech>
+      <tech x="2.4" y="1.0">HCShipCoinCrates1</tech>
+      <tech x="1.0" y="2.0">HCShipFoodCrates2</tech>
+      <tech x="1.7" y="2.0">HCShipWoodCrates2</tech>
+      <tech x="2.4" y="2.0">HCShipCoinCrates2</tech>
+      <tech x="1.0" y="3.0">HCShipFoodCrates3</tech>
+      <tech x="1.7" y="3.0">HCShipWoodCrates3</tech>
+      <tech x="2.4" y="3.0">HCShipCoinCrates3</tech>
+      <tech x="1.0" y="4.0">HCShipFoodCrates4</tech>
+      <tech x="1.7" y="4.0">HCShipWoodCrates4</tech>
+      <tech x="2.4" y="4.0">HCShipCoinCrates4</tech>
+      <tech x="1.7" y="5.0">HCShipFoodCrates5</tech>
+      <tech x="2.4" y="5.0">HCShipCoinCrates5</tech>
+      <tech x="0.2" y="3.0">HCShipWoodCrates6</tech>
+      <tech x="0.2" y="3.0">DEHCShipInfluence2</tech>
+      <tech x="0.2" y="3.0">DEHCShipInfluence3</tech>
+      <tech x="0.2" y="3.0">DEHCShipInfluence1</tech>
+      <tech x="0.2" y="2.95">DEHCShipInfluence</tech>
+      <tech x="0.2" y="2.9">DEHCShipInfluenceInfinite</tech>
+      <tech x="0.0" y="3.0">DEHCJesuitInfluence</tech>
+      <tech x="3.3" y="2.0">DEHCShipZebu3</tech>
+      <tech x="3.3" y="2.0">DEHCShipChonkyCattle</tech>
+      <tech x="4.9" y="2.0">HCShipSurgeons</tech>
+      <tech x="4.9" y="3.0">HCXPMasterSurgeons</tech>
+      <tech x="4.9" y="5.0">HCXPAdvancedBalloon</tech>
+      <tech x="4.9" y="5.0">HCShipBalloons</tech>
+      <tech x="5.6" y="3.0">HCDonatarios</tech>
+      <tech x="5.6" y="4.0">DEHCShipCoveredWagonsAfrica</tech>
+      <tech x="6.5" y="1.0">HCExplorerPortuguese</tech>
+      <tech x="6.5" y="5.0">HCShipBandeirantes</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>Academy</name>
+    <visual>
+		<file>ambassadors\af_warrior_native.xml</file>
+		<bone>bone_academy</bone>
+		<animstatemachine>SM_IRO_WarLeader</animstatemachine>
+    </visual>
+    <uix>460</uix>
+    <uiy>125</uiy>
+	<camera>sioux\sioux_homecity_academy_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_academy_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>homecity\buildings_west\academy_icon</portrait>
+    <displaynamestringid>605871</displaynamestringid>
+    <rolloverstringid>25533</rolloverstringid>
+    <obtainabletechs>
+      <tech x="0.0" y="2.0">DEHCShipJavelinRidersRepeat1</tech>
+      <tech x="0.0" y="3.0">DEHCShipJavelinRiders2</tech>
+      <tech x="0.0" y="3.0">DEHCShipJavelinRiders1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRifleRidersRepeat1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRifleRiders1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRidersRepeat</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRiders1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRiders2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaLegionaries1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaLegionaries2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaLegionaries3</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaLegionaries4</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaSpearmen1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaSpearmen2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaSpearmen3</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaSpearmen4</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipOyoWarriors1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipOyoWarriors2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipOyoWarriorsRepeat</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaHunters1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaHunters2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaHuntersRepeat</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaCannoneers1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaCannoneers2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaCannoneers3</tech>
+      <tech x="0.0" y="3.0">HCYorubaJavelinDamage</tech>
+      <tech x="0.0" y="3.0">HCYorubaJavelinHitpoints</tech>
+      <tech x="0.0" y="3.0">HCYorubaJavelinCombat</tech>
+      <tech x="0.0" y="3.0">HCAfricansShipCapturedMortars1</tech>
+      <tech x="0.0" y="3.0">HCAfricansShipCapturedMortars2</tech>
+      <tech x="0.0" y="3.0">HCAfricansShipCapturedMortars3</tech>
+      <tech x="0.0" y="3.0">HCAfricansShipCapturedMortarsTeam</tech>
+      <tech x="0.0" y="3.0">HCYorubaAreOnaKakanfo</tech>
+      <tech x="0.0" y="3.0">HCYorubaBalogun</tech>
+      <tech x="0.0" y="3.0">HCYorubaKishiBussa</tech>
+      <tech x="0.0" y="3.0">HCYorubaIlorin</tech>
+      <tech x="0.0" y="3.0">HCYorubaSokoto</tech>
+      <tech x="0.0" y="3.0">HCYorubaSnyderRifles</tech>
+      <tech x="0.0" y="3.0">HCYorubaAgedengbe</tech>
+      <tech x="0.0" y="3.0">HCYorubaLabankaga</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="0.0" y="2.0">DEHCShipJavelinRidersRepeat1</tech>
+      <tech x="0.0" y="3.0">DEHCShipJavelinRiders2</tech>
+      <tech x="0.0" y="3.0">DEHCShipJavelinRiders1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRifleRidersRepeat1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRifleRiders1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRidersRepeat</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRiders1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaRiders2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaLegionaries1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaLegionaries2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaLegionaries3</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaLegionaries4</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaSpearmen1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaSpearmen2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaSpearmen3</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaSpearmen4</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipOyoWarriors1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipOyoWarriors2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipOyoWarriorsRepeat</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaHunters1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaHunters2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaHuntersRepeat</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaCannoneers1</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaCannoneers2</tech>
+      <tech x="0.0" y="3.0">HCYorubaShipYorubaCannoneers3</tech>
+      <tech x="0.0" y="3.0">HCYorubaJavelinDamage</tech>
+      <tech x="0.0" y="3.0">HCYorubaJavelinHitpoints</tech>
+      <tech x="0.0" y="3.0">HCYorubaJavelinCombat</tech>
+      <tech x="0.0" y="3.0">HCAfricansShipCapturedMortars1</tech>
+      <tech x="0.0" y="3.0">HCAfricansShipCapturedMortars2</tech>
+      <tech x="0.0" y="3.0">HCAfricansShipCapturedMortars3</tech>
+      <tech x="0.0" y="3.0">HCAfricansShipCapturedMortarsTeam</tech>
+      <tech x="0.0" y="3.0">HCYorubaAreOnaKakanfo</tech>
+      <tech x="0.0" y="3.0">HCYorubaBalogun</tech>
+      <tech x="0.0" y="3.0">HCYorubaKishiBussa</tech>
+      <tech x="0.0" y="3.0">HCYorubaIlorin</tech>
+      <tech x="0.0" y="3.0">HCYorubaSokoto</tech>
+      <tech x="0.0" y="3.0">HCYorubaSnyderRifles</tech>
+      <tech x="0.0" y="3.0">HCYorubaAgedengbe</tech>
+      <tech x="0.0" y="3.0">HCYorubaLabankaga</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>Cathedral</name>
+    <visual>
+	  <file>ambassadors\african_woman.xml</file>
+	  <bone>bone_cathedral</bone>
+	  <animstatemachine>SM_IRO_Shaman</animstatemachine>
+    </visual>
+    <uix>80</uix>
+    <uiy>475</uiy>
+	<camera>sioux\sioux_homecity_cathedral_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_cathedral_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>homecity\buildings_west\cathedral_icon</portrait>
+    <displaynamestringid>55272</displaynamestringid>
+    <rolloverstringid>25538</rolloverstringid>
+    <obtainabletechs>
+      <tech x="0.0" y="3.0">HCNativeTreaties</tech>
+      <tech x="0.0" y="2.0">HCYorubaEsusu</tech>
+      <tech x="0.0" y="3.0">HCYorubaWrestling</tech>
+      <tech x="0.0" y="5.0">HCYorubaMajele</tech>
+      <tech x="0.9" y="5.0">DEHCShipTradeCarts</tech>
+      <tech x="0.9" y="3.0">DEHCAdvancedPort</tech>
+      <tech x="1.6" y="3.0">HCYorubaIvoryCarvings</tech>
+      <tech x="0.9" y="6.0">HCYorubaLeatherworking</tech>
+      <tech x="1.6" y="5.0">HCYorubaMarketwomen</tech>
+      <tech x="2.5" y="1.0">DEHCMassLeviesAfrican</tech>
+      <tech x="2.5" y="3.0">DEHCFasterTrainingUnitsAfrican</tech>
+      <tech x="3.2" y="1.0">HCYorubaObaTownship</tech>
+      <tech x="3.2" y="1.0">HCYorubaIfaIfeDivination</tech>
+      <tech x="3.2" y="1.0">HCYorubaMythology</tech>
+      <tech x="3.2" y="1.0">HCYorubaExpertBlacksmithing</tech>
+      <tech x="3.2" y="1.0">DEHCAdvancedLivestockMarket</tech>
+      <tech x="3.2" y="5.0">DEHCShipCampWagonsRepeat2</tech>
+      <tech x="3.8" y="2.0">DEHCExtensiveFortificationsHausa</tech>
+      <tech x="3.9" y="1.0">HCYorubaEshuCharms</tech>
+      <tech x="3.9" y="2.0">DEHCExpandedTradingPost</tech>
+      <tech x="6.0" y="1.0">HCYorubaAbokeBadan</tech>
+      <tech x="6.7" y="1.0">HCYorubaZuluShipAfricanHealers1</tech>
+      <tech x="6.0" y="5.0">HCYorubaZuluShipAfricanHealers2</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="0.0" y="3.0">HCNativeTreaties</tech>
+      <tech x="0.0" y="2.0">HCYorubaEsusu</tech>
+      <tech x="0.0" y="3.0">HCYorubaWrestling</tech>
+      <tech x="0.0" y="5.0">HCYorubaMajele</tech>
+      <tech x="0.9" y="5.0">DEHCShipTradeCarts</tech>
+      <tech x="0.9" y="3.0">DEHCAdvancedPort</tech>
+      <tech x="1.6" y="3.0">HCYorubaIvoryCarvings</tech>
+      <tech x="0.9" y="6.0">HCYorubaLeatherworking</tech>
+      <tech x="1.6" y="5.0">HCYorubaMarketwomen</tech>
+      <tech x="2.5" y="1.0">DEHCMassLeviesAfrican</tech>
+      <tech x="2.5" y="3.0">DEHCFasterTrainingUnitsAfrican</tech>
+      <tech x="3.2" y="1.0">HCYorubaObaTownship</tech>
+      <tech x="3.2" y="1.0">HCYorubaIfaIfeDivination</tech>
+      <tech x="3.2" y="1.0">HCYorubaMythology</tech>
+      <tech x="3.2" y="1.0">HCYorubaExpertBlacksmithing</tech>
+      <tech x="3.2" y="1.0">DEHCAdvancedLivestockMarket</tech>
+      <tech x="3.2" y="5.0">DEHCShipCampWagonsRepeat2</tech>
+      <tech x="3.8" y="2.0">DEHCExtensiveFortificationsHausa</tech>
+      <tech x="3.9" y="1.0">HCYorubaEshuCharms</tech>
+      <tech x="3.9" y="2.0">DEHCExpandedTradingPost</tech>
+      <tech x="6.0" y="1.0">HCYorubaAbokeBadan</tech>
+      <tech x="6.7" y="1.0">HCYorubaZuluShipAfricanHealers1</tech>
+      <tech x="6.0" y="5.0">HCYorubaZuluShipAfricanHealers2</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>ManufacturingPlant</name>
+    <visual>
+	  <file>ambassadors\af_warrior_native_cold.xml</file>
+	  <bone>bone_plant</bone>
+	  <animstatemachine>SM_IRO_WiseWoman</animstatemachine>
+    </visual>
+    <uix>450</uix>
+    <uiy>275</uiy>
+	<camera>sioux\sioux_homecity_manufacturing_plant_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_plant_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>homecity\buildings_west\buildings_west\_icon</portrait>
+    <displaynamestringid>603154</displaynamestringid>
+    <rolloverstringid>25535</rolloverstringid>
+    <obtainabletechs>
+      <tech x="6.5" y="5.0">HCYorubaBasketry</tech>
+      <tech x="0.0" y="3.0">HCStonemasons</tech>
+      <tech x="0.9" y="1.0">HCFishMarket</tech>
+      <tech x="0.9" y="3.0">HCRenderingPlant</tech>
+      <tech x="0.9" y="5.0">HCSpawnFishingBoats</tech>
+      <tech x="0.9" y="7.0">HCXPWhaleOil</tech>
+      <tech x="1.8" y="3.0">HCSawmills</tech>
+      <tech x="1.8" y="5.0">HCExoticHardwoods</tech>
+      <tech x="2.7" y="1.0">DEHCIronmongerEthiopians</tech>
+      <tech x="2.7" y="3.0">HCYorubaTobaccoTrade</tech>
+      <tech x="2.7" y="3.0">DEHCHegemony</tech>
+      <tech x="2.7" y="5.0">HCExoticHardwoods</tech>
+      <tech x="2.7" y="5.0">HCSpiceTrade</tech>
+      <tech x="2.7" y="5.0">HCXPWoodcrafting</tech>
+      <tech x="2.7" y="7.0">HCYorubaOwoNina</tech>
+      <tech x="2.7" y="7.0">HCFurrier</tech>
+      <tech x="0.0" y="3.0">HCYorubaCocoaCrops</tech>
+      <tech x="2.7" y="7.0">DEHCKolaNutCultivation</tech>
+      <tech x="2.7" y="7.0">HCYorubaHerbalism</tech>
+      <tech x="2.7" y="7.0">HCYorubaAroAssociation</tech>
+      <tech x="3.6" y="3.0">HCSustainableAgriculture</tech>
+      <tech x="3.6" y="5.0">HCYorubaSwidden</tech>
+      <tech x="4.5" y="5.0">HCMedicine</tech>
+      <tech x="5.4" y="3.0">DEHCDraftOxen</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="6.5" y="5.0">HCYorubaBasketry</tech>
+      <tech x="0.0" y="3.0">HCStonemasons</tech>
+      <tech x="0.9" y="1.0">HCFishMarket</tech>
+      <tech x="0.9" y="3.0">HCRenderingPlant</tech>
+      <tech x="0.9" y="5.0">HCSpawnFishingBoats</tech>
+      <tech x="0.9" y="7.0">HCXPWhaleOil</tech>
+      <tech x="1.8" y="3.0">HCSawmills</tech>
+      <tech x="1.8" y="5.0">HCExoticHardwoods</tech>
+      <tech x="2.7" y="1.0">DEHCIronmongerEthiopians</tech>
+      <tech x="2.7" y="3.0">HCYorubaTobaccoTrade</tech>
+      <tech x="2.7" y="3.0">DEHCHegemony</tech>
+      <tech x="2.7" y="5.0">HCExoticHardwoods</tech>
+      <tech x="2.7" y="5.0">HCSpiceTrade</tech>
+      <tech x="2.7" y="5.0">HCXPWoodcrafting</tech>
+      <tech x="2.7" y="7.0">HCYorubaOwoNina</tech>
+      <tech x="2.7" y="7.0">HCFurrier</tech>
+      <tech x="0.0" y="3.0">HCYorubaCocoaCrops</tech>
+      <tech x="2.7" y="7.0">DEHCKolaNutCultivation</tech>
+      <tech x="2.7" y="7.0">HCYorubaHerbalism</tech>
+      <tech x="2.7" y="7.0">HCYorubaAroAssociation</tech>
+      <tech x="3.6" y="3.0">HCSustainableAgriculture</tech>
+      <tech x="3.6" y="5.0">HCYorubaSwidden</tech>
+      <tech x="4.5" y="5.0">HCMedicine</tech>
+      <tech x="5.4" y="3.0">DEHCDraftOxen</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <trainbuilding>1</trainbuilding>
+  </building>
+  <building>
+    <name>Dock</name>
+    <visual>
+      <file>ambassadors\af_warrior_native.xml</file>
+	  <bone>bone_dock</bone>
+	  <animstatemachine>SM_IRO_Messenger</animstatemachine>
+    </visual>
+    <uix>200</uix>
+    <uiy>250</uiy>
+	<camera>sioux\sioux_homecity_dock_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_dock_widescreencamera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>homecity\buildings_west\dock_icon</portrait>
+    <displaynamestringid>601714</displaynamestringid>
+    <rolloverstringid>35746</rolloverstringid>
+    <obtainabletechs>
+      <tech x="1.3" y="1.0">DEHCLoyalWarriors</tech>
+      <tech x="1.3" y="1.0">DEHCShipDesertWarriors</tech>
+      <tech x="1.3" y="1.0">HCZuluShipDesertWarriors</tech>
+      <tech x="1.3" y="1.0">DEHCShipDesertArchers</tech>
+      <tech x="1.3" y="1.0">HCZuluShipDesertArchers</tech>
+      <tech x="1.3" y="1.0">DEHCMercsCannoneers</tech>
+      <tech x="1.3" y="1.0">DEHCMercsCannoneers2</tech>
+      <tech x="1.3" y="1.0">DEHCMercsAskari</tech>
+      <tech x="1.3" y="1.0">DEHCShipBattleCanoesRepeat1</tech>
+      <tech x="1.3" y="1.0">DEHCShipBattleCanoes2</tech>
+      <tech x="1.3" y="1.0">DEHCShipBattleCanoes3</tech>
+      <tech x="1.3" y="1.0">DEHCShipBattleCanoesRepeat2</tech>
+      <tech x="1.3" y="1.0">DEHCShipCannonBoats1</tech>
+      <tech x="1.3" y="1.0">DEHCShipAfricanCanoes1</tech>
+      <tech x="1.3" y="1.0">DEHCShipMercWarDhow</tech>
+      <tech x="1.3" y="1.0">DEHCShipMercWarDhows2</tech>
+      <tech x="1.3" y="1.0">HCNavalCombat</tech>
+      <tech x="1.3" y="1.0">YPHCEuropeanCannons</tech>
+      <tech x="4.4" y="1.0">DEHCCanoeCrafting</tech>
+      <tech x="4.4" y="1.0">HCShipNupeAllies1</tech>
+      <tech x="4.4" y="1.0">HCShipNupeAllies2</tech>
+      <tech x="4.4" y="1.0">HCShipNupeAllies3</tech>
+      <tech x="4.4" y="1.0">HCAotWFulaniAllies1</tech>
+      <tech x="4.4" y="1.0">HCAotWFulaniAllies2</tech>
+      <tech x="4.4" y="1.0">HCAotWFulaniAlliesRepeat</tech>
+    </obtainabletechs>
+    <activetechs>
+      <tech x="1.3" y="1.0">DEHCLoyalWarriors</tech>
+      <tech x="1.3" y="1.0">DEHCShipDesertWarriors</tech>
+      <tech x="1.3" y="1.0">HCZuluShipDesertWarriors</tech>
+      <tech x="1.3" y="1.0">DEHCShipDesertArchers</tech>
+      <tech x="1.3" y="1.0">HCZuluShipDesertArchers</tech>
+      <tech x="1.3" y="1.0">DEHCMercsCannoneers</tech>
+      <tech x="1.3" y="1.0">DEHCMercsCannoneers2</tech>
+      <tech x="1.3" y="1.0">DEHCMercsAskari</tech>
+      <tech x="1.3" y="1.0">DEHCShipBattleCanoesRepeat1</tech>
+      <tech x="1.3" y="1.0">DEHCShipBattleCanoes2</tech>
+      <tech x="1.3" y="1.0">DEHCShipBattleCanoes3</tech>
+      <tech x="1.3" y="1.0">DEHCShipBattleCanoesRepeat2</tech>
+      <tech x="1.3" y="1.0">DEHCShipCannonBoats1</tech>
+      <tech x="1.3" y="1.0">DEHCShipAfricanCanoes1</tech>
+      <tech x="1.3" y="1.0">DEHCShipMercWarDhow</tech>
+      <tech x="1.3" y="1.0">DEHCShipMercWarDhows2</tech>
+      <tech x="1.3" y="1.0">HCNavalCombat</tech>
+      <tech x="1.3" y="1.0">YPHCEuropeanCannons</tech>
+      <tech x="4.4" y="1.0">DEHCCanoeCrafting</tech>
+      <tech x="4.4" y="1.0">HCShipNupeAllies1</tech>
+      <tech x="4.4" y="1.0">HCShipNupeAllies2</tech>
+      <tech x="4.4" y="1.0">HCShipNupeAllies3</tech>
+      <tech x="4.4" y="1.0">HCAotWFulaniAllies1</tech>
+      <tech x="4.4" y="1.0">HCAotWFulaniAllies2</tech>
+      <tech x="4.4" y="1.0">HCAotWFulaniAlliesRepeat</tech>
+    </activetechs>
+    <validunits>
+    </validunits>
+    <units>
+    </units>
+    <trainbuilding>1</trainbuilding>
+  </building>
+	<building>
+		<name>Customization</name>
+		<camera>spanish\spanish_homecity_camera.cam</camera>
+		<widescreencamera>spanish\spanish_homecity_widescreencamera.cam</widescreencamera>
+		<unlocklevel>0</unlocklevel>
+		<portrait>homecity\buildings_west\dock_icon</portrait>
+		<displaynamestringid>24966</displaynamestringid>
+		<rolloverstringid>25540</rolloverstringid>
+		<customizationbuilding>1</customizationbuilding>
+	</building>
+	<waypoints>
+		<waypoint>
+			<bone>bone_pathnode01</bone>
+			<exit>1</exit>
+			<dock>1</dock>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode02</bone>
+			<exit>1</exit>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode03</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode04</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode05</bone>
+			<exit>1</exit>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode06</bone>
+			<exit>1</exit>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode07</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_shipment_start01</bone>
+			<shipmentstart>1</shipmentstart>
+		</waypoint>
+		<waypoint>
+			<bone>bone_shipment_start02</bone>
+			<shipmentstart>1</shipmentstart>
+		</waypoint>
+		<waypoint>
+			<bone>bone_shipment_start03</bone>
+			<shipmentstart>1</shipmentstart>
+		</waypoint>
+		<waypoint>
+			<bone>bone_shipment_end</bone>
+			<shipmentend>1</shipmentend>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode08</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode09</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode10</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode11</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode12</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode13</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode14</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode15</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode16</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode17</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode18</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode19</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode20</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode21</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode22</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode23</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode24</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode25</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_pathnode26</bone>
+			<performancearea>1</performancearea>
+		</waypoint>
+		<waypoint>
+			<bone>bone_buffalo1</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_buffalo03</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_buffalo04</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_01</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_02</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_03</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_04</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_05</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_06</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_07</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_08</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_09</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_10</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_11</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_12</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_13</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_14</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_15</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_16</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_17</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_18</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_19</bone>
+		</waypoint>
+		<waypoint>
+			<bone>bone_dogpath_20</bone>
+		</waypoint>
+	</waypoints>
+	<obtainableprops>
+		<prop>City_Talk</prop>
+		<prop>Lakota_Daytime</prop>
+		<prop>Lakota_Sunrise</prop>
+		<prop>Lakota_Night</prop>
+		<prop>lakota_workstation</prop>
+		<prop>Lakota_Horses</prop>
+		<prop>Lakota_Fauna</prop>
+		<prop>lakota_foxes</prop>
+		<prop>Lakota_Fireflies</prop>
+	</obtainableprops>
+</homecity>

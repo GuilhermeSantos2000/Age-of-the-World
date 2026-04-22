@@ -1,0 +1,13 @@
+<unittypesmods>
+  <unittype>AutoGatherBoostable</unittype>
+  <unittype>AbstractMoai</unittype>
+  <unittype>AbstractGranary</unittype>
+  <unittype>AbstractOutlawAgeUp</unittype>
+  <unittype>HealedInCombat</unittype>
+  <unittype>AbstractHuntablePen</unittype>
+  <unittype>AbstractLivestockBuilding</unittype>
+  <unittype>AbstractMission</unittype>
+  <unittype>ZuluMatriarchAge2</unittype>
+  <unittype>ZuluMatriarchAge3</unittype>
+  <unittype>AbstractPeasant</unittype>
+</unittypesmods>
