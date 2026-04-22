@@ -1,0 +1,92 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\shaman\textures\shaman_mata_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_mata_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\tupi_shaman_matA_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_mata_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\shaman\textures\shaman_mata_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_mata_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\tupi_shaman_matb_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\tupi\shaman_gear"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\tupi_shaman_matB_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\tupi\shaman_gear"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\shaman\textures\shaman_matb_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

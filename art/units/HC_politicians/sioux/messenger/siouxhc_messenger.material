@@ -1,0 +1,78 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matA_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matA_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matA_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matA_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matC_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matC_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matC_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matC_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matC_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matC_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matB_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\messenger\textures\siouxhc_messenger_matD_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+</material>

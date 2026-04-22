@@ -1,0 +1,88 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_mata_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_mata_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\tupi_chief_matA_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_mata_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_mata_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_mata_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_matb_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\tupi_chief_matB_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_matb_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_matb_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\tupi_chief_matB_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_matb_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matb_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_matc_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matc_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matc_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_matc_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matc_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matc_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_matc_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matc_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matc_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\hc_politicians\sioux\chief\textures\chief_matc_BaseColor"/>
+			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matc_Normals"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matc_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+</material>
