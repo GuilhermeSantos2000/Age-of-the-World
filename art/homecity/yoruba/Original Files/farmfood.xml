@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>Bone_attack</definebone>
+	<submodel>
+		sub_construction_stage_01
+		<component>
+			construction_stage_01
+			<assetreference type="GrannyModel">
+				<file>buildings\constructions\nat_2x2_stage1</file>
+			</assetreference>
+			<decal>
+				<effecttype>bump</effecttype>
+				<texture>buildings\mill\farmland</texture>
+				<selectedtexture>shadows_selections\selection_square_128x128</selectedtexture>
+				<bumptexture>buildings\mill\farmland_bump</bumptexture>
+				<width>14.00</width>
+				<height>14.00</height>
+			</decal>
+		</component>
+		<anim>
+			Idle
+			<component>construction_stage_01</component>
+		</anim>
+	</submodel>
+	<submodel>
+		sub_construction_stage_02
+		<attachment>
+			post1
+			<component>
+				post1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\post1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>post1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			post2
+			<component>
+				post2
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\post2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>post2</component>
+			</anim>
+		</attachment>
+		<component>
+			construction_stage_02
+			<assetreference type="GrannyModel">
+				<file>buildings\constructions\nat_2x2_stage2</file>
+			</assetreference>
+			<attach a="post1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="post2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<decal>
+				<effecttype>bump</effecttype>
+				<texture>buildings\mill\farmland</texture>
+				<selectedtexture>shadows_selections\selection_square_128x128</selectedtexture>
+				<bumptexture>buildings\mill\farmland_bump</bumptexture>
+				<width>14.00</width>
+				<height>14.00</height>
+			</decal>
+		</component>
+		<anim>
+			Idle
+			<component>construction_stage_02</component>
+		</anim>
+	</submodel>
+	<submodel>
+		sub_construction_stage_03
+		<attachment>
+			plantscon1
+			<include>buildings\yoruba_field\plantscon1\plants.xml</include>
+		</attachment>
+		<attachment>
+			plantscon2
+			<include>buildings\yoruba_field\plantscon2\plants.xml</include>
+		</attachment>
+		<attachment>
+			post1
+			<component>
+				post1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\post1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>post1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			post2
+			<component>
+				post2
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\post2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>post2</component>
+			</anim>
+		</attachment>
+		<attachment>
+			wires1
+			<component>
+				wires1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\wires1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>wires1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			wires2
+			<component>
+				wires2
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\wires2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>wires2</component>
+			</anim>
+		</attachment>
+		<component>
+			construction_stage_03
+			<assetreference type="GrannyModel">
+				<file>buildings\constructions\nat_2x2_stage2</file>
+			</assetreference>
+			<attach a="plantscon1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="plantscon2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="post1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="post2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="wires1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="wires2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<decal>
+				<effecttype>bump</effecttype>
+				<texture>buildings\asian_civs\spc\aztec_farm\farm_ground</texture>
+				<selectedtexture>shadows_selections\selection_square_128x128</selectedtexture>
+				<bumptexture>buildings\asian_civs\spc\aztec_farm\farm_ground_bump</bumptexture>
+				<width>14.00</width>
+				<height>14.00</height>
+			</decal>
+		</component>
+		<anim>
+			Idle
+			<component>construction_stage_03</component>
+		</anim>
+	</submodel>
+	<submodel>
+		yorubafarm
+		<attachment>
+			cotton
+			<include>buildings\yoruba_field\cotton.xml</include>
+		</attachment>
+		<attachment>
+			tree1
+			<include>buildings\yoruba_field\tree1\tree.xml</include>
+		</attachment>
+		<attachment>
+			tree2
+			<include>buildings\yoruba_field\tree2\tree.xml</include>
+		</attachment>
+		<attachment>
+			tree3
+			<include>buildings\yoruba_field\tree3\tree.xml</include>
+		</attachment>
+		<attachment>
+			tree4
+			<include>buildings\yoruba_field\tree4\tree.xml</include>
+		</attachment>
+		<attachment>
+			tree5
+			<include>buildings\yoruba_field\tree5\tree.xml</include>
+		</attachment>
+		<attachment>
+			tree6
+			<include>buildings\yoruba_field\tree6\tree.xml</include>
+		</attachment>
+		<attachment>
+			chicken1
+			<include>buildings\yoruba_field\chicken1\chicken.xml</include>
+		</attachment>
+		<attachment>
+			chicken2
+			<include>buildings\yoruba_field\chicken2\chicken.xml</include>
+		</attachment>
+		<attachment>
+			chicken3
+			<include>buildings\yoruba_field\chicken3\chicken.xml</include>
+		</attachment>
+		<attachment>
+			chicken4
+			<include>buildings\yoruba_field\chicken4\chicken.xml</include>
+		</attachment>
+		<attachment>
+			chicken5
+			<include>buildings\yoruba_field\chicken5\chicken.xml</include>
+		</attachment>
+		<attachment>
+			plants1
+			<include>buildings\yoruba_field\plants1\plants.xml</include>
+		</attachment>
+		<attachment>
+			plants2
+			<include>buildings\yoruba_field\plants2\plants.xml</include>
+		</attachment>
+		<attachment>
+			hay
+			<component>
+				hay
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\hay</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>hay</component>
+			</anim>
+		</attachment>
+		<attachment>
+			wires1
+			<component>
+				wires1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\wires1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>wires1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			banners1
+			<component>
+				banners1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\banners1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>banners1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			post1
+			<component>
+				post1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\post1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>post1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			wires2
+			<component>
+				wires2
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\wires2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>wires2</component>
+			</anim>
+		</attachment>
+		<attachment>
+			banners2
+			<component>
+				banners2
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\banners2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>banners2</component>
+			</anim>
+		</attachment>
+		<attachment>
+			post2
+			<component>
+				post2
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\post2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>post2</component>
+			</anim>
+		</attachment>
+		<attachment>
+			bucket1
+			<component>
+				bucket1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\bucket1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>bucket1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			bucket2
+			<component>
+				bucket2
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\bucket2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>bucket2</component>
+			</anim>
+		</attachment>
+		<attachment>
+			bucket3
+			<component>
+				bucket3
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\bucket3</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>bucket3</component>
+			</anim>
+		</attachment>
+		<attachment>
+			bucket4
+			<component>
+				bucket4
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\bucket4</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>bucket4</component>
+			</anim>
+		</attachment>
+		<attachment>
+			bucket5
+			<component>
+				bucket5
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_field\bucket5</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>bucket5</component>
+			</anim>
+		</attachment>
+		<attachment>
+			collapse_smoke
+			<component>
+				collapse_smoke
+				<assetreference type="popcornFx">
+					<file>smoke\collapse_smoke_3x3.pkfx</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>collapse_smoke</component>
+			</anim>
+		</attachment>
+		<component>
+			Food
+			<assetreference type="GrannyModel">
+				<file>buildings\native_settlement\africa\nafrica_tent_d</file>
+			</assetreference>
+			<attach a="post1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="banners1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="wires1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="post2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="banners2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="wires2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="tree1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="tree2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="tree3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="tree4" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="tree5" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="tree6" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="chicken1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+			<attach a="chicken2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+			<attach a="chicken3" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+			<attach a="chicken4" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+			<attach a="chicken5" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+			<attach a="plants1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="plants2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="hay" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<decal>
+				<effecttype>bump</effecttype>
+				<texture>buildings\asian_civs\spc\aztec_farm\farm_ground</texture>
+				<selectedtexture>shadows_selections\selection_square_128x128</selectedtexture>
+				<bumptexture>buildings\asian_civs\spc\aztec_farm\farm_ground_bump</bumptexture>
+				<width>14.00</width>
+				<height>14.00</height>
+			</decal>
+		</component>
+		<component>
+			Coin
+			<assetreference type="GrannyModel">
+				<file>buildings\native_settlement\africa\nafrica_tent_d</file>
+			</assetreference>
+			<attach a="post1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="banners1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="wires1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="post2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="banners2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="wires2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="cotton" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="bucket1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="bucket2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="bucket3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="bucket4" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="bucket5" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<decal>
+				<effecttype>bump</effecttype>
+				<texture>buildings\plantation\EAST\age2\east_plantation_age2_ground</texture>
+				<selectedtexture>shadows_selections\selection_square_128x128</selectedtexture>
+				<bumptexture>shadows_selections\flat_normal_black_spec</bumptexture>
+				<width>14.00</width>
+				<height>14.00</height>
+			</decal>
+		</component>
+		<anim>
+			Death
+			<component>Food</component>
+			<attach a="collapse_smoke" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		</anim>
+		<anim>
+			DeathFood
+			<component>Food</component>
+			<attach a="collapse_smoke" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		</anim>
+		<anim>
+			DeathCoin
+			<component>Coin</component>
+			<attach a="collapse_smoke" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		</anim>
+		<anim>
+			Idle
+			<component>Food</component>
+		</anim>
+		<anim>
+			IdleFood
+			<component>Food</component>
+		</anim>
+		<anim>
+			IdleCoin
+			<component>Coin</component>
+		</anim>
+	</submodel>
+	<component>
+		yorubafield
+		<logic type="BuildingCompletion">
+			<p0>
+				<submodelref ref="sub_construction_stage_01"/>
+			</p0>
+			<p33>
+				<submodelref ref="sub_construction_stage_02"/>
+			</p33>
+			<p66>
+				<submodelref ref="sub_construction_stage_03"/>
+			</p66>
+			<p100>
+				<submodelref ref="yorubafarm"/>
+			</p100>
+		</logic>
+	</component>
+	<anim>
+		Idle
+		<component>yorubafield</component>
+	</anim>
+	<anim>
+		IdleFood
+		<component>yorubafield</component>
+	</anim>
+	<anim>
+		IdleCoin
+		<component>yorubafield</component>
+	</anim>
+	<anim>
+		DeathFood
+		<component>yorubafield</component>
+	</anim>
+	<anim>
+		DeathCoin
+		<component>yorubafield</component>
+	</anim>
+	<anim>
+		Death
+		<component>yorubafield</component>
+	</anim>
+</animfile>

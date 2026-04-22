@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\hc_drum_large\textures\drum_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\hc_drum_large\textures\drum_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\hc_drum_large\textures\drum_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\hc_drum_large\textures\drum_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\hc_drum_large\textures\drum_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\hc_drum_large\textures\drum_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

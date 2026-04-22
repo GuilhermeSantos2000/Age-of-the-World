@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		jar_c
+		<assetreference type="GrannyModel">
+			<file>homecity\iroquois\props\jar_c</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>jar_c</component>
+	</anim>
+</animfile>

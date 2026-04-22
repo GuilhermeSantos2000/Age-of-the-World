@@ -1,0 +1,4 @@
+<animfile>
+  <component>the_ground<logic type="Variation"><variationid0><assetreference type="GrannyModel"><file>homecity\sioux\sioux_ground\distant_ground</file></assetreference></variationid0><variationid1><assetreference type="GrannyModel"><file>homecity\sioux\sioux_ground\distant_ground</file><materialvariant index="1"></materialvariant></assetreference></variationid1></logic></component>
+  <anim>Idle<component>the_ground</component></anim>
+</animfile>

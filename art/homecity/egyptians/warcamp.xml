@@ -1,0 +1,8 @@
+<animfile>
+  <definebone>warcamp</definebone>
+  <attachment>warcamp<include>buildings\egyptian_war_camp\egyptian_war_camp.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\egyptians\warcampattachment_Model</file></assetreference><attach a="warcamp" frombone="MASTER" tobone="warcamp" syncanims="1"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>
+  
+  

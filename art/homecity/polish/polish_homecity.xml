@@ -1,0 +1,57 @@
+<animfile>
+  <definebone>bone_main</definebone>
+  <definebone>bone_market</definebone>
+  <definebone>bone_academy</definebone>
+  <definebone>bone_cathedral</definebone>
+  <definebone>bone_manufacturing_plant</definebone>
+  <definebone>bone_dock</definebone>
+  <definebone>bone_guard</definebone>
+  <definebone>bone_pathnode00</definebone>
+  <definebone>bone_pathnode01</definebone>
+  <definebone>bone_pathnode02</definebone>
+  <definebone>bone_pathnode03</definebone>
+  <definebone>bone_pathnode04</definebone>
+  <definebone>bone_pathnode05</definebone>
+  <definebone>bone_pathnode06</definebone>
+  <definebone>bone_pathnode07</definebone>
+  <definebone>bone_pathnode08</definebone>
+  <definebone>bone_pathnode09</definebone>
+  <definebone>bone_pathnode10</definebone>
+  <definebone>bone_pathnode11</definebone>
+  <definebone>bone_pathnode12</definebone>
+  <definebone>bone_pathnode13</definebone>
+  <definebone>bone_pathnode14</definebone>
+  <definebone>bone_shipment_start</definebone>
+  <definebone>bone_shipment_end</definebone>
+  <definebone>bone_ship</definebone>
+  <definebone>bone_fishingboat1</definebone>
+  <definebone>bone_fishingboat2</definebone>
+  <definebone>bone_fishingboat3</definebone>
+  <definebone>bone_fishingboat4</definebone>
+  <definebone>bone_fishingboat5</definebone>
+  <definebone>bone_fishingboat6</definebone>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_tree3</definebone>
+  <definebone>bone_tree4</definebone>
+  <definebone>bone_tree5</definebone>
+  <definebone>bone_tree6</definebone>
+  <definebone>bone_tree7</definebone>
+  <definebone>bone_tree8</definebone>
+  <definebone>bone_tree9</definebone>
+  <definebone>bone_tree10</definebone>
+  <definebone>bone_tree11</definebone>
+  <definebone>bone_tree12</definebone>
+  <definebone>bone_tree13</definebone>
+  <definebone>bone_tree14</definebone>
+  <attachment>guard<component>guard<assetreference type="GrannyModel"><file>units\infantry_ranged\musketeer\musketeer_1age</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>animation_library\range\volley\volley_standing_idle</file></assetreference><component>guard</component></anim></attachment>
+  <attachment>tree1<component>tree1<assetreference type="GrannyModel"><file>terrain\trees\tree_homecity_british_01</file></assetreference></component><anim>Idle<component>tree1</component></anim></attachment>
+  <attachment>tree2<component>tree2<assetreference type="GrannyModel"><file>terrain\trees\tree_homecity_german_02</file></assetreference></component><anim>Idle<component>tree2</component></anim></attachment>
+  <attachment>fishing_boat<component>fishing_boat<assetreference type="GrannyModel"><file>homecity\finnish\fishing_ship</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>units\naval\fishing_ship\fishing_ship_walk</file></assetreference><component>fishing_boat</component></anim></attachment>
+  <attachment>filler_houses<component>filler_houses<assetreference type="GrannyModel"><file>homecity\polish\polish_filler_buildings</file></assetreference></component><anim>Idle<component>filler_houses</component></anim></attachment>
+  <attachment>dock<component>dock<assetreference type="GrannyModel"><file>homecity\polish\polish_dock</file></assetreference></component><anim>Idle<component>dock</component></anim></attachment>
+  <attachment>wall<component>wall<assetreference type="GrannyModel"><file>homecity\polish\polish_wall</file></assetreference></component><anim>Idle<component>wall</component></anim></attachment>
+  <attachment>props<component>props<assetreference type="GrannyModel"><file>homecity\polish\polish_props</file></assetreference></component><anim>Idle<component>props</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\polish\polish_ground_Model</file></assetreference><attach a="wall" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="filler_houses" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="props" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="guard" frombone="MASTER" tobone="bone_guard" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree10" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree11" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree12" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree13" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree14" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

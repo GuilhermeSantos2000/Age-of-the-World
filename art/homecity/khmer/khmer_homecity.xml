@@ -1,0 +1,46 @@
+<animfile>
+  <definebone>tree1</definebone>
+  <definebone>tree2</definebone>
+  <definebone>tree3</definebone>
+  <definebone>tree4</definebone>
+  <definebone>tree5</definebone>
+  <definebone>tree6</definebone>
+  <definebone>tree7</definebone>
+  <definebone>tree8</definebone>
+  <definebone>tree9</definebone>
+  <definebone>tree10</definebone>
+  <definebone>tree11</definebone>
+  <definebone>tree12</definebone>
+  <definebone>tree13</definebone>
+  <definebone>tree14</definebone>
+  <definebone>tree15</definebone>
+  <definebone>tree16</definebone>
+  <definebone>tree17</definebone>
+  <definebone>tree18</definebone>
+  <definebone>tree19</definebone>
+  <definebone>tree20</definebone>
+  <definebone>tree21</definebone>
+  <definebone>tree22</definebone>
+  <definebone>tree23</definebone>
+  <definebone>tree24</definebone>
+  <definebone>tree25</definebone>
+  <definebone>tree26</definebone>
+  <definebone>tree27</definebone>
+  <definebone>tree28</definebone>
+  <definebone>tree29</definebone>
+  <definebone>tree30</definebone>
+  <attachment>guy<include>buildings\native_settlement\sm_jesuit_guy.xml</include></attachment>
+  <attachment>props<include>homecity\khmer\props.xml</include></attachment>
+  <attachment>tree1<component>tree1<assetreference type="GrannyModel"><file>terrain\trees\tree_palm1_a</file></assetreference></component><anim>Idle<component>tree1</component></anim></attachment>
+  <attachment>tree2<component>tree2<assetreference type="GrannyModel"><file>terrain\trees\tree_palm1_b</file></assetreference></component><anim>Idle<component>tree2</component></anim></attachment>
+  <attachment>tree3<component>tree3<assetreference type="GrannyModel"><file>terrain\trees\tree_palm1_c</file></assetreference></component><anim>Idle<component>tree3</component></anim></attachment>
+  <attachment>tree4<component>tree4<assetreference type="GrannyModel"><file>terrain\trees\tree_palm_a</file></assetreference></component><anim>Idle<component>tree4</component></anim></attachment>
+  <attachment>tree5<component>tree5<assetreference type="GrannyModel"><file>terrain\trees\tree_palm_b</file></assetreference></component><anim>Idle<component>tree5</component></anim></attachment>
+  <attachment>tree6<component>tree6<assetreference type="GrannyModel"><file>terrain\trees\tree_palm_c</file></assetreference></component><anim>Idle<component>tree6</component></anim></attachment>
+  <attachment>khmerground<component>khmerground<assetreference type="GrannyModel"><file>homecity\khmer\khmerground_Model</file></assetreference></component><anim>Idle<component>khmerground</component></anim></attachment>
+  <attachment>houses1_Model<component>houses1_Model<assetreference type="GrannyModel"><file>homecity\khmer\houses1_Model</file></assetreference></component><anim>Idle<component>houses1_Model</component></anim></attachment>
+  <attachment>houses2_Model<component>houses2_Model<assetreference type="GrannyModel"><file>homecity\khmer\houses2_Model</file></assetreference></component><anim>Idle<component>houses2_Model</component></anim></attachment>
+  <attachment>houses4_Model<component>houses4_Model<assetreference type="GrannyModel"><file>homecity\khmer\houses4_Model</file></assetreference></component><anim>Idle<component>houses4_Model</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\khmer\khmerattachment_Model</file></assetreference><attach a="props" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="khmerground" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="houses1_Model" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="houses2_Model" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="houses4_Model" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="tree1" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="tree2" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="tree3" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="tree4" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="tree5" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="tree6" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="tree7" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="tree8" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="tree9" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="tree10" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="tree11" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="tree12" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="tree13" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="tree14" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="tree15" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="tree16" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="tree17" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="tree18" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="tree19" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="tree20" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="tree21" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="tree22" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="tree23" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="tree24" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="tree25" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="tree26" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="tree27" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="tree28" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="tree29" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="tree30" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

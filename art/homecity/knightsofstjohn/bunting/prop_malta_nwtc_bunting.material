@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\bunting\prop_bunting02_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="textures\bunting\prop_bunting01_mata_normals">
+      </texture>
+      <texture name="Masks" override="textures\bunting\prop_bunting01_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

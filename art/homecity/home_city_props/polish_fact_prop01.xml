@@ -1,0 +1,4 @@
+<animfile>
+  <component>spn_bunting<assetreference type="GrannyModel"><file>homecity\polish\bunting\prop_polish_plant_bunting</file></assetreference></component>
+  <anim>Idle<component>spn_bunting</component></anim>
+</animfile>

@@ -1,0 +1,4 @@
+<animfile>
+  <component>moroccanwater<assetreference type="GrannyModel"><file>homecity\moroccans\water_Model</file></assetreference></component>
+  <anim>Idle<component>moroccanwater</component></anim>
+</animfile>

@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_bush1</definebone>
+	<definebone>bone_bush2</definebone>
+	<definebone>bone_VillagerPicking1</definebone>
+	<definebone>bone_VillagerSowing1</definebone>
+	<definebone>bone_cow1</definebone>
+	<definebone>bone_cow2</definebone>
+	<definebone>bone_cow3</definebone>
+	<definebone>bone_cow4</definebone>
+	<definebone>bone_cowvillagerfemale1</definebone>
+	<definebone>bone_cowvillagerfemale2</definebone>
+	<definebone>bone_cowvillagermale1</definebone>
+	<definebone>bone_cowvillagermale2</definebone>
+	<definebone>bone_tree1</definebone>
+	<definebone>bone_tree2</definebone>
+	<definebone>bone_tree3</definebone>
+	<definebone>bone_tree4</definebone>
+	<definebone>bone_tree5</definebone>
+	<definebone>bone_tree6</definebone>
+	<definebone>bone_tree7</definebone>
+	<definebone>bone_tree8</definebone>
+	<definebone>bone_tree9</definebone>
+	<definebone>bone_tree10</definebone>
+	<definebone>bone_tree11</definebone>
+	<definebone>bone_tree12</definebone>
+	<definebone>bone_tree13</definebone>
+	<definebone>bone_tree14</definebone>
+	<definebone>bone_tree15</definebone>
+	<definebone>bone_tree16</definebone>
+	<definebone>bone_tree17</definebone>
+	<definebone>bone_tree18</definebone>
+	<definebone>bone_tree19</definebone>
+	<definebone>bone_tree20</definebone>
+	<definebone>bone_tree21</definebone>
+	<definebone>bone_tree22</definebone>
+	<definebone>bone_tree23</definebone>
+	<definebone>bone_tree24</definebone>
+	<definebone>bone_tree25</definebone>
+	<definebone>bone_tree26</definebone>
+	<definebone>bone_tree27</definebone>
+	<definebone>bone_tree28</definebone>
+	<definebone>bone_tree29</definebone>
+	<definebone>bone_tree30</definebone>
+	<definebone>bone_tree31</definebone>
+	<definebone>bone_tree32</definebone>
+	<definebone>bone_tree33</definebone>
+	<definebone>bone_tree34</definebone>
+	<definebone>bone_tree35</definebone>
+	<definebone>bone_tree36</definebone>
+	<definebone>bone_tree37</definebone>
+	<definebone>bone_tree38</definebone>
+	<definebone>bone_underbrush1</definebone>
+	<definebone>bone_underbrush2</definebone>
+	<definebone>bone_underbrush3</definebone>
+	<definebone>bone_underbrush4</definebone>
+	<definebone>bone_underbrush5</definebone>
+	<definebone>bone_underbrush6</definebone>
+	<definebone>bone_underbrush7</definebone>
+	<definebone>bone_underbrush8</definebone>
+	<definebone>bone_underbrush9</definebone>
+	<definebone>bone_woodcrate1</definebone>
+	<definebone>bone_woodcrate2</definebone>
+	<definebone>bone_foodcrate</definebone>
+	<definebone>bone_shipment_start</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<attachment>
+		cowvillagermale
+		<include>homecity\zulu\cowvillagermale.xml</include>
+	</attachment>
+	<attachment>
+		cowvillagerfemale
+		<include>homecity\zulu\cowvillagerfemale.xml</include>
+	</attachment>
+	<attachment>
+		underbrush
+		<component>
+			underbrush
+			<assetreference type="GrannyModel">
+				<file>terrain\underbrush\underbrush_lake_bush1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>underbrush</component>
+		</anim>
+	</attachment>
+	<attachment>
+		woodcrate1
+		<component>
+			woodcrate1
+			<assetreference type="GrannyModel">
+				<file>buildings\native_civs\props_colony\nat_wood_crates_large_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>woodcrate1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		woodcrate2
+		<component>
+			woodcrate2
+			<assetreference type="GrannyModel">
+				<file>buildings\native_civs\props_colony\nat_wood_crates_large_b</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>woodcrate2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		foodcrate
+		<component>
+			foodcrate
+			<assetreference type="GrannyModel">
+				<file>buildings\native_civs\props_colony\nat_food_crates_large_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>foodcrate</component>
+		</anim>
+	</attachment>
+	<attachment>
+		villagerpicking1
+		<include>homecity\zulu\villagerpicking1.xml</include>
+	</attachment>
+	<attachment>
+		villagersowing1
+		<include>homecity\zulu\villagersowing1.xml</include>
+	</attachment>
+	<attachment>
+		bush
+		<include>terrain\tree_berrybush.xml</include>
+	</attachment>
+	<attachment>
+		cow
+		<include>units\animals\nguni_cow\nguni_cow.xml</include>
+	</attachment>
+	<attachment>
+		tree1
+		<component>
+			tree1
+			<assetreference type="GrannyModel">
+				<file>terrain\trees\tree_acacia_c</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>tree1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		tree2
+		<component>
+			tree2
+			<assetreference type="GrannyModel">
+				<file>terrain\trees\tree_doum_palm_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>tree2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		zulu_ground
+		<component>
+			zulu_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\zulu\zulu_ground_Model</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>zulu_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		iqukwanes
+		<component>
+			iqukwanes
+			<assetreference type="GrannyModel">
+				<file>homecity\zulu\iqukwanes</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>iqukwanes</component>
+		</anim>
+	</attachment>
+	<attachment>
+		iqukwanes_distant
+		<component>
+			iqukwanes_distant
+			<assetreference type="GrannyModel">
+				<file>homecity\zulu\iqukwanes_distant</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>iqukwanes_distant</component>
+		</anim>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\zulu\attachment_Model</file>
+		</assetreference>
+		<attach a="iqukwanes" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="iqukwanes_distant" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="zulu_ground" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="bush" frombone="MASTER" tobone="bone_bush1" syncanims="1"/>
+		<attach a="bush" frombone="MASTER" tobone="bone_bush2" syncanims="1"/>
+		<attach a="villagerpicking1" frombone="MASTER" tobone="bone_VillagerPicking1" syncanims="1"/>
+		<attach a="villagersowing1" frombone="MASTER" tobone="bone_VillagerSowing1" syncanims="1"/>
+		<attach a="cowvillagermale" frombone="MASTER" tobone="bone_cowvillagermale1" syncanims="1"/>
+		<attach a="cowvillagermale" frombone="MASTER" tobone="bone_cowvillagermale2" syncanims="1"/>
+		<attach a="cowvillagerfemale" frombone="MASTER" tobone="bone_cowvillagerfemale1" syncanims="1"/>
+		<attach a="cowvillagerfemale" frombone="MASTER" tobone="bone_cowvillagerfemale2" syncanims="1"/>
+		<attach a="cow" frombone="MASTER" tobone="bone_cow1" syncanims="1"/>
+		<attach a="cow" frombone="MASTER" tobone="bone_cow2" syncanims="1"/>
+		<attach a="cow" frombone="MASTER" tobone="bone_cow3" syncanims="1"/>
+		<attach a="cow" frombone="MASTER" tobone="bone_cow4" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree1" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree2" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree3" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree4" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree5" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree6" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree7" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree8" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree9" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree10" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree11" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree12" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree13" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree14" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree15" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree16" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree17" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree18" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree19" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree20" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree21" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree22" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree23" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree24" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree25" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree26" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree27" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree28" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree29" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree30" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree31" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree32" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree33" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree34" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree35" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree36" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="bone_tree37" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="bone_tree38" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush1" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush2" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush3" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush4" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush5" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush6" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush7" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush8" syncanims="1"/>
+		<attach a="underbrush" frombone="MASTER" tobone="bone_underbrush9" syncanims="1"/>
+		<attach a="woodcrate1" frombone="MASTER" tobone="bone_woodcrate1" syncanims="1"/>
+		<attach a="woodcrate2" frombone="MASTER" tobone="bone_woodcrate2" syncanims="1"/>
+		<attach a="foodcrate" frombone="MASTER" tobone="bone_foodcrate" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

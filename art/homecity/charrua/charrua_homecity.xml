@@ -1,0 +1,64 @@
+<animfile>
+  <definebone>bone_dogpath_01</definebone>
+  <definebone>bone_dogpath_02</definebone>
+  <definebone>bone_dogpath_03</definebone>
+  <definebone>bone_dogpath_04</definebone>
+  <definebone>bone_dogpath_05</definebone>
+  <definebone>bone_dogpath_06</definebone>
+  <definebone>bone_dogpath_07</definebone>
+  <definebone>bone_dogpath_08</definebone>
+  <definebone>bone_dogpath_09</definebone>
+  <definebone>bone_pathnode01</definebone>
+  <definebone>bone_pathnode02</definebone>
+  <definebone>bone_pathnode03</definebone>
+  <definebone>bone_pathnode04</definebone>
+  <definebone>bone_pathnode05</definebone>
+  <definebone>bone_pathnode06</definebone>
+  <definebone>bone_pathnode07</definebone>
+  <definebone>bone_pathnode08</definebone>
+  <definebone>bone_pathnode09</definebone>
+  <definebone>bone_pathnode10</definebone>
+  <definebone>bone_pathnode11</definebone>
+  <definebone>bone_pathnode12</definebone>
+  <definebone>bone_shipment_start</definebone>
+  <definebone>bone_shipment_end</definebone>
+  <definebone>bone_villager1</definebone>
+  <definebone>bone_villager2</definebone>
+  <definebone>bone_villager3</definebone>
+  <definebone>bone_villager4</definebone>
+  <definebone>bone_villager5</definebone>
+  <definebone>bone_villager6</definebone>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_tree3</definebone>
+  <definebone>bone_tree4</definebone>
+  <definebone>bone_tree5</definebone>
+  <definebone>bone_tree6</definebone>
+  <definebone>bone_tree7</definebone>
+  <definebone>bone_tree8</definebone>
+  <definebone>bone_tree9</definebone>
+  <definebone>bone_tree10</definebone>
+  <definebone>bone_tree11</definebone>
+  <definebone>bone_tree12</definebone>
+  <definebone>bone_campfire1</definebone>
+  <definebone>bone_campfire2</definebone>
+  <attachment>campfire<include>buildings\cherokee_campfire\cherokee_campfire.xml</include></attachment>
+  <attachment>villagerfemale<include>homecity\charrua\tanningvillagerfemale.xml</include></attachment>
+  <attachment>villagermale<include>homecity\charrua\tanningvillagermale.xml</include></attachment>
+  <attachment>tree1<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_birch_a</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>tree2<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_birch_b</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>tree3<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_birch_c</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>tree4<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_a</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>tree5<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_b</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>tree6<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_c</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>tree7<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_d</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>plants<component>plants<assetreference type="GrannyModel"><file>homecity\charrua\plants\charrua_homecity_plants</file></assetreference></component><anim>Idle<component>plants</component></anim></attachment>
+  <attachment>charrua_ground<component>charrua_ground<assetreference type="GrannyModel"><file>homecity\charrua\charrua_ground_Model</file></assetreference></component><anim>Idle<component>charrua_ground</component></anim></attachment>
+  <attachment>tolderiafood_1<component>tolderiafood_1<assetreference type="GrannyModel"><file>homecity\charrua\tolderiafood_1_Model</file></assetreference></component><anim>Idle<component>tolderiafood_1</component></anim></attachment>
+  <attachment>tolderiafood_2<component>tolderiafood_2<assetreference type="GrannyModel"><file>homecity\charrua\tolderiafood_2_Model</file></assetreference></component><anim>Idle<component>tolderiafood_2</component></anim></attachment>
+  <attachment>tolderiafood_3<component>tolderiafood_3<assetreference type="GrannyModel"><file>homecity\charrua\tolderiafood_3_Model</file></assetreference></component><anim>Idle<component>tolderiafood_3</component></anim></attachment>
+  <attachment>tolderias1<component>tolderias1<assetreference type="GrannyModel"><file>homecity\charrua\tolderias1_Model</file></assetreference></component><anim>Idle<component>tolderias1</component></anim></attachment>
+  <attachment>tolderias2<component>tolderias2<assetreference type="GrannyModel"><file>homecity\charrua\tolderias2_Model</file></assetreference></component><anim>Idle<component>tolderias2</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\charrua\attachment_Model</file></assetreference><attach a="villagerfemale" frombone="MASTER" tobone="bone_villager1" syncanims="0"></attach><attach a="villagermale" frombone="MASTER" tobone="bone_villager2" syncanims="0"></attach><attach a="villagerfemale" frombone="MASTER" tobone="bone_villager3" syncanims="0"></attach><attach a="villagermale" frombone="MASTER" tobone="bone_villager4" syncanims="0"></attach><attach a="villagerfemale" frombone="MASTER" tobone="bone_villager5" syncanims="0"></attach><attach a="villagermale" frombone="MASTER" tobone="bone_villager6" syncanims="0"></attach><attach a="charrua_ground" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="plants" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tolderiafood_1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tolderiafood_2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tolderiafood_3" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tolderias1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tolderias2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree1" syncanims="1"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree2" syncanims="1"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree3" syncanims="1"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree4" syncanims="1"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree5" syncanims="1"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree6" syncanims="1"></attach><attach a="tree7" frombone="MASTER" tobone="bone_tree7" syncanims="1"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree8" syncanims="1"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree9" syncanims="1"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree10" syncanims="1"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree11" syncanims="1"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree12" syncanims="1"></attach><attach a="campfire" frombone="MASTER" tobone="bone_campfire1" syncanims="1"></attach><attach a="campfire" frombone="MASTER" tobone="bone_campfire2" syncanims="1"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

@@ -1,0 +1,29 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_emissive_advanced"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_mata_masks"/>
+			<texture name="Emissive" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_mata_emissive"/>
+			<float name="EmissiveIntensity" override="0.2000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_01_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_01_mata_masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_01_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_01_mata_masks"/>
+			<texture name="Emissive" override="homecity\sioux\sm_teepee2\textures\sm_teepee2_mata_emissive"/>
+			<float name="EmissiveIntensity" override="0.2000"/>
+		</parameters>
+	</submaterial>
+</material>

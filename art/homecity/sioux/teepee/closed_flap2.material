@@ -1,0 +1,29 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default_emissive_advanced"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\teepee\textures\closed_flap2_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\teepee\textures\closed_flap2_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\teepee\textures\closed_flap2_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\teepee\textures\closed_flap2_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\teepee\textures\closed_flap2_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\teepee\textures\closed_flap2_mata_masks"/>
+			<texture name="Emissive" override="homecity\sioux\teepee\textures\closed_flap2_mata_emissive"/>
+			<float name="EmissiveIntensity" override="0.5000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\sioux\teepee\textures\closed_flap2_01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\teepee\textures\closed_flap2_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\teepee\textures\closed_flap2_mata_masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\sioux\teepee\textures\closed_flap2_01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\teepee\textures\closed_flap2_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\teepee\textures\closed_flap2_mata_masks"/>
+			<texture name="Emissive" override="homecity\sioux\teepee\textures\closed_flap2_mata_emissive"/>
+			<float name="EmissiveIntensity" override="0.5000"/>
+		</parameters>
+	</submaterial>
+</material>

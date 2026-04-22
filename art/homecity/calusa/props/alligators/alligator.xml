@@ -1,0 +1,7 @@
+<animfile>
+  <definebone>head</definebone>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\animals\alligator\alligator</file></assetreference></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\quads\alligator_land_idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bored<assetreference type="GrannyAnim"><file>animation_library\quads\alligator_land_bored</file></assetreference><component>ModelComp</component></anim>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\quads\alligator_land_walk</file><tag type="FootstepLeft">0.68</tag><tag type="FootstepRight">0.18</tag></assetreference><component>ModelComp</component></anim>
+</animfile>

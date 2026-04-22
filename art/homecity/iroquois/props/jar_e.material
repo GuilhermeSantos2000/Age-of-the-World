@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\textures\jar_a_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\textures\jar_a_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\textures\jar_a_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

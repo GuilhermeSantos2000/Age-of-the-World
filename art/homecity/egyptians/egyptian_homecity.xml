@@ -1,0 +1,30 @@
+<animfile>
+  <definebone>camel1</definebone>
+  <definebone>camel2</definebone>
+  <attachment>camel1<include>units\cavalry\camel_archer\camel_archer_horse.xml</include></attachment>
+  <attachment>camel2<include>units\cavalry\saharan_rider\saharan_rider_camel.xml</include></attachment>
+  <attachment>warcamp<include>homecity\egyptians\warcamp.xml</include></attachment>
+  <attachment>huts<include>homecity\egyptians\huts.xml</include></attachment>
+  <attachment>wall1<component>wall1<assetreference type="GrannyModel"><file>homecity\egyptians\wall1_Model</file></assetreference></component><anim>Idle<component>wall1</component></anim></attachment>
+  <attachment>wall2<component>wall2<assetreference type="GrannyModel"><file>homecity\egyptians\wall2_Model</file></assetreference></component><anim>Idle<component>wall2</component></anim></attachment>
+  <attachment>wall3<component>wall3<assetreference type="GrannyModel"><file>homecity\egyptians\wall3_Model</file></assetreference></component><anim>Idle<component>wall3</component></anim></attachment>
+  <attachment>wall4<component>wall4<assetreference type="GrannyModel"><file>homecity\egyptians\wall4_Model</file></assetreference></component><anim>Idle<component>wall4</component></anim></attachment>
+  <attachment>tower1<component>tower1<assetreference type="GrannyModel"><file>homecity\egyptians\tower1_Model</file></assetreference></component><anim>Idle<component>tower1</component></anim></attachment>
+  <attachment>tower2<component>tower2<assetreference type="GrannyModel"><file>homecity\egyptians\tower2_Model</file></assetreference></component><anim>Idle<component>tower2</component></anim></attachment>
+  <attachment>tower3<component>tower3<assetreference type="GrannyModel"><file>homecity\egyptians\tower3_Model</file></assetreference></component><anim>Idle<component>tower3</component></anim></attachment>
+  <attachment>tower4<component>tower4<assetreference type="GrannyModel"><file>homecity\egyptians\tower4_Model</file></assetreference></component><anim>Idle<component>tower4</component></anim></attachment>
+  <attachment>gate<component>gate<assetreference type="GrannyModel"><file>homecity\egyptians\gate_Model</file></assetreference></component><anim>Idle<component>gate</component></anim></attachment>
+  <attachment>sphinx<component>sphinx<assetreference type="GrannyModel"><file>homecity\egyptians\sphinx_Model</file></assetreference></component><anim>Idle<component>sphinx</component></anim></attachment>
+  <attachment>pyramid1<component>pyramid1<assetreference type="GrannyModel"><file>homecity\egyptians\pyramid1_Model</file></assetreference></component><anim>Idle<component>pyramid1</component></anim></attachment>
+  <attachment>pyramid2<component>pyramid2<assetreference type="GrannyModel"><file>homecity\egyptians\pyramid2_Model</file></assetreference></component><anim>Idle<component>pyramid2</component></anim></attachment>
+  <attachment>pyramid3<component>pyramid3<assetreference type="GrannyModel"><file>homecity\egyptians\pyramid3_Model</file></assetreference></component><anim>Idle<component>pyramid3</component></anim></attachment>
+  <attachment>palace<component>palace<assetreference type="GrannyModel"><file>homecity\egyptians\palace_Model</file></assetreference></component><anim>Idle<component>palace</component></anim></attachment>
+  <attachment>stela1<component>stela1<assetreference type="GrannyModel"><file>homecity\egyptians\stela1_Model</file></assetreference></component><anim>Idle<component>stela1</component></anim></attachment>
+  <attachment>stela2<component>stela2<assetreference type="GrannyModel"><file>homecity\egyptians\stela2_Model</file></assetreference></component><anim>Idle<component>stela2</component></anim></attachment>
+  <attachment>egyptianground1<component>egyptianground1<assetreference type="GrannyModel"><file>homecity\egyptians\egyptianground1_Model</file></assetreference></component><anim>Idle<component>egyptianground1</component></anim></attachment>
+  <attachment>egyptianground2<component>egyptianground2<assetreference type="GrannyModel"><file>homecity\egyptians\egyptianground2_Model</file></assetreference></component><anim>Idle<component>egyptianground2</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\egyptians\attachment_Model</file></assetreference><attach a="egyptianground1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="egyptianground2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="wall1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="wall2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="wall3" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="wall4" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tower1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tower2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tower3" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tower4" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="gate" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="sphinx" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="pyramid1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="pyramid2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="pyramid3" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="palace" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="warcamp" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="camel1" frombone="MASTER" tobone="camel1" syncanims="1"></attach><attach a="camel2" frombone="MASTER" tobone="camel2" syncanims="1"></attach><attach a="huts" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="stela1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="stela2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>
+  
+  

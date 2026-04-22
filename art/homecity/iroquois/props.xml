@@ -1,0 +1,20 @@
+<animfile>
+  <definebone>bone_fishrack</definebone>
+  <definebone>bone_homecity</definebone>
+  <definebone>bone_stretcher01</definebone>
+  <definebone>bone_stretcher02</definebone>
+  <definebone>bone_mantlet</definebone>
+  <definebone>bone_canoe01</definebone>
+  <definebone>bone_canoe02</definebone>
+  <definebone>bone_canoe03</definebone>
+  <definebone>bone_drum_large</definebone>
+  <definebone>bone_drum_small</definebone>
+  <attachment>fish_rack<component>fishrack<assetreference type="GrannyModel"><file>homecity\iroquois\props\fish_rack\fish_rack</file></assetreference></component><anim>Idle<component>fishrack</component></anim></attachment>
+  <attachment>pelt_01<component>stretched_pelt01<assetreference type="GrannyModel"><file>homecity\iroquois\props\pelt_stretcher\pelt_stretcher</file></assetreference></component><anim>Idle<component>stretched_pelt01</component></anim></attachment>
+  <attachment>hc_mantlet<component>mantlet<assetreference type="GrannyModel"><file>homecity\iroquois\props\hc_mantlet\hc_mantlet</file></assetreference></component><anim>Idle<component>mantlet</component></anim></attachment>
+  <attachment>canoe<component>canoe<assetreference type="GrannyModel"><file>homecity\iroquois\props\hc_canoe\hc_canoe</file></assetreference></component><anim>Idle<component>canoe</component></anim></attachment>
+  <attachment>drum_large<component>big_drum<assetreference type="GrannyModel"><file>homecity\iroquois\props\hc_drum_large\hc_drum_large</file></assetreference></component><anim>Idle<component>big_drum</component></anim></attachment>
+  <attachment>drum_small<component>small_drum<assetreference type="GrannyModel"><file>homecity\iroquois\props\hc_drum_small\hc_drum_small</file></assetreference></component><anim>Idle<component>small_drum</component></anim></attachment>
+  <component>props<assetreference type="GrannyModel"><file>homecity\iroquois\props\props\props</file></assetreference><attach a="fish_rack" frombone="ATTACHPOINT" tobone="bone_fishrack" syncanims="0"></attach><attach a="pelt_01" frombone="ATTACHPOINT" tobone="bone_stretcher01" syncanims="0"></attach><attach a="pelt_01" frombone="ATTACHPOINT" tobone="bone_stretcher02" syncanims="0"></attach><attach a="hc_mantlet" frombone="ATTACHPOINT" tobone="bone_mantlet" syncanims="0"></attach><attach a="canoe" frombone="ATTACHPOINT" tobone="bone_canoe01" syncanims="0"></attach><attach a="canoe" frombone="ATTACHPOINT" tobone="bone_canoe02" syncanims="0"></attach><attach a="canoe" frombone="ATTACHPOINT" tobone="bone_canoe03" syncanims="0"></attach><attach a="drum_large" frombone="ATTACHPOINT" tobone="bone_drum_large" syncanims="0"></attach><attach a="drum_small" frombone="ATTACHPOINT" tobone="bone_drum_small" syncanims="0"></attach></component>
+  <anim>Idle<component>props</component></anim>
+</animfile>

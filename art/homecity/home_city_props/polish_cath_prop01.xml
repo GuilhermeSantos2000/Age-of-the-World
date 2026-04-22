@@ -1,0 +1,4 @@
+<animfile>
+  <component>port_cathprop01<assetreference type="GrannyModel"><file>homecity\polish\bunting\prop_polish_cath_bunting</file></assetreference></component>
+  <anim>Idle<component>port_cathprop01</component></anim>
+</animfile>

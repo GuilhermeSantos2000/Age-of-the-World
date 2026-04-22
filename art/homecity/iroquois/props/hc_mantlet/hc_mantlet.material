@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\hc_mantlet\textures\hc_mantlet_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\hc_mantlet\textures\hc_mantlet_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\hc_mantlet\textures\hc_mantlet_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matA_Normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

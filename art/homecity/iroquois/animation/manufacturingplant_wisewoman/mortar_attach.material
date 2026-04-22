@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\animation\manufacturingplant_wisewoman\textures\mortar_attach_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\animation\manufacturingplant_wisewoman\textures\mortar_attach_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\animation\manufacturingplant_wisewoman\textures\mortar_attach_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

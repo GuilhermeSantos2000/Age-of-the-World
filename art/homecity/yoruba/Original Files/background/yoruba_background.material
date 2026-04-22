@@ -1,0 +1,26 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\portuguese\portuguese_background\textures\portuguese_background_mata_basecolor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\portuguese\portuguese_background\textures\portuguese_background_matb_basecolor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\portuguese\portuguese_background\textures\portuguese_background_matc_basecolor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\portuguese\portuguese_background\textures\portuguese_background_matd_basecolor"/>
+		</parameters>
+	</submaterial>
+</material>

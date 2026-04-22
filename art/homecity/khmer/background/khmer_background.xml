@@ -1,0 +1,4 @@
+<animfile>
+  <component>khmerbackground<assetreference type="GrannyModel"><file>homecity\khmer\background\khmerbackground_Model</file></assetreference></component>
+  <anim>Idle<component>khmerbackground</component></anim>
+</animfile>

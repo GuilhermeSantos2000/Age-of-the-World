@@ -1,0 +1,67 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\bark_snow_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\chief_shelf\textures\cheif_shelf_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\home_city_props\props_additional\props_treasure\textures\props_treasure_basecolor"/>
+			<texture name="Normals" override="homecity\home_city_props\props_additional\props_treasure\textures\props_treasure_normals"/>
+			<texture name="Masks" override="homecity\home_city_props\props_additional\props_treasure\textures\props_treasure_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\home_city_props\props_additional\props_treasure\textures\props_treasure_basecolor"/>
+			<texture name="Normals" override="homecity\home_city_props\props_additional\props_treasure\textures\props_treasure_normals"/>
+			<texture name="Masks" override="homecity\home_city_props\props_additional\props_treasure\textures\props_treasure_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\basket_a\textures\basket_a_mata_basecolor"/>
+			<texture name="Normals" override="buildings\props_colony\basket_a\textures\basket_a_mata_normals"/>
+			<texture name="Masks" override="buildings\props_colony\basket_a\textures\basket_a_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\props_colony\basket_a\textures\basket_a_mata_basecolor"/>
+			<texture name="Normals" override="buildings\props_colony\basket_a\textures\basket_a_mata_normals"/>
+			<texture name="Masks" override="buildings\props_colony\basket_a\textures\basket_a_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\wood_pile_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\wood_pile_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\wood_pile_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\wood_pile_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\wood_pile_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\wood_pile_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

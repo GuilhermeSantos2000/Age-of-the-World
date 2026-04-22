@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\aztec\aztec_market\textures\aztec_market_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\aztec\aztec_market\textures\aztec_market_matb_Normals"/>
+			<texture name="Masks" override="homecity\aztec\aztec_market\textures\aztec_market_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matB">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_market\textures\market_generic_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\french\french_market\textures\market_generic_matC_Normals"/>
+			<texture name="Masks" override="homecity\french\french_market\textures\market_generic_matC_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

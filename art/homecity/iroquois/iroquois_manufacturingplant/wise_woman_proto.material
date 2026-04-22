@@ -1,0 +1,41 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\af_woman_gear"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\af_woman_head"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matB_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matC_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto\textures\wise_woman_proto_matC_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

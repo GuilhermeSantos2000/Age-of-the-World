@@ -1,0 +1,232 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\longhouse01_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\longhouse01_mata_masks"/>
+			<texture name="Details" override="homecity\iroquois\longhouse\textures\longhouse01_mata_details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\longhouse01_snow_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\longhouse01_snow_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\longhouse01_snow_mata_masks"/>
+			<texture name="Details" override="homecity\iroquois\longhouse\textures\longhouse01_mata_details"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\longhouse01_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\longhouse01_mata_masks"/>
+			<texture name="Details" override="homecity\iroquois\longhouse\textures\longhouse01_mata_details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\longhouse01_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\longhouse01_mata_masks"/>
+			<texture name="Details" override="homecity\iroquois\longhouse\textures\longhouse01_mata_details"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\bark_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\bark_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\bark_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\bark_snow_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\bark_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\bark_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\bark_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\bark_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\bark_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\bark_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\bark_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\bark_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\basket_a\textures\basket_a_mata_basecolor"/>
+			<texture name="Normals" override="buildings\props_colony\basket_a\textures\basket_a_mata_normals"/>
+			<texture name="Masks" override="buildings\props_colony\basket_a\textures\basket_a_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\props_colony\basket_a\textures\basket_a_mata_basecolor"/>
+			<texture name="Normals" override="buildings\props_colony\basket_a\textures\basket_a_mata_normals"/>
+			<texture name="Masks" override="buildings\props_colony\basket_a\textures\basket_a_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matg">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\props\textures\props_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\props\textures\props_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\props\textures\props_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\props\props\textures\props_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\props\textures\props_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\props\textures\props_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="math">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="textures\market\nat_market_generic_basecolor"/>
+			<texture name="Normals" override="textures\market\nat_market_generic_normals"/>
+			<texture name="Masks" override="textures\market\nat_market_generic_masks"/>
+			<texture name="Details" override="textures\market\nat_market_generic_details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="textures\market\nat_market_generic_basecolor"/>
+			<texture name="Normals" override="textures\market\nat_market_generic_normals"/>
+			<texture name="Masks" override="textures\market\nat_market_generic_masks"/>
+			<texture name="Details" override="textures\market\nat_market_generic_details"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mati">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\objects\towncenter\iroquois\textures\foodbowl_01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\objects\towncenter\iroquois\textures\foodbowl_01_mata_normals"/>
+			<texture name="Masks" override="homecity\objects\towncenter\iroquois\textures\foodbowl_01_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\objects\towncenter\iroquois\textures\foodbowl_01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\objects\towncenter\iroquois\textures\foodbowl_01_mata_normals"/>
+			<texture name="Masks" override="homecity\objects\towncenter\iroquois\textures\foodbowl_01_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matj">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matk">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_matb_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matm">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matn">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matl">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\buffalo_hide_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+</material>

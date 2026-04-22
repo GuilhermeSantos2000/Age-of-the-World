@@ -1,0 +1,98 @@
+<animfile>
+  <definebone>bone_main</definebone>
+  <definebone>bone_market</definebone>
+  <definebone>bone_academy</definebone>
+  <definebone>bone_cathedral</definebone>
+  <definebone>bone_manufacturing_plant</definebone>
+  <definebone>bone_dock</definebone>
+  <definebone>bone_pathnode00</definebone>
+  <definebone>bone_pathnode01</definebone>
+  <definebone>bone_pathnode02</definebone>
+  <definebone>bone_pathnode03</definebone>
+  <definebone>bone_pathnode04</definebone>
+  <definebone>bone_pathnode05</definebone>
+  <definebone>bone_pathnode06</definebone>
+  <definebone>bone_pathnode07</definebone>
+  <definebone>bone_pathnode08</definebone>
+  <definebone>bone_pathnode09</definebone>
+  <definebone>bone_pathnode10</definebone>
+  <definebone>bone_pathnode11</definebone>
+  <definebone>bone_pathnode12</definebone>
+  <definebone>bone_pathnode13</definebone>
+  <definebone>bone_pathnode14</definebone>
+  <definebone>bone_pathnode15</definebone>
+  <definebone>bone_pathnode16</definebone>
+  <definebone>bone_pathnode17</definebone>
+  <definebone>bone_pathnode18</definebone>
+  <definebone>bone_pathnode19</definebone>
+  <definebone>bone_pathnode20</definebone>
+  <definebone>bone_pathnode21</definebone>
+  <definebone>bone_pathnode22</definebone>
+  <definebone>bone_pathnode23</definebone>
+  <definebone>bone_boat1</definebone>
+  <definebone>bone_boat2</definebone>
+  <definebone>bone_fishingboat1</definebone>
+  <definebone>bone_fishingboat2</definebone>
+  <definebone>bone_fishingboat3</definebone>
+  <definebone>bone_fishingboat4</definebone>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_tree3</definebone>
+  <definebone>bone_tree4</definebone>
+  <definebone>bone_tree5</definebone>
+  <definebone>bone_tree6</definebone>
+  <definebone>bone_tree7</definebone>
+  <definebone>bone_tree8</definebone>
+  <definebone>bone_tree9</definebone>
+  <definebone>bone_tree10</definebone>
+  <definebone>bone_tree11</definebone>
+  <definebone>bone_tree12</definebone>
+  <definebone>bone_tree13</definebone>
+  <definebone>bone_tree14</definebone>
+  <definebone>bone_tree15</definebone>
+  <definebone>bone_tree16</definebone>
+  <definebone>bone_tree17</definebone>
+  <definebone>bone_tree18</definebone>
+  <definebone>bone_tree19</definebone>
+  <definebone>bone_tree20</definebone>
+  <definebone>bone_tree21</definebone>
+  <definebone>bone_tree22</definebone>
+  <definebone>bone_tree23</definebone>
+  <definebone>bone_tree24</definebone>
+  <definebone>bone_tree25</definebone>
+  <definebone>bone_tree26</definebone>
+  <definebone>bone_tree27</definebone>
+  <definebone>bone_tree28</definebone>
+  <definebone>bone_tree29</definebone>
+  <definebone>bone_tree30</definebone>
+  <definebone>bone_tree31</definebone>
+  <definebone>bone_tree32</definebone>
+  <definebone>bone_tree33</definebone>
+  <definebone>bone_tree34</definebone>
+  <definebone>bone_tree35</definebone>
+  <definebone>bone_tree36</definebone>
+  <definebone>bone_tree37</definebone>
+  <definebone>bone_tree38</definebone>
+  <definebone>bone_tree39</definebone>
+  <definebone>bone_tree40</definebone>
+  <definebone>bone_tree41</definebone>
+  <definebone>bone_tree42</definebone>
+  <definebone>bone_tree43</definebone>
+  <definebone>bone_tree44</definebone>
+  <attachment>tree1<component>tree1<assetreference type="GrannyModel"><file>terrain\trees\tree_maple_a</file></assetreference></component><anim>Idle<component>tree1</component></anim></attachment>
+  <attachment>tree2<component>tree2<assetreference type="GrannyModel"><file>terrain\trees\tree_maple_b</file></assetreference></component><anim>Idle<component>tree2</component></anim></attachment>
+  <attachment>tree3<component>tree3<assetreference type="GrannyModel"><file>terrain\trees\tree_maple_c</file></assetreference></component><anim>Idle<component>tree3</component></anim></attachment>
+  <attachment>tree4<component>tree4<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_a</file></assetreference></component><anim>Idle<component>tree4</component></anim></attachment>
+  <attachment>tree5<component>tree5<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_b</file></assetreference></component><anim>Idle<component>tree5</component></anim></attachment>
+  <attachment>tree6<component>tree6<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_c</file></assetreference></component><anim>Idle<component>tree6</component></anim></attachment>
+  <attachment>ship<component>ship<assetreference type="GrannyModel"><file>homecity\finnish\frigate</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>units\naval\frigate\frigate_walk</file></assetreference><component>ship</component></anim></attachment>
+  <attachment>fishing_boat<component>fishing_boat<assetreference type="GrannyModel"><file>homecity\finnish\fishing_ship</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>units\naval\fishing_ship\fishing_ship_walk</file></assetreference><component>fishing_boat</component></anim></attachment>
+  <attachment>filler_houses<component>filler_houses<assetreference type="GrannyModel"><file>homecity\finnish\finnish_filler_buildings</file></assetreference></component><anim>Idle<component>filler_houses</component></anim></attachment>
+  <attachment>filler_houses2<component>filler_houses2<assetreference type="GrannyModel"><file>homecity\finnish\finnish_filler_buildings2</file></assetreference></component><anim>Idle<component>filler_houses2</component></anim></attachment>
+  <attachment>filler_houses3<component>filler_houses3<assetreference type="GrannyModel"><file>homecity\finnish\finnish_filler_buildings3</file></assetreference></component><anim>Idle<component>filler_houses3</component></anim></attachment>
+  <attachment>dock<component>dock<assetreference type="GrannyModel"><file>homecity\finnish\finnish_dock</file></assetreference></component><anim>Idle<component>dock</component></anim></attachment>
+  <attachment>trees<component>trees<assetreference type="CompositeModel"><file>homecity\finnish\finnish_homecity_trees</file></assetreference></component><anim>Idle<component>trees</component></anim></attachment>
+  <attachment>finnish_ranch<component>finnish_ranch<assetreference type="GrannyModel"><file>homecity\finnish\finnish_ranch</file></assetreference></component><anim>Idle<component>finnish_ranch</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\finnish\finnish_ground_Model</file></assetreference><attach a="filler_houses" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="filler_houses2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="filler_houses3" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="dock" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="finnish_ranch" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="ship" frombone="MASTER" tobone="bone_boat1" syncanims="1"></attach><attach a="ship" frombone="MASTER" tobone="bone_boat2" syncanims="1"></attach><attach a="fishing_boat" frombone="MASTER" tobone="bone_fishingboat1" syncanims="1"></attach><attach a="fishing_boat" frombone="MASTER" tobone="bone_fishingboat2" syncanims="1"></attach><attach a="fishing_boat" frombone="MASTER" tobone="bone_fishingboat3" syncanims="1"></attach><attach a="fishing_boat" frombone="MASTER" tobone="bone_fishingboat4" syncanims="1"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree10" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree11" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree12" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree13" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree14" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree15" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree16" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree17" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree18" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree19" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree20" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree21" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree22" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree23" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree24" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree25" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree26" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree27" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree28" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree29" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree30" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree31" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree32" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree33" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree34" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree35" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree36" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree37" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree38" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree39" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree40" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree41" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree42" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree43" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree44" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

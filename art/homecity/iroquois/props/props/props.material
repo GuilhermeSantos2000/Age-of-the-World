@@ -1,0 +1,69 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\props\textures\props_mata_Basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\props\textures\props_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\props\textures\props_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="textures\market\nat_market_generic_BaseColor"/>
+			<texture name="Normals" override="textures\market\nat_market_generic_Normals"/>
+			<texture name="Masks" override="textures\market\nat_market_generic_Masks"/>
+			<texture name="Details" override="textures\market\nat_market_generic_Details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\props\textures\props_mata_Basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\props\props\textures\props_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\props\textures\props_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\hc_mantlet\textures\hc_mantlet_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\hc_mantlet\textures\hc_mantlet_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\hc_mantlet\textures\hc_mantlet_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\props\textures\buffalo_hide_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\props\textures\buffalo_hide_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\props\textures\buffalo_hide_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\props\textures\buffalo_hide_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\props\textures\buffalo_hide_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\props\textures\buffalo_hide_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+</material>

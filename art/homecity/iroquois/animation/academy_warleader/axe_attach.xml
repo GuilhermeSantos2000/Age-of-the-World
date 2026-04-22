@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		attach
+		<assetreference type="GrannyModel">
+			<file>homecity\iroquois\animation\academy_WarLeader\axe_attach</file>
+		</assetreference>
+	</component>
+	<anim>
+		StateIdle1_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\academy_WarLeader\axe\StateShip_idle</file>
+		</assetreference>
+		<component>attach</component>
+	</anim>
+	<anim>
+		StateIdle1_Idle2
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\academy_WarLeader\axe\StateShip_idle2</file>
+		</assetreference>
+		<component>attach</component>
+	</anim>
+	<anim>
+		StateShip_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\academy_WarLeader\axe\StateShip_idle</file>
+		</assetreference>
+		<component>attach</component>
+	</anim>
+	<anim>
+		StateShip_Send
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\academy_WarLeader\axe\StateShip_send</file>
+		</assetreference>
+		<component>attach</component>
+	</anim>
+</animfile>

@@ -1,0 +1,4 @@
+<animfile>
+  <component>water<assetreference type="GrannyModel"><file>homecity\charrua\charrua_water_Model</file></assetreference></component>
+  <anim>Idle<component>water</component></anim>
+</animfile>

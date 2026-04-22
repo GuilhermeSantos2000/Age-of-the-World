@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="matb">
+		<materialdef name="default_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_basecolor"/>
+			<texture name="Normals" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_normals"/>
+			<texture name="Masks" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

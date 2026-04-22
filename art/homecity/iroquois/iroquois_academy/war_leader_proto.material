@@ -1,0 +1,117 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\shaman_proto\textures\shaman_proto_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\ambassadors\tupi_war_leader_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\ambassadors\rapanuy_war_leader_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matB_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\messenger_proto\textures\hair_feathers_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

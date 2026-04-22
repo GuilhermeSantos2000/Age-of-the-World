@@ -1,0 +1,16 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\village_ground\textures\village_ground_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\village_ground\textures\village_ground_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\village_ground\textures\village_ground_mata_Masks"/>
+			<texture name="BaseColorA" override="homecity\iroquois\village_ground\textures\village_ground_mata_x_BaseColor"/>
+			<texture name="NormalsA" override="homecity\iroquois\village_ground\textures\village_ground_mata_x_Normals"/>
+			<texture name="MasksA" override="homecity\iroquois\village_ground\textures\village_ground_mata_x_Masks"/>
+			<texture name="BaseColorB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_BaseColor"/>
+			<texture name="NormalsB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_Normals"/>
+			<texture name="MasksB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

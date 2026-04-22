@@ -1,0 +1,20 @@
+<composite>
+	<object>
+		<model>terrain\trees\tree_cocobolo_a</model>
+		<translation>-9.49001,2.19531,-3.97504</translation>
+		<rotation>-0,-111.69,0</rotation>
+		<scale>0.700599,0.7006,0.700599</scale>
+	</object>
+	<object>
+		<model>terrain\trees\tree_cocobolo_a</model>
+		<translation>-4.04885,1.71738,4.70514</translation>
+		<rotation>-0,37.6494,0</rotation>
+		<scale>1.13,1.13,1.13</scale>
+	</object>
+	<object>
+		<model>terrain\trees\tree_oak_f</model>
+		<translation>-3.68115,2.68211,-1.90961</translation>
+		<rotation>-0,0,0</rotation>
+		<scale>1,1,1</scale>
+	</object>
+</composite>

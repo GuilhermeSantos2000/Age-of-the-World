@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\animation\academy_warleader\textures\spear_attach_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\animation\academy_warleader\textures\spear_attach_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\animation\academy_warleader\textures\spear_attach_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\animation\academy_warleader\textures\spear_attach_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\animation\academy_warleader\textures\spear_attach_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\animation\academy_warleader\textures\spear_attach_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

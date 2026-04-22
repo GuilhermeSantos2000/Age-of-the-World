@@ -1,0 +1,205 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\iroquois_shaman_old_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\Ambassadors\rapanuy_shaman_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\Ambassadors\iroquois_war_leader_old_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\Ambassadors\tupi_messenger_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="homecity\Ambassadors\rapanuy_chief_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="6">
+			<texture name="BaseColor" override="homecity\Ambassadors\rapanuy_messenger_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+		<parameters variant="7">
+			<texture name="BaseColor" override="homecity\Ambassadors\rapanuy_war_leader_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\Ambassadors\mau_rakau_gear"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\Ambassadors\tupi_messenger_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matb_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matb_Masks"/>
+		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="6">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="7">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc" description="Hair">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matC_Masks"/>
+		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="6">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="7">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd" description="Shoes">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Masks"/>
+		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Masks"/>
+		</parameters>
+		<parameters variant="6">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matD_Masks"/>
+		</parameters>
+		<parameters variant="7">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate" description="Clothes">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="6">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+		<parameters variant="7">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

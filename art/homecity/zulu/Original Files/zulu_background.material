@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\zulu\zulu_backdrop"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\zulu\zulu_backdrop_night"/>
+		</parameters>
+	</submaterial>
+</material>

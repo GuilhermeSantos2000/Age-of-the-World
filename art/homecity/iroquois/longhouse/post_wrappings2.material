@@ -1,0 +1,13 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\post_wrappings\textures\post_wrappings_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\post_wrappings\textures\post_wrappings_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\post_wrappings\textures\post_wrappings_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+</material>

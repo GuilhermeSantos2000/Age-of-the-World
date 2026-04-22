@@ -1,0 +1,8 @@
+<composite>
+	<object>
+		<model>terrain\coastal_japan\shoreline_rock_big_japan_1</model>
+		<translation>4.10853,2.03334,31.1947</translation>
+		<rotation>-0,-127.3,0</rotation>
+		<scale>0.1995,0.1995,0.1995</scale>
+	</object>
+</composite>

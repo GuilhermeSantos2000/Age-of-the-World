@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_main</definebone>
+	<definebone>bone_tree01a</definebone>
+	<definebone>bone_tree02c</definebone>
+	<definebone>bone_tree03b</definebone>
+	<definebone>bone_tree04c</definebone>
+	<definebone>bone_tree05c</definebone>
+	<definebone>bone_tree06a</definebone>
+	<definebone>bone_tree07b</definebone>
+	<definebone>bone_tree08b</definebone>
+	<definebone>bone_tree09a</definebone>
+	<definebone>bone_tree10b</definebone>
+	<definebone>bone_tree11c</definebone>
+	<definebone>bone_tree12b</definebone>
+	<attachment>
+		iroquois_tree_A
+		<component>
+			iro_tree_A
+			<assetreference type="GrannyModel">
+				<file>homecity\iroquois\trees\iro_tree_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>iro_tree_A</component>
+		</anim>
+	</attachment>
+	<attachment>
+		iroquois_tree_B
+		<component>
+			iro_tree_B
+			<assetreference type="GrannyModel">
+				<file>homecity\iroquois\trees\iro_tree_b</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>iro_tree_B</component>
+		</anim>
+	</attachment>
+	<attachment>
+		iroquois_tree_C
+		<component>
+			iro_tree_C
+			<assetreference type="GrannyModel">
+				<file>homecity\iroquois\trees\iro_tree_c</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>iro_tree_C</component>
+		</anim>
+	</attachment>
+	<component>
+		trees
+		<assetreference type="GrannyModel">
+			<file>homecity\iroquois\trees\iro_trees</file>
+		</assetreference>
+		<attach a="iroquois_tree_A" frombone="ATTACHPOINT" tobone="bone_tree01a" syncanims="0"/>
+		<attach a="iroquois_tree_C" frombone="ATTACHPOINT" tobone="bone_tree02c" syncanims="0"/>
+		<attach a="iroquois_tree_B" frombone="ATTACHPOINT" tobone="bone_tree03b" syncanims="0"/>
+		<attach a="iroquois_tree_C" frombone="ATTACHPOINT" tobone="bone_tree04c" syncanims="0"/>
+		<attach a="iroquois_tree_C" frombone="ATTACHPOINT" tobone="bone_tree05c" syncanims="0"/>
+		<attach a="iroquois_tree_A" frombone="ATTACHPOINT" tobone="bone_tree06a" syncanims="0"/>
+		<attach a="iroquois_tree_B" frombone="ATTACHPOINT" tobone="bone_tree07b" syncanims="0"/>
+		<attach a="iroquois_tree_B" frombone="ATTACHPOINT" tobone="bone_tree08b" syncanims="0"/>
+		<attach a="iroquois_tree_A" frombone="ATTACHPOINT" tobone="bone_tree09a" syncanims="0"/>
+		<attach a="iroquois_tree_B" frombone="ATTACHPOINT" tobone="bone_tree10b" syncanims="0"/>
+		<attach a="iroquois_tree_C" frombone="ATTACHPOINT" tobone="bone_tree11c" syncanims="0"/>
+		<attach a="iroquois_tree_B" frombone="ATTACHPOINT" tobone="bone_tree12b" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>trees</component>
+	</anim>
+</animfile>

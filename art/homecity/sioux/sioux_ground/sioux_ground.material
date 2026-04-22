@@ -1,0 +1,103 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_basecolor"/>
+			<texture name="Normals" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_normals"/>
+			<texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_masks"/>
+			<texture name="BaseColorA" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_mata_x_basecolor"/>
+			<texture name="BaseColorB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_basecolor"/>
+			<texture name="NormalsB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_normals"/>
+			<texture name="NormalsA" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_mata_x_normals"/>
+			<texture name="MasksA" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_mata_x_masks"/>
+			<texture name="MasksB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_masks"/>
+			<float name="TextureScaleA" override="30.8000"/>
+			<float name="MaskMinA" override="-0.0100"/>
+			<float name="MaskMaxA" override="1.5100"/>
+			<float name="MaskMinB" override="0.3900"/>
+			<float name="TextureScale" override="20.1200"/>
+			<float name="TextureScaleB" override="20.0000"/>
+			<float name="TextureScaleC" override="21.0200"/>
+			<texture name="BaseColorC" override="homecity\iroquois\village_ground\textures\village_ground_mata_basecolor"/>
+			<texture name="NormalsC" override="homecity\iroquois\village_ground\textures\village_ground_mata_normals"/>
+			<texture name="MasksC" override="homecity\iroquois\village_ground\textures\village_ground_mata_masks"/>
+			<float name="MaskMaxC" override="0.9500"/>
+			<float name="MaskMaxB" override="1.0300"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_snow_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_snow_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_snow_mata_masks"/>
+			<texture name="BaseColorA" override="terrain\materials\yukon\ground7_yuk_basecolor"/>
+			<texture name="NormalsA" override="terrain\materials\yukon\ground7_yuk_normals"/>
+			<texture name="MasksA" override="terrain\materials\yukon\ground7_yuk_masks"/>
+			<texture name="BaseColorB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_basecolor"/>
+			<texture name="NormalsB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_normals"/>
+			<texture name="MasksB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_masks"/>
+			<texture name="BaseColorC" override="terrain\materials\yukon\ground10_yuk_basecolor"/>
+			<texture name="NormalsC" override="terrain\materials\yukon\ground10_yuk_normals"/>
+			<texture name="MasksC" override="terrain\materials\yukon\ground10_yuk_masks"/>
+			<float name="TextureScale" override="10.0000"/>
+			<float name="TextureScaleA" override="20.0000"/>
+			<float name="TextureScaleB" override="10.0000"/>
+			<float name="TextureScaleC" override="20.0000"/>
+			<float name="MaskMinA" override="-0.1600"/>
+			<float name="MaskMaxA" override="1.0700"/>
+			<float name="MaskMinB" override="0.6200"/>
+			<float name="MaskMaxB" override="1.0300"/>
+			<float name="MaskMaxC" override="1.1800"/>
+			<float name="MaskMinC" override="0.5500"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_snow_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_snow_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_snow_mata_masks"/>
+			<texture name="BaseColorA" override="terrain\materials\yukon\ground7_yuk_basecolor"/>
+			<texture name="NormalsA" override="terrain\materials\yukon\ground7_yuk_normals"/>
+			<texture name="MasksA" override="terrain\materials\yukon\ground7_yuk_masks"/>
+			<texture name="BaseColorB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_basecolor"/>
+			<texture name="NormalsB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_normals"/>
+			<texture name="MasksB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_masks"/>
+			<texture name="BaseColorC" override="terrain\materials\yukon\ground10_yuk_basecolor"/>
+			<texture name="NormalsC" override="terrain\materials\yukon\ground10_yuk_normals"/>
+			<texture name="MasksC" override="terrain\materials\yukon\ground10_yuk_masks"/>
+			<float name="TextureScale" override="10.0000"/>
+			<float name="TextureScaleA" override="20.0000"/>
+			<float name="TextureScaleB" override="10.0000"/>
+			<float name="TextureScaleC" override="20.0000"/>
+			<float name="MaskMinA" override="-0.1600"/>
+			<float name="MaskMaxA" override="1.0700"/>
+			<float name="MaskMinB" override="0.6200"/>
+			<float name="MaskMaxB" override="1.0300"/>
+			<float name="MaskMaxC" override="1.1800"/>
+			<float name="MaskMinC" override="0.5500"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="terrain\yellow_river\grass1_yellow_riv"/>
+			<texture name="Normals" override="terrain\yellow_river\grass1_bumpspec_yellow_riv"/>
+			<texture name="Masks" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_matc_masks"/>
+			<texture name="BaseColorA" override="terrain\yellow_river\grass1_yellow_riv"/>
+			<texture name="NormalsA" override="terrain\yellow_river\grass1_bumpspec_yellow_riv"/>
+			<texture name="MasksA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_masks"/>
+			<texture name="BaseColorB" override="terrain\yellow_river\grass1_yellow_riv"/>
+			<texture name="NormalsB" override="terrain\yellow_river\grass1_bumpspec_yellow_riv"/>
+			<texture name="MasksB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_masks"/>
+			<texture name="BaseColorC" override="terrain\yellow_river\grass1_yellow_riv"/>
+			<texture name="NormalsC" override="terrain\yellow_river\grass1_bumpspec_yellow_riv"/>
+			<texture name="MasksC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_masks"/>
+			<float name="TextureScaleC" override="1.5000"/>
+			<float name="TextureScaleB" override="4.0000"/>
+			<float name="TextureScaleA" override="2.0000"/>
+			<float name="TextureScale" override="1.5000"/>
+			<float name="MaskMinA" override="-0.1600"/>
+			<float name="MaskMaxA" override="1.0700"/>
+			<float name="MaskMinB" override="0.6200"/>
+			<float name="MaskMaxB" override="1.0300"/>
+			<float name="MaskMaxC" override="1.1800"/>
+			<float name="MaskMinC" override="0.5500"/>
+		</parameters>
+	</submaterial>
+</material>

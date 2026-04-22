@@ -1,0 +1,40 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\textures\hc_canoe_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\textures\hc_canoe_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\textures\hc_canoe_matA_Masks"/>
+			<texture name="Details" override="homecity\iroquois\props\textures\hc_canoe_matA_Details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\wise_woman_bench\textures\wise_woman_bench_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

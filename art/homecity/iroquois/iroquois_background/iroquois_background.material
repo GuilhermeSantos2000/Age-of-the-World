@@ -1,0 +1,14 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\iroquois\iroquois_background\textures\iroquois_background_mata_basecolor"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\iroquois\iroquois_background\iroquois_background_night"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\iroquois\iroquois_background\iroquois_background_sunset"/>
+		</parameters>
+	</submaterial>
+</material>

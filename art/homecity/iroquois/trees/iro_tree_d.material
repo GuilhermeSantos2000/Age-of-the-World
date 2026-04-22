@@ -1,0 +1,20 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="speedtree\tree_subsurface"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\trees\textures\iro_tree_d_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\trees\textures\iro_tree_d_mata_normal"/>
+			<texture name="SubSurface" override="homecity\iroquois\trees\textures\iro_tree_d_mata_ss"/>
+			<float name="HeightInverse" override="0.549179"/>
+			<float name="RadiusInverse" override="0.275337"/>
+			<float name="Bend" override="0.944297"/>
+			<float name="BranchMotionAmount" override="0.0091045"/>
+			<float name="BranchMotionFrequency" override="1.2"/>
+			<float name="OscilationAmount" override="0.00382389"/>
+			<float name="OscilationFrequency" override="3.6"/>
+			<float name="FlutterAmount" override="0.00191194"/>
+			<float name="FlutterFrequency" override="9"/>
+			<float name="CutoutThreshold" override="0.1"/>
+		</parameters>
+	</submaterial>
+</material>

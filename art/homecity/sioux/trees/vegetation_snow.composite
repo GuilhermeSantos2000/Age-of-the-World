@@ -1,0 +1,32 @@
+<composite>
+	<object>
+		<model>terrain\patagonia\underbrush_brush_b_snow_pat</model>
+		<translation>-17.8518,-0.649076,-0.206155</translation>
+		<rotation>-0,0,0</rotation>
+		<scale>0.2652,0.485031,0.2652</scale>
+	</object>
+	<object>
+		<model>terrain\patagonia\underbrush_brush_c_snow_pat</model>
+		<translation>-20.0782,-0.595412,0.752483</translation>
+		<rotation>-0,0,0</rotation>
+		<scale>0.30392,0.559731,0.30392</scale>
+	</object>
+	<object>
+		<model>terrain\patagonia\underbrush_brush_a_snow_pat</model>
+		<translation>-18.6054,-0.523331,0.0191031</translation>
+		<rotation>-0,0,0</rotation>
+		<scale>0.320568,0.495277,0.320568</scale>
+	</object>
+	<object>
+		<model>terrain\patagonia\underbrush_brush_b_snow_pat</model>
+		<translation>-19.3439,-0.644938,0.350699</translation>
+		<rotation>-0,0,0</rotation>
+		<scale>0.31,0.564952,0.31</scale>
+	</object>
+	<object>
+		<model>terrain\patagonia\underbrush_brush_c_snow_pat</model>
+		<translation>-20.7231,-0.441011,1.06009</translation>
+		<rotation>-0,0,0</rotation>
+		<scale>0.2457,0.481436,0.2457</scale>
+	</object>
+</composite>

@@ -1,0 +1,66 @@
+<animfile>
+  <definebone>bone_main</definebone>
+  <definebone>bone_pathnode01</definebone>
+  <definebone>bone_pathnode02</definebone>
+  <definebone>bone_pathnode03</definebone>
+  <definebone>bone_pathnode04</definebone>
+  <definebone>bone_pathnode05</definebone>
+  <definebone>bone_pathnode06</definebone>
+  <definebone>bone_pathnode07</definebone>
+  <definebone>bone_pathnode08</definebone>
+  <definebone>bone_pathnode09</definebone>
+  <definebone>bone_pathnode10</definebone>
+  <definebone>bone_pathnode11</definebone>
+  <definebone>bone_pathnode12</definebone>
+  <definebone>bone_pathnode13</definebone>
+  <definebone>bone_pathnode14</definebone>
+  <definebone>bone_pathnode15</definebone>
+  <definebone>bone_pathnode16</definebone>
+  <definebone>bone_pathnode17</definebone>
+  <definebone>bone_pathnode18</definebone>
+  <definebone>bone_shipment_start</definebone>
+  <definebone>bone_shipment_end</definebone>
+  <definebone>bone_boat_node_0</definebone>
+  <definebone>bone_boat_node_1</definebone>
+  <definebone>bone_boat_node_2</definebone>
+  <definebone>bone_boat_node_3</definebone>
+  <definebone>bone_boat_node_4</definebone>
+  <definebone>bone_boat_node_5</definebone>
+  <definebone>bone_boat_node_6</definebone>
+  <definebone>bone_boat_node_7</definebone>
+  <definebone>bone_horse1</definebone>
+  <definebone>bone_horse2</definebone>
+  <definebone>bone_horse3</definebone>
+  <definebone>bone_horse4</definebone>
+  <definebone>bone_horse5</definebone>
+  <definebone>bone_horse6</definebone>
+  <definebone>bone_fire</definebone>
+  <definebone>bone_messenger</definebone>
+  <definebone>bone_wise_woman</definebone>
+  <definebone>bone_warrior</definebone>
+  <definebone>bone_tribal_leader</definebone>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_tree3</definebone>
+  <definebone>bone_tree4</definebone>
+  <definebone>bone_tree5</definebone>
+  <definebone>bone_tree6</definebone>
+  <definebone>bone_tree7</definebone>
+  <definebone>bone_tree8</definebone>
+  <definebone>bone_tree9</definebone>
+  <definebone>bone_tree10</definebone>
+  <attachment>campfire2<include>buildings\cherokee_campfire\cherokee_campfire.xml</include></attachment>
+  <attachment>campfire<component>campfire<assetreference type="GrannyModel"><file>homecity\cherokee\campfire</file></assetreference></component><anim>Idle<component>campfire</component></anim></attachment>
+  <attachment>fire<component>fire<assetreference type="popcornfx"><file>fire\campfire_a.pkfx</file></assetreference></component><anim>Idle<component>fire</component></anim></attachment>
+  <attachment>cherokee_ground<component>cherokee_ground<assetreference type="GrannyModel"><file>homecity\cherokee\cherokee_ground_Model</file></assetreference></component><anim>Idle<component>cherokee_ground</component></anim></attachment>
+  <attachment>tree1<component>tree1<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_a</file></assetreference></component><anim>Idle<component>tree1</component></anim></attachment>
+  <attachment>tree2<component>tree2<assetreference type="GrannyModel"><file>terrain\trees\tree_homecity_sioux_01</file></assetreference></component><anim>Idle<component>tree2</component></anim></attachment>
+  <attachment>tree3<component>tree3<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_b</file></assetreference></component><anim>Idle<component>tree3</component></anim></attachment>
+  <attachment>desert_grass1<component>desert_grass1<assetreference type="GrannyModel"><file>homecity\cherokee\desert_grass1_Model</file></assetreference></component><anim>Idle<component>desert_grass1</component></anim></attachment>
+  <attachment>desert_grass2<component>desert_grass2<assetreference type="GrannyModel"><file>homecity\cherokee\desert_grass2_Model</file></assetreference></component><anim>Idle<component>desert_grass2</component></anim></attachment>
+  <attachment>greatplains_grass1<component>greatplains_grass1<assetreference type="GrannyModel"><file>homecity\cherokee\greatplains_grass1_Model</file></assetreference></component><anim>Idle<component>greatplains_grass1</component></anim></attachment>
+  <attachment>greatplains_grass2<component>greatplains_grass2<assetreference type="GrannyModel"><file>homecity\cherokee\greatplains_grass2_Model</file></assetreference></component><anim>Idle<component>greatplains_grass2</component></anim></attachment>
+  <attachment>war_hut<component>war_hut<assetreference type="GrannyModel"><file>homecity\cherokee\cherokee_war_hut</file></assetreference></component><anim>Idle<component>war_hut</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\cherokee\attachment_Model</file></assetreference><attach a="cherokee_ground" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="war_hut" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="campfire" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="fire" frombone="MASTER" tobone="bone_fire" syncanims="0"></attach><attach a="desert_grass1" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="desert_grass2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="greatplains_grass1" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="greatplains_grass2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree10" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

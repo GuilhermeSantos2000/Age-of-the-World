@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_normals">
+      </texture>
+      <texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

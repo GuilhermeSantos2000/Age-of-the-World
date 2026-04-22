@@ -1,0 +1,49 @@
+<animfile>
+  <definebone>bone_main</definebone>
+  <definebone>bone_market</definebone>
+  <definebone>bone_academy</definebone>
+  <definebone>bone_cathedral</definebone>
+  <definebone>bone_plant</definebone>
+  <definebone>bone_harbour</definebone>
+  <definebone>bone_pathnode00</definebone>
+  <definebone>bone_pathnode01</definebone>
+  <definebone>bone_pathnode02</definebone>
+  <definebone>bone_pathnode03</definebone>
+  <definebone>bone_pathnode04</definebone>
+  <definebone>bone_pathnode05</definebone>
+  <definebone>bone_pathnode06</definebone>
+  <definebone>bone_pathnode07</definebone>
+  <definebone>bone_pathnode08</definebone>
+  <definebone>bone_pathnode09</definebone>
+  <definebone>bone_pathnode10</definebone>
+  <definebone>bone_pathnode11</definebone>
+  <definebone>bone_pathnode12</definebone>
+  <definebone>bone_pathnode13</definebone>
+  <definebone>bone_shipment_start</definebone>
+  <definebone>bone_shipment_end</definebone>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_tree3</definebone>
+  <definebone>bone_tree4</definebone>
+  <definebone>bone_tree5</definebone>
+  <definebone>bone_tree6</definebone>
+  <definebone>bone_tree7</definebone>
+  <definebone>bone_tree8</definebone>
+  <definebone>bone_tree9</definebone>
+  <definebone>bone_tree10</definebone>
+  <definebone>bone_tree11</definebone>
+  <definebone>bone_tree12</definebone>
+  <definebone>bone_tree13</definebone>
+  <definebone>bone_tree14</definebone>
+  <definebone>bone_tree15</definebone>
+  <definebone>bone_tree16</definebone>
+  <definebone>bone_tree17</definebone>
+  <definebone>bone_tree18</definebone>
+  <attachment>tree1<component>tree1<assetreference type="GrannyModel"><file>terrain\trees\tree_oak_a</file></assetreference></component><anim>Idle<component>tree1</component></anim></attachment>
+  <attachment>tree2<component>tree2<assetreference type="GrannyModel"><file>terrain\trees\tree_oak_b</file></assetreference></component><anim>Idle<component>tree2</component></anim></attachment>
+  <attachment>georgian_ground<component>georgian_ground<assetreference type="GrannyModel"><file>homecity\georgians\georgian_ground_Model</file></assetreference></component><anim>Idle<component>georgian_ground</component></anim></attachment>
+  <attachment>filler_houses<component>filler_houses<assetreference type="GrannyModel"><file>homecity\georgians\georgian_filler_houses</file></assetreference></component><anim>Idle<component>filler_houses</component></anim></attachment>
+  <attachment>lamps<component>lamps<assetreference type="GrannyModel"><file>homecity\georgians\lamps</file></assetreference></component><anim>Idle<component>lamps</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\georgians\attachment_Model</file></assetreference><attach a="georgian_ground" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="filler_houses" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="lamps" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree10" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree11" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree12" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree13" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree14" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree15" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree16" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree17" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree18" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

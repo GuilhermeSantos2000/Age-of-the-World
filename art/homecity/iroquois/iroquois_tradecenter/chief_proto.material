@@ -1,0 +1,102 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\ambassadors\caribs_chief_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\ambassadors\caribs_chief_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matb_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_matc_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

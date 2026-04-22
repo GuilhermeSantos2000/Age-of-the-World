@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\rapanuy_moais\textures\Moai_mata_Basecolor"/>
+			<texture name="Normals" override="buildings\rapanuy_moais\textures\Moai_mata_Normals"/>
+			<texture name="Masks" override="buildings\rapanuy_moais\textures\Moai_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\rapanuy_moais\textures\Moai_mata_Basecolor"/>
+			<texture name="Normals" override="buildings\rapanuy_moais\textures\Moai_mata_Normals"/>
+			<texture name="Masks" override="buildings\rapanuy_moais\textures\Moai_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

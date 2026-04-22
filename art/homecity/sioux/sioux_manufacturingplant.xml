@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_master</definebone>
+	<definebone>bone_mortar</definebone>
+	<attachment>
+		mortar
+		<component>
+			attach
+			<assetreference type="GrannyModel">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar_attach</file>
+			</assetreference>
+		</component>
+		<anim>
+			StateSit_Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateSit_Idle</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateSit_Idle2
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateSit_Idle2</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateX_Sit2Stand
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateX_Sit2Stand</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateStand_Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateStand_idle</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateStand_Idle2
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateStand_idle2</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateStand_Pound
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateStand_pound</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateStand_Pound2
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateStand_pound2</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateX_Stand2Sit
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateX_Stand2Sit</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateX_Stand2Ship
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateX_Stand2Ship</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateSitShip_Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateSitShip_idle</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+		<anim>
+			StateSitShip_Send
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateSitShip_send</file>
+			</assetreference>
+			<component>attach</component>
+		</anim>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\HC_politicians\Sioux\wise_woman\Wise_woman</file>
+		</assetreference>
+		<attach a="mortar" frombone="bone_master" tobone="bone_mortar" syncanims="1"/>
+	</component>
+	<anim>
+		StateSit_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateSit_Idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateSit_Idle2
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateSit_Idle2</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateX_Sit2Stand
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateX_Sit2Stand</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateStand_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateStand_Idle2
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_idle2</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateStand_Pound
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_pound</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateStand_Pound2
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_pound2</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateX_Stand2Sit
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateX_Stand2Sit</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateX_Stand2Ship
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateX_Stand2Ship</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateSitShip_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateSitShip_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateSitShip_Send
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateSitShip_send</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

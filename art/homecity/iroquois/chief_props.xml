@@ -1,0 +1,8 @@
+<animfile>
+  <definebone>bone_gold</definebone>
+  <definebone>bone_foodbowl</definebone>
+  <attachment>food_bowl<component>food_bowl</component><anim>Idle<component>food_bowl</component></anim><include>objects\TOWNCENTER\IROQUOIS\foodbowl_01.xml</include></attachment>
+  <attachment>chief_shelf<component>shelf<logic type="Variation"><variationid0><assetreference type="GrannyModel"><file>homecity\iroquois\props\chief_shelf\chief_shelf</file><materialvariant index="0"></materialvariant></assetreference></variationid0><variationid1><assetreference type="GrannyModel"><file>homecity\iroquois\props\chief_shelf\chief_shelf</file><materialvariant index="1"></materialvariant></assetreference></variationid1></logic></component><anim>Idle<component>shelf</component></anim></attachment>
+  <component>props<assetreference type="GrannyModel"><file>homecity\iroquois\props\chief_props\chief_props</file></assetreference><attach a="food_bowl" frombone="ATTACHPOINT" tobone="bone_foodbowl" syncanims="0"></attach><attach a="chief_shelf" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach></component>
+  <anim>Idle<component>props</component></anim>
+</animfile>

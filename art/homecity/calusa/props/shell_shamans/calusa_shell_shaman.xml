@@ -1,0 +1,20 @@
+<animfile>
+  <definebone>bone_staff</definebone>
+  <definebone>Bip01 Prop2</definebone>
+  <definebone>bone_hat</definebone>
+  <definebone>bone_book</definebone>
+  <definebone>bone_drum</definebone>
+  <definebone>bone_drumstick</definebone>
+  <definebone>bone_rattle</definebone>
+  <definebone>Bip01_Spine</definebone>
+  <attachment>invisible_hitbox<component>invisible_hitbox<assetreference type="GrannyModel"><file>units\skeletons\invisible_hitbox</file></assetreference></component><anim>Idle<component>invisible_hitbox</component></anim></attachment>
+  <attachment>staff<component>staff<assetreference type="GrannyModel"><file>units\priests\calusa_shell_shaman\calusa_shell_shaman_staff</file></assetreference></component><anim>Idle<component>staff</component></anim></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\priests\calusa_shell_shaman\calusa_shell_shaman</file></assetreference><attach a="staff" frombone="bone_staff" tobone="Bip01 Prop1" syncanims="0"></attach><attach a="invisible_hitbox" frombone="MASTER" tobone="Bip01_Spine" syncanims="0"></attach></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\natives\priest\idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>Bored<assetreference type="GrannyAnim"><file>animation_library\natives\priest\bored</file></assetreference><component>ModelComp</component></anim>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\natives\priest\walk</file><tag type="FootstepLeft" footprinttype="HumanLeft">0.18</tag><tag type="FootstepRight" footprinttype="HumanRight">0.62</tag></assetreference><component>ModelComp</component></anim>
+  <anim>JuggleIn<assetreference type="GrannyAnim"><file>animation_library\shared\cheer_A</file></assetreference><component>ModelComp</component></anim>
+  <anim>JuggleOut<assetreference type="GrannyAnim"><file>animation_library\shared\cheer_B</file></assetreference><component>ModelComp</component></anim>
+  <anim>Juggle<assetreference type="GrannyAnim"><file>animation_library\natives\priest\heal</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\natives\priest\heal2</file></assetreference><component>ModelComp</component><attach a="HealRays" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="HealRays" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach></anim>
+  <anim animlengthoverride="3.333333">Trick<assetreference type="GrannyAnim"><file>animation_library\explorer\pickup_explorer_A</file><tag type="SpecificSoundSet" checkvisible="1" set="GatherFruit">0.33</tag></assetreference><component>ModelComp</component></anim>
+</animfile>

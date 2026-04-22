@@ -1,0 +1,18 @@
+<animfile>
+  <definebone>bone_villager1</definebone>
+  <definebone>bone_villager2</definebone>
+  <definebone>bone_villager3</definebone>
+  <definebone>bone_villager4</definebone>
+  <definebone>bone_villager5</definebone>
+  <definebone>bone_villager6</definebone>
+  <definebone>bone_fishingship1</definebone>
+  <definebone>bone_fishingship2</definebone>
+  <definebone>bone_fishingship3</definebone>
+  <definebone>bone_fishingship4</definebone>
+  <definebone>bone_fishingship5</definebone>
+  <attachment>femalevillager<component>femalevillager<assetreference type="GrannyModel"><file>units\villagers\khmer_villager\khmer_villager_f</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>animation_library\villager\villager_female_idle</file></assetreference><component>femalevillager</component></anim></attachment>
+  <attachment>malevillager<component>malevillager<assetreference type="GrannyModel"><file>units\villagers\khmer_villager\khmer_villager_m</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>animation_library\villager\villager_male_idle</file></assetreference><component>malevillager</component></anim></attachment>
+  <attachment>fishingboat<include>homecity\khmer\khmer_fishing_boat.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\khmer\propAttachment_Model</file></assetreference><attach a="femalevillager" frombone="MASTER" tobone="bone_villager1" syncanims="0"></attach><attach a="malevillager" frombone="MASTER" tobone="bone_villager2" syncanims="0"></attach><attach a="femalevillager" frombone="MASTER" tobone="bone_villager3" syncanims="0"></attach><attach a="malevillager" frombone="MASTER" tobone="bone_villager4" syncanims="0"></attach><attach a="femalevillager" frombone="MASTER" tobone="bone_villager5" syncanims="0"></attach><attach a="malevillager" frombone="MASTER" tobone="bone_villager6" syncanims="0"></attach><attach a="fishingboat" frombone="MASTER" tobone="bone_fishingship1" syncanims="0"></attach><attach a="fishingboat" frombone="MASTER" tobone="bone_fishingship2" syncanims="0"></attach><attach a="fishingboat" frombone="MASTER" tobone="bone_fishingship3" syncanims="0"></attach><attach a="fishingboat" frombone="MASTER" tobone="bone_fishingship4" syncanims="0"></attach><attach a="fishingboat" frombone="MASTER" tobone="bone_fishingship5" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

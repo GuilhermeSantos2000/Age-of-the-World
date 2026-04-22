@@ -1,0 +1,9 @@
+<composite>
+	<!-- Wall Left -->
+	<object>
+		<model>buildings\rapanuy_moais\moai</model>
+		<translation>0,-1,0</translation>
+		<rotation>0,90,-10</rotation>
+		<scale>1,1,1</scale>
+	</object>
+</composite>

@@ -1,0 +1,112 @@
+<animfile>
+  <definebone>bone_academy</definebone>
+  <definebone>bone_plant</definebone>
+  <definebone>bone_cathedral</definebone>
+  <definebone>bone_dock</definebone>
+  <definebone>bone_market</definebone>
+  <definebone>bone_main</definebone>
+  <definebone>bone_pathnode_01</definebone>
+  <definebone>bone_pathnode_02</definebone>
+  <definebone>bone_pathnode_03</definebone>
+  <definebone>bone_pathnode_04</definebone>
+  <definebone>bone_pathnode_05</definebone>
+  <definebone>bone_pathnode_06</definebone>
+  <definebone>bone_pathnode_07</definebone>
+  <definebone>bone_pathnode_08</definebone>
+  <definebone>bone_pathnode_09</definebone>
+  <definebone>bone_pathnode_10</definebone>
+  <definebone>bone_pathnode_11</definebone>
+  <definebone>bone_pathnode_12</definebone>
+  <definebone>bone_pathnode_13</definebone>
+  <definebone>bone_pathnode_14</definebone>
+  <definebone>bone_pathnode_15</definebone>
+  <definebone>bone_pathnode_16</definebone>
+  <definebone>bone_pathnode_17</definebone>
+  <definebone>bone_pathnode_18</definebone>
+  <definebone>bone_pathnode_19</definebone>
+  <definebone>bone_pathnode_20</definebone>
+  <definebone>bone_pathnode_21</definebone>
+  <definebone>bone_pathnode_22</definebone>
+  <definebone>bone_pathnode_23</definebone>
+  <definebone>bone_shadowclip</definebone>
+  <definebone>bone_plant_doorway</definebone>
+  <definebone>bone_cathedral_doorway</definebone>
+  <definebone>bone_market_doorway</definebone>
+  <definebone>bone_dock_doorway</definebone>
+  <definebone>bone_academy_doorway</definebone>
+  <definebone>bone_marketstall_doorway_01</definebone>
+  <definebone>bone_marketstall_doorway_02</definebone>
+  <definebone>bone_marketstall_doorway_03</definebone>
+  <definebone>bone_marketstall_doorway_04</definebone>
+  <definebone>bone_FX01</definebone>
+  <definebone>bone_FX02</definebone>
+  <definebone>bone_FX03</definebone>
+  <definebone>bone_FX04</definebone>
+  <definebone>bone_FX05</definebone>
+  <definebone>bone_FX06</definebone>
+  <definebone>bone_fishing01</definebone>
+  <definebone>bone_shipment_start</definebone>
+  <definebone>bone_shipment_end</definebone>
+  <definebone>bone_bombard</definebone>
+  <definebone>bone_fishing02</definebone>
+  <definebone>bone_fishing03</definebone>
+  <definebone>bone_dregs01</definebone>
+  <definebone>bone_dregs02</definebone>
+  <definebone>bone_dregs03</definebone>
+  <definebone>bone_dregs04</definebone>
+  <definebone>bone_dregs05</definebone>
+  <definebone>bone_vendor01</definebone>
+  <definebone>bone_vendor02</definebone>
+  <definebone>bone_vendor03</definebone>
+  <definebone>bone_vendor04</definebone>
+  <definebone>bone_vendor05</definebone>
+  <definebone>bone_vendor06</definebone>
+  <definebone>bone_vendor07</definebone>
+  <definebone>bone_vendor08</definebone>
+  <definebone>bone_firework01</definebone>
+  <definebone>bone_firework02</definebone>
+  <definebone>bone_firework03</definebone>
+  <definebone>bone_firework04</definebone>
+  <definebone>bone_firework05</definebone>
+  <definebone>bone_firework06</definebone>
+  <definebone>bone_fountain_FX01</definebone>
+  <definebone>bone_fountain_FX02</definebone>
+  <definebone>bone_fountain_FX03</definebone>
+  <definebone>bone_fountain_FX04</definebone>
+  <definebone>bone_fountain_FX05</definebone>
+  <definebone>bone_fountain_FX06</definebone>
+  <definebone>bone_fountain_FX07</definebone>
+  <definebone>bone_fountain_FX08</definebone>
+  <definebone>bone_fountain_FX09</definebone>
+  <definebone>bone_fountain_FX10</definebone>
+  <definebone>bone_fountain_FX11</definebone>
+  <definebone>bone_fountain_FX12</definebone>
+  <definebone>bone_grouping_1</definebone>
+  <definebone>bone_grouping_2</definebone>
+  <definebone>bone_grouping_3</definebone>
+  <definebone>bone_grouping_4</definebone>
+  <definebone>bone_attach</definebone>
+  <definebone>bone_explorer_special</definebone>
+  <attachment>xspc_fountain_streams<component>fountainEmitter<assetreference type="popcornFx"><file>homecity\ottoman_fountain_streams.pkfx</file></assetreference></component><anim>None<component>fountainEmitter</component></anim></attachment>
+  <attachment>boats<component>boats<assetreference type="GrannyModel"><file>homecity\ottoman\ottoman_fishing_boats\ottoman_fishing_boats</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>homecity\ottoman\ottoman_fishing_boats\ottoman_fishing_boats_anim</file></assetreference><component>boats</component></anim></attachment>
+  <attachment>ottoman_docks_and_pier<component>ottoman_docks_and_pier<assetreference type="GrannyModel"><file>homecity\ottoman\ott_piers\ott_piers</file></assetreference></component><anim>Idle<component>ottoman_docks_and_pier</component></anim></attachment>
+  <attachment>generic_med_01<component>generic_med_01<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_01</file></assetreference></component><anim>Idle<component>generic_med_01</component></anim></attachment>
+  <attachment>generic_med_02<component>generic_med_02<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_02</file></assetreference></component><anim>Idle<component>generic_med_02</component></anim></attachment>
+  <attachment>generic_med_03<component>generic_med_03<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_03</file></assetreference></component><anim>Idle<component>generic_med_03</component></anim></attachment>
+  <attachment>generic_med_04<component>generic_med_04<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_04</file></assetreference></component><anim>Idle<component>generic_med_04</component></anim></attachment>
+  <attachment>generic_med_05<component>generic_med_05<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_05</file></assetreference></component><anim>Idle<component>generic_med_05</component></anim></attachment>
+  <attachment>generic_med_06<component>generic_med_06<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_06</file></assetreference></component><anim>Idle<component>generic_med_06</component></anim></attachment>
+  <attachment>generic_med_07<component>generic_med_07<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_07</file></assetreference></component><anim>Idle<component>generic_med_07</component></anim></attachment>
+  <attachment>generic_med_08<component>generic_med_08<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_08</file></assetreference></component><anim>Idle<component>generic_med_08</component></anim></attachment>
+  <attachment>ottoman_caravel<component>ottoman_caravel<assetreference type="GrannyModel"><file>homecity\ottoman\ottoman_caravel\ottoman_caravel</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>homecity\ottoman\ottoman_caravel\ottoman_caravel_anim</file></assetreference><component>ottoman_caravel</component></anim></attachment>
+  <attachment>generic_med_09<component>generic_med_09<assetreference type="GrannyModel"><file>homecity\ossus\buildings\med_generic_09</file></assetreference></component><anim>Idle<component>generic_med_09</component></anim></attachment>
+  <attachment>trees_01<component>trees_01<assetreference type="CompositeModel"><file>homecity\ottoman\trees\trees_01</file></assetreference></component><anim>Idle<component>trees_01</component></anim></attachment>
+  <attachment>fort_walls<component>fort_walls<assetreference type="GrannyModel"><file>homecity\ottoman\fort_walls\fort_walls</file></assetreference></component><anim>Idle<component>fort_walls</component></anim></attachment>
+  <attachment>sidewalks<component>sidewalks<assetreference type="GrannyModel"><file>homecity\ottoman\sidewalks\sidewalks</file></assetreference></component><anim>Idle<component>sidewalks</component></anim></attachment>
+  <attachment>trees_02<component>trees_02<assetreference type="CompositeModel"><file>homecity\ottoman\trees\trees_02</file></assetreference></component><anim>Idle<component>trees_02</component></anim></attachment>
+  <attachment>more_sidewalks<component>more_sidewalks<assetreference type="GrannyModel"><file>homecity\ottoman\ottoman_ground\more_borders</file></assetreference></component><anim>Idle<component>more_sidewalks</component></anim></attachment>
+  <attachment>smokeStack<component>emitter<assetreference type="ParticleSystem"><file>effects\smoke\black_smokeStack_a.particle</file></assetreference></component><anim>None<component>emitter</component></anim></attachment>
+  <attachment>chimneySmoke<component>emitter<assetreference type="ParticleSystem"><file>effects\smoke\white_smoke_a.particle</file></assetreference></component><anim>None<component>emitter</component></anim></attachment>
+  <component>ground<assetreference type="GrannyModel"><file>homecity\ossus\ossus_ground\ossus_ground</file></assetreference><attach a="boats" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="ottoman_docks_and_pier" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_02" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_03" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_04" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_05" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_06" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_07" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_08" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="generic_med_09" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="ottoman_caravel" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="trees_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="fort_walls" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="sidewalks" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="trees_02" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="more_sidewalks" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"></attach><attach a="xspc_fountain_streams" frombone="ATTACHPOINT" tobone="bone_FX02" syncanims="0"></attach><attach a="smokeStack" frombone="ATTACHPOINT" tobone="bone_FX01" syncanims="0"></attach><attach a="chimneySmoke" frombone="ATTACHPOINT" tobone="bone_FX04" syncanims="0"></attach><attach a="chimneySmoke" frombone="ATTACHPOINT" tobone="bone_FX05" syncanims="0"></attach><attach a="chimneySmoke" frombone="ATTACHPOINT" tobone="bone_FX06" syncanims="0"></attach></component>
+  <anim>Idle<component>ground</component></anim>
+</animfile>

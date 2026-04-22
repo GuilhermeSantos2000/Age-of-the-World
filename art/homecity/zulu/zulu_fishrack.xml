@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		Fish_rack
+		<assetreference type="CompositeModel">
+			<file>homecity\zulu\props\fish_rack</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>Fish_rack</component>
+	</anim>
+</animfile>

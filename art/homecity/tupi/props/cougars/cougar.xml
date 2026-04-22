@@ -1,0 +1,7 @@
+<animfile>
+  <definebone>head</definebone>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\animals\cougar\cougar</file></assetreference></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\quads\cougar_idleA</file></assetreference><component>cougar</component></anim>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\quads\cougar_walkA</file><tag type="FootstepLeft" footprinttype="AnimalLeft" footprintbone="BONE_LT_FOOT">0.13</tag><tag type="FootstepRight" footprinttype="AnimalRight" footprintbone="BONE_RT_FOOT">0.56</tag></assetreference><component>cougar</component></anim>
+  <anim>Bored<assetreference type="GrannyAnim"><file>animation_library\quads\cougar_boredA</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\quads\cougar_boredB</file></assetreference><component>cougar</component></anim>
+</animfile>

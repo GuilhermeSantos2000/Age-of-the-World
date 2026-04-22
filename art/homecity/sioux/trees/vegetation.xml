@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		sioux_tree
+		<logic type="Variation">
+			<variationid0>
+				<assetreference type="CompositeModel">
+					<file>homecity\sioux\trees\vegetation</file>
+				</assetreference>
+			</variationid0>
+			<variationid1>
+				<assetreference type="CompositeModel">
+					<file>homecity\sioux\trees\vegetation_snow</file>
+				</assetreference>
+			</variationid1>
+		</logic>
+	</component>
+	<anim>
+		Idle
+		<component>sioux_tree</component>
+	</anim>
+</animfile>

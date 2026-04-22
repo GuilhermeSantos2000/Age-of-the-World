@@ -1,0 +1,51 @@
+<animfile>
+  <definebone>port</definebone>
+  <definebone>market</definebone>
+  <definebone>boat1</definebone>
+  <definebone>boat2</definebone>
+  <definebone>tree1</definebone>
+  <definebone>tree2</definebone>
+  <definebone>tree3</definebone>
+  <definebone>tree4</definebone>
+  <definebone>tree5</definebone>
+  <definebone>tree6</definebone>
+  <definebone>tree7</definebone>
+  <definebone>tree8</definebone>
+  <definebone>tree9</definebone>
+  <definebone>tree10</definebone>
+  <definebone>tree11</definebone>
+  <definebone>tree12</definebone>
+  <definebone>tree13</definebone>
+  <definebone>tree14</definebone>
+  <definebone>tree15</definebone>
+  <definebone>tree16</definebone>
+  <definebone>tree17</definebone>
+  <definebone>tree18</definebone>
+  <definebone>tree19</definebone>
+  <attachment>port<include>buildings\moroccan_palace\moroccan_palace.xml</include></attachment>
+  <attachment>props<include>homecity\moroccans\props.xml</include></attachment>
+  <attachment>tree<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_saharancypress_a</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>market1<component>market1<assetreference type="GrannyModel"><file>homecity\moroccans\market1</file></assetreference></component><anim>Idle<component>market1</component></anim></attachment>
+  <attachment>market2<component>market2<assetreference type="GrannyModel"><file>homecity\moroccans\market2</file></assetreference></component><anim>Idle<component>market2</component></anim></attachment>
+  <attachment>market3<component>market3<assetreference type="GrannyModel"><file>homecity\moroccans\market3</file></assetreference></component><anim>Idle<component>market3</component></anim></attachment>
+  <attachment>house1<component>house1<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house1</file></assetreference></component><anim>Idle<component>market</component></anim></attachment>
+  <attachment>house2<component>house2<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house2</file></assetreference></component><anim>Idle<component>house2</component></anim></attachment>
+  <attachment>house3<component>house3<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house3</file></assetreference></component><anim>Idle<component>house3</component></anim></attachment>
+  <attachment>house4<component>house4<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house4</file></assetreference></component><anim>Idle<component>house4</component></anim></attachment>
+  <attachment>house5<component>house5<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house5</file></assetreference></component><anim>Idle<component>house5</component></anim></attachment>
+  <attachment>house6<component>house6<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house6</file></assetreference></component><anim>Idle<component>house6</component></anim></attachment>
+  <attachment>house7<component>house7<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house7</file></assetreference></component><anim>Idle<component>house7</component></anim></attachment>
+  <attachment>house8<component>house8<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house8</file></assetreference></component><anim>Idle<component>house8</component></anim></attachment>
+  <attachment>house9<component>house9<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house9</file></assetreference></component><anim>Idle<component>house9</component></anim></attachment>
+  <attachment>house10<component>house10<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house10</file></assetreference></component><anim>Idle<component>house10</component></anim></attachment>
+  <attachment>house11<component>house11<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house11</file></assetreference></component><anim>Idle<component>house11</component></anim></attachment>
+  <attachment>house12<component>house12<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house12</file></assetreference></component><anim>Idle<component>house12</component></anim></attachment>
+  <attachment>house13<component>house13<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house13</file></assetreference></component><anim>Idle<component>house13</component></anim></attachment>
+  <attachment>house14<component>house14<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house14</file></assetreference></component><anim>Idle<component>house14</component></anim></attachment>
+  <attachment>house15<component>house15<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house15</file></assetreference></component><anim>Idle<component>house15</component></anim></attachment>
+  <attachment>house16<component>house16<assetreference type="GrannyModel"><file>homecity\moroccans\houses\house16</file></assetreference></component><anim>Idle<component>house16</component></anim></attachment>
+  <attachment>moroccan_ground<component>moroccan_ground<assetreference type="GrannyModel"><file>homecity\moroccans\moroccan_ground_Model</file></assetreference></component><anim>Idle<component>moroccan_ground</component></anim></attachment>
+  <attachment>moroccan_ground2<component>moroccan_ground2<assetreference type="GrannyModel"><file>homecity\moroccans\moroccan_ground2_Model</file></assetreference></component><anim>Idle<component>moroccan_ground2</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\moroccans\attachment_Model</file></assetreference><attach a="moroccan_ground" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="moroccan_ground2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="port" frombone="MASTER" tobone="port" syncanims="1"></attach><attach a="house1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house3" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house4" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house5" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house6" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house7" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house8" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house9" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house10" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house11" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house12" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house13" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house14" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house15" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="house16" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="props" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree1" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree2" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree3" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree4" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree5" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree6" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree7" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree8" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree9" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree10" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree11" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree12" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree13" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree14" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree15" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree16" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree17" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree18" syncanims="1"></attach><attach a="tree" frombone="MASTER" tobone="tree19" syncanims="1"></attach><attach a="market1" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="market2" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="market3" frombone="MASTER" tobone="MASTER" syncanims="1"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

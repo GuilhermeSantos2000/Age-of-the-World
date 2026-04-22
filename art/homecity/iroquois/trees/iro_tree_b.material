@@ -1,0 +1,36 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="speedtree\tree"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\trees\textures\iro_tree_b_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\trees\textures\iro_tree_b_mata_normal"/>
+			<float name="HeightInverse" override="0.0395945"/>
+			<float name="RadiusInverse" override="0.110872"/>
+			<float name="Bend" override="2.34505"/>
+			<float name="BranchMotionAmount" override="0.12628"/>
+			<float name="BranchMotionFrequency" override="1.2"/>
+			<float name="OscilationAmount" override="0.0530376"/>
+			<float name="OscilationFrequency" override="3.6"/>
+			<float name="FlutterAmount" override="0.0265188"/>
+			<float name="FlutterFrequency" override="9"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatB">
+		<materialdef name="speedtree\tree_subsurface"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\trees\textures\iro_tree_b_matb_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\trees\textures\iro_tree_b_matb_normal"/>
+			<texture name="SubSurface" override="homecity\iroquois\trees\textures\iro_tree_b_matb_ss"/>
+			<float name="HeightInverse" override="0.0395945"/>
+			<float name="RadiusInverse" override="0.110872"/>
+			<float name="Bend" override="2.34505"/>
+			<float name="BranchMotionAmount" override="0.12628"/>
+			<float name="BranchMotionFrequency" override="1.2"/>
+			<float name="OscilationAmount" override="0.0530376"/>
+			<float name="OscilationFrequency" override="3.6"/>
+			<float name="FlutterAmount" override="0.0265188"/>
+			<float name="FlutterFrequency" override="9"/>
+			<float name="CutoutThreshold" override="0.1"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,15 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_basecolor"/>
+			<texture name="Normals" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_normals"/>
+			<texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="terrain\materials\andes\ground07_and_basecolor"/>
+			<texture name="Normals" override="terrain\materials\andes\ground07_and_normals"/>
+			<texture name="Masks" override="terrain\materials\andes\ground07_and_masks"/>
+		</parameters>
+	</submaterial>
+</material>

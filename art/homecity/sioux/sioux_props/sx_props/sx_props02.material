@@ -1,0 +1,66 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\sx_props02_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\sx_props02_matA_Normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\sx_props02_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\aztec\aztec_market\textures\aztec_market_math_basecolor"/>
+			<texture name="Normals" override="homecity\aztec\aztec_market\textures\aztec_market_math_Normals"/>
+			<texture name="Masks" override="homecity\aztec\aztec_market\textures\aztec_market_math_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\animation\manufacturingplant_wisewoman\textures\mortar_attach_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\animation\manufacturingplant_wisewoman\textures\mortar_attach_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\animation\manufacturingplant_wisewoman\textures\mortar_attach_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\mortar_pestle_sioux_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\mortar_pestle_sioux_mata_Normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\mortar_pestle_sioux_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\sioux_bladder_02_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\sioux_bladder_02_mata_Normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\sioux_bladder_02_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\native_settlement\cooker\textures\cooker_matA_BaseColor"/>
+			<texture name="Normals" override="buildings\native_settlement\cooker\textures\cooker_matA_Normals"/>
+			<texture name="Masks" override="buildings\native_settlement\cooker\textures\cooker_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matg">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\sioux_box_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\sioux_box_matA_Normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\sioux_box_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="math">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\sioux_box_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\sioux_box_matB_Normals"/>
+			<texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\sioux_box_matB_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

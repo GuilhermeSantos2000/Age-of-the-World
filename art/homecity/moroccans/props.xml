@@ -1,0 +1,7 @@
+<animfile>
+  <definebone>boat1</definebone>
+  <definebone>boat2</definebone>
+  <attachment>boat<include>units\naval\dhow_warship\dhow_warship.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>homecity\moroccans\propattachment_Model</file></assetreference><attach a="boat" frombone="MASTER" tobone="boat1" syncanims="1"></attach><attach a="boat" frombone="MASTER" tobone="boat2" syncanims="1"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

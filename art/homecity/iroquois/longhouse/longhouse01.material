@@ -1,0 +1,70 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\longhouse01_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\longhouse01_mata_masks"/>
+			<texture name="Details" override="homecity\iroquois\longhouse\textures\longhouse01_mata_details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\longhouse01_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\longhouse01_mata_masks"/>
+			<texture name="Details" override="homecity\iroquois\longhouse\textures\longhouse01_mata_details"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\longhouse01_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\longhouse01_mata_masks"/>
+			<texture name="Details" override="homecity\iroquois\longhouse\textures\longhouse01_mata_details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\longhouse01_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\longhouse01_mata_masks"/>
+			<texture name="Details" override="homecity\iroquois\longhouse\textures\longhouse01_mata_details"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\bark_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\bark_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\bark_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse02_painter_matc_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\bark_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\bark_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\bark_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\bark_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\bark_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\bark_mata_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\bark_mata_normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\bark_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+</material>

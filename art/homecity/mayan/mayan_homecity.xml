@@ -1,0 +1,78 @@
+<animfile>
+  <definebone>tree1</definebone>
+  <definebone>tree2</definebone>
+  <definebone>tree3</definebone>
+  <definebone>tree4</definebone>
+  <definebone>tree5</definebone>
+  <definebone>tree6</definebone>
+  <definebone>tree7</definebone>
+  <definebone>tree8</definebone>
+  <definebone>tree9</definebone>
+  <definebone>tree10</definebone>
+  <definebone>tree11</definebone>
+  <definebone>tree12</definebone>
+  <definebone>tree13</definebone>
+  <definebone>tree14</definebone>
+  <definebone>tree15</definebone>
+  <definebone>tree16</definebone>
+  <definebone>tree17</definebone>
+  <definebone>tree18</definebone>
+  <definebone>tree19</definebone>
+  <definebone>farm</definebone>
+  <definebone>villager1</definebone>
+  <definebone>villager2</definebone>
+  <definebone>villager3</definebone>
+  <definebone>picker</definebone>
+  <definebone>cookpot</definebone>
+  <definebone>story</definebone>
+  <attachment>Eucalyptus<include>terrain\tree_eucalyptus.xml</include></attachment>
+  <attachment>TreeGreatPlains<include>terrain\tree_greatplains.xml</include></attachment>
+  <attachment>temple<include>homecity\mayan\temple.xml</include></attachment>
+  <attachment>fishpond<include>homecity\mayan\fishpond.xml</include></attachment>
+  <attachment>villager1<include>homecity\mayan\villager1.xml</include></attachment>
+  <attachment>villager2<include>homecity\mayan\villager2.xml</include></attachment>
+  <attachment>villager3<include>homecity\mayan\villager3.xml</include></attachment>
+  <attachment>picker<include>homecity\mayan\sm_incan_picker_sitting.xml</include></attachment>
+  <attachment>cookpot<include>homecity\mayan\sm_incan_cookpot.xml</include></attachment>
+  <attachment>story<include>homecity\mayan\sm_incan_story_telling.xml</include></attachment>
+  <attachment>farm<component>floating_garden<assetreference type="CompositeModel"><file>homecity\aztec\chinampas\chinampas2</file></assetreference></component><anim>Idle<component>floating_garden</component></anim></attachment>
+  <attachment>distanthouse1<component>distanthouse1<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse1</file></assetreference></component><anim>Idle<component>distanthouse1</component></anim></attachment>
+  <attachment>distanthouse2<component>distanthouse2<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse2</file></assetreference></component><anim>Idle<component>distanthouse2</component></anim></attachment>
+  <attachment>distanthouse3<component>distanthouse3<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse3</file></assetreference></component><anim>Idle<component>distanthouse3</component></anim></attachment>
+  <attachment>distanthouse4<component>distanthouse4<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse4</file></assetreference></component><anim>Idle<component>distanthouse4</component></anim></attachment>
+  <attachment>distanthouse5<component>distanthouse5<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse5</file></assetreference></component><anim>Idle<component>distanthouse5</component></anim></attachment>
+  <attachment>distanthouse6<component>distanthouse6<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse6</file></assetreference></component><anim>Idle<component>distanthouse6</component></anim></attachment>
+  <attachment>distanthouse7<component>distanthouse7<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse7</file></assetreference></component><anim>Idle<component>distanthouse7</component></anim></attachment>
+  <attachment>distanthouse8<component>distanthouse8<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse8</file></assetreference></component><anim>Idle<component>distanthouse8</component></anim></attachment>
+  <attachment>distanthouse9<component>distanthouse9<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse9</file></assetreference></component><anim>Idle<component>distanthouse9</component></anim></attachment>
+  <attachment>distanthouse10<component>distanthouse10<assetreference type="GrannyModel"><file>homecity\mayan\distant_houses\distanthouse10</file></assetreference></component><anim>Idle<component>distanthouse10</component></anim></attachment>
+  <attachment>house1<component>house1<assetreference type="GrannyModel"><file>homecity\mayan\houses\house1</file></assetreference></component><anim>Idle<component>house1</component></anim></attachment>
+  <attachment>house2<component>house2<assetreference type="GrannyModel"><file>homecity\mayan\houses\house2</file></assetreference></component><anim>Idle<component>house2</component></anim></attachment>
+  <attachment>house3<component>house3<assetreference type="GrannyModel"><file>homecity\mayan\houses\house3</file></assetreference></component><anim>Idle<component>house3</component></anim></attachment>
+  <attachment>house4<component>house4<assetreference type="GrannyModel"><file>homecity\mayan\houses\house4</file></assetreference></component><anim>Idle<component>house4</component></anim></attachment>
+  <attachment>house5<component>house5<assetreference type="GrannyModel"><file>homecity\mayan\houses\house5</file></assetreference></component><anim>Idle<component>house5</component></anim></attachment>
+  <attachment>house6<component>house6<assetreference type="GrannyModel"><file>homecity\mayan\houses\house6</file></assetreference></component><anim>Idle<component>house6</component></anim></attachment>
+  <attachment>house7<component>house7<assetreference type="GrannyModel"><file>homecity\mayan\houses\house7</file></assetreference></component><anim>Idle<component>house7</component></anim></attachment>
+  <attachment>house8<component>house8<assetreference type="GrannyModel"><file>homecity\mayan\houses\house8</file></assetreference></component><anim>Idle<component>house8</component></anim></attachment>
+  <attachment>house9<component>house9<assetreference type="GrannyModel"><file>homecity\mayan\houses\house9</file></assetreference></component><anim>Idle<component>house9</component></anim></attachment>
+  <attachment>house10<component>house10<assetreference type="GrannyModel"><file>homecity\mayan\houses\house10</file></assetreference></component><anim>Idle<component>house10</component></anim></attachment>
+  <attachment>house11<component>house11<assetreference type="GrannyModel"><file>homecity\mayan\houses\house11</file></assetreference></component><anim>Idle<component>house11</component></anim></attachment>
+  <attachment>house12<component>house12<assetreference type="GrannyModel"><file>homecity\mayan\houses\house12</file></assetreference></component><anim>Idle<component>house12</component></anim></attachment>
+  <attachment>house13<component>house13<assetreference type="GrannyModel"><file>homecity\mayan\houses\house13</file></assetreference></component><anim>Idle<component>house13</component></anim></attachment>
+  <attachment>house14<component>house14<assetreference type="GrannyModel"><file>homecity\mayan\houses\house14</file></assetreference></component><anim>Idle<component>house14</component></anim></attachment>
+  <attachment>house15<component>house15<assetreference type="GrannyModel"><file>homecity\mayan\houses\house15</file></assetreference></component><anim>Idle<component>house15</component></anim></attachment>
+  <attachment>house16<component>house16<assetreference type="GrannyModel"><file>homecity\mayan\houses\house16</file></assetreference></component><anim>Idle<component>house16</component></anim></attachment>
+  <attachment>house17<component>house17<assetreference type="GrannyModel"><file>homecity\mayan\houses\house17</file></assetreference></component><anim>Idle<component>house17</component></anim></attachment>
+  <attachment>house18<component>house18<assetreference type="GrannyModel"><file>homecity\mayan\houses\house18</file></assetreference></component><anim>Idle<component>house18</component></anim></attachment>
+  <attachment>house19<component>house19<assetreference type="GrannyModel"><file>homecity\mayan\houses\house19</file></assetreference></component><anim>Idle<component>house19</component></anim></attachment>
+  <attachment>house20<component>house20<assetreference type="GrannyModel"><file>homecity\mayan\houses\house20</file></assetreference></component><anim>Idle<component>house20</component></anim></attachment>
+  <attachment>house21<component>house21<assetreference type="GrannyModel"><file>homecity\mayan\houses\house21</file></assetreference></component><anim>Idle<component>house21</component></anim></attachment>
+  <attachment>aztecd1<component>aztecd1<assetreference type="GrannyModel"><file>homecity\mayan\aztecd1</file></assetreference></component><anim>Idle<component>aztecd1</component></anim></attachment>
+  <attachment>aztecd2<component>aztecd2<assetreference type="GrannyModel"><file>homecity\mayan\aztecd2</file></assetreference></component><anim>Idle<component>aztecd2</component></anim></attachment>
+  <attachment>pyramid1<component>pyramid1<assetreference type="GrannyModel"><file>homecity\mayan\pyramid1</file></assetreference></component><anim>Idle<component>pyramid1</component></anim></attachment>
+  <attachment>pyramid2<component>pyramid2<assetreference type="GrannyModel"><file>homecity\mayan\pyramid2</file></assetreference></component><anim>Idle<component>pyramid2</component></anim></attachment>
+  <attachment>pyramid3<component>pyramid3<assetreference type="GrannyModel"><file>homecity\mayan\pyramid3</file></assetreference></component><anim>Idle<component>pyramid3</component></anim></attachment>
+  <attachment>mayan_ground2<component>mayan_ground2<assetreference type="GrannyModel"><file>homecity\mayan\mayan_ground2</file></assetreference></component><anim>Idle<component>mayan_ground2</component></anim></attachment>
+  <component>mayan_ground1<assetreference type="GrannyModel"><file>homecity\mayan\mayan_ground1</file></assetreference><attach a="mayan_ground2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="temple" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="pyramid1" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="pyramid2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="pyramid3" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="fishpond" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree1" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree2" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree3" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree4" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree5" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree6" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree7" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree8" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree12" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree13" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree14" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree15" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree16" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree17" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree18" syncanims="0"></attach><attach a="TreeGreatPlains" frombone="MASTER" tobone="tree19" syncanims="0"></attach><attach a="Eucalyptus" frombone="MASTER" tobone="tree9" syncanims="0"></attach><attach a="Eucalyptus" frombone="MASTER" tobone="tree10" syncanims="0"></attach><attach a="Eucalyptus" frombone="MASTER" tobone="tree11" syncanims="0"></attach><attach a="farm" frombone="MASTER" tobone="farm" syncanims="0"></attach><attach a="villager1" frombone="MASTER" tobone="villager1" syncanims="0"></attach><attach a="villager2" frombone="MASTER" tobone="villager2" syncanims="0"></attach><attach a="villager3" frombone="MASTER" tobone="villager3" syncanims="0"></attach><attach a="cookpot" frombone="MASTER" tobone="cookpot" syncanims="0"></attach><attach a="picker" frombone="MASTER" tobone="picker" syncanims="0"></attach><attach a="distanthouse1" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse3" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse4" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse5" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse6" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse7" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse8" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse9" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="distanthouse10" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house1" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house3" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house4" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house5" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house6" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house7" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house8" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house9" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house10" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house11" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house12" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house13" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house14" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house15" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house16" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house17" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house18" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house19" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house20" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="house21" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="aztecd1" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="aztecd2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="story" frombone="MASTER" tobone="story" syncanims="0"></attach></component>
+  <anim>Idle<component>mayan_ground1</component></anim>
+</animfile>

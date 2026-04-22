@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		male
+		<assetreference type="GrannyModel">
+			<file>units\animals\bison\bison</file>
+		</assetreference>
+	</component>
+	<anim>
+		LayDown
+		<assetreference type="GrannyAnim">
+			<file>animation_library\quads\bison_laydowna</file>
+		</assetreference>
+		<component>male</component>
+	</anim>
+	<anim>
+		LayDownIdle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\quads\bison_laydown_idlea</file>
+		</assetreference>
+		<component>male</component>
+	</anim>
+	<anim>
+		GetUp
+		<assetreference type="GrannyAnim">
+			<file>animation_library\quads\bison_getupa</file>
+		</assetreference>
+		<component>male</component>
+	</anim>
+	<anim>
+		LayDownBored
+		<assetreference type="GrannyAnim">
+			<file>animation_library\quads\bison_laydown_boreda</file>
+		</assetreference>
+		<component>male</component>
+	</anim>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\quads\bison_idlea</file>
+		</assetreference>
+		<component>male</component>
+	</anim>
+	<anim>
+		Bored
+		<assetreference type="GrannyAnim">
+			<file>animation_library\quads\bison_boreda</file>
+		</assetreference>
+		<component>male</component>
+	</anim>
+	<anim>
+		Graze_1
+		<assetreference type="GrannyAnim">
+			<file>animation_library\quads\bison_grazea</file>
+		</assetreference>
+		<component>male</component>
+	</anim>
+	<anim>
+		Graze_2
+		<assetreference type="GrannyAnim">
+			<file>animation_library\quads\bison_grazeB</file>
+		</assetreference>
+		<component>male</component>
+	</anim>
+</animfile>

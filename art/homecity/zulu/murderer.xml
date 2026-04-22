@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_farmer1</definebone>
+	<definebone>bone_farmer2</definebone>
+	<definebone>bone_foodbowl</definebone>
+	<attachment>
+		placer
+		<attachment>
+			Murderer0
+			<component>
+				Murderer
+				<assetreference type="GrannyModel">
+					<file>homecity\homecity_units\jack_the_ripper\jack_the_ripper</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<assetreference type="GrannyAnim">
+					<file>homecity\homecity_units\jack_the_ripper\jack_the_ripper_boredC</file>
+				</assetreference>
+				<component>Murderer</component>
+			</anim>
+		</attachment>
+		<attachment>
+			mortar
+			<component>
+				mortar
+				<assetreference type="GrannyModel">
+					<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar_attach</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<assetreference type="GrannyAnim">
+					<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\mortar\StateStand_pound</file>
+				</assetreference>
+				<component>mortar</component>
+			</anim>
+		</attachment>
+		<component>
+			Woman
+			<assetreference type="GrannyModel">
+				<file>homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto</file>
+				<materialvariant index="1"/>
+			</assetreference>
+			<attach a="mortar" frombone="bone_master" tobone="bone_foodbowl" syncanims="1"/>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_pound</file>
+			</assetreference>
+			<component>Woman</component>
+		</anim>
+	</attachment>
+	<attachment>
+		Fish_rack
+		<component>
+			Fish_rack
+			<assetreference type="CompositeModel">
+				<file>homecity\iroquois\props\mortar</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>Fish_rack</component>
+		</anim>
+	</attachment>
+	<component>
+		mortar
+		<assetreference type="GrannyModel">
+			<file>units\artillery\zulu_bull_ram\ramattachment_Model</file>
+		</assetreference>
+		<attach a="placer" frombone="MASTER" tobone="farmer2" syncanims="0"/>
+		<attach a="Fish_rack" frombone="MASTER" tobone="farmer1" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>mortar</component>
+	</anim>
+</animfile>

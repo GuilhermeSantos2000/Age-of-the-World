@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse1_posts\textures\longhouse1_posts_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse1_posts\textures\longhouse1_posts_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse1_posts\textures\longhouse1_posts_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\longhouse\textures\longhouse01_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\longhouse\textures\longhouse01_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\longhouse\textures\longhouse01_matB_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

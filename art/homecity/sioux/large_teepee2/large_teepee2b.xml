@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		large_teepee2
+		<logic type="Variation">
+			<variationid0>
+				<assetreference type="GrannyModel">
+					<file>homecity\sioux\teepee\large_teepee2</file>
+				</assetreference>
+			</variationid0>
+			<variationid1>
+				<assetreference type="GrannyModel">
+					<file>homecity\sioux\teepee\large_teepee2</file>
+					<materialvariant index="1"/>
+				</assetreference>
+			</variationid1>
+			<variationid2>
+				<assetreference type="GrannyModel">
+					<file>homecity\sioux\teepee\large_teepee2</file>
+					<materialvariant index="6"/>
+				</assetreference>
+			</variationid2>
+			<variationid3>
+				<assetreference type="GrannyModel">
+					<file>homecity\sioux\teepee\large_teepee2</file>
+					<materialvariant index="7"/>
+				</assetreference>
+			</variationid3>
+		</logic>
+	</component>
+	<anim>
+		Idle
+		<component>large_teepee2</component>
+	</anim>
+</animfile>

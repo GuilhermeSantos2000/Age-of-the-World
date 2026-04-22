@@ -1,0 +1,8 @@
+<composite>
+	<object>
+		<model>homecity\iroquois\props\fish_rack\fish_rack</model>
+		<translation>2.4771,1.81015,23.9057</translation>
+		<rotation>0,0,0</rotation>
+		<scale>1.05,1.05,1.05</scale>
+	</object>
+</composite>

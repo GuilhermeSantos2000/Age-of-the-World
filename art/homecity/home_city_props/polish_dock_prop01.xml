@@ -1,0 +1,4 @@
+<animfile>
+  <component>spanish_bunting<assetreference type="GrannyModel"><file>homecity\polish\bunting\prop_polish_dock_bunting</file></assetreference></component>
+  <anim>Idle<component>spanish_bunting</component></anim>
+</animfile>

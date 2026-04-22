@@ -1,0 +1,4 @@
+<animfile>
+  <component>Huts<assetreference type="GrannyModel"><file>homecity\cherokee\props\huts\huts</file><materialvariant index="1"></materialvariant></assetreference></component>
+  <anim>Idle<component>Huts</component></anim>
+</animfile>

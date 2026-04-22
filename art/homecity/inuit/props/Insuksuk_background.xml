@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_horse_01_special</definebone>
+	<definebone>bone_horse_02_special</definebone>
+	<definebone>bone_horse_03_special</definebone>
+	<definebone>bone_horse_04_special</definebone>
+	<definebone>bone_horse_05_special</definebone>
+	<definebone>bone_horse_06_special</definebone>
+	<definebone>bone_horse_07_special</definebone>
+	<attachment>
+		insuksuk
+		<component>
+			insuksuk
+			<assetreference type="GrannyModel">
+				<file>buildings\inuit_sentry_post\insuksuk</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>insuksuk</component>
+		</anim>
+	</attachment>
+	<component>
+		insuksuk
+		<assetreference type="GrannyModel">
+			<file>homecity\home_city_props\lakota_horses\lakota_horses</file>
+		</assetreference>
+		<attach a="insuksuk" frombone="ATTACHPOINT" tobone="bone_horse_02_special" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>insuksuk</component>
+	</anim>
+</animfile>
