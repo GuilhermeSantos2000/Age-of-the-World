@@ -1,0 +1,126 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\west\age_3\textures\west_market_age3_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\market\west\age_3\textures\west_market_age3_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\west\age_3\textures\west_market_age3_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\market\west\age_3\textures\west_market_age3_mata_details">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="buildings\market\west\textures\anglos_market_age3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\west\textures\anglos_market_age3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\west\age_3\textures\west_market_age3_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\market\west\age_3\textures\west_market_age3_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_masks">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\west\age_3\textures\veg_fern_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\west\age_3\textures\veg_fern_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\west\age_3\textures\veg_fern_mata_masks">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="buildings\town_center\west\age_3\textures\veg_fern_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\west\age_3\textures\veg_fern_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\west\age_3\textures\veg_fern_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\spanish\spanish_colony_house_01\textures\bush_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\spanish\spanish_colony_house_01\textures\bush_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\spanish\spanish_colony_house_01\textures\bush_mata_masks">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="homecity\spanish\spanish_colony_house_01\textures\bush_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\spanish\spanish_colony_house_01\textures\bush_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\spanish\spanish_colony_house_01\textures\bush_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_masks">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+	<parameters variant="1">
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

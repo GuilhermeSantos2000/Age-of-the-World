@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>smoke<component>smoke<assetreference type="ParticleSystem"><file>effects\smoke\white_smoke_a.particle</file></assetreference></component><anim>Idle<component>smoke</component></anim></attachment>
+  <component>flagattachment<assetreference type="GrannyModel"><file>buildings\outlaw_hangout\smokeAttachment_Model</file></assetreference><attach a="smoke" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
+  <anim>Idle<component>flagattachment</component></anim>
+</animfile>

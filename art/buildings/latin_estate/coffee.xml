@@ -1,0 +1,9 @@
+<animfile>
+  <definebone>bone_coffee1</definebone>
+  <definebone>bone_coffee2</definebone>
+  <definebone>bone_coffee3</definebone>
+  <definebone>bone_coffee4</definebone>
+  <attachment>coffee<component>coffee<assetreference type="GrannyModel"><file>terrain\trees\field_coffee</file></assetreference></component><anim>Idle<component>coffee</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\latin_estate\coffeeAttachment_Model</file></assetreference><attach a="coffee" frombone="MASTER" tobone="bone_coffee1" syncanims="0"></attach><attach a="coffee" frombone="MASTER" tobone="bone_coffee2" syncanims="0"></attach><attach a="coffee" frombone="MASTER" tobone="bone_coffee3" syncanims="0"></attach><attach a="coffee" frombone="MASTER" tobone="bone_coffee4" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

@@ -1,0 +1,5 @@
+<animfile>
+  <attachment>stairs<component>stairs<assetreference type="GrannyModel"><file>buildings\khmer_wonders\baksei_chamkrong\bakseichamkrongstairs</file></assetreference></component><anim>Idle<component>stairs</component></anim></attachment>
+  <component>Wonder<assetreference type="GrannyModel"><file>buildings\khmer_wonders\baksei_chamkrong\bakseichamkrong</file></assetreference><attach a="stairs" frombone="MASTER" tobone="MASTER" syncanims="0"></attach></component>
+  <anim>Idle<component>Wonder</component></anim>
+</animfile>

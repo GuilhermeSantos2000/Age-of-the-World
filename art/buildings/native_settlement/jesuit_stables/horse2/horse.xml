@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>horse<include>buildings\yoruba_stables\horse1\horseunit.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\native_settlement\jesuit_stables\horse2\attachment</file></assetreference><attach a="horse" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>campfire<include>buildings\native_settlement\artillery_scrapyard\campfire.xml</include></attachment>
+  <component>campfireAttachment<assetreference type="GrannyModel"><file>buildings\native_settlement\artillery_scrapyard\campfireAttachment</file></assetreference><attach a="campfire" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
+  <anim>Idle<component>campfireAttachment</component></anim>
+</animfile>

@@ -1,0 +1,5 @@
+<animfile>
+  <definebone>bone_mill</definebone>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\latin_estate\latin_estate_mill</file></assetreference></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>buildings\latin_estate\latin_estate_mill_Anim</file></assetreference><component>attachment</component></anim>
+</animfile>
