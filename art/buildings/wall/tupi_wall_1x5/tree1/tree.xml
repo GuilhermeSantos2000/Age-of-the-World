@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>tree<include>terrain\tree_caribbean.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\wall\tupi_wall_1x5\tree1\attachment_Model</file></assetreference><attach a="tree" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

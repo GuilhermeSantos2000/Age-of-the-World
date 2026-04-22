@@ -1,0 +1,89 @@
+<?xml version="1.0"?>
+
+<material>
+	<submaterial name="mate">
+		<materialdef name="default"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\leaves"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default_cutout"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\single_flowers"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\single_flowers_n"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\single_flowers_m"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="matg">
+		<materialdef name="default_cutout"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\yellow_flowers"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\yellow_flowers_n"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\yellow_flowers_m"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="Matc">
+		<materialdef name="default_cutout"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\flower04_matb_basecolor"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\flower04_matb_normal"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\flower04_matb_ss"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\basket_a_mata_basecolor"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\basket_a_mata_normals"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\basket_a_mata_masks"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="mata">
+		<materialdef name="default"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\wood\wood_a_bucket_mata_basecolor"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\wood\wood_a_bucket_mata_normals"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\wood\wood_a_bucket_mata_masks"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\tulip"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\tulip_n"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\tulip_m"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="Matk">
+		<materialdef name="default_cutout"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_matb_basecolor"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_matb_normal"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_matb_mask"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="Matl">
+		<materialdef name="default"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_mata_basecolor"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_mata_normal"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="Mato">
+		<materialdef name="default"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\underbrush\stem_color"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\underbrush\stem_normal"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\underbrush\underbrush_africa_flower_01_mask"></texture>
+		</parameters>
+	</submaterial>
+	<submaterial name="Matp">
+		<materialdef name="default_cutout"></materialdef>
+		<parameters>
+			<texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\underbrush\underbrush_africa_flower_01_color"></texture>
+			<texture name="Normals" override="buildings\props_colony\spring_mod\textures\underbrush\underbrush_africa_flower_01_normal"></texture>
+			<texture name="Masks" override="buildings\props_colony\spring_mod\textures\underbrush\underbrush_africa_flower_01_mask"></texture>
+		</parameters>
+	</submaterial>
+</material>

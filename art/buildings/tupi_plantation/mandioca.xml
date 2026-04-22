@@ -1,0 +1,39 @@
+<animfile>
+   <definebone>mandioca1</definebone>
+   <definebone>mandioca2</definebone>
+   <definebone>mandioca3</definebone>
+   <definebone>mandioca4</definebone>
+   <definebone>mandioca5</definebone>
+   <definebone>mandioca6</definebone>
+   <definebone>mandioca7</definebone>
+   <definebone>mandioca8</definebone>
+   <definebone>mandioca9</definebone>
+   <definebone>mandioca10</definebone>
+   <definebone>mandioca11</definebone>
+   <definebone>mandioca12</definebone>
+   <definebone>mandioca13</definebone>
+   <definebone>mandioca14</definebone>
+   <definebone>mandioca15</definebone>
+   <definebone>mandioca16</definebone>
+   <definebone>mandioca17</definebone>
+   <definebone>mandioca18</definebone>
+   <definebone>mandioca19</definebone>
+   <definebone>mandioca20</definebone>
+   <definebone>mandioca21</definebone>
+   <definebone>mandioca22</definebone>
+   <definebone>mandioca23</definebone>
+   <definebone>mandioca24</definebone>
+   <definebone>mandioca25</definebone>
+   <definebone>mandioca26</definebone>
+   <definebone>mandioca27</definebone>
+   <definebone>mandioca28</definebone>
+   <definebone>mandioca29</definebone>
+   <definebone>mandioca30</definebone>
+   <definebone>mandioca31</definebone>
+   <definebone>mandioca32</definebone>
+   <definebone>mandioca33</definebone>
+   <definebone>mandioca34</definebone>
+   <attachment>Mandioca<component>Mandioca<assetreference type="GrannyModel"><file>terrain\underbrush\underbrush_forest_fern1</file></assetreference></component><anim>Idle<component>Mandioca</component></anim></attachment>
+   <component>mandioca<assetreference type="GrannyModel"><file>buildings\tupi_plantation\MalocaFood_Attachment_Model</file></assetreference><attach a="Mandioca" frombone="MASTER" tobone="mandioca1" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca2" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca3" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca4" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca5" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca6" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca7" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca8" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca9" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca10" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca11" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca12" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca13" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca14" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca15" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca16" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca17" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca18" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca19" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca20" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca21" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca22" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca23" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca24" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca25" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca26" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca27" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca28" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca29" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca30" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca31" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca32" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca33" syncanims="0"></attach><attach a="Mandioca" frombone="MASTER" tobone="mandioca34" syncanims="0"></attach></component>
+   <anim>Idle<component>mandioca</component></anim>
+</animfile>

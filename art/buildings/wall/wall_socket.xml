@@ -1,0 +1,4 @@
+<animfile>
+  <component>base_con<assetreference type="GrannyModel"><file>buildings\constructions\iro_wall_connector_stage1</file><materialvariant index="1"></materialvariant></assetreference><decal><effecttype>bump</effecttype><texture>buildings\wall\wall_wood_redoubt_ground_small</texture><selectedtexture>shadows_selections\selection_square_64x64</selectedtexture><bumptexture>shadows_selections\flat_normal_black_spec</bumptexture><width>3.50</width><height>3.50</height></decal></component>
+  <anim>Idle<component>base_con</component></anim>
+</animfile>

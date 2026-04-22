@@ -1,0 +1,7 @@
+<animfile>
+  <definebone>tree1</definebone>
+  <definebone>tree2</definebone>
+  <attachment>tree<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_palm1_b</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <component>school<assetreference type="GrannyModel"><file>buildings\tupi_school\school_attachment_age1</file></assetreference><attach a="tree" frombone="MASTER" tobone="tree1" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="tree2" syncanims="0"></attach></component>
+  <anim>Idle<component>school</component></anim>
+</animfile>

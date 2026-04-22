@@ -1,0 +1,17 @@
+<animfile>
+  <definebone>bone_bees1</definebone>
+  <definebone>bone_bees2</definebone>
+  <definebone>bone_bees3</definebone>
+  <definebone>bone_bees4</definebone>
+  <definebone>bone_bees5</definebone>
+  <definebone>bone_bees6</definebone>
+  <definebone>bone_bees7</definebone>
+  <definebone>bone_bees8</definebone>
+  <definebone>bone_bees9</definebone>
+  <definebone>bone_bees10</definebone>
+  <definebone>bone_bees11</definebone>
+  <definebone>bone_bees12</definebone>
+  <attachment>bees<component>bees<assetreference type="popcornfx"><file>objects\Dragonfly.pkfx</file></assetreference></component><anim>Idle<component>bees</component></anim></attachment>
+  <component>plants<logic type="Variation"><v1><assetreference type="GrannyModel"><file>buildings\plantation\mayans\plants1</file></assetreference></v1><v2><assetreference type="GrannyModel"><file>buildings\plantation\mayans\plants2</file></assetreference></v2></logic><attach a="bees" frombone="MASTER" tobone="bone_bees1" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees2" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees3" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees4" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees5" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees6" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees7" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees8" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees9" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees10" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees11" syncanims="0"></attach><attach a="bees" frombone="MASTER" tobone="bone_bees12" syncanims="0"></attach></component>
+  <anim>Idle<component>plants</component></anim>
+</animfile>

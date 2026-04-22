@@ -1,0 +1,13 @@
+<animfile>
+   <definebone>tree1</definebone>
+   <definebone>tree2</definebone>
+   <definebone>tree3</definebone>
+   <definebone>tree4</definebone>
+   <definebone>tree5</definebone>
+   <definebone>tree6</definebone>
+   <definebone>tree7</definebone>
+   <definebone>tree8</definebone>
+   <attachment>fig<include>terrain\tree_fig.xml</include></attachment>
+   <component>figs<assetreference type="GrannyModel"><file>buildings\tupi_plantation\MalocaWood_Attachment_Model</file></assetreference><attach a="fig" frombone="MASTER" tobone="tree1" syncanims="0"></attach><attach a="fig" frombone="MASTER" tobone="tree2" syncanims="0"></attach><attach a="fig" frombone="MASTER" tobone="tree3" syncanims="0"></attach><attach a="fig" frombone="MASTER" tobone="tree4" syncanims="0"></attach><attach a="fig" frombone="MASTER" tobone="tree5" syncanims="0"></attach><attach a="fig" frombone="MASTER" tobone="tree6" syncanims="0"></attach><attach a="fig" frombone="MASTER" tobone="tree7" syncanims="0"></attach><attach a="fig" frombone="MASTER" tobone="tree8" syncanims="0"></attach></component>
+   <anim>Idle<component>figs</component></anim>
+</animfile>
