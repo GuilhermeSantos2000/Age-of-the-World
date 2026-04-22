@@ -1,0 +1,7 @@
+<animfile>
+  <usescaletounit>true</usescaletounit>
+  <definebone>bone_main</definebone>
+  <attachment>chiefpower_a<component>chiefpower_a<notshadowcaster></notshadowcaster><assetreference type="GrannyModel"><file>effects\auras\royal\aura_royalaura</file></assetreference><assetreference type="ParticleSystem"><file>effects\Chiefpower\chiefpower_icon_unit.particle</file></assetreference></component><anim>Idle<component>chiefpower_a</component></anim></attachment>
+  <component>chiefpower_a<assetreference type="GrannyModel"><file>effects\Chiefpower\chiefpower</file></assetreference><decal><effecttype>default</effecttype><width>0.00</width><height>0.00</height><zoffset>0.00</zoffset></decal></component>
+  <anim>Idle<component>chiefpower_a</component><attach a="chiefpower_a" frombone="HITPOINTBAR" tobone="HITPOINTBAR" syncanims="0"></attach></anim>
+</animfile>
