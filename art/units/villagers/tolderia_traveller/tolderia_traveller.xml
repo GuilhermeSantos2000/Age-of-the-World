@@ -1,0 +1,15 @@
+<animfile>
+  <definebone>HS Bone Hoof Back Rt</definebone>
+  <definebone>HS Bone Hoof Back Lt</definebone>
+  <definebone>HS Bone Master</definebone>
+  <definebone>bone_Bip01 Prop1</definebone>
+  <definebone>Bip01_Head</definebone>
+  <definebone>bone_cane</definebone>
+  <definebone>Bip01 L Hand</definebone>
+  <attachment>cap<component>cap<assetreference type="GrannyModel"><file>units\trade\american_trader\andean_cap</file></assetreference></component><anim>Idle<component>cap</component></anim></attachment>
+  <attachment>food_Crate<component>crate<assetreference type="GrannyModel"><file>homecity\homecity_units\resource_haulers\food_basket</file></assetreference></component><anim>Idle<component>crate</component></anim></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\trade\american_trader\american_trader</file></assetreference><decal><effecttype>default</effecttype><texture>shadows_selections\shadow_circle_32x32</texture><selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture><width>1.0</width><height>1.0</height></decal><attach a="food_Crate" frombone="ATTACHPOINT" tobone="bone_Bip01 Prop1" syncanims="0"></attach><attach a="cap" frombone="ATTACHPOINT" tobone="Bip01_Head" syncanims="0"></attach></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\homecity\2_leg_idle\human_carry_food_idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\homecity\2_leg_walk\human_walk_carry_food</file></assetreference><component>ModelComp</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file></file></assetreference><component>none</component></anim>
+</animfile>

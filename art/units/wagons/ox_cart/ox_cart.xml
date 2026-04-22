@@ -1,0 +1,19 @@
+<animfile>
+  <definebone>bone_wheel03</definebone>
+  <definebone>bone_wheel04</definebone>
+  <definebone>bone_attach_horse_a</definebone>
+  <definebone>bone_attach_horse_b</definebone>
+  <definebone>HS Bone Hoof Back Rt</definebone>
+  <definebone>HS Bone Hoof Back Lt</definebone>
+  <definebone>HS Bone Master</definebone>
+  <definebone>HS Bone Master</definebone>
+  <definebone>bone_wheel01</definebone>
+  <definebone>bone_wheel02</definebone>
+  <definebone>bone_zebu_attach</definebone>
+  <attachment>Horse_Debris<component>Horse_Debris<assetreference type="ParticleSystem"><file>effects\animal particles\horse_debris.particle</file></assetreference></component><anim>Idle<component>Horse_Debris</component></anim></attachment>
+  <attachment>Zebu<include>units\trade\indian_travois\african_travois\african_travois_zebu.xml</include></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\wagons\ox_cart\ox_cart</file></assetreference><decal><effecttype>default</effecttype><texture isfakeshadow="1">shadows_selections\shadow_circle_128x128</texture><selectedtexture>shadows_selections\selection_oval_64x128</selectedtexture><width>2.00</width><height>4.00</height></decal><watersplash><texture>units\artillery\cannon\wheel_B</texture><width>2.50</width><height>5.00</height></watersplash><attach a="Zebu" frombone="ATTACHPOINT" tobone="bone_zebu_attach" syncanims="1"></attach></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>units\wagons\ox_cart\ox_cart_idleanim</file><weight>10</weight></assetreference><component>ModelComp</component></anim>
+  <anim>Walk<assetreference type="GrannyAnim"><file>units\wagons\ox_cart\ox_cart_walkanim</file><weight>10</weight></assetreference><component>ModelComp</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file>units\wagons\ox_cart\ox_cart_deathanim</file><weight>10</weight></assetreference><component>ModelComp</component></anim>
+</animfile>

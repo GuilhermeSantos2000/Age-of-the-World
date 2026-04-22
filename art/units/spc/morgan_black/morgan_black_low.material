@@ -1,0 +1,16 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\morgan_black\textures\morgan_black_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\morgan_black\textures\morgan_black_mata_normals"/>
+			<texture name="Masks" override="units\spc\morgan_black\textures\morgan_black_mata_masks"/>
+			<float name="AO Intensity" override="0.2000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\morgan_2"/>
+			<texture name="Normals" override="homecity\Ambassadors\morgan_b_2"/>
+			<texture name="Masks" override="units\spc\morgan_black\textures\morgan_black_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

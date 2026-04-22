@@ -1,0 +1,10 @@
+<animfile>
+  <definebone>Bip01 Prop1</definebone>
+  <definebone>bone_blowgun</definebone>
+  <attachment>hat<component>hat<assetreference type="GrannyModel"><file>units\villagers\inuit_villager\inuit_villager_m_hat</file></assetreference></component><anim>Idle<component>hat</component></anim></attachment>
+  <component>Villager<assetreference type="GrannyModel"><file>units\villagers\inuit_villager\inuit_villager_m</file></assetreference><decal><effecttype>default</effecttype><texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture><selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture><width>1.0</width><height>1.0</height></decal><attach a="hat" frombone="bone_hat" tobone="Bip01 Head" syncanims="0"></attach></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\villager\villager_male_idle</file></assetreference><component>Villager</component></anim>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\villager\villager_male_idle</file></assetreference><component>Villager</component></anim>
+  <anim>GatherFish<assetreference type="GrannyAnim"><file>units\africans\naval\fishing_boat\hau_fishing_man2_fishing</file></assetreference><component>Villager</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file>animation_library\range\havoc_death</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\range\havoc_deathB</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\range\havoc_deathC</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\range\havoc_deathD</file></assetreference><component>ModelComp</component></anim>
+</animfile>

@@ -1,0 +1,28 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\warwick\textures\igc_warwick_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\warwick\textures\igc_warwick_mata_Normals"/>
+			<texture name="Masks" override="units\spc\warwick\textures\igc_warwick_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\corsair"/>
+			<texture name="Normals" override="units\spc\warwick\textures\igc_warwick_mata_Normals"/>
+			<texture name="Masks" override="units\spc\warwick\textures\igc_warwick_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\warwick\textures\igc_warwick_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\warwick\textures\igc_warwick_mata_Normals"/>
+			<texture name="Masks" override="units\spc\warwick\textures\igc_warwick_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\corsair"/>
+			<texture name="Normals" override="units\spc\warwick\textures\igc_warwick_mata_Normals"/>
+			<texture name="Masks" override="units\spc\warwick\textures\igc_warwick_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

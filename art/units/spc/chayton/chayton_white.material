@@ -1,0 +1,48 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\chayton\textures\chayton_white_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\chayton\textures\chayton_white_matA_Normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\chayton_white_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\inuit_villager"/>
+			<texture name="Normals" override="units\spc\chayton\textures\chayton_white_matA_Normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\chayton_white_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\chayton\textures\chayton_white_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\chayton\textures\chayton_white_matA_Normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\chayton_white_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\chayton\textures\spc_sword_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\chayton\textures\spc_sword_matA_Normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\spc_sword_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\chayton\textures\chayton_matC_BaseColor"/>
+			<texture name="Normals" override="units\spc\chayton\textures\chayton_matC_Normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\chayton_matC_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+</material>

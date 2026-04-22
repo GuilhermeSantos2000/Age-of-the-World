@@ -1,0 +1,4 @@
+<animfile>
+  <component>attachment<assetreference type="GrannyModel"><file>units\priests\ossus_cultists\abilities\nothing</file></assetreference><decal><effecttype>bump</effecttype><texture>units\priests\ossus_cultists\abilities\Cursed_Ground_BaseColor</texture><width>15.00</width><height>15.00</height></decal></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

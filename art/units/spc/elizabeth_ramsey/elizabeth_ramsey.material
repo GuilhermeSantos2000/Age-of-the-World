@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\elizabeth_ramsey\textures\spc_elizabeth_ramsey_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\elizabeth_ramsey\textures\spc_elizabeth_ramsey_mata_normals"/>
+			<texture name="Masks" override="units\spc\elizabeth_ramsey\textures\spc_elizabeth_ramsey_mata_masks"/>
+			<texture name="Details" override="units\spc\elizabeth_ramsey\textures\spc_elizabeth_ramsey_mata_details"/>
+		</parameters>
+	</submaterial>
+</material>

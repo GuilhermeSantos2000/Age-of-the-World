@@ -1,0 +1,38 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\nonahkee\textures\igc_nonahkee_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Normals"/>
+			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\af_woman"/>
+			<texture name="Normals" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Normals"/>
+			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\spc\nonahkee_x\textures\igc_nonahkee_xp_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\nonahkee_x\textures\igc_nonahkee_xp_matA_Normals"/>
+			<texture name="Masks" override="units\spc\nonahkee_x\textures\igc_nonahkee_xp_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\nonahkee\textures\igc_nonahkee_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Normals"/>
+			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\Ambassadors\af_woman"/>
+			<texture name="Normals" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Normals"/>
+			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\spc\nonahkee_x\textures\igc_nonahkee_xp_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\nonahkee_x\textures\igc_nonahkee_xp_matA_Normals"/>
+			<texture name="Masks" override="units\spc\nonahkee_x\textures\igc_nonahkee_xp_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>
