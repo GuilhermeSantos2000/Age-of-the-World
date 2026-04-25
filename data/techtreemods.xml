@@ -6947,6 +6947,12 @@
 	  <effect type="CommandAdd" command="TransformOutpostWallSocket" page="6" column="0">
         <target type="ProtoUnit">WallConnector</target>
       </effect>
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">HouseAnglos</target>
+      </effect>
+      <effect mergeMode="remove" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">House</target>
+      </effect>
     </effects>
   </tech>
   <tech name="DEAge0Mexicans" type="Normal">

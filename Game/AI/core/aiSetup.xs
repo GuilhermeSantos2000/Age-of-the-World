@@ -40,7 +40,7 @@ void initCivUnitTypes()
          gHouseUnit = cUnitTypeManor;
       }
       
-      if ((cMyCiv == cCivFrench) || (cMyCiv == cCivDutch) || (cMyCiv == cCivDEAmericans))
+      if ((cMyCiv == cCivFrench) || (cMyCiv == cCivDutch))
       {
          gHouseUnit = cUnitTypeHouse;
       }
@@ -59,6 +59,11 @@ void initCivUnitTypes()
       if (cMyCiv == cCivDESwedish)
       {
          gHouseUnit = cUnitTypedeTorp;
+      }
+	  
+	  if (cMyCiv == cCivDEAmericans)
+      {
+         gHouseUnit = cUnitTypeHouseAnglos;
       }
       
       if (cMyCiv == cCivDEAmericans || cMyCiv == cCivDEMexicans)

@@ -462,6 +462,7 @@
     <train row="0" page="6" column="15">ZuluGranaryKraal</train>
 	<train row="0" page="6" column="16">ZuluRoyalHut</train>
 	<train row="0" page="6" column="0">HouseNorth</train>
+	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
@@ -665,6 +666,7 @@
     <train row="0" page="6" column="15">ZuluGranaryKraal</train>
 	<train row="0" page="6" column="16">ZuluRoyalHut</train>
 	<train row="0" page="6" column="0">HouseNorth</train>
+	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
@@ -871,6 +873,7 @@
 	<train row="0" page="6" column="16">ZuluRoyalHut</train>
 	<train row="0" page="6" column="0">HouseNorth</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
+	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
     <train row="0" page="6" column="3">PolishCrops</train>
@@ -1073,6 +1076,7 @@
     <train row="0" page="6" column="15">ZuluGranaryKraal</train>
 	<train row="0" page="6" column="16">ZuluRoyalHut</train>
 	<train row="0" page="6" column="0">HouseNorth</train>
+	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
@@ -1420,6 +1424,7 @@
 </unit>
 <unit name="Settler">
 	<train row="0" page="6" column="0">HouseNorth</train>
+	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
@@ -1486,6 +1491,7 @@
 </unit>
 <unit name="SettlerWagon">
 	<train row="0" page="6" column="0">HouseNorth</train>
+	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
@@ -66362,5 +66368,78 @@
     <dbid>10807</dbid>
     <icon>resources\art\buildings\polishmarket_icon.png</icon>
     <portraiticon>resources\art\buildings\polishmarket_portrait.png</portraiticon>
+  </unit>
+  <unit id="6808" name="HouseAnglos">
+    <dbid>10808</dbid>
+    <displaynameid>22839</displaynameid>
+    <editornameid>26760</editornameid>
+    <populationcapaddition>10</populationcapaddition>
+    <obstructionradiusx>2.0000</obstructionradiusx>
+    <obstructionradiusz>2.0000</obstructionradiusz>
+    <maxvelocity>0.0000</maxvelocity>
+    <movementtype>land</movementtype>
+    <animfile>buildings\house\anglos\house_anglos.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <physicsinfo>house</physicsinfo>
+    <placementfile>buildingsmall.xml</placementfile>
+    <icon>resources\art\buildings\house\house_icon.png</icon>
+    <portraiticon>resources\art\buildings\house\house_portrait.png</portraiticon>
+    <rollovertextid>22838</rollovertextid>
+    <shortrollovertextid>25701</shortrollovertextid>
+    <initialhitpoints>1200.0000</initialhitpoints>
+    <maxhitpoints>1200.0000</maxhitpoints>
+    <los>12.0000</los>
+    <buildpoints>10.0000</buildpoints>
+    <buildlimit>20</buildlimit>
+    <bounty>40.0000</bounty>
+    <buildbounty>20.0000</buildbounty>
+    <cost resourcetype="Wood">100.0000</cost>
+    <buildingworkrate>1.0000</buildingworkrate>
+    <allowedage>0</allowedage>
+    <armor type="Siege" value="0.0000">
+    </armor>
+    <builderlimit>8</builderlimit>
+    <buildingworkrate>0.5000</buildingworkrate>
+    <unittype>LogicalTypeValidSabotage</unittype>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeBuildingsNotWalls</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeShipsAndBuildings</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeBuildingsNotWallsOrGroves</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractHouse</unittype>
+    <unittype>ColonyBuilding</unittype>
+    <unittype>BuildingClass</unittype>
+    <unittype>Economic</unittype>
+    <unittype>Building</unittype>
+    <unittype>LogicalTypeBuildingsNoRangedAttack</unittype>
+    <tech row="0" page="2" column="0">BigHouseCoatlicue</tech>
+    <tech row="0" page="2" column="0">deBigHouseQueensFestival</tech>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>StartsAtFullEfficiency</flag>
+    <flag>Immoveable</flag>
+    <flag>NoBloodOnDeath</flag>
+    <flag>ObscuresUnits</flag>
+    <flag>NoIdleActions</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>Doppled</flag>
+    <flag>SelectWithObstruction</flag>
+    <flag>PaintTextureWhenPlacing</flag>
+    <flag>FlattenGround</flag>
+    <flag>ColonyBuilding</flag>
+    <flag>ColonyPlacementL</flag>
+    <flag>HasGatherPoint</flag>
+    <flag>Tracked</flag>
+    <flag>HasGatherPoint</flag>
+    <command page="10" column="2">SetGatherPointEconomy</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>house.tactics</tactics>
   </unit>
 </protomods>
