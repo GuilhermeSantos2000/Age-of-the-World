@@ -6953,6 +6953,12 @@
       <effect mergeMode="remove" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">House</target>
       </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">House</target>
+      </effect>
+      <effect type="CommandRemove" proto="House">
+        <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+      </effect>
     </effects>
   </tech>
   <tech name="DEAge0Mexicans" type="Normal">
