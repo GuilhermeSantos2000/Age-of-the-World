@@ -79056,6 +79056,9 @@
     <icon>resources\images\icons\post_game\time_line_age_2.png</icon>
     <effects>
       <effect type="TechStatus" status="active">Colonialize</effect>
+      <effect type="Data" action="SpawnGuechaWarrior" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">MuiscaBohio</target>
+      </effect>
     </effects>
   </tech>
   <tech name="FortressizeMuisca" type="Normal">

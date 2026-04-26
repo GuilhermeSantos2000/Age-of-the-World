@@ -63409,9 +63409,15 @@
     <flag>FlattenGround</flag>
     <flag>ColonyBuilding</flag>
     <flag>ColonyPlacementL</flag>
-    <flag>HasGatherPoint</flag>
     <flag>Tracked</flag>
+    <flag>HasGatherPoint</flag>
+    <command page="10" column="2">SetGatherPointEconomy</command>
     <command page="10" column="7">Delete</command>
+    <tactics>muiscabohio.tactics</tactics>
+    <protoaction>
+      <name>SpawnGuechaWarrior</name>
+      <rate type="GuechaWarrior">1.000000</rate>
+    </protoaction>
   </unit>
   <unit id="6776" name="GuechaSettlement">
     <dbid>10776</dbid>
