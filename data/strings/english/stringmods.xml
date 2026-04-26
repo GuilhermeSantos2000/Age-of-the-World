@@ -6651,7 +6651,7 @@
         <string _locid="605995">Danish Reformation</string>
         <string _locid="605996">Provides your Church with unique Danish improvements.</string>
         <string _locid="605997">Rigsrådet</string>
-        <string _locid="605998">Ships 13 random Danish and Swedish (and maybe, eventually, Norwegian) units.</string>
+        <string _locid="605998">Ships 13 random Danish, Swedish and Norwegian units.</string>
         <string _locid="605999">Count's Feud</string>
         <string _locid="606000">Ships 8 Royal Hunters and 8 Northern Musketeers.</string>
         <string _locid="606001">Duke of Holstein</string>
@@ -6677,6 +6677,9 @@
 		<string _locid="606021">King Frederick VI ruled as the de factor regent for a large part of his father, King Christian VII's, reign due to his mental illness before becoming the king himself after Christian's death. He was a fairly liberal monarch, and had to face the challenges that the Napoleonic Era would bring to his kingdom.</string>
         <string _locid="606022">Sukiennice</string>
         <string _locid="606023">Provides early economic improvements, exchanges one resource for another and can send resource shipments.</string>
+		<string _locid="605924">Skiløper</string>
+		<string _locid="605925">MERC Skiløper</string>
+		<string _locid="605926">Norwegian skirmisher mercenary. Good against infantry.</string>
 		
 	
 </Language>

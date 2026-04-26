@@ -6377,6 +6377,9 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">MercThingman</target>
       </effect>	  
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">MercSkiloper</target>
+      </effect>	  
       <effect type="TechStatus" status="active">SaloonJaeger</effect>
       <effect type="TechStatus" status="active">SaloonBlackRider</effect>
       <effect type="TechStatus" status="active">SaloonLandsknecht</effect>
@@ -36962,6 +36965,7 @@
           <unit>deLeatherCannon</unit>
           <unit>deCarolean</unit>
           <unit>deFinnishRider</unit>
+          <unit>MercSkiloper</unit>
         </units>
       </effect>
     </effects>
