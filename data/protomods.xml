@@ -1861,6 +1861,7 @@
     <tech row="0" page="1" column="0">CerealCultivation</tech>
     <tech row="0" page="1" column="0">ForestBasedFarming</tech>
     <tech row="0" page="1" column="0">Campos</tech>
+    <tech row="0" page="2" column="0">BigFarmMuisca</tech>
     <tech row="0" page="2" column="0">BigFarmMayan</tech>
     <tech row="0" page="2" column="0">BigFarmCherokee</tech>
 </unit>
