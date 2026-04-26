@@ -1912,6 +1912,9 @@
 <unit name="ypCastle">
 	<buildlimit mergeMode='remove'>5</buildlimit>
 </unit>
+<unit name="Blockhouse">
+	<buildlimit mergeMode='remove'>7</buildlimit>
+</unit>
 <unit name="ypChurchWagon">
     <train mergeMode='add' row="0" page="6" column="0">JesuitChurch</train>
     <train mergeMode='add' row="0" page="6" column="0">AfricanMosque</train>

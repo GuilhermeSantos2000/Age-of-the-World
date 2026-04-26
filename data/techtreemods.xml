@@ -82174,6 +82174,283 @@
       </effect>
     </effects>
   </tech>
+  <tech mergeMode="replace" name="HCXPExtensiveFortificationsAztec" type="Normal">
+    <dbid>2950</dbid>
+    <displaynameid>44275</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\native\Aztec_Fortification.png</icon>
+    <rollovertextid>44274</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="2.50" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">NoblesHut</target>
+      </effect>
+      <effect type="TextOutput">44276</effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="YPHCExtensiveFortifications" type="Normal">
+    <dbid>4189</dbid>
+    <displaynameid>62393</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>91854</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWall</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="TextOutput">41838</effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="YPHCExtensiveFortifications2" type="Normal">
+    <dbid>4347</dbid>
+    <displaynameid>63238</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>63237</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TextOutput">66394</effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="YPHCExtensiveFortificationsIndians" type="Normal">
+    <dbid>4872</dbid>
+    <displaynameid>66392</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>91854</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
+    <flag>DEForceLegacyIgnoreBehavior</flag>
+    <effects>
+      <effect type="TextOutput">66393</effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWall</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractAgraFort</target>
+      </effect>
+      <effect tech="ypFreeIndianVillager" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypSettlerIndian" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect tech="ypFreeIndianSepoy" type="Data" amount="2.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypSepoy" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="ypHCExtensiveFortificationsJapan" type="Normal">
+    <dbid>5230</dbid>
+    <displaynameid>70225</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>91854</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TextOutput">70226</effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWall</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="DEHCExtensiveFortificationsEuropean" type="Normal">
+    <dbid>6691</dbid>
+    <displaynameid>35132</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>91851</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWall</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="TextOutput">41838</effect>
+      <effect tech="ypFreeCoinCrate400" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="deCrateSpanishGold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect tech="deGermanLogisticianShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="Uhlan" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="DEHCExtensiveFortificationsRussian" type="Normal">
+    <dbid>6692</dbid>
+    <displaynameid>35132</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>91852</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWall</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="TextOutput">41838</effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="DEHCExtensiveFortificationsWarchief" type="Normal">
+    <dbid>6693</dbid>
+    <displaynameid>35132</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>91853</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWall</target>
+      </effect>
+      <effect type="TextOutput">41838</effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="DEHCExtensiveFortificationsInca" type="Normal">
+    <dbid>6694</dbid>
+    <displaynameid>35132</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>91853</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutpost</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">deIncaStronghold</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWall</target>
+      </effect>
+      <effect type="TextOutput">41838</effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="DEHCExtensiveFortificationsEthiopian" type="Normal">
+    <dbid>6739</dbid>
+    <displaynameid>101547</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\buildings\african_civs\camp_icon.png</icon>
+    <rollovertextid>101232</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="dePalaceBuilder" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">dePalace</target>
+      </effect>
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="deCampWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="Active">DEFortifiedCitiesEthiopians</effect>
+      <effect type="TextOutputTechName">101184</effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="DEHCExtensiveFortificationsHausa" type="Normal">
+    <dbid>8371</dbid>
+    <displaynameid>101547</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\buildings\african_civs\camp_icon.png</icon>
+    <rollovertextid>101232</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="dePalaceBuilder" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">dePalace</target>
+      </effect>
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="deCampWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="Active">DEFortifiedCitiesHausa</effect>
+      <effect type="TextOutputTechName">101184</effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="HCExtensiveFortifications" type="Normal">
+    <dbid>2030</dbid>
+    <displaynameid>35132</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_extensive_fortifications\hc_extensive_fortifications.png</icon>
+    <rollovertextid>35133</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TextOutput">41838</effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Blockhouse</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">WarHut</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypCastle</target>
+      </effect>
+      <effect tech="ypFreeCoinCrate400" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="deCrateSpanishGold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
   <tech mergeMode="replace" name="DEHCSPCQanats" type="Normal">
     <dbid>6865</dbid>
     <displaynameid>101469</displaynameid>
