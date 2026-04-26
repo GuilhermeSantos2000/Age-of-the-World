@@ -6933,25 +6933,28 @@
         <target type="ProtoUnit">ForestPlanter</target>
       </effect>
       <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">PlantedForest</target>
-      </effect> 
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">OutpostWallSocket</target>
-      </effect>
-	  <effect type="Data" protoaction="BuildingHP" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-	  <effect type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
       </effect>
-	  <effect type="CommandAdd" command="TransformOutpostWallSocket" page="6" column="0">
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">PlantedForest</target>
+      </effect> 
+	  <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">OutpostWallSocket</target>
+      </effect>
+	  <effect mergeMode="add" type="Data" protoaction="BuildingHP" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect mergeMode="add" type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect mergeMode="add" type="CommandAdd" command="TransformOutpostWallSocket" page="6" column="0">
         <target type="ProtoUnit">WallConnector</target>
       </effect>
       <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">HouseAnglos</target>
+      </effect>
+      <effect mergeMode="add" type="CommandAdd" proto="TownCenter" page="6" column="18">
+        <target type="ProtoUnit">Settler</target>
       </effect>
       <effect mergeMode="remove" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">House</target>
