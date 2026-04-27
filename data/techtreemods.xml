@@ -4678,7 +4678,6 @@
       <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
       <effect type="TechStatus" status="active">XPTrickle</effect>
       <effect type="TechStatus" status="active">Levy</effect>
-      <effect type="TechStatus" status="obtainable">CaucasianBlueRoofs</effect>
       <effect type="TechStatus" status="obtainable">CaucasianFreePeasantShadow1</effect>
       <effect type="TechStatus" status="obtainable">CaucasianFreePeasantShadow2</effect>
       <effect type="TechStatus" status="obtainable">CaucasianFreePeasantShadow3</effect>
@@ -4953,7 +4952,6 @@
       <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
       <effect type="TechStatus" status="active">XPTrickle</effect>
       <effect type="TechStatus" status="active">Levy</effect>
-      <effect type="TechStatus" status="obtainable">CaucasianBlueRoofs</effect>
       <effect type="TechStatus" status="obtainable">CaucasianFreePeasantShadow1</effect>
       <effect type="TechStatus" status="obtainable">CaucasianFreePeasantShadow2</effect>
       <effect type="TechStatus" status="obtainable">CaucasianFreePeasantShadow3</effect>
@@ -6717,7 +6715,7 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">WallConnector</target>
       </effect>
-	  <effect type="CommandAdd" command="TransformMayanSentryPostWallSocket" page="6" column="0">
+	  <effect type="CommandAdd" command="TransformSentryPostWallSocket" page="6" column="0">
         <target type="ProtoUnit">WallConnector</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -30960,52 +30958,6 @@
       <effect type="TechStatus" status="active">FortifiedArmenianNakhTowerShadow</effect>
     </effects>
   </tech>
-  <tech name="CaucasianBlueRoofs" type="Normal">
-    <dbid>801193</dbid>
-    <displaynameid>604102</displaynameid>
-    <researchpoints>5.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\CaucasianBlueRoofs.png</icon>
-    <rollovertextid>604103</rollovertextid>
-    <flag>Shadow</flag>
-    <prereqs>
-      <techstatus status="Active">Industrialize</techstatus>
-    </prereqs>
-    <effects>      
-      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Plantation" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-	  <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Capitol" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-	  <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="FortifiedChurch" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-	  <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="HouseCaucasus" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-	  <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ArmenianNakhTower" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-	  <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ArmenianNakhTowerWall" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-	  <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="GeorgianKeep" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-	  <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Building" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="ChurchEnlightenment" type="Normal">
     <dbid>801194</dbid>
     <displaynameid>604111</displaynameid>
@@ -36024,7 +35976,7 @@
   <tech name="GuechaRunnerTransformCost" type="Normal">
     <dbid>801383</dbid>
     <cost resourcetype="Gold">60.0000</cost>
-    <researchpoints>1.0000</researchpoints>
+    <researchpoints>0.0001</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\command\charrua_pack.png</icon>
     <flag>YPInfiniteTech</flag>
@@ -36032,7 +35984,7 @@
   <tech name="GuechaBlowpiperTransformCost" type="Normal">
     <dbid>801384</dbid>
     <cost resourcetype="Gold">65.0000</cost>
-    <researchpoints>1.0000</researchpoints>
+    <researchpoints>0.0001</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\command\charrua_pack.png</icon>
     <flag>YPInfiniteTech</flag>
@@ -36040,7 +35992,7 @@
   <tech name="GuechaSpearmanTransformCost" type="Normal">
     <dbid>801385</dbid>
     <cost resourcetype="Gold">65.0000</cost>
-    <researchpoints>1.0000</researchpoints>
+    <researchpoints>0.0001</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\command\charrua_pack.png</icon>
     <flag>YPInfiniteTech</flag>
@@ -36048,7 +36000,7 @@
   <tech name="GuechaSlingerTransformCost" type="Normal">
     <dbid>801386</dbid>
     <cost resourcetype="Gold">70.0000</cost>
-    <researchpoints>1.0000</researchpoints>
+    <researchpoints>0.0001</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\command\charrua_pack.png</icon>
     <flag>YPInfiniteTech</flag>
