@@ -8,8 +8,13 @@
 			<float name="AO Intensity" override="0.2000"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\morgan_2"/>
-			<texture name="Normals" override="homecity\Ambassadors\morgan_b_2"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\morgan_black_2_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\morgan_black_2_Normals"/>
+			<texture name="Masks" override="units\spc\morgan_black\textures\morgan_black_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\morgan_black_3_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\morgan_black_3_Normals"/>
 			<texture name="Masks" override="units\spc\morgan_black\textures\morgan_black_mata_masks"/>
 		</parameters>
 	</submaterial>

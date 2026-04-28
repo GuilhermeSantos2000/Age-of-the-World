@@ -1,0 +1,4 @@
+<animfile>
+	<component>background<notshadowcaster></notshadowcaster><assetreference type="GrannyModel"><file>homecity\tupi\tupi_background</file></assetreference></component>
+	<anim>Idle<component>background</component></anim>
+</animfile>

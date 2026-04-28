@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\mercenaries\irish_brigade\textures\irish_brigade_matA_BaseColor"/>
+			<texture name="Normals" override="units\mercenaries\irish_brigade\textures\irish_brigade_matA_Normals"/>
+			<texture name="Masks" override="units\mercenaries\irish_brigade\textures\irish_brigade_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\mercenaries\irish_brigade\textures\irish_brigade_matb_BaseColor"/>
+			<texture name="Normals" override="units\mercenaries\irish_brigade\textures\irish_brigade_matb_Normals"/>
+			<texture name="Masks" override="units\mercenaries\irish_brigade\textures\irish_brigade_matb_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

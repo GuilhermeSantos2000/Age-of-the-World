@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\armenians\bunting\textures\prop_armenian_bunting_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\dutch\prop_dutch_bunting\textures\prop_dutch_market_bunting_matA_Normals"/>
+			<texture name="Masks" override="homecity\dutch\prop_dutch_bunting\textures\prop_dutch_market_bunting_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

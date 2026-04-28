@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\native_settlement\wigwam_c\textures\wigwam_c_mata_basecolor"/>
+			<texture name="Normals" override="buildings\native_settlement\wigwam_c\textures\wigwam_c_mata_normals"/>
+			<texture name="Masks" override="buildings\native_settlement\wigwam_c\textures\wigwam_c_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

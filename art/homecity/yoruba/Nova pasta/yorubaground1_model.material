@@ -1,0 +1,48 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="terrain\materials\Africa\groundStraw_afr_basecolor"/>
+			<texture name="Normals" override="terrain\materials\Africa\groundStraw_afr_normals"/>
+			<texture name="Masks" override="terrain\materials\Africa\groundStraw_afr_masks"/>
+			<texture name="BaseColorA" override="terrain\materials\Africa\groundStraw_afr_basecolor"/>
+			<texture name="NormalsA" override="terrain\materials\Africa\groundStraw_afr_normals"/>
+			<texture name="MasksA" override="terrain\materials\Africa\groundStraw_afr_masks"/>
+			<texture name="BaseColorB" override="terrain\materials\Africa\groundStraw_afr_basecolor"/>
+			<texture name="NormalsB" override="terrain\materials\Africa\groundStraw_afr_normals"/>
+			<texture name="MasksB" override="terrain\materials\Africa\groundStraw_afr_masks"/>
+			<texture name="BaseColorC" override="terrain\materials\Africa\groundStraw_afr_basecolor"/>
+			<texture name="NormalsC" override="terrain\materials\Africa\groundStraw_afr_normals"/>
+			<texture name="MasksC" override="terrain\materials\Africa\groundStraw_afr_masks"/>
+			<float name="TextureScaleC" override="30.0000"/>
+			<float name="TextureScaleB" override="30.0000"/>
+			<float name="TextureScaleA" override="20.0000"/>
+			<float name="TextureScale" override="30.0000"/>
+			<float name="MaskMaxC" override="0.6700"/>
+			<float name="MaskMinC" override="0.1000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="terrain\andes\ground10_and"/>
+			<texture name="Normals" override="terrain\andes\ground10_bump_and"/>
+			<texture name="Masks" override="terrain\materials\Africa\groundStraw_afr_masks"/>
+			<texture name="BaseColorA" override="terrain\andes\ground10_and"/>
+			<texture name="NormalsA" override="terrain\andes\ground10_bump_and"/>
+			<texture name="MasksA" override="terrain\materials\Africa\groundStraw_afr_masks"/>
+			<texture name="BaseColorB" override="terrain\andes\ground10_and"/>
+			<texture name="NormalsB" override="terrain\andes\ground10_bump_and"/>
+			<texture name="MasksB" override="terrain\materials\Africa\groundStraw_afr_masks"/>
+			<texture name="BaseColorC" override="terrain\andes\ground10_and"/>
+			<texture name="NormalsC" override="terrain\andes\ground10_bump_and"/>
+			<texture name="MasksC" override="terrain\materials\Africa\groundStraw_afr_masks"/>
+			<float name="TextureScaleC" override="5.0000"/>
+			<float name="TextureScaleB" override="5.0000"/>
+			<float name="TextureScaleA" override="5.0000"/>
+			<float name="TextureScale" override="5.0000"/>
+			<float name="MaskMaxC" override="0.6700"/>
+			<float name="MaskMinC" override="0.1000"/>
+		</parameters>
+	</submaterial>
+</material>

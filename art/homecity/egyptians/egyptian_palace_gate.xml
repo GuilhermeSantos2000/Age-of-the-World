@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		hausa_palace_gate
+		<logic type="Variation">
+			<variationid0>
+				<assetreference type="GrannyModel">
+					<file>homecity\hausa\hausa_palace\hausa_palace_gate</file>
+					<materialvariant index="0"/>
+				</assetreference>
+			</variationid0>
+			<variationid1>
+				<assetreference type="GrannyModel">
+					<file>homecity\hausa\hausa_palace\hausa_palace_gate</file>
+					<materialvariant index="1"/>
+				</assetreference>
+			</variationid1>
+		</logic>
+	</component>
+	<anim>
+		Idle
+		<component>hausa_palace_gate</component>
+	</anim>
+</animfile>

@@ -1,0 +1,20 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\casualties\textures\meatwagon01_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\casualties\textures\meatwagon01_matA_Normals"/>
+			<texture name="Masks" override="units\spc\casualties\textures\meatwagon01_matA_Masks"/>
+			<texture name="Details" override="units\spc\casualties\textures\meatwagon01_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\casualties\textures\meatwagon01_matB_BaseColor"/>
+			<texture name="Normals" override="units\spc\casualties\textures\meatwagon01_matB_Normals"/>
+			<texture name="Masks" override="units\spc\casualties\textures\meatwagon01_matB_Masks"/>
+			<texture name="Details" override="units\spc\casualties\textures\meatwagon01_matB_Details"/>
+		</parameters>
+	</submaterial>
+</material>

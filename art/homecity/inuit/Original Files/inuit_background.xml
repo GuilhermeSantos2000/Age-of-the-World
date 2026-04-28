@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		background
+		<notshadowcaster/>
+		<assetreference type="GrannyModel">
+			<file>homecity\inuit\inuit_background</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>background</component>
+	</anim>
+</animfile>

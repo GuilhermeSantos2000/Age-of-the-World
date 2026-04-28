@@ -7,7 +7,7 @@
 			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\af_woman"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_nonahkee_matA_af_woman_BaseColor"/>
 			<texture name="Normals" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Normals"/>
 			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
 		</parameters>
@@ -25,7 +25,7 @@
 			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\af_woman"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_nonahkee_matA_af_woman_BaseColor"/>
 			<texture name="Normals" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Normals"/>
 			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
 		</parameters>

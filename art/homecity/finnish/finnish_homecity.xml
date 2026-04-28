@@ -1,98 +1,472 @@
+<?xml version="1.0" encoding="utf-8"?>
+
 <animfile>
-  <definebone>bone_main</definebone>
-  <definebone>bone_market</definebone>
-  <definebone>bone_academy</definebone>
-  <definebone>bone_cathedral</definebone>
-  <definebone>bone_manufacturing_plant</definebone>
-  <definebone>bone_dock</definebone>
-  <definebone>bone_pathnode00</definebone>
-  <definebone>bone_pathnode01</definebone>
-  <definebone>bone_pathnode02</definebone>
-  <definebone>bone_pathnode03</definebone>
-  <definebone>bone_pathnode04</definebone>
-  <definebone>bone_pathnode05</definebone>
-  <definebone>bone_pathnode06</definebone>
-  <definebone>bone_pathnode07</definebone>
-  <definebone>bone_pathnode08</definebone>
-  <definebone>bone_pathnode09</definebone>
-  <definebone>bone_pathnode10</definebone>
-  <definebone>bone_pathnode11</definebone>
-  <definebone>bone_pathnode12</definebone>
-  <definebone>bone_pathnode13</definebone>
-  <definebone>bone_pathnode14</definebone>
-  <definebone>bone_pathnode15</definebone>
-  <definebone>bone_pathnode16</definebone>
-  <definebone>bone_pathnode17</definebone>
-  <definebone>bone_pathnode18</definebone>
-  <definebone>bone_pathnode19</definebone>
-  <definebone>bone_pathnode20</definebone>
-  <definebone>bone_pathnode21</definebone>
-  <definebone>bone_pathnode22</definebone>
-  <definebone>bone_pathnode23</definebone>
-  <definebone>bone_boat1</definebone>
-  <definebone>bone_boat2</definebone>
-  <definebone>bone_fishingboat1</definebone>
-  <definebone>bone_fishingboat2</definebone>
-  <definebone>bone_fishingboat3</definebone>
-  <definebone>bone_fishingboat4</definebone>
-  <definebone>bone_tree1</definebone>
-  <definebone>bone_tree2</definebone>
-  <definebone>bone_tree3</definebone>
-  <definebone>bone_tree4</definebone>
-  <definebone>bone_tree5</definebone>
-  <definebone>bone_tree6</definebone>
-  <definebone>bone_tree7</definebone>
-  <definebone>bone_tree8</definebone>
-  <definebone>bone_tree9</definebone>
-  <definebone>bone_tree10</definebone>
-  <definebone>bone_tree11</definebone>
-  <definebone>bone_tree12</definebone>
-  <definebone>bone_tree13</definebone>
-  <definebone>bone_tree14</definebone>
-  <definebone>bone_tree15</definebone>
-  <definebone>bone_tree16</definebone>
-  <definebone>bone_tree17</definebone>
-  <definebone>bone_tree18</definebone>
-  <definebone>bone_tree19</definebone>
-  <definebone>bone_tree20</definebone>
-  <definebone>bone_tree21</definebone>
-  <definebone>bone_tree22</definebone>
-  <definebone>bone_tree23</definebone>
-  <definebone>bone_tree24</definebone>
-  <definebone>bone_tree25</definebone>
-  <definebone>bone_tree26</definebone>
-  <definebone>bone_tree27</definebone>
-  <definebone>bone_tree28</definebone>
-  <definebone>bone_tree29</definebone>
-  <definebone>bone_tree30</definebone>
-  <definebone>bone_tree31</definebone>
-  <definebone>bone_tree32</definebone>
-  <definebone>bone_tree33</definebone>
-  <definebone>bone_tree34</definebone>
-  <definebone>bone_tree35</definebone>
-  <definebone>bone_tree36</definebone>
-  <definebone>bone_tree37</definebone>
-  <definebone>bone_tree38</definebone>
-  <definebone>bone_tree39</definebone>
-  <definebone>bone_tree40</definebone>
-  <definebone>bone_tree41</definebone>
-  <definebone>bone_tree42</definebone>
-  <definebone>bone_tree43</definebone>
-  <definebone>bone_tree44</definebone>
-  <attachment>tree1<component>tree1<assetreference type="GrannyModel"><file>terrain\trees\tree_maple_a</file></assetreference></component><anim>Idle<component>tree1</component></anim></attachment>
-  <attachment>tree2<component>tree2<assetreference type="GrannyModel"><file>terrain\trees\tree_maple_b</file></assetreference></component><anim>Idle<component>tree2</component></anim></attachment>
-  <attachment>tree3<component>tree3<assetreference type="GrannyModel"><file>terrain\trees\tree_maple_c</file></assetreference></component><anim>Idle<component>tree3</component></anim></attachment>
-  <attachment>tree4<component>tree4<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_a</file></assetreference></component><anim>Idle<component>tree4</component></anim></attachment>
-  <attachment>tree5<component>tree5<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_b</file></assetreference></component><anim>Idle<component>tree5</component></anim></attachment>
-  <attachment>tree6<component>tree6<assetreference type="GrannyModel"><file>terrain\trees\tree_pine_c</file></assetreference></component><anim>Idle<component>tree6</component></anim></attachment>
-  <attachment>ship<component>ship<assetreference type="GrannyModel"><file>homecity\finnish\frigate</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>units\naval\frigate\frigate_walk</file></assetreference><component>ship</component></anim></attachment>
-  <attachment>fishing_boat<component>fishing_boat<assetreference type="GrannyModel"><file>homecity\finnish\fishing_ship</file></assetreference></component><anim>Idle<assetreference type="GrannyAnim"><file>units\naval\fishing_ship\fishing_ship_walk</file></assetreference><component>fishing_boat</component></anim></attachment>
-  <attachment>filler_houses<component>filler_houses<assetreference type="GrannyModel"><file>homecity\finnish\finnish_filler_buildings</file></assetreference></component><anim>Idle<component>filler_houses</component></anim></attachment>
-  <attachment>filler_houses2<component>filler_houses2<assetreference type="GrannyModel"><file>homecity\finnish\finnish_filler_buildings2</file></assetreference></component><anim>Idle<component>filler_houses2</component></anim></attachment>
-  <attachment>filler_houses3<component>filler_houses3<assetreference type="GrannyModel"><file>homecity\finnish\finnish_filler_buildings3</file></assetreference></component><anim>Idle<component>filler_houses3</component></anim></attachment>
-  <attachment>dock<component>dock<assetreference type="GrannyModel"><file>homecity\finnish\finnish_dock</file></assetreference></component><anim>Idle<component>dock</component></anim></attachment>
-  <attachment>trees<component>trees<assetreference type="CompositeModel"><file>homecity\finnish\finnish_homecity_trees</file></assetreference></component><anim>Idle<component>trees</component></anim></attachment>
-  <attachment>finnish_ranch<component>finnish_ranch<assetreference type="GrannyModel"><file>homecity\finnish\finnish_ranch</file></assetreference></component><anim>Idle<component>finnish_ranch</component></anim></attachment>
-  <component>attachment<assetreference type="GrannyModel"><file>homecity\finnish\finnish_ground_Model</file></assetreference><attach a="filler_houses" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="filler_houses2" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="filler_houses3" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="dock" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="finnish_ranch" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="ship" frombone="MASTER" tobone="bone_boat1" syncanims="1"></attach><attach a="ship" frombone="MASTER" tobone="bone_boat2" syncanims="1"></attach><attach a="fishing_boat" frombone="MASTER" tobone="bone_fishingboat1" syncanims="1"></attach><attach a="fishing_boat" frombone="MASTER" tobone="bone_fishingboat2" syncanims="1"></attach><attach a="fishing_boat" frombone="MASTER" tobone="bone_fishingboat3" syncanims="1"></attach><attach a="fishing_boat" frombone="MASTER" tobone="bone_fishingboat4" syncanims="1"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree10" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree11" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree12" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree13" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree14" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree15" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree16" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree17" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree18" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree19" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree20" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree21" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree22" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree23" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree24" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree25" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree26" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree27" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree28" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree29" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree30" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree31" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree32" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree33" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree34" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree35" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree36" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree37" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree38" syncanims="0"></attach><attach a="tree3" frombone="MASTER" tobone="bone_tree39" syncanims="0"></attach><attach a="tree4" frombone="MASTER" tobone="bone_tree40" syncanims="0"></attach><attach a="tree5" frombone="MASTER" tobone="bone_tree41" syncanims="0"></attach><attach a="tree6" frombone="MASTER" tobone="bone_tree42" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree43" syncanims="0"></attach><attach a="tree2" frombone="MASTER" tobone="bone_tree44" syncanims="0"></attach></component>
-  <anim>Idle<component>attachment</component></anim>
+	<definebone>bone_main</definebone>
+	<definebone>bone_academy</definebone>
+	<definebone>bone_plant</definebone>
+	<definebone>bone_cathedral</definebone>
+	<definebone>bone_dock</definebone>
+	<definebone>bone_estate</definebone>
+	<definebone>bone_market</definebone>
+	<definebone>bone_pathnode_01</definebone>
+	<definebone>bone_pathnode_03</definebone>
+	<definebone>bone_pathnode_04</definebone>
+	<definebone>bone_pathnode_05</definebone>
+	<definebone>bone_pathnode_06</definebone>
+	<definebone>bone_pathnode_07</definebone>
+	<definebone>bone_pathnode_08</definebone>
+	<definebone>bone_pathnode_09</definebone>
+	<definebone>bone_pathnode_10</definebone>
+	<definebone>bone_pathnode_11</definebone>
+	<definebone>bone_pathnode_12</definebone>
+	<definebone>bone_pathnode_13</definebone>
+	<definebone>bone_pathnode_14</definebone>
+	<definebone>bone_pathnode_15</definebone>
+	<definebone>bone_pathnode_16</definebone>
+	<definebone>bone_pathnode_17</definebone>
+	<definebone>bone_pathnode_18</definebone>
+	<definebone>bone_pathnode_19</definebone>
+	<definebone>bone_pathnode_20</definebone>
+	<definebone>bone_pathnode_21</definebone>
+	<definebone>bone_pathnode_22</definebone>
+	<definebone>bone_pathnode_23</definebone>
+	<definebone>bone_pathnode_24</definebone>
+	<definebone>bone_pathnode_26</definebone>
+	<definebone>bone_pathnode_27</definebone>
+	<definebone>bone_pathnode_28</definebone>
+	<definebone>bone_pathnode_29</definebone>
+	<definebone>bone_generic_01</definebone>
+	<definebone>bone_generic_02</definebone>
+	<definebone>bone_generic_03</definebone>
+	<definebone>bone_shadowclip</definebone>
+	<definebone>bone_generic_04</definebone>
+	<definebone>bone_generic_05</definebone>
+	<definebone>bone_FX01</definebone>
+	<definebone>bone_FX02</definebone>
+	<definebone>bone_FX03</definebone>
+	<definebone>bone_FX04</definebone>
+	<definebone>bone_FX05</definebone>
+	<definebone>bone_FX06</definebone>
+	<definebone>galleon</definebone>
+	<definebone>bone_cathedral_door</definebone>
+	<definebone>bone_dock_door</definebone>
+	<definebone>bone_academy_door</definebone>
+	<definebone>bone_market_door</definebone>
+	<definebone>bone_plant_door</definebone>
+	<definebone>bone_shipment_start</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<definebone>bone_stagecoach</definebone>
+	<definebone>bone_cannon</definebone>
+	<definebone>bone_lamp_poles</definebone>
+	<definebone>bone_pillar_lamp</definebone>
+	<definebone>bone_firework01</definebone>
+	<definebone>bone_firework02</definebone>
+	<definebone>bone_firework03</definebone>
+	<definebone>bone_firework04</definebone>
+	<definebone>bone_firework05</definebone>
+	<definebone>bone_firework06</definebone>
+	<definebone>bone_vendor01</definebone>
+	<definebone>bone_vendor02</definebone>
+	<definebone>bone_vendor03</definebone>
+	<definebone>bone_vendor04</definebone>
+	<definebone>bone_vendor05</definebone>
+	<definebone>bone_vendor06</definebone>
+	<definebone>bone_vendor07</definebone>
+	<definebone>bone_vendor08</definebone>
+	<definebone>bone_dregs01</definebone>
+	<definebone>bone_dregs02</definebone>
+	<definebone>bone_dregs03</definebone>
+	<definebone>bone_dregs04</definebone>
+	<definebone>bone_dregs06</definebone>
+	<definebone>bone_backtrees01</definebone>
+	<definebone>bone_backtrees02</definebone>
+	<definebone>bone_backtrees03</definebone>
+	<definebone>bone_backtrees04</definebone>
+	<definebone>bone_maple01</definebone>
+	<definebone>bone_maple02</definebone>
+	<definebone>bone_maple03</definebone>
+	<definebone>bone_maple04</definebone>
+	<definebone>bone_maple05</definebone>
+	<definebone>bone_maple06</definebone>
+	<definebone>bone_maple07</definebone>
+	<definebone>bone_maple08</definebone>
+	<definebone>bone_maple09</definebone>
+	<definebone>bone_maple10</definebone>
+	<definebone>bone_maple11</definebone>
+	<definebone>bone_filler_house01</definebone>
+	<definebone>bone_filler_house02</definebone>
+	<definebone>bone_filler_house03</definebone>
+	<definebone>bone_filler_house04</definebone>
+	<definebone>bone_attach</definebone>
+	<definebone>bone_explorer_special</definebone>
+	<attachment>
+		trees
+		<component>
+			trees
+			<assetreference type="CompositeModel">
+				<file>homecity\russian\trees</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>trees</component>
+		</anim>
+	</attachment>
+	<attachment>
+		gutter_gunk
+		<component>
+			gutter_gunk
+			<notshadowcaster/>
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\gutter_gunk\gutter_gunk</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>gutter_gunk</component>
+		</anim>
+	</attachment>
+	<attachment>
+		city_steps
+		<component>
+			city_steps
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\city_steps\city_steps</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>city_steps</component>
+		</anim>
+	</attachment>
+	<attachment>
+		generic_house_01
+		<component>
+			eastern_generic_building_01
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\russian_generic_hse\russian_generic_hse</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>eastern_generic_building_01</component>
+		</anim>
+	</attachment>
+	<attachment>
+		generic_house_02
+		<component>
+			eastern_generic_building_02
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\russian_generic_building_snow\russian_generic_building_snow</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>eastern_generic_building_02</component>
+		</anim>
+	</attachment>
+	<attachment>
+		maple_tree
+		<component>
+			maple_tree
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\rus_snowy_maple</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>maple_tree</component>
+		</anim>
+	</attachment>
+	<attachment>
+		filler_house_01a
+		<component>
+			filler_house_01a
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\filler_houses\filler_house_01a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>filler_house_01a</component>
+		</anim>
+	</attachment>
+	<attachment>
+		backtrees
+		<component>
+			backtrees
+			<notshadowcaster/>
+			<assetreference type="CompositeModel">
+				<file>homecity\russian\backtrees</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>backtrees</component>
+		</anim>
+	</attachment>
+	<attachment>
+		lamp_posts_01
+		<component>
+			lamp_posts_01
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\lamp_posts\lamp_posts_01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>lamp_posts_01</component>
+		</anim>
+	</attachment>
+	<attachment>
+		lamp_posts_03
+		<component>
+			lamp_posts_03
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\lamp_posts\lamp_posts_03</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>lamp_posts_03</component>
+		</anim>
+	</attachment>
+	<attachment>
+		lamp_posts_04
+		<component>
+			lamp_posts_04
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\lamp_posts\lamp_posts_04</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>lamp_posts_04</component>
+		</anim>
+	</attachment>
+	<attachment>
+		props_01
+		<component>
+			miscellaneous_props
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\props\props_01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>miscellaneous_props</component>
+		</anim>
+	</attachment>
+	<attachment>
+		filler_house_01
+		<component>
+			filler_house_01
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\filler_houses\filler_house_01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>filler_house_01</component>
+		</anim>
+	</attachment>
+	<attachment>
+		filler_house_02
+		<component>
+			filler_house_02
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\filler_houses\filler_house_02</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>filler_house_02</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke01
+		<component>
+			Chimney01
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>Chimney01</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke02
+		<component>
+			Chimney02
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smokeStack_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>Chimney02</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke03
+		<component>
+			Chimney03
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>Chimney03</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke04
+		<component>
+			Chimney04
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>Chimney04</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke05
+		<component>
+			Chimney05
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>Chimney05</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke06
+		<component>
+			Chimney06
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>Chimney06</component>
+		</anim>
+	</attachment>
+	<attachment>
+		galleon
+		<component>
+			galleon
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\galleon\galleon</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\russian\galleon\galleon_anim</file>
+			</assetreference>
+			<component>galleon</component>
+		</anim>
+	</attachment>
+	<attachment>
+		snow_drifts
+		<component>
+			snow_drifts
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\snow_drifts\snow_drifts</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>snow_drifts</component>
+		</anim>
+	</attachment>
+	<attachment>
+		rus_background_house
+		<component>
+			rus_background_house
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\filler_houses\rus_filler_house</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>rus_background_house</component>
+		</anim>
+	</attachment>
+	<attachment>
+		frozen_fountain
+		<component>
+			frozen_fountain
+			<assetreference type="GrannyModel">
+				<file>homecity\russian\frozen_fountain\frozen_fountain</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>frozen_fountain</component>
+		</anim>
+	</attachment>
+	<component>
+		ground
+		<assetreference type="GrannyModel">
+			<file>homecity\russian\russian_ground\russian_ground</file>
+		</assetreference>
+		<attach a="trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="gutter_gunk" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="city_steps" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="generic_house_01" frombone="bone_generic_01" tobone="bone_generic_01" syncanims="0"/>
+		<attach a="generic_house_01" frombone="bone_generic_02" tobone="bone_generic_02" syncanims="0"/>
+		<attach a="generic_house_02" frombone="bone_generic_03" tobone="bone_generic_03" syncanims="0"/>
+		<attach a="generic_house_01" frombone="bone_generic_04" tobone="bone_generic_04" syncanims="0"/>
+		<attach a="generic_house_02" frombone="bone_generic_05" tobone="bone_generic_05" syncanims="0"/>
+		<attach a="filler_house_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="lamp_posts_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="lamp_posts_03" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="lamp_posts_04" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="props_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="filler_house_01a" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="filler_house_02" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="ChimneySmoke01" frombone="ATTACHPOINT" tobone="bone_FX01" syncanims="0"/>
+		<attach a="ChimneySmoke02" frombone="ATTACHPOINT" tobone="bone_FX02" syncanims="0"/>
+		<attach a="ChimneySmoke03" frombone="ATTACHPOINT" tobone="bone_FX03" syncanims="0"/>
+		<attach a="ChimneySmoke04" frombone="ATTACHPOINT" tobone="bone_FX04" syncanims="0"/>
+		<attach a="ChimneySmoke05" frombone="ATTACHPOINT" tobone="bone_FX05" syncanims="0"/>
+		<attach a="ChimneySmoke06" frombone="ATTACHPOINT" tobone="bone_FX06" syncanims="0"/>
+		<attach a="galleon" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="snow_drifts" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="rus_background_house" frombone="bone_filler_house01" tobone="bone_filler_house01" syncanims="0"/>
+		<attach a="rus_background_house" frombone="bone_filler_house02" tobone="bone_filler_house02" syncanims="0"/>
+		<attach a="rus_background_house" frombone="bone_filler_house03" tobone="bone_filler_house03" syncanims="0"/>
+		<attach a="rus_background_house" frombone="bone_filler_house04" tobone="bone_filler_house04" syncanims="0"/>
+		<attach a="frozen_fountain" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="backtrees" frombone="bone_backtrees01" tobone="bone_backtrees01" syncanims="0"/>
+		<attach a="backtrees" frombone="bone_backtrees02" tobone="bone_backtrees02" syncanims="0"/>
+		<attach a="backtrees" frombone="bone_backtrees03" tobone="bone_backtrees03" syncanims="0"/>
+		<attach a="backtrees" frombone="bone_backtrees04" tobone="bone_backtrees04" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple01" tobone="bone_maple01" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple02" tobone="bone_maple02" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple03" tobone="bone_maple03" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple04" tobone="bone_maple04" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple05" tobone="bone_maple05" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple06" tobone="bone_maple06" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple07" tobone="bone_maple07" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple08" tobone="bone_maple08" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple09" tobone="bone_maple09" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple10" tobone="bone_maple10" syncanims="0"/>
+		<attach a="maple_tree" frombone="bone_maple11" tobone="bone_maple11" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>ground</component>
+	</anim>
 </animfile>

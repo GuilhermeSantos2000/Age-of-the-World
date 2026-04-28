@@ -1,0 +1,8 @@
+<composite>
+	<object>
+		<model>patch\plymouth\turkey_table</model>
+		<translation>1,0,1</translation>
+		<rotation>0,90,0</rotation>
+		<scale>1,1,1</scale>
+	</object>
+</composite>

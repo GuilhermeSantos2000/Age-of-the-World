@@ -1,0 +1,16 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\outlaws\textures\outlaw_pistol_us_hat_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\outlaws\textures\outlaw_rider_hat_matA_Normals"/>
+			<texture name="Masks" override="units\spc\outlaws\textures\outlaw_rider_hat_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\outlaws\textures\outlaw_pistol_us_hat2_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\outlaws\textures\outlaw_rider_hat_matA_Normals"/>
+			<texture name="Masks" override="units\spc\outlaws\textures\outlaw_rider_hat_matA_Masks"/>
+			<texture name="Details" override="units\spc\outlaws\textures\outlaw_pistol_us_hat2_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

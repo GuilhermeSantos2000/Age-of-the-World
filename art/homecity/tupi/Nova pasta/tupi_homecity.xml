@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<attachment>
+		backtrees
+		<include>homecity\tupi\backtrees.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_01
+		<include>homecity\tupi\backtrees_01.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_02
+		<include>homecity\tupi\backtrees_02.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_03
+		<include>homecity\tupi\backtrees_03.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_04
+		<include>homecity\tupi\backtrees_04.xml</include>
+	</attachment>
+	<attachment>
+		tree1
+		<include>homecity\tupi\tree1.xml</include>
+	</attachment>
+	<attachment>
+		tree2
+		<include>homecity\tupi\tree2.xml</include>
+	</attachment>
+	<attachment>
+		tree3
+		<include>homecity\tupi\tree3.xml</include>
+	</attachment>
+	<attachment>
+		tree4
+		<include>homecity\tupi\tree4.xml</include>
+	</attachment>
+	<attachment>
+		tree5
+		<include>homecity\tupi\tree5.xml</include>
+	</attachment>
+	<attachment>
+		tree6
+		<include>homecity\tupi\tree6.xml</include>
+	</attachment>
+	<attachment>
+		tree7
+		<include>homecity\tupi\tree7.xml</include>
+	</attachment>
+	<attachment>
+		tree8
+		<include>homecity\tupi\tree8.xml</include>
+	</attachment>
+	<attachment>
+		tree9
+		<include>homecity\tupi\tree9.xml</include>
+	</attachment>
+	<attachment>
+		tree10
+		<include>homecity\tupi\tree10.xml</include>
+	</attachment>
+	<attachment>
+		tree11
+		<include>homecity\tupi\tree11.xml</include>
+	</attachment>
+	<attachment>
+		tree12
+		<include>homecity\tupi\tree12.xml</include>
+	</attachment>
+	<attachment>
+		tree13
+		<include>homecity\tupi\tree13.xml</include>
+	</attachment>
+	<attachment>
+		school
+		<include>homecity\tupi\school.xml</include>
+	</attachment>
+	<attachment>
+		house1
+		<include>homecity\tupi\house1.xml</include>
+	</attachment>
+	<attachment>
+		house2
+		<include>homecity\tupi\house2.xml</include>
+	</attachment>
+	<attachment>
+		house3
+		<include>homecity\tupi\house3.xml</include>
+	</attachment>
+	<attachment>
+		house4
+		<include>homecity\tupi\house4.xml</include>
+	</attachment>
+	<attachment>
+		sentrypost1
+		<include>homecity\tupi\sentrypost1.xml</include>
+	</attachment>
+	<attachment>
+		sentrypost2
+		<include>homecity\tupi\sentrypost2.xml</include>
+	</attachment>
+	<attachment>
+		sentrypost3
+		<include>homecity\tupi\sentrypost3.xml</include>
+	</attachment>
+	<attachment>
+		distant_ground
+		<component>
+			distant_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\distant_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>distant_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_ground2
+		<component>
+			distant_ground2
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\distant_ground2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>distant_ground2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence1
+		<component>
+			fence1
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence2
+		<component>
+			fence2
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence3
+		<component>
+			fence3
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence3</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence3</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence4
+		<component>
+			fence4
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence4</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence5
+		<component>
+			fence5
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence5</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence5</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence6
+		<component>
+			fence6
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence6</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence6</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence7
+		<component>
+			fence7
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence7</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence7</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence8
+		<component>
+			fence8
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence8</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence8</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence9
+		<component>
+			fence9
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence9</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence9</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fence10
+		<component>
+			fence10
+			<assetreference type="GrannyModel">
+				<file>homecity\tupi\fence10</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fence10</component>
+		</anim>
+	</attachment>
+	<component>
+		tupi_ground
+		<assetreference type="GrannyModel">
+			<file>homecity\tupi\tupi_ground</file>
+		</assetreference>
+		<attach a="distant_ground" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="distant_ground2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="school" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="house1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="house2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="house3" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="house4" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="sentrypost1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="sentrypost2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="sentrypost3" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree3" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree4" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree5" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree6" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree7" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree8" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree9" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree10" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree11" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree12" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="tree13" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence3" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence4" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence5" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence6" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence7" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence8" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence9" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="fence10" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_01" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_02" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_03" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_04" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_05" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>tupi_ground</component>
+	</anim>
+</animfile>

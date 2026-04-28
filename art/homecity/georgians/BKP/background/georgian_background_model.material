@@ -1,0 +1,8 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\georgians\background\GeorgianBackround_mata_Basecolor"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>fire_01</definebone>
+	<definebone>fire_02</definebone>
+	<definebone>fire_03</definebone>
+	<definebone>fire_04</definebone>
+	<definebone>fire_05</definebone>
+	<definebone>fire_06</definebone>
+	<definebone>fire_07</definebone>
+	<definebone>fire_08</definebone>
+	<definebone>fire_09</definebone>
+	<definebone>fire_10</definebone>
+	<definebone>fire_11</definebone>
+	<definebone>fire_12</definebone>
+	<definebone>fire_13</definebone>
+	<definebone>fire_14</definebone>
+	<definebone>fire_15</definebone>
+	<definebone>fire_16</definebone>
+	<definebone>fire_17</definebone>
+	<definebone>fire_18</definebone>
+	<definebone>fire_19</definebone>
+	<definebone>fire_20</definebone>
+	<definebone>fire_21</definebone>
+	<definebone>fire_22</definebone>
+	<definebone>fire_23</definebone>
+	<definebone>fire_24</definebone>
+	<definebone>fire_25</definebone>
+	<definebone>fire_26</definebone>
+	<definebone>fire_27</definebone>
+	<definebone>fire_28</definebone>
+	<definebone>fire_29</definebone>
+	<definebone>fire_30</definebone>
+	<definebone>fire_31</definebone>
+	<definebone>fire_32</definebone>
+	<definebone>fire_33</definebone>
+	<definebone>fire_34</definebone>
+	<definebone>fire_35</definebone>
+	<definebone>fire_36</definebone>
+	<definebone>fire_37</definebone>
+	<definebone>fire_38</definebone>
+	<definebone>fire_39</definebone>
+	<definebone>fire_40</definebone>
+	<attachment>
+		fire
+		<component>
+			emiter
+			<assetreference type="popcornfx">
+				<file>homecity\fire_torch_hc.pkfx</file>
+			</assetreference>
+		</component>
+		<anim>
+			idle
+			<component>emiter</component>
+		</anim>
+	</attachment>
+	<component>
+		hausa_night_lights
+		<assetreference type="GrannyModel">
+			<file>homecity\hausa\hausa_props\hausa_night_lights</file>
+		</assetreference>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_01" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_02" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_03" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_04" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_05" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_06" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_07" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_08" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_09" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_10" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_11" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_12" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_13" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_14" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_15" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_16" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_17" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_18" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_19" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_20" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_21" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_22" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_23" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_24" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_25" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_26" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_27" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_28" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_29" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_30" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_31" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_32" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_33" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_34" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_35" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_36" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_37" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_38" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_39" syncanims="0"/>
+		<attach a="fire" frombone="ATTACHPOINT" tobone="fire_40" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>hausa_night_lights</component>
+	</anim>
+</animfile>

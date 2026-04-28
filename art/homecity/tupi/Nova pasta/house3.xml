@@ -1,0 +1,6 @@
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>house<component>oca<assetreference type="GrannyModel"><file>buildings\tupi_oca\oca_age2</file></assetreference></component><anim>Idle<component>oca</component></anim></attachment>
+	<component>attachment<assetreference type="GrannyModel"><file>homecity\tupi\houseAttachment3_Model</file></assetreference><attach a="house" frombone="MASTER" tobone="ashanti_prop" syncanims="1"></attach></component>
+	<anim>Idle<component>attachment</component></anim>
+</animfile>

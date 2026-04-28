@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_main</definebone>
+	<definebone>bone_pathnode01</definebone>
+	<definebone>bone_pathnode02</definebone>
+	<definebone>bone_pathnode03</definebone>
+	<definebone>bone_pathnode04</definebone>
+	<definebone>bone_pathnode05</definebone>
+	<definebone>bone_pathnode06</definebone>
+	<definebone>bone_pathnode07</definebone>
+	<definebone>bone_pathnode08</definebone>
+	<definebone>bone_pathnode09</definebone>
+	<definebone>bone_pathnode10</definebone>
+	<definebone>bone_pathnode11</definebone>
+	<definebone>bone_pathnode12</definebone>
+	<definebone>bone_pathnode13</definebone>
+	<definebone>bone_pathnode14</definebone>
+	<definebone>bone_pathnode15</definebone>
+	<definebone>bone_pathnode16</definebone>
+	<definebone>bone_pathnode17</definebone>
+	<definebone>bone_pathnode18</definebone>
+	<definebone>bone_pathnode19</definebone>
+	<definebone>bone_shipment_start</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<definebone>bone_boat_node_0</definebone>
+	<definebone>bone_boat_node_1</definebone>
+	<definebone>bone_boat_node_2</definebone>
+	<definebone>bone_boat_node_3</definebone>
+	<definebone>bone_boat_node_4</definebone>
+	<definebone>bone_boat_node_5</definebone>
+	<definebone>bone_tree1</definebone>
+	<definebone>bone_tree2</definebone>
+	<definebone>bone_tree3</definebone>
+	<definebone>bone_tree4</definebone>
+	<definebone>bone_tree5</definebone>
+	<definebone>bone_tree6</definebone>
+	<definebone>bone_tree7</definebone>
+	<definebone>bone_tree8</definebone>
+	<definebone>bone_tree9</definebone>
+	<attachment>
+		campfire
+		<include>buildings\cherokee_campfire\cherokee_campfire.xml</include>
+	</attachment>
+	<attachment>
+		calusa_ground
+		<component>
+			calusa_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\calusa\calusa_ground_Model</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>calusa_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		tree_palm1
+		<component>
+			tree_palm1
+			<assetreference type="GrannyModel">
+				<file>terrain\trees\tree_palm_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>tree_palm1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		tree_palm2
+		<component>
+			tree_palm2
+			<assetreference type="GrannyModel">
+				<file>terrain\trees\tree_palm_b</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>tree_palm2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		tree_palm3
+		<component>
+			tree_palm3
+			<assetreference type="GrannyModel">
+				<file>terrain\trees\tree_palm_c</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>tree_palm3</component>
+		</anim>
+	</attachment>
+	<attachment>
+		farm
+		<component>
+			farm
+			<assetreference type="GrannyModel">
+				<file>homecity\calusa\farm</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>farm</component>
+		</anim>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\calusa\attachment_Model</file>
+		</assetreference>
+		<attach a="calusa_ground" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="farm" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="tree_palm1" frombone="MASTER" tobone="bone_tree1" syncanims="0"/>
+		<attach a="tree_palm2" frombone="MASTER" tobone="bone_tree2" syncanims="0"/>
+		<attach a="tree_palm3" frombone="MASTER" tobone="bone_tree3" syncanims="0"/>
+		<attach a="tree_palm1" frombone="MASTER" tobone="bone_tree4" syncanims="0"/>
+		<attach a="tree_palm2" frombone="MASTER" tobone="bone_tree5" syncanims="0"/>
+		<attach a="tree_palm3" frombone="MASTER" tobone="bone_tree6" syncanims="0"/>
+		<attach a="tree_palm1" frombone="MASTER" tobone="bone_tree7" syncanims="0"/>
+		<attach a="tree_palm2" frombone="MASTER" tobone="bone_tree8" syncanims="0"/>
+		<attach a="tree_palm3" frombone="MASTER" tobone="bone_tree9" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

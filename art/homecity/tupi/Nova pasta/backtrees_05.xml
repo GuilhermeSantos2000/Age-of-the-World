@@ -1,0 +1,6 @@
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>backtrees_05<component>backtrees_05<assetreference type="CompositeModel"><file>homecity\swedish\swedish_plants\swedish_plants</file></assetreference></component><anim>Idle<component>backtrees_05</component></anim></attachment>
+	<component>attachment<assetreference type="GrannyModel"><file>homecity\tupi\backtreeAttachment6_Model</file></assetreference><attach a="backtrees_05" frombone="MASTER" tobone="ashanti_prop" syncanims="1"></attach></component>
+	<anim>Idle<component>attachment</component></anim>
+</animfile>

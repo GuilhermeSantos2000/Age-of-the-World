@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>Bip01 Prop1</definebone>
+	<definebone>bone_tomahawk</definebone>
+	<attachment>
+		hat
+		<component>
+			hat
+			<assetreference type="GrannyModel">
+				<file>units\infantry_ranged\inuit_netter\inuit_netter_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hat</component>
+		</anim>
+	</attachment>
+	<attachment>
+		backpack
+		<component>
+			backpack
+			<assetreference type="GrannyModel">
+				<file>units\infantry_ranged\inuit_netter\inuit_netter_backpack</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>backpack</component>
+		</anim>
+	</attachment>
+	<attachment>
+		torch
+		<include>effects\projectiles\torch.xml</include>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\infantry_ranged\inuit_netter\inuit_netter</file>
+		</assetreference>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture>
+			<selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture>
+			<width>1.0</width>
+			<height>1.0</height>
+		</decal>
+		<attach a="hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+		<attach a="backpack" frombone="bone_backpack" tobone="SPINE1" syncanims="0"/>
+	</component>
+	<component>
+		ModelCompNoTom
+		<logic type="LowPoly">
+			<normal>
+				<assetreference type="GrannyModel">
+					<file>units\natives\tomahawk_warrior</file>
+				</assetreference>
+			</normal>
+			<lowpoly>
+				<assetreference type="GrannyModel">
+					<file>units\natives\lp_tomahawk_warrior</file>
+				</assetreference>
+			</lowpoly>
+		</logic>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture>
+			<selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture>
+			<width>1.0</width>
+			<height>1.0</height>
+		</decal>
+	</component>
+	<anim>
+		Volley_standing_idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\tomahawk\iroquois\idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

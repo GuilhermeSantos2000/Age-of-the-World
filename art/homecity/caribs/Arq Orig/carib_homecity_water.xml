@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		water1
+		<assetreference type="GrannyModel">
+			<file>homecity\caribs\water1</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>water1</component>
+	</anim>
+</animfile>

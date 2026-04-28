@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\aztec\chinampas\working\ground\new_graph_basecolor"/>
+			<texture name="Normals" override="homecity\aztec\chinampas\working\painter\ground_mata_normals"/>
+			<texture name="Masks" override="homecity\aztec\chinampas\working\painter\ground_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatB">
+		<materialdef name="default_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\aztec\chinampas\working\painter\ground_matb_basecolor"/>
+			<texture name="Normals" override="homecity\aztec\chinampas\working\fence\fence3_f1_normal2"/>
+			<texture name="Masks" override="homecity\aztec\chinampas\working\painter\ground_matb_masks"/>
+		</parameters>
+	</submaterial>
+</material>

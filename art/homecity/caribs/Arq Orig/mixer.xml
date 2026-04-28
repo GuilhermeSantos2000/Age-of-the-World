@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>
+		mixer
+		<include>homecity\caribs\mixerunit.xml</include>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\caribs\mixerAttachment_Model</file>
+		</assetreference>
+		<attach a="mixer" frombone="MASTER" tobone="ashanti_prop" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_horse1</definebone>
+	<definebone>bone_horse2</definebone>
+	<definebone>bone_horse3</definebone>
+	<definebone>bone_horse4</definebone>
+	<definebone>bone_horse5</definebone>
+	<definebone>bone_horse6</definebone>
+	<attachment>
+		indian_horse01
+		<component>
+			indian_horse01
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\indian_horse01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>indian_horse01</component>
+		</anim>
+		<include>homecity\sioux\indian_horse01.xml</include>
+	</attachment>
+	<attachment>
+		indian_horse02
+		<component>
+			indian_horse02
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\indian_horse02</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>indian_horse02</component>
+		</anim>
+		<include>homecity\sioux\indian_horse02.xml</include>
+	</attachment>
+	<attachment>
+		indian_horse03
+		<component>
+			indian_horse03
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\indian_horse03</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>indian_horse03</component>
+		</anim>
+		<include>homecity\sioux\indian_horse03.xml</include>
+	</attachment>
+	<component>
+		Horses
+		<assetreference type="GrannyModel">
+			<file>homecity\cherokee\attachment_Model</file>
+		</assetreference>
+		<attach a="indian_horse01" frombone="MASTER" tobone="bone_horse1" syncanims="0"/>
+		<attach a="indian_horse02" frombone="MASTER" tobone="bone_horse2" syncanims="0"/>
+		<attach a="indian_horse03" frombone="MASTER" tobone="bone_horse3" syncanims="0"/>
+		<attach a="indian_horse01" frombone="MASTER" tobone="bone_horse4" syncanims="0"/>
+		<attach a="indian_horse02" frombone="MASTER" tobone="bone_horse5" syncanims="0"/>
+		<attach a="indian_horse03" frombone="MASTER" tobone="bone_horse6" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>Horses</component>
+	</anim>
+</animfile>

@@ -1,0 +1,37 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\hoop_thrower\textures\hoop_thrower_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\hoop_thrower\textures\hoop_thrower_matA_Normals"/>
+			<texture name="Masks" override="units\spc\hoop_thrower\textures\hoop_thrower_matA_Masks"/>
+			<texture name="Details" override="units\spc\hoop_thrower\textures\hoop_thrower_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\hoop_thrower\textures\hoop_thrower_matB_BaseColor"/>
+			<texture name="Normals" override="units\spc\hoop_thrower\textures\hoop_thrower_matB_Normals"/>
+			<texture name="Masks" override="units\spc\hoop_thrower\textures\hoop_thrower_matB_Masks"/>
+			<texture name="Details" override="units\spc\hoop_thrower\textures\hoop_thrower_matB_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\hoop_thrower\textures\hoop_thrower_hoop_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\hoop_thrower\textures\hoop_thrower_hoop_matA_Normals"/>
+			<texture name="Masks" override="units\spc\hoop_thrower\textures\hoop_thrower_hoop_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\hoop_thrower\textures\hoop_thrower_matC_BaseColor"/>
+			<texture name="Normals" override="units\spc\hoop_thrower\textures\hoop_thrower_matC_Normals"/>
+			<texture name="Masks" override="units\spc\hoop_thrower\textures\hoop_thrower_matC_Masks"/>
+			<texture name="Details" override="units\spc\hoop_thrower\textures\hoop_thrower_matC_Details"/>
+		</parameters>
+	</submaterial>
+</material>

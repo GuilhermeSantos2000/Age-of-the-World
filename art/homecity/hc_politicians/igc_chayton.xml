@@ -1,0 +1,17 @@
+<animfile>
+	<definebone>Bip01 Prop1</definebone>
+	<definebone>Bone_Smoke</definebone>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\spc\chayton\chayton</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

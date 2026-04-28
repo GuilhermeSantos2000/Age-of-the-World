@@ -1,0 +1,38 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\sahin\textures\sahin_igc_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\sahin\textures\sahin_igc_matA_Normals"/>
+			<texture name="Masks" override="units\spc\sahin\textures\sahin_igc_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\sahin_igc_matA_2_BaseColor"/>
+			<texture name="Normals" override="units\spc\sahin\textures\sahin_igc_matA_Normals"/>
+			<texture name="Masks" override="units\spc\sahin\textures\sahin_igc_matA_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\sahin_igc_matA_3_BaseColor"/>
+			<texture name="Normals" override="units\spc\sahin\textures\sahin_igc_matA_Normals"/>
+			<texture name="Masks" override="units\spc\sahin\textures\sahin_igc_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\sahin\textures\sahin_igc_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\sahin\textures\sahin_igc_matA_Normals"/>
+			<texture name="Masks" override="units\spc\sahin\textures\sahin_igc_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\sahin\textures\sahin_igc_matA_2_BaseColor"/>
+			<texture name="Normals" override="units\spc\sahin\textures\sahin_igc_matA_Normals"/>
+			<texture name="Masks" override="units\spc\sahin\textures\sahin_igc_matA_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\sahin_igc_matA_3_BaseColor"/>
+			<texture name="Normals" override="units\spc\sahin\textures\sahin_igc_matA_Normals"/>
+			<texture name="Masks" override="units\spc\sahin\textures\sahin_igc_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

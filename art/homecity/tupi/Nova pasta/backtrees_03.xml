@@ -1,0 +1,6 @@
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>backtrees_03<include>homecity\iroquois\iro_trees.xml</include></attachment>
+	<component>attachment<assetreference type="GrannyModel"><file>homecity\tupi\backtreeAttachment4_Model</file></assetreference><attach a="backtrees_03" frombone="MASTER" tobone="ashanti_prop" syncanims="1"></attach></component>
+	<anim>Idle<component>attachment</component></anim>
+</animfile>

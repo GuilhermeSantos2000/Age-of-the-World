@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_main</definebone>
+	<definebone>bone_palace</definebone>
+	<definebone>bone_harbour</definebone>
+	<definebone>bone_temple</definebone>
+	<definebone>bone_workshop</definebone>
+	<definebone>bone_mosque</definebone>
+	<definebone>bone_market</definebone>
+	<definebone>bone_shipment_start</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<definebone>bone_pathnode01</definebone>
+	<definebone>bone_pathnode02</definebone>
+	<definebone>bone_pathnode03</definebone>
+	<definebone>bone_pathnode04</definebone>
+	<definebone>bone_pathnode05</definebone>
+	<definebone>bone_pathnode06</definebone>
+	<definebone>bone_pathnode07</definebone>
+	<definebone>bone_pathnode08</definebone>
+	<definebone>bone_pathnode09</definebone>
+	<definebone>bone_pathnode10</definebone>
+	<definebone>bone_pathnode11</definebone>
+	<definebone>bone_pathnode12</definebone>
+	<definebone>bone_pathnode13</definebone>
+	<definebone>bone_pathnode14</definebone>
+	<definebone>bone_pathnode15</definebone>
+	<definebone>bone_pathnode16</definebone>
+	<definebone>bone_pathnode17</definebone>
+	<definebone>bone_pathnode18</definebone>
+	<definebone>bone_pathnode19</definebone>
+	<definebone>bone_pathnode20</definebone>
+	<definebone>bone_pathnode21</definebone>
+	<definebone>bone_pathnode22</definebone>
+	<definebone>bone_pathnode23</definebone>
+	<definebone>bone_pathnode24</definebone>
+	<definebone>bone_pathnode25</definebone>
+	<definebone>bone_pathnode26</definebone>
+	<definebone>bone_pathnode27</definebone>
+	<definebone>bone_pathnode28</definebone>
+	<definebone>bone_pathnode29</definebone>
+	<definebone>bone_pathnode30</definebone>
+	<definebone>bone_GuardArea01_special</definebone>
+	<definebone>bone_GuardArea02_special</definebone>
+	<definebone>bone_GuardArea03_special</definebone>
+	<definebone>bone_fishing01_special</definebone>
+	<definebone>bone_fishing02_special</definebone>
+	<definebone>bone_fishing03_special</definebone>
+	<definebone>bone_dregs01_special</definebone>
+	<definebone>bone_vendor01_special</definebone>
+	<definebone>bone_vendor02_special</definebone>
+	<definebone>bone_vendor03_special</definebone>
+	<definebone>bone_vendor04_special</definebone>
+	<definebone>bone_parade01</definebone>
+	<definebone>bone_parade02</definebone>
+	<definebone>bone_parade03</definebone>
+	<definebone>bone_parade04</definebone>
+	<definebone>bone_parade05</definebone>
+	<definebone>bone_parade06</definebone>
+	<definebone>bone_parade07</definebone>
+	<definebone>bone_parade08</definebone>
+	<definebone>bone_parade09</definebone>
+	<definebone>bone_parade10</definebone>
+	<definebone>bone_parade11</definebone>
+	<definebone>bone_parade12</definebone>
+	<definebone>bone_parade13</definebone>
+	<definebone>bone_parade14</definebone>
+	<definebone>bone_parade15</definebone>
+	<definebone>bone_parade16</definebone>
+	<definebone>bone_parade17</definebone>
+	<definebone>bone_parade18</definebone>
+	<definebone>bone_parade19</definebone>
+	<definebone>bone_parade20</definebone>
+	<definebone>bone_parade21</definebone>
+	<definebone>bone_parade22</definebone>
+	<definebone>bone_explorer_special</definebone>
+	<attachment>
+		filler_houses
+		<component>
+			filler
+			<assetreference type="GrannyModel">
+				<file>homecity\hausa\hausa_filler_buildings\hausa_filler_buildings</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>filler</component>
+		</anim>
+	</attachment>
+	<attachment>
+		hausa_plants
+		<component>
+			hausa_plants
+			<assetreference type="CompositeModel">
+				<file>homecity\hausa\hausa_plants\hausa_plants</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hausa_plants</component>
+		</anim>
+	</attachment>
+	<attachment>
+		hausa_boats
+		<component>
+			hausa_boats
+			<assetreference type="GrannyModel">
+				<file>homecity\hausa\hausa_boats\hausa_boats</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\hausa\hausa_boats\hausa_boats_anim</file>
+			</assetreference>
+			<component>hausa_boats</component>
+		</anim>
+	</attachment>
+	<attachment>
+		palace_gate
+		<component>
+			palace_gate
+			<logic type="Variation">
+				<variationid0>
+					<assetreference type="GrannyModel">
+						<file>homecity\hausa\hausa_palace\hausa_palace_gate</file>
+						<materialvariant index="0"/>
+					</assetreference>
+				</variationid0>
+				<variationid1>
+					<assetreference type="GrannyModel">
+						<file>homecity\hausa\hausa_palace\hausa_palace_gate</file>
+						<materialvariant index="1"/>
+					</assetreference>
+				</variationid1>
+			</logic>
+		</component>
+		<anim>
+			Idle
+			<component>palace_gate</component>
+		</anim>
+	</attachment>
+	<attachment>
+		egyptian_layout
+		<component>
+			egyptian_layout
+			<assetreference type="CompositeModel">
+				<file>homecity\egyptians\egyptian_layout</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>egyptian_layout</component>
+		</anim>
+	</attachment>
+	<component>
+		ground
+		<assetreference type="GrannyModel">
+			<file>homecity\hausa\hausa_ground\hausa_ground</file>
+		</assetreference>
+		<attach a="egyptian_layout" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="filler_houses" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="filler_houses" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="hausa_plants" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="hausa_boats" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="palace_gate" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>ground</component>
+	</anim>
+</animfile>

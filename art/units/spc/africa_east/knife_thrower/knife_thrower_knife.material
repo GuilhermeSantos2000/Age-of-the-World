@@ -1,0 +1,10 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout"/>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\africa_east\knife_thrower\textures\knife_thrower_knife_BaseColor"/>
+      <texture name="Normals" override="units\spc\africa_east\knife_thrower\textures\knife_thrower_knife_Normals"/>
+      <texture name="Masks" override="units\spc\africa_east\knife_thrower\textures\knife_thrower_knife_Masks"/>
+    </parameters>
+  </submaterial>
+</material>

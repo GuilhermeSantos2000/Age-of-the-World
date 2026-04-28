@@ -1,0 +1,86 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\distant_ground\textures\distant_ground_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\distant_ground\textures\distant_ground_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\distant_ground\textures\distant_ground_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="terrain\materials\yukon\ground3_yuk_basecolor"/>
+			<texture name="Normals" override="terrain\materials\yukon\ground3_yuk_normals"/>
+			<texture name="Masks" override="terrain\materials\yukon\ground3_yuk_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="terrain\materials\carolinas\ground_shoreline2_car_basecolor"/>
+			<texture name="Normals" override="terrain\materials\carolinas\ground_shoreline2_car_normals"/>
+			<texture name="Masks" override="terrain\materials\carolinas\ground_shoreline2_car_masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="terrain\materials\carolinas\ground_shoreline2_car_basecolor"/>
+			<texture name="Normals" override="terrain\materials\carolinas\ground_shoreline2_car_normals"/>
+			<texture name="Masks" override="terrain\materials\carolinas\ground_shoreline2_car_masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="terrain\materials\sonora\ground1_son_basecolor"/>
+			<texture name="Normals" override="terrain\materials\sonora\ground1_son_normals"/>
+			<texture name="Masks" override="terrain\materials\sonora\ground1_son_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_basecolor"/>
+			<texture name="Normals" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_normals"/>
+			<texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\distant_ground\textures\distant_ground_snow_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\distant_ground\textures\distant_ground_snow_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\distant_ground\textures\distant_ground_snow_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="terrain\materials\carolinas\ground_shoreline1_car_mata_basecolor"/>
+			<texture name="Normals" override="terrain\materials\carolinas\ground_shoreline1_car_mata_normals"/>
+			<texture name="Masks" override="terrain\materials\carolinas\ground_shoreline1_car_mata_masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="terrain\materials\city\ground1_city_street_90_ground_basecolor"/>
+			<texture name="Normals" override="terrain\materials\city\ground1_city_street_90_ground_normals"/>
+			<texture name="Masks" override="terrain\materials\city\ground1_city_street_90_ground_masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="terrain\materials\sonora\ground1_son_basecolor"/>
+			<texture name="Normals" override="terrain\materials\sonora\ground1_son_normals"/>
+			<texture name="Masks" override="terrain\materials\sonora\ground1_son_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_basecolor"/>
+			<texture name="Normals" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_normals"/>
+			<texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\sioux\distant_ground\textures\distant_ground_snow_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\distant_ground\textures\distant_ground_snow_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\distant_ground\textures\distant_ground_snow_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="terrain\materials\carolinas\ground_shoreline1_car_mata_basecolor"/>
+			<texture name="Normals" override="terrain\materials\carolinas\ground_shoreline1_car_mata_normals"/>
+			<texture name="Masks" override="terrain\materials\carolinas\ground_shoreline1_car_mata_masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="terrain\materials\city\ground1_city_street_90_ground_basecolor"/>
+			<texture name="Normals" override="terrain\materials\city\ground1_city_street_90_ground_normals"/>
+			<texture name="Masks" override="terrain\materials\city\ground1_city_street_90_ground_masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="terrain\materials\sonora\ground1_son_basecolor"/>
+			<texture name="Normals" override="terrain\materials\sonora\ground1_son_normals"/>
+			<texture name="Masks" override="terrain\materials\sonora\ground1_son_masks"/>
+		</parameters>
+	</submaterial>
+</material>

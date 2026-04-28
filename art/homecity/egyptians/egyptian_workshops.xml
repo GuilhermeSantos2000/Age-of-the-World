@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_chicken01</definebone>
+	<definebone>bone_chicken02</definebone>
+	<definebone>bone_chicken03</definebone>
+	<definebone>bone_goat</definebone>
+	<attachment>
+		chicken01
+		<include>units\animals\chicken\chicken.xml</include>
+	</attachment>
+	<attachment>
+		chicken_caged01
+		<include>units\animals\chicken\chicken_caged.xml</include>
+	</attachment>
+	<attachment>
+		goat01
+		<include>units\animals\veld_goat\veld_goat.xml</include>
+	</attachment>
+	<component>
+		workshop
+		<attach a="chicken_caged01" frombone="" tobone="bone_chicken01" syncanims="1"/>
+		<attach a="chicken_caged01" frombone="" tobone="bone_chicken02" syncanims="1"/>
+		<attach a="chicken01" frombone="" tobone="bone_chicken03" syncanims="1"/>
+		<attach a="goat01" frombone="bone_main" tobone="bone_goat" syncanims="1"/>
+		<logic type="Variation">
+			<variation0>
+				<assetreference type="GrannyModel">
+					<file>homecity\hausa\hausa_workshops\hausa_workshops</file>
+					<materialvariant index="0"/>
+				</assetreference>
+			</variation0>
+			<variation1>
+				<assetreference type="GrannyModel">
+					<file>homecity\hausa\hausa_workshops\hausa_workshops</file>
+					<materialvariant index="1"/>
+				</assetreference>
+			</variation1>
+		</logic>
+	</component>
+	<anim>
+		Idle
+		<component>workshop</component>
+	</anim>
+</animfile>

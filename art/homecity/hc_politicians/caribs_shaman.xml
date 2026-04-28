@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_HEAD</definebone>
+	<attachment>
+		hat
+		<component>
+			ModelComp
+			<assetreference type="GrannyModel">
+				<file>homecity\iroquois\iroquois_tradecenter\chief_proto</file>
+				<materialvariant index="2"/>
+			</assetreference>
+		</component>
+		<anim>
+			StateIdle1_Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\cathedral_Shaman\StateIdle1_idle</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+		<anim>
+			StateX_Idle2Dance
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\cathedral_Shaman\StateX_idle2dance</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+		<anim>
+			StateDance_Dance
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\cathedral_Shaman\StateDance_dance</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+		<anim>
+			StateX_Dance2Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\cathedral_Shaman\StateX_dance2idle</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+		<anim>
+			StateX_Idle2Ship
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\cathedral_Shaman\StateX_idle2ship</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+		<anim>
+			StateX_Ship2Ship
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\cathedral_Shaman\StateX_ship2idle</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+		<anim>
+			StateShip_Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\cathedral_Shaman\StateShip_idle</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+		<anim>
+			StateShip_Send
+			<assetreference type="GrannyAnim">
+				<file>homecity\iroquois\animation\cathedral_Shaman\StateShip_send</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>homecity\iroquois\iroquois_dock\messenger_proto</file>
+			<materialvariant index="6"/>
+		</assetreference>
+		<attach a="hat" frombone="Master" tobone="master" syncanims="1"/>
+	</component>
+	<anim>
+		StateIdle1_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\cathedral_Shaman\StateIdle1_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateX_Idle2Dance
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\cathedral_Shaman\StateX_idle2dance</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateDance_Dance
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\cathedral_Shaman\StateDance_dance</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateX_Dance2Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\cathedral_Shaman\StateX_dance2idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateX_Idle2Ship
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\cathedral_Shaman\StateX_idle2ship</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateX_Ship2Ship
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\cathedral_Shaman\StateX_ship2idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\cathedral_Shaman\StateShip_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Send
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\cathedral_Shaman\StateShip_send</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

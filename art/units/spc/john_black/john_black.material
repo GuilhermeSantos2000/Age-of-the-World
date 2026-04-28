@@ -1,0 +1,16 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\john_black\textures\john_black_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\john_black\textures\john_black_mata_normals"/>
+			<texture name="Masks" override="units\spc\john_black\textures\john_black_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\john_black_mata_2_BaseColor"/>
+			<texture name="BaseColor" override="units\spc\john_black\textures\john_black_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\john_black\textures\john_black_mata_normals"/>
+			<texture name="Masks" override="units\spc\john_black\textures\john_black_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

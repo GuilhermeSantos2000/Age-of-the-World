@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\homecity_units\hc_indian_soldier\textures\hc_indian_soldier_MatA_BaseColor"/>
+			<texture name="Normals" override="homecity\homecity_units\hc_indian_soldier\textures\hc_indian_soldier_MatA_Normals"/>
+			<texture name="Masks" override="homecity\homecity_units\hc_indian_soldier\textures\hc_indian_soldier_MatA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\homecity_units\hc_indian_soldier_spear\textures\hc_indian_soldier_spear_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\homecity_units\hc_indian_soldier_spear\textures\hc_indian_soldier_spear_mata_Normals"/>
+			<texture name="Masks" override="homecity\homecity_units\hc_indian_soldier_spear\textures\hc_indian_soldier_spear_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

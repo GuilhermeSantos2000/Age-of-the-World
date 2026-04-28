@@ -1,0 +1,6 @@
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>school<include>homecity\tupi\schoolAttach.xml</include></attachment>
+	<component>school<assetreference type="GrannyModel"><file>homecity\tupi\schoolAttachment_Model</file></assetreference><attach a="school" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
+	<anim>Idle<component>school</component></anim>
+</animfile>

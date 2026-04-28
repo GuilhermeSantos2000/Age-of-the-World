@@ -7,7 +7,22 @@
 			<texture name="Masks" override="units\spc\chayton\textures\chayton_white_matA_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\inuit_villager"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\inuit_youth_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\inuit_warrior_matA_Normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\chayton_white_matA_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\inuit_warrior_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\inuit_warrior_matA_Normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\chayton_white_matA_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\hc_politicians\inuit_warrior_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\inuit_warrior_matA_Normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\chayton_white_matA_Masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\hc_politicians\chayton_white_3_matA_BaseColor"/>
 			<texture name="Normals" override="units\spc\chayton\textures\chayton_white_matA_Normals"/>
 			<texture name="Masks" override="units\spc\chayton\textures\chayton_white_matA_Masks"/>
 		</parameters>
@@ -22,6 +37,15 @@
 		<parameters variant="1">
 			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
 		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
 	</submaterial>
 	<submaterial name="matb">
 		<materialdef name="default_doublesided_cutout"/>
@@ -33,6 +57,15 @@
 		<parameters variant="1">
 			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
 		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
 	</submaterial>
 	<submaterial name="matc">
 		<materialdef name="default_doublesided_cutout"/>
@@ -42,6 +75,15 @@
 			<texture name="Masks" override="units\spc\chayton\textures\chayton_matC_Masks"/>
 		</parameters>
 		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="4">
 			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
 		</parameters>
 	</submaterial>

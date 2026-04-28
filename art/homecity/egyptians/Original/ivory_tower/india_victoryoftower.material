@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\egyptians\ivory_tower\textures\ivory_tower_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\egyptians\ivory_tower\textures\ivory_tower_matA_Normals"/>
+			<texture name="Masks" override="homecity\egyptians\ivory_tower\textures\ivory_tower_matA_Masks"/>
+			<texture name="Details" override="homecity\egyptians\ivory_tower\textures\ivory_tower_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

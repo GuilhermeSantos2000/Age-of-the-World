@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\nate_black\textures\spc_nate_gun_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\spc_nate_gun_mata_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\spc_nate_gun_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\nate_black\textures\spc_nate_gun_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\spc_nate_gun_mata_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\spc_nate_gun_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,20 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\uncle_frank\textures\spc_uncle_frank_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\uncle_frank\textures\spc_uncle_frank_matA_Normals"/>
+			<texture name="Masks" override="units\spc\uncle_frank\textures\spc_uncle_frank_matA_Masks"/>
+			<texture name="Details" override="units\spc\uncle_frank\textures\spc_uncle_frank_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\uncle_frank\textures\spc_uncle_frank_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\uncle_frank\textures\spc_uncle_frank_matA_Normals"/>
+			<texture name="Masks" override="units\spc\uncle_frank\textures\spc_uncle_frank_matA_Masks"/>
+			<texture name="Details" override="units\spc\uncle_frank\textures\spc_uncle_frank_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

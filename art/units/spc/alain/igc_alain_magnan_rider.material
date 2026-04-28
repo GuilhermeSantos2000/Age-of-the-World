@@ -1,0 +1,12 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\alain\textures\igc_alain_magnan_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\alain\textures\igc_alain_magnan_mata_normals"/>
+			<texture name="Masks" override="units\spc\alain\textures\igc_alain_magnan_mata_masks"/>
+			<float name="Roughness Metallic Min" override="0.2000"/>
+			<float name="AO Intensity" override="0.5000"/>
+		</parameters>
+	</submaterial>
+</material>

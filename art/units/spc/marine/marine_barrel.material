@@ -1,0 +1,28 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\infantry_ranged\minuteman\textures\us_marine_matA_BaseColor"/>
+			<texture name="Normals" override="units\infantry_ranged\minuteman\textures\us_marine_matA_Normals"/>
+			<texture name="Masks" override="units\infantry_ranged\minuteman\textures\us_marine_matA_Masks"/>
+			<texture name="Details" override="units\infantry_ranged\minuteman\textures\us_marine_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_BaseColor"/>
+			<texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_Normals"/>
+			<texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\infantry_ranged\minuteman\textures\us_marine_hat_mata_basecolor"/>
+			<texture name="Normals" override="units\infantry_ranged\minuteman\textures\us_marine_hat_mata_normals"/>
+			<texture name="Masks" override="units\infantry_ranged\minuteman\textures\us_marine_hat_mata_masks"/>
+			<texture name="Details" override="units\infantry_ranged\minuteman\textures\us_marine_hat_mata_details"/>
+		</parameters>
+	</submaterial>
+</material>

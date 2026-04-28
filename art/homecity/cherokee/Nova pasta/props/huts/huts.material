@@ -1,0 +1,15 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\cherokee\textures\Cherokee_Hut_mata_Basecolor"/>
+			<texture name="Normals" override="homecity\cherokee\textures\Cherokee_Hut_mata_Normals"/>
+			<texture name="Masks" override="homecity\cherokee\textures\Cherokee_Hut_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\cherokee\textures\Cherokee_Hut_2_mata_Basecolor"/>
+			<texture name="Normals" override="homecity\cherokee\textures\Cherokee_Hut_mata_Normals"/>
+			<texture name="Masks" override="homecity\cherokee\textures\Cherokee_Hut_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

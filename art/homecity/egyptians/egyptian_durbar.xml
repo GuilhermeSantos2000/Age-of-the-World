@@ -1,0 +1,822 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_crowd01_special</definebone>
+	<definebone>bone_crowd02_special</definebone>
+	<definebone>bone_crowd03_special</definebone>
+	<definebone>bone_crowd04_special</definebone>
+	<definebone>bone_crowd05_special</definebone>
+	<definebone>bone_crowd06_special</definebone>
+	<definebone>bone_crowd07_special</definebone>
+	<definebone>bone_crowd08_special</definebone>
+	<definebone>bone_crowd09_special</definebone>
+	<definebone>bone_crowd10_special</definebone>
+	<definebone>bone_crowd11_special</definebone>
+	<definebone>bone_crowd12_special</definebone>
+	<definebone>bone_crowd13_special</definebone>
+	<definebone>bone_crowd14_special</definebone>
+	<definebone>bone_crowd15_special</definebone>
+	<definebone>bone_crowd16_special</definebone>
+	<definebone>bone_crowd17_special</definebone>
+	<definebone>bone_crowd18_special</definebone>
+	<definebone>bone_crowd19_special</definebone>
+	<definebone>bone_crowd20_special</definebone>
+	<definebone>bone_crowd21_special</definebone>
+	<definebone>bone_crowd22_special</definebone>
+	<definebone>bone_crowd23_special</definebone>
+	<definebone>bone_crowd24_special</definebone>
+	<definebone>bone_crowd25_special</definebone>
+	<definebone>bone_crowd26_special</definebone>
+	<definebone>bone_crowd27_special</definebone>
+	<definebone>bone_crowd28_special</definebone>
+	<definebone>bone_crowd29_special</definebone>
+	<definebone>bone_crowd30_special</definebone>
+	<definebone>bone_crowd31_special</definebone>
+	<definebone>bone_crowd32_special</definebone>
+	<definebone>bone_crowd33_special</definebone>
+	<definebone>bone_crowd34_special</definebone>
+	<definebone>bone_crowd35_special</definebone>
+	<definebone>bone_crowd36_special</definebone>
+	<definebone>bone_crowd37_special</definebone>
+	<definebone>bone_crowd38_special</definebone>
+	<definebone>bone_crowd39_special</definebone>
+	<definebone>bone_crowd40_special</definebone>
+	<definebone>bone_crowd41_special</definebone>
+	<definebone>bone_crowd42_special</definebone>
+	<definebone>bone_crowd43_special</definebone>
+	<definebone>bone_crowd44_special</definebone>
+	<definebone>bone_crowd45_special</definebone>
+	<definebone>bone_crowd46_special</definebone>
+	<definebone>bone_crowd47_special</definebone>
+	<definebone>bone_crowd48_special</definebone>
+	<definebone>bone_crowd49_special</definebone>
+	<definebone>bone_crowd50_special</definebone>
+	<definebone>bone_crowd51_special</definebone>
+	<definebone>bone_crowd52_special</definebone>
+	<definebone>bone_crowd53_special</definebone>
+	<definebone>bone_crowd54_special</definebone>
+	<definebone>bone_crowd55_special</definebone>
+	<definebone>bone_crowd56_special</definebone>
+	<definebone>bone_crowd57_special</definebone>
+	<definebone>bone_crowd58_special</definebone>
+	<definebone>bone_crowd59_special</definebone>
+	<definebone>bone_crowd60_special</definebone>
+	<definebone>bone_crowd61_special</definebone>
+	<definebone>bone_crowd62_special</definebone>
+	<definebone>bone_crowd63_special</definebone>
+	<definebone>bone_crowd64_special</definebone>
+	<definebone>bone_crowd65_special</definebone>
+	<definebone>bone_crowd66_special</definebone>
+	<definebone>bone_crowd67_special</definebone>
+	<definebone>bone_crowd68_special</definebone>
+	<definebone>bone_crowd69_special</definebone>
+	<definebone>bone_crowd70_special</definebone>
+	<definebone>bone_crowd71_special</definebone>
+	<definebone>bone_crowd72_special</definebone>
+	<definebone>bone_crowd73_special</definebone>
+	<definebone>bone_crowd74_special</definebone>
+	<definebone>bone_crowd75_special</definebone>
+	<definebone>bone_crowd76_special</definebone>
+	<definebone>bone_crowd77_special</definebone>
+	<definebone>bone_crowd78_special</definebone>
+	<definebone>bone_crowd79_special</definebone>
+	<definebone>bone_crowd80_special</definebone>
+	<definebone>bone_crowd81_special</definebone>
+	<definebone>bone_crowd82_special</definebone>
+	<definebone>bone_crowd83_special</definebone>
+	<definebone>bone_crowd84_special</definebone>
+	<definebone>bone_crowd85_special</definebone>
+	<definebone>bone_crowd86_special</definebone>
+	<definebone>bone_crowd87_special</definebone>
+	<definebone>bone_crowd88_special</definebone>
+	<definebone>bone_crowd89_special</definebone>
+	<definebone>bone_crowd90_special</definebone>
+	<definebone>bone_crowd91_special</definebone>
+	<definebone>bone_crowd92_special</definebone>
+	<definebone>bone_crowd93_special</definebone>
+	<definebone>bone_crowd94_special</definebone>
+	<definebone>bone_crowd95_special</definebone>
+	<definebone>bone_crowd96_special</definebone>
+	<definebone>bone_crowd97_special</definebone>
+	<definebone>bone_crowd98_special</definebone>
+	<definebone>bone_crowd99_special</definebone>
+	<definebone>bone_crowd100_special</definebone>
+	<definebone>bone_crowd101_special</definebone>
+	<definebone>bone_crowd102_special</definebone>
+	<definebone>bone_crowd103_special</definebone>
+	<definebone>bone_crowd104_special</definebone>
+	<definebone>bone_crowd105_special</definebone>
+	<definebone>bone_crowd106_special</definebone>
+	<definebone>bone_crowd107_special</definebone>
+	<definebone>bone_crowd108_special</definebone>
+	<definebone>bone_crowd109_special</definebone>
+	<definebone>bone_crowd110_special</definebone>
+	<definebone>bone_crowd111_special</definebone>
+	<definebone>bone_crowd112_special</definebone>
+	<definebone>bone_crowd113_special</definebone>
+	<definebone>bone_crowd114_special</definebone>
+	<definebone>bone_crowd115_special</definebone>
+	<definebone>bone_crowd116_special</definebone>
+	<definebone>bone_crowd117_special</definebone>
+	<definebone>bone_crowd118_special</definebone>
+	<definebone>bone_crowd119_special</definebone>
+	<definebone>bone_crowd120_special</definebone>
+	<definebone>bone_crowd121_special</definebone>
+	<definebone>bone_crowd122_special</definebone>
+	<attachment>
+		female_yoruba
+		<component>
+			female_yoruba
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\female_hc_villager</file>
+				<materialvariant index="9"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_female_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>female_yoruba</component>
+		</anim>
+	</attachment>
+	<attachment>
+		male_yoruba
+		<component>
+			male_yoruba
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+				<materialvariant index="9"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_male_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>male_yoruba</component>
+		</anim>
+	</attachment>
+	<attachment>
+		female_sudanese
+		<component>
+			female_sudanese
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\female_hc_villager</file>
+				<materialvariant index="8"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_female_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>female_sudanese</component>
+		</anim>
+	</attachment>
+	<attachment>
+		male_sudanese
+		<component>
+			male_sudanese
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+				<materialvariant index="8"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_male_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>male_sudanese</component>
+		</anim>
+	</attachment>
+	<attachment>
+		female_berber
+		<component>
+			female_berber
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\female_hc_villager</file>
+				<materialvariant index="6"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_female_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>female_berber</component>
+		</anim>
+	</attachment>
+	<attachment>
+		male_berber
+		<component>
+			male_berber
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+				<materialvariant index="6"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_male_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>male_berber</component>
+		</anim>
+	</attachment>
+	<attachment>
+		female_low
+		<component>
+			female_low
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\female_hc_villager</file>
+				<materialvariant index="1"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_female_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>female_low</component>
+		</anim>
+	</attachment>
+	<attachment>
+		female_mid
+		<component>
+			female_mid
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\female_hc_villager</file>
+				<materialvariant index="2"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_female_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>female_mid</component>
+		</anim>
+	</attachment>
+	<attachment>
+		female_high
+		<component>
+			female_high
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\female_hc_villager</file>
+				<materialvariant index="3"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_female_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>female_high</component>
+		</anim>
+	</attachment>
+	<attachment>
+		male_low
+		<component>
+			male_low
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+				<materialvariant index="1"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_male_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>male_low</component>
+		</anim>
+	</attachment>
+	<attachment>
+		male_mid
+		<component>
+			male_mid
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+				<materialvariant index="2"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_male_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>male_mid</component>
+		</anim>
+	</attachment>
+	<attachment>
+		male_high
+		<component>
+			male_high
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+				<materialvariant index="3"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\villager\villager_male_idle</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\cheer_e</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_b</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_c</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_d</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\shared\unit_applause_e</file>
+			</assetreference>
+			<component>male_high</component>
+		</anim>
+	</attachment>
+	<component>
+		hausa_durbar
+		<assetreference type="GrannyModel">
+			<file>homecity\hausa\hausa_props\hausa_crowd</file>
+		</assetreference>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd01_special" syncanims="0"/>
+		<attach a="female_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd02_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd03_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd04_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd05_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd06_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd07_special" syncanims="0"/>
+		<attach a="male_low" frombone="ATTACHPOINT" tobone="bone_crowd08_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd09_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd10_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd11_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd12_special" syncanims="0"/>
+		<attach a="female_high" frombone="ATTACHPOINT" tobone="bone_crowd13_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd14_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd15_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd16_special" syncanims="0"/>
+		<attach a="male_high" frombone="ATTACHPOINT" tobone="bone_crowd17_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd18_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd19_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd20_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd21_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd22_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd23_special" syncanims="0"/>
+		<attach a="female_high" frombone="ATTACHPOINT" tobone="bone_crowd24_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd25_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd26_special" syncanims="0"/>
+		<attach a="male_high" frombone="ATTACHPOINT" tobone="bone_crowd27_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd28_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd29_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd30_special" syncanims="0"/>
+		<attach a="male_high" frombone="ATTACHPOINT" tobone="bone_crowd31_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd32_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd33_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd34_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd35_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd36_special" syncanims="0"/>
+		<attach a="female_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd37_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd38_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd39_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd40_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd41_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd42_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd43_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd44_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd45_special" syncanims="0"/>
+		<attach a="male_high" frombone="ATTACHPOINT" tobone="bone_crowd46_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd47_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd48_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd49_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd50_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd51_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd52_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd53_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd54_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd55_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd56_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd57_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd58_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd59_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd60_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd61_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd62_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd63_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd64_special" syncanims="0"/>
+		<attach a="female_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd65_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd66_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd67_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd68_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd69_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd70_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd71_special" syncanims="0"/>
+		<attach a="male_low" frombone="ATTACHPOINT" tobone="bone_crowd72_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd73_special" syncanims="0"/>
+		<attach a="male_high" frombone="ATTACHPOINT" tobone="bone_crowd74_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd75_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd76_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd77_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd78_special" syncanims="0"/>
+		<attach a="male_low" frombone="ATTACHPOINT" tobone="bone_crowd79_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd80_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd81_special" syncanims="0"/>
+		<attach a="male_low" frombone="ATTACHPOINT" tobone="bone_crowd82_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd83_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd84_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd85_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd86_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd87_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd88_special" syncanims="0"/>
+		<attach a="male_low" frombone="ATTACHPOINT" tobone="bone_crowd89_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd90_special" syncanims="0"/>
+		<attach a="female_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd91_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd92_special" syncanims="0"/>
+		<attach a="female_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd93_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd94_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd95_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd96_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd97_special" syncanims="0"/>
+		<attach a="male_low" frombone="ATTACHPOINT" tobone="bone_crowd98_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd99_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd100_special" syncanims="0"/>
+		<attach a="male_low" frombone="ATTACHPOINT" tobone="bone_crowd101_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd102_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd103_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd104_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd105_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd106_special" syncanims="0"/>
+		<attach a="male_mid" frombone="ATTACHPOINT" tobone="bone_crowd107_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd108_special" syncanims="0"/>
+		<attach a="female_low" frombone="ATTACHPOINT" tobone="bone_crowd109_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd110_special" syncanims="0"/>
+		<attach a="male_low" frombone="ATTACHPOINT" tobone="bone_crowd111_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd112_special" syncanims="0"/>
+		<attach a="female_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd113_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd114_special" syncanims="0"/>
+		<attach a="male_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd115_special" syncanims="0"/>
+		<attach a="female_berber" frombone="ATTACHPOINT" tobone="bone_crowd116_special" syncanims="0"/>
+		<attach a="male_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd117_special" syncanims="0"/>
+		<attach a="female_yoruba" frombone="ATTACHPOINT" tobone="bone_crowd118_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd119_special" syncanims="0"/>
+		<attach a="male_berber" frombone="ATTACHPOINT" tobone="bone_crowd120_special" syncanims="0"/>
+		<attach a="female_sudanese" frombone="ATTACHPOINT" tobone="bone_crowd121_special" syncanims="0"/>
+		<attach a="female_mid" frombone="ATTACHPOINT" tobone="bone_crowd122_special" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>hausa_durbar</component>
+	</anim>
+</animfile>

@@ -1,0 +1,20 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_normals"/>
+			<texture name="Masks" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_kanyenke_old_mata_Inuit_Chief_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_normals"/>
+			<texture name="Masks" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_kanyenke_old_mata_2_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_normals"/>
+			<texture name="Masks" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

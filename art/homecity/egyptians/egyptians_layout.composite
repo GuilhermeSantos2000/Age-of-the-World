@@ -1,0 +1,8 @@
+<composite>
+	<object>
+		<model>homecity\homecity_legacy\sphinx_Model</model>
+		<translation>-47.7099,0,-5.9165</translation>
+		<rotation>0,167.771,0</rotation>
+		<scale>1,1,1</scale>
+	</object>
+</composite>

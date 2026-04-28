@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_spear</definebone>
+	<definebone>bone_tomahawk</definebone>
+	<definebone>bone_master</definebone>
+	<attachment>
+		spear
+		<include>homecity\iroquois\animation\academy_WarLeader\spear_attach.xml</include>
+	</attachment>
+	<attachment>
+		axe
+		<include>homecity\iroquois\animation\academy_WarLeader\axe_attach.xml</include>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\HC_politicians\Sioux\war_leader\siouxHC_war_leader</file>
+			<materialvariant index="1"/>
+		</assetreference>
+		<attach a="spear" frombone="bone_master" tobone="bone_spear" syncanims="1"/>
+	</component>
+	<anim>
+		StateIdle1_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\academy_WarLeader\StateShip_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateIdle1_Idle2
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\academy_WarLeader\StateShip_idle2</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\academy_WarLeader\StateShip_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Send
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\academy_WarLeader\StateShip_send</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

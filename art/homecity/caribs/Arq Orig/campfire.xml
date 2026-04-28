@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>
+		fire
+		<component>longhouse_fire</component>
+		<anim>
+			Idle
+			<component>longhouse_fire</component>
+		</anim>
+		<include>homecity\sioux\lakota_hc_campfire.xml</include>
+	</attachment>
+	<attachment>
+		cooker
+		<component>
+			cooker
+			<assetreference type="GrannyModel">
+				<file>buildings\native_settlement\cooker</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>cooker</component>
+		</anim>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\caribs\campfireAttachment_Model</file>
+		</assetreference>
+		<attach a="fire" frombone="MASTER" tobone="ashanti_prop" syncanims="1"/>
+		<attach a="cooker" frombone="MASTER" tobone="ashanti_prop" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

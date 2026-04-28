@@ -1,0 +1,15 @@
+<animfile>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\spc\andrew_jackson\igc_andrew_jackson</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

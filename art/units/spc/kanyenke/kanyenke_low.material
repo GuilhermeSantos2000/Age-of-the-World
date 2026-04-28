@@ -1,0 +1,37 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\Kanyenke_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\Kanyenke_mata_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\Kanyenke_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\af_warrior_native"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\Kanyenke_mata_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\Kanyenke_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_spc_bow_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\kanyenke_spc_bow_matA_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_spc_bow_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_matc_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\kanyenke_matc_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_matc_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+	</submaterial>
+</material>

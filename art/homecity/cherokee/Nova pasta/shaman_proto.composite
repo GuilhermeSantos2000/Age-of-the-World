@@ -1,0 +1,8 @@
+<composite>
+	<object>
+		<model>homecity\iroquois\shaman_proto</model>
+		<translation>0,0,0</translation>
+		<rotation>-0,37.6494,0</rotation>
+		<scale>1,1,1</scale>
+	</object>
+</composite>

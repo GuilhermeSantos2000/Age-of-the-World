@@ -186,32 +186,153 @@
 	<attachment>
 		outpost
 		<attachment>
-			outpost
+			towerbanners
 			<component>
-				outpost
+				towerbanners
 				<assetreference type="GrannyModel">
-					<file>buildings\african_civs\tower\yoruba_tower</file>
+					<file>buildings\yoruba_tower\towerbanners</file>
 				</assetreference>
 			</component>
 			<anim>
 				Idle
-				<component>outpost</component>
+				<component>towerbanners</component>
+			</anim>
+		</attachment>
+		<attachment>
+			top
+			<component>
+				top
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_tower\top_age2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>top</component>
+			</anim>
+		</attachment>
+		<attachment>
+			ladder
+			<component>
+				ladder
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_tower\ladder</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>ladder</component>
+			</anim>
+		</attachment>
+		<attachment>
+			stakes1
+			<component>
+				stakes1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_tower\stakes1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>stakes1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			stakes2
+			<component>
+				stakes2
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_tower\stakes2</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>stakes2</component>
+			</anim>
+		</attachment>
+		<attachment>
+			stakes3
+			<component>
+				stakes3
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_tower\stakes3</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>stakes3</component>
+			</anim>
+		</attachment>
+		<attachment>
+			stakes4
+			<component>
+				stakes4
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_tower\stakes4</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>stakes4</component>
+			</anim>
+		</attachment>
+		<attachment>
+			top1
+			<component>
+				top1
+				<assetreference type="GrannyModel">
+					<file>buildings\yoruba_tower\top1</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>top1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			collapse_smoke
+			<component>
+				collapse_smoke
+				<assetreference type="popcornFx">
+					<file>smoke\collapse_smoke_3x3.pkfx</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>collapse_smoke</component>
 			</anim>
 		</attachment>
 		<component>
-			attachment
+			top
 			<assetreference type="GrannyModel">
-				<file>buildings\pirate_tower\attachment_Model</file>
+				<file>buildings\yoruba_tower\attachment_Model</file>
 			</assetreference>
-			<attach a="outpost" frombone="MASTER" tobone="MASTER" syncanims="0"/>
-			<decal>
-				<effecttype>default</effecttype>
-				<texture>buildings\outpost\Outpost Ground</texture>
-			</decal>
+			<attach a="civflag" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="towerbanners" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="top" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="ladder" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="stakes1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="stakes2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="stakes3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="stakes4" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+			<attach a="top1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
 		</component>
 		<anim>
 			Idle
-			<component>attachment</component>
+			<component>outpost</component>
+		</anim>
+	</attachment>
+	<attachment>
+		house
+		<component>
+			house
+			<assetreference type="GrannyModel">
+				<file>buildings\african_civs\house\yoruba\yoruba_house_2b</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>house</component>
 		</anim>
 	</attachment>
 	<attachment>
@@ -230,27 +351,27 @@
 	<attachment>
 		settlement_large
 		<component>
-			Normal
+			settlement
 			<assetreference type="GrannyModel">
 				<file>buildings\african_civs\house\yoruba\yoruba_house_2a</file>
 			</assetreference>
 		</component>
 		<anim>
 			Idle
-			<component>Normal</component>
+			<component>settlement</component>
 		</anim>
 	</attachment>
 	<attachment>
 		settlement_small
 		<component>
-			Normal
+			settlement
 			<assetreference type="GrannyModel">
 				<file>buildings\african_civs\house\yoruba\yoruba_house_2a</file>
 			</assetreference>
 		</component>
 		<anim>
 			Idle
-			<component>Normal</component>
+			<component>settlement</component>
 		</anim>
 	</attachment>
 	<attachment>
@@ -451,20 +572,100 @@
 		</anim>
 	</attachment>
 	<attachment>
-		outlaw
-		<attachment>
-			hat
-			<component>
-				hat
-				<assetreference type="GrannyModel">
-					<file>units\wildwest_units\black_hat\black_hat</file>
-				</assetreference>
-			</component>
-			<anim>
-				Idle
-				<component>hat</component>
-			</anim>
-		</attachment>
+		Prairie_grass
+		<component>
+			grass
+			<assetreference type="CompositeModel">
+				<file>homecity\yoruba\trees\yoruba_grass</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>grass</component>
+		</anim>
+	</attachment>
+	<attachment>
+		Trees
+		<component>
+			tree
+			<assetreference type="CompositeModel">
+				<file>homecity\yoruba\trees\yoruba_trees</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>tree</component>
+		</anim>
+	</attachment>
+	<attachment>
+		Vegetation
+		<component>
+			vegetation
+			<assetreference type="CompositeModel">
+				<file>homecity\yoruba\trees\yoruba_vegetation</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>vegetation</component>
+		</anim>
+	</attachment>
+	<attachment>
+		The_ground
+		<component>
+			the_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_ground\sioux_ground</file>
+				<materialvariant index="6"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>the_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		Distant_ground
+		<component>
+			the_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_ground\distant_ground</file>
+				<materialvariant index="4"/>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>the_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		Yoruba_props_010
+		<component>
+			props1
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_props\sx_props\sx_props01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>props1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		Yoruba_props_02
+		<component>
+			props2
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_props\sx_props\sx_props02</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>props2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		Guard
 		<attachment>
 			shovel
 			<component>
@@ -479,7 +680,7 @@
 			</anim>
 		</attachment>
 		<component>
-			outlaw
+			ModelComp
 			<assetreference type="GrannyModel">
 				<file>units\spc\kanyenke\kanyenke_low</file>
 				<materialvariant index="1"/>
@@ -507,220 +708,11 @@
 			<assetreference type="GrannyAnim">
 				<file>units\asians\mercenaries\blind_monk\blindMonk_nugget2Idle05</file>
 			</assetreference>
-			<component>outlaw</component>
+			<component>ModelComp</component>
 		</anim>
 	</attachment>
 	<attachment>
-		lakota_workstation
-		<component>
-			lakota_workstation
-			<assetreference type="GrannyModel">
-				<file>homecity\home_city_props\lakota_workstation\lakota_workstation</file>
-			</assetreference>
-		</component>
-		<anim>
-			Idle
-			<component>lakota_workstation</component>
-		</anim>
-	</attachment>
-	<attachment>
-		house
-		<component>
-			house
-			<logic type="Variation">
-				<variationid0>
-					<assetreference type="GrannyModel">
-						<file>buildings\african_civs\house\yoruba\yoruba_house_2b</file>
-					</assetreference>
-				</variationid0>
-				<variationid1>
-					<assetreference type="GrannyModel">
-						<file>buildings\african_civs\house\yoruba\yoruba_house_2b</file>
-					</assetreference>
-				</variationid1>
-				<variationid2>
-					<assetreference type="GrannyModel">
-						<file>buildings\african_civs\house\yoruba\yoruba_house_2b</file>
-					</assetreference>
-				</variationid2>
-				<variationid3>
-					<assetreference type="GrannyModel">
-						<file>buildings\african_civs\house\yoruba\yoruba_house_2b</file>
-					</assetreference>
-				</variationid3>
-			</logic>
-		</component>
-		<anim>
-			Idle
-			<component>house</component>
-		</anim>
-	</attachment>
-	<attachment>
-		prairie_grass
-		<component>
-			sioux_tree
-			<logic type="Variation">
-				<variationid0>
-					<assetreference type="CompositeModel">
-						<file>homecity\sioux\trees\prairie_grass</file>
-					</assetreference>
-				</variationid0>
-				<variationid1>
-					<assetreference type="CompositeModel">
-						<file>homecity\sioux\trees\prairie_grass_snow</file>
-					</assetreference>
-				</variationid1>
-			</logic>
-		</component>
-		<anim>
-			Idle
-			<component>sioux_tree</component>
-		</anim>
-	</attachment>
-	<attachment>
-		the_ground
-		<component>
-			the_ground
-			<logic type="Variation">
-				<variationid0>
-					<assetreference type="GrannyModel">
-						<file>homecity\sioux\sioux_ground\sioux_ground</file>
-					</assetreference>
-				</variationid0>
-				<variationid1>
-					<assetreference type="GrannyModel">
-						<file>homecity\sioux\sioux_ground\sioux_ground</file>
-						<materialvariant index="1"/>
-					</assetreference>
-				</variationid1>
-			</logic>
-		</component>
-		<anim>
-			Idle
-			<component>the_ground</component>
-		</anim>
-	</attachment>
-	<attachment>
-		distant_ground
-		<component>
-			the_ground
-			<logic type="Variation">
-				<variationid0>
-					<assetreference type="GrannyModel">
-						<file>homecity\sioux\sioux_ground\distant_ground</file>
-					</assetreference>
-				</variationid0>
-				<variationid1>
-					<assetreference type="GrannyModel">
-						<file>homecity\sioux\sioux_ground\distant_ground</file>
-						<materialvariant index="1"/>
-					</assetreference>
-				</variationid1>
-			</logic>
-		</component>
-		<anim>
-			Idle
-			<component>the_ground</component>
-		</anim>
-	</attachment>
-	<attachment>
-		sioux_trees
-		<component>
-			sioux_tree
-			<logic type="Variation">
-				<variationid0>
-					<assetreference type="CompositeModel">
-						<file>homecity\sioux\trees\sioux_trees</file>
-					</assetreference>
-				</variationid0>
-				<variationid1>
-					<assetreference type="CompositeModel">
-						<file>homecity\sioux\trees\sioux_trees_snow</file>
-					</assetreference>
-				</variationid1>
-			</logic>
-		</component>
-		<anim>
-			Idle
-			<component>sioux_tree</component>
-		</anim>
-	</attachment>
-	<attachment>
-		sioux_props_01
-		<component>
-			props1
-			<assetreference type="GrannyModel">
-				<file>homecity\sioux\sioux_props\sx_props\sx_props01</file>
-			</assetreference>
-		</component>
-		<anim>
-			Idle
-			<component>props1</component>
-		</anim>
-	</attachment>
-	<attachment>
-		vegetation
-		<component>
-			sioux_tree
-			<logic type="Variation">
-				<variationid0>
-					<assetreference type="CompositeModel">
-						<file>homecity\sioux\trees\vegetation</file>
-					</assetreference>
-				</variationid0>
-				<variationid1>
-					<assetreference type="CompositeModel">
-						<file>homecity\sioux\trees\vegetation_snow</file>
-					</assetreference>
-				</variationid1>
-			</logic>
-		</component>
-		<anim>
-			Idle
-			<component>sioux_tree</component>
-		</anim>
-	</attachment>
-	<attachment>
-		corral
-		<component>
-			sx_corral
-			<assetreference type="GrannyModel">
-				<file>homecity\sioux\sioux_props\sioux_hc_corral\sioux_hc_corral</file>
-			</assetreference>
-		</component>
-		<anim>
-			Idle
-			<component>sx_corral</component>
-		</anim>
-	</attachment>
-	<attachment>
-		sioux_props_02
-		<component>
-			props2
-			<assetreference type="GrannyModel">
-				<file>homecity\sioux\sioux_props\sx_props\sx_props02</file>
-			</assetreference>
-		</component>
-		<anim>
-			Idle
-			<component>props2</component>
-		</anim>
-	</attachment>
-	<attachment>
-		stretcher
-		<component>
-			empty_stretcher
-			<assetreference type="GrannyModel">
-				<file>homecity\sioux\sioux_props\stretcher\stretcher</file>
-			</assetreference>
-		</component>
-		<anim>
-			Idle
-			<component>empty_stretcher</component>
-		</anim>
-	</attachment>
-	<attachment>
-		Outlaw2
+		Guard_2
 		<attachment>
 			gun
 			<component>
@@ -751,23 +743,6 @@
 		</anim>
 	</attachment>
 	<component>
-		Outlaw
-		<assetreference type="GrannyModel">
-			<file>homecity\home_city_props\lakota_horses\lakota_horses</file>
-		</assetreference>
-		<attach a="Outlaw" frombone="ATTACHPOINT" tobone="bone_horse_01_special" syncanims="0"/>
-		<attach a="Outlaw" frombone="ATTACHPOINT" tobone="bone_horse_02_special" syncanims="0"/>
-		<attach a="Outlaw" frombone="ATTACHPOINT" tobone="bone_horse_03_special" syncanims="0"/>
-		<attach a="Outlaw" frombone="ATTACHPOINT" tobone="bone_horse_04_special" syncanims="0"/>
-		<attach a="Outlaw" frombone="ATTACHPOINT" tobone="bone_horse_05_special" syncanims="0"/>
-		<attach a="Outlaw" frombone="ATTACHPOINT" tobone="bone_horse_06_special" syncanims="0"/>
-		<attach a="Outlaw" frombone="ATTACHPOINT" tobone="bone_horse_07_special" syncanims="0"/>
-	</component>
-	<anim>
-		Idle
-		<component>Outlaw</component>
-	</anim>
-	<component>
 		ground
 		<assetreference type="GrannyModel">
 			<file>homecity\sioux\hc_sioux</file>
@@ -776,15 +751,12 @@
 		<attach a="night_lights" frombone="bone_main" tobone="bone_centered" syncanims="0"/>
 		<attach a="the_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="distant_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
-		<attach a="sioux_trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
-		<attach a="sioux_props_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
-		<attach a="vegetation" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="Trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="Yoruba_props_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="Vegetation" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="hc_campfire" frombone="ATTACHPOINT" tobone="bone_fire" syncanims="0"/>
-		<attach a="prairie_grass" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
-		<attach a="corral" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
-		<attach a="sioux_props_02" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
-		<attach a="stretcher" frombone="ATTACHPOINT" tobone="bone_stretcher" syncanims="0"/>
-		<attach a="stretcher" frombone="ATTACHPOINT" tobone="bone_stretcher01" syncanims="0"/>
+		<attach a="Prairie_grass" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="Yoruba_props_02" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="settlement_large" frombone="ATTACHPOINT" tobone="bone_teepee02" syncanims="0"/>
 		<attach a="settlement_large" frombone="ATTACHPOINT" tobone="bone_teepee03" syncanims="0"/>
 		<attach a="tent" frombone="ATTACHPOINT" tobone="bone_teepee04" syncanims="0"/>
@@ -798,9 +770,8 @@
 		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee12" syncanims="0"/>
 		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee13" syncanims="0"/>
 		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee14" syncanims="0"/>
-		<attach a="outlaw" frombone="ATTACHPOINT" tobone="bone_dogpath_01" syncanims="0"/>
-		<attach a="Outlaw2" frombone="ATTACHPOINT" tobone="bone_dogpath_02" syncanims="0"/>
-		<attach a="corral" frombone="ATTACHPOINT" tobone="bone_centered" syncanims="0"/>
+		<attach a="Guard" frombone="ATTACHPOINT" tobone="bone_dogpath_01" syncanims="0"/>
+		<attach a="Guard_2" frombone="ATTACHPOINT" tobone="bone_dogpath_02" syncanims="0"/>
 		<attach a="pirates_horse" frombone="ATTACHPOINT" tobone="bone_stretcher" syncanims="0"/>
 	</component>
 	<anim>

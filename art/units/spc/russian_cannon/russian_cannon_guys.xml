@@ -1,0 +1,233 @@
+<animfile>
+	<component>
+		guys
+		<linksection>
+			<linkoffset>.1</linkoffset>
+			<linkcomponent>gunner_b</linkcomponent>
+			<linkcomponent>plunger</linkcomponent>
+			<linkconstraint>0</linkconstraint>
+		</linksection>
+		<linksection>
+			<linkoffset>-1.6</linkoffset>
+			<linkcomponent>screw_pole</linkcomponent>
+			<linkcomponent>gunner_a</linkcomponent>
+			<linkcomponent>gunner_a01</linkcomponent>
+			<linkconstraint>1</linkconstraint>
+		</linksection>
+				<assetreference type="GrannyModel">
+					<file>units\spc\russian_cannon\russian_cannon_guys</file>
+				</assetreference>
+			</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_idle</file>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		Bored
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_idle</file>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		Walk
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_walk</file>
+			<tag type="FootstepLeft">0.30</tag>
+			<tag type="FootstepRight">0.80</tag>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		RangedAttack
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_combatidle</file>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		Death
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_idle</file>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		RangedAttackReload
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_combatidle</file>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		HandAttackIdle
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_combatidle</file>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		Limber
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_limber</file>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		Unlimber
+		<assetreference type="GrannyAnim">
+			<file>units\spc\russian_cannon\russian_cannon_guys_unlimber</file>
+		</assetreference>
+		<component>guys</component>
+	</anim>
+	<anim>
+		Bombard_ranged_idle
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_combat_idlea</file>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_ranged_attack
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_attacka</file>
+			<tag type="Attack">0.10</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="CannonShoot">0.10</tag>
+		</assetreference>
+		<component>cannon stripped</component>
+		<attach a="attachment_cannon_small_barrel_explosion" frombone="ATTACHPOINT" tobone="Bone_launchpoint" syncanims="0"/>
+		<attach a="attachment_cannon_small_sparks" frombone="ATTACHPOINT" tobone="Bone_launchpoint" syncanims="0"/>
+		<attach a="attachment_cannon_small_smoke_puff_ring" frombone="ATTACHPOINT" tobone="Bone_launchpoint" syncanims="0"/>
+		<attach a="attachment_battlefield_smoke" frombone="ATTACHPOINT" tobone="bone_launchpoint" syncanims="0"/>
+		<attach a="attachment_cannon_small_smoke_puff_a" frombone="ATTACHPOINT" tobone="Bone_launchpoint" syncanims="0"/>
+		<attach a="attachment_cannon_small_smoking_barrel" frombone="ATTACHPOINT" tobone="Bone_launchpoint" syncanims="0"/>
+		<attach a="attachment_cannon_small_smoke_puff_b" frombone="ATTACHPOINT" tobone="Bone_launchpoint" syncanims="0"/>
+	</anim>
+	<anim>
+		Bombard_aim
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_combat_idlea</file>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_reload
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_reloada</file>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_ranged_bored
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_combat_idlea</file>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_melee_idle
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_combat_idlea</file>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_melee_attack
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_attacka</file>
+			<tag type="Attack">0.45</tag>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_walk
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_bombard_walk</file>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_jog
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_bombard_walk</file>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.00</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.10</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.20</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.30</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.40</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.50</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.60</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.70</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.80</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.90</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.00</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.10</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.20</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.30</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.40</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.50</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.60</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.70</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.80</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.90</tag>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_run
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_bombard_walk</file>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.00</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.10</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.20</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.30</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.40</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.50</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.60</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.70</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.80</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.90</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.00</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.10</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.20</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.30</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.40</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.50</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.60</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.70</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.80</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.90</tag>
+		</assetreference>
+		<component>cannon stripped</component>
+	</anim>
+	<anim>
+		Bombard_limber
+		<assetreference type="GrannyAnim">
+			<file>units\artillery\cannon\cannon_limbera</file>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.00</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.10</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.20</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.30</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.40</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.50</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.60</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.70</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.80</tag>
+			<tag type="FootstepLeft" footprinttype="Wheel">0.90</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.00</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.10</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.20</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.30</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.40</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.50</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.60</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.70</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.80</tag>
+			<tag type="FootstepRight" footprinttype="Wheel">0.90</tag>
+		</assetreference>
+		<component>cannon</component>
+	</anim>
+</animfile>

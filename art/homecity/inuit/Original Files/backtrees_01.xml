@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>
+		backtrees_01
+		<component>
+			backtrees_01
+			<assetreference type="CompositeModel">
+				<file>homecity\russian\backtrees</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>backtrees_01</component>
+		</anim>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\inuit\treeAttachment2_Model</file>
+		</assetreference>
+		<attach a="backtrees_01" frombone="MASTER" tobone="ashanti_prop" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

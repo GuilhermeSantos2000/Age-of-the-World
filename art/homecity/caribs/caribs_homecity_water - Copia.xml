@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_pathnode01</definebone>
+	<definebone>bone_plant</definebone>
+	<definebone>bone_cathedral</definebone>
+	<definebone>bone_dock</definebone>
+	<definebone>bone_market</definebone>
+	<definebone>bone_main</definebone>
+	<definebone>bone_fire</definebone>
+	<definebone>bone_shadowclip</definebone>
+	<definebone>bone_buffalo06</definebone>
+	<definebone>bone_pathnode01</definebone>
+	<definebone>bone_pathnode02</definebone>
+	<definebone>bone_pathnode03</definebone>
+	<definebone>bone_pathnode04</definebone>
+	<definebone>bone_pathnode05</definebone>
+	<definebone>bone_pathnode06</definebone>
+	<definebone>bone_pathnode07</definebone>
+	<definebone>bone_pathnode08</definebone>
+	<definebone>bone_pathnode09</definebone>
+	<definebone>bone_pathnode10</definebone>
+	<definebone>bone_pathnode11</definebone>
+	<definebone>bone_pathnode12</definebone>
+	<definebone>bone_pathnode13</definebone>
+	<definebone>bone_pathnode14</definebone>
+	<definebone>bone_pathnode15</definebone>
+	<definebone>bone_pathnode16</definebone>
+	<definebone>bone_pathnode17</definebone>
+	<definebone>bone_pathnode18</definebone>
+	<definebone>bone_pathnode19</definebone>
+	<definebone>bone_pathnode20</definebone>
+	<definebone>bone_pathnode21</definebone>
+	<definebone>bone_pathnode22</definebone>
+	<definebone>bone_pathnode23</definebone>
+	<definebone>bone_pathnode24</definebone>
+	<definebone>bone_pathnode25</definebone>
+	<definebone>bone_shipment_start01</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<definebone>bone_shipment_start02</definebone>
+	<definebone>bone_shipment_start03</definebone>
+	<definebone>bone_pathnode26</definebone>
+	<definebone>bone_buffalo1</definebone>
+	<definebone>bone_buffalo03</definebone>
+	<definebone>bone_buffalo04</definebone>
+	<definebone>bone_teepee01</definebone>
+	<definebone>bone_teepee02</definebone>
+	<definebone>bone_teepee03</definebone>
+	<definebone>bone_teepee04</definebone>
+	<definebone>bone_teepee05</definebone>
+	<definebone>bone_teepee06</definebone>
+	<definebone>bone_teepee07</definebone>
+	<definebone>bone_stretcher</definebone>
+	<definebone>bone_stretcher01</definebone>
+	<definebone>bone_teepee08</definebone>
+	<definebone>bone_teepee09</definebone>
+	<definebone>bone_teepee10</definebone>
+	<definebone>bone_smoke01</definebone>
+	<definebone>bone_firepit01</definebone>
+	<definebone>bone_smoke02</definebone>
+	<definebone>bone_firepit02</definebone>
+	<definebone>bone_horse01</definebone>
+	<definebone>bone_horse02</definebone>
+	<definebone>bone_horse03</definebone>
+	<definebone>bone_academy</definebone>
+	<attachment>
+		encampment_fire
+		<component>longhouse_fire</component>
+		<anim>
+			Idle
+			<component>longhouse_fire</component>
+		</anim>
+		<include>homecity\iroquois\iroquois_hc_campfire.xml</include>
+	</attachment>
+	<attachment>
+		foreground_teepees
+		<component>
+			teepees
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\teepee_foreground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>teepees</component>
+		</anim>
+	</attachment>
+	<attachment>
+		home_city_buffalo
+		<component>buffalo</component>
+		<anim>
+			Idle
+			<component>buffalo</component>
+		</anim>
+		<include>homecity\sioux\sioux_hc_bison.xml</include>
+	</attachment>
+	<attachment>
+		large_teepee01
+		<component>
+			big_teepee01
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\large_teepee</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>big_teepee01</component>
+		</anim>
+	</attachment>
+	<attachment>
+		prairie_grass
+		<component>
+			grass
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\prairie_grass</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>grass</component>
+		</anim>
+	</attachment>
+	<attachment>
+		the_ground
+		<component>
+			the_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>the_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_ground
+		<component>
+			distant_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\distant_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>distant_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		l_teepee_poles
+		<component>
+			large_poles
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\teepee_branches</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>large_poles</component>
+		</anim>
+	</attachment>
+	<attachment>
+		large_teepee02
+		<component>
+			big_teepee02
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\large_teepee2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>big_teepee02</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sioux_trees
+		<component>
+			trees1
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_trees</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>trees1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sioux_props_01
+		<component>
+			props1
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sx_props01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>props1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		vegetation
+		<component>
+			plants
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\vegetation</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>plants</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_campfire
+		<component>campfire_sm</component>
+		<anim>
+			Idle
+			<component>campfire_sm</component>
+		</anim>
+		<include>buildings\market\nat_market_campfire.xml</include>
+	</attachment>
+	<attachment>
+		flap_closed2
+		<component>
+			flap2
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\closed_flap2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>flap2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		flap_open2
+		<component>
+			o_flap2
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\open_flap2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>o_flap2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		flap_open1
+		<component>
+			o_flap1
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\open_flap1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>o_flap1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		small_teepee2
+		<component>
+			sm_teepee2
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sm_teepee2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>sm_teepee2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		corral
+		<component>
+			sx_corral
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_hc_corral</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>sx_corral</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sioux_props_02
+		<component>
+			props2
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sx_props02</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>props2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		stretcher
+		<component>
+			empty_stretcher
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_props\stretcher</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>empty_stretcher</component>
+		</anim>
+	</attachment>
+	<attachment>
+		small_teepee1
+		<component>
+			sm_teepee1
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sm_teepee1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>sm_teepee1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke01
+		<component>
+			ChimneySmoke01
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>ChimneySmoke01</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke02
+		<component>
+			ChimneySmoke02
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>ChimneySmoke02</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke03
+		<component>
+			ChimneySmoke03
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>ChimneySmoke03</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke04
+		<component>
+			ChimneySmoke04
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>ChimneySmoke04</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ChimneySmoke05
+		<component>
+			ChimneySmoke05
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>ChimneySmoke05</component>
+		</anim>
+	</attachment>
+	<attachment>
+		campfire
+		<component>game_asset_campfire</component>
+		<anim>
+			Idle
+			<component>game_asset_campfire</component>
+		</anim>
+		<include>buildings\market\nat_market_campfire.xml</include>
+	</attachment>
+	<component>
+		ground
+		<assetreference type="GrannyModel">
+			<file>homecity\sioux\hc_sioux</file>
+		</assetreference>
+		<attach a="encampment_fire" frombone="ATTACHPOINT" tobone="bone_fire" syncanims="0"/>
+		<attach a="large_teepee01" frombone="ATTACHPOINT" tobone="bone_teepee01" syncanims="0"/>
+		<attach a="large_teepee02" frombone="ATTACHPOINT" tobone="bone_teepee02" syncanims="0"/>
+		<attach a="large_teepee02" frombone="ATTACHPOINT" tobone="bone_teepee03" syncanims="0"/>
+		<attach a="large_teepee02" frombone="ATTACHPOINT" tobone="bone_teepee04" syncanims="0"/>
+		<attach a="flap_closed2" frombone="ATTACHPOINT" tobone="bone_teepee02" syncanims="0"/>
+		<attach a="the_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="distant_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="l_teepee_poles" frombone="ATTACHPOINT" tobone="bone_teepee01" syncanims="0"/>
+		<attach a="l_teepee_poles" frombone="ATTACHPOINT" tobone="bone_teepee02" syncanims="0"/>
+		<attach a="l_teepee_poles" frombone="ATTACHPOINT" tobone="bone_teepee03" syncanims="0"/>
+		<attach a="l_teepee_poles" frombone="ATTACHPOINT" tobone="bone_teepee04" syncanims="0"/>
+		<attach a="l_teepee_poles" frombone="ATTACHPOINT" tobone="bone_teepee05" syncanims="0"/>
+		<attach a="large_teepee01" frombone="ATTACHPOINT" tobone="bone_teepee05" syncanims="0"/>
+		<attach a="sioux_trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="sioux_props_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="vegetation" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="flap_open2" frombone="ATTACHPOINT" tobone="bone_teepee03" syncanims="0"/>
+		<attach a="flap_open2" frombone="ATTACHPOINT" tobone="bone_teepee01" syncanims="0"/>
+		<attach a="flap_open1" frombone="ATTACHPOINT" tobone="bone_teepee04" syncanims="0"/>
+		<attach a="flap_open2" frombone="ATTACHPOINT" tobone="bone_teepee05" syncanims="0"/>
+		<attach a="encampment_fire" frombone="ATTACHPOINT" tobone="bone_teepee02" syncanims="0"/>
+		<attach a="prairie_grass" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="small_teepee2" frombone="ATTACHPOINT" tobone="bone_teepee06" syncanims="0"/>
+		<attach a="small_teepee2" frombone="ATTACHPOINT" tobone="bone_teepee07" syncanims="0"/>
+		<attach a="corral" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="sioux_props_02" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="stretcher" frombone="ATTACHPOINT" tobone="bone_stretcher" syncanims="0"/>
+		<attach a="stretcher" frombone="ATTACHPOINT" tobone="bone_stretcher01" syncanims="0"/>
+		<attach a="small_teepee1" frombone="ATTACHPOINT" tobone="bone_teepee08" syncanims="0"/>
+		<attach a="small_teepee2" frombone="ATTACHPOINT" tobone="bone_teepee09" syncanims="0"/>
+		<attach a="small_teepee1" frombone="ATTACHPOINT" tobone="bone_teepee10" syncanims="0"/>
+		<attach a="ChimneySmoke01" frombone="ATTACHPOINT" tobone="bone_smoke01" syncanims="0"/>
+		<attach a="ChimneySmoke02" frombone="ATTACHPOINT" tobone="bone_smoke02" syncanims="0"/>
+		<attach a="distant_campfire" frombone="ATTACHPOINT" tobone="bone_firepit01" syncanims="0"/>
+		<attach a="distant_campfire" frombone="ATTACHPOINT" tobone="bone_firepit02" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>ground</component>
+	</anim>
+</animfile>

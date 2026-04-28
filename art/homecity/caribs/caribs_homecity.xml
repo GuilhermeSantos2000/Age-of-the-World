@@ -338,7 +338,7 @@
 		ground
 		<assetreference type="GrannyModel">
 			<file>homecity\iroquois\ground\hc_iroquois</file>
-			<materialvariant index="1"/>
+			<materialvariant index="0"/>
 		</assetreference>
 		<attach a="caribs_layout" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="fire_main" frombone="ATTACHPOINT" tobone="bone_campfire" syncanims="0"/>

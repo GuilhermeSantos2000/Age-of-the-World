@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>hut1</definebone>
+	<definebone>hut2</definebone>
+	<definebone>hut3</definebone>
+	<definebone>hut4</definebone>
+	<definebone>hut5</definebone>
+	<definebone>hut6</definebone>
+	<definebone>hut7</definebone>
+	<definebone>hut8</definebone>
+	<definebone>hut9</definebone>
+	<attachment>
+		hut
+		<include>homecity\egyptians\egyptian_hut.xml</include>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\egyptians\hutattachment_Model</file>
+		</assetreference>
+		<attach a="hut" frombone="MASTER" tobone="hut1" syncanims="1"/>
+		<attach a="hut" frombone="MASTER" tobone="hut2" syncanims="1"/>
+		<attach a="hut" frombone="MASTER" tobone="hut3" syncanims="1"/>
+		<attach a="hut" frombone="MASTER" tobone="hut4" syncanims="1"/>
+		<attach a="hut" frombone="MASTER" tobone="hut5" syncanims="1"/>
+		<attach a="hut" frombone="MASTER" tobone="hut6" syncanims="1"/>
+		<attach a="hut" frombone="MASTER" tobone="hut7" syncanims="1"/>
+		<attach a="hut" frombone="MASTER" tobone="hut8" syncanims="1"/>
+		<attach a="hut" frombone="MASTER" tobone="hut9" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

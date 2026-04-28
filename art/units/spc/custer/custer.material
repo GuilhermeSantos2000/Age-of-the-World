@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\custer\textures\custer_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\custer\textures\custer_mata_normals"/>
+			<texture name="Masks" override="units\spc\custer\textures\custer_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matB">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\custer\textures\custer_matb_basecolor"/>
+			<texture name="Normals" override="units\spc\custer\textures\custer_matb_normals"/>
+			<texture name="Masks" override="units\spc\custer\textures\custer_matb_masks"/>
+		</parameters>
+	</submaterial>
+</material>

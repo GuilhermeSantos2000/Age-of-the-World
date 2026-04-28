@@ -1,0 +1,349 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_hat</definebone>
+	<definebone>bone_bag</definebone>
+	<definebone>Bip01 Prop1</definebone>
+	<attachment>
+		torch
+		<include>effects\projectiles\torch.xml</include>
+	</attachment>
+	<attachment>
+		hammer
+		<component>
+			hammer
+			<assetreference type="GrannyModel">
+				<file>units\attachments\hammer_villager</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hammer</component>
+		</anim>
+	</attachment>
+	<attachment>
+		pistol
+		<component>
+			pistol
+			<assetreference type="GrannyModel">
+				<file>units\spc\major_cooper\spc_pistol</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>pistol</component>
+		</anim>
+	</attachment>
+	<attachment>
+		hat
+		<component>
+			hat
+			<assetreference type="GrannyModel">
+				<file>units\spc\george_washington_x\spc_george_washington_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hat</component>
+		</anim>
+	</attachment>
+	<attachment>
+		bag
+		<component>
+			bag
+			<assetreference type="GrannyModel">
+				<file>units\spc\george_washington_x\spc_george_washington_bag</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>bag</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sword
+		<component>
+			sword
+			<assetreference type="GrannyModel">
+				<file>units\attachments\rapier.gr2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>sword</component>
+		</anim>
+	</attachment>
+	<attachment>
+		shovel
+		<component>
+			shovel
+			<assetreference type="GrannyModel">
+				<file>units\spc\pirates\attachment_shovel</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>shovel</component>
+		</anim>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\spc\george_washington_x\spc_george_washington</file>
+		</assetreference>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture>
+			<selectedtexture>shadows_selections\selection_hero_64x64</selectedtexture>
+			<noncinematictexture>shadows_selections\shadow_hero_64x64</noncinematictexture>
+			<width>1.50</width>
+			<height>1.50</height>
+		</decal>
+		<attach a="hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+		<attach a="bag" frombone="bone_bag" tobone="PELVIS" syncanims="0"/>
+	</component>
+	<anim>
+		Pistol_Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\SPC\cooper\idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="pistol" frombone="MASTER" tobone="BIP01 PROP1" syncanims="1"/>
+	</anim>
+	<anim>
+		Pistol_Walk
+		<assetreference type="GrannyAnim">
+			<file>animation_library\SPC\cooper\walk</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="pistol" frombone="MASTER" tobone="BIP01 PROP1" syncanims="1"/>
+	</anim>
+	<anim>
+		Swashbuckler
+		<assetreference type="GrannyAnim">
+			<file>animation_library\explorer\swashbuckler</file>
+			<tag type="Attack">0.70</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.53</tag>
+		</assetreference>
+		<component>BuildComp</component>
+		<attach a="sword" frombone="MASTER" tobone="bip01 Prop2" syncanims="0"/>
+	</anim>
+	<anim>
+		SwordStrike
+		<assetreference type="GrannyAnim">
+			<file>animation_library\mercs\fusilier\charge_attack2</file>
+			<tag type="Attack">0.27</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.23</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="MASTER" tobone="bip01 Prop2" syncanims="0"/>
+	</anim>
+	<anim>
+		Raze_Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\torch_throw_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="torch" frombone="ATTACHPOINT" tobone="L HAND" syncanims="0"/>
+	</anim>
+	<anim>
+		Raze_Attack
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\torch_throwA</file>
+			<tag type="Attack">0.61</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="TorchSwing">0.46</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\torch_throwB</file>
+			<tag type="Attack">0.56</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="TorchSwing">0.40</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="torch" frombone="ATTACHPOINT" tobone="L HAND" syncanims="0"/>
+	</anim>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\human_idle_generic_a</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Bored
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\human_bored_generic_A</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Walk
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\human_walk_generic_a</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.14</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.61</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Jog
+		<assetreference type="GrannyAnim">
+			<file>animation_library\infantry\Volley\swordmen_volley_jog</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.68</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.18</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="MASTER" tobone="BIP01 PROP1" syncanims="1"/>
+	</anim>
+	<anim>
+		Run
+		<assetreference type="GrannyAnim">
+			<file>animation_library\infantry\Volley\swordmen_volley_run</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.68</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.18</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="MASTER" tobone="BIP01 PROP1" syncanims="1"/>
+	</anim>
+	<anim>
+		Cheer
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_A</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_B</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_C</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_D</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_E</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="MASTER" tobone="BIP01 PROP1" syncanims="1"/>
+	</anim>
+	<anim>
+		Look
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\look_down</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\look_left</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\look_right</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\look_up</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Build
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_build1</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_build2</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.46</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.76</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="hammer" frombone="MASTER" tobone="Bip01 Prop1" syncanims="0"/>
+	</anim>
+	<anim>
+		Pickup
+		<assetreference type="GrannyAnim">
+			<file>animation_library\explorer\pickup_explorer_A</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GatherFruit">0.35</tag>
+		</assetreference>
+		<component>BuildComp</component>
+		<attach a="sword" frombone="Bip01_AttachRt" tobone="bip01 Prop1" syncanims="0"/>
+	</anim>
+	<anim>
+		Heal
+		<assetreference type="GrannyAnim">
+			<file>units\explorers\f_explorer_heal_anim</file>
+		</assetreference>
+		<component>BuildComp</component>
+		<attach a="HealRays" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="sword" frombone="Bip01_AttachRt" tobone="bip01 Prop1" syncanims="0"/>
+	</anim>
+	<anim>
+		Recoil
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\recoil_A</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\recoil_C</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\recoil_E</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\recoil_G</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		HandAttackIdle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\infantry\Charge\dopplesoldner_charge_idle</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\infantry\Charge\dopplesoldner_charge_idleB</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="MASTER" tobone="BIP01 PROP1" syncanims="1"/>
+	</anim>
+	<anim>
+		HandAttack
+		<assetreference type="GrannyAnim">
+			<file>animation_library\infantry\Charge\dopplesoldner_charge_attackA</file>
+			<tag type="Attack">0.51</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\infantry\Charge\dopplesoldner_charge_attackB</file>
+			<tag type="Attack">0.52</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.43</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\infantry\Charge\dopplesoldner_charge_attackC</file>
+			<tag type="Attack">0.73</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\mercs\samurai\samurai_attackD</file>
+			<tag type="Attack">0.58</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.48</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\mercs\samurai\samurai_attackE</file>
+			<tag type="Attack">0.53</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.41</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="MASTER" tobone="BIP01 PROP1" syncanims="1"/>
+	</anim>
+	<anim>
+		Death
+		<assetreference type="GrannyAnim">
+			<file>animation_library\range\death_standing_rifleman_A</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.52</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\range\death_standing_rifleman_B</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.19</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\range\death_standing_rifleman_C</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.72</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

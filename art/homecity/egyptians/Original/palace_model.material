@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="nuggets\african\west_african_ruins\textures\west_african_ruins_BaseColor"/>
+			<texture name="Normals" override="nuggets\african\west_african_ruins\textures\west_african_ruins_Normals"/>
+			<texture name="Masks" override="nuggets\african\west_african_ruins\textures\west_african_ruins_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>tree1</definebone>
+	<definebone>tree2</definebone>
+	<definebone>tree3</definebone>
+	<definebone>tree4</definebone>
+	<definebone>tree5</definebone>
+	<definebone>tree6</definebone>
+	<definebone>tree7</definebone>
+	<definebone>tree8</definebone>
+	<definebone>tree9</definebone>
+	<definebone>tree10</definebone>
+	<definebone>tree11</definebone>
+	<definebone>tree12</definebone>
+	<definebone>tree13</definebone>
+	<definebone>tree14</definebone>
+	<definebone>tree15</definebone>
+	<definebone>tree16</definebone>
+	<definebone>tree17</definebone>
+	<definebone>tree18</definebone>
+	<definebone>tree19</definebone>
+	<definebone>tree20</definebone>
+	<definebone>tree21</definebone>
+	<definebone>tree22</definebone>
+	<definebone>tree23</definebone>
+	<definebone>tree24</definebone>
+	<definebone>tree25</definebone>
+	<definebone>tree26</definebone>
+	<definebone>tree27</definebone>
+	<definebone>tree28</definebone>
+	<definebone>tree29</definebone>
+	<definebone>tree30</definebone>
+	<definebone>tree31</definebone>
+	<definebone>tree32</definebone>
+	<definebone>tree33</definebone>
+	<definebone>tree34</definebone>
+	<definebone>tree35</definebone>
+	<definebone>tree36</definebone>
+	<definebone>tree37</definebone>
+	<definebone>tree38</definebone>
+	<definebone>tree39</definebone>
+	<definebone>tree40</definebone>
+	<definebone>tree41</definebone>
+	<definebone>tree42</definebone>
+	<definebone>tree43</definebone>
+	<definebone>tree44</definebone>
+	<definebone>tree45</definebone>
+	<definebone>tree46</definebone>
+	<definebone>tree47</definebone>
+	<definebone>tree48</definebone>
+	<definebone>tree49</definebone>
+	<definebone>tree50</definebone>
+	<definebone>tree51</definebone>
+	<definebone>tree52</definebone>
+	<definebone>tree53</definebone>
+	<definebone>tree54</definebone>
+	<definebone>tree55</definebone>
+	<definebone>tree56</definebone>
+	<definebone>tree57</definebone>
+	<definebone>tree58</definebone>
+	<definebone>tree59</definebone>
+	<definebone>tree60</definebone>
+	<definebone>tree61</definebone>
+	<definebone>tree62</definebone>
+	<definebone>tree63</definebone>
+	<attachment>
+		tree2
+		<include>terrain\tree_caribbean.xml</include>
+	</attachment>
+	<attachment>
+		tree
+		<include>terrain\tree_ponderosapine.xml</include>
+	</attachment>
+	<component>
+		trees
+		<assetreference type="GrannyModel">
+			<file>homecity\caribs\trees_Model</file>
+		</assetreference>
+		<attach a="tree" frombone="MASTER" tobone="tree1" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree2" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree3" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree4" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree5" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree6" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree7" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree8" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree9" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree10" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree11" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree12" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree13" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree14" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree15" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree16" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree17" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree18" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree19" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree20" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree21" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree22" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree23" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree24" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree25" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree26" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree27" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree28" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree29" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree30" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree31" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree32" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree33" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree34" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree35" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree36" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree37" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree38" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree39" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree40" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree41" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree42" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree43" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree44" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree45" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree46" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree47" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree48" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree49" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree50" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree51" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree52" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree53" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree54" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree55" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree56" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree57" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree58" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree59" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree60" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree61" syncanims="0"/>
+		<attach a="tree2" frombone="MASTER" tobone="tree62" syncanims="0"/>
+		<attach a="tree" frombone="MASTER" tobone="tree63" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>trees</component>
+	</anim>
+</animfile>

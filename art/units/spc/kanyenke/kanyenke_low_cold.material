@@ -1,0 +1,56 @@
+<material>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_cold_matd_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\kanyenke_cold_matd_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_cold_matd_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_cold_matd_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\kanyenke_cold_matd_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_cold_matd_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_low_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\kanyenke_low_mata_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_low_mata_Masks"/>
+			<texture name="Details" override="units\spc\kanyenke\textures\kanyenke_low_mata_Details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_low_mata_BaseColor"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_low_mata_Masks"/>
+			<texture name="Details" override="units\spc\kanyenke\textures\kanyenke_low_mata_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_igc_bow_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\kanyenke_igc_bow_matA_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_igc_bow_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_igc_bow_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\kanyenke_igc_bow_matA_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_igc_bow_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_low_matc_BaseColor"/>
+			<texture name="Normals" override="units\spc\kanyenke\textures\kanyenke_low_matc_Normals"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_low_matc_Masks"/>
+			<texture name="Details" override="units\spc\kanyenke\textures\kanyenke_low_matc_Details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\kanyenke\textures\kanyenke_low_matc_BaseColor"/>
+			<texture name="Masks" override="units\spc\kanyenke\textures\kanyenke_low_matc_Masks"/>
+			<texture name="Details" override="units\spc\kanyenke\textures\kanyenke_low_matc_Details"/>
+		</parameters>
+	</submaterial>
+</material>

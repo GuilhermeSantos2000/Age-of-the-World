@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<attachment>
+		spoon
+		<component>
+			spoon
+			<assetreference type="GrannyModel">
+				<file>buildings\native_settlement\sm_cookpot_spoon</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>spoon</component>
+		</anim>
+	</attachment>
+	<component>
+		cookpot
+		<assetreference type="GrannyModel">
+			<file>buildings\native_settlement\sm_mixer_woman</file>
+		</assetreference>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture>buildings\native_settlement\tipi_ground</texture>
+			<selectedtexture>shadows_selections\selection_square_64x64</selectedtexture>
+			<width>4.00</width>
+			<height>4.00</height>
+		</decal>
+	</component>
+	<anim>
+		Mode2_Idle
+		<assetreference type="GrannyAnim">
+			<file>buildings\native_settlement\sm_mixer_poker_idleA</file>
+			<weight>60</weight>
+		</assetreference>
+		<component>cookpot</component>
+		<attach a="spoon" frombone="MASTER" tobone="PROP1" syncanims="0"/>
+	</anim>
+</animfile>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		background
+		<assetreference type="GrannyModel">
+			<file>homecity\georgians\background\georgian_background_Model</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>background</component>
+	</anim>
+</animfile>

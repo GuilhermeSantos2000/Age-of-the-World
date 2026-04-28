@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="blended_colors"/>
+    <parameters>
+      <texture name="BaseColor" override="terrain\great_lakes\ground_grass4_gl"/>
+      <texture name="Normals" override="terrain\great_lakes\ground_grass4_bump_gl"/>
+      <texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_masks"/>
+      <texture name="BaseColorA" override="terrain\great_lakes\ground_grass4_gl"/>
+      <texture name="BaseColorB" override="terrain\great_lakes\ground_grass4_gl"/>
+      <texture name="NormalsB" override="terrain\great_lakes\ground_grass4_bump_gl"/>
+      <texture name="NormalsA" override="terrain\great_lakes\ground_grass4_bump_gl"/>
+      <texture name="MasksA" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_mata_x_masks"/>
+      <texture name="MasksB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_masks"/>
+      <float name="TextureScaleA" override="30.8000"/>
+      <float name="MaskMinA" override="-0.0100"/>
+      <float name="MaskMaxA" override="1.5100"/>
+      <float name="MaskMinB" override="0.3900"/>
+      <float name="TextureScale" override="20.1200"/>
+      <float name="TextureScaleB" override="20.0000"/>
+      <float name="TextureScaleC" override="21.0200"/>
+      <texture name="BaseColorC" override="terrain\great_lakes\ground_grass4_gl"/>
+      <texture name="NormalsC" override="terrain\great_lakes\ground_grass4_bump_gl"/>
+      <texture name="MasksC" override="homecity\iroquois\village_ground\textures\village_ground_mata_masks"/>
+      <float name="MaskMaxC" override="0.9500"/>
+      <float name="MaskMaxB" override="1.0300"/>
+    </parameters>
+  </submaterial>
+</material>

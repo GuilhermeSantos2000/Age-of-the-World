@@ -6,11 +6,21 @@
 			<texture name="Normals" override="units\spc\george_washington\textures\george_washington_matA_Normals"/>
 			<texture name="Masks" override="units\spc\george_washington\textures\george_washington_matA_Masks"/>
 		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\george_washington_matA_2_BaseColor"/>
+			<texture name="Normals" override="units\spc\george_washington\textures\george_washington_matA_Normals"/>
+			<texture name="Masks" override="units\spc\george_washington\textures\george_washington_matA_Masks"/>
+		</parameters>
 	</submaterial>
 	<submaterial name="matb">
 		<materialdef name="default_doublesided_cutout"/>
 		<parameters>
 			<texture name="BaseColor" override="units\spc\george_washington\textures\george_washington_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\george_washington\textures\george_washington_matA_Normals"/>
+			<texture name="Masks" override="units\spc\george_washington\textures\george_washington_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\george_washington_matA_2_BaseColor"/>
 			<texture name="Normals" override="units\spc\george_washington\textures\george_washington_matA_Normals"/>
 			<texture name="Masks" override="units\spc\george_washington\textures\george_washington_matA_Masks"/>
 		</parameters>

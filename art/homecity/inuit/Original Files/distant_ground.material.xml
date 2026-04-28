@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\inuit\pure_white"/>
+			<texture name="Normals" override="terrain\great_lakes\ground_snow1_bump_gl"/>
+			<texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\inuit\pure_white"/>
+			<texture name="Normals" override="terrain\great_lakes\ground_snow1_bump_gl"/>
+			<texture name="Masks" override="homecity\sioux\distant_ground\textures\distant_ground_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

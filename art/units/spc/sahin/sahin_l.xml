@@ -1,0 +1,8 @@
+<animfile>
+	<component>ModelComp<assetreference type="GrannyModel"><file>units\spc\Sahin\sahin_l</file></assetreference><decal><texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture><selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture><width>1.0</width><height>1.0</height></decal></component>
+	<anim>Idle<assetreference type="GrannyAnim"><file>animation_library\2_leg_idle\human_idle_generic_A</file></assetreference><component>ModelComp</component></anim>
+	<anim>Bored<assetreference type="GrannyAnim"><file>animation_library\2_leg_bored\human_bored_generic_A</file></assetreference><component>ModelComp</component></anim>
+	<anim>Walk<assetreference type="GrannyAnim"><file>animation_library\2_leg_walk\human_jog_generic_A</file><tag type="FootstepLeft">0.30</tag><tag type="FootstepRight">0.80</tag></assetreference><component>ModelComp</component></anim>
+	<anim>Attack<assetreference type="GrannyAnim"><file>animation_library\2_leg_attack\human_attack_sword_a</file><tag type="Attack">0.45</tag></assetreference><component>ModelComp</component></anim>
+	<anim>Death<assetreference type="GrannyAnim"><file>animation_library\2_leg_death\human_death_generic_A</file></assetreference><component>ModelComp</component></anim>
+</animfile>

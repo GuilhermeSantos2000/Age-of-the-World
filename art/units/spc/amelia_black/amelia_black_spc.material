@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\amelia_black\textures\amelia_black_spc_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\amelia_black\textures\amelia_black_spc_matA_Normals"/>
+			<texture name="Masks" override="units\spc\amelia_black\textures\amelia_black_spc_matA_Masks"/>
+			<texture name="Details" override="units\spc\amelia_black\textures\amelia_black_spc_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\amelia_black\textures\amelia_black_spc_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\amelia_black\textures\amelia_black_spc_matA_Normals"/>
+			<texture name="Masks" override="units\spc\amelia_black\textures\amelia_black_spc_matA_Masks"/>
+			<texture name="Details" override="units\spc\amelia_black\textures\amelia_black_spc_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

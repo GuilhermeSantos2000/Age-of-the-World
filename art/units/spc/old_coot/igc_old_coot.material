@@ -7,13 +7,13 @@
 			<texture name="Masks" override="units\spc\old_coot\textures\igc_old_coot_matA_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\greek"/>
-			<texture name="Normals" override="units\spc\old_coot\textures\igc_old_coot_matA_Normals"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_old_coot_matA_2_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\igc_old_coot_matA_2_Normals"/>
 			<texture name="Masks" override="units\spc\old_coot\textures\igc_old_coot_matA_Masks"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="BaseColor" override="homecity\Ambassadors\af_oldman"/>
-			<texture name="Normals" override="units\spc\old_coot\textures\igc_old_coot_matA_Normals"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_old_coot_matA_af_oldman_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\igc_old_coot_matA_2_Normals"/>
 			<texture name="Masks" override="units\spc\old_coot\textures\igc_old_coot_matA_Masks"/>
 		</parameters>
 	</submaterial>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<attachment>
+		mixer
+		<include>homecity\caribs\mixer.xml</include>
+	</attachment>
+	<attachment>
+		campfire
+		<include>homecity\caribs\campfire.xml</include>
+	</attachment>
+	<attachment>
+		villager
+		<include>homecity\caribs\villager.xml</include>
+	</attachment>
+	<attachment>
+		trees
+		<include>homecity\caribs\trees.xml</include>
+	</attachment>
+	<attachment>
+		caribground1
+		<component>
+			caribground1
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\caribground1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>caribground1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		caribground2
+		<component>
+			caribground2
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\caribground2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>caribground2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		caribground3
+		<component>
+			caribground3
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\caribground3</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>caribground3</component>
+		</anim>
+	</attachment>
+	<attachment>
+		caribground4
+		<component>
+			caribground4
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\caribground4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>caribground4</component>
+		</anim>
+	</attachment>
+	<attachment>
+		wigwam1
+		<component>
+			wigwam1
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\wigwam1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>wigwam1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		wigwam2
+		<component>
+			wigwam2
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\wigwam2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>wigwam2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		wigwam3
+		<component>
+			wigwam3
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\wigwam3</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>wigwam3</component>
+		</anim>
+	</attachment>
+	<attachment>
+		wigwam4
+		<component>
+			wigwam4
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\wigwam4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>wigwam4</component>
+		</anim>
+	</attachment>
+	<attachment>
+		wigwam5
+		<component>
+			wigwam5
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\wigwam5</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>wigwam5</component>
+		</anim>
+	</attachment>
+	<attachment>
+		cliff1
+		<component>
+			cliff1
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\cliff1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>cliff1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		cliff4
+		<component>
+			cliff4
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\cliff4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>cliff4</component>
+		</anim>
+	</attachment>
+	<attachment>
+		cliff5
+		<component>
+			cliff5
+			<assetreference type="GrannyModel">
+				<file>homecity\caribs\cliff5</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>cliff5</component>
+		</anim>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\caribs\attachment_Model</file>
+		</assetreference>
+		<attach a="trees" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="caribground1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="caribground2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="caribground3" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="caribground4" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="cliff1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="cliff4" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="cliff5" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="wigwam1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="wigwam2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="wigwam3" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="wigwam4" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="wigwam5" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="mixer" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="campfire" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="villager" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

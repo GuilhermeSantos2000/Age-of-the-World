@@ -510,7 +510,7 @@
 		<component>
 			in_game_house
 			<assetreference type="GrannyModel">
-				<file>buildings\tupi_oca\oca_age2_V1</file>
+				<file>buildings\native_civs\house\iro\iro_house_1a</file>
 			</assetreference>
 		</component>
 		<anim>
@@ -679,7 +679,7 @@
 		<component>
 			in_game_house
 			<assetreference type="GrannyModel">
-				<file>buildings\tupi_oca\oca_age2_V1</file>
+				<file>buildings\tupi_oca\oca_age2</file>
 			</assetreference>
 		</component>
 		<anim>

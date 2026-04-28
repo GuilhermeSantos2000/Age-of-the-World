@@ -1,0 +1,16 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="granny_legacy\water_nocolor"/>
+		<parameters>
+			<float name="FFT Displace" override="0.1330"/>
+			<float name="Reflection Normal" override="0.0750"/>
+			<vector4 name="Scatter Color" override="0.094, 0.199, 0.273, 1.000"/>
+			<vector4 name="Water Color" override="0.080, 0.694, 0.632, 1.000"/>
+			<float name="Reflection Intensity" override="0.2460"/>
+			<float name="Fog Color Mult" override="0.0640"/>
+			<float name="Fog Density" override="0.2470"/>
+			<float name="Scatter Amount" override="0.1750"/>
+			<float name="Blur Intensity" override="0.0720"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,28 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="terrain\carolinas\ground_grass2_car"/>
+			<texture name="Normals" override="terrain\carolinas\ground_grass2_bump_car"/>
+			<texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_masks"/>
+			<texture name="BaseColorA" override="terrain\carolinas\ground_grass2_car"/>
+			<texture name="BaseColorB" override="terrain\carolinas\ground_grass2_car"/>
+			<texture name="NormalsB" override="terrain\carolinas\ground_grass2_bump_car"/>
+			<texture name="NormalsA" override="terrain\carolinas\ground_grass2_bump_car"/>
+			<texture name="MasksA" override="homecity\sioux\sioux_ground\sioux_ground\textures\sioux_ground_mata_x_masks"/>
+			<texture name="MasksB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_masks"/>
+			<float name="TextureScaleA" override="30.8000"/>
+			<float name="MaskMinA" override="-0.0100"/>
+			<float name="MaskMaxA" override="1.5100"/>
+			<float name="MaskMinB" override="0.3900"/>
+			<float name="TextureScale" override="20.1200"/>
+			<float name="TextureScaleB" override="20.0000"/>
+			<float name="TextureScaleC" override="21.0200"/>
+			<texture name="BaseColorC" override="terrain\carolinas\ground_grass2_car"/>
+			<texture name="NormalsC" override="terrain\carolinas\ground_grass2_bump_car"/>
+			<texture name="MasksC" override="homecity\iroquois\village_ground\textures\village_ground_mata_masks"/>
+			<float name="MaskMaxC" override="0.9500"/>
+			<float name="MaskMaxB" override="1.0300"/>
+		</parameters>
+	</submaterial>
+</material>

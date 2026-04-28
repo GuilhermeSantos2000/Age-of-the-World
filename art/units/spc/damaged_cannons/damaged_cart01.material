@@ -1,0 +1,19 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\artillery\cannon\textures\cannon_matA_BaseColor"/>
+			<texture name="Normals" override="units\artillery\cannon\textures\cannon_matA_Normals"/>
+			<texture name="Masks" override="units\artillery\cannon\textures\cannon_matA_Masks"/>
+			<texture name="Details" override="units\artillery\cannon\textures\cannon_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\damaged_cannons\textures\damaged_cannons_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\damaged_cannons\textures\damaged_cannons_matA_Normals"/>
+			<texture name="Masks" override="units\spc\damaged_cannons\textures\damaged_cannons_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

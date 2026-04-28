@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_musician01_special</definebone>
+	<definebone>bone_musician02_special</definebone>
+	<definebone>bone_musician03_special</definebone>
+	<definebone>bone_musician04_special</definebone>
+	<definebone>bone_musician05_special</definebone>
+	<definebone>bone_musician06_special</definebone>
+	<attachment>
+		griot_drum
+		<component>
+			griot_drum
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_musicians\griot</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>units\africans\hausa\griot\drummer_idletaskab</file>
+			</assetreference>
+			<component>griot_drum</component>
+		</anim>
+		<include>homecity\homecity_units\african_musicians\griot_drum.xml</include>
+	</attachment>
+	<attachment>
+		griot_guitar
+		<component>
+			griot_guitar
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_musicians\griot</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>units\africans\hausa\griot\play_guitar</file>
+			</assetreference>
+			<component>griot_guitar</component>
+		</anim>
+		<include>homecity\homecity_units\african_musicians\griot_guitar.xml</include>
+	</attachment>
+	<attachment>
+		griot_trumpet
+		<component>
+			griot_trumpet
+			<assetreference type="GrannyModel">
+				<file>homecity\homecity_units\african_musicians\griot</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\blowgun\volley_ranged_attack</file>
+			</assetreference>
+			<component>griot_trumpet</component>
+		</anim>
+		<include>homecity\homecity_units\african_musicians\griot_trumpet.xml</include>
+	</attachment>
+	<component>
+		hausa_musicians
+		<assetreference type="GrannyModel">
+			<file>homecity\hausa\hausa_props\hausa_musician</file>
+		</assetreference>
+		<attach a="griot_drum" frombone="ATTACHPOINT" tobone="bone_musician01_special" syncanims="0"/>
+		<attach a="griot_guitar" frombone="ATTACHPOINT" tobone="bone_musician02_special" syncanims="0"/>
+		<attach a="griot_trumpet" frombone="ATTACHPOINT" tobone="bone_musician03_special" syncanims="0"/>
+		<attach a="griot_drum" frombone="ATTACHPOINT" tobone="bone_musician04_special" syncanims="0"/>
+		<attach a="griot_guitar" frombone="ATTACHPOINT" tobone="bone_musician05_special" syncanims="0"/>
+		<attach a="griot_trumpet" frombone="ATTACHPOINT" tobone="bone_musician06_special" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>hausa_musicians</component>
+	</anim>
+</animfile>

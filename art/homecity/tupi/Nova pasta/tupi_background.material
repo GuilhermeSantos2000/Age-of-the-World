@@ -1,0 +1,37 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="sky_basic"/>
+    <parameters>
+      <texture name="Texture" override="homecity\tupi\tupibackground_mata"/>
+      <float name="Factor" override="0.8000"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matB">
+    <materialdef name="sky_basic"/>
+    <parameters>
+      <texture name="Texture" override="homecity\tupi\tupibackground_matb"/>
+      <float name="Factor" override="0.8000"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matC">
+    <materialdef name="sky_basic"/>
+    <parameters>
+      <texture name="Texture" override="homecity\tupi\tupibackground_matc"/>
+      <float name="Factor" override="0.8000"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matD">
+    <materialdef name="sky_basic"/>
+    <parameters>
+      <texture name="Texture" override="homecity\tupi\tupibackground_matd"/>
+      <float name="Factor" override="0.8000"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matE">
+    <materialdef name="sky_basic"/>
+    <parameters>
+      <texture name="Texture" override="homecity\tupi\tupibackground_mate"/>
+      <float name="Factor" override="0.8000"/>
+    </parameters>
+  </submaterial>
+</material>

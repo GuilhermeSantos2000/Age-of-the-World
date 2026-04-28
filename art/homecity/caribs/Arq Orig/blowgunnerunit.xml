@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>Bip01 Prop1</definebone>
+	<definebone>bone_blowgun</definebone>
+	<attachment>
+		torch
+		<include>effects\projectiles\torch.xml</include>
+	</attachment>
+	<attachment>
+		blowgun
+		<component>
+			blowgun
+			<assetreference type="GrannyModel">
+				<file>units\natives\attachment_blowgun</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>blowgun</component>
+		</anim>
+	</attachment>
+	<component>
+		ModelComp
+		<logic type="LowPoly">
+			<normal>
+				<assetreference type="GrannyModel">
+					<file>units\natives\blowgun</file>
+				</assetreference>
+			</normal>
+			<lowpoly>
+				<assetreference type="GrannyModel">
+					<file>units\natives\lp_blowgun</file>
+				</assetreference>
+			</lowpoly>
+		</logic>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture>
+			<selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture>
+			<width>1.0</width>
+			<height>1.0</height>
+		</decal>
+		<attach a="blowgun" frombone="bone_blowgun" tobone="Bip01 Prop1" syncanims="0"/>
+	</component>
+	<anim>
+		Volley_standing_idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\blowgun\volley_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

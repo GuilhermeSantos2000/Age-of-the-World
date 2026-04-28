@@ -1,0 +1,62 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default"/>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_4_mata_basecolor"/>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_4_mata_normals"/>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_4_mata_masks"/>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_4_mata_details"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout"/>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_basecolor"/>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_normals"/>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_masks"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout"/>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_basecolor"/>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_normals"/>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_masks"/>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_details"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default"/>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_basecolor"/>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_normals"/>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_masks"/>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_details"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default"/>
+    <parameters>
+      <texture name="BaseColor" override="textures\market\nat_market_generic_basecolor"/>
+      <texture name="Normals" override="textures\market\nat_market_generic_normals"/>
+      <texture name="Masks" override="textures\market\nat_market_generic_masks"/>
+      <texture name="Details" override="textures\market\nat_market_generic_details"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default"/>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\lak_war_hut_age2_basecolor"/>
+      <texture name="Normals" override="buildings\constructions\textures\lak_war_hut_age2_normals"/>
+      <texture name="Masks" override="buildings\constructions\textures\lak_war_hut_age2_masks"/>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="default_doublesided_cutout"/>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_basecolor"/>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_normals"/>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_masks"/>
+    </parameters>
+  </submaterial>
+</material>

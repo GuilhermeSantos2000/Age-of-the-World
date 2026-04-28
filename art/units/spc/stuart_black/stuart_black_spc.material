@@ -1,0 +1,20 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\stuart_black\textures\stuart_black_igc_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\stuart_black\textures\stuart_black_igc_mata_normals"/>
+			<texture name="Masks" override="units\spc\stuart_black\textures\stuart_black_igc_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\stuart_black_igc_mata_2_basecolor"/>
+			<texture name="Normals" override="units\spc\stuart_black\textures\stuart_black_igc_mata_normals"/>
+			<texture name="Masks" override="units\spc\stuart_black\textures\stuart_black_igc_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\stuart_black_igc_mata_Zombie_BaseColor"/>
+			<texture name="Normals" override="units\spc\stuart_black\textures\stuart_black_igc_mata_normals"/>
+			<texture name="Masks" override="units\spc\stuart_black\textures\stuart_black_igc_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

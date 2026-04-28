@@ -1,0 +1,795 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>HS Bone Hoof Frnt Lt</definebone>
+	<definebone>HS Bone Hoof Frnt Rt</definebone>
+	<definebone>HS Bone Hoof Back Lt</definebone>
+	<definebone>HS Bone Hoof Back Rt</definebone>
+	<definebone>Bip01 Root</definebone>
+	<definebone>hotspot</definebone>
+	<definebone>bone_bow</definebone>
+	<definebone>bip01 prop1</definebone>
+	<definebone>bip01 prop2</definebone>
+	<attachment>
+		RiderAttachment
+		<attachment>
+			arrow_attachment
+			<include>units\attachments\arrow.xml</include>
+		</attachment>
+		<attachment>
+			flaming_arrow
+			<include>units\attachments\fire_arrow.xml</include>
+		</attachment>
+		<attachment>
+			bow
+			<component>
+				bow
+				<assetreference type="GrannyModel">
+					<file>units\natives\lakota\bow_rider\bow_rider_3_bow</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>bow</component>
+			</anim>♥
+		</attachment>
+		<attachment>
+			club
+			<component>
+				club
+				<assetreference type="GrannyModel">
+					<file>units\natives\iroquois\axe_rider\axe_rider_3_axe</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>club</component>
+			</anim>♥
+		</attachment>
+		<attachment>
+			hammer
+			<component>
+				hammer
+				<assetreference type="GrannyModel">
+					<file>units\attachments\hammer_villager</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>hammer</component>
+			</anim>♥
+		</attachment>
+		<component>
+			ModelComp
+			<assetreference type="GrannyModel">
+				<file>units\natives\iroquois\musket_rider\musket_rider4</file>
+			</assetreference>
+			<attach a="bow" frombone="bone_bow" tobone="Bip01 L Hand" syncanims="0"/>
+		</component>
+		<component>
+			BuildComp
+			<assetreference type="GrannyModel">
+				<file>units\natives\iroquois\musket_rider\musket_rider4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Raze_idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\raze_idle_A</file>
+				<weight>40</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\raze_idle_B</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\raze_idle_C</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\raze_idle_D</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\raze_idle_F</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\raze_idle_G</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\raze_idle_H</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\raze_idle_I</file>
+				<weight>40</weight>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Raze_attack
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\bow_rider\bow_attack1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\bow_rider\bow_attack1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\bow_rider\bow_attack1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\bow_rider\bow_attack1</file>
+			</assetreference>
+			<component>ModelComp</component>
+			<attach a="flaming_arrow" frombone="MASTER" tobone="Bip01 Prop1" syncanims="0"/>
+		</anim>☻
+		<anim>
+			Attack_ranged
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\bow_rider\bow_attack1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\bow_rider\bow_attack1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\bow_rider\bow_attack1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\bow_rider\bow_attack1</file>
+			</assetreference>
+			<component>ModelComp</component>
+			<attach a="arrow_attachment" frombone="bone_bow" tobone="Bip01 Prop1" syncanims="0"/>
+		</anim>☻
+		<anim>
+			Attack_melee
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_attack_A</file>
+				<weight>40</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_attack_B</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_attack_C</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_attack_D</file>
+				<weight>10</weight>
+			</assetreference>
+			<component>BuildComp</component>
+			<attach a="club" frombone="bone_sword" tobone="Bip01 Prop1" syncanims="0"/>
+		</anim>☻
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_A</file>
+				<weight>40</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_B</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_C</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_D</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_F</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_G</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_H</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_I</file>
+				<weight>40</weight>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Bored
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_bored_A</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_E</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_A</file>
+				<weight>50</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_idle_I</file>
+				<weight>50</weight>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Walk
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\bow_canter</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Jog
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\bow_jog</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Run
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\bow_gallop</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Death
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathA</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathB</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathC</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>
+		<anim>
+			Death_by_melee
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathA</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathB</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathC</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Death_by_range
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathA</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathB</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_deathC</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Death_by_havoc
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\rider_death_havoc_a</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\rider_death_havoc_b</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Cheer
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_cheer_F</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_cheer_H</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_bored_A</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\sword_cheer_E</file>
+			</assetreference>
+			<component>ModelComp</component>
+		</anim>☻
+		<anim>
+			Pickup
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\pickup_treasure</file>
+			</assetreference>
+			<component>BuildComp</component>
+		</anim>☻
+		<anim>
+			Build
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build1</file>
+				<weight>90</weight>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build2</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build3</file>
+				<weight>10</weight>
+			</assetreference>
+			<component>BuildComp</component>
+			<attach a="hammer" frombone="MASTER" tobone="bip01 Prop1" syncanims="0"/>
+		</anim>☻
+		<anim>
+			BuildLifting
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build1</file>
+				<weight>90</weight>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build2</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build3</file>
+				<weight>10</weight>
+			</assetreference>
+			<component>BuildComp</component>
+			<attach a="hammer" frombone="MASTER" tobone="bip01 Prop1" syncanims="0"/>
+		</anim>☻
+		<anim>
+			BuildSaw
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build1</file>
+				<weight>90</weight>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build2</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build3</file>
+				<weight>10</weight>
+			</assetreference>
+			<component>BuildComp</component>
+			<attach a="hammer" frombone="MASTER" tobone="bip01 Prop1" syncanims="0"/>
+		</anim>☻
+		<anim>
+			BuildStaking
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build1</file>
+				<weight>90</weight>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+				<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build2</file>
+				<weight>10</weight>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\natives\warchief_lakota\build3</file>
+				<weight>10</weight>
+			</assetreference>
+			<component>BuildComp</component>
+			<attach a="hammer" frombone="MASTER" tobone="bip01 Prop1" syncanims="0"/>
+		</anim>☻
+	</attachment>
+	<component>
+		ModelComp
+		<logic type="Variation">
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\natives\lakota\axe_rider\axe_rider_horse01</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\natives\lakota\axe_rider\axe_rider_horse02</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\natives\lakota\axe_rider\axe_rider_horse04</file>
+				</assetreference>
+			</data>
+		</logic>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture isfakeshadow="1">shadows_selections\shadow_circle_128x128</texture>
+			<selectedtexture>shadows_selections\selection_circle_128x128</selectedtexture>
+			<width>1.50</width>
+			<height>3.00</height>
+		</decal>
+		<attach a="RiderAttachment" frombone="hotspot" tobone="ATTACHPOINT" syncanims="1"/>
+	</component>
+	<anim>
+		Raze_idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_A</file>
+			<weight>40</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_B</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_C</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_D</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_F</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_G</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_H</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_I</file>
+			<weight>40</weight>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Raze_attack
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\bow_rider\horse\horse_bow_attack1</file>
+			<tag type="Attack">0.60</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.60</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\bow_rider\horse\horse_bow_attack2</file>
+			<tag type="Attack">0.60</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.60</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\bow_rider\horse\horse_bow_attack3</file>
+			<tag type="Attack">0.60</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.60</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\bow_rider\horse\horse_bow_attack4</file>
+			<tag type="Attack">0.60</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.60</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Attack_ranged
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\bow_rider\horse\horse_bow_attack1</file>
+			<tag type="Attack">0.60</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.60</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\bow_rider\horse\horse_bow_attack2</file>
+			<tag type="Attack">0.60</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.60</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\bow_rider\horse\horse_bow_attack3</file>
+			<tag type="Attack">0.60</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.60</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\bow_rider\horse\horse_bow_attack4</file>
+			<tag type="Attack">0.60</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.60</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Attack_melee
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_1-5_attack_A</file>
+			<weight>40</weight>
+			<tag type="Attack">0.54</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.40</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_1-5_attack_B</file>
+			<weight>10</weight>
+			<tag type="Attack">0.47</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.38</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_1-5_attack_C</file>
+			<weight>10</weight>
+			<tag type="Attack">0.54</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.47</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_1-5_attack_D</file>
+			<weight>10</weight>
+			<tag type="Attack">0.54</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.45</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_A</file>
+			<weight>40</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_B</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_C</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_D</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_F</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_G</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_H</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_I</file>
+			<weight>40</weight>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Bored
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_bored_A</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_E</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_A</file>
+			<weight>50</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_I</file>
+			<weight>50</weight>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Walk
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_canter</file>
+			<tag type="FootstepLeft" footprinttype="Horse" footprintbone="HS BONE HOOF FRNT LT">1.00</tag>
+			<tag type="FootstepLeft" footprinttype="Horse" footprintbone="HS BONE HOOF BACK LT">0.83</tag>
+			<tag type="FootstepRight" footprinttype="Horse" footprintbone="HS BONE HOOF FRNT RT">0.70</tag>
+			<tag type="FootstepRight" footprinttype="Horse" footprintbone="HS BONE HOOF BACK RT">0.50</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Jog
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_jog</file>
+			<tag type="FootstepLeft" footprinttype="Horse" footprintbone="HS BONE HOOF FRNT LT">0.80</tag>
+			<tag type="FootstepLeft" footprinttype="Horse" footprintbone="HS BONE HOOF BACK LT">0.50</tag>
+			<tag type="FootstepRight" footprinttype="Horse" footprintbone="HS BONE HOOF FRNT RT">0.95</tag>
+			<tag type="FootstepRight" footprinttype="Horse" footprintbone="HS BONE HOOF BACK RT">0.75</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Run
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_gallop</file>
+			<tag type="FootstepLeft" footprinttype="Horse" footprintbone="HS BONE HOOF FRNT LT">0.73</tag>
+			<tag type="FootstepLeft" footprinttype="Horse" footprintbone="HS BONE HOOF BACK LT">0.50</tag>
+			<tag type="FootstepRight" footprinttype="Horse" footprintbone="HS BONE HOOF FRNT RT">1.00</tag>
+			<tag type="FootstepRight" footprinttype="Horse" footprintbone="HS BONE HOOF BACK RT">0.70</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Death
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathA</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.63</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathB</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.48</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.79</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathC</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.53</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Death_by_melee
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathA</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.63</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathB</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.48</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.79</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathC</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.53</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Death_by_range
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathA</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.64</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathB</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.48</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.79</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_deathC</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.54</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Death_by_havoc
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_death_front</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_death_behind</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_death_left</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_death_right</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_death_run</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Cheer
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_F</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_H</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_bored_A</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\cavalry\horse_idle_E</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Pickup
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\pickup_treasure_lakota</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GatherFruit">0.37</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		Build
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build1</file>
+			<weight>90</weight>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build2</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build3</file>
+			<weight>10</weight>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		BuildLifting
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build1</file>
+			<weight>90</weight>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build2</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build3</file>
+			<weight>10</weight>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		BuildSaw
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build1</file>
+			<weight>90</weight>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build2</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build3</file>
+			<weight>10</weight>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+	<anim>
+		BuildStaking
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build1</file>
+			<weight>90</weight>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.36</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">0.66</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="Build">1.00</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build2</file>
+			<weight>10</weight>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\natives\warchief_lakota\horse\horse_build3</file>
+			<weight>10</weight>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>☺
+</animfile>

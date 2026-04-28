@@ -1,0 +1,32 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Normals"/>
+			<texture name="Masks" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Masks"/>
+			<texture name="Details" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_BaseColor"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matA">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Normals"/>
+			<texture name="Masks" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Masks"/>
+			<texture name="Details" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matA">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Normals"/>
+			<texture name="Masks" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Masks"/>
+			<texture name="Details" override="units\spc\bedouin_horse_archer\textures\bedouin_horse_archer_1_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

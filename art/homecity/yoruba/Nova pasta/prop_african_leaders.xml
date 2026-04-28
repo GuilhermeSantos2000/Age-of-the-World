@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<attachment>
+		ottoman_hat
+		<component>
+			ottoman_hat
+			<assetreference type="GrannyModel">
+				<file>units\priests\ottoman_priest_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>ottoman_hat</component>
+		</anim>
+	</attachment>
+	<attachment>
+		shotel_warrior_hat
+		<component>
+			shotel_warrior_hat
+			<assetreference type="GrannyModel">
+				<file>units\spc\africa_east\shotel_warrior\shotel_warrior_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>shotel_warrior_hat</component>
+		</anim>
+	</attachment>
+	<attachment>
+		akan_hat
+		<component>
+			akan_hat
+			<assetreference type="GrannyModel">
+				<file>units\africans\natives\akan_tufohen\akan_tufohen_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>akan_hat</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sepoy_hat
+		<component>
+			hat2
+			<assetreference type="GrannyModel">
+				<file>units\asians\natives\sepoy\sepoy_02_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hat2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		oromo_hat
+		<component>
+			oromo_hat
+			<assetreference type="GrannyModel">
+				<file>units\africans\ethiopians\oromo\oromo_rider_age4_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>oromo_hat</component>
+		</anim>
+	</attachment>
+	<attachment>
+		corsair_hat
+		<component>
+			corsair_hat
+			<assetreference type="GrannyModel">
+				<file>units\spc\barbary_skirmisher\barbary_skirmisher_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>corsair_hat</component>
+		</anim>
+	</attachment>
+	<component>
+		ModelComp
+		<logic type="Variation">
+			<data>
+				<assetreference type="GrannyModel">
+					<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+					<materialvariant index="3"/>
+				</assetreference>
+				<attach a="corsair_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+					<materialvariant index="4"/>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>homecity\homecity_units\african_villager\male_hc_villager</file>
+					<materialvariant index="8"/>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\natives\sudanese_spearman\sudanese_spearman</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\natives\akan\akan_musketeer</file>
+				</assetreference>
+				<attach a="akan_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\spc\africa_east\skirmisher\horn_skirmisher</file>
+				</assetreference>
+				<attach a="sepoy_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\ethiopians\shotel_warrior\shotel_warrior_lvl4</file>
+				</assetreference>
+				<attach a="oromo_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\spc\africa_east\shotel_warrior\shotel_warrior</file>
+				</assetreference>
+				<attach a="oromo_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\ethiopians\gascenya\gascenya_age2</file>
+				</assetreference>
+				<attach a="sepoy_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\ethiopians\gascenya\gascenya_age3</file>
+				</assetreference>
+				<attach a="corsair_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\ethiopians\gascenya\gascenya_age4</file>
+				</assetreference>
+				<attach a="shotel_warrior_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\spc\africa_east\spearman\spearman</file>
+				</assetreference>
+				<attach a="oromo_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\shared\levy\levy_spearman</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\shared\levy\levy_gunner</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\shared\levy\levy_archer</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\shared\levy\levy_archer</file>
+				</assetreference>
+				<attach a="corsair_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\villagers\eth_villager_male\eth_villager_male</file>
+				</assetreference>
+				<attach a="oromo_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\villagers\hau_villager_male\hau_villager_male</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\outlaws\desert_warrior\desert_warrior</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\africans\outlaws\desert_archer\desert_archer</file>
+				</assetreference>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\spc\barbary_skirmisher\barbary_skirmisher</file>
+				</assetreference>
+				<attach a="corsair_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\asians\natives\sepoy\sepoy_01</file>
+				</assetreference>
+				<attach a="corsair_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+			<data>
+				<assetreference type="GrannyModel">
+					<file>units\asians\natives\sepoy\sepoy_02</file>
+				</assetreference>
+				<attach a="corsair_hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+			</data>
+		</logic>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture>shadows_selections\shadow_circle_32x32</texture>
+			<selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture>
+			<width>1.0</width>
+			<height>1.0</height>
+		</decal>
+	</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\range\idle_grenadier_A</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Bored
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_a</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\range\bored_grenadier_A</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\range\bored_grenadier_B</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_e</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Walk
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\walk_generic</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.14</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.61</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_A
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_a</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_B
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_b</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_C
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_c</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_D
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_d</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_E
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_e</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		OpenDoor
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\doorOpen</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		CloseDoor
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\doorClose</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

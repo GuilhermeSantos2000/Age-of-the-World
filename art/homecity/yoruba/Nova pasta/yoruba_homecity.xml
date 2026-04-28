@@ -1,0 +1,660 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>farm1</definebone>
+	<definebone>farm2</definebone>
+	<definebone>settlement</definebone>
+	<definebone>tower1</definebone>
+	<definebone>tower2</definebone>
+	<definebone>tower3</definebone>
+	<definebone>tower4</definebone>
+	<definebone>stables</definebone>
+	<definebone>sentry1</definebone>
+	<definebone>sentry2</definebone>
+	<definebone>villager1</definebone>
+	<definebone>villager2</definebone>
+	<definebone>tree1</definebone>
+	<definebone>tree2</definebone>
+	<definebone>tree3</definebone>
+	<definebone>tree4</definebone>
+	<definebone>tree5</definebone>
+	<definebone>tree6</definebone>
+	<definebone>tree7</definebone>
+	<definebone>tree8</definebone>
+	<definebone>tree9</definebone>
+	<definebone>tree10</definebone>
+	<definebone>tree11</definebone>
+	<definebone>tree12</definebone>
+	<definebone>tree13</definebone>
+	<definebone>tree14</definebone>
+	<definebone>tree15</definebone>
+	<definebone>tree16</definebone>
+	<definebone>tree17</definebone>
+	<definebone>tree18</definebone>
+	<definebone>tree19</definebone>
+	<definebone>tree20</definebone>
+	<definebone>tree21</definebone>
+	<definebone>tree22</definebone>
+	<definebone>campfire</definebone>
+	<definebone>leader</definebone>
+	<definebone>man</definebone>
+	<definebone>woman</definebone>
+	<attachment>
+		campfire
+		<include>buildings\native_settlement\campfire.xml</include>
+	</attachment>
+	<attachment>
+		man
+		<include>homecity\yoruba\prop_african_leaders.xml</include>
+	</attachment>
+	<attachment>
+		woman
+		<include>homecity\yoruba\prop_african_leaders2.xml</include>
+	</attachment>
+	<attachment>
+		leader
+		<include>homecity\yoruba\prop_african_leaders1.xml</include>
+	</attachment>
+	<attachment>
+		stables
+		<include>buildings\yoruba_stables\yoruba_stables.xml</include>
+	</attachment>
+	<attachment>
+		farm1
+		<include>homecity\yoruba\farmfood.xml</include>
+	</attachment>
+	<attachment>
+		farm2
+		<include>homecity\yoruba\farmcoin.xml</include>
+	</attachment>
+	<attachment>
+		settlement
+		<include>buildings\yoruba_war_settlement\yoruba_war_settlement.xml</include>
+	</attachment>
+	<attachment>
+		tower
+		<include>buildings\yoruba_tower\yoruba_tower.xml</include>
+	</attachment>
+	<attachment>
+		sentry
+		<include>buildings\native_settlement\africa\prop_african_guards.xml</include>
+	</attachment>
+	<attachment>
+		treehuts
+		<include>terrain\tree_acacia.xml</include>
+	</attachment>
+	<attachment>
+		villager1
+		<include>homecity\yoruba\villager1.xml</include>
+	</attachment>
+	<attachment>
+		villager2
+		<include>homecity\yoruba\villager2.xml</include>
+	</attachment>
+	<attachment>
+		yorubaground1
+		<component>
+			yorubaground1
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\yorubaground1_Model</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>yorubaground1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		yorubaground2
+		<component>
+			yorubaground2
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\yorubaground2_Model</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>yorubaground2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section1
+		<component>
+			section1
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section2
+		<component>
+			section2
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section3
+		<component>
+			section3
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section3</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section3</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section4
+		<component>
+			section4
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section4</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section5
+		<component>
+			section5
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section5</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section5</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section6
+		<component>
+			section6
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section6</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section6</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section7
+		<component>
+			section7
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section7</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section7</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section8
+		<component>
+			section8
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section8</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section8</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section9
+		<component>
+			section9
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section9</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section9</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section10
+		<component>
+			section10
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section10</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section10</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section11
+		<component>
+			section11
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section11</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section11</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section12
+		<component>
+			section12
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section12</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section12</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section13
+		<component>
+			section13
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section13</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section13</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section14
+		<component>
+			section14
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section14</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section14</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section15
+		<component>
+			section15
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section15</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section15</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section16
+		<component>
+			section16
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section16</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section16</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section17
+		<component>
+			section17
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section17</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section17</component>
+		</anim>
+	</attachment>
+	<attachment>
+		section18
+		<component>
+			section18
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\section18</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>section18</component>
+		</anim>
+	</attachment>
+	<attachment>
+		gate1
+		<component>
+			gate1
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\gate1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>gate1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		gate2
+		<component>
+			gate2
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\gate2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>gate2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		farmland1
+		<component>
+			farmland1
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\farmland1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>farmland1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		farmland2
+		<component>
+			farmland2
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\farmland2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>farmland2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		farmland3
+		<component>
+			farmland3
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\farmland3</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>farmland3</component>
+		</anim>
+	</attachment>
+	<attachment>
+		leanto1
+		<component>
+			leanto1
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\leanto1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>leanto1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		leanto2
+		<component>
+			leanto2
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\leanto2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>leanto2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		leanto3
+		<component>
+			leanto3
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\leanto3</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>leanto3</component>
+		</anim>
+	</attachment>
+	<attachment>
+		basket1
+		<component>
+			african_prop_basket_a
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_basket_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_basket_a</component>
+		</anim>
+	</attachment>
+	<attachment>
+		basket2
+		<component>
+			african_prop_basket_c
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_basket_c</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_basket_c</component>
+		</anim>
+	</attachment>
+	<attachment>
+		basket3
+		<component>
+			african_prop_basket_d
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_basket_d</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_basket_d</component>
+		</anim>
+	</attachment>
+	<attachment>
+		jug1
+		<component>
+			african_prop_jug_b
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_jug_b</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_jug_b</component>
+		</anim>
+	</attachment>
+	<attachment>
+		jug2
+		<component>
+			african_prop_jug_c
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_jug_c</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_jug_c</component>
+		</anim>
+	</attachment>
+	<attachment>
+		jug3
+		<component>
+			african_prop_jug_d
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_jug_d</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_jug_d</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sack1
+		<component>
+			african_prop_sack_open_a
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_sack_open_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_sack_open_a</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sack2
+		<component>
+			african_prop_sack_open_e
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_sack_open_e</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_sack_open_e</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sack3
+		<component>
+			african_prop_sack_open_e
+			<assetreference type="GrannyModel">
+				<file>homecity\yoruba\african_prop_sack_open_e</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>african_prop_sack_open_e</component>
+		</anim>
+	</attachment>
+	<component>
+		lamp
+		<assetreference type="GrannyModel">
+			<file>homecity\yoruba\lamp_Model</file>
+		</assetreference>
+		<attach a="yorubaground1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="yorubaground2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section4" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section5" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section6" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section7" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section8" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section9" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section10" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section11" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section12" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section13" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section14" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section15" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section16" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section17" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="section18" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="gate1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="gate2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="farmland1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="farmland2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="farmland3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="leanto1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="leanto2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="leanto3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="basket1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="basket2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="basket3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="jug1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="jug2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="jug3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="sack1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="sack2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="sack3" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="farm1" frombone="MASTER" tobone="farm1" syncanims="1"/>
+		<attach a="farm2" frombone="MASTER" tobone="farm2" syncanims="1"/>
+		<attach a="settlement" frombone="MASTER" tobone="settlement" syncanims="1"/>
+		<attach a="tower" frombone="MASTER" tobone="tower1" syncanims="1"/>
+		<attach a="tower" frombone="MASTER" tobone="tower2" syncanims="1"/>
+		<attach a="tower" frombone="MASTER" tobone="tower3" syncanims="1"/>
+		<attach a="tower" frombone="MASTER" tobone="tower4" syncanims="1"/>
+		<attach a="stables" frombone="MASTER" tobone="stables" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree1" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree2" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree3" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree4" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree5" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree6" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree7" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree8" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree9" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree10" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree11" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree12" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree13" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree14" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree15" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree16" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree17" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree18" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree19" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree20" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree21" syncanims="1"/>
+		<attach a="treehuts" frombone="MASTER" tobone="tree22" syncanims="1"/>
+		<attach a="villager1" frombone="MASTER" tobone="villager1" syncanims="0"/>
+		<attach a="villager2" frombone="MASTER" tobone="villager2" syncanims="0"/>
+		<attach a="sentry" frombone="MASTER" tobone="sentry1" syncanims="0"/>
+		<attach a="sentry" frombone="MASTER" tobone="sentry2" syncanims="0"/>
+		<attach a="leader" frombone="MASTER" tobone="leader" syncanims="0"/>
+		<attach a="man" frombone="MASTER" tobone="man" syncanims="0"/>
+		<attach a="woman" frombone="MASTER" tobone="woman" syncanims="0"/>
+		<attach a="campfire" frombone="MASTER" tobone="campfire" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>lamp</component>
+	</anim>
+</animfile>

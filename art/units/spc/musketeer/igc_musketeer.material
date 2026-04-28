@@ -1,0 +1,28 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\musketeer\textures\igc_musketeer_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\musketeer\textures\igc_musketeer_matA_Normals"/>
+			<texture name="Masks" override="units\spc\musketeer\textures\igc_musketeer_matA_Masks"/>
+			<texture name="Details" override="units\spc\musketeer\textures\igc_musketeer_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\musketeer\textures\igc_musketeer_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\musketeer\textures\igc_musketeer_matA_Normals"/>
+			<texture name="Masks" override="units\spc\musketeer\textures\igc_musketeer_matA_Masks"/>
+			<texture name="Details" override="units\spc\musketeer\textures\igc_musketeer_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\musketeer\textures\igc_musketeer_matB_BaseColor"/>
+			<texture name="Normals" override="units\spc\musketeer\textures\igc_musketeer_matB_Normals"/>
+			<texture name="Masks" override="units\spc\musketeer\textures\igc_musketeer_matB_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_camel01_special</definebone>
+	<definebone>bone_camel02_special</definebone>
+	<definebone>bone_camel03_special</definebone>
+	<definebone>bone_camel04_special</definebone>
+	<definebone>bone_camel05_special</definebone>
+	<definebone>bone_camel06_special</definebone>
+	<definebone>bone_camel07_special</definebone>
+	<definebone>bone_camel08_special</definebone>
+	<definebone>bone_camel09_special</definebone>
+	<definebone>bone_camel10_special</definebone>
+	<definebone>bone_camel11_special</definebone>
+	<attachment>
+		camel_0
+		<component>
+			camel_0
+			<assetreference type="GrannyModel">
+				<file>units\asians\indians\sowar\sowarcamel_0</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_0</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_2</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_3</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_4</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_0</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_2</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_3</file>
+			</assetreference>
+			<component>camel_0</component>
+		</anim>
+	</attachment>
+	<attachment>
+		camel_2
+		<component>
+			camel_2
+			<assetreference type="GrannyModel">
+				<file>units\asians\indians\sowar\sowarcamel_2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_0</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_2</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_3</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_4</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_0</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_2</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_3</file>
+			</assetreference>
+			<component>camel_2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		camel_1
+		<component>
+			camel_1
+			<assetreference type="GrannyModel">
+				<file>units\asians\indians\sowar\sowarcamel_1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_0</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_2</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_3</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_stand_idle_4</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_0</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_1</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_2</file>
+			</assetreference>
+			<assetreference type="GrannyAnim">
+				<file>animation_library\cavalry\caravancamel_sitting_idle_3</file>
+			</assetreference>
+			<component>camel_1</component>
+		</anim>
+	</attachment>
+	<component>
+		hausa_camel
+		<assetreference type="GrannyModel">
+			<file>homecity\hausa\hausa_props\hausa_camels</file>
+		</assetreference>
+		<attach a="camel_2" frombone="ATTACHPOINT" tobone="bone_camel01_special" syncanims="0"/>
+		<attach a="camel_1" frombone="ATTACHPOINT" tobone="bone_camel02_special" syncanims="0"/>
+		<attach a="camel_0" frombone="ATTACHPOINT" tobone="bone_camel03_special" syncanims="0"/>
+		<attach a="camel_1" frombone="ATTACHPOINT" tobone="bone_camel04_special" syncanims="0"/>
+		<attach a="camel_2" frombone="ATTACHPOINT" tobone="bone_camel05_special" syncanims="0"/>
+		<attach a="camel_0" frombone="ATTACHPOINT" tobone="bone_camel06_special" syncanims="0"/>
+		<attach a="camel_1" frombone="ATTACHPOINT" tobone="bone_camel07_special" syncanims="0"/>
+		<attach a="camel_0" frombone="ATTACHPOINT" tobone="bone_camel08_special" syncanims="0"/>
+		<attach a="camel_1" frombone="ATTACHPOINT" tobone="bone_camel09_special" syncanims="0"/>
+		<attach a="camel_0" frombone="ATTACHPOINT" tobone="bone_camel10_special" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>hausa_camel</component>
+	</anim>
+</animfile>

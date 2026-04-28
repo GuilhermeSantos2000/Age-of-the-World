@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		Market
+		<assetreference type="GrannyModel">
+			<file>homecity\calusa\market</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>Market</component>
+	</anim>
+</animfile>

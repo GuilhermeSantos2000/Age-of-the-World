@@ -1,0 +1,8 @@
+<composite>
+	<object>
+		<model>buildings\town_center\egyptian_town_center\egyptian_town_center_age4</model>
+		<translation>-50,-2,-60</translation>
+		<rotation>0,0,0</rotation>
+		<scale>2,2,2</scale>
+	</object>
+</composite>

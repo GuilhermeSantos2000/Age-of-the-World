@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="terrain\great_lakes\ground_grass4_gl"/>
+			<texture name="Normals" override="terrain\great_lakes\ground_grass4_bump_gl"/>
+			<texture name="Masks" override="homecity\spanish\spanish_ground\textures\spanish_ground_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="terrain\great_lakes\ground_grass4_gl"/>
+			<texture name="Normals" override="terrain\great_lakes\ground_grass4_bump_gl"/>
+			<texture name="Masks" override="homecity\sioux\distant_ground\textures\distant_ground_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

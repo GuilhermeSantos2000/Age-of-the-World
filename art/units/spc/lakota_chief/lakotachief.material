@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\lakota_chief\textures\igc_lakotachief_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\lakota_chief\textures\igc_lakotachief_mata_Normals"/>
+			<texture name="Masks" override="units\spc\lakota_chief\textures\igc_lakotachief_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\lakota_chief\textures\igc_lakotachief_matb_BaseColor"/>
+			<texture name="Normals" override="units\spc\lakota_chief\textures\igc_lakotachief_matb_Normals"/>
+			<texture name="Masks" override="units\spc\lakota_chief\textures\igc_lakotachief_matb_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

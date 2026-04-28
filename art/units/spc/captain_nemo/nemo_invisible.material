@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\asian_civs\consulate\textures\transparent_texture"/>
+			<texture name="Normals" override="buildings\asian_civs\consulate\textures\transparent_texture"/>
+			<texture name="Masks" override="buildings\asian_civs\consulate\textures\transparent_texture"/>
+		</parameters>
+	</submaterial>
+</material>

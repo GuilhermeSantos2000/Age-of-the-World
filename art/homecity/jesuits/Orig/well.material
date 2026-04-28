@@ -1,0 +1,86 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\hacienda\textures\hacienda_age1_mata_BaseColor"/>
+			<texture name="Normals" override="buildings\hacienda\textures\hacienda_age1_mata_Normals"/>
+			<texture name="Masks" override="buildings\hacienda\textures\hacienda_age1_mata_Masks"/>
+			<texture name="Details" override="buildings\hacienda\textures\hacienda_age1_mata_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\market\market_generic\textures\market_generic_matB_BaseColor"/>
+			<texture name="Normals" override="buildings\market\market_generic\textures\market_generic_matB_Normals"/>
+			<texture name="Masks" override="buildings\market\market_generic\textures\market_generic_matB_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor"/>
+			<texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals"/>
+			<texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks"/>
+			<texture name="Details" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\livestock pen\east\age_2\textures\e_livestock_2_matA_BaseColor"/>
+			<texture name="Normals" override="buildings\livestock pen\east\age_2\textures\e_livestock_2_matA_Normals"/>
+			<texture name="Masks" override="buildings\livestock pen\east\age_2\textures\e_livestock_2_matA_Masks"/>
+			<texture name="Details" override="buildings\livestock pen\east\age_2\textures\e_livestock_2_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor"/>
+			<texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals"/>
+			<texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\hacienda\textures\hacienda_age1_mata_BaseColor"/>
+			<texture name="Normals" override="buildings\hacienda\textures\hacienda_age1_mata_Normals"/>
+			<texture name="Masks" override="buildings\hacienda\textures\hacienda_age1_mata_Masks"/>
+			<texture name="Details" override="buildings\hacienda\textures\hacienda_age1_mata_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matg">
+		<materialdef name="default_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\native_ruins\ivy_ruins\textures\ivyAtlas_BaseColor"/>
+			<texture name="Normals" override="buildings\native_ruins\ivy_ruins\textures\ivyAtlas_Normals"/>
+			<texture name="Masks" override="buildings\native_ruins\ivy_ruins\textures\ivyAtlas_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="math">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\plantation\east\age2\textures\vines_mata_BaseColor"/>
+			<texture name="Normals" override="buildings\plantation\east\age2\textures\vines_mata_Normals"/>
+			<texture name="Masks" override="buildings\plantation\east\age2\textures\vines_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matk">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\town_center\west\age_3\textures\veg_fern_mata_BaseColor"/>
+			<texture name="Normals" override="buildings\town_center\west\age_3\textures\veg_fern_mata_Normals"/>
+			<texture name="Masks" override="buildings\town_center\west\age_3\textures\veg_fern_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mati">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_Normals"/>
+			<texture name="Masks" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

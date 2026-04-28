@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		Villager
+		<assetreference type="GrannyModel">
+			<file>units\villagers\native_villager_f</file>
+		</assetreference>
+	</component>
+	<anim>
+		GatherCrate
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_gathercrate1</file>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GatherFruit">0.56</tag>
+		</assetreference>
+		<component>Villager</component>
+	</anim>
+</animfile>

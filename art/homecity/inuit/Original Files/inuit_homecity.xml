@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>smoke1</definebone>
+	<definebone>smoke2</definebone>
+	<definebone>wanderers</definebone>
+	<definebone>harpooner</definebone>
+	<definebone>netter</definebone>
+	<attachment>
+		smoke
+		<component>
+			smoke
+			<assetreference type="ParticleSystem">
+				<file>effects\smoke\white_smoke_a.particle</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>smoke</component>
+		</anim>
+	</attachment>
+	<attachment>
+		wanderers
+		<include>homecity\inuit\inuit_tag_team.xml</include>
+	</attachment>
+	<attachment>
+		harpooner
+		<include>homecity\inuit\inuit_harpooner.xml</include>
+	</attachment>
+	<attachment>
+		netter
+		<include>homecity\inuit\inuit_netter.xml</include>
+	</attachment>
+	<attachment>
+		campfire
+		<include>homecity\inuit\campfire.xml</include>
+	</attachment>
+	<attachment>
+		cabin1
+		<component>
+			cabin1
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\cabin1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>cabin1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		cabin2
+		<component>
+			cabin2
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\cabin2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>cabin2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		stake1
+		<component>
+			stake1
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\stake1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>stake1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		stake2
+		<component>
+			stake2
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\stake2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>stake2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		stake3
+		<component>
+			stake3
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\stake3</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>stake3</component>
+		</anim>
+	</attachment>
+	<attachment>
+		stake4
+		<component>
+			stake4
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\stake4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>stake4</component>
+		</anim>
+	</attachment>
+	<attachment>
+		stake5
+		<component>
+			stake5
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\stake5</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>stake5</component>
+		</anim>
+	</attachment>
+	<attachment>
+		igloos
+		<component>
+			igloos
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\igloos_Model</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>igloos</component>
+		</anim>
+	</attachment>
+	<attachment>
+		backtrees
+		<include>homecity\inuit\backtrees.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_01
+		<include>homecity\inuit\backtrees_01.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_02
+		<include>homecity\inuit\backtrees_02.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_03
+		<include>homecity\inuit\backtrees_03.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_04
+		<include>homecity\inuit\backtrees_04.xml</include>
+	</attachment>
+	<attachment>
+		backtrees_05
+		<include>homecity\inuit\backtrees_05.xml</include>
+	</attachment>
+	<attachment>
+		inuit_ground
+		<component>
+			inuit_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\inuit_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>inuit_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_ground
+		<component>
+			distant_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\distant_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>distant_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_ground2
+		<component>
+			distant_ground2
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\distant_ground2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>distant_ground2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		insuksuk
+		<component>
+			insuksuk
+			<assetreference type="GrannyModel">
+				<file>homecity\inuit\insuksuk</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>insuksuk</component>
+		</anim>
+	</attachment>
+	<component>
+		units
+		<assetreference type="GrannyModel">
+			<file>homecity\inuit\units_Model</file>
+		</assetreference>
+		<attach a="campfire" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="stake1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="stake2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="stake3" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="stake4" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="stake5" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="igloos" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="cabin1" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="cabin2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="distant_ground" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="inuit_ground" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="distant_ground2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_01" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_02" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_03" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_04" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="backtrees_05" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="insuksuk" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="smoke" frombone="MASTER" tobone="smoke1" syncanims="0"/>
+		<attach a="smoke" frombone="MASTER" tobone="smoke2" syncanims="0"/>
+		<attach a="wanderers" frombone="MASTER" tobone="wanderers" syncanims="0"/>
+		<attach a="harpooner" frombone="MASTER" tobone="harpooner" syncanims="0"/>
+		<attach a="netter" frombone="MASTER" tobone="netter" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>units</component>
+	</anim>
+</animfile>

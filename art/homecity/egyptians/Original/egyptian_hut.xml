@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<attachment>
+		rocks
+		<component>
+			rocks
+			<assetreference type="GrannyModel">
+				<file>buildings\egyptian_hut\rocks</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>rocks</component>
+		</anim>
+	</attachment>
+	<component>
+		hut
+		<assetreference type="GrannyModel">
+			<file>buildings\egyptian_hut\hut</file>
+		</assetreference>
+		<attach a="rocks" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>hut</component>
+	</anim>
+</animfile>

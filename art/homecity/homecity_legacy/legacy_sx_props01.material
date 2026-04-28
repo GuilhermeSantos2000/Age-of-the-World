@@ -1,0 +1,42 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\hc_drum_small\textures\hc_drum_small_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\hc_drum_small\textures\hc_drum_small_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\hc_drum_small\textures\hc_drum_small_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatB">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\props\textures\iro_jar1"/>
+			<texture name="Normals" override="homecity\iroquois\props\props\textures\iro_jar1_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatC">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\branchtile3"/>
+			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\branchtile3_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatD">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\log_end"/>
+			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\log_end_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatE">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\log_bark"/>
+			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\log_bark_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

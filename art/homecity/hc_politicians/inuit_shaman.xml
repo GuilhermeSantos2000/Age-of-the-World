@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_shield</definebone>
+	<definebone>L HAND</definebone>
+	<definebone>bone_spear</definebone>
+	<definebone>bone_master</definebone>
+	<definebone>Bip01 Prop1</definebone>
+	<definebone>bone_hat</definebone>
+	<attachment>
+		hat
+		<component>
+			hat
+			<assetreference type="GrannyModel">
+				<file>units\villagers\inuit_villager\inuit_villager_m_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hat</component>
+		</anim>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>homecity\homecity_legacy\sioux_shaman_legacy</file>
+			<!-- <materialvariant index="3"/> -->
+		</assetreference>
+		<attach a="hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+	</component>
+	<anim>
+		StateIdle1_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\tradecenter_Chief\StateIdle1_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateIdle1_Idle2
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\tradecenter_Chief\StateIdle1_idle2</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\tradecenter_Chief\StateIdle1_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Send
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\tradecenter_Chief\StateShip_send</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

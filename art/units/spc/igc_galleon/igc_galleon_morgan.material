@@ -1,0 +1,35 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\naval\galleon\textures\igc_galleon_lizzie_mata_basecolor"/>
+			<texture name="Normals" override="units\naval\galleon\textures\igc_galleon_lizzie_mata_normals"/>
+			<texture name="Masks" override="units\naval\galleon\textures\igc_galleon_lizzie_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\naval\galleon\textures\igc_galleon_lizzie_matd_basecolor"/>
+			<texture name="Normals" override="units\naval\galleon\textures\igc_galleon_lizzie_matd_normals"/>
+			<texture name="Masks" override="units\naval\galleon\textures\igc_galleon_lizzie_matd_masks"/>
+			<texture name="Details" override="units\naval\galleon\textures\igc_galleon_lizzie_matd_details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="units\naval\galleon\textures\igc_galleon_morgan_matb_basecolor"/>
+			<texture name="Normals" override="units\naval\galleon\textures\igc_galleon_morgan_matb_normals"/>
+			<texture name="Masks" override="units\naval\galleon\textures\igc_galleon_morgan_matb_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="units\naval\galleon\textures\igc_galleon_lizzie_matc_basecolor"/>
+			<texture name="Normals" override="units\naval\galleon\textures\igc_galleon_lizzie_matc_normals"/>
+			<texture name="Masks" override="units\naval\galleon\textures\igc_galleon_lizzie_matc_masks"/>
+		</parameters>
+	</submaterial>
+</material>

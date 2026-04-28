@@ -1,0 +1,20 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\george_washington_x\textures\spc_george_washington_x_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\george_washington_x\textures\spc_george_washington_x_matA_Normals"/>
+			<texture name="Masks" override="units\spc\george_washington_x\textures\spc_george_washington_x_matA_Masks"/>
+			<texture name="Details" override="units\spc\george_washington_x\textures\spc_george_washington_x_matA_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\george_washington_x\textures\spc_george_washington_x_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\george_washington_x\textures\spc_george_washington_x_matA_Normals"/>
+			<texture name="Masks" override="units\spc\george_washington_x\textures\spc_george_washington_x_matA_Masks"/>
+			<texture name="Details" override="units\spc\george_washington_x\textures\spc_george_washington_x_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

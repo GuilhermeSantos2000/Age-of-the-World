@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="Mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="terrain\new_england\shorelinerock_big_ne_4\painter\rocklow_defaultmaterial_basecolor"/>
+			<texture name="Normals" override="terrain\new_england\shorelinerock_big_ne_4\painter\rocklow_defaultmaterial_normals"/>
+			<texture name="Masks" override="terrain\new_england\shorelinerock_big_ne_4\painter\rocklow_defaultmaterial_masks"/>
+			<float name="Roughness Min" override="0.6460"/>
+		</parameters>
+	</submaterial>
+</material>

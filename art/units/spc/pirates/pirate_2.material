@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\pirates\textures\pirate_2_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\pirates\textures\pirate_2_mata_Normals"/>
+			<texture name="Masks" override="units\spc\pirates\textures\pirate_2_mata_Masks"/>
+			<texture name="Details" override="units\spc\pirates\textures\pirate_2_mata_Details"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\homecity_legacy\textures\Tex_Ride_FengHuang_01a_D_A"/>
+			<texture name="Normals" override="homecity\homecity_legacy\textures\Tex_Ride_FengHuang_01a_D_A"/>
+			<texture name="Masks" override="units\asians\spc\chen\textures\igc_chen_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\homecity_legacy\textures\Tex_Ride_FengHuang_01b_D_A"/>
+			<texture name="Normals" override="homecity\homecity_legacy\textures\Tex_Ride_FengHuang_01b_D_A"/>
+			<texture name="Masks" override="units\asians\spc\chen\textures\igc_chen_matb_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

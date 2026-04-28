@@ -199,38 +199,11 @@
 		</anim>
 	</attachment>
 	<attachment>
-		outpost_back
-		<attachment>
-			insuksuk
-			<component>
-				insuksuk
-				<assetreference type="GrannyModel">
-					<file>buildings\inuit_sentry_post\insuksuk</file>
-				</assetreference>
-			</component>
-			<anim>
-				Idle
-				<component>insuksuk</component>
-			</anim>
-		</attachment>
-		<component>
-			insuksuk
-			<assetreference type="GrannyModel">
-				<file>homecity\home_city_props\lakota_horses\lakota_horses</file>
-			</assetreference>
-			<attach a="insuksuk" frombone="ATTACHPOINT" tobone="bone_horse_02_special" syncanims="0"/>
-		</component>
-		<anim>
-			Idle
-			<component>insuksuk</component>
-		</anim>
-	</attachment>
-	<attachment>
 		settlement
 		<component>
 			settlement
 			<assetreference type="GrannyModel">
-				<file>buildings\inuit_igloo\igloo_age4_V2</file>
+				<file>buildings\inuit_igloo\igloo_age4</file>
 			</assetreference>
 		</component>
 		<anim>
@@ -440,7 +413,7 @@
 		<component>
 			inuit_layout
 			<assetreference type="CompositeModel">
-				<file>homecity\inuits\inuit_layout</file>
+				<file>homecity\inuit\inuit_layout</file>
 			</assetreference>
 		</component>
 		<anim>
@@ -640,22 +613,11 @@
 				<component>backpack</component>
 			</anim>
 		</attachment>
-		<attachment>
-			torch
-			<include>effects\projectiles\torch.xml</include>
-		</attachment>
 		<component>
 			ModelComp
 			<assetreference type="GrannyModel">
 				<file>units\infantry_ranged\inuit_netter\inuit_netter</file>
 			</assetreference>
-			<decal>
-				<effecttype>default</effecttype>
-				<texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture>
-				<selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture>
-				<width>1.0</width>
-				<height>1.0</height>
-			</decal>
 			<attach a="hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
 			<attach a="backpack" frombone="bone_backpack" tobone="SPINE1" syncanims="0"/>
 		</component>
@@ -684,13 +646,26 @@
 		Idle
 		<component>Outlaw</component>
 	</anim>
+	<attachment>
+		inuit_layout
+		<component>
+			inuit_layout
+			<assetreference type="CompositeModel">
+				<file>homecity\inuit\inuit_layout</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>inuit_layout</component>
+		</anim>
+	</attachment>
 	<component>
 		ground
 		<assetreference type="GrannyModel">
 			<file>homecity\sioux\hc_sioux</file>
 		</assetreference>
-		
-		<attach a="inuit_layout" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/><attach a="settlement" frombone="ATTACHPOINT" tobone="bone_teepee01" syncanims="0"/>
+		<attach a="inuit_layout" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="settlement" frombone="ATTACHPOINT" tobone="bone_teepee01" syncanims="0"/>
 		<attach a="the_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="distant_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="sioux_trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
@@ -718,7 +693,6 @@
 		<attach a="Harpooner" frombone="ATTACHPOINT" tobone="bone_dogpath_01" syncanims="0"/>
 		<attach a="Netter" frombone="ATTACHPOINT" tobone="bone_dogpath_02" syncanims="0"/>
 		<attach a="corral" frombone="ATTACHPOINT" tobone="bone_centered" syncanims="0"/>
-		<attach a="outpost_back" frombone="ATTACHPOINT" tobone="bone_centered" syncanims="0"/>
 	</component>
 	<anim>
 		Idle

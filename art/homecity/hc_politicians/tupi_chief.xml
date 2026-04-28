@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		iroquois_chief
+		<assetreference type="GrannyModel">
+			<file>units\HC_politicians\Sioux\chief\chief</file>
+			<materialvariant index="1"/>
+		</assetreference>
+	</component>
+	<anim>
+		StateIdle1_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\tradecenter_Chief\StateIdle1_idle</file>
+		</assetreference>
+		<component>iroquois_chief</component>
+	</anim>
+	<anim>
+		StateIdle1_Idle2
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\tradecenter_Chief\StateIdle1_idle2</file>
+		</assetreference>
+		<component>iroquois_chief</component>
+	</anim>
+	<anim>
+		StateShip_Idle
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\tradecenter_Chief\StateIdle1_idle</file>
+		</assetreference>
+		<component>iroquois_chief</component>
+	</anim>
+	<anim>
+		StateShip_Send
+		<assetreference type="GrannyAnim">
+			<file>homecity\iroquois\animation\tradecenter_Chief\StateShip_send</file>
+		</assetreference>
+		<component>iroquois_chief</component>
+	</anim>
+</animfile>

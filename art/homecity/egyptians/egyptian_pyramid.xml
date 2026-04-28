@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		pyramid
+		<assetreference type="CompositeModel">
+			<file>homecity\egyptians\egyptian_pyramid</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>pyramid</component>
+	</anim>
+</animfile>

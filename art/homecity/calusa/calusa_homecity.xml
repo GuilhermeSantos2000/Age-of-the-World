@@ -1,47 +1,496 @@
+<?xml version="1.0" encoding="utf-8"?>
+
 <animfile>
-  <definebone>bone_main</definebone>
-  <definebone>bone_pathnode01</definebone>
-  <definebone>bone_pathnode02</definebone>
-  <definebone>bone_pathnode03</definebone>
-  <definebone>bone_pathnode04</definebone>
-  <definebone>bone_pathnode05</definebone>
-  <definebone>bone_pathnode06</definebone>
-  <definebone>bone_pathnode07</definebone>
-  <definebone>bone_pathnode08</definebone>
-  <definebone>bone_pathnode09</definebone>
-  <definebone>bone_pathnode10</definebone>
-  <definebone>bone_pathnode11</definebone>
-  <definebone>bone_pathnode12</definebone>
-  <definebone>bone_pathnode13</definebone>
-  <definebone>bone_pathnode14</definebone>
-  <definebone>bone_pathnode15</definebone>
-  <definebone>bone_pathnode16</definebone>
-  <definebone>bone_pathnode17</definebone>
-  <definebone>bone_pathnode18</definebone>
-  <definebone>bone_pathnode19</definebone>
-  <definebone>bone_shipment_start</definebone>
-  <definebone>bone_shipment_end</definebone>
-  <definebone>bone_boat_node_0</definebone>
-  <definebone>bone_boat_node_1</definebone>
-  <definebone>bone_boat_node_2</definebone>
-  <definebone>bone_boat_node_3</definebone>
-  <definebone>bone_boat_node_4</definebone>
-  <definebone>bone_boat_node_5</definebone>
-  <definebone>bone_tree1</definebone>
-  <definebone>bone_tree2</definebone>
-  <definebone>bone_tree3</definebone>
-  <definebone>bone_tree4</definebone>
-  <definebone>bone_tree5</definebone>
-  <definebone>bone_tree6</definebone>
-  <definebone>bone_tree7</definebone>
-  <definebone>bone_tree8</definebone>
-  <definebone>bone_tree9</definebone>
-  <attachment>campfire<include>buildings\cherokee_campfire\cherokee_campfire.xml</include></attachment>
-  <attachment>calusa_ground<component>calusa_ground<assetreference type="GrannyModel"><file>homecity\calusa\calusa_ground_Model</file></assetreference></component><anim>Idle<component>calusa_ground</component></anim></attachment>
-  <attachment>tree_palm1<component>tree_palm1<assetreference type="GrannyModel"><file>terrain\trees\tree_palm_a</file></assetreference></component><anim>Idle<component>tree_palm1</component></anim></attachment>
-  <attachment>tree_palm2<component>tree_palm2<assetreference type="GrannyModel"><file>terrain\trees\tree_palm_b</file></assetreference></component><anim>Idle<component>tree_palm2</component></anim></attachment>
-  <attachment>tree_palm3<component>tree_palm3<assetreference type="GrannyModel"><file>terrain\trees\tree_palm_c</file></assetreference></component><anim>Idle<component>tree_palm3</component></anim></attachment>
-  <attachment>farm<component>farm<assetreference type="GrannyModel"><file>homecity\calusa\farm</file></assetreference></component><anim>Idle<component>farm</component></anim></attachment>
-  <component>attachment<assetreference type="GrannyModel"><file>homecity\calusa\attachment_Model</file></assetreference><attach a="calusa_ground" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="farm" frombone="MASTER" tobone="MASTER" syncanims="0"></attach><attach a="tree_palm1" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree_palm2" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree_palm3" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree_palm1" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree_palm2" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree_palm3" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree_palm1" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree_palm2" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree_palm3" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach></component>
-  <anim>Idle<component>attachment</component></anim>
+	<definebone>bone_pathnode01</definebone>
+	<definebone>bone_plant</definebone>
+	<definebone>bone_cathedral</definebone>
+	<definebone>bone_dock</definebone>
+	<definebone>bone_market</definebone>
+	<definebone>bone_main</definebone>
+	<definebone>bone_fire</definebone>
+	<definebone>bone_shadowclip</definebone>
+	<definebone>bone_buffalo06</definebone>
+	<definebone>bone_pathnode01</definebone>
+	<definebone>bone_pathnode02</definebone>
+	<definebone>bone_pathnode03</definebone>
+	<definebone>bone_pathnode04</definebone>
+	<definebone>bone_pathnode05</definebone>
+	<definebone>bone_pathnode06</definebone>
+	<definebone>bone_pathnode07</definebone>
+	<definebone>bone_pathnode08</definebone>
+	<definebone>bone_pathnode09</definebone>
+	<definebone>bone_pathnode10</definebone>
+	<definebone>bone_pathnode11</definebone>
+	<definebone>bone_pathnode12</definebone>
+	<definebone>bone_pathnode13</definebone>
+	<definebone>bone_pathnode14</definebone>
+	<definebone>bone_pathnode15</definebone>
+	<definebone>bone_pathnode16</definebone>
+	<definebone>bone_pathnode17</definebone>
+	<definebone>bone_pathnode18</definebone>
+	<definebone>bone_pathnode19</definebone>
+	<definebone>bone_pathnode20</definebone>
+	<definebone>bone_pathnode21</definebone>
+	<definebone>bone_pathnode22</definebone>
+	<definebone>bone_pathnode23</definebone>
+	<definebone>bone_pathnode24</definebone>
+	<definebone>bone_pathnode25</definebone>
+	<definebone>bone_shipment_start01</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<definebone>bone_shipment_start02</definebone>
+	<definebone>bone_shipment_start03</definebone>
+	<definebone>bone_pathnode26</definebone>
+	<definebone>bone_buffalo1</definebone>
+	<definebone>bone_buffalo03</definebone>
+	<definebone>bone_buffalo04</definebone>
+	<definebone>bone_teepee01</definebone>
+	<definebone>bone_teepee02</definebone>
+	<definebone>bone_teepee03</definebone>
+	<definebone>bone_teepee04</definebone>
+	<definebone>bone_teepee05</definebone>
+	<definebone>bone_teepee06</definebone>
+	<definebone>bone_teepee07</definebone>
+	<definebone>bone_stretcher</definebone>
+	<definebone>bone_stretcher01</definebone>
+	<definebone>bone_teepee08</definebone>
+	<definebone>bone_teepee09</definebone>
+	<definebone>bone_teepee10</definebone>
+	<definebone>bone_teepee11</definebone>
+	<definebone>bone_teepee12</definebone>
+	<definebone>bone_teepee13</definebone>
+	<definebone>bone_teepee14</definebone>
+	<definebone>bone_smoke01</definebone>
+	<definebone>bone_smoke03</definebone>
+	<definebone>bone_firepit01</definebone>
+	<definebone>bone_smoke02</definebone>
+	<definebone>bone_firepit02</definebone>
+	<definebone>bone_horse01</definebone>
+	<definebone>bone_horse02</definebone>
+	<definebone>bone_horse03</definebone>
+	<definebone>bone_academy</definebone>
+	<definebone>bone_dogpath_01</definebone>
+	<definebone>bone_dogpath_02</definebone>
+	<definebone>bone_dogpath_03</definebone>
+	<definebone>bone_dogpath_04</definebone>
+	<definebone>bone_dogpath_05</definebone>
+	<definebone>bone_dogpath_06</definebone>
+	<definebone>bone_dogpath_07</definebone>
+	<definebone>bone_dogpath_08</definebone>
+	<definebone>bone_dogpath_09</definebone>
+	<definebone>bone_dogpath_10</definebone>
+	<definebone>bone_dogpath_11</definebone>
+	<definebone>bone_dogpath_12</definebone>
+	<definebone>bone_dogpath_13</definebone>
+	<definebone>bone_dogpath_14</definebone>
+	<definebone>bone_dogpath_15</definebone>
+	<definebone>bone_dogpath_16</definebone>
+	<definebone>bone_dogpath_17</definebone>
+	<definebone>bone_dogpath_18</definebone>
+	<definebone>bone_dogpath_19</definebone>
+	<definebone>bone_dogpath_20</definebone>
+	<definebone>bone_centered</definebone>
+	<definebone>bone_explorer_special</definebone>
+	<definebone>bone_campfire</definebone>
+	<definebone>bone_campfire</definebone>
+	<definebone>bone_campfire_01</definebone>
+	<definebone>bone_campfire_02</definebone>
+	<definebone>bone_campfire_03</definebone>
+	<definebone>bone_campfire_04</definebone>
+	<definebone>bone_campfire_05</definebone>
+	<definebone>bone_campfire_06</definebone>
+	<definebone>bone_campfire_07</definebone>
+	<definebone>bone_campfire_08</definebone>
+	<definebone>bone_campfire_09</definebone>
+	<definebone>bone_campfire_10</definebone>
+	<definebone>bone_campfire_11</definebone>
+	<definebone>bone_campfire_12</definebone>
+	<definebone>bone_campfire_13</definebone>
+	<definebone>bone_smoke_01</definebone>
+	<definebone>bone_smoke_02</definebone>
+	<definebone>bone_smoke_03</definebone>
+	<definebone>bone_smoke_04</definebone>
+	<definebone>bone_smoke_05</definebone>
+	<definebone>bone_smoke_06</definebone>
+	<definebone>bone_smoke_07</definebone>
+	<definebone>bone_smoke_08</definebone>
+	<definebone>bone_smoke_09</definebone>
+	<definebone>bone_smoke_10</definebone>
+	<definebone>bone_smoke_11</definebone>
+	<definebone>bone_campfire</definebone>
+	<definebone>bone_sioux_props_01</definebone>
+	<definebone>bone_sioux_props_02</definebone>
+	<definebone>bone_rug02</definebone>
+	<definebone>bone_horse_01_special</definebone>
+	<definebone>bone_horse_02_special</definebone>
+	<definebone>bone_horse_03_special</definebone>
+	<definebone>bone_horse_04_special</definebone>
+	<definebone>bone_horse_05_special</definebone>
+	<definebone>bone_horse_06_special</definebone>
+	<definebone>bone_horse_07_special</definebone>
+	<definebone>bone_campfire_01</definebone>
+	<definebone>bone_campfire_02</definebone>
+	<definebone>bone_campfire_03</definebone>
+	<definebone>bone_campfire_04</definebone>
+	<definebone>bone_campfire_05</definebone>
+	<definebone>bone_campfire_06</definebone>
+	<definebone>bone_campfire_07</definebone>
+	<definebone>bone_campfire_08</definebone>
+	<definebone>bone_campfire_09</definebone>
+	<definebone>bone_campfire_10</definebone>
+	<definebone>bone_campfire_11</definebone>
+	<definebone>bone_campfire_12</definebone>
+	<definebone>bone_campfire_13</definebone>
+	<definebone>bone_smoke_01</definebone>
+	<definebone>bone_smoke_02</definebone>
+	<definebone>bone_smoke_03</definebone>
+	<definebone>bone_smoke_04</definebone>
+	<definebone>bone_smoke_05</definebone>
+	<definebone>bone_smoke_06</definebone>
+	<definebone>bone_smoke_07</definebone>
+	<definebone>bone_smoke_08</definebone>
+	<definebone>bone_smoke_09</definebone>
+	<definebone>bone_smoke_10</definebone>
+	<definebone>bone_smoke_11</definebone>
+	<definebone>bone_campfire</definebone>
+	<attachment>
+		fire_main
+		<attachment>
+			fire_attachment_A
+			<component>
+				fire_A
+				<assetreference type="popcornfx">
+					<file>homecity\hc_campfire_c.pkfx</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>fire_A</component>
+			</anim>
+		</attachment>
+		<component>
+			campfire
+			<assetreference type="GrannyModel">
+				<file>buildings\native_settlement\campfire_A</file>
+			</assetreference>
+			<decal>
+				<effecttype>default</effecttype>
+				<texture>buildings\native_settlement\campfire_b_ground</texture>
+			</decal>
+			<attach a="fire_attachment_A" frombone="attachpoint" tobone="attachpoint" syncanims="0"/>
+		</component>
+		<anim>
+			Idle
+			<component>campfire</component>
+		</anim>
+	</attachment>
+	<attachment>
+		WarSettlement
+		<component>
+			settlement_small
+			<assetreference type="GrannyModel">
+				<file>buildings\calusa_house\calusa_house_age2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>settlement_small</component>
+		</anim>
+	</attachment>
+	<attachment>
+		tent
+		<component>
+			settlement_small
+			<assetreference type="GrannyModel">
+				<file>buildings\calusa_house\calusa_house_age4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>settlement_small</component>
+		</anim>
+	</attachment>
+	<attachment>
+		settlement_large
+		<component>
+			settlement_small
+			<assetreference type="GrannyModel">
+				<file>buildings\calusa_house\calusa_house_age4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>settlement_small</component>
+		</anim>
+	</attachment>
+	<attachment>
+		settlement_small
+		<component>
+			settlement_small
+			<assetreference type="GrannyModel">
+				<file>buildings\calusa_house\calusa_house_age2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>settlement_small</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_campfire
+		<attachment>
+			nlight
+			<component>
+				emitter
+				<assetreference type="popcornFx">
+					<file>objects\cave\mine_prop_d_light.pkfx</file>
+				</assetreference>
+			</component>
+			<anim>
+				None
+				<component>emitter</component>
+			</anim>
+		</attachment>
+		<component>
+			campfire
+			<assetreference type="GrannyModel">
+				<file>buildings\native_settlement\xpk_campfire_c</file>
+			</assetreference>
+			<attach a="nlight" frombone="ATTACHPOINT" tobone="bone_campfire" syncanims="0"/>
+		</component>
+		<anim>
+			Idle
+			<component>campfire</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sharktooth
+		<attachment>
+			bow
+			<component>
+				bow
+				<assetreference type="GrannyModel">
+					<file>units\natives\attachment_tupi_bow</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>bow</component>
+			</anim>
+		</attachment>
+		<component>
+			sharktooth
+			<assetreference type="GrannyModel">
+				<file>units\natives\sharktooth_bow</file>
+			</assetreference>
+			<attach a="bow" frombone="bone_bow" tobone="Bip01 Prop1" syncanims="0"/>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>animation_library\range\volley\longbow_volley_standing_idle</file>
+			</assetreference>
+			<component>sharktooth</component>
+		</anim>
+	</attachment>
+	<attachment>
+		night_lights
+		<attachment>
+			nlight
+			<component>
+				emitter
+				<assetreference type="popcornFx">
+					<file>objects\cave\mine_prop_d_light.pkfx</file>
+				</assetreference>
+			</component>
+			<anim>
+				None
+				<component>emitter</component>
+			</anim>
+		</attachment>
+		<component>
+			lakota_night_lights
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\hc_sioux</file>
+			</assetreference>
+			<attach a="nlight" frombone="ATTACHPOINT" tobone="bone_teepee08" syncanims="0"/>
+			<attach a="nlight" frombone="ATTACHPOINT" tobone="bone_teepee09" syncanims="0"/>
+			<attach a="nlight" frombone="ATTACHPOINT" tobone="bone_teepee10" syncanims="0"/>
+			<attach a="nlight" frombone="ATTACHPOINT" tobone="bone_teepee13" syncanims="0"/>
+			<attach a="nlight" frombone="ATTACHPOINT" tobone="bone_teepee14" syncanims="0"/>
+		</component>
+		<anim>
+			Idle
+			<component>lakota_night_lights</component>
+		</anim>
+	</attachment>
+	<attachment>
+		lakota_workstation
+		<component>
+			lakota_workstation
+			<assetreference type="GrannyModel">
+				<file>homecity\home_city_props\lakota_workstation\lakota_workstation</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>lakota_workstation</component>
+		</anim>
+	</attachment>
+	<attachment>
+		prairie_grass
+		<component>
+			sioux_tree
+			<assetreference type="CompositeModel">
+				<file>homecity\sioux\trees\prairie_grass</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>sioux_tree</component>
+		</anim>
+	</attachment>
+	<attachment>
+		the_ground
+		<component>
+			the_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_ground\sioux_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>the_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_ground
+		<component>
+			the_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_ground\distant_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>the_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sioux_trees
+		<component>
+			sioux_tree
+			<assetreference type="CompositeModel">
+				<file>homecity\sioux\trees\sioux_trees</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>sioux_tree</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sioux_props_01
+		<component>
+			props1
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_props\sx_props\sx_props01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>props1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		vegetation
+		<component>
+			sioux_tree
+			<assetreference type="CompositeModel">
+				<file>homecity\sioux\trees\vegetation</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>sioux_tree</component>
+		</anim>
+	</attachment>
+	<attachment>
+		corral
+		<component>
+			sx_corral
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_props\sioux_hc_corral\sioux_hc_corral</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>sx_corral</component>
+		</anim>
+	</attachment>
+	<attachment>
+		sioux_props_02
+		<component>
+			props2
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_props\sx_props\sx_props02</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>props2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		stretcher
+		<component>
+			empty_stretcher
+			<assetreference type="GrannyModel">
+				<file>homecity\sioux\sioux_props\stretcher\stretcher</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>empty_stretcher</component>
+		</anim>
+	</attachment>
+	<component>
+		ground
+		<assetreference type="GrannyModel">
+			<file>homecity\sioux\hc_sioux</file>
+		</assetreference>
+		<attach a="fire_main" frombone="ATTACHPOINT" tobone="bone_fire" syncanims="0"/>
+		<attach a="teepe" frombone="ATTACHPOINT" tobone="bone_teepee01" syncanims="0"/>
+		<attach a="night_lights" frombone="bone_main" tobone="bone_centered" syncanims="0"/>
+		<attach a="the_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="distant_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="sioux_trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="sioux_props_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="vegetation" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="prairie_grass" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="corral" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="sioux_props_02" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="stretcher" frombone="ATTACHPOINT" tobone="bone_stretcher" syncanims="0"/>
+		<attach a="stretcher" frombone="ATTACHPOINT" tobone="bone_stretcher01" syncanims="0"/>
+		<attach a="settlement_large" frombone="ATTACHPOINT" tobone="bone_teepee02" syncanims="0"/>
+		<attach a="settlement_large" frombone="ATTACHPOINT" tobone="bone_teepee03" syncanims="0"/>
+		<attach a="tent" frombone="ATTACHPOINT" tobone="bone_teepee04" syncanims="0"/>
+		<attach a="settlement_large" frombone="ATTACHPOINT" tobone="bone_teepee05" syncanims="0"/>
+		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee06" syncanims="0"/>
+		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee07" syncanims="0"/>
+		<attach a="WarSettlement" frombone="ATTACHPOINT" tobone="bone_teepee08" syncanims="0"/>
+		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee09" syncanims="0"/>
+		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee10" syncanims="0"/>
+		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee11" syncanims="0"/>
+		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee12" syncanims="0"/>
+		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee13" syncanims="0"/>
+		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee14" syncanims="0"/>
+		<attach a="sharktooth" frombone="ATTACHPOINT" tobone="bone_dogpath_01" syncanims="0"/>
+		<attach a="sharktooth" frombone="ATTACHPOINT" tobone="bone_dogpath_02" syncanims="0"/>
+		<attach a="corral" frombone="ATTACHPOINT" tobone="bone_centered" syncanims="0"/>
+		<attach a="pirates_horse" frombone="ATTACHPOINT" tobone="bone_stretcher" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>ground</component>
+	</anim>
 </animfile>

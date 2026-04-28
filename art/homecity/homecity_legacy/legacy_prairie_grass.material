@@ -1,0 +1,28 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\homecity_legacy\textures\grass"/>
+			<texture name="Normals" override="homecity\iroquois\iro_grass_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\homecity_legacy\textures\grass_2"/>
+			<texture name="Normals" override="homecity\iroquois\iro_grass_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatB">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\homecity_legacy\textures\prairie_grass"/>
+			<texture name="Normals" override="homecity\iroquois\iro_grass_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\homecity_legacy\textures\prairie_grass_2"/>
+			<texture name="Normals" override="homecity\iroquois\iro_grass_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

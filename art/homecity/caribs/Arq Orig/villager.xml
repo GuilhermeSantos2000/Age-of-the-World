@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<definebone>pirogue1</definebone>
+	<definebone>pirogue2</definebone>
+	<definebone>pirogue3</definebone>
+	<attachment>
+		villager
+		<include>homecity\caribs\villagerunit.xml</include>
+	</attachment>
+	<attachment>
+		pirogue
+		<include>units\naval\pirogue\pirogue.xml</include>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\caribs\villagerAttachment_Model</file>
+		</assetreference>
+		<attach a="villager" frombone="MASTER" tobone="ashanti_prop" syncanims="1"/>
+		<attach a="pirogue" frombone="MASTER" tobone="pirogue1" syncanims="1"/>
+		<attach a="pirogue" frombone="MASTER" tobone="pirogue2" syncanims="1"/>
+		<attach a="pirogue" frombone="MASTER" tobone="pirogue3" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

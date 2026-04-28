@@ -7,13 +7,38 @@
 			<texture name="Masks" override="units\spc\bolivar\textures\bolivar_igc_mata_masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\santander"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\bolivar_igc_mata_2_basecolor"/>
 			<texture name="Normals" override="units\spc\bolivar\textures\bolivar_igc_mata_normals"/>
 			<texture name="Masks" override="units\spc\bolivar\textures\bolivar_igc_mata_masks"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="BaseColor" override="homecity\Ambassadors\santacruz"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\bolivar_igc_mata_3_basecolor"/>
 			<texture name="Normals" override="units\spc\bolivar\textures\bolivar_igc_mata_normals"/>
+			<texture name="Masks" override="units\spc\bolivar\textures\bolivar_igc_mata_masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\hc_politicians\bolivar_igc_mata_4_basecolor"/>
+			<texture name="Normals" override="units\spc\bolivar\textures\bolivar_igc_mata_normals"/>
+			<texture name="Masks" override="units\spc\bolivar\textures\bolivar_igc_mata_masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\hc_politicians\bolivar_igc_mata_5_basecolor"/>
+			<texture name="Normals" override="units\spc\bolivar\textures\bolivar_igc_mata_normals"/>
+			<texture name="Masks" override="units\spc\bolivar\textures\bolivar_igc_mata_masks"/>
+		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="homecity\hc_politicians\bolivar_igc_mata_6_basecolor"/>
+			<texture name="Normals" override="homecity\hc_politicians\bolivar_igc_mata_6_normals"/>
+			<texture name="Masks" override="units\spc\bolivar\textures\bolivar_igc_mata_masks"/>
+		</parameters>
+		<parameters variant="6">
+			<texture name="BaseColor" override="homecity\hc_politicians\bolivar_igc_mata_7_basecolor"/>
+			<texture name="Normals" override="homecity\hc_politicians\bolivar_igc_mata_6_normals"/>
+			<texture name="Masks" override="units\spc\bolivar\textures\bolivar_igc_mata_masks"/>
+		</parameters>
+		<parameters variant="7">
+			<texture name="BaseColor" override="homecity\hc_politicians\bolivar_igc_mata_8_basecolor"/>
+			<texture name="Normals" override="homecity\hc_politicians\bolivar_igc_mata_6_normals"/>
 			<texture name="Masks" override="units\spc\bolivar\textures\bolivar_igc_mata_masks"/>
 		</parameters>
 	</submaterial>

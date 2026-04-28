@@ -1,0 +1,66 @@
+<animfile>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\spc\elizabeth_ramsey\elizabeth_ramsey</file>
+		</assetreference>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture>shadows_selections\shadow_circle_32x32</texture>
+			<selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture>
+			<width>1.0</width>
+			<height>1.0</height>
+		</decal>
+	</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Walk
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_walkA</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.30</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.80</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		KneelIdle
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_kneel_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		KneelTalk2Sec
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_kneel_talk2sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Talk2Sec
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk_angry</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Talk1Sec
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_talk1sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		KneelTalk4Sec
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_kneel_talk4sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

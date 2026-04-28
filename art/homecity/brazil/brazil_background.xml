@@ -1,0 +1,24 @@
+<!-- converted from XMB to XML -->
+
+<animfile>
+	<component>
+		background
+		<notshadowcaster/>
+		<logic type="Variation">
+			<variationid0>
+			<assetreference type="GrannyModel">
+					<file>homecity\brazil\brazil_homecity_background</file>
+				</assetreference>
+			</variationid0>
+			<variationid1>
+				<assetreference type="GrannyModel">
+					<file>homecity\brazil\brazil_homecity_background2</file>
+				</assetreference>
+			</variationid1>
+		</logic>
+	</component>
+	<anim>
+		Idle
+		<component>background</component>
+	</anim>
+</animfile>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		Huts
+		<assetreference type="GrannyModel">
+			<file>homecity\cherokee\props\huts\huts</file>
+			<materialvariant index="1"/>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>Huts</component>
+	</anim>
+</animfile>

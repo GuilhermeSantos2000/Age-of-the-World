@@ -7,12 +7,12 @@
 			<texture name="Masks" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\kanyenke_old_native_inuit"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_kanyenke_old_mata_Inuit_Chief_BaseColor"/>
 			<texture name="Normals" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_normals"/>
 			<texture name="Masks" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_masks"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="BaseColor" override="homecity\Ambassadors\kanyenke_old_native"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_kanyenke_old_mata_2_BaseColor"/>
 			<texture name="Normals" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_normals"/>
 			<texture name="Masks" override="units\spc\kanyenke_old\textures\igc_kanyenke_old_mata_masks"/>
 		</parameters>

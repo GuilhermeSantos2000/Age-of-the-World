@@ -1,0 +1,9 @@
+<composite>
+	<!-- Wall Left -->
+	<object>
+		<model>buildings\inuit_sentry_post\insuksuk_age2</model>
+		<translation>-5,0,-35</translation>
+		<rotation>0,-180,0</rotation>
+		<scale>2.5,2.5,2.5</scale>
+	</object>
+</composite>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material>
+	<submaterial name="mata">
+		<materialdef name="parallax_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\cherokee\shaman_proto\textures\shaman_proto_mata_basecolor"/>
+			<texture name="Normals" override="homecity\cherokee\shaman_proto\textures\shaman_proto_mata_normals"/>
+			<texture name="Masks" override="homecity\cherokee\shaman_proto\textures\shaman_proto_mata_masks"/>
+			<float name="CutoutThreshold" override="1.1300"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="parallax_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\cherokee\shaman_proto\textures\shaman_proto_matb_basecolor"/>
+			<texture name="Normals" override="homecity\cherokee\shaman_proto\textures\shaman_proto_matb_normals"/>
+			<texture name="Masks" override="homecity\cherokee\shaman_proto\textures\shaman_proto_matb_masks"/>
+			<float name="CutoutThreshold" override="1.3800"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,118 @@
+<animfile>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\spc\john_black\john_black</file>
+		</assetreference>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture>
+			<selectedtexture>shadows_selections\selection_oval_64x128</selectedtexture>
+			<width>1.0</width>
+			<height>1.0</height>
+		</decal>
+	</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Walk
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\IGC_jog</file>
+			<tag type="FootstepLeft" footprinttype="HumanRight">0.75</tag>
+			<tag type="FootstepRight" footprinttype="HumanLeft">0.20</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.13</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.67</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		KneelIdle
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_kneel_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		KneelTalk2Sec
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_kneel_talk2sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Talk2Sec
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_talk2sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Talk1Sec
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_talk1sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		KneelTalk4Sec
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\john_black_kneel_talk4sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		pointRightForward
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\IGC_point_righthand_ahead</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		pointLeftForward
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\IGC_point_lefthand_ahead</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		pointRightSide
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\IGC_point_righthand_side</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		pointLeftSide
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\IGC_point_lefthand_side</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Run
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\IGC_run</file>
+			<tag type="FootstepLeft" footprinttype="HumanRight">0.75</tag>
+			<tag type="FootstepRight" footprinttype="HumanLeft">0.20</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.13</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.67</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Jog
+		<assetreference type="GrannyAnim">
+			<file>units\spc\john_black\IGC_jog</file>
+			<tag type="FootstepLeft" footprinttype="HumanRight">0.75</tag>
+			<tag type="FootstepRight" footprinttype="HumanLeft">0.20</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.13</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.67</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

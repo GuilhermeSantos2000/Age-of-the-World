@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\marine\textures\marine_officer_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\marine\textures\marine_officer_matA_Normals"/>
+			<texture name="Masks" override="units\spc\marine\textures\marine_officer_matA_Masks"/>
+			<texture name="Details" override="units\spc\marine\textures\marine_officer_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

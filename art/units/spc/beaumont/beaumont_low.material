@@ -7,8 +7,13 @@
 			<texture name="Masks" override="units\spc\beaumont\textures\igc_beaumont_mata_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\beaumont_coureur"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_beaumont_mata_2_BaseColor"/>
 			<texture name="Normals" override="units\spc\beaumont\textures\igc_beaumont_mata_Normals"/>
+			<texture name="Masks" override="units\spc\beaumont\textures\igc_beaumont_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_beaumont_3_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\igc_beaumont_3_mata_Normals"/>
 			<texture name="Masks" override="units\spc\beaumont\textures\igc_beaumont_mata_Masks"/>
 		</parameters>
 	</submaterial>
@@ -20,8 +25,13 @@
 			<texture name="Masks" override="units\spc\beaumont\textures\igc_beaumont_mata_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\beaumont_coureur"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_beaumont_mata_2_BaseColor"/>
 			<texture name="Normals" override="units\spc\beaumont\textures\igc_beaumont_mata_Normals"/>
+			<texture name="Masks" override="units\spc\beaumont\textures\igc_beaumont_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_beaumont_3_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\igc_beaumont_3_mata_Normals"/>
 			<texture name="Masks" override="units\spc\beaumont\textures\igc_beaumont_mata_Masks"/>
 		</parameters>
 	</submaterial>

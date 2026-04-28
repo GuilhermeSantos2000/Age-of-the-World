@@ -1,0 +1,15 @@
+<animfile>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\asians\spc\arsonist\arsonist_hp</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\asians\igc\arsonist\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

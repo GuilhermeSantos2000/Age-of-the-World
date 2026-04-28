@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout"/>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\brock\textures\spc_brock_rider_mata_BaseColor"/>
+      <texture name="Normals" override="units\spc\brock\textures\spc_brock_rider_mata_Normals"/>
+      <texture name="Masks" override="units\spc\brock\textures\spc_brock_rider_mata_Masks"/>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\revolution\san_martin\textures\san_martin_rider_mata_BaseColor"/>
+      <texture name="Normals" override="units\revolution\san_martin\textures\san_martin_rider_mata_Normals"/>
+      <texture name="Masks" override="units\revolution\san_martin\textures\san_martin_rider_mata_Masks"/>
+      <texture name="Details" override="units\revolution\san_martin\textures\san_martin_rider_mata_Details"/>
+    </parameters>
+  </submaterial>
+</material>

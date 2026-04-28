@@ -1,0 +1,26 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\chayton\textures\horse_chayton_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\chayton\textures\horse_chayton_mata_normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\horse_chayton_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\chayton\textures\horse_chayton_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\chayton\textures\horse_chayton_mata_normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\horse_chayton_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\chayton\textures\horse_chayton_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\chayton\textures\horse_chayton_mata_normals"/>
+			<texture name="Masks" override="units\spc\chayton\textures\horse_chayton_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

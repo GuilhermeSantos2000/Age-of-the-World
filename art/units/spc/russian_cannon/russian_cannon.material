@@ -1,0 +1,45 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\russian_cannon\textures\russian_cannon_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\russian_cannon\textures\russian_cannon_mata_Normals"/>
+			<texture name="Masks" override="units\spc\russian_cannon\textures\russian_cannon_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\russian_cannon\textures\russian_cannon_guy_matD_BaseColor"/>
+			<texture name="Normals" override="units\spc\russian_cannon\textures\russian_cannon_guy_matD_Normals"/>
+			<texture name="Masks" override="units\spc\russian_cannon\textures\russian_cannon_guy_matD_Masks"/>
+			<texture name="Details" override="units\spc\russian_cannon\textures\russian_cannon_guy_matD_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\russian_cannon\textures\russian_cannon_guy_matC_BaseColor"/>
+			<texture name="Normals" override="units\spc\russian_cannon\textures\russian_cannon_guy_matC_Normals"/>
+			<texture name="Masks" override="units\spc\russian_cannon\textures\russian_cannon_guy_matC_Masks"/>
+			<texture name="Details" override="units\spc\russian_cannon\textures\russian_cannon_guy_matC_Details"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\russian_cannon\textures\cannon_brush_matD_BaseColor"/>
+			<texture name="Normals" override="units\spc\russian_cannon\textures\cannon_brush_matD_Normals"/>
+			<texture name="Masks" override="units\spc\russian_cannon\textures\cannon_brush_matD_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\russian_cannon\textures\cannon_loader_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\russian_cannon\textures\cannon_loader_matA_Normals"/>
+			<texture name="Masks" override="units\spc\russian_cannon\textures\cannon_loader_matA_Masks"/>
+			<texture name="Details" override="units\spc\russian_cannon\textures\cannon_loader_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

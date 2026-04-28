@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="granny_legacy\water_nocolor"/>
+		<parameters>
+			<vector4 name="Water Color" override="0.433, 0.370, 0.329, 1.000"/>
+			<float name="FFT Displace" override="0.2430"/>
+			<float name="TexScale" override="4.0160"/>
+			<float name="Reflection Normal" override="0.5060"/>
+		</parameters>
+	</submaterial>
+</material>

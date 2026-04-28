@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>
+		man
+		<include>units\infantry\inuit_tag_team\man.xml</include>
+	</attachment>
+	<attachment>
+		wolf
+		<include>units\infantry\inuit_tag_team\wolf.xml</include>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\infantry\inuit_tag_team\manAttachment_Model</file>
+		</assetreference>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture isfakeshadow="1">shadows_selections\shadow_circle_64x64</texture>
+			<selectedtexture>shadows_selections\selection_oval_32x64</selectedtexture>
+			<width>3.0</width>
+			<height>2.50</height>
+			<zoffset>-0.20</zoffset>
+		</decal>
+		<attach a="wolf" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="man" frombone="MASTER" tobone="ashanti_prop" syncanims="1"/>
+	</component>
+	<anim>
+		Charge_idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\explorer\idle_explorer_A</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="muskets" frombone="Bip01_AttachRt" tobone="bip01 Prop1" syncanims="0"/>
+	</anim>
+</animfile>

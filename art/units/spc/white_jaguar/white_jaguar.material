@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\white_jaguar\textures\white_jaguar_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\white_jaguar\textures\white_jaguar_matA_Normals"/>
+			<texture name="Masks" override="units\spc\white_jaguar\textures\white_jaguar_matA_Masks"/>
+			<texture name="Details" override="units\spc\white_jaguar\textures\white_jaguar_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

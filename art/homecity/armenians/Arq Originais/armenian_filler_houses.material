@@ -1,0 +1,54 @@
+<material>
+	<submaterial name="matb">
+		<materialdef name="default_emissive_advanced"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_matb_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_matb_normals"/>
+			<texture name="Masks" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_matb_masks"/>
+			<texture name="Emissive" override="homecity\american\american_filler_buildings\textures\american_fillerhouse_matb_emissive"/>
+			<vector4 name="EmissiveColor" override="0.728, 0.421, 0.232, 1.000"/>
+			<float name="EmissiveIntensity" override="0.5200"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_emissive_advanced"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\american\american_filler_buildings\textures\american_filler_buildings_matc_basecolor"/>
+			<texture name="Normals" override="homecity\american\american_filler_buildings\textures\american_filler_buildings_matc_normals"/>
+			<texture name="Masks" override="homecity\american\american_filler_buildings\textures\american_filler_buildings_matc_masks"/>
+			<texture name="Emissive" override="homecity\american\american_filler_buildings\textures\american_filler_buildings_matc_emissive"/>
+			<float name="EmissiveIntensity" override="0.4900"/>
+			<vector4 name="EmissiveColor" override="0.883, 0.678, 0.410, 1.000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_emissive_advanced"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\buildings_east\building_generic_eastern_02\textures\building_generic_eastern_02_mata_basecolor"/>
+			<texture name="Normals" override="homecity\buildings_east\building_generic_eastern_02\textures\building_generic_eastern_02_mata_normals"/>
+			<texture name="Masks" override="homecity\buildings_east\building_generic_eastern_02\textures\building_generic_eastern_02_mata_masks"/>
+			<texture name="Emissive" override="homecity\american\american_filler_buildings\textures\building_generic_eastern_02_mata_emissive"/>
+			<float name="EmissiveIntensity" override="0.4900"/>
+			<vector4 name="EmissiveColor" override="0.899, 0.578, 0.299, 1.000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mata">
+		<materialdef name="default_emissive_advanced"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_mata_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_mata_normals"/>
+			<texture name="Masks" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_mata_masks"/>
+			<texture name="Emissive" override="homecity\american\american_filler_buildings\textures\american_fillerhouse_mata_emissive"/>
+			<float name="EmissiveIntensity" override="0.5200"/>
+			<vector4 name="EmissiveColor" override="0.809, 0.571, 0.239, 1.000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_normals"/>
+			<texture name="Masks" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

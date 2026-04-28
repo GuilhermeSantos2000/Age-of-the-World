@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\props\pelt_stretcher\textures\pelt_stretcher_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatB">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\props\props\textures\iro_jar1"/>
+			<texture name="Normals" override="homecity\iroquois\props\props\textures\iro_jar1_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

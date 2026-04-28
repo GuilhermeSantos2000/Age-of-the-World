@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		mosque
+		<assetreference type="GrannyModel">
+			<file>homecity\egyptians\pyramid3_model</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>mosque</component>
+	</anim>
+</animfile>

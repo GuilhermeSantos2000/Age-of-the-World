@@ -1,0 +1,6 @@
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>sentrypost<include>buildings\tupi_sentry_post\tupi_sentry_post.xml</include></attachment>
+	<component>attachment<assetreference type="GrannyModel"><file>homecity\tupi\postAttachment1_Model</file></assetreference><attach a="sentrypost" frombone="MASTER" tobone="ashanti_prop" syncanims="1"></attach></component>
+	<anim>Idle<component>attachment</component></anim>
+</animfile>

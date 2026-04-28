@@ -1,0 +1,48 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\nate_black\textures\nate_black_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\nate_black_duster_mata_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\nate_black_duster_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\nate_black\textures\nate_black_duster_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\nate_black_duster_mata_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\nate_black_duster_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\nate_black_mata_Calusa_Warrior_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\nate_black_duster_mata_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\nate_black_duster_mata_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\hc_politicians\nate_black_mata_Egyptian_Market_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\nate_black_mata_Egyptian_Market_"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\nate_black_duster_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\nate_black\textures\nate_black_matB_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\nate_black_matB_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\nate_black_matB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\nate_black\textures\nate_black_matB_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\nate_black_matB_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\nate_black_matB_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\spc\nate_black\textures\nate_black_matB_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\nate_black_matB_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\nate_black_matB_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="units\spc\nate_black\textures\nate_black_matB_BaseColor"/>
+			<texture name="Normals" override="units\spc\nate_black\textures\nate_black_matB_Normals"/>
+			<texture name="Masks" override="units\spc\nate_black\textures\nate_black_matB_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

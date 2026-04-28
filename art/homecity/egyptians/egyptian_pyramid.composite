@@ -1,0 +1,14 @@
+<composite>
+	<!-- <object> -->
+		<!-- <model>buildings\egyptian_monument\nubian_pyramid\nubian_pyramid</model> -->
+		<!-- <translation>-70,-2,-60</translation> -->
+		<!-- <rotation>0,90,0</rotation> -->
+		<!-- <scale>3,3,3</scale> -->
+	<!-- </object> -->
+	<object>
+		<model>buildings\egyptian_monument\giza_pyramid\giza_pyramid</model>
+		<translation>-120,-2,10</translation>
+		<rotation>0,90,0</rotation>
+		<scale>3,3,3</scale>
+	</object>
+</composite>

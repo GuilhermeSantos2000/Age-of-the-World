@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\sultan_malik\textures\sultan_malik_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\sultan_malik\textures\sultan_malik_matA_Normals"/>
+			<texture name="Masks" override="units\spc\sultan_malik\textures\sultan_malik_matA_Masks"/>
+			<texture name="Details" override="units\spc\sultan_malik\textures\sultan_malik_matA_Details"/>
+		</parameters>
+	</submaterial>
+</material>

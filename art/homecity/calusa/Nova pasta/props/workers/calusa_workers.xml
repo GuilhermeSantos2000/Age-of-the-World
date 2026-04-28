@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_worker1</definebone>
+	<definebone>bone_worker2</definebone>
+	<definebone>bone_worker3</definebone>
+	<definebone>bone_worker4</definebone>
+	<definebone>bone_worker5</definebone>
+	<definebone>bone_worker6</definebone>
+	<attachment>
+		female_worker
+		<include>homecity\calusa\props\workers\worker_female.xml</include>
+	</attachment>
+	<attachment>
+		male_worker
+		<include>homecity\calusa\props\workers\worker_male.xml</include>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>homecity\calusa\props\workers\attachment2_Model</file>
+		</assetreference>
+		<attach a="male_worker" frombone="MASTER" tobone="bone_worker1" syncanims="1"/>
+		<attach a="female_worker" frombone="MASTER" tobone="bone_worker2" syncanims="1"/>
+		<attach a="male_worker" frombone="MASTER" tobone="bone_worker3" syncanims="1"/>
+		<attach a="female_worker" frombone="MASTER" tobone="bone_worker4" syncanims="1"/>
+		<attach a="male_worker" frombone="MASTER" tobone="bone_worker5" syncanims="1"/>
+		<attach a="female_worker" frombone="MASTER" tobone="bone_worker6" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>ModelComp</component>
+	</anim>
+</animfile>

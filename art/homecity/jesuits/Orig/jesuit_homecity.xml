@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>town_center</definebone>
+	<definebone>school</definebone>
+	<definebone>lady</definebone>
+	<definebone>stables</definebone>
+	<definebone>guy</definebone>
+	<definebone>sentry1</definebone>
+	<definebone>sentry2</definebone>
+	<definebone>tree1</definebone>
+	<definebone>tree2</definebone>
+	<definebone>tree3</definebone>
+	<definebone>tree4</definebone>
+	<definebone>tree5</definebone>
+	<definebone>tree6</definebone>
+	<definebone>tree7</definebone>
+	<definebone>tree8</definebone>
+	<definebone>tree9</definebone>
+	<definebone>tree10</definebone>
+	<definebone>tree11</definebone>
+	<definebone>tree12</definebone>
+	<definebone>tree13</definebone>
+	<definebone>tree14</definebone>
+	<definebone>tree15</definebone>
+	<definebone>tree16</definebone>
+	<definebone>tree17</definebone>
+	<definebone>tree18</definebone>
+	<definebone>tree19</definebone>
+	<definebone>tree20</definebone>
+	<definebone>tree21</definebone>
+	<definebone>tree22</definebone>
+	<definebone>tree23</definebone>
+	<definebone>tree24</definebone>
+	<definebone>tree25</definebone>
+	<definebone>tree26</definebone>
+	<definebone>tree27</definebone>
+	<definebone>tree28</definebone>
+	<definebone>tree29</definebone>
+	<definebone>tree30</definebone>
+	<definebone>tree31</definebone>
+	<definebone>tree32</definebone>
+	<definebone>tree33</definebone>
+	<attachment>
+		falling leaves
+		<component>
+			falling leaves
+			<notshadowcaster/>
+			<assetreference type="popcornFx">
+				<file>objects\fallingLeaves_maple.pkfx</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>falling leaves</component>
+		</anim>
+	</attachment>
+	<attachment>
+		guy
+		<include>buildings\native_settlement\sm_jesuit_guy.xml</include>
+	</attachment>
+	<attachment>
+		lady
+		<include>buildings\native_settlement\sm_jesuit_lady.xml</include>
+	</attachment>
+	<attachment>
+		sentries
+		<include>buildings\native_settlement\praying_grounds\praying_grounds.xml</include>
+	</attachment>
+	<attachment>
+		stables
+		<include>buildings\native_settlement\jesuit_stables\jesuit_stables.xml</include>
+	</attachment>
+	<attachment>
+		town_center
+		<include>homecity\jesuits\jesuit_man.xml</include>
+	</attachment>
+	<attachment>
+		tree
+		<component>
+			tree
+			<assetreference type="GrannyModel">
+				<file>terrain\trees\tree_fir_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>tree</component>
+		</anim>
+	</attachment>
+	<attachment>
+		treered
+		<component>
+			treered
+			<assetreference type="GrannyModel">
+				<file>terrain\trees\tree_maple_a</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>treered</component>
+		</anim>
+	</attachment>
+	<attachment>
+		school
+		<component>
+			school
+			<assetreference type="GrannyModel">
+				<file>buildings\native_settlement\jesuit_school_01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>school</component>
+		</anim>
+	</attachment>
+	<attachment>
+		well
+		<component>
+			well
+			<assetreference type="GrannyModel">
+				<file>homecity\jesuits\well</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>well</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_ground
+		<component>
+			distant_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\jesuits\distant_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>distant_ground</component>
+		</anim>
+	</attachment>
+	<attachment>
+		distant_ground2
+		<component>
+			distant_ground2
+			<assetreference type="GrannyModel">
+				<file>homecity\jesuits\distant_ground2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>distant_ground2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		jesuit_ground
+		<component>
+			jesuit_ground
+			<assetreference type="GrannyModel">
+				<file>homecity\jesuits\jesuit_ground</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>jesuit_ground</component>
+		</anim>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\jesuits\attachment_Model</file>
+		</assetreference>
+		<attach a="distant_ground" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="distant_ground2" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="jesuit_ground" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="well" frombone="MASTER" tobone="MASTER" syncanims="1"/>
+		<attach a="town_center" frombone="MASTER" tobone="town_center" syncanims="1"/>
+		<attach a="school" frombone="MASTER" tobone="school" syncanims="1"/>
+		<attach a="lady" frombone="MASTER" tobone="lady" syncanims="1"/>
+		<attach a="guy" frombone="MASTER" tobone="guy" syncanims="1"/>
+		<attach a="stables" frombone="MASTER" tobone="stables" syncanims="1"/>
+		<attach a="sentries" frombone="MASTER" tobone="sentry1" syncanims="1"/>
+		<attach a="sentries" frombone="MASTER" tobone="sentry2" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree1" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree2" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree3" syncanims="1"/>
+		<attach a="treered" frombone="MASTER" tobone="tree4" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree5" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree6" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree7" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree8" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree9" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree10" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree11" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree12" syncanims="1"/>
+		<attach a="treered" frombone="MASTER" tobone="tree13" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree14" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree15" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree16" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree17" syncanims="1"/>
+		<attach a="treered" frombone="MASTER" tobone="tree18" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree19" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree20" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree21" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree22" syncanims="1"/>
+		<attach a="treered" frombone="MASTER" tobone="tree23" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree24" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree25" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree26" syncanims="1"/>
+		<attach a="treered" frombone="MASTER" tobone="tree27" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree28" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree29" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree30" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree31" syncanims="1"/>
+		<attach a="treered" frombone="MASTER" tobone="tree32" syncanims="1"/>
+		<attach a="tree" frombone="MASTER" tobone="tree33" syncanims="1"/>
+		<attach a="falling leaves" frombone="MASTER" tobone="tree4" syncanims="1"/>
+		<attach a="falling leaves" frombone="MASTER" tobone="tree13" syncanims="1"/>
+		<attach a="falling leaves" frombone="MASTER" tobone="tree18" syncanims="1"/>
+		<attach a="falling leaves" frombone="MASTER" tobone="tree23" syncanims="1"/>
+		<attach a="falling leaves" frombone="MASTER" tobone="tree27" syncanims="1"/>
+		<attach a="falling leaves" frombone="MASTER" tobone="tree32" syncanims="1"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

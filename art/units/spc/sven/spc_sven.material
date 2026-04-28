@@ -1,0 +1,28 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\sven\textures\igc_sven_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\sven\textures\igc_sven_mata_Normals"/>
+			<texture name="Masks" override="units\spc\sven\textures\igc_sven_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_sven_mata_2_basecolor"/>
+			<texture name="Normals" override="units\spc\sven\textures\igc_sven_mata_normals"/>
+			<texture name="Masks" override="units\spc\sven\textures\igc_sven_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\sven\textures\igc_sven_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\sven\textures\igc_sven_mata_Normals"/>
+			<texture name="Masks" override="units\spc\sven\textures\igc_sven_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_sven_mata_2_basecolor"/>
+			<texture name="Normals" override="units\spc\sven\textures\igc_sven_mata_Normals"/>
+			<texture name="Masks" override="units\spc\sven\textures\igc_sven_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

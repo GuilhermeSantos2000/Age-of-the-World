@@ -1,0 +1,48 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_BaseColor"/>
+			<texture name="Normals" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Normals"/>
+			<texture name="Masks" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Masks"/>
+			<texture name="Details" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_nonahkee_matA_af_woman_BaseColor"/>
+			<texture name="Normals" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Normals"/>
+			<texture name="Masks" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Masks"/>
+			<texture name="Details" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Details"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_BaseColor"/>
+			<texture name="Normals" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Normals"/>
+			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_BaseColor"/>
+			<texture name="Normals" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Normals"/>
+			<texture name="Masks" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Masks"/>
+			<texture name="Details" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Details"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\igc_nonahkee_matA_af_woman_BaseColor"/>
+			<texture name="Normals" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Normals"/>
+			<texture name="Masks" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Masks"/>
+			<texture name="Details" override="animation_library\SPC\nonahkee\textures\nonahkee_heal_model_mata_Details"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="units\spc\nonahkee\textures\igc_nonahkee_matA_BaseColor"/>
+			<texture name="Normals" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Normals"/>
+			<texture name="Masks" override="units\spc\nonahkee\textures\igc_nonahkee_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

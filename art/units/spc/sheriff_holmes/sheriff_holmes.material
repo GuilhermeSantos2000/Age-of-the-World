@@ -1,0 +1,56 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\sheriff_holmes\textures\sheriff_holmes_mata_basecolor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_mata_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\hc_politicians\sheriff_holmes_mata_2_basecolor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_mata_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_mata_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\hc_politicians\sheriff_holmes_mata_3_BaseColor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_mata_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_basecolor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_basecolor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_basecolor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matb_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_basecolor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_basecolor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_basecolor"/>
+			<texture name="Normals" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_normals"/>
+			<texture name="Masks" override="units\spc\sheriff_holmes\textures\sheriff_holmes_matc_masks"/>
+		</parameters>
+	</submaterial>
+</material>

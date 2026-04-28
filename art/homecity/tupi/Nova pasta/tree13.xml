@@ -1,0 +1,6 @@
+<animfile>
+	<definebone>ashanti_prop</definebone>
+	<attachment>backtrees<component>backtrees<assetreference type="GrannyModel"><file>terrain\trees\tree_kapok_a</file></assetreference></component><anim>Idle<component>backtrees</component></anim></attachment>
+	<component>attachment<assetreference type="GrannyModel"><file>homecity\tupi\treeAttachment13_Model</file></assetreference><attach a="backtrees" frombone="MASTER" tobone="ashanti_prop" syncanims="1"></attach></component>
+	<anim>Idle<component>attachment</component></anim>
+</animfile>
