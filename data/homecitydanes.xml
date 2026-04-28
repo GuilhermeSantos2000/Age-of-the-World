@@ -611,7 +611,6 @@
       <prereqtech>HCDanishShipJyllaenders1</prereqtech>
       <age>3</age>
       <displayunitcount>6</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>HCDanishShipJyllaenders3</name>

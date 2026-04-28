@@ -951,11 +951,12 @@ void initArrays(void)
    }   
    else if (cMyCiv == cCivDanes)
    {
-      gMilitaryBuildings = xsArrayCreateInt(4, -1, "Military Buildings");
+      gMilitaryBuildings = xsArrayCreateInt(5, -1, "Military Buildings");
       xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeBarracks);
       xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeStable);
       xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeArtilleryDepot);
       xsArraySetInt(gMilitaryBuildings, 3, cUnitTypedeTavern);
+      xsArraySetInt(gMilitaryBuildings, 4, cUnitTypeDanishChurch);
    }
    else
    {
