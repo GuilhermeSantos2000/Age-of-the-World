@@ -5840,7 +5840,7 @@
 		<string _locid="605163" symbol="cStringCommand">Builds a Sentry Tower in this socket.</string>
 		<string _locid="605164" symbol="cStringCommand">Builds a Nakh Tower in this socket.</string>
 		<string _locid="605165">Transforms into a defensive building.</string>
-		<string _locid="602766">Light Post Socket</string>
+		<string _locid="605166">Light Post Socket</string>
 		<string _locid="605167">Sentry Post Socket</string>
 		<string _locid="605168">Insuksuk Socket</string>
 		<string _locid="605169">Palenque Tower Socket</string>

@@ -66626,4 +66626,9 @@
       <damagebonus type="AbstractLightInfantry">0.600000</damagebonus>
     </protoaction>
   </unit>
+  <unit id="6810" name="AmericanVillagerIcon">
+    <dbid>10810</dbid>
+    <icon>resources\art\units\americanpioneer_icon.png</icon>
+    <portraiticon>resources\art\units\americanpioneer_portrait.png</portraiticon>
+  </unit>
 </protomods>

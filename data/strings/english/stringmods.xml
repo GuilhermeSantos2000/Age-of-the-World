@@ -3071,7 +3071,7 @@
         <string _locid="602379">7 Charrúan travelers and 30% cheaper buildings</string>
         <string _locid="602380">Wild Rubia Gallega cows that the Charrúa can hunt for an unlimited supply of food. Their build limit is 5 per each Pasture you currently have.</string>
         <string _locid="602381">Missionary</string>
-        <string _locid="602382">Jesuit Missionary</string>
+        <string _locid="602382">VIL Missionary</string>
         <string _locid="602383">Unique Jesuit Villager that constructs buildings and gathers resources, has no ranged attack but can (slowly) heal nearby injured units.</string>
         <string _locid="602384">Jesuit research building that trains Mission Builders and researchs techs from tribes you've established a mission with.</string>
         <string _locid="602385">Jesuit Research Building</string>
@@ -5840,7 +5840,7 @@
 		<string _locid="605163" symbol="cStringCommand">Builds a Sentry Tower in this socket.</string>
 		<string _locid="605164" symbol="cStringCommand">Builds a Nakh Tower in this socket.</string>
 		<string _locid="605165">Transforms into a defensive building.</string>
-		<string _locid="602766">Light Post Socket</string>
+		<string _locid="605166">Light Post Socket</string>
 		<string _locid="605167">Sentry Post Socket</string>
 		<string _locid="605168">Insuksuk Socket</string>
 		<string _locid="605169">Palenque Tower Socket</string>
@@ -6701,6 +6701,9 @@
 		<string _locid="605924">Skiløper</string>
 		<string _locid="605925">MERC Skiløper</string>
 		<string _locid="605926">Norwegian skirmisher mercenary. Good against infantry.</string>
+		<string _locid="605927">Pioneer</string>
+		<string _locid="605928">VIL Pioneer</string>
+		<string _locid="605929">American villager that constructs buildings and gathers resources. Gathers from resource crates particularly fast.</string>
 		
 	
 </Language>
