@@ -18,7 +18,6 @@
     <tech row="0" page="1" column="4">TradingCenter</tech>
     <tech row="0" page="1" column="2">TupiHCBlockadeNative</tech>
     <tech row="0" page="1" column="2">TupiSpiesNative</tech>
-    <tech row="0" page="1" column="2">CaucasianBlueRoofs</tech>
 	<tech row="0" page="2" column="0">BigCaribsScoutingParty</tech>
 	<tech row="0" page="2" column="0">BigCaribsRaidingParty</tech>
 	<tech row="0" page="2" column="0">BigCaribsWarParty</tech>
@@ -2073,6 +2072,9 @@
     <train row="0" page="0" column="0">OssusPikeman</train>
     <train row="0" page="0" column="1">Ranseur</train>
     <train row="0" page="0" column="1">OssusBoneguardMusketeer</train>
+    <train row="0" page="0" column="1">DanishSnapphane</train>
+    <train row="0" page="0" column="1">HussiteFlail</train>
+    <train row="0" page="0" column="2">DanishIngenior</train>
     <train row="0" page="0" column="2">KarelianJaeger</train>
     <train row="0" page="0" column="2">Footman</train>
     <train row="0" page="0" column="2">OssusBoneguardSwordsman</train>
@@ -2080,14 +2082,20 @@
     <train row="0" page="0" column="3">Bowman</train>
     <train row="0" page="0" column="3">OssusPistoleer</train>
 	<train row="0" page="0" column="4">FinnishWhiteGuard</train>
+    <train row="0" page="0" column="4">BohemianHandgunner</train>
+    <train row="0" page="0" column="5">DanishRoyalLivgarde</train>
 	<train row="0" page="0" column="5">Knight</train>
 	<train row="0" page="0" column="5">FinnishHakkapel</train>
     <train row="0" page="0" column="5">OssusLancer</train>
 	<train row="0" page="0" column="6">Cranequinier</train>
     <train row="0" page="0" column="6">OssusMountedBoneguard</train>
+	<train row="0" page="0" column="6">Jyllaender</train>
     <train row="0" page="0" column="7">OssusFlameThrower</train>
+	<train row="0" page="0" column="7">HussiteWagon</train>
     <train row="0" page="0" column="7">HoopThrower</train>
+    <train row="0" page="0" column="8">Tarasnice</train>
     <train row="0" page="0" column="9">SiegeRam</train>
+    <train row="0" page="0" column="9">Espingol</train>
     <train row="0" page="0" column="10">Trebuchet</train>
     <train row="0" page="0" column="10">OssusFixedGunWagon</train>
 </unit>
@@ -66471,7 +66479,7 @@
     <physicsinfo>dude</physicsinfo>
     <icon>resources\art\units\skiloper_icon.png</icon>
     <portraiticon>resources\art\units\skiloper_portrait.png</portraiticon>
-    <rollovertextid>605924</rollovertextid>
+    <rollovertextid>605926</rollovertextid>
     <shortrollovertextid>25658</shortrollovertextid>
     <initialhitpoints>250.0000</initialhitpoints>
     <maxhitpoints>250.0000</maxhitpoints>
