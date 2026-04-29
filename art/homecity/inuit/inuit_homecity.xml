@@ -203,7 +203,7 @@
 		<component>
 			settlement
 			<assetreference type="GrannyModel">
-				<file>buildings\inuit_igloo\igloo_age4</file>
+				<file>buildings\inuit_igloo\igloo_age4_V2</file>
 			</assetreference>
 		</component>
 		<anim>
