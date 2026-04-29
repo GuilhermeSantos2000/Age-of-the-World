@@ -1,8 +1,0 @@
-<composite>
-	<object>
-		<model>homecity\brazil\brazil_homecity_background</model>
-		<translation>0,0,0</translation>
-		<rotation>0,0,0</rotation>
-		<scale>1,0.75,1</scale>
-	</object>
-</composite>
