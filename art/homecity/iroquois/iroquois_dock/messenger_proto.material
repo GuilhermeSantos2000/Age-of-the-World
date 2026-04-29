@@ -7,37 +7,37 @@
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\iroquois_shaman_old_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\iroquois_shaman_old_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="BaseColor" override="homecity\Ambassadors\rapanuy_shaman_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\rapanuy_shaman_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="3">
-			<texture name="BaseColor" override="homecity\Ambassadors\iroquois_war_leader_old_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\iroquois_war_leader_old_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="4">
-			<texture name="BaseColor" override="homecity\Ambassadors\tupi_messenger_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\tupi_messenger_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="5">
-			<texture name="BaseColor" override="homecity\Ambassadors\rapanuy_chief_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\rapanuy_chief_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="6">
-			<texture name="BaseColor" override="homecity\Ambassadors\rapanuy_messenger_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\rapanuy_messenger_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="7">
-			<texture name="BaseColor" override="homecity\Ambassadors\rapanuy_war_leader_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\rapanuy_war_leader_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>
@@ -60,12 +60,12 @@
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
 		</parameters>
 		<parameters variant="3">
-			<texture name="BaseColor" override="homecity\Ambassadors\mau_rakau_gear"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\mau_rakau_gear"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matB_Masks"/>
 		</parameters>
 		<parameters variant="4">
-			<texture name="BaseColor" override="homecity\Ambassadors\tupi_messenger_matb_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\tupi_messenger_matb_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matb_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matb_Masks"/>
 		</parameters>

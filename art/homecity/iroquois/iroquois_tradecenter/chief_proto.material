@@ -7,7 +7,7 @@
 			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\ambassadors\caribs_chief_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\caribs_chief_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Masks"/>
 		</parameters>
@@ -23,7 +23,7 @@
 			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\ambassadors\caribs_chief_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\caribs_chief_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_tradecenter\chief_proto\textures\chief_proto_mata_Masks"/>
 		</parameters>

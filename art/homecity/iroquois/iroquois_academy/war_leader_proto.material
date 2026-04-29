@@ -12,12 +12,12 @@
 			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="BaseColor" override="homecity\ambassadors\tupi_war_leader_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\tupi_war_leader_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="3">
-			<texture name="BaseColor" override="homecity\ambassadors\rapanuy_war_leader_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\rapanuy_war_leader_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_academy\textures\war_leader_proto_matA_Masks"/>
 		</parameters>
