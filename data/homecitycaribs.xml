@@ -1627,7 +1627,7 @@
   <building>
     <name>Dock</name>
     <visual>
-      <name>ManufacturingPlant</name>
+      <name>hc_politicians\caribs_youth.xml</name>
       <bone>bone_dock</bone>
       <animstatemachine>SM_IRO_Messenger</animstatemachine>
     </visual>
