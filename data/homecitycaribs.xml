@@ -1568,7 +1568,7 @@
   <building>
     <name>ManufacturingPlant</name>
     <visual>
-      <file>Ambassadors\map_wise_woman.xml</file>
+      <file>hc_politicians\caribs_wise_woman.xml</file>
       <bone>bone_plant</bone>
       <animstatemachine>SM_IRO_WiseWoman</animstatemachine>
     </visual>

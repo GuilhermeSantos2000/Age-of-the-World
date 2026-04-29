@@ -7,7 +7,7 @@
 			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_mata_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\tupi_chief_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\tupi_chief_matA_BaseColor"/>
 			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_mata_Normals"/>
 			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_mata_Masks"/>
 		</parameters>
@@ -25,7 +25,7 @@
 			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\tupi_chief_matB_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\tupi_chief_matB_BaseColor"/>
 			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matb_Normals"/>
 			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
 		</parameters>
@@ -43,7 +43,7 @@
 			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\Ambassadors\tupi_chief_matB_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\tupi_chief_matB_BaseColor"/>
 			<texture name="Normals" override="units\hc_politicians\sioux\chief\textures\chief_matb_Normals"/>
 			<texture name="Masks" override="units\hc_politicians\sioux\chief\textures\chief_matb_Masks"/>
 		</parameters>
