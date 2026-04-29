@@ -1243,7 +1243,7 @@
   <building>
     <name>Market</name>
     <visual>
-		<file>ambassadors\zulu.xml</file>
+		<file>hc_politicians\african_chief.xml</file>
 		<bone>bone_market</bone>
 		<animstatemachine>SM_IRO_Chief</animstatemachine>
     </visual>
@@ -1342,7 +1342,7 @@
   <building>
     <name>Academy</name>
     <visual>
-		<file>ambassadors\af_warrior_native.xml</file>
+		<file>hc_politicians\african_warrior.xml</file>
 		<bone>bone_academy</bone>
 		<animstatemachine>SM_IRO_WarLeader</animstatemachine>
     </visual>
@@ -1447,7 +1447,7 @@
   <building>
     <name>Cathedral</name>
     <visual>
-	  <file>ambassadors\african_woman.xml</file>
+	  <file>hc_politicians\african_woman.xml</file>
 	  <bone>bone_cathedral</bone>
 	  <animstatemachine>SM_IRO_Shaman</animstatemachine>
     </visual>
@@ -1518,7 +1518,7 @@
   <building>
     <name>ManufacturingPlant</name>
     <visual>
-	  <file>ambassadors\af_warrior_native_cold.xml</file>
+	  <file>hc_politicians\african_oldman.xml</file>
 	  <bone>bone_plant</bone>
 	  <animstatemachine>SM_IRO_WiseWoman</animstatemachine>
     </visual>
@@ -1589,7 +1589,7 @@
   <building>
     <name>Dock</name>
     <visual>
-      <file>ambassadors\af_warrior_native.xml</file>
+      <file>hc_politicians\african_youth.xml</file>
 	  <bone>bone_dock</bone>
 	  <animstatemachine>SM_IRO_Messenger</animstatemachine>
     </visual>

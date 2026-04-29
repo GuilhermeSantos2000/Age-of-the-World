@@ -1095,7 +1095,7 @@
   <building>
     <name>Market</name>
     <visual>
-		<file>Ambassadors\rapanuy_youth.xml</file>
+		<file>hc_politicians\rapanuy_youth.xml</file>
 		<bone>bone_dock</bone>
 		<animstatemachine>sm_iro_messenger</animstatemachine>
     </visual>
@@ -1168,7 +1168,7 @@
   <building>
     <name>Academy</name>
     <visual>
-        <file>Ambassadors\rapanuy_chief.xml</file>
+        <file>hc_politicians\rapanuy_chief.xml</file>
 		<bone>bone_cathedral</bone>
 		<animstatemachine>SM_SIO_Chief</animstatemachine>
     </visual>
@@ -1267,7 +1267,7 @@
   <building>
     <name>Cathedral</name>
     <visual>
-	  <file>Ambassadors\rapanuy_shaman.xml</file>
+	  <file>hc_politicians\rapanuy_shaman.xml</file>
       <bone>bone_market</bone>
       <animstatemachine>SM_IRO_Messenger</animstatemachine>
     </visual>
@@ -1334,7 +1334,7 @@
   <building>
     <name>ManufacturingPlant</name>
     <visual>
-      <file>Ambassadors\rapanuy_wise_woman.xml</file>
+      <file>hc_politicians\rapanuy_wise_woman.xml</file>
       <bone>bone_plant</bone>
       <animstatemachine>SM_SIO_Chief</animstatemachine>
     </visual>
@@ -1391,7 +1391,7 @@
   <building>
     <name>Dock</name>
     <visual>
-		<file>Ambassadors\rapanuy_war_leader.xml</file>
+		<file>hc_politicians\rapanuy_war_leader.xml</file>
 		<bone>bone_academy</bone>
 		<animstatemachine>SM_SIO_Chief</animstatemachine>
     </visual>

@@ -1301,7 +1301,7 @@
   <building>
     <name>Market</name>
     <visual>
-      <file>Ambassadors\map_chief.xml</file>
+      <file>hc_politicians\caribs_chief.xml</file>
       <bone>bone_market</bone>
       <animstatemachine>SM_IRO_Chief</animstatemachine>
     </visual>
@@ -1380,7 +1380,7 @@
   <building>
     <name>Academy</name>
     <visual>
-      <file>Ambassadors\map_warrior.xml</file>
+      <file>hc_politicians\caribs_war_leader.xml</file>
       <bone>bone_academy</bone>
       <animstatemachine>SM_IRO_WarLeader</animstatemachine>
     </visual>
@@ -1499,7 +1499,7 @@
   <building>
     <name>Cathedral</name>
     <visual>
-      <file>Ambassadors\map_shaman.xml</file>
+      <file>hc_politicians\caribs_shaman.xml</file>
 	  <bone>bone_cathedral</bone>
 	  <animstatemachine>SM_SIO_Chief</animstatemachine>
     </visual>
@@ -1627,7 +1627,7 @@
   <building>
     <name>Dock</name>
     <visual>
-      <file>Ambassadors\map_youth.xml</file>
+      <name>ManufacturingPlant</name>
       <bone>bone_dock</bone>
       <animstatemachine>SM_IRO_Messenger</animstatemachine>
     </visual>

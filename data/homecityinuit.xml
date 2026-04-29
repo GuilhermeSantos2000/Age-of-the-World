@@ -1224,7 +1224,7 @@
   <building>
     <name>Market</name>
     <visual>
-		<file>Ambassadors\inuit_chief.xml</file>
+		<file>hc_politicians\inuit_chief.xml</file>
 		<bone>bone_market</bone>
 		<animstatemachine>SM_IRO_Chief</animstatemachine>
     </visual>
@@ -1295,7 +1295,7 @@
   <building>
     <name>Academy</name>
     <visual>
-		<file>Ambassadors\inuit_warrior.xml</file>
+		<file>hc_politicians\inuit_warrior.xml</file>
 		<bone>bone_academy</bone>
 		<animstatemachine>SM_IRO_WarLeader</animstatemachine>
     </visual>
@@ -1414,7 +1414,7 @@
   <building>
     <name>Cathedral</name>
     <visual>
-		<file>Ambassadors\inuit_warrior.xml</file>
+		<file>hc_politicians\inuit_shaman.xml</file>
 		<bone>bone_cathedral</bone>
     </visual>
     <uix>80</uix>
@@ -1480,7 +1480,7 @@
   <building>
     <name>ManufacturingPlant</name>
     <visual>
-		<file>Ambassadors\inuit_wise_woman.xml</file>
+		<file>hc_politicians\inuit_wise_woman.xml</file>
 		<bone>bone_plant</bone>
 		<animstatemachine>SM_IRO_WiseWoman</animstatemachine>
     </visual>
@@ -1543,7 +1543,7 @@
   <building>
     <name>Dock</name>
     <visual>
-		<file>Ambassadors\inuit_warrior.xml</file>
+		<file>hc_politicians\inuit_youth.xml</file>
 		<bone>bone_dock</bone>
 		<animstatemachine>SM_IRO_Messenger</animstatemachine>
     </visual>
