@@ -1748,27 +1748,27 @@
     </sound>
   </soundset>
   <soundset name="GuaraniNativesAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Guarani Natives\GuaraniNativesOrder1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\GuaraniNativesOrder1.wav" volume="1.0000">
     </sound>
-	<sound filename="ui\Guarani Natives\GuaraniNativesOrder2.wav" volume="1.0000">
+	<sound filename="ui\Miscellaneous\GuaraniNativesOrder2.wav" volume="1.0000">
     </sound>
-	<sound filename="ui\Guarani Natives\GuaraniNativesOrder3.wav" volume="1.0000">
+	<sound filename="ui\Miscellaneous\GuaraniNativesOrder3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="GuaraniNativesAttack" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Guarani Natives\GuaraniNativesAttack1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\GuaraniNativesAttack1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Guarani Natives\GuaraniNativesAttack2.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\GuaraniNativesAttack2.wav" volume="1.0000">
     </sound>
-	<sound filename="ui\Guarani Natives\GuaraniNativesAttack3.wav" volume="1.0000">
+	<sound filename="ui\Miscellaneous\GuaraniNativesAttack3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="GuaraniNativesSelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Guarani Natives\GuaraniNativesSelect1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\GuaraniNativesSelect1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Guarani Natives\GuaraniNativesSelect2.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\GuaraniNativesSelect2.wav" volume="1.0000">
     </sound>
-	<sound filename="ui\Guarani Natives\GuaraniNativesSelect3.wav" volume="1.0000">
+	<sound filename="ui\Miscellaneous\GuaraniNativesSelect3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="FarmhandSelect" volume="1.0000" maxnum="4" distance="1.0000">
@@ -2248,27 +2248,27 @@
     </sound>
   </soundset>
   <soundset name="CubanRebelSelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Cuban\CubanRebelSelect1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelSelect1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Cuban\CubanRebelSelect2.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelSelect2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Cuban\CubanRebelSelect3.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelSelect3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="CubanRebelAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Cuban\CubanRebelOrder1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelOrder1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Cuban\CubanRebelOrder2.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelOrder2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Cuban\CubanRebelOrder3.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelOrder3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="CubanRebelAttack" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Cuban\CubanRebelAttack1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelAttack1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Cuban\CubanRebelAttack2.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelAttack2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Cuban\CubanRebelAttack3.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\CubanRebelAttack3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="PirateCaptainSelect" volume="1.0000" maxnum="4" distance="1.0000">
@@ -3304,27 +3304,27 @@
     </sound>
   </soundset>
   <soundset name="SothoMilitarySelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Sotho\SothoMilitarySelect1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\SothoMilitarySelect1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Sotho\SothoMilitarySelect2.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\SothoMilitarySelect2.wav" volume="1.0000">
     </sound>
-	<sound filename="ui\Sotho\SothoMilitarySelect3.wav" volume="1.0000">
+	<sound filename="ui\Miscellaneous\SothoMilitarySelect3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="SothoMilitaryAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Sotho\SothoMilitaryOrder1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\SothoMilitaryOrder1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Sotho\SothoMilitaryOrder2.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\SothoMilitaryOrder2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Sotho\SothoMilitaryOrder3.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\SothoMilitaryOrder3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="SothoMilitaryAttack" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Sotho\SothoMilitaryAttack1.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\SothoMilitaryAttack1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Sotho\SothoMilitaryAttack2.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\SothoMilitaryAttack2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Sotho\SothoMilitaryAttack3.wav" volume="1.0000">
+    <sound filename="ui\Miscellaneous\SothoMilitaryAttack3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="ShotgunFire" volume="1.0000" maxnum="4" distance="1.0000">
@@ -3983,6 +3983,30 @@
   </soundset>  
   <soundset name="DanishGoldenAge" volume="1.0000" maxnum="3" distance="1.0000">
     <sound filename="ui\DanishGoldenAge.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="NorwegianMilitarySelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Miscellaneous\NorwegianMilitarySelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Miscellaneous\NorwegianMilitarySelect2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Miscellaneous\NorwegianMilitarySelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="NorwegianMilitaryAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Miscellaneous\NorwegianMilitaryOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Miscellaneous\NorwegianMilitaryOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Miscellaneous\NorwegianMilitaryOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="NorwegianMilitaryAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Miscellaneous\NorwegianMilitaryAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Miscellaneous\NorwegianMilitaryAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Miscellaneous\NorwegianMilitaryAttack3.wav" volume="1.0000">
     </sound>
   </soundset>
 </soundsetmods>

@@ -80736,6 +80736,13 @@
       </effect>
     </effects>
   </tech>
+  <tech name="HCXPMasterSurgeons" type="Normal">
+    <effects>
+      <effect mergeMode="add" type="CommandAdd" proto="Surgeon" page="0" column="1">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+    </effects>
+  </tech>
   <tech name="YPHCWoodcraftingAsia">
     <effects>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">

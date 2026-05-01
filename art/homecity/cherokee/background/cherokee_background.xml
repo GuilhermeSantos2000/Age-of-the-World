@@ -1,0 +1,4 @@
+<animfile>
+  <component>background<assetreference type="GrannyModel"><file>homecity\cherokee\background\cherokeebackground_Model</file></assetreference></component>
+  <anim>Idle<component>background</component></anim>
+</animfile>

@@ -14,7 +14,7 @@
   <transportroundtriptime>1</transportroundtriptime>
   <transportactivationtime>0</transportactivationtime>
   <level>1</level>
-  <lightset>sioux_hc</lightset>
+  <lightset>inca_homecity</lightset>
   <watertype>Seville</watertype>
   <numpropunlocksearned>0</numpropunlocksearned>
   <ambientsounds>homecity\siouxambientsounds.xml</ambientsounds>
