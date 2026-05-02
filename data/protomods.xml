@@ -66474,8 +66474,8 @@
   </unit>
   <unit id="6809" name="MercSkiloper">
     <dbid>10809</dbid>
-    <displaynameid>605924</displaynameid>
-    <editornameid>605925</editornameid>
+    <displaynameid>606024</displaynameid>
+    <editornameid>606025</editornameid>
     <populationcount>2</populationcount>
     <obstructionradiusx>0.4900</obstructionradiusx>
     <obstructionradiusz>0.4900</obstructionradiusz>
@@ -66490,7 +66490,7 @@
     <physicsinfo>dude</physicsinfo>
     <icon>resources\art\units\skiloper_icon.png</icon>
     <portraiticon>resources\art\units\skiloper_portrait.png</portraiticon>
-    <rollovertextid>605926</rollovertextid>
+    <rollovertextid>606026</rollovertextid>
     <shortrollovertextid>25658</shortrollovertextid>
     <initialhitpoints>250.0000</initialhitpoints>
     <maxhitpoints>250.0000</maxhitpoints>
