@@ -1316,11 +1316,6 @@ bool addBuilderToPlan(int planID = -1, int puid = -1, int numberBuilders = 1)
       return (false);
    }
    
-   if (puid == cUnitTypePlantedForest)
-    {
-        aiPlanAddUnitType(planID, cUnitTypeForestPlanter, 1, 1, 1);
-        return(true); // Everything below this will be ignored
-    }
 	if (puid == cUnitTypeMoroccanSaltMine)
     {
         aiPlanAddUnitType(planID, cUnitTypeMoroccanSaltCamel, 1, 1, 1);
@@ -3692,16 +3687,6 @@ minInterval 5
          aiPlanSetOrphan(planID, true);
       }
    }
-   
-   if (((cMyCiv == cCivXPIroquois) == true) || ((cMyCiv == cCivXPAztec) == true) || ((cMyCiv == cCivDEInca) == true) || ((cMyCiv == cCivXPSioux) == true) || ((cMyCiv == cCivJesuits) == true) || ((cMyCiv == cCivCherokeeMain) == true) || ((cMyCiv == cCivMayans) == true) || ((cMyCiv == cCivCharrua) == true) || ((cMyCiv == cCivChinese) == true) || ((cMyCiv == cCivJapanese) == true) || ((cMyCiv == cCivIndians) == true) || ((cMyCiv == cCivYorubaMain) == true) || ((cMyCiv == cCivZulu) == true) || ((cMyCiv == cCivDEEthiopians) == true) || ((cMyCiv == cCivDEHausa) == true) || ((cMyCiv == cCivDutch) == true) || ((cMyCiv == cCivFrench) == true) || ((cMyCiv == cCivRussians) == true) || ((cMyCiv == cCivOttomans) == true) || ((cMyCiv == cCivBritish) == true) || ((cMyCiv == cCivDEAmericans) == true) || ((cMyCiv == cCivGermans) == true) || ((cMyCiv == cCivSpanish) == true) || ((cMyCiv == cCivPortuguese) == true) || ((cMyCiv == cCivDEMexicans) == true) || ((cMyCiv == cCivDEItalians) == true) || ((cMyCiv == cCivDEMaltese) == true) || ((cMyCiv == cCivDESwedish) == true) || ((cMyCiv == cCivDEItalians) == true) || ((cMyCiv == cCivPirates) == true))
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeForestPlanter);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePlantedForest, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeForestPlanter, 1, 75, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 75);
-      }
-   }
 
    if ((cMyCiv == cCivCaribsMain) == true)
    {
@@ -3840,16 +3825,6 @@ minInterval 5
    }
    // **********************************************************
    
-   if (((cMyCiv == cCivXPIroquois) == true) || ((cMyCiv == cCivXPAztec) == true) || ((cMyCiv == cCivDEInca) == true) || ((cMyCiv == cCivXPSioux) == true) || ((cMyCiv == cCivJesuits) == true) || ((cMyCiv == cCivCherokeeMain) == true) || ((cMyCiv == cCivMayans) == true) || ((cMyCiv == cCivCharrua) == true) || ((cMyCiv == cCivChinese) == true) || ((cMyCiv == cCivJapanese) == true) || ((cMyCiv == cCivIndians) == true) || ((cMyCiv == cCivYorubaMain) == true) || ((cMyCiv == cCivZulu) == true) || ((cMyCiv == cCivDEEthiopians) == true) || ((cMyCiv == cCivDEHausa) == true) || ((cMyCiv == cCivDutch) == true) || ((cMyCiv == cCivFrench) == true) || ((cMyCiv == cCivRussians) == true) || ((cMyCiv == cCivOttomans) == true) || ((cMyCiv == cCivBritish) == true) || ((cMyCiv == cCivDEAmericans) == true) || ((cMyCiv == cCivGermans) == true) || ((cMyCiv == cCivSpanish) == true) || ((cMyCiv == cCivPortuguese) == true) || ((cMyCiv == cCivDEMexicans) == true) || ((cMyCiv == cCivDEItalians) == true) || ((cMyCiv == cCivDEMaltese) == true) || ((cMyCiv == cCivDESwedish) == true) || ((cMyCiv == cCivGeorgians) == true) || ((cMyCiv == cCivArmenians) == true) || ((cMyCiv == cCivBohemians) == true) || ((cMyCiv == cCivMuisca) == true))
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeForestPlanter);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePlantedForest, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeForestPlanter, 3, 75, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 3);
-         aiPlanSetDesiredResourcePriority(planID, 75);
-      }
-   }
- 
    if ((cMyCiv == cCivCaribsMain) == true)
    {
       planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCaribCrateofCoinLarge);
