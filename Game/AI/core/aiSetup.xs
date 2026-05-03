@@ -3045,7 +3045,7 @@ minInterval 2
    }
 
    if ((cMyCiv != cCivIndians) && (cMyCiv != cCivSPCIndians) &&
-       (cMyCiv != cCivJapanese) && (cMyCiv != cCivSPCJapanese) && (cMyCiv == cCivSPCJapaneseEnemy))
+       (cMyCiv != cCivJapanese) && (cMyCiv != cCivSPCJapanese) && (cMyCiv != cCivSPCJapaneseEnemy)) // AssertiveWall: fixed so AI can now gather livestock
    {
       xsEnableRule("slaughterMonitor");
    }
