@@ -43990,6 +43990,7 @@
     <maxhitpoints>1700.0000</maxhitpoints>
     <los>12.0000</los>
     <buildpoints>20.0000</buildpoints>
+    <buildlimit>20</buildlimit>
     <bounty>80.0000</bounty>
     <buildbounty>40.0000</buildbounty>
     <cost resourcetype="Wood">200.0000</cost>
