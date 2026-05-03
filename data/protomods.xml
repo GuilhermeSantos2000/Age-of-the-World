@@ -570,6 +570,7 @@
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
     <train row="0" page="6" column="14">BohemianMuseum</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -774,6 +775,7 @@
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
     <train row="0" page="6" column="14">BohemianMuseum</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -980,6 +982,7 @@
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
     <train row="0" page="6" column="14">BohemianMuseum</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -1184,6 +1187,7 @@
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
     <train row="0" page="6" column="14">BohemianMuseum</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.840000</rate>
@@ -1283,6 +1287,7 @@
 	<train row="0" page="6" column="16">ZuluRoyalHut</train>
     <train row="0" page="6" column="7">MoroccanPlantation</train>
     <train row="0" page="6" column="2">MoroccanMarket</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
 	<protoaction>
       <name>AutoGatherXP</name>
       <type>AutoGather</type>
@@ -1447,6 +1452,7 @@
     <train row="0" page="6" column="4">ArmenianGrainCartBuilding</train>
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <flag>ForceFullTechUpdate</flag>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
@@ -1504,6 +1510,7 @@
     <train row="0" page="6" column="14">BohemianMuseum</train>
     <train row="0" page="6" column="16">OssusLibrary</train>
     <train row="0" page="6" column="17">OssusFountainOfYouth</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">1.700000</rate>
@@ -1737,6 +1744,7 @@
     <train row="0" page="6" column="16">CalusaShellStalls</train>
     <train row="0" page="6" column="11">CalusaWarSettlement</train>
 	<train row="0" page="6" column="5">CalusaWatercourt</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -4123,6 +4131,7 @@
     <train row="0" page="255" column="1">WallStraight2</train>
     <train row="0" page="255" column="1">WallStraight5</train>
     <train row="0" page="255" column="1">FishermanBountyAI</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <train row="0" page="255" column="1">PirateRaid</train>
     <train row="0" page="6" column="16">SunkenTreasureShip</train>
     <train row="0" page="6" column="9">CommunityPlaza</train>
@@ -4325,6 +4334,7 @@
     <train row="0" page="6" column="1">HouseAztec</train>
     <train row="0" page="255" column="1">WallStraight2</train>
     <train row="0" page="255" column="1">WallStraight5</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <train row="0" page="6" column="2">Market</train>
     <train row="0" page="6" column="2">deLivestockMarket</train>
     <train row="0" page="6" column="3">Farm</train>
@@ -4562,6 +4572,7 @@
     <train row="0" page="6" column="19">NativeEmbassy</train>
     <train row="0" page="255" column="1">WallStraight2</train>
     <train row="0" page="255" column="1">WallStraight5</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
     <train row="0" page="6" column="2">Market</train>
     <train row="0" page="6" column="3">Mill</train>
     <train row="0" page="6" column="5">Dock</train>
@@ -65162,9 +65173,9 @@
     <unittype>MilitaryProductionBuilding</unittype>
     <unittype>AbstractMercenaryBuilding</unittype>
     <train row="0" page="0" column="0">Priest</train>
-    <train row="0" page="0" column="1">MercHuskarl</train>
-    <train row="0" page="0" column="2">MercThingman</train>
-    <train row="0" page="0" column="3">xpSpy</train>
+    <train row="0" page="0" column="2">MercHuskarl</train>
+    <train row="0" page="0" column="3">MercThingman</train>
+    <train row="0" page="0" column="4">xpSpy</train>
     <tech row="0" page="1" column="0">Bastion</tech>
     <tech row="0" page="1" column="1">ChurchGasLighting</tech>
     <tech row="0" page="1" column="2">ChurchTownWatch</tech>
@@ -66463,8 +66474,8 @@
   </unit>
   <unit id="6809" name="MercSkiloper">
     <dbid>10809</dbid>
-    <displaynameid>605924</displaynameid>
-    <editornameid>605925</editornameid>
+    <displaynameid>606024</displaynameid>
+    <editornameid>606025</editornameid>
     <populationcount>2</populationcount>
     <obstructionradiusx>0.4900</obstructionradiusx>
     <obstructionradiusz>0.4900</obstructionradiusz>
@@ -66479,7 +66490,7 @@
     <physicsinfo>dude</physicsinfo>
     <icon>resources\art\units\skiloper_icon.png</icon>
     <portraiticon>resources\art\units\skiloper_portrait.png</portraiticon>
-    <rollovertextid>605926</rollovertextid>
+    <rollovertextid>606026</rollovertextid>
     <shortrollovertextid>25658</shortrollovertextid>
     <initialhitpoints>250.0000</initialhitpoints>
     <maxhitpoints>250.0000</maxhitpoints>

@@ -6930,7 +6930,7 @@
 	  <effect mergeMode="add" type="Data" action="CrateGather" amount="1.35" subtype="WorkRate" unittype="AbstractResourceCrate" relativity="BasePercent">
         <target type="ProtoUnit">Settler</target>
       </effect>
-      <effect mergeMode="add" type="SetName" proto="Settler" culture="none" newname="605927" neweditorname="605928" newrollover="605929">
+      <effect mergeMode="add" type="SetName" proto="Settler" culture="none" newname="606027" neweditorname="606028" newrollover="606029">
       </effect>
       <effect mergeMode="add" type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="Settler" relativity="Absolute">
         <target type="ProtoUnit">AmericanVillagerIcon</target>
@@ -36377,9 +36377,9 @@
     <flag>YPInfiniteTech</flag>
     <effects>
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
-        <target type="ProtoUnit">PirateRaid</target>
+        <target type="ProtoUnit">CowboyRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="CowboyPointRider" gpunittype="PirateRaid" relativity="Absolute">
+	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="CowboyPointRider" gpunittype="CowboyRaid" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -80733,6 +80733,13 @@
       </effect>
 	  <effect type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Wood" unittype="YorubaField" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCXPMasterSurgeons" type="Normal">
+    <effects>
+      <effect mergeMode="add" type="CommandAdd" proto="Surgeon" page="0" column="1">
+        <target type="ProtoUnit">DanishChurch</target>
       </effect>
     </effects>
   </tech>
