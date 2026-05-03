@@ -1410,11 +1410,15 @@ bool addBuilderToPlan(int planID = -1, int puid = -1, int numberBuilders = 1)
       }
 
       // When we are building a farm with villagers, build when gather plans start working on it.
-      if ((puid == gFarmUnit || puid == gPlantationUnit || puid == cUnitTypedeFurTrade) && (architectID < 0))
+      // AssertiveWall: Some civs like cowboys have combo buildings that still need to build
+      if (puid != gHouseUnit && puid != gMarketUnit)
       {
-         if (puid != cUnitTypeFinnishRanch)
+         if ((puid == gFarmUnit || puid == gPlantationUnit || puid == cUnitTypedeFurTrade) && (architectID < 0))
          {
-            aiPlanSetVariableBool(planID, cBuildPlanDoneWhenFoundationPlaced, 0, true);
+            if (puid != cUnitTypeFinnishRanch)
+            {
+               aiPlanSetVariableBool(planID, cBuildPlanDoneWhenFoundationPlaced, 0, true);
+            }
          }
       }
 
