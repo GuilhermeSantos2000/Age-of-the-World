@@ -1131,31 +1131,6 @@
   <natcalusafisherman>
     <ability>CalusaNetThrowChargedAbility<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
   </natcalusafisherman>
-  <cowboytrainrobber>
-    <ability>deChargeAbilityBullsEyeHighwayman<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
-  </cowboytrainrobber>
-  <cowboyhighwayman>
-    <ability>dePowerMount<rof>10</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
-    <ability>deChargeAbilityShootoutHighwayman<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
-  </cowboyhighwayman>
-  <cowboyowlhoot>
-    <ability>deChargeAbilityBuckshot<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
-    <ability>dePassiveAbilityStandoff<tech>DEHCMexicanStandoff</tech><alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
-  </cowboyowlhoot>
-  <cowboygunslinger>
-    <ability>deChargeAbilityQuickdraw<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
-    <ability>dePassiveAbilityStandoff<tech>DEHCMexicanStandoff</tech><alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
-  </cowboygunslinger>
-  <cowboy>
-    <ability>deChargeAbilityBullsEye<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
-    <ability>dePassiveAbilityStandoff<tech>DEHCMexicanStandoff</tech><alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
-  </cowboy>
-  <cowboysouthernbelle>
-    <ability>SoutherBelleCharmPassive<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
-  </cowboysouthernbelle>
-  <cowboyranger>
-    <ability>CowboyRangerChargedAbility<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
-  </cowboyranger>
   <cowboypointrider>
     <ability>PowerSharpshooter<rof>60</rof></ability>
     <ability>PowerDynamiteAttack<tech>PointRiderDynamiteShadow</tech><rof>90</rof></ability>
@@ -1333,4 +1308,30 @@
   <hussar>
     <ability>deShieldAura<tech>RGGuardHussars</tech><alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
   </hussar>
+  <cowboyshotgunnermounted>
+    <ability>dePowerDismount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
+  </cowboyshotgunnermounted>
+  <cowboyshotgunnerfoot>
+    <ability>dePowerMount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
+  </cowboyshotgunnerfoot>
+  <cowboymounted>
+    <ability>dePowerDismount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
+  </cowboymounted>
+  <cowboyfoot>
+    <ability>dePowerMount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
+  </cowboyfoot>
+  <cowboygunslingermounted>
+    <ability>dePowerDismount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
+    <ability>deChargeAbilityBullsEye<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
+  </cowboygunslingermounted>
+  <cowboygunslingerfoot>
+    <ability>dePowerMount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
+    <ability>deChargeAbilityQuickdraw<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
+  </cowboygunslingerfoot>
+  <cowboyowlhootmounted>
+    <ability>dePowerDismount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
+  </cowboyowlhootmounted>
+  <cowboyowlhootfoot>
+    <ability>dePowerMount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
+  </cowboyowlhootfoot>
 </abilities>

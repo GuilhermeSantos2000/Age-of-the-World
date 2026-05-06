@@ -3916,15 +3916,18 @@
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboyStables</target>
       </effect>
-	  <effect type="TechStatus" status="obtainable">RenownCowboyRanger</effect>
-	  <effect type="TechStatus" status="obtainable">InfamousCowboyRanger</effect>
-	  <effect type="TechStatus" status="obtainable">EpicCowboyRanger</effect>
-	  <effect type="TechStatus" status="obtainable">RenownCowboy</effect>
-	  <effect type="TechStatus" status="obtainable">InfamousCowboy</effect>
-	  <effect type="TechStatus" status="obtainable">EpicCowboy</effect>
-	  <effect type="TechStatus" status="obtainable">RenownCowboyTrainRobber</effect>
-	  <effect type="TechStatus" status="obtainable">InfamousCowboyTrainRobber</effect>
-	  <effect type="TechStatus" status="obtainable">EpicCowboyTrainRobber</effect>
+	  <effect type="TechStatus" status="obtainable">RenownCowboyShotgunnerMounted</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousCowboyShotgunnerMounted</effect>
+	  <effect type="TechStatus" status="obtainable">EpicCowboyShotgunnerMounted</effect>
+	  <effect type="TechStatus" status="obtainable">RenownCowboyMounted</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousCowboyMounted</effect>
+	  <effect type="TechStatus" status="obtainable">EpicCowboyMounted</effect>
+	  <effect type="TechStatus" status="obtainable">RenownCowboyGunslingerMounted</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousCowboyGunslingerMounted</effect>
+	  <effect type="TechStatus" status="obtainable">EpicCowboyGunslingerMounted</effect>
+	  <effect type="TechStatus" status="obtainable">RenownCowboyOwlhootMounted</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousCowboyOwlhootMounted</effect>
+	  <effect type="TechStatus" status="obtainable">EpicCowboyOwlhootMounted</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboyInn</target>
       </effect>
@@ -3973,41 +3976,44 @@
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboySaloon</target>
       </effect>
-	  <effect type="TechStatus" status="obtainable">RenownCowboyGunslinger</effect>
-	  <effect type="TechStatus" status="obtainable">InfamousCowboyGunslinger</effect>
-	  <effect type="TechStatus" status="obtainable">EpicCowboyGunslinger</effect>
-	  <effect type="TechStatus" status="obtainable">RenownCowboySharpshooter</effect>
-	  <effect type="TechStatus" status="obtainable">InfamousCowboySharpshooter</effect>
-	  <effect type="TechStatus" status="obtainable">EpicCowboySharpshooter</effect>
-	  <effect type="TechStatus" status="obtainable">RenownCowboyOwlhoot</effect>
-	  <effect type="TechStatus" status="obtainable">InfamousCowboyOwlhoot</effect>
-	  <effect type="TechStatus" status="obtainable">EpicCowboyOwlhoot</effect>
-	  <effect type="TechStatus" status="obtainable">RenownCowboySouthernBelle</effect>
-	  <effect type="TechStatus" status="obtainable">InfamousCowboySouthernBelle</effect>
-	  <effect type="TechStatus" status="obtainable">EpicCowboySouthernBelle</effect>
+	  <effect type="TechStatus" status="obtainable">RenownCowboyShotgunnerFoot</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousCowboyShotgunnerFoot</effect>
+	  <effect type="TechStatus" status="obtainable">EpicCowboyShotgunnerFoot</effect>
+	  <effect type="TechStatus" status="obtainable">RenownCowboyFoot</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousCowboyFoot</effect>
+	  <effect type="TechStatus" status="obtainable">EpicCowboyFoot</effect>
+	  <effect type="TechStatus" status="obtainable">RenownCowboyGunslingerFoot</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousCowboyGunslingerFoot</effect>
+	  <effect type="TechStatus" status="obtainable">EpicCowboyGunslingerFoot</effect>
+	  <effect type="TechStatus" status="obtainable">RenownCowboyOwlhootFoot</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousCowboyOwlhootFoot</effect>
+	  <effect type="TechStatus" status="obtainable">EpicCowboyOwlhootFoot</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CowboyOwlhoot</target>
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyFoot</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CowboyGunslinger</target>
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CowboyTrainRobber</target>
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Cowboy</target>
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboyBourbonBombardier</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CowboyRanger</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpHorseArtillery</target>
@@ -26017,16 +26023,16 @@
     </prereqs>
     <effects>
       <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">CowboyRanger</target>
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">Cowboy</target>
+        <target type="ProtoUnit">CowboyMounted</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">CowboyTrainRobber</target>
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">CowboyDynamiteSlinger</target>
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
         <target type="ProtoUnit">deSaloonVaquero</target>
@@ -26184,7 +26190,7 @@
       </effect>
     </effects>
   </tech>
-  <tech name="RenownCowboyGunslinger" type="Normal">
+  <tech name="RenownCowboyShotgunnerFoot" type="Normal">
     <dbid>800995</dbid>
     <displaynameid>602834</displaynameid>
     <cost resourcetype="Wood">200.0000</cost>
@@ -26200,16 +26206,20 @@
     </prereqs>
     <effects>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyGunslinger</target>
+        <target type="ProtoUnit">ShotgunnerFoot</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyGunslinger</target>
+        <target type="ProtoUnit">ShotgunnerFoot</target>
       </effect>
-      <effect type="SetName" proto="CowboyGunslinger" culture="none" newname="602834">
+      <effect type="SetName" proto="ShotgunnerFoot" culture="none" newname="602834">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ShotgunnerFoot" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="InfamousCowboyGunslinger" type="Normal">
+  <tech name="InfamousCowboyShotgunnerFoot" type="Normal">
     <dbid>800996</dbid>
     <displaynameid>602835</displaynameid>
     <cost resourcetype="Wood">400.0000</cost>
@@ -26222,20 +26232,24 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">RenownCowboyGunslinger</techstatus>
+      <techstatus status="Active">RenownCowboyShotgunnerFoot</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboyGunslinger" culture="none" newname="602835">
+      <effect type="SetName" proto="ShotgunnerFoot" culture="none" newname="602835">
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyGunslinger</target>
+        <target type="ProtoUnit">ShotgunnerFoot</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyGunslinger</target>
+        <target type="ProtoUnit">ShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ShotgunnerFoot" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="EpicCowboyGunslinger" type="Normal">
+  <tech name="EpicCowboyShotgunnerFoot" type="Normal">
     <dbid>800997</dbid>
     <displaynameid>602836</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
@@ -26247,21 +26261,21 @@
     <flag>UpgradeTech</flag>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
-      <techstatus status="Active">InfamousCowboyGunslinger</techstatus>
+      <techstatus status="Active">InfamousCowboyShotgunnerFoot</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboyGunslinger" culture="none" newname="602836">
+      <effect type="SetName" proto="ShotgunnerFoot" culture="none" newname="602836">
       </effect>
       <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyGunslinger</target>
+        <target type="ProtoUnit">ShotgunnerFoot</target>
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyGunslinger</target>
+        <target type="ProtoUnit">ShotgunnerFoot</target>
       </effect>
     </effects>
   </tech>
-  <tech name="RenownCowboySharpshooter" type="Normal">
+  <tech name="RenownCowboyFoot" type="Normal">
     <dbid>800998</dbid>
     <displaynameid>602838</displaynameid>
     <cost resourcetype="Wood">200.0000</cost>
@@ -26277,16 +26291,20 @@
     </prereqs>
     <effects>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyFoot</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyFoot</target>
       </effect>
-      <effect type="SetName" proto="CowboySharpshooter" culture="none" newname="602838">
+      <effect type="SetName" proto="CowboyFoot" culture="none" newname="602838">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyFoot" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="InfamousCowboySharpshooter" type="Normal">
+  <tech name="InfamousCowboyFoot" type="Normal">
     <dbid>800999</dbid>
     <displaynameid>602839</displaynameid>
     <cost resourcetype="Wood">400.0000</cost>
@@ -26299,20 +26317,24 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">RenownCowboySharpshooter</techstatus>
+      <techstatus status="Active">RenownCowboyFoot</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboySharpshooter" culture="none" newname="602839">
+      <effect type="SetName" proto="CowboyFoot" culture="none" newname="602839">
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyFoot</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyFoot" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="EpicCowboySharpshooter" type="Normal">
+  <tech name="EpicCowboyFoot" type="Normal">
     <dbid>801000</dbid>
     <displaynameid>602840</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
@@ -26324,21 +26346,21 @@
     <flag>UpgradeTech</flag>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
-      <techstatus status="Active">InfamousCowboySharpshooter</techstatus>
+      <techstatus status="Active">InfamousCowboyFoot</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboySharpshooter" culture="none" newname="602840">
+      <effect type="SetName" proto="CowboyFoot" culture="none" newname="602840">
       </effect>
       <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyFoot</target>
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyFoot</target>
       </effect>
     </effects>
   </tech>
-  <tech name="RenownCowboyOwlhoot" type="Normal">
+  <tech name="RenownCowboyGunslingerFoot" type="Normal">
     <dbid>801001</dbid>
     <researchpoints>0.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -26348,16 +26370,16 @@
     </prereqs>
     <effects>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyOwlhoot</target>
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyOwlhoot</target>
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
       </effect>
-      <effect type="SetName" proto="CowboyOwlhoot" culture="none" newname="602842">
+      <effect type="SetName" proto="CowboyGunslingerFoot" culture="none" newname="602842">
       </effect>
     </effects>
   </tech>
-  <tech name="InfamousCowboyOwlhoot" type="Normal">
+  <tech name="InfamousCowboyGunslingerFoot" type="Normal">
     <dbid>801002</dbid>
     <displaynameid>602843</displaynameid>
     <cost resourcetype="Wood">400.0000</cost>
@@ -26372,17 +26394,21 @@
       <techstatus status="Active">Industrialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboyOwlhoot" culture="none" newname="602843">
+      <effect type="SetName" proto="CowboyGunslingerFoot" culture="none" newname="602843">
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyOwlhoot</target>
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyOwlhoot</target>
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyGunslingerFoot" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="EpicCowboyOwlhoot" type="Normal">
+  <tech name="EpicCowboyGunslingerFoot" type="Normal">
     <dbid>801003</dbid>
     <displaynameid>602844</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
@@ -26394,21 +26420,21 @@
     <flag>UpgradeTech</flag>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
-      <techstatus status="Active">InfamousCowboyOwlhoot</techstatus>
+      <techstatus status="Active">InfamousCowboyGunslingerFoot</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboyOwlhoot" culture="none" newname="602844">
+      <effect type="SetName" proto="CowboyGunslingerFoot" culture="none" newname="602844">
       </effect>
       <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyOwlhoot</target>
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyOwlhoot</target>
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
       </effect>
     </effects>
   </tech>
-  <tech name="RenownCowboySouthernBelle" type="Normal">
+  <tech name="RenownCowboyOwlhootFoot" type="Normal">
     <dbid>801004</dbid>
     <researchpoints>0.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -26418,16 +26444,16 @@
     </prereqs>
     <effects>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
       </effect>
-      <effect type="SetName" proto="CowboySouthernBelle" culture="none" newname="602846">
+      <effect type="SetName" proto="CowboyOwlhootFoot" culture="none" newname="602846">
       </effect>
     </effects>
   </tech>
-  <tech name="InfamousCowboySouthernBelle" type="Normal">
+  <tech name="InfamousCowboyOwlhootFoot" type="Normal">
     <dbid>801005</dbid>
     <displaynameid>602847</displaynameid>
     <cost resourcetype="Wood">400.0000</cost>
@@ -26442,17 +26468,21 @@
       <techstatus status="Active">Industrialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboySouthernBelle" culture="none" newname="602847">
+      <effect type="SetName" proto="CowboyOwlhootFoot" culture="none" newname="602847">
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyOwlhootFoot" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="EpicCowboySouthernBelle" type="Normal">
+  <tech name="EpicCowboyCowboyOwlhootFoot" type="Normal">
     <dbid>801006</dbid>
     <displaynameid>602848</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
@@ -26464,21 +26494,21 @@
     <flag>UpgradeTech</flag>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
-      <techstatus status="Active">InfamousCowboySouthernBelle</techstatus>
+      <techstatus status="Active">InfamousCowboyOwlhootFoot</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboySouthernBelle" culture="none" newname="602848">
+      <effect type="SetName" proto="CowboyOwlhootFoot" culture="none" newname="602848">
       </effect>
       <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
       </effect>
     </effects>
   </tech>
-  <tech name="RenownCowboyRanger" type="Normal">
+  <tech name="RenownCowboyShotgunnerMounted" type="Normal">
     <dbid>801007</dbid>
     <displaynameid>602850</displaynameid>
     <cost resourcetype="Wood">200.0000</cost>
@@ -26494,16 +26524,20 @@
     </prereqs>
     <effects>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyRanger</target>
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyRanger</target>
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
       </effect>
-      <effect type="SetName" proto="CowboyRanger" culture="none" newname="602850">
+      <effect type="SetName" proto="CowboyShotgunnerMounted" culture="none" newname="602850">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyShotgunnerMounted" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="InfamousCowboyRanger" type="Normal">
+  <tech name="InfamousCowboyShotgunnerMounted" type="Normal">
     <dbid>801008</dbid>
     <displaynameid>602851</displaynameid>
     <cost resourcetype="Wood">400.0000</cost>
@@ -26516,20 +26550,24 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">RenownCowboyRanger</techstatus>
+      <techstatus status="Active">RenownCowboyShotgunnerMounted</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboyRanger" culture="none" newname="602851">
+      <effect type="SetName" proto="CowboyShotgunnerMounted" culture="none" newname="602851">
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyRanger</target>
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyRanger</target>
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyShotgunnerMounted" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="EpicCowboyRanger" type="Normal">
+  <tech name="EpicCowboyShotgunnerMounted" type="Normal">
     <dbid>801009</dbid>
     <displaynameid>602852</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
@@ -26541,21 +26579,21 @@
     <flag>UpgradeTech</flag>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
-      <techstatus status="Active">InfamousCowboyRanger</techstatus>
+      <techstatus status="Active">InfamousCowboyShotgunnerMounted</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboyRanger" culture="none" newname="602852">
+      <effect type="SetName" proto="CowboyShotgunnerMounted" culture="none" newname="602852">
       </effect>
       <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyRanger</target>
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyRanger</target>
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
       </effect>
     </effects>
   </tech>
-  <tech name="RenownCowboy" type="Normal">
+  <tech name="RenownCowboyMounted" type="Normal">
     <dbid>801010</dbid>
     <displaynameid>602854</displaynameid>
     <cost resourcetype="Wood">200.0000</cost>
@@ -26571,16 +26609,20 @@
     </prereqs>
     <effects>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">Cowboy</target>
+        <target type="ProtoUnit">CowboyMounted</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">Cowboy</target>
+        <target type="ProtoUnit">CowboyMounted</target>
       </effect>
-      <effect type="SetName" proto="Cowboy" culture="none" newname="602854">
+      <effect type="SetName" proto="CowboyMounted" culture="none" newname="602854">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyMounted" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="InfamousCowboy" type="Normal">
+  <tech name="InfamousCowboyMounted" type="Normal">
     <dbid>801011</dbid>
     <displaynameid>602855</displaynameid>
     <cost resourcetype="Wood">400.0000</cost>
@@ -26593,20 +26635,24 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">RenownCowboy</techstatus>
+      <techstatus status="Active">RenownCowboyMounted</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="Cowboy" culture="none" newname="602855">
+      <effect type="SetName" proto="CowboyMounted" culture="none" newname="602855">
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">Cowboy</target>
+        <target type="ProtoUnit">CowboyMounted</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">Cowboy</target>
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyMounted" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="EpicCowboy" type="Normal">
+  <tech name="EpicCowboyMounted" type="Normal">
     <dbid>801012</dbid>
     <displaynameid>602856</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
@@ -26618,46 +26664,40 @@
     <flag>UpgradeTech</flag>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
-      <techstatus status="Active">InfamousCowboy</techstatus>
+      <techstatus status="Active">InfamousCowboyMounted</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="Cowboy" culture="none" newname="602856">
+      <effect type="SetName" proto="CowboyMounted" culture="none" newname="602856">
       </effect>
       <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">Cowboy</target>
+        <target type="ProtoUnit">CowboyMounted</target>
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">Cowboy</target>
+        <target type="ProtoUnit">CowboyMounted</target>
       </effect>
     </effects>
   </tech>
-  <tech name="RenownCowboyTrainRobber" type="Normal">
+  <tech name="RenownCowboyGunslingerMounted" type="Normal">
     <dbid>801013</dbid>
-    <displaynameid>602858</displaynameid>
-    <cost resourcetype="Wood">200.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
-    <researchpoints>30.0000</researchpoints>
+    <researchpoints>0.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\outlaws\renown_outlaw_cavalry.png</icon>
-    <rollovertextid>602861</rollovertextid>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
     <prereqs>
       <techstatus status="Active">Fortressize</techstatus>
     </prereqs>
     <effects>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyTrainRobber</target>
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyTrainRobber</target>
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
       </effect>
-      <effect type="SetName" proto="CowboyTrainRobber" culture="none" newname="602858">
+      <effect type="SetName" proto="CowboyGunslingerMounted" culture="none" newname="602858">
       </effect>
     </effects>
   </tech>
-  <tech name="InfamousCowboyTrainRobber" type="Normal">
+  <tech name="InfamousCowboyGunslingerMounted" type="Normal">
     <dbid>801014</dbid>
     <displaynameid>602859</displaynameid>
     <cost resourcetype="Wood">400.0000</cost>
@@ -26670,20 +26710,23 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">RenownCowboyTrainRobber</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboyTrainRobber" culture="none" newname="602859">
+      <effect type="SetName" proto="CowboyGunslingerMounted" culture="none" newname="602859">
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyTrainRobber</target>
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyTrainRobber</target>
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyGunslingerMounted" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
-  <tech name="EpicCowboyTrainRobber" type="Normal">
+  <tech name="EpicCowboyGunslingerMounted" type="Normal">
     <dbid>801015</dbid>
     <displaynameid>602860</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
@@ -26695,22 +26738,96 @@
     <flag>UpgradeTech</flag>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
-      <techstatus status="Active">InfamousCowboyTrainRobber</techstatus>
+      <techstatus status="Active">InfamousCowboyGunslingerMounted</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="SetName" proto="CowboyTrainRobber" culture="none" newname="602860">
+      <effect type="SetName" proto="CowboyGunslingerMounted" culture="none" newname="602860">
       </effect>
       <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyTrainRobber</target>
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyTrainRobber</target>
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RenownCowboyOwlhootMounted" type="Normal">
+    <dbid>801016</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="SetName" proto="CowboyOwlhootMounted" culture="none" newname="602866">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="InfamousCowboyOwlhootMounted" type="Normal">
+    <dbid>801017</dbid>
+    <displaynameid>602867</displaynameid>
+    <cost resourcetype="Wood">400.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\outlaws\infamous_outlaw_cavalry.png</icon>
+    <rollovertextid>602869</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="SetName" proto="CowboyOwlhootMounted" culture="none" newname="602867">
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyOwlhootMounted" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="EpicCowboyOwlhootMounted" type="Normal">
+    <dbid>801018</dbid>
+    <displaynameid>602868</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\outlaws\epic_outlaw_cavalry.png</icon>
+    <rollovertextid>602869</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">InfamousCowboyOwlhootMounted</techstatus>
+      <techstatus status="Active">Imperialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="SetName" proto="CowboyOwlhootMounted" culture="none" newname="602868">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
       </effect>
     </effects>
   </tech>
   <tech name="RenownCowboyBourbonBombardier" type="Normal">
-    <dbid>801016</dbid>
+    <dbid>801019</dbid>
     <displaynameid>602862</displaynameid>
     <cost resourcetype="Wood">200.0000</cost>
     <cost resourcetype="Gold">100.0000</cost>
@@ -26738,10 +26855,14 @@
       </effect>
       <effect type="SetName" proto="CowboyBourbonBombardier" culture="none" newname="602862">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyBourbonBombardier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="InfamousCowboyBourbonBombardier" type="Normal">
-    <dbid>801017</dbid>
+    <dbid>801020</dbid>
     <displaynameid>602863</displaynameid>
     <cost resourcetype="Wood">400.0000</cost>
     <cost resourcetype="Gold">200.0000</cost>
@@ -26770,10 +26891,14 @@
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">MolotovBuildingFire</target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyBourbonBombardier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="EpicCowboyBourbonBombardier" type="Normal">
-    <dbid>801018</dbid>
+    <dbid>801021</dbid>
     <displaynameid>602864</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
@@ -26801,83 +26926,6 @@
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">MolotovBuildingFire</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="RenownCowboyDynamiteSlinger" type="Normal">
-    <dbid>801019</dbid>
-    <displaynameid>602866</displaynameid>
-    <cost resourcetype="Wood">200.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
-    <researchpoints>30.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\outlaws\renown_outlaw_cavalry.png</icon>
-    <rollovertextid>602865</rollovertextid>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>UpgradeTech</flag>
-    <prereqs>
-      <techstatus status="Active">Fortressize</techstatus>
-    </prereqs>
-    <effects>
-      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyDynamiteSlinger</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyDynamiteSlinger</target>
-      </effect>
-      <effect type="SetName" proto="CowboyDynamiteSlinger" culture="none" newname="602866">
-      </effect>
-    </effects>
-  </tech>
-  <tech name="InfamousCowboyDynamiteSlinger" type="Normal">
-    <dbid>801020</dbid>
-    <displaynameid>602867</displaynameid>
-    <cost resourcetype="Wood">400.0000</cost>
-    <cost resourcetype="Gold">200.0000</cost>
-    <researchpoints>30.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\outlaws\infamous_outlaw_cavalry.png</icon>
-    <rollovertextid>602869</rollovertextid>
-    <flag>UpgradeTech</flag>
-    <flag>CountsTowardMilitaryScore</flag>
-    <prereqs>
-      <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">RenownCowboyDynamiteSlinger</techstatus>
-    </prereqs>
-    <effects>
-      <effect type="SetName" proto="CowboyDynamiteSlinger" culture="none" newname="602867">
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyDynamiteSlinger</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyDynamiteSlinger</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="EpicCowboyDynamiteSlinger" type="Normal">
-    <dbid>801021</dbid>
-    <displaynameid>602868</displaynameid>
-    <cost resourcetype="Wood">1500.0000</cost>
-    <cost resourcetype="Gold">1500.0000</cost>
-    <researchpoints>30.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\outlaws\epic_outlaw_cavalry.png</icon>
-    <rollovertextid>602869</rollovertextid>
-    <flag>UpgradeTech</flag>
-    <flag>CountsTowardMilitaryScore</flag>
-    <prereqs>
-      <techstatus status="Active">InfamousCowboyDynamiteSlinger</techstatus>
-      <techstatus status="Active">Imperialize</techstatus>
-    </prereqs>
-    <effects>
-      <effect type="SetName" proto="CowboyDynamiteSlinger" culture="none" newname="602868">
-      </effect>
-      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyDynamiteSlinger</target>
-      </effect>
-      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyDynamiteSlinger</target>
       </effect>
     </effects>
   </tech>
@@ -58769,7 +58817,7 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCCowboysShipCowboySharpshootersRepeat" type="Normal">
+  <tech name="HCCowboysShipCowboyShotgunnerFootsRepeat" type="Normal">
     <dbid>950659</dbid>
     <displaynameid>602885</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -58778,52 +58826,52 @@
     <icon>resources\images\icons\techs\Infinite_Renegado.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboySharpshooter" relativity="Absolute">
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerFoot" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCCowboysShipCowboySharpshooters1" type="Normal">
+  <tech name="HCCowboysShipCowboyShotgunnerFoots1" type="Normal">
     <dbid>950660</dbid>
     <displaynameid>602886</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\cowboysharpshooter_icon.png</icon>
+    <icon>resources\art\units\CowboyShotgunnerFoot_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="CowboySharpshooter" relativity="Absolute">
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerFoot" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCCowboysShipCowboySharpshooters2" type="Normal">
+  <tech name="HCCowboysShipCowboyShotgunnerFoots2" type="Normal">
     <dbid>950661</dbid>
     <displaynameid>602887</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\cowboysharpshooter_icon.png</icon>
+    <icon>resources\art\units\CowboyShotgunnerFoot_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="CowboySharpshooter" relativity="Absolute">
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerFoot" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCCowboysShipCowboySharpshooters3" type="Normal">
+  <tech name="HCCowboysShipCowboyShotgunnerFoots3" type="Normal">
     <dbid>950662</dbid>
     <displaynameid>602888</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\cowboysharpshooter_icon.png</icon>
+    <icon>resources\art\units\CowboyShotgunnerFoot_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="16.00" subtype="FreeHomeCityUnit" unittype="CowboySharpshooter" relativity="Absolute">
+      <effect type="Data" amount="16.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerFoot" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -59039,7 +59087,7 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCCowboysShipCowboyTrainRobbers1" type="Normal">
+  <tech name="HCCowboysShipCowboyShotgunnerMounteds1" type="Normal">
     <dbid>950677</dbid>
     <displaynameid>602903</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -59048,13 +59096,13 @@
     <icon>resources\art\units\natives\europeans\highwayman_mounted_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="CowboyTrainRobber" relativity="Absolute">
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerMounted" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCCowboysShipCowboyTrainRobbers2" type="Normal">
+  <tech name="HCCowboysShipCowboyShotgunnerMounteds2" type="Normal">
     <dbid>950678</dbid>
     <displaynameid>602904</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -59063,7 +59111,7 @@
     <icon>resources\art\units\natives\europeans\highwayman_mounted_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboyTrainRobber" relativity="Absolute">
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerMounted" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -59220,16 +59268,16 @@
         <target type="ProtoUnit">CowboyGunslinger</target>
       </effect>
 	  <effect type="Data" action="DefendHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
       </effect>
 	  <effect type="Data" action="MeleeHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
       </effect>
 	  <effect type="Data" action="StaggerHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
       </effect>
 	  <effect type="Data" action="VolleyHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySharpshooter</target>
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
       </effect>
 	  <effect type="Data" action="HandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
         <target type="ProtoUnit">CowboyOwlhoot</target>

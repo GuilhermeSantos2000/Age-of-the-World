@@ -43015,7 +43015,7 @@
     <placementfile>buildinglarge.xml</placementfile>
     <icon>resources\art\buildings\saloon_icon.png</icon>
     <portraiticon>resources\art\buildings\saloon_portrait.png</portraiticon>
-    <rollovertextid>22846</rollovertextid>
+    <rollovertextid>606031</rollovertextid>
     <shortrollovertextid>25610</shortrollovertextid>
     <legacyhotkeycontext>BarracksAccel</legacyhotkeycontext>
     <initialhitpoints>2500.0000</initialhitpoints>
@@ -43053,20 +43053,20 @@
     <unittype>AbstractBarracks2</unittype>
     <unittype>CountsTowardMilitaryScore</unittype>
     <unittype>HasBountyValue</unittype>
-    <train row="0" page="0" column="0">CowboyGunslinger</train>
-    <train row="0" page="0" column="1">CowboySharpshooter</train>
-    <train row="0" page="0" column="2">CowboyOwlhoot</train>
-    <train row="0" page="0" column="3">CowboySouthernBelle</train>
-    <tech row="0" page="1" column="0">RenownCowboyGunslinger</tech>
-    <tech row="0" page="1" column="0">InfamousCowboyGunslinger</tech>
-    <tech row="0" page="1" column="0">EpicCowboyGunslinger</tech>
-    <tech row="0" page="1" column="1">RenownCowboySharpshooter</tech>
-    <tech row="0" page="1" column="1">InfamousCowboySharpshooter</tech>
-    <tech row="0" page="1" column="1">EpicCowboySharpshooter</tech>
-    <tech row="0" page="1" column="2">InfamousCowboyOwlhoot</tech>
-    <tech row="0" page="1" column="2">EpicCowboyOwlhoot</tech>
-    <tech row="0" page="1" column="3">InfamousCowboySouthernBelle</tech>
-    <tech row="0" page="1" column="3">EpicCowboySouthernBelle</tech>
+    <train row="0" page="0" column="0">CowboyShotgunnerFoot</train>
+    <train row="0" page="0" column="1">CowboyFoot</train>
+    <train row="0" page="0" column="2">CowboyGunslingerFoot</train>
+    <train row="0" page="0" column="3">CowboyOwlhootFoot</train>
+    <tech row="0" page="1" column="0">RenownCowboyShotgunnerFoot</tech>
+    <tech row="0" page="1" column="0">InfamousCowboyShotgunnerFoot</tech>
+    <tech row="0" page="1" column="0">EpicCowboyShotgunnerFoot</tech>
+    <tech row="0" page="1" column="1">RenownCowboyFoot</tech>
+    <tech row="0" page="1" column="1">InfamousCowboyFoot</tech>
+    <tech row="0" page="1" column="1">EpicCowboyFoot</tech>
+    <tech row="0" page="1" column="2">InfamousCowboyGunslingerFoot</tech>
+    <tech row="0" page="1" column="2">EpicCowboyGunslingerFoot</tech>
+    <tech row="0" page="1" column="3">InfamousCowboyOwlhootFoot</tech>
+    <tech row="0" page="1" column="3">EpicCowboyOwlhootFoot</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
@@ -43344,7 +43344,7 @@
     <placementfile>buildinglarge.xml</placementfile>
     <icon>resources\art\buildings\stables\stables_icon.png</icon>
     <portraiticon>resources\art\buildings\stables\stables_portrait.png</portraiticon>
-    <rollovertextid>22918</rollovertextid>
+    <rollovertextid>606032</rollovertextid>
     <shortrollovertextid>25727</shortrollovertextid>
     <initialhitpoints>2500.0000</initialhitpoints>
     <maxhitpoints>2500.0000</maxhitpoints>
@@ -43380,18 +43380,20 @@
     <unittype>BuildingClass</unittype>
     <unittype>MilitaryProductionBuilding</unittype>
     <unittype>MilitaryBuilding</unittype>
-    <train row="0" page="0" column="0">CowboyRanger</train>
-    <train row="0" page="0" column="1">Cowboy</train>
-    <train row="0" page="0" column="2">CowboyTrainRobber</train>
-    <tech row="0" page="1" column="0">RenownCowboyRanger</tech>
-    <tech row="0" page="1" column="0">InfamousCowboyRanger</tech>
-    <tech row="0" page="1" column="0">EpicCowboyRanger</tech>
-    <tech row="0" page="1" column="1">RenownCowboy</tech>
-    <tech row="0" page="1" column="1">InfamousCowboy</tech>
-    <tech row="0" page="1" column="1">EpicCowboy</tech>
-    <tech row="0" page="1" column="2">RenownCowboyTrainRobber</tech>
-    <tech row="0" page="1" column="2">InfamousCowboyTrainRobber</tech>
-    <tech row="0" page="1" column="2">EpicCowboyTrainRobber</tech>
+    <train row="0" page="0" column="0">CowboyShotgunnerMounted</train>
+    <train row="0" page="0" column="1">CowboyMounted</train>
+    <train row="0" page="0" column="2">CowboyGunslingerMounted</train>
+    <train row="0" page="0" column="3">CowboyOwlhootMounted</train>
+    <tech row="0" page="1" column="0">RenownCowboyShotgunnerMounted</tech>
+    <tech row="0" page="1" column="0">InfamousCowboyShotgunnerMounted</tech>
+    <tech row="0" page="1" column="0">EpicCowboyShotgunnerMounted</tech>
+    <tech row="0" page="1" column="1">RenownCowboyMounted</tech>
+    <tech row="0" page="1" column="1">InfamousCowboyMounted</tech>
+    <tech row="0" page="1" column="1">EpicCowboyMounted</tech>
+    <tech row="0" page="1" column="2">InfamousCowboyGunslingerMounted</tech>
+    <tech row="0" page="1" column="2">EpicCowboyGunslingerMounted</tech>
+    <tech row="0" page="1" column="3">InfamousCowboyOwlhootMounted</tech>
+    <tech row="0" page="1" column="3">EpicCowboyOwlhootMounted</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
@@ -44090,7 +44092,7 @@
     <flag>AllowPlacementOnIce</flag>
     <command page="1" column="0">SocketBuildOutpost</command>
   </unit>
-  <unit id="6566" name="CowboyOwlhoot">
+  <unit id="6566" name="CowboyOwlhootFoot">
     <dbid>10566</dbid>
     <displaynameid>110092</displaynameid>
     <populationcount>1</populationcount>
@@ -44101,13 +44103,13 @@
     <maxrunvelocity>6.0000</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
-    <animfile>units\spc\outlaws\outlaw_owlhoot.xml</animfile>
+    <animfile>units\cowboy_units\owlhoot_foot\owlhoot.xml</animfile>
     <impacttype>Flesh</impacttype>
     <physicsinfo>dude</physicsinfo>
     <icon>resources\art\units\spc\outlaws\owlhoot_icon.png</icon>
     <portraiticon>resources\art\units\spc\outlaws\owlhoot_portrait.png</portraiticon>
-    <rollovertextid>46125</rollovertextid>
-    <shortrollovertextid>46124</shortrollovertextid>
+    <rollovertextid>606030</rollovertextid>
+    <shortrollovertextid>25712</shortrollovertextid>
     <initialhitpoints>110.0000</initialhitpoints>
     <maxhitpoints>110.0000</maxhitpoints>
     <los>22.0000</los>
@@ -44117,12 +44119,9 @@
     <autoattackrange>16.0000</autoattackrange>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>30.0000</trainpoints>
-    <bounty>22.0000</bounty>
-    <buildbounty>22.0000</buildbounty>
-    <cost resourcetype="Gold">110.0000</cost>
-    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
-    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
-    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
+    <bounty>16.0000</bounty>
+    <buildbounty>16.0000</buildbounty>
+    <cost resourcetype="Gold">160.0000</cost>
     <allowedage>2</allowedage>
     <armor type="Ranged" value="0.2500">
     </armor>
@@ -44164,7 +44163,7 @@
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
     <command page="11" column="0">Abilities</command>
-    <tactics>chargeSaloonRifle.tactics</tactics>
+    <tactics>cowboyowlhootfoot.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
       <damage>24.000000</damage>
@@ -44210,40 +44209,8 @@
       <damagebonus type="AbstractLightInfantry">0.500000</damagebonus>
       <hitpercentsoundset>DEMexicanStandoff</hitpercentsoundset>
     </protoaction>
-    <protoaction>
-      <name>BuckshotChargeAttack</name>
-      <active>1</active>
-      <damage>3.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <maxrange>12.000000</maxrange>
-      <minrange>0.000000</minrange>
-      <rof>3.000000</rof>
-      <damagecap>18.000000</damagecap>
-      <damagearea>2.50000</damagearea>
-      <damageflags>GAIAEnemy</damageflags>
-      <hitpercentsoundset>DEMexicanStandoff</hitpercentsoundset>
-    </protoaction>
-    <protoaction>
-      <name>HandAttackCrate</name>
-      <damage>10.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-    </protoaction>
-    <protoaction>
-      <name>Gather</name>
-      <rate type="AbstractMine">0.600000</rate>
-      <rate type="AbstractInfiniteCrate">8.000000</rate>
-    </protoaction>
-    <protoaction>
-      <name>CrateGather</name>
-      <rate type="AbstractResourceCrate">8.000000</rate>
-    </protoaction>
-    <protoaction>
-      <name>Hunting</name>
-      <rate type="AbstractInfiniteCrate">1.000000</rate>
-    </protoaction>
   </unit>
-  <unit id="6567" name="CowboyGunslinger">
+  <unit id="6567" name="CowboyGunslingerFoot">
     <dbid>10567</dbid>
     <displaynameid>110091</displaynameid>
     <populationcount>1</populationcount>
@@ -44254,13 +44221,13 @@
     <maxrunvelocity>6.5000</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
-    <animfile>units\spc\outlaws\outlaw_gunslinger.xml</animfile>
+    <animfile>units\cowboy_units\gunslinger_foot\gunslinger.xml</animfile>
     <impacttype>Flesh</impacttype>
     <physicsinfo>dude</physicsinfo>
     <icon>resources\art\units\spc\outlaws\gunslinger_icon.png</icon>
     <portraiticon>resources\art\units\spc\outlaws\gunslinger_portrait.png</portraiticon>
-    <rollovertextid>46117</rollovertextid>
-    <shortrollovertextid>46116</shortrollovertextid>
+    <rollovertextid>602739</rollovertextid>
+    <shortrollovertextid>25669</shortrollovertextid>
     <initialhitpoints>150.0000</initialhitpoints>
     <maxhitpoints>150.0000</maxhitpoints>
     <los>16.0000</los>
@@ -44272,11 +44239,8 @@
     <trainpoints>27.0000</trainpoints>
     <bounty>18.0000</bounty>
     <buildbounty>18.0000</buildbounty>
-    <cost resourcetype="Gold">90.0000</cost>
-    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
-    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
-    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
-    <allowedage>1</allowedage>
+    <cost resourcetype="Gold">130.0000</cost>
+    <allowedage>2</allowedage>
     <armor type="Hand" value="0.2000">
     </armor>
     <unittype>LogicalTypeHealed</unittype>
@@ -44319,7 +44283,7 @@
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
     <command page="11" column="0">Abilities</command>
-    <tactics>chargeSaloonPistol.tactics</tactics>
+    <tactics>cowboygunslingerfoot.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
       <damage>24.000000</damage>
@@ -44359,48 +44323,147 @@
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
     </protoaction>
-    <protoaction>
-      <name>Gather</name>
-      <rate type="AbstractMine">0.600000</rate>
-    </protoaction>
-    <protoaction>
-      <name>CrateGather</name>
-      <rate type="AbstractResourceCrate">8.000000</rate>
-    </protoaction>
-    <protoaction>
-      <name>Hunting</name>
-      <rate type="AbstractInfiniteCrate">1.000000</rate>
-    </protoaction>
   </unit>
-  <unit id="6568" name="CowboySharpshooter">
+  <unit id="6568" name="CowboyShotgunnerFoot">
     <dbid>10568</dbid>
     <displaynameid>602734</displaynameid>
     <populationcount>1</populationcount>
     <obstructionradiusx>0.4900</obstructionradiusx>
     <obstructionradiusz>0.4900</obstructionradiusz>
-    <formationcategory>Ranged</formationcategory>
-    <maxvelocity>4.0000</maxvelocity>
-    <maxrunvelocity>6.0000</maxrunvelocity>
+    <formationcategory>Body</formationcategory>
+    <maxvelocity>4.2500</maxvelocity>
+    <maxrunvelocity>6.2500</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
-    <animfile>units\infantry_ranged\cowboy_sharpshooter\cowboy_sharpshooter.xml</animfile>
+    <animfile>units\cowboy_units\shotgunner_foot\shotgunner_foot.xml</animfile>
     <impacttype>Flesh</impacttype>
     <physicsinfo>dude</physicsinfo>
-    <icon>resources\art\units\cowboysharpshooter_icon.png</icon>
-    <portraiticon>resources\art\units\cowboysharpshooter_portrait.png</portraiticon>
+    <icon>resources\art\units\natives\europeans\highwayman_icon.png</icon>
+    <portraiticon>resources\art\units\natives\europeans\highwayman_portrait.png</portraiticon>
     <rollovertextid>602735</rollovertextid>
-    <shortrollovertextid>25624</shortrollovertextid>
-    <initialhitpoints>150.0000</initialhitpoints>
-    <maxhitpoints>150.0000</maxhitpoints>
-    <los>20.0000</los>
-    <projectileprotounit>Arrow</projectileprotounit>
-    <autoattackrange>16.0000</autoattackrange>
+    <shortrollovertextid>25647</shortrollovertextid>
+    <initialhitpoints>200.0000</initialhitpoints>
+    <maxhitpoints>200.0000</maxhitpoints>
+    <los>12.0000</los>
+    <unitaitype>HandCombative</unitaitype>
+    <trainpoints>33.0000</trainpoints>
+    <bounty>12.0000</bounty>
+    <buildbounty>12.0000</buildbounty>
+    <cost resourcetype="Gold">200.0000</cost>
+    <allowedage>2</allowedage>
+    <armor type="Hand" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractHandInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>AbstractGunpowderTrooper</unittype>
+    <unittype>AbstractHeavyInfantry</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>cowboyshotgunnerfoot.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>36.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>CoverBuildingAttack</name>
+      <damage>18.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>CoverHandAttack</name>
+      <damage>21.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>2.250000</rof>
+      <damagearea>1.500000</damagearea>
+      <maxrange>4.000000</maxrange>
+      <minrange>0.000000</minrange>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>42.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>2.250000</rof>
+      <damagearea>1.500000</damagearea>
+      <maxrange>4.000000</maxrange>
+      <minrange>0.000000</minrange>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>42.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>2.250000</rof>
+      <damagearea>1.500000</damagearea>
+      <maxrange>4.000000</maxrange>
+      <minrange>0.000000</minrange>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6569" name="CowboyFoot">
+    <dbid>10569</dbid>
+    <displaynameid>602736</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.000</maxvelocity>
+    <maxrunvelocity>6.000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\cowboy_units\cowboy_foot\cowboy_foot.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\cowboy_unmounted_icon.png</icon>
+    <portraiticon>resources\art\units\cowboy_unmounted_portrait.png</portraiticon>
+    <rollovertextid>602737</rollovertextid>
+    <shortrollovertextid>602738</shortrollovertextid>
+    <initialhitpoints>125.0000</initialhitpoints>
+    <maxhitpoints>125.0000</maxhitpoints>
+    <los>22.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <autoattackrange>17.0000</autoattackrange>
     <unitaitype>RangedCombative</unitaitype>
-    <trainpoints>27.0000</trainpoints>
-    <bounty>8.0000</bounty>
-    <buildbounty>8.0000</buildbounty>
-    <cost resourcetype="Food">40.0000</cost>
-    <cost resourcetype="Gold">60.0000</cost>
+    <trainpoints>34.0000</trainpoints>
+    <bounty>9.0000</bounty>
+    <buildbounty>9.0000</buildbounty>
+    <cost resourcetype="Gold">150.0000</cost>
     <allowedage>1</allowedage>
     <armor type="Ranged" value="0.2000">
     </armor>
@@ -44418,199 +44481,18 @@
     <unittype>LogicalTypeHandUnitsAttack</unittype>
     <unittype>LogicalTypeRangedUnitsAttack</unittype>
     <unittype>LogicalTypeMinimapFilterMilitary</unittype>
-    <unittype>LogicalTypeMalteseCivBonus</unittype>
-    <unittype>LogicalTypeMalteseCivBonusHealsWhenIdle</unittype>
-    <unittype>AbstractArcher</unittype>
-    <unittype>AbstractFootArcher</unittype>
-    <unittype>AbstractArchaicInfantry</unittype>
-    <unittype>AbstractCrossbowman</unittype>
-    <unittype>AbstractSkirmisher</unittype>
-    <unittype>AbstractInfantry</unittype>
+    <unittype>Unit</unittype>
     <unittype>Military</unittype>
     <unittype>UnitClass</unittype>
-    <unittype>Unit</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractHeavyInfantry</unittype>
     <unittype>HasBountyValue</unittype>
     <unittype>Ranged</unittype>
     <unittype>CountsTowardMilitaryScore</unittype>
     <unittype>AbstractCavalryInfantry</unittype>
-    <unittype>AbstractRangedInfantry</unittype>
-    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
     <unittype>ConvertsHerds</unittype>
-    <flag>CollidesWithProjectiles</flag>
-    <flag>ApplyHandicapTraining</flag>
-    <flag>CorpseDecays</flag>
-    <flag>ShowGarrisonButton</flag>
-    <flag>DontRotateObstruction</flag>
-    <flag>ObscuredByUnits</flag>
-    <flag>Tracked</flag>
-    <command page="10" column="1">Stop</command>
-    <command page="10" column="0">Garrison</command>
-    <command page="10" column="7">Delete</command>
-    <command page="11" column="0">Abilities</command>
-    <tactics>crossbowman.tactics</tactics>
-    <protoaction>
-      <name>AutoGatherInfluence</name>
-      <rate type="Influence">0.030000</rate>
-    </protoaction>
-    <protoaction>
-      <name>BuildingAttack</name>
-      <damage>12.000000</damage>
-      <damagetype>Siege</damagetype>
-      <rof>3.000000</rof>
-    </protoaction>
-    <protoaction>
-      <name>DefendHandAttack</name>
-      <damage>7.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.000000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
-      <damagebonus type="AbstractHeavyInfantry">1.250000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>DefendRangedAttack</name>
-      <damage>16.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <minrange>2.000000</minrange>
-      <maxrange>12.000000</maxrange>
-      <rof>3.000000</rof>
-      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.500000</damagebonus>
-      <damagebonus type="AbstractHeavyInfantry">1.250000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>MeleeHandAttack</name>
-      <damage>7.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.000000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
-      <damagebonus type="AbstractHeavyInfantry">1.250000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>StaggerHandAttack</name>
-      <damage>7.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.000000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
-      <damagebonus type="AbstractHeavyInfantry">1.250000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>StaggerRangedAttack</name>
-      <damage>16.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <minrange>2.000000</minrange>
-      <maxrange>12.000000</maxrange>
-      <rof>3.000000</rof>
-      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.500000</damagebonus>
-      <damagebonus type="AbstractHeavyInfantry">1.250000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>VolleyHandAttack</name>
-      <damage>7.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.000000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
-      <damagebonus type="AbstractHeavyInfantry">1.250000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>VolleyRangedAttack</name>
-      <damage>16.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <minrange>2.000000</minrange>
-      <maxrange>12.000000</maxrange>
-      <rof>3.000000</rof>
-      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.500000</damagebonus>
-      <damagebonus type="AbstractHeavyInfantry">1.250000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>RangedBuildingAttack</name>
-      <damage>16.000000</damage>
-      <damagetype>Siege</damagetype>
-      <minrange>0.000000</minrange>
-      <maxrange>18.000000</maxrange>
-      <rof>3.000000</rof>
-      <projectile>ArrowFlaming</projectile>
-    </protoaction>
-  </unit>
-  <unit id="6569" name="CowboySouthernBelle">
-    <dbid>10569</dbid>
-    <displaynameid>602736</displaynameid>
-    <populationcount>1</populationcount>
-    <obstructionradiusx>0.4900</obstructionradiusx>
-    <obstructionradiusz>0.4900</obstructionradiusz>
-    <formationcategory>Protected</formationcategory>
-    <maxvelocity>4.000</maxvelocity>
-    <maxrunvelocity>6.000</maxrunvelocity>
-    <movementtype>land</movementtype>
-    <turnrate>18.0000</turnrate>
-    <animfile>units\infantry_ranged\cowboy_southern_belle\cowboy_southern_belle.xml</animfile>
-    <impacttype>Flesh</impacttype>
-    <physicsinfo>dude</physicsinfo>
-    <icon>resources\art\units\southernbelle_icon.png</icon>
-    <portraiticon>resources\art\units\southernbelle_portrait.png</portraiticon>
-    <rollovertextid>602737</rollovertextid>
-    <shortrollovertextid>25712</shortrollovertextid>
-    <initialhitpoints>105.0000</initialhitpoints>
-    <maxhitpoints>105.0000</maxhitpoints>
-    <los>27.0000</los>
-    <projectileprotounit>InvisibleProjectile</projectileprotounit>
-    <autoattackrange>17.0000</autoattackrange>
-    <unitaitype>RangedCombative</unitaitype>
-    <trainpoints>34.0000</trainpoints>
-    <buildlimit>15</buildlimit>
-    <bounty>12.0000</bounty>
-    <buildbounty>12.0000</buildbounty>
-    <cost resourcetype="Gold">120.0000</cost>
-    <allowedage>2</allowedage>
-    <armor type="Ranged" value="0.4000">
-    </armor>
-    <unittype>LogicalTypeHealed</unittype>
-    <unittype>LogicalTypeValidSharpshoot</unittype>
-    <unittype>LogicalTypeNeededForVictory</unittype>
-    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeLandMilitary</unittype>
-    <unittype>LogicalTypeScout</unittype>
-    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
-    <unittype>LogicalTypeGarrisonInShips</unittype>
-    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
-    <unittype>LogicalTypeVillagersAttack</unittype>
-    <unittype>LogicalTypeHandUnitsAttack</unittype>
-    <unittype>LogicalTypeRangedUnitsAttack</unittype>
-    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
     <unittype>AbstractRangedInfantry</unittype>
-    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
-    <unittype>ConvertsHerds</unittype>
-    <unittype>AbstractCavalryInfantry</unittype>
-    <unittype>CountsTowardMilitaryScore</unittype>
-    <unittype>HasBountyValue</unittype>
-    <unittype>Ranged</unittype>
-    <unittype>AbstractGunpowderTrooper</unittype>
-    <unittype>UnitClass</unittype>
-    <unittype>Military</unittype>
-    <unittype>Unit</unittype>
-    <unittype>AbstractInfantry</unittype>
-    <unittype>AbstractRifleman</unittype>
-    <unittype>AbstractSkirmisher</unittype>
+    <unittype>AbstractMusketeer</unittype>
     <flag>CollidesWithProjectiles</flag>
     <flag>ApplyHandicapTraining</flag>
     <flag>CorpseDecays</flag>
@@ -44623,7 +44505,7 @@
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
     <command page="11" column="0">Abilities</command>
-    <tactics>southernbelle.tactics</tactics>
+    <tactics>cowboyfoot.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
       <damage>12.000000</damage>
@@ -44631,90 +44513,23 @@
       <rof>3.000000</rof>
     </protoaction>
     <protoaction>
-      <name>DefendHandAttack</name>
-      <damage>8.000000</damage>
+      <name>HandAttack</name>
+      <damage>15.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
-      <damagebonus type="AbstractHeavyInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.250000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
     </protoaction>
     <protoaction>
-      <name>DefendRangedAttack</name>
+      <name>VolleyAttack</name>
       <damage>15.000000</damage>
       <damagetype>Ranged</damagetype>
       <minrange>2.000000</minrange>
       <maxrange>18.000000</maxrange>
       <rof>3.000000</rof>
-      <damagebonus type="AbstractHeavyInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractLightCavalry">3.100000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">3.100000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.500000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>MeleeHandAttack</name>
-      <damage>8.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractHeavyInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.250000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>StaggerHandAttack</name>
-      <damage>8.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractHeavyInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.250000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>StaggerRangedAttack</name>
-      <damage>15.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <minrange>2.000000</minrange>
-      <maxrange>18.000000</maxrange>
-      <rof>3.000000</rof>
-      <damagebonus type="AbstractHeavyInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractLightCavalry">3.100000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">3.100000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.500000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>VolleyHandAttack</name>
-      <damage>8.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractHeavyInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">2.250000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>VolleyRangedAttack</name>
-      <damage>15.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <minrange>2.000000</minrange>
-      <maxrange>18.000000</maxrange>
-      <rof>3.000000</rof>
-      <damagebonus type="AbstractHeavyInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractLightCavalry">3.100000</damagebonus>
-      <damagebonus type="AbstractRangedShockInfantry">3.100000</damagebonus>
-      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">0.500000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractHeavyCavalry">1.500000</damagebonus>
     </protoaction>
   </unit>
-  <unit id="6570" name="CowboyTrainRobber">
+  <unit id="6570" name="CowboyShotgunnerMounted">
     <dbid>10570</dbid>
     <displaynameid>602740</displaynameid>
     <populationcount>2</populationcount>
@@ -44725,7 +44540,7 @@
     <maxrunvelocity>9.25000</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
-    <animfile>units\cavalry\cowboy_train_robber\cowboy_train_robber_horse.xml</animfile>
+    <animfile>units\cowboy_units\shotgunner_mounted\shotgunner_horse.xml</animfile>
     <impacttype>Flesh</impacttype>
     <physicsinfo>cav</physicsinfo>
     <icon>resources\art\units\natives\europeans\highwayman_mounted_icon.png</icon>
@@ -44781,7 +44596,7 @@
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
     <command page="11" column="0">Abilities</command>
-    <tactics>trainrobber.tactics</tactics>
+    <tactics>cowboyshotgunnermounted.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
       <damage>15.000000</damage>
@@ -44798,9 +44613,9 @@
       <minrange>0.000000</minrange>
     </protoaction>
   </unit>
-  <unit id="6571" name="Cowboy">
+  <unit id="6571" name="CowboyOwlhootMounted">
     <dbid>10571</dbid>
-    <displaynameid>80882</displaynameid>
+    <displaynameid>602747</displaynameid>
     <populationcount>2</populationcount>
     <obstructionradiusx>0.7900</obstructionradiusx>
     <obstructionradiusz>0.7900</obstructionradiusz>
@@ -44809,28 +44624,25 @@
     <maxrunvelocity>9.2500</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
-    <animfile>units\cavalry\cowboy\cowboy_horse.xml</animfile>
+    <animfile>units\cowboy_units\owlhoot_mounted\owlhoot_horse.xml</animfile>
     <impacttype>Flesh</impacttype>
     <physicsinfo>cav</physicsinfo>
-    <icon>resources\art\units\spc\outlaws\cowboy_icon.png</icon>
-    <portraiticon>resources\art\units\spc\outlaws\cowboy_portrait.png</portraiticon>
-    <rollovertextid>46121</rollovertextid>
-    <shortrollovertextid>46120</shortrollovertextid>
-    <initialhitpoints>225.0000</initialhitpoints>
-    <maxhitpoints>225.0000</maxhitpoints>
-    <los>16.0000</los>
-    <rechargetime>40.0000</rechargetime>
-    <autoattackrange>16.0000</autoattackrange>
-    <unitaitype>HandCombative</unitaitype>
-    <trainpoints>40.0000</trainpoints>
-    <bounty>28.0000</bounty>
-    <buildbounty>28.0000</buildbounty>
-    <cost resourcetype="Gold">140.0000</cost>
-    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
-    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
-    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
-    <allowedage>1</allowedage>
-    <armor type="Ranged" value="0.2000">
+    <icon>resources\art\units\owlhoot_mounted_icon.png</icon>
+    <portraiticon>resources\art\units\owlhoot_mounted_portrait.png</portraiticon>
+    <rollovertextid>602748</rollovertextid>
+    <shortrollovertextid>61678</shortrollovertextid>
+    <initialhitpoints>180.0000</initialhitpoints>
+    <maxhitpoints>180.0000</maxhitpoints>
+    <los>15.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>35.0000</trainpoints>
+    <buildlimit>12</buildlimit>
+    <bounty>16.0000</bounty>
+    <buildbounty>16.0000</buildbounty>
+    <cost resourcetype="Gold">160.0000</cost>
+    <allowedage>2</allowedage>
+    <armor type="Ranged" value="0.3000">
     </armor>
     <unittype>LogicalTypeHealed</unittype>
     <unittype>LogicalTypeValidSharpshoot</unittype>
@@ -44846,17 +44658,18 @@
     <unittype>LogicalTypeHandUnitsAttack</unittype>
     <unittype>LogicalTypeRangedUnitsAttack</unittype>
     <unittype>LogicalTypeMinimapFilterMilitary</unittype>
-    <unittype>UnitClass</unittype>
-    <unittype>Military</unittype>
-    <unittype>Unit</unittype>
-    <unittype>AbstractCavalry</unittype>
-    <unittype>AbstractLightCavalry</unittype>
+    <unittype>ConvertsHerds</unittype>
     <unittype>AbstractRangedCavalry</unittype>
     <unittype>AbstractGunpowderCavalry</unittype>
-    <unittype>ConvertsHerds</unittype>
     <unittype>HasBountyValue</unittype>
+    <unittype>Ranged</unittype>
     <unittype>AbstractCavalryInfantry</unittype>
     <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractCavalry</unittype>
+    <unittype>AbstractLightCavalry</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
     <flag>CollidesWithProjectiles</flag>
     <flag>ApplyHandicapTraining</flag>
     <flag>CorpseDecays</flag>
@@ -44870,48 +44683,49 @@
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
     <command page="11" column="0">Abilities</command>
-    <tactics>uscowboy.tactics</tactics>
+    <tactics>cowboyowlhootmounted.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
-      <damage>12.000000</damage>
+      <damage>14.000000</damage>
       <damagetype>Siege</damagetype>
       <rof>3.000000</rof>
     </protoaction>
     <protoaction>
-      <name>HandAttack</name>
-      <damage>9.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractHeavyCavalry">3.000000</damagebonus>
-      <damagebonus type="AbstractCoyoteMan">2.200000</damagebonus>
+      <name>DefendRangedAttack</name>
       <damagebonus type="AbstractVillager">0.500000</damagebonus>
-      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>RangedAttack</name>
-      <damage>20.000000</damage>
+      <damage>18.000000</damage>
       <damagetype>Ranged</damagetype>
       <maxrange>12.000000</maxrange>
       <rof>3.000000</rof>
+      <damagecap>38.000000</damagecap>
+      <damagearea>1.000000</damagearea>
+      <damageflags>GAIAEnemy</damageflags>
       <damagebonus type="AbstractHeavyCavalry">3.000000</damagebonus>
-      <damagebonus type="AbstractCoyoteMan">2.200000</damagebonus>
-      <damagebonus type="AbstractVillager">0.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.250000</damagebonus>
       <damagebonus type="AbstractArtillery">2.000000</damagebonus>
-      <hitpercentsoundset>DEMexicanStandoff</hitpercentsoundset>
     </protoaction>
     <protoaction>
-      <name>BullseyeChargeAttack</name>
-      <active>1</active>
-      <damage>38.000000</damage>
+      <name>MeleeHandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractHeavyCavalry">3.000000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.250000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerRangedAttack</name>
+      <damage>18.000000</damage>
       <damagetype>Ranged</damagetype>
-      <minrange>0.000000</minrange>
-      <maxrange>16.000000</maxrange>
+      <maxrange>12.000000</maxrange>
       <rof>3.000000</rof>
-      <damagebonus type="AbstractHeavyCavalry">2.000000</damagebonus>
-      <damagebonus type="AbstractCoyoteMan">1.600000</damagebonus>
+      <damagecap>38.000000</damagecap>
+      <damagearea>1.000000</damagearea>
+      <damageflags>GAIAEnemy</damageflags>
+      <damagebonus type="AbstractHeavyCavalry">3.000000</damagebonus>
       <damagebonus type="AbstractVillager">0.500000</damagebonus>
-      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
-      <hitpercentsoundset>DEMexicanStandoff</hitpercentsoundset>
+      <damagebonus type="AbstractCoyoteMan">2.250000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
     </protoaction>
   </unit>
   <unit id="6572" name="CowboyBourbonBombardier">
@@ -44925,7 +44739,7 @@
     <maxrunvelocity>6.0000</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
-    <animfile>units\infantry_ranged\cowboy_bourbon_bombardier\cowboy_bourbon_bombardier.xml</animfile>
+    <animfile>units\cowboy_units\bourbon_bombardier\bourbon_bombardier.xml</animfile>
     <impacttype>Flesh</impacttype>
     <physicsinfo>dude</physicsinfo>
     <icon>resources\art\units\bourbonbombardier_icon.png</icon>
@@ -45184,150 +44998,39 @@
       <damageflags>Enemy</damageflags>
     </protoaction>
   </unit>
-  <unit id="6575" name="CowboyRanger">
+  <unit id="6575" name="CowboyGunslingerMounted">
     <dbid>10575</dbid>
     <displaynameid>602745</displaynameid>
     <populationcount>2</populationcount>
     <obstructionradiusx>0.7900</obstructionradiusx>
     <obstructionradiusz>0.7900</obstructionradiusz>
     <formationcategory>Mobile</formationcategory>
-    <maxvelocity>6.7500</maxvelocity>
-    <maxrunvelocity>8.7500</maxrunvelocity>
+    <maxvelocity>7.2500</maxvelocity>
+    <maxrunvelocity>9.2500</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
-    <animfile>units\cavalry\cowboy_ranger\cowboy_ranger_horse.xml</animfile>
+    <animfile>units\cowboy_units\gunslinger_mounted\gunslinger_horse.xml</animfile>
     <impacttype>Flesh</impacttype>
     <physicsinfo>cav</physicsinfo>
-    <icon>resources\art\units\cowboyranger_icon.png</icon>
-    <portraiticon>resources\art\units\cowboyranger_portrait.png</portraiticon>
+    <icon>resources\art\units\gunslinger_mounted_icon.png</icon>
+    <portraiticon>resources\art\units\gunslinger_mounted_portrait.png</portraiticon>
     <rollovertextid>602746</rollovertextid>
-    <shortrollovertextid>46300</shortrollovertextid>
+    <shortrollovertextid>25629</shortrollovertextid>
     <initialhitpoints>225.0000</initialhitpoints>
     <maxhitpoints>225.0000</maxhitpoints>
-    <los>14.0000</los>
-    <rechargetime>30.0000</rechargetime>
-    <projectileprotounit>Arrow</projectileprotounit>
-    <unitaitype>RangedCombative</unitaitype>
-    <trainpoints>40.0000</trainpoints>
-    <bounty>18.0000</bounty>
-    <buildbounty>18.0000</buildbounty>
-    <cost resourcetype="Food">70.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
-    <allowedage>1</allowedage>
-    <armor type="Hand" value="0.3000">
-    </armor>
-    <unittype>LogicalTypeHealed</unittype>
-    <unittype>LogicalTypeValidSharpshoot</unittype>
-    <unittype>LogicalTypeNeededForVictory</unittype>
-    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeLandMilitary</unittype>
-    <unittype>LogicalTypeScout</unittype>
-    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
-    <unittype>LogicalTypeGarrisonInShips</unittype>
-    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
-    <unittype>LogicalTypeVillagersAttack</unittype>
-    <unittype>LogicalTypeHandUnitsAttack</unittype>
-    <unittype>LogicalTypeRangedUnitsAttack</unittype>
-    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
-    <unittype>HasBountyValue</unittype>
-    <unittype>Ranged</unittype>
-    <unittype>AbstractCavalryInfantry</unittype>
-    <unittype>CountsTowardMilitaryScore</unittype>
-    <unittype>AbstractRangedCavalry</unittype>
-    <unittype>ConvertsHerds</unittype>
-    <unittype>Unit</unittype>
-    <unittype>Military</unittype>
-    <unittype>UnitClass</unittype>
-    <unittype>AbstractLightCavalry</unittype>
-    <unittype>AbstractArcher</unittype>
-    <unittype>AbstractCavalry</unittype>
-    <flag>CollidesWithProjectiles</flag>
-    <flag>ApplyHandicapTraining</flag>
-    <flag>CorpseDecays</flag>
-    <flag>ShowGarrisonButton</flag>
-    <flag>DontRotateObstruction</flag>
-    <flag>ObscuredByUnits</flag>
-    <flag>ConstrainOrientation</flag>
-    <flag>OrientUnitWithGround</flag>
-    <flag>AllowGatheringWhenFull</flag>
-    <flag>Tracked</flag>
-    <command page="10" column="1">Stop</command>
-    <command page="10" column="0">Garrison</command>
-    <command page="10" column="7">Delete</command>
-    <command page="11" column="0">Abilities</command>
-    <tactics>cowboyranger.tactics</tactics>
-    <protoaction>
-      <name>BowAttack</name>
-      <damage>18.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <maxrange>12.000000</maxrange>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractHeavyCavalry">2.250000</damagebonus>
-      <damagebonus type="AbstractCoyoteMan">1.500000</damagebonus>
-      <damagebonus type="AbstractVillager">0.50000</damagebonus>
-      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>BuildingAttack</name>
-      <damage>15.000000</damage>
-      <damagetype>Siege</damagetype>
-      <rof>3.000000</rof>
-      <damagebonus type="AbstractWall">0.500000</damagebonus>
-      <damagebonus type="AbstractResourceEnclosure">1.500000</damagebonus>
-      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>ChargeAttack</name>
-      <damage>10.000000</damage>
-      <damagetype>Hand</damagetype>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractHeavyCavalry">4.500000</damagebonus>
-      <damagebonus type="AbstractCoyoteMan">3.000000</damagebonus>
-      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
-    </protoaction>
-	<protoaction>
-      <name>KnifeAttack</name>
-      <damage>18.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <maxrange>12.000000</maxrange>
-      <rof>1.500000</rof>
-      <damagebonus type="AbstractHeavyInfantry">2.500000</damagebonus>
-      <damagebonus type="AbstractLightInfantry">1.750000</damagebonus>
-    </protoaction>
-  </unit>
-  <unit id="6576" name="CowboyDynamiteSlinger">
-    <dbid>10576</dbid>
-    <displaynameid>602749</displaynameid>
-    <populationcount>2</populationcount>
-    <obstructionradiusx>0.7900</obstructionradiusx>
-    <obstructionradiusz>0.7900</obstructionradiusz>
-    <formationcategory>Mobile</formationcategory>
-    <maxvelocity>6.5000</maxvelocity>
-    <maxrunvelocity>8.5000</maxrunvelocity>
-    <movementtype>land</movementtype>
-    <turnrate>18.0000</turnrate>
-    <animfile>units\cavalry\cowboy_dynamite_slinger\cowboy_dynamite_slinger_horse.xml</animfile>
-    <impacttype>Flesh</impacttype>
-    <physicsinfo>cav</physicsinfo>
-    <icon>resources\art\units\cowboydynamiteslinger_icon.png</icon>
-    <portraiticon>resources\art\units\cowboydynamiteslinger_portrait.png</portraiticon>
-    <rollovertextid>602750</rollovertextid>
-    <shortrollovertextid>602751</shortrollovertextid>
-    <initialhitpoints>250.0000</initialhitpoints>
-    <maxhitpoints>250.0000</maxhitpoints>
-    <los>15.0000</los>
+    <los>16.0000</los>
+    <rechargetime>60.0000</rechargetime>
     <autoattackrange>16.0000</autoattackrange>
     <unitaitype>HandCombative</unitaitype>
-    <trainpoints>30.0000</trainpoints>
-    <bounty>30.0000</bounty>
-    <buildbounty>30.0000</buildbounty>
-    <cost resourcetype="Gold">200.0000</cost>
+    <trainpoints>40.0000</trainpoints>
+    <bounty>26.0000</bounty>
+    <buildbounty>26.0000</buildbounty>
+    <cost resourcetype="Gold">130.0000</cost>
     <carrycapacity resourcetype="Food">1.0000</carrycapacity>
     <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
     <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
-    <allowedage>1</allowedage>
-    <armor type="Ranged" value="0.3000">
+    <allowedage>2</allowedage>
+    <armor type="Ranged" value="0.2000">
     </armor>
     <unittype>LogicalTypeHealed</unittype>
     <unittype>LogicalTypeValidSharpshoot</unittype>
@@ -45343,7 +45046,6 @@
     <unittype>LogicalTypeHandUnitsAttack</unittype>
     <unittype>LogicalTypeRangedUnitsAttack</unittype>
     <unittype>LogicalTypeMinimapFilterMilitary</unittype>
-    <unittype>AbstractSiegeTrooper</unittype>
     <unittype>UnitClass</unittype>
     <unittype>Military</unittype>
     <unittype>Unit</unittype>
@@ -45355,9 +45057,6 @@
     <unittype>HasBountyValue</unittype>
     <unittype>AbstractCavalryInfantry</unittype>
     <unittype>CountsTowardMilitaryScore</unittype>
-    <unittype>AbstractGrenadier</unittype>
-    <unittype>AbstractHeavyCavalry</unittype>
-    <unittype>AbstractRangedHeavyCavalry</unittype>
     <flag>CollidesWithProjectiles</flag>
     <flag>ApplyHandicapTraining</flag>
     <flag>CorpseDecays</flag>
@@ -45370,31 +45069,178 @@
     <command page="10" column="1">Stop</command>
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
-    <tactics>cowboydynamiteslinger.tactics</tactics>
+    <command page="11" column="0">Abilities</command>
+    <tactics>cowboygunslingermounted.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
-      <damage>90.000000</damage>
+      <damage>12.000000</damage>
       <damagetype>Siege</damagetype>
-      <rof>6.000000</rof>
-      <maxrange>12.000000</maxrange>
-      <damageflags>GAIAEnemy</damageflags>
+      <rof>3.000000</rof>
     </protoaction>
     <protoaction>
       <name>HandAttack</name>
+      <damage>11.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractHeavyCavalry">3.000000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.200000</damagebonus>
+      <damagebonus type="AbstractVillager">0.500000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>RangedAttack</name>
+      <damage>20.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractHeavyCavalry">3.000000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.200000</damagebonus>
+      <damagebonus type="AbstractVillager">0.500000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>BullseyeChargeAttack</name>
+      <damage>30.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>0.000000</minrange>
+      <maxrange>16.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractHeavyCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">1.600000</damagebonus>
+      <damagebonus type="AbstractVillager">0.500000</damagebonus>
+      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6576" name="CowboyMounted">
+    <dbid>10576</dbid>
+    <displaynameid>602749</displaynameid>
+    <populationcount>2</populationcount>
+    <obstructionradiusx>0.7900</obstructionradiusx>
+    <obstructionradiusz>0.7900</obstructionradiusz>
+    <formationcategory>Mobile</formationcategory>
+    <maxvelocity>6.5000</maxvelocity>
+    <maxrunvelocity>8.5000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\cowboy_units\cowboy_mounted\cowboy_mounted_horse.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>cav</physicsinfo>
+    <icon>resources\art\units\spc\outlaws\cowboy_icon.png</icon>
+    <portraiticon>resources\art\units\spc\outlaws\cowboy_portrait.png</portraiticon>
+    <rollovertextid>602750</rollovertextid>
+    <shortrollovertextid>602751</shortrollovertextid>
+    <initialhitpoints>200.0000</initialhitpoints>
+    <maxhitpoints>200.0000</maxhitpoints>
+    <los>15.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>30.0000</trainpoints>
+    <buildlimit>8</buildlimit>
+    <bounty>18.0000</bounty>
+    <buildbounty>18.0000</buildbounty>
+    <cost resourcetype="Gold">150.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Ranged" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Unit</unittype>
+    <unittype>AbstractCavalry</unittype>
+    <unittype>AbstractLightCavalry</unittype>
+    <unittype>AbstractRangedCavalry</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>Ranged</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <command page="11" column="1">Abilities</command>
+    <tactics>cowboymounted.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
       <damage>9.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>DefendRangedAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <minrange>3.000000</minrange>
+      <rof>3.000000</rof>
+      <damagecap>28.000000</damagecap>
+      <damageflags>Enemy</damageflags>
+      <projectile>Lasso</projectile>
+      <damagebonus type="AbstractHeavyCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">0.750000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.500000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">0.750000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>11.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
     </protoaction>
     <protoaction>
-      <name>RangedAttack</name>
-      <damage>36.000000</damage>
-      <damagetype>Siege</damagetype>
+      <name>StaggerRangedAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Ranged</damagetype>
       <maxrange>12.000000</maxrange>
-      <minrange>2.000000</minrange>
-      <rof>6.000000</rof>
-      <damagecap>32.000000</damagecap>
-      <damagearea>4.000000</damagearea>
-      <damageflags>GAIAEnemy</damageflags>
+      <minrange>3.000000</minrange>
+      <rof>3.000000</rof>
+      <damagecap>28.000000</damagecap>
+      <damageflags>Enemy</damageflags>
+      <projectile>Lasso</projectile>
+      <damagebonus type="AbstractHeavyCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">0.750000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.500000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">0.750000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>GuardianRangedAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <minrange>3.000000</minrange>
+      <rof>3.000000</rof>
+      <projectile>Lasso</projectile>
+      <damagebonus type="AbstractHeavyCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">0.750000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.500000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">0.750000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.500000</damagebonus>
     </protoaction>
   </unit>
   <unit id="6577" name="CowboyPowderWagon">
