@@ -45135,7 +45135,6 @@
     <projectileprotounit>InvisibleProjectile</projectileprotounit>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>30.0000</trainpoints>
-    <buildlimit>8</buildlimit>
     <bounty>18.0000</bounty>
     <buildbounty>18.0000</buildbounty>
     <cost resourcetype="Gold">150.0000</cost>

@@ -25976,7 +25976,7 @@
       </effect>
 	  <effect type="SetName" proto="CowboyCoalMine" culture="none" newname="602823">
       </effect>
-      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyOilMining" relativity="Absolute">
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyCoalMine" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -26482,7 +26482,7 @@
       </effect>
     </effects>
   </tech>
-  <tech name="EpicCowboyCowboyOwlhootFoot" type="Normal">
+  <tech name="EpicCowboyOwlhootFoot" type="Normal">
     <dbid>801006</dbid>
     <displaynameid>602848</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
