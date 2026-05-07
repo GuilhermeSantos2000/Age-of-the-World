@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\spc\chilche_old\IGC_chilche_old</file>
+		</assetreference>
+	</component>
+	<anim>
+		StateIdle1_Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateIdle1_Idle2
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Send
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

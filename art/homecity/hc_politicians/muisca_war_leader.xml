@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_spear</definebone>
+	<definebone>bone_tomahawk</definebone>
+	<definebone>bone_master</definebone>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\spc\chilche_young\IGC_chilche_young</file>
+		</assetreference>
+	</component>
+	<anim>
+		StateIdle1_Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\Chilche\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateIdle1_Idle2
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\Chilche\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		StateShip_Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\Chilche\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

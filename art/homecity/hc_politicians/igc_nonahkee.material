@@ -1,0 +1,34 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\nonahkee\nonahkee_main"/>
+			<texture name="Normals" override="units\spc\nonahkee\nonahkee_normal"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\spc\nonahkee\nonahkee_main"/>
+			<texture name="Normals" override="units\spc\nonahkee\nonahkee_normal"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="hair-feathers"/>
+			<texture name="Normals" override="hair-feathers_b"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="hair-feathers"/>
+			<texture name="Normals" override="hair-feathers_b"/>
+			<texture name="Masks" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

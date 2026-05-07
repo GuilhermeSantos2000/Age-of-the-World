@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\homecity_units\aztec_parade\textures\hc_aztec_war_chief_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\homecity_units\aztec_parade\textures\hc_aztec_war_chief_mata_Normals"/>
+			<texture name="Masks" override="homecity\homecity_units\aztec_parade\textures\hc_aztec_war_chief_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="peasant_class_female_matA_BaseColor"/>
+			<texture name="Normals" override="peasant_class_female_matA_Normals"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="peasant_class_female_matB_BaseColor"/>
+			<texture name="Normals" override="peasant_class_female_matB_Normals"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

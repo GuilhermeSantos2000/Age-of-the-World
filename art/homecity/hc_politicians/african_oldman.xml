@@ -22,7 +22,7 @@
 			<materialvariant index="2"/>
 		</assetreference>
 		<attach a="hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
-	</component>>
+	</component>
 	<anim>
 		Idle
 		<assetreference type="GrannyAnim">
