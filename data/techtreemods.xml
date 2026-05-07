@@ -20256,7 +20256,7 @@
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\MightyInsuksuk.png</icon>
-    <rollovertextid>6015651</rollovertextid>
+    <rollovertextid>601651</rollovertextid>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
@@ -32099,7 +32099,7 @@
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\Chainmail.png</icon>
-    <rollovertextid>6043058</rollovertextid>
+    <rollovertextid>604308</rollovertextid>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>UpgradeTech</flag>
     <prereqs>
@@ -64220,7 +64220,7 @@
   </tech>
   <tech name="HCSeminoleMaroonAlliesRepeat" type="Normal">
     <dbid>950932</dbid>
-    <displaynameid>6038968</displaynameid>
+    <displaynameid>603898</displaynameid>
     <cost resourcetype="Gold">1000.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>60.0000</researchpoints>
