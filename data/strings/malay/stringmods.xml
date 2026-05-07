@@ -2,10 +2,10 @@
 <StringTable>
 <Language name="Malay">
 	
-	<string _locid="212002" symbol="cStringResourceNameFame">Ceremony Contribution</string>
-    <string _locid="212003">Ceremony Contribution Collected</string>
-    <string _locid="212004">Ceremony Contribution gather rate (per minute)</string>
-    <string _locid="212005" symbol="cStringFameGatherers">Ceremony Contribution Gatherers: {numGatherers(fame)}</string>
+	<string _locid="212002" symbol="cStringResourceNameFame">Sumbangan Majlis</string>
+    <string _locid="212003">Sumbangan Majlis Dikumpul</string>
+    <string _locid="212004">Kadar Kutipan Sumbangan Majlis (setiap minit)</string>
+    <string _locid="212005" symbol="cStringFameGatherers">Bilangan Pengumpul Sumbangan Majlis: {numGatherers(fame)}</string>
     <string _locid="212006" symbol="cStringTradeRouteFameAward">+%1d Ceremony Contribution</string>
     <string _locid="212007" symbol="cStringTradeRouteFameAwardTeam">+%1d Ceremony Contribution (Team)</string>
 	<string _locid="104876">Improves the damage of War Canoes, Tlaloc Canoes, Chincha Rafts, Pirauas, and Petates Canoes.</string>

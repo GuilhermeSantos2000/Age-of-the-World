@@ -1989,17 +1989,6 @@
     <minturnangle>45.0</minturnangle>
   </protounit>
   <protounit>
-    <name>AEOromoHorse</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_military\javelin_rider_horse.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>6</maxcount>
-    <maxwalkvelocity>1.5</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
     <name>AELevySpearman</name>
     <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_military\hc_levy_spearman.xml</visual>
@@ -2031,16 +2020,6 @@
     <maxwalkvelocity>2.2</maxwalkvelocity>
     <turnrate>360.0</turnrate>
     <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>EthTimkatFestival</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity/ethiopia/ethiopia_timkat.xml</visual>
-    <mincount>1</mincount>
-    <bone>bone_harbour</bone>
-    <maxcount>1</maxcount>
-    <locked>
-    </locked>
   </protounit>
   <protounit>
     <name>HausaSangaCow</name>
