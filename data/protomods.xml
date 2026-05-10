@@ -4775,7 +4775,6 @@
     <train row="0" page="255" column="1">WallStraight2</train>
     <train row="0" page="255" column="1">WallStraight5</train>
     <train row="0" page="255" column="1">CowboyRaid</train>
-    <train row="0" page="255" column="1">CowboyRanchAI</train>
     <train row="0" page="6" column="2">Market</train>
     <train row="0" page="6" column="7">TradingPost</train>
     <train row="0" page="6" column="8">WallConnector</train>

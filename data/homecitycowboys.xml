@@ -103,8 +103,35 @@
       <level>0</level>
       <prereqtech>HCShipFoodCrates1</prereqtech>
       <age>1</age>
-      <displayunitcount>600</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+      <displayunitcount>600</displayunitcount>
+    </card>
+    <card>
+      <name>HCShipFoodCrates3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipFoodCrates2</prereqtech>
+      <age>1</age>
+      <infiniteinlastage>1</infiniteinlastage>
+      <displayunitcount>700</displayunitcount>
+    </card>
+    <card>
+      <name>HCShipFoodCrates4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipFoodCrates3</prereqtech>
+      <age>2</age>
+      <infiniteinlastage>1</infiniteinlastage>
+      <displayunitcount>1000</displayunitcount>
+    </card>
+    <card>
+      <name>HCShipFoodCrates5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCShipFoodCrates4</prereqtech>
+      <age>3</age>
+      <infiniteinlastage>1</infiniteinlastage>
+      <displayunitcount>1600</displayunitcount>
     </card>
     <card>
       <name>HCShipWoodCrates1</name>
@@ -137,18 +164,19 @@
       <name>HCShipWoodCrates4</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>HCShipWoodCrates3</prereqtech>
+      <prereqtech>HCShipwoodCrates3</prereqtech>
       <age>2</age>
       <displayunitcount>1000</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipWoodCrates6</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <name>HCShipWoodCrates5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCShipWoodCrates4</prereqtech>
       <age>3</age>
-      <displayunitcount>1200</displayunitcount>
+      <displayunitcount>1600</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>HCShipCoinCrates1</name>
@@ -233,6 +261,74 @@
       <age>2</age>
     </card>
     <card>
+      <name>HCShipCoveredWagons</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>1</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipSurgeons</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCXPShipSurgeons2</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipSurgeons</prereqtech>
+      <age>1</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCXPMasterSurgeons</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipSurgeons</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCCowboysBlackPowderTNT</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCCowboysFrontierCamps</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCShipBalloons</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCXPAdvancedBalloon</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCCowboysHighNoon</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
       <name>HCNativeLore</name>
       <maxcount>1</maxcount>
       <level>0</level>
@@ -252,13 +348,6 @@
       <level>10</level>
       <prereqtech>HCNativeTreaties</prereqtech>
       <age>2</age>
-    </card>
-    <card>
-      <name>HCCowboysFrontierCamps</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
     </card>
     <card>
       <name>HCXPBloodBrothers</name>
@@ -282,10 +371,17 @@
       <age>3</age>
     </card>
     <card>
-      <name>HCCowboysBlackPowderTNT</name>
+      <name>HCCowboysIndianCasinos</name>
       <maxcount>1</maxcount>
-      <level>0</level>
+      <level>10</level>
       <prereqtech>-1</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCNativeChampionsDutchTeam</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCNativeWarriors</prereqtech>
       <age>1</age>
     </card>
     <card>
@@ -311,20 +407,6 @@
       <displayunitcount>2</displayunitcount>
     </card>
     <card>
-      <name>HCHeavyFortifications</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>DEHCExtensiveFortificationsEuropean</prereqtech>
-      <age>3</age>
-    </card>
-    <card>
-      <name>HCCowboysPowderRush</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
       <name>HCFrontierDefenses2</name>
       <maxcount>1</maxcount>
       <level>10</level>
@@ -333,18 +415,18 @@
       <displayunitcount>3</displayunitcount>
     </card>
     <card>
-      <name>HCNativeChampionsDutchTeam</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>HCNativeWarriors</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCAdvancedTradingPost</name>
+      <name>HCHeavyFortifications</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>HCNativeChampionsDutchTeam</prereqtech>
-      <age>0</age>
+      <prereqtech>DEHCExtensiveFortificationsEuropean</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCCowboysOutbackFortifications</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
     </card>
     <card>
       <name>HCFencingSchool</name>
@@ -373,6 +455,13 @@
       <level>10</level>
       <prereqtech>HCXPTownDance</prereqtech>
       <age>3</age>
+    </card>
+    <card>
+      <name>HCAdvancedTradingPost</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCNativeChampionsDutchTeam</prereqtech>
+      <age>0</age>
     </card>
     <card>
       <name>HCAdvancedMarket</name>
@@ -417,6 +506,20 @@
       <maxcount>1</maxcount>
       <level>40</level>
       <prereqtech>HCSchooners</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCCowboysBourbonDistillery</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCXPDistributivism</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
@@ -532,15 +635,22 @@
       <age>0</age>
     </card>
     <card>
-      <name>HCCowboysPocketKnives</name>
+      <name>HCXPEconomicTheory</name>
       <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
+      <level>40</level>
+      <prereqtech>HCMedicine</prereqtech>
+      <age>0</age>
     </card>
     <card>
-      <name>HCCowboysShipCowboySharpshootersRepeat</name>
-      <maxcount>-1</maxcount>
+      <name>HCCowboysOldWest</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCCowboysShipCowboyShotgunners1</name>
+      <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
@@ -548,7 +658,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboySharpshooters1</name>
+      <name>HCCowboysShipCowboyShotgunners2</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -557,7 +667,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboySharpshooters2</name>
+      <name>HCCowboysShipCowboyShotgunners3</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -566,7 +676,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboySharpshooters3</name>
+      <name>HCCowboysShipCowboyShotgunners4</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -575,7 +685,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboyGunslingersRepeat</name>
+      <name>HCCowboysShipCowboyWranglers1</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -584,7 +694,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboyGunslingers1</name>
+      <name>HCCowboysShipCowboyWranglersRepeat</name>
       <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -593,7 +703,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboyGunslingers2</name>
+      <name>HCCowboysShipCowboyWranglers2</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -602,16 +712,23 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboyGunslingers3</name>
+      <name>HCCowboysShipCowboyWranglers3</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>3</age>
-      <displayunitcount>15</displayunitcount>
+      <displayunitcount>16</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboySouthernBelles1</name>
+      <name>HCCowboysShipRodeos</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCCowboysShipCowboyGunslingers1</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -620,7 +737,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboySouthernBelles2</name>
+      <name>HCCowboysShipCowboyGunslingers2</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -629,7 +746,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboySouthernBelles3</name>
+      <name>HCCowboysShipCowboyGunslingers3</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -663,85 +780,31 @@
       <displayunitcount>12</displayunitcount>
     </card>
     <card>
-      <name>HCAotWInfantryHitpoints</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>HCAotWInfantryDamage</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCAotWInfantryCombat</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCAotWInfantryHitpoints</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>HCCowboysShipCowboys1</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>5</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCCowboysShipCowboys2</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>6</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCCowboysShipCowboyRangers1</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>5</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCCowboysShipCowboyRangers2</name>
+      <name>HCCowboysSheriffs</name>
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>7</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCCowboysShipCowboyTrainRobbers1</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
       <age>2</age>
-      <displayunitcount>5</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCowboysShipCowboyTrainRobbers2</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>7</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCXPCavalryDamageSioux</name>
+      <name>HCCowboysOutlawDamage</name>
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
     </card>
     <card>
-      <name>HCXPCavalryCombatSioux</name>
+      <name>HCCowboysOutlawHitpoints</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCCowboysOutlawCombat</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>HCXPCavalryHitpointsSioux</prereqtech>
+      <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
@@ -779,24 +842,6 @@
       <age>2</age>
     </card>
     <card>
-      <name>HCCowboysShipCowboyDynamiteSlingers1</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>4</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCCowboysShipCowboyDynamiteSlingers2</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>6</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
       <name>DEHCRollingArtillery</name>
       <maxcount>1</maxcount>
       <level>0</level>
@@ -820,6 +865,51 @@
       <age>3</age>
       <displayunitcount>4</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCXPShipHorseArtillery1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <age>3</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCXPShipHorseArtillery2</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <age>3</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCAotWShipHorseArtillery3</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <age>3</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCCowboysShipPowderWagons1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <age>3</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCCowboysShipPowderWagons2</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <age>3</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCCowboysPowderRush</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
     </card>
     <card>
       <name>DEHCShipSloopsRepeat1</name>
@@ -908,6 +998,27 @@
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
+    </card>
+    <card>
+      <name>AotWMercsBandidos</name>
+      <maxcount>1</maxcount>
+      <age>1</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>AotWMercsDesperados</name>
+      <maxcount>1</maxcount>
+      <age>1</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>AotWMercsCuatreros</name>
+      <maxcount>1</maxcount>
+      <age>1</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>DEHCPoker</name>
@@ -1148,13 +1259,16 @@
       <tech x="0.7" y="3.0">HCCowboysShipFarmhands3</tech>
       <tech x="0.7" y="4.0">HCCowboysShipFarmhands4</tech>
       <tech x="0.7" y="5.0">HCCowboysShipFarmhands5</tech>
-      <tech x="1.0" y="1.0">HCShipFoodCrates1</tech>
-      <tech x="1.3" y="1.0">HCShipFoodCrates2</tech>
-      <tech x="2.0" y="1.0">HCShipWoodCrates1</tech>
-      <tech x="2.7" y="1.0">HCShipWoodCrates2</tech>
-      <tech x="1.3" y="2.0">HCShipWoodCrates3</tech>
-      <tech x="2.0" y="2.0">HCShipWoodCrates4</tech>
-      <tech x="2.7" y="2.0">HCShipWoodCrates6</tech>
+      <tech x="2.0" y="1.0">HCShipFoodCrates1</tech>
+      <tech x="2.7" y="1.0">HCShipWoodCrates1</tech>
+      <tech x="2.0" y="2.0">HCShipFoodCrates2</tech>
+      <tech x="2.7" y="2.0">HCShipWoodCrates2</tech>
+      <tech x="2.0" y="3.0">HCShipFoodCrates3</tech>
+      <tech x="2.7" y="3.0">HCShipWoodCrates3</tech>
+      <tech x="2.0" y="4.0">HCShipFoodCrates4</tech>
+      <tech x="2.7" y="4.0">HCShipWoodCrates4</tech>
+      <tech x="2.7" y="4.0">HCShipWoodCrates5</tech>
+      <tech x="2.0" y="5.0">HCShipFoodCrates5</tech>
       <tech x="1.3" y="3.0">HCShipCoinCrates1</tech>
       <tech x="2.0" y="3.0">HCShipCoinCrates3</tech>
       <tech x="2.7" y="3.0">HCPiratesShipCoinCrates1</tech>
@@ -1164,6 +1278,14 @@
       <tech x="0.2" y="3.0">YPHCShipCows2</tech>
       <tech x="0.2" y="3.0">DEHCShipCows3</tech>
       <tech x="0.2" y="3.0">HCCowboysCowKeeping</tech>
+      <tech x="5.3" y="1.0">HCShipCoveredWagons</tech>
+      <tech x="5.6" y="3.0">HCShipSurgeons</tech>
+      <tech x="5.2" y="4.0">HCXPShipSurgeons2</tech>
+      <tech x="6.0" y="4.0">HCXPMasterSurgeons</tech>
+      <tech x="6.0" y="4.0">HCCowboysBlackPowderTNT</tech>
+      <tech x="7.0" y="5.0">HCCowboysFrontierCamps</tech>
+      <tech x="7.0" y="5.0">HCXPAdvancedBalloon</tech>
+      <tech x="7.0" y="5.0">HCShipBalloons</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="0.7" y="1.0">HCCowboysShipFarmhands1</tech>
@@ -1171,13 +1293,16 @@
       <tech x="0.7" y="3.0">HCCowboysShipFarmhands3</tech>
       <tech x="0.7" y="4.0">HCCowboysShipFarmhands4</tech>
       <tech x="0.7" y="5.0">HCCowboysShipFarmhands5</tech>
-      <tech x="1.0" y="1.0">HCShipFoodCrates1</tech>
-      <tech x="1.3" y="1.0">HCShipFoodCrates2</tech>
-      <tech x="2.0" y="1.0">HCShipWoodCrates1</tech>
-      <tech x="2.7" y="1.0">HCShipWoodCrates2</tech>
-      <tech x="1.3" y="2.0">HCShipWoodCrates3</tech>
-      <tech x="2.0" y="2.0">HCShipWoodCrates4</tech>
-      <tech x="2.7" y="2.0">HCShipWoodCrates6</tech>
+      <tech x="2.0" y="1.0">HCShipFoodCrates1</tech>
+      <tech x="2.7" y="1.0">HCShipWoodCrates1</tech>
+      <tech x="2.0" y="2.0">HCShipFoodCrates2</tech>
+      <tech x="2.7" y="2.0">HCShipWoodCrates2</tech>
+      <tech x="2.0" y="3.0">HCShipFoodCrates3</tech>
+      <tech x="2.7" y="3.0">HCShipWoodCrates3</tech>
+      <tech x="2.0" y="4.0">HCShipFoodCrates4</tech>
+      <tech x="2.7" y="4.0">HCShipWoodCrates4</tech>
+      <tech x="2.7" y="4.0">HCShipWoodCrates5</tech>
+      <tech x="2.0" y="5.0">HCShipFoodCrates5</tech>
       <tech x="1.3" y="3.0">HCShipCoinCrates1</tech>
       <tech x="2.0" y="3.0">HCShipCoinCrates3</tech>
       <tech x="2.7" y="3.0">HCPiratesShipCoinCrates1</tech>
@@ -1187,6 +1312,14 @@
       <tech x="0.2" y="3.0">YPHCShipCows2</tech>
       <tech x="0.2" y="3.0">DEHCShipCows3</tech>
       <tech x="0.2" y="3.0">HCCowboysCowKeeping</tech>
+      <tech x="5.3" y="1.0">HCShipCoveredWagons</tech>
+      <tech x="5.6" y="3.0">HCShipSurgeons</tech>
+      <tech x="5.2" y="4.0">HCXPShipSurgeons2</tech>
+      <tech x="6.0" y="4.0">HCXPMasterSurgeons</tech>
+      <tech x="6.0" y="4.0">HCCowboysBlackPowderTNT</tech>
+      <tech x="7.0" y="5.0">HCCowboysFrontierCamps</tech>
+      <tech x="7.0" y="5.0">HCXPAdvancedBalloon</tech>
+      <tech x="7.0" y="5.0">HCShipBalloons</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -1209,76 +1342,74 @@
     <displaynamestringid>602881</displaynamestringid>
     <rolloverstringid>25533</rolloverstringid>
     <obtainabletechs>
-      <tech x="0.0" y="2.0">HCCowboysPocketKnives</tech>
-      <tech x="0.0" y="2.0">HCCowboysShipCowboySharpshootersRepeat</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySharpshooters1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySharpshooters2</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySharpshooters3</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyGunslingersRepeat</tech>
+      <tech x="0.0" y="2.0">HCCowboysOldWest</tech>
+      <tech x="0.0" y="2.0">HCCowboysShipCowboyShotgunners1</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyShotgunners2</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyShotgunners3</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyShotgunners4</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyWranglers1</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyWranglersRepeat</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyWranglers2</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyWranglers3</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipRodeos</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyGunslingers1</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyGunslingers2</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyGunslingers3</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySouthernBelles1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySouthernBelles2</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySouthernBelles3</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyOwlhoots1</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyOwlhoots2</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyOwlhoots3</tech>
-      <tech x="0.0" y="3.0">HCAotWInfantryHitpoints</tech>
-      <tech x="0.0" y="3.0">HCAotWInfantryCombat</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboys1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboys2</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyRangers1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyRangers2</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyTrainRobbers1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyTrainRobbers2</tech>
-      <tech x="0.0" y="3.0">HCXPCavalryDamageSioux</tech>
-      <tech x="0.0" y="3.0">HCXPCavalryCombatSioux</tech>
+      <tech x="0.0" y="3.0">HCCowboysSheriffs</tech>
+      <tech x="0.0" y="3.0">HCCowboysOutlawDamage</tech>
+      <tech x="0.0" y="3.0">HCCowboysOutlawHitpoints</tech>
+      <tech x="0.0" y="3.0">HCCowboysOutlawCombat</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyBourbonBombardiers1</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyBourbonBombardiers2</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyBourbonBombardiers3</tech>
       <tech x="0.0" y="3.0">HCCowboysHardLiquor</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyDynamiteSlingers1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyDynamiteSlingers2</tech>
       <tech x="0.0" y="3.0">DEHCRollingArtillery</tech>
       <tech x="0.0" y="3.0">DEHCShipGatlingsTeam1</tech>
       <tech x="0.0" y="3.0">HCCowboysShipGatlingGuns</tech>
+      <tech x="0.0" y="3.0">HCXPShipHorseArtillery1</tech>
+      <tech x="0.0" y="3.0">HCXPShipHorseArtillery2</tech>
+      <tech x="0.0" y="3.0">HCAotWShipHorseArtillery3</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipPowderWagons1</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipPowderWagons2</tech>
+      <tech x="0.0" y="3.0">HCCowboysPowderRush</tech>
     </obtainabletechs>
     <activetechs>
-      <tech x="0.0" y="2.0">HCCowboysPocketKnives</tech>
-      <tech x="0.0" y="2.0">HCCowboysShipCowboySharpshootersRepeat</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySharpshooters1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySharpshooters2</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySharpshooters3</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyGunslingersRepeat</tech>
+      <tech x="0.0" y="2.0">HCCowboysOldWest</tech>
+      <tech x="0.0" y="2.0">HCCowboysShipCowboyShotgunners1</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyShotgunners2</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyShotgunners3</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyShotgunners4</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyWranglers1</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyWranglersRepeat</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyWranglers2</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipCowboyWranglers3</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipRodeos</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyGunslingers1</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyGunslingers2</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyGunslingers3</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySouthernBelles1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySouthernBelles2</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboySouthernBelles3</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyOwlhoots1</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyOwlhoots2</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyOwlhoots3</tech>
-      <tech x="0.0" y="3.0">HCAotWInfantryHitpoints</tech>
-      <tech x="0.0" y="3.0">HCAotWInfantryCombat</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboys1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboys2</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyRangers1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyRangers2</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyTrainRobbers1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyTrainRobbers2</tech>
-      <tech x="0.0" y="3.0">HCXPCavalryDamageSioux</tech>
-      <tech x="0.0" y="3.0">HCXPCavalryCombatSioux</tech>
+      <tech x="0.0" y="3.0">HCCowboysSheriffs</tech>
+      <tech x="0.0" y="3.0">HCCowboysOutlawDamage</tech>
+      <tech x="0.0" y="3.0">HCCowboysOutlawHitpoints</tech>
+      <tech x="0.0" y="3.0">HCCowboysOutlawCombat</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyBourbonBombardiers1</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyBourbonBombardiers2</tech>
       <tech x="0.0" y="3.0">HCCowboysShipCowboyBourbonBombardiers3</tech>
       <tech x="0.0" y="3.0">HCCowboysHardLiquor</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyDynamiteSlingers1</tech>
-      <tech x="0.0" y="3.0">HCCowboysShipCowboyDynamiteSlingers2</tech>
       <tech x="0.0" y="3.0">DEHCRollingArtillery</tech>
       <tech x="0.0" y="3.0">DEHCShipGatlingsTeam1</tech>
       <tech x="0.0" y="3.0">HCCowboysShipGatlingGuns</tech>
+      <tech x="0.0" y="3.0">HCXPShipHorseArtillery1</tech>
+      <tech x="0.0" y="3.0">HCXPShipHorseArtillery2</tech>
+      <tech x="0.0" y="3.0">HCAotWShipHorseArtillery3</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipPowderWagons1</tech>
+      <tech x="0.0" y="3.0">HCCowboysShipPowderWagons2</tech>
+      <tech x="0.0" y="3.0">HCCowboysPowderRush</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -1304,16 +1435,13 @@
       <tech x="0.0" y="2.0">HCNativeLore</tech>
       <tech x="3.2" y="2.0">HCNativeTreaties</tech>
       <tech x="2.8" y="1.0">HCNativeWarriors</tech>
-      <tech x="2.8" y="1.0">HCCowboysFrontierCamps</tech>
       <tech x="3.2" y="1.0">HCXPBloodBrothers</tech>
       <tech x="3.2" y="1.0">HCNativeCombat</tech>
       <tech x="0.0" y="3.0">HCXPKinshipTies</tech>
-      <tech x="0.0" y="3.0">HCCowboysBlackPowderTNT</tech>
       <tech x="0.0" y="3.0">HCPioneers</tech>
       <tech x="0.0" y="3.0">HCCowboysExpertFirearms</tech>
       <tech x="0.0" y="3.0">HCFrontierDefenses</tech>
       <tech x="0.0" y="3.0">HCHeavyFortifications</tech>
-      <tech x="0.0" y="3.0">HCCowboysPowderRush</tech>
       <tech x="0.0" y="2.0">HCFrontierDefenses2</tech>
       <tech x="3.2" y="1.0">HCNativeChampionsDutchTeam</tech>
       <tech x="3.2" y="1.0">HCAdvancedTradingPost</tech>
@@ -1323,21 +1451,21 @@
       <tech x="0.0" y="3.0">HCImprovedBuildings</tech>
       <tech x="0.0" y="3.0">HCAdvancedMarket</tech>
       <tech x="0.0" y="3.0">HCAdvancedDock</tech>
+      <tech x="0.0" y="3.0">HCCowboysHighNoon</tech>
+      <tech x="0.0" y="3.0">HCCowboysOutbackFortifications</tech>
+      <tech x="0.0" y="3.0">HCCowboysIndianCasinos</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="0.0" y="2.0">HCNativeLore</tech>
       <tech x="3.2" y="2.0">HCNativeTreaties</tech>
       <tech x="2.8" y="1.0">HCNativeWarriors</tech>
-      <tech x="2.8" y="1.0">HCCowboysFrontierCamps</tech>
       <tech x="3.2" y="1.0">HCXPBloodBrothers</tech>
       <tech x="3.2" y="1.0">HCNativeCombat</tech>
       <tech x="0.0" y="3.0">HCXPKinshipTies</tech>
-      <tech x="0.0" y="3.0">HCCowboysBlackPowderTNT</tech>
       <tech x="0.0" y="3.0">HCPioneers</tech>
       <tech x="0.0" y="3.0">HCCowboysExpertFirearms</tech>
       <tech x="0.0" y="3.0">HCFrontierDefenses</tech>
       <tech x="0.0" y="3.0">HCHeavyFortifications</tech>
-      <tech x="0.0" y="3.0">HCCowboysPowderRush</tech>
       <tech x="0.0" y="2.0">HCFrontierDefenses2</tech>
       <tech x="3.2" y="1.0">HCNativeChampionsDutchTeam</tech>
       <tech x="3.2" y="1.0">HCAdvancedTradingPost</tech>
@@ -1347,6 +1475,9 @@
       <tech x="0.0" y="3.0">HCImprovedBuildings</tech>
       <tech x="0.0" y="3.0">HCAdvancedMarket</tech>
       <tech x="0.0" y="3.0">HCAdvancedDock</tech>
+      <tech x="0.0" y="3.0">HCCowboysHighNoon</tech>
+      <tech x="0.0" y="3.0">HCCowboysOutbackFortifications</tech>
+      <tech x="0.0" y="3.0">HCCowboysIndianCasinos</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -1373,6 +1504,8 @@
       <tech x="1.3" y="1.0">HCRenderingPlant</tech>
       <tech x="1.3" y="1.0">HCSchooners</tech>
       <tech x="0.9" y="3.0">HCXPWhaleOil</tech>
+      <tech x="0.9" y="3.0">HCCowboysBourbonDistillery</tech>
+      <tech x="0.9" y="3.0">HCXPDistributivism</tech>
       <tech x="2.5" y="3.0">HCSawmills</tech>
       <tech x="3.4" y="1.0">HCExoticHardwoods</tech>
       <tech x="3.4" y="1.0">HCXPWoodcrafting</tech>
@@ -1389,12 +1522,15 @@
       <tech x="2.7" y="5.0">HCFurrier</tech>
       <tech x="2.7" y="5.0">HCSpiceTrade</tech>
       <tech x="3.4" y="7.0">HCMedicine</tech>
+      <tech x="3.4" y="7.0">HCXPEconomicTheory</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="0.0" y="7.0">HCFishMarket</tech>
       <tech x="1.3" y="1.0">HCRenderingPlant</tech>
       <tech x="1.3" y="1.0">HCSchooners</tech>
       <tech x="0.9" y="3.0">HCXPWhaleOil</tech>
+      <tech x="0.9" y="3.0">HCCowboysBourbonDistillery</tech>
+      <tech x="0.9" y="3.0">HCXPDistributivism</tech>
       <tech x="2.5" y="3.0">HCSawmills</tech>
       <tech x="3.4" y="1.0">HCExoticHardwoods</tech>
       <tech x="3.4" y="1.0">HCXPWoodcrafting</tech>
@@ -1411,6 +1547,7 @@
       <tech x="2.7" y="5.0">HCFurrier</tech>
       <tech x="2.7" y="5.0">HCSpiceTrade</tech>
       <tech x="3.4" y="7.0">HCMedicine</tech>
+      <tech x="3.4" y="7.0">HCXPEconomicTheory</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -1444,6 +1581,9 @@
       <tech x="4.4" y="1.0">DEHCVirginiaOak</tech>
       <tech x="4.4" y="1.0">DEHCPoker</tech>
       <tech x="4.4" y="1.0">HCCowboysWildWestSaloons</tech>
+      <tech x="4.4" y="1.0">AotWMercsBandidos</tech>
+      <tech x="4.4" y="1.0">AotWMercsDesperados</tech>
+      <tech x="4.4" y="1.0">AotWMercsCuatreros</tech>
       <tech x="4.4" y="1.0">HCXPComancheAllies1</tech>
       <tech x="4.4" y="1.0">HCXPComancheAllies2</tech>
       <tech x="4.4" y="1.0">DEHCComancheAlliesRepeat</tech>
@@ -1472,6 +1612,9 @@
       <tech x="4.4" y="1.0">DEHCVirginiaOak</tech>
       <tech x="4.4" y="1.0">DEHCPoker</tech>
       <tech x="4.4" y="1.0">HCCowboysWildWestSaloons</tech>
+      <tech x="4.4" y="1.0">AotWMercsBandidos</tech>
+      <tech x="4.4" y="1.0">AotWMercsDesperados</tech>
+      <tech x="4.4" y="1.0">AotWMercsCuatreros</tech>
       <tech x="4.4" y="1.0">HCXPComancheAllies1</tech>
       <tech x="4.4" y="1.0">HCXPComancheAllies2</tech>
       <tech x="4.4" y="1.0">DEHCComancheAlliesRepeat</tech>

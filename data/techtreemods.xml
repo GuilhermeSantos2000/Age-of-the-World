@@ -3853,9 +3853,6 @@
         <target type="ProtoUnit">CowboyLumberyard</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CowboyRanchAI</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboyRanch</target>
       </effect>
 	  <effect type="TechStatus" status="obtainable">SeedDrill</effect>
@@ -59064,306 +59061,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCCowboysShipCowboyShotgunnerFootsRepeat" type="Normal">
-    <dbid>950659</dbid>
-    <displaynameid>602885</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\Infinite_Renegado.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerFoot" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyShotgunnerFoots1" type="Normal">
-    <dbid>950660</dbid>
-    <displaynameid>602886</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\CowboyShotgunnerFoot_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerFoot" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyShotgunnerFoots2" type="Normal">
-    <dbid>950661</dbid>
-    <displaynameid>602887</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\CowboyShotgunnerFoot_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerFoot" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyShotgunnerFoots3" type="Normal">
-    <dbid>950662</dbid>
-    <displaynameid>602888</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\CowboyShotgunnerFoot_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="16.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerFoot" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyGunslingersRepeat" type="Normal">
-    <dbid>950663</dbid>
-    <displaynameid>602889</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\spc\outlaws\hc_gunslinger_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboyGunslinger" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyGunslingers1" type="Normal">
-    <dbid>950664</dbid>
-    <displaynameid>602890</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-	<icon>resources\images\icons\techs\Infinite_Gunslingers.png</icon>    
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="CowboyGunslinger" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyGunslingers2" type="Normal">
-    <dbid>950665</dbid>
-    <displaynameid>602891</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\spc\outlaws\hc_gunslinger_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="CowboyGunslinger" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyGunslingers3" type="Normal">
-    <dbid>950666</dbid>
-    <displaynameid>602892</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\spc\outlaws\hc_gunslinger_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="CowboyGunslinger" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboySouthernBelles1" type="Normal">
-    <dbid>950667</dbid>
-    <displaynameid>602893</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\southernbelle_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="CowboySouthernBelle" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboySouthernBelles2" type="Normal">
-    <dbid>950668</dbid>
-    <displaynameid>602894</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\southernbelle_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="CowboySouthernBelle" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboySouthernBelles3" type="Normal">
-    <dbid>950669</dbid>
-    <displaynameid>602895</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\southernbelle_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="CowboySouthernBelle" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyOwlhoots1" type="Normal">
-    <dbid>950670</dbid>
-    <displaynameid>602896</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\spc\outlaws\hc_owlhoot_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="CowboyOwlhoot" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyOwlhoots2" type="Normal">
-    <dbid>950671</dbid>
-    <displaynameid>602897</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\spc\outlaws\hc_owlhoot_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="CowboyOwlhoot" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyOwlhoots3" type="Normal">
-    <dbid>950672</dbid>
-    <displaynameid>602898</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\spc\outlaws\hc_owlhoot_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="CowboyOwlhoot" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboys1" type="Normal">
-    <dbid>950673</dbid>
-    <displaynameid>602899</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\spc\outlaws\hc_cowboy_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="Cowboy" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboys2" type="Normal">
-    <dbid>950674</dbid>
-    <displaynameid>602900</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\spc\outlaws\hc_cowboy_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="Cowboy" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyRangers1" type="Normal">
-    <dbid>950675</dbid>
-    <displaynameid>602901</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\cowboyranger_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="CowboyRanger" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyRangers2" type="Normal">
-    <dbid>950676</dbid>
-    <displaynameid>602902</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\cowboyranger_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboyRanger" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyShotgunnerMounteds1" type="Normal">
-    <dbid>950677</dbid>
-    <displaynameid>602903</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\natives\europeans\highwayman_mounted_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerMounted" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyShotgunnerMounteds2" type="Normal">
-    <dbid>950678</dbid>
-    <displaynameid>602904</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\natives\europeans\highwayman_mounted_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboyShotgunnerMounted" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="HCCowboysShipCowboyBourbonBombardiers1" type="Normal">
     <dbid>950679</dbid>
     <displaynameid>602905</displaynameid>
@@ -59404,36 +59101,6 @@
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="CowboyBourbonBombardier" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyDynamiteSlingers1" type="Normal">
-    <dbid>950682</dbid>
-    <displaynameid>602908</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\cowboydynamiteslinger_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="CowboyDynamiteSlinger" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="HCCowboysShipCowboyDynamiteSlingers2" type="Normal">
-    <dbid>950683</dbid>
-    <displaynameid>602909</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\cowboydynamiteslinger_icon.png</icon>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CowboyDynamiteSlinger" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -59501,60 +59168,709 @@
       </effect>
     </effects>
   </tech>  
-  <tech name="HCCowboysPocketKnives" type="Normal">
-    <dbid>950688</dbid>
-    <displaynameid>602919</displaynameid>
+  <tech name="HCCowboysShipCowboyShotgunners1" type="Normal">
+    <dbid>950659</dbid>
+    <displaynameid>602885</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\CowboysPocketKnives.png</icon>
-    <rollovertextid>602920</rollovertextid>
+    <icon>resources\art\units\natives\europeans\highwayman_icon.png</icon>
     <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
     <effects>
-	  <effect type="Data" action="HandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyGunslinger</target>
-      </effect>
-	  <effect type="Data" action="DefendHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
-      </effect>
-	  <effect type="Data" action="MeleeHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
-      </effect>
-	  <effect type="Data" action="StaggerHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
-      </effect>
-	  <effect type="Data" action="VolleyHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
-      </effect>
-	  <effect type="Data" action="HandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyOwlhoot</target>
-      </effect>
-	  <effect type="Data" action="DefendHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
-      </effect>
-	  <effect type="Data" action="MeleeHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
-      </effect>
-	  <effect type="Data" action="StaggerHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
-      </effect>
-	  <effect type="Data" action="VolleyHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
-      </effect>
-	  <effect type="Data" action="DefendHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyBourbonBombardier</target>
-      </effect>
-	  <effect type="Data" action="MeleeHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyBourbonBombardier</target>
-      </effect>
-	  <effect type="Data" action="StaggerHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyBourbonBombardier</target>
-      </effect>
-	  <effect type="Data" action="VolleyHandAttack" amount="1.50" subtype="Damage" relativity="BasePercent">
-        <target type="ProtoUnit">CowboyBourbonBombardier</target>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyShotgunnerFoot</unit>
+          <unit>CowboyShotgunnerMounted</unit>
+        </units>
       </effect>
     </effects>
-  </tech>  
+  </tech>
+  <tech name="HCCowboysShipCowboyShotgunners2" type="Normal">
+    <dbid>950660</dbid>
+    <displaynameid>602886</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\highwayman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyShotgunnerFoot</unit>
+          <unit>CowboyShotgunnerMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyShotgunners3" type="Normal">
+    <dbid>950661</dbid>
+    <displaynameid>602887</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\highwayman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyShotgunnerFoot</unit>
+          <unit>CowboyShotgunnerMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyShotgunners4" type="Normal">
+    <dbid>950662</dbid>
+    <displaynameid>602888</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\highwayman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="16.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyShotgunnerFoot</unit>
+          <unit>CowboyShotgunnerMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyWranglers1" type="Normal">
+    <dbid>950663</dbid>
+    <displaynameid>602889</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\cowboy_unmounted_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyFoot</unit>
+          <unit>CowboyMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyWranglersRepeat" type="Normal">
+    <dbid>950664</dbid>
+    <displaynameid>602890</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_CowboyUnmounted.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyFoot</unit>
+          <unit>CowboyMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyWranglers2" type="Normal">
+    <dbid>950665</dbid>
+    <displaynameid>602891</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\cowboy_unmounted_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyFoot</unit>
+          <unit>CowboyMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyWranglers3" type="Normal">
+    <dbid>950666</dbid>
+    <displaynameid>602892</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\cowboy_unmounted_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="16.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyFoot</unit>
+          <unit>CowboyMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyGunslingers1" type="Normal">
+    <dbid>950667</dbid>
+    <displaynameid>602893</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\hc_gunslinger_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyGunslingerFoot</unit>
+          <unit>CowboyGunslingerMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyGunslingers2" type="Normal">
+    <dbid>950668</dbid>
+    <displaynameid>602894</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\hc_gunslinger_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyGunslingerFoot</unit>
+          <unit>CowboyGunslingerMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyGunslingers3" type="Normal">
+    <dbid>950669</dbid>
+    <displaynameid>602895</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\hc_gunslinger_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyGunslingerFoot</unit>
+          <unit>CowboyGunslingerMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyOwlhoots1" type="Normal">
+    <dbid>950670</dbid>
+    <displaynameid>602896</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\hc_owlhoot_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyOwlhootFoot</unit>
+          <unit>CowboyOwlhootMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyOwlhoots2" type="Normal">
+    <dbid>950671</dbid>
+    <displaynameid>602897</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\hc_owlhoot_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyOwlhootFoot</unit>
+          <unit>CowboyOwlhootMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipCowboyOwlhoots3" type="Normal">
+    <dbid>950672</dbid>
+    <displaynameid>602898</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\hc_owlhoot_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardForcePopCheck</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CowboyOwlhootFoot</unit>
+          <unit>CowboyOwlhootMounted</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCAotWShipHorseArtillery3" type="Normal">
+    <dbid>950673</dbid>
+    <displaynameid>602899</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\horse_artillery_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="xpHorseArtillery" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysOutlawCombat" type="Normal">
+    <dbid>950674</dbid>
+    <displaynameid>602900</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysOutlawCombat.png</icon>
+    <rollovertextid>602901</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutlaw</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutlaw</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyBourbonBombardier</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyBourbonBombardier</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysOutlawDamage" type="Normal">
+    <dbid>950675</dbid>
+    <displaynameid>602902</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysOutlawDamage.png</icon>
+    <rollovertextid>602903</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutlaw</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyBourbonBombardier</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysOutlawHitpoints" type="Normal">
+    <dbid>950676</dbid>
+    <displaynameid>602904</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysOutlawHitpoints.png</icon>
+    <rollovertextid>602905</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractOutlaw</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CowboyBourbonBombardier</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipPowderWagons1" type="Normal">
+    <dbid>950677</dbid>
+    <displaynameid>606052</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\trade\spc_wagon_icon_64x64.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="CowboyPowderWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipPowderWagons2" type="Normal">
+    <dbid>950678</dbid>
+    <displaynameid>606053</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\trade\spc_wagon_icon_64x64.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="CowboyPowderWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysOldWest" type="Normal">
+    <dbid>950682</dbid>
+    <displaynameid>602906</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysOldWest.png</icon>
+    <rollovertextid>602907</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data2" amount="1.00" subtype="BountyResourceOverride" unittype="UnitClass" resource="Gold" bountyrate="75.00" relativity="Assign">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="KillBounty" relativity="BasePercent">
+        <target type="ProtoUnit">Unit</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysShipRodeos" type="Normal">
+    <dbid>950683</dbid>
+    <displaynameid>602908</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysShipRodeos.png</icon>
+    <rollovertextid>602909</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="MaximumVelocity" relativity="Absolute">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="Data" amount="0.80" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysSheriffs" type="Normal">
+    <dbid>950688</dbid>
+    <displaynameid>606050</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysSheriffs.png</icon>
+    <rollovertextid>606051</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyFoot</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerFoot</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootFoot</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyShotgunnerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyMounted</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+      </effect>
+    </effects>
+  </tech>
   <tech name="HCCowboysPowderRush" type="Normal">
     <dbid>950689</dbid>
     <displaynameid>602921</displaynameid>
@@ -77382,6 +77698,136 @@
       </effect>
     </effects>
   </tech>
+  <tech name="HCCowboysBourbonDistillery" type="Normal">
+    <dbid>105471</dbid>
+    <displaynameid>606054</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysBourbonDistillery.png</icon>
+    <rollovertextid>47005</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.65" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysHighNoon" type="Normal">
+    <dbid>105472</dbid>
+    <displaynameid>606055</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysHighNoon.png</icon>
+    <rollovertextid>606056</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="CreatePower" protopower="PowerHighNoon">
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysOutbackFortifications" type="Normal">
+    <dbid>105473</dbid>
+    <displaynameid>606057</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysOutbackFortifications.png</icon>
+    <rollovertextid>606058</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.75" subtype="BuildPoints" relativity="Percent">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="BuildPoints" relativity="Percent">
+        <target type="ProtoUnit">CowboyCanyonStronghold</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">CowboyCanyonStronghold</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCowboysIndianCasinos" type="Normal">
+    <dbid>105474</dbid>
+    <displaynameid>606059</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysIndianCasinos.png</icon>
+    <rollovertextid>606060</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="-1.00" subtype="AllowedAge" relativity="Absolute">
+        <target type="Tech">CowboyCountingCards</target>
+      </effect>
+      <effect type="Data" amount="-1.00" subtype="AllowedAge" relativity="Absolute">
+        <target type="Tech">CowboyStackedDecks</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">CowboyCountingCards</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">CowboyStackedDecks</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="AotWMercsBandidos" type="Normal">
+    <dbid>105475</dbid>
+    <displaynameid>606062</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <cost resourcetype="Gold">500.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\bandido_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEColonialMercShipment</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="deSaloonBandido" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="AotWMercsDesperados" type="Normal">
+    <dbid>105476</dbid>
+    <displaynameid>606063</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <cost resourcetype="Gold">500.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\desperado_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEColonialMercShipment</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="deSaloonDesperado" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="AotWMercsCuatreros" type="Normal">
+    <dbid>105477</dbid>
+    <displaynameid>606064</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\spc\outlaws\vaquero_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEFortressMercShipment</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="deSaloonVaquero" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
   <tech name="ColonializePirates" type="Normal">
     <dbid>4000000</dbid>
     <status>UNOBTAINABLE</status>
@@ -81035,6 +81481,13 @@
     <effects>
       <effect mergeMode="add" type="CommandAdd" proto="Surgeon" page="0" column="1">
         <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCStockyards" type="Normal">
+    <effects>
+      <effect mergeMode="add" type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="CowboyRanch" relativity="BasePercent">
+        <target type="ProtoUnit">Herdable</target>
       </effect>
     </effects>
   </tech>
