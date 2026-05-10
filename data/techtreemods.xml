@@ -3829,6 +3829,7 @@
       <effect type="TechStatus" status="active">XPTrickle</effect>
 	  <effect type="TechStatus" status="active">deCardIgnoreBuildLimit</effect>
 	  <effect type="TechStatus" status="active">DEFreeXPCratesAmericans</effect>
+      <effect type="TechStatus" status="active">DERansom</effect>
 	  <effect type="TechStatus" status="obtainable">CowboysTCShadowAge1</effect>
 	  <effect type="CommandAdd" tech="CowboysTCShadowAge1" page="1" column="0">
         <target type="ProtoUnit">TownCenter</target>
@@ -3943,7 +3944,7 @@
 	  <effect type="TechStatus" status="obtainable">CowboySawmillWagons</effect>
 	  <effect type="TechStatus" status="obtainable">CowboyOilMining</effect>
 	  <effect type="TechStatus" status="obtainable">CowboyCountingCards</effect>
-	  <effect type="TechStatus" status="obtainable">CowboyRodeos</effect>
+	  <effect type="TechStatus" status="obtainable">CowboyStackedDecks</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboyDynamiteShop</target>
       </effect>
@@ -25864,6 +25865,10 @@
       <effect type="CommandRemove" tech="CowboyApacheAllies">
         <target type="ProtoUnit">CowboyNativeCamp</target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyNativeCamp" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="CowboyNavajoAllies" type="Normal">
@@ -25907,6 +25912,10 @@
       </effect>
       <effect type="CommandRemove" tech="CowboyNavajoAllies">
         <target type="ProtoUnit">CowboyNativeCamp</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CowboyNativeCamp" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -25985,6 +25994,8 @@
   <tech name="CowboyCountingCards" type="Normal">
     <dbid>800989</dbid>
     <displaynameid>602830</displaynameid>
+    <cost resourcetype="Food">500.0000</cost>
+    <cost resourcetype="Wood">500.0000</cost>
     <cost resourcetype="Gold">500.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
@@ -25999,46 +26010,82 @@
 	  <effect type="TechStatus" status="obtainable">CowboyLargeBetAge5</effect>
 	  <effect type="TechStatus" status="unobtainable">CowboySmallBet</effect>
 	  <effect type="TechStatus" status="unobtainable">CowboyLargeBet</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyStackedDecks</effect>
 	  <effect type="CommandRemove" tech="CowboySmallBet">
         <target type="ProtoUnit">CowboyInn</target>
       </effect>
 	  <effect type="CommandRemove" tech="CowboyLargeBet">
         <target type="ProtoUnit">CowboyInn</target>
       </effect>
+	  <effect type="CommandRemove" tech="CowboyStackedDecks">
+        <target type="ProtoUnit">CowboyCanyonStronghold</target>
+      </effect>
     </effects>
   </tech>
-  <tech name="CowboyRodeos" type="Normal">
+  <tech name="CowboyStackedDecks" type="Normal">
     <dbid>800990</dbid>
     <displaynameid>602832</displaynameid>
-    <cost resourcetype="Food">750.0000</cost>
-    <cost resourcetype="Wood">750.0000</cost>
-    <cost resourcetype="Gold">750.0000</cost>
+    <cost resourcetype="Food">500.0000</cost>
+    <cost resourcetype="Wood">500.0000</cost>
+    <cost resourcetype="Gold">500.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\CowboyRodeos.png</icon>
+    <icon>resources\images\icons\techs\CowboyStackedDecks.png</icon>
     <rollovertextid>602833</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
-      <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">CowboyShotgunnerFoot</target>
+      <effect type="TechStatus" status="obtainable">CowboySmallBetXP</effect>
+	  <effect type="TechStatus" status="obtainable">CowboySmallBetFood</effect>
+      <effect type="TechStatus" status="obtainable">CowboySmallBetWood</effect>
+	  <effect type="TechStatus" status="obtainable">CowboySmallBetCoin</effect>
+      <effect type="TechStatus" status="obtainable">CowboyLargeBetXP</effect>
+	  <effect type="TechStatus" status="obtainable">CowboyLargeBetFood</effect>
+      <effect type="TechStatus" status="obtainable">CowboyLargeBetWood</effect>
+	  <effect type="TechStatus" status="obtainable">CowboyLargeBetCoin</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboySmallBet</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyLargeBet</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyCountingCards</effect>
+	  <effect type="CommandRemove" tech="CowboySmallBet">
+        <target type="ProtoUnit">CowboyInn</target>
       </effect>
-	  <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">CowboyMounted</target>
+	  <effect type="CommandRemove" tech="CowboyLargeBet">
+        <target type="ProtoUnit">CowboyInn</target>
       </effect>
-	  <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">CowboyGunslingerMounted</target>
+	  <effect type="CommandRemove" tech="DETavernFolkHeroes">
+        <target type="ProtoUnit">CowboyInn</target>
       </effect>
-	  <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">CowboyOwlhootMounted</target>
+	  <effect type="CommandRemove" tech="CowboyCountingCards">
+        <target type="ProtoUnit">CowboyCanyonStronghold</target>
       </effect>
-	  <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">deSaloonVaquero</target>
+      <effect type="CommandAdd" tech="CowboySmallBetFood" page="1" column="0">
+        <target type="ProtoUnit">CowboyInn</target>
       </effect>
-      <effect type="Data" amount="1.10" subtype="MaximumVelocity" relativity="BasePercent">
-        <target type="ProtoUnit">AbstractCavalry</target>
+      <effect type="CommandAdd" tech="CowboySmallBetWood" page="1" column="1">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboySmallBetCoin" page="1" column="2">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboySmallBetXP" page="1" column="3">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="DETavernFolkHeroes" page="1" column="4">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboyLargeBetFood" page="2" column="0">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboyLargeBetWood" page="2" column="1">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboyLargeBetCoin" page="2" column="2">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboyLargeBetXP" page="2" column="3">
+        <target type="ProtoUnit">CowboyInn</target>
       </effect>
     </effects>
   </tech>
@@ -37027,6 +37074,206 @@
       </effect>
     </effects>
   </tech>
+  <tech name="CowboySmallBetXP" type="Normal">
+    <dbid>801427</dbid>
+    <displaynameid>606034</displaynameid>
+    <cost resourcetype="Gold">100.0000</cost>
+    <researchpoints>1.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboySmallBetXP.png</icon>
+    <rollovertextid>606035</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEHideAdvancedRollover</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>deCrateofXPLarge</unit>
+          <unit>deCrateofXP</unit>
+          <unit>deCrateofXP</unit>
+          <unit>deCrateofXP</unit>
+          <unit>InuitVillager</unit>
+          <unit>InuitVillager</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboySmallBetFood" type="Normal">
+    <dbid>801428</dbid>
+    <displaynameid>606036</displaynameid>
+    <cost resourcetype="Gold">100.0000</cost>
+    <researchpoints>1.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboySmallBetFood.png</icon>
+    <rollovertextid>606037</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEHideAdvancedRollover</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CrateofFoodLarge</unit>
+          <unit>CrateofFood</unit>
+          <unit>CrateofFood</unit>
+          <unit>CrateofFood</unit>
+          <unit>InuitVillager</unit>
+          <unit>InuitVillager</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboySmallBetWood" type="Normal">
+    <dbid>801429</dbid>
+    <displaynameid>606038</displaynameid>
+    <cost resourcetype="Gold">100.0000</cost>
+    <researchpoints>1.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboySmallBetWood.png</icon>
+    <rollovertextid>606039</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEHideAdvancedRollover</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CrateofWoodLarge</unit>
+          <unit>CrateofWood</unit>
+          <unit>CrateofWood</unit>
+          <unit>CrateofWood</unit>
+          <unit>InuitVillager</unit>
+          <unit>InuitVillager</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboySmallBetCoin" type="Normal">
+    <dbid>801430</dbid>
+    <displaynameid>606040</displaynameid>
+    <cost resourcetype="Gold">100.0000</cost>
+    <researchpoints>1.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboySmallBetCoin.png</icon>
+    <rollovertextid>606041</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEHideAdvancedRollover</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CrateofCoinLarge</unit>
+          <unit>CrateofCoin</unit>
+          <unit>CrateofCoin</unit>
+          <unit>CrateofCoin</unit>
+          <unit>InuitVillager</unit>
+          <unit>InuitVillager</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboyLargeBetXP" type="Normal">
+    <dbid>801431</dbid>
+    <displaynameid>606042</displaynameid>
+    <cost resourcetype="Gold">400.0000</cost>
+    <researchpoints>1.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboyLargeBetXP.png</icon>
+    <rollovertextid>606043</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEHideAdvancedRollover</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>deCrateofXPLarge</unit>
+          <unit>deCrateofXPLarge</unit>
+          <unit>deCrateofXPLarge</unit>
+          <unit>deCrateofXP</unit>
+          <unit>InuitVillager</unit>
+          <unit>InuitVillager</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboyLargeBetFood" type="Normal">
+    <dbid>801432</dbid>
+    <displaynameid>606044</displaynameid>
+    <cost resourcetype="Gold">400.0000</cost>
+    <researchpoints>1.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboyLargeBetFood.png</icon>
+    <rollovertextid>606045</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEHideAdvancedRollover</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CrateofFoodLarge</unit>
+          <unit>CrateofFoodLarge</unit>
+          <unit>CrateofFoodLarge</unit>
+          <unit>CrateofFood</unit>
+          <unit>InuitVillager</unit>
+          <unit>InuitVillager</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboyLargeBetWood" type="Normal">
+    <dbid>801433</dbid>
+    <displaynameid>606046</displaynameid>
+    <cost resourcetype="Gold">400.0000</cost>
+    <researchpoints>1.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboyLargeBetWood.png</icon>
+    <rollovertextid>606047</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEHideAdvancedRollover</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CrateofWoodLarge</unit>
+          <unit>CrateofWoodLarge</unit>
+          <unit>CrateofWoodLarge</unit>
+          <unit>CrateofWood</unit>
+          <unit>InuitVillager</unit>
+          <unit>InuitVillager</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboyLargeBetCoin" type="Normal">
+    <dbid>801434</dbid>
+    <displaynameid>606048</displaynameid>
+    <cost resourcetype="Gold">400.0000</cost>
+    <researchpoints>1.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboyLargeBetCoin.png</icon>
+    <rollovertextid>606049</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEHideAdvancedRollover</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>CrateofCoinLarge</unit>
+          <unit>CrateofCoinLarge</unit>
+          <unit>CrateofCoinLarge</unit>
+          <unit>CrateofCoin</unit>
+          <unit>InuitVillager</unit>
+          <unit>InuitVillager</unit>
+        </units>
+      </effect>
+    </effects>
+  </tech>
   <tech name="TribalInuitChief2" type="Normal">
     <dbid>3000000</dbid>
     <displaynameid>45132</displaynameid>
@@ -44520,13 +44767,13 @@
         <target type="Tech">CowboyCountingCards</target>
       </effect>
       <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">CowboyRodeos</target>
+        <target type="Tech">CowboyStackedDecks</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">CowboyRodeos</target>
+        <target type="Tech">CowboyStackedDecks</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">CowboyRodeos</target>
+        <target type="Tech">CowboyStackedDecks</target>
       </effect>
 	  <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CowboySouthernBelle</target>

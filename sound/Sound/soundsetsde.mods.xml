@@ -4009,4 +4009,8 @@
     <sound filename="ui\Miscellaneous\NorwegianMilitaryAttack3.wav" volume="1.0000">
     </sound>
   </soundset>
+  <soundset name="HighNoonPower" volume="1.0000" maxnum="3" distance="1.0000">
+    <sound filename="ui\HighNoonPower.wav" volume="1.0000">
+    </sound>
+  </soundset>
 </soundsetmods>

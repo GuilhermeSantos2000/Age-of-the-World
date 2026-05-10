@@ -3518,9 +3518,9 @@
         <string _locid="602828">Place a small bet on the ongoing games at the Inn.\n 75% chance of getting a small resource crate.\n 25% chance of getting a large resource crate.</string>
         <string _locid="602829">Place a large bet on the ongoing games at the Inn.\n 75% chance of getting a large resource crate.\n 25% chance of getting a small resource crate.</string>
 		<string _locid="602830">Counting Cards</string>
-        <string _locid="602831">Eliminates the chance of getting nothing when placing bets at the Inn, increasing the chances of getting higher rewards.</string>
-		<string _locid="602832">Rodeos</string>
-        <string _locid="602833">Cowboy cavalry population cost reduced to 1, and all cavalry speed increased.</string>
+        <string _locid="602831">Eliminates the chance of getting nothing when placing bets at the Inn, increasing the chances of getting higher rewards. Disables Stacked Decks from being researched.</string>
+		<string _locid="602832">Stacked Decks</string>
+        <string _locid="602833">You can place bets for specific resources at the Inn but have a slightly higher chance of getting nothing. Disables Counting Cards from being researched.</string>
         <string _locid="602834">Renowned Shotgunner</string>
         <string _locid="602835">Infamous Shotgunner</string>
         <string _locid="602836">Epic Shotgunner</string>
@@ -6709,6 +6709,23 @@
 		<string _locid="606030">A dangerous outlaw with a gun, strong against Heavy Infantry. Can mount into a Mounted Owlhoot.</string>
 		<string _locid="606031">Trains and upgrades the infantry version of The Cowboys' units.</string>
 		<string _locid="606032">Trains and upgrades the cavalry version of The Cowboys' units.</string>
+		<string _locid="606033">You need to allow more space around this building for gatherers to gather from it.</string>
+		<string _locid="606034">Place a Small Bet for XP</string>
+        <string _locid="606035">Place a small bet on the ongoing games at the Inn.\n 50% chance of getting a small XP crate.\n 16,6% chance of getting a large XP crate.\n 33,3% chance of getting nothing.</string>
+		<string _locid="606036">Place a Small Bet for Food</string>
+        <string _locid="606037">Place a small bet on the ongoing games at the Inn.\n 50% chance of getting a small Food crate.\n 16,6% chance of getting a large Food crate.\n 33,3% chance of getting nothing.</string>
+		<string _locid="606038">Place a Small Bet for Wood</string>
+        <string _locid="606039">Place a small bet on the ongoing games at the Inn.\n 50% chance of getting a small Wood crate.\n 16,6% chance of getting a large Wood crate.\n 33,3% chance of getting nothing.</string>
+		<string _locid="606040">Place a Small Bet for Coin</string>
+        <string _locid="606041">Place a small bet on the ongoing games at the Inn.\n 50% chance of getting a small Coin crate.\n 16,6% chance of getting a large Coin crate.\n 33,3% chance of getting nothing.</string>
+		<string _locid="606042">Place a Large Bet for XP</string>
+        <string _locid="606043">Place a large bet on the ongoing games at the Inn.\n 50% chance of getting a large XP crate.\n 16,6% chance of getting a small XP crate.\n 20% chance of getting nothing.</string>
+		<string _locid="606044">Place a Large Bet for Food</string>
+        <string _locid="606045">Place a large bet on the ongoing games at the Inn.\n 50% chance of getting a large Food crate.\n 16,6% chance of getting a small Food crate.\n 20% chance of getting nothing.</string>
+		<string _locid="606046">Place a Large Bet for Wood</string>
+        <string _locid="606047">Place a large bet on the ongoing games at the Inn.\n 50% chance of getting a large Wood crate.\n 16,6% chance of getting a small Wood crate.\n 20% chance of getting nothing.</string>
+		<string _locid="606048">Place a Large Bet for Coin</string>
+        <string _locid="606049">Place a large bet on the ongoing games at the Inn.\n 50% chance of getting a large Coin crate.\n 16,6% chance of getting a small Coin crate.\n 20% chance of getting nothing.</string>
 		
 	
 </Language>

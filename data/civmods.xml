@@ -3967,8 +3967,8 @@
         <count>12</count>
       </unitcounts>
     </multipleblocktrain>
-    <visible>0</visible>
-    <visibleineditor>0</visibleineditor>
+    <visible>1</visible>
+    <visibleineditor>1</visibleineditor>
   </civ>
   <civ>
     <name>Danes</name>
@@ -4349,8 +4349,8 @@
         <count>12</count>
       </unitcounts>
     </multipleblocktrain>
-    <visible>0</visible>
-    <visibleineditor>0</visibleineditor>
+    <visible>1</visible>
+    <visibleineditor>1</visibleineditor>
   </civ>
   <civ>
     <name>Muisca</name>

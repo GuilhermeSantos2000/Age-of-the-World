@@ -43007,7 +43007,7 @@
     <obstructionradiusz>4.0000</obstructionradiusz>
     <maxvelocity>0.0000</maxvelocity>
     <movementtype>land</movementtype>
-    <animfile>buildings\saloon\cowboy_saloon.xml</animfile>
+    <animfile>buildings\cowboy_saloon\cowboy_saloon.xml</animfile>
     <deadreplacement>BuildingRubble4x4</deadreplacement>
     <deadreplacementlifespan>15</deadreplacementlifespan>
     <impacttype>Wood</impacttype>
@@ -43236,7 +43236,7 @@
     <tech row="0" page="1" column="3">CowboySawmillWagons</tech>
     <tech row="0" page="1" column="4">CowboyOilMining</tech>
     <tech row="0" page="1" column="5">CowboyCountingCards</tech>
-    <tech row="0" page="1" column="6">CowboyRodeos</tech>
+    <tech row="0" page="1" column="6">CowboyStackedDecks</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
@@ -43808,8 +43808,10 @@
   <unit id="6561" name="CowboyLumberyard">
     <dbid>10561</dbid>
     <displaynameid>602729</displaynameid>
-    <obstructionradiusx>4.8000</obstructionradiusx>
-    <obstructionradiusz>3.5000</obstructionradiusz>
+    <obstructionradiusx>3.0000</obstructionradiusx>
+    <obstructionradiusz>3.0000</obstructionradiusz>
+    <placementobstructionradiusx>5.5000</placementobstructionradiusx>
+    <placementobstructionradiusz>4.5000</placementobstructionradiusz>
     <maxvelocity>0.0000</maxvelocity>
     <movementtype>land</movementtype>
     <animfile>buildings\cowboy_lumberyard\cowboy_lumberyard.xml</animfile>
@@ -43817,7 +43819,7 @@
     <deadreplacementlifespan>15</deadreplacementlifespan>
     <impacttype>Wood</impacttype>
     <physicsinfo>house</physicsinfo>
-    <placementfile>buildingsmall.xml</placementfile>
+    <placementfile>gatherbuilding.xml</placementfile>
     <icon>resources\art\buildings\lumberyard_icon.png</icon>
     <portraiticon>resources\art\buildings\lumberyard_portrait.png</portraiticon>
     <rollovertextid>599822</rollovertextid>
@@ -63387,7 +63389,7 @@
     <deadreplacementlifespan>15</deadreplacementlifespan>
     <impacttype>Wood</impacttype>
     <physicsinfo>house</physicsinfo>
-    <placementfile>mill.xml</placementfile>
+    <placementfile>gatherbuilding.xml</placementfile>
     <icon>resources\art\buildings\goldsmith_icon.png</icon>
     <portraiticon>resources\art\buildings\goldsmith_portrait.png</portraiticon>
     <rollovertextid>605676</rollovertextid>

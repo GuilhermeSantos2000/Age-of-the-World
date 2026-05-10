@@ -2820,11 +2820,6 @@ minInterval 60
       canDisableSelf &= ((researchSimpleTech(cTechBigCommunityPlazaInuit, cUnitTypeCommunityPlaza, -1, 100)) ||
       (cvMaxAge < cAge2));
    }
-   if (cMyCiv == cCivCowboys)
-   {
-      canDisableSelf &= ((researchSimpleTech(cTechCowboyRodeos, cUnitTypeCowboyCanyonStronghold, -1, 100)) ||
-      (cvMaxAge == cAge5));
-   }
    if (cMyCiv == cCivCharrua)
    {
       canDisableSelf &= ((researchSimpleTech(cTechBigCorralCharrua, cUnitTypeCharruaCorral, -1, 100)) ||
