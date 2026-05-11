@@ -6735,11 +6735,13 @@
         <string _locid="606056">Reveals the location of all enemies for 20 seconds after this card arrives.</string>
         <string _locid="606057">Outback Fortifications</string>
         <string _locid="606058">Outposts and Canyon Strongholds are built much faster, and allows you to build one more Canyon Stronghold.</string>
-        <string _locid="606060">Indian Casinos</string>
-        <string _locid="606061">Stacked Decks and Counting Cards techs are available one age earlier at the Canyon Stronghold.</string>
-		<string _locid="606062">Hire Bandidos</string>
-		<string _locid="606063">Hire Desperados</string>
-		<string _locid="606064">Hire Cuatreros</string>
+        <string _locid="606059">Indian Casinos</string>
+        <string _locid="606060">Stacked Decks and Counting Cards techs are available one age earlier at the Canyon Stronghold.</string>
+		<string _locid="606061">Hire Bandidos</string>
+		<string _locid="606062">Hire Desperados</string>
+		<string _locid="606063">Hire Cuatreros</string>
+		<string _locid="606064">Raid Wagon (for AI)</string>
+		<string _locid="606065">Transforms into a Raid, only available for the AI.</string>
 		
 	
 </Language>

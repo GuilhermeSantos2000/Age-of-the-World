@@ -14,6 +14,9 @@
         <target type="ProtoUnit">TownCenter</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">RaidWagonAI</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">PirateCaptain</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -3833,6 +3836,9 @@
 	  <effect type="TechStatus" status="obtainable">CowboysTCShadowAge1</effect>
 	  <effect type="CommandAdd" tech="CowboysTCShadowAge1" page="1" column="0">
         <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">RaidWagonAI</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboyPointRider</target>
@@ -37268,6 +37274,104 @@
           <unit>InuitVillager</unit>
           <unit>InuitVillager</unit>
         </units>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboyCountingCardsAge4" type="Normal">
+    <dbid>801435</dbid>
+    <displaynameid>602830</displaynameid>
+    <cost resourcetype="Food">350.0000</cost>
+    <cost resourcetype="Wood">350.0000</cost>
+    <cost resourcetype="Gold">350.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboyCountingCards.png</icon>
+    <rollovertextid>602831</rollovertextid>
+    <flag>CountsTowardEconomicScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="TechStatus" status="obtainable">CowboySmallBetAge5</effect>
+	  <effect type="TechStatus" status="obtainable">CowboyLargeBetAge5</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboySmallBet</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyLargeBet</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyStackedDecks</effect>
+	  <effect type="CommandRemove" tech="CowboySmallBet">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+	  <effect type="CommandRemove" tech="CowboyLargeBet">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+	  <effect type="CommandRemove" tech="CowboyStackedDecks">
+        <target type="ProtoUnit">CowboyCanyonStronghold</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowboyStackedDecksAge4" type="Normal">
+    <dbid>801436</dbid>
+    <displaynameid>602832</displaynameid>
+    <cost resourcetype="Food">350.0000</cost>
+    <cost resourcetype="Wood">350.0000</cost>
+    <cost resourcetype="Gold">350.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboyStackedDecks.png</icon>
+    <rollovertextid>602833</rollovertextid>
+    <flag>CountsTowardEconomicScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="TechStatus" status="obtainable">CowboySmallBetXP</effect>
+	  <effect type="TechStatus" status="obtainable">CowboySmallBetFood</effect>
+      <effect type="TechStatus" status="obtainable">CowboySmallBetWood</effect>
+	  <effect type="TechStatus" status="obtainable">CowboySmallBetCoin</effect>
+      <effect type="TechStatus" status="obtainable">CowboyLargeBetXP</effect>
+	  <effect type="TechStatus" status="obtainable">CowboyLargeBetFood</effect>
+      <effect type="TechStatus" status="obtainable">CowboyLargeBetWood</effect>
+	  <effect type="TechStatus" status="obtainable">CowboyLargeBetCoin</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboySmallBet</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyLargeBet</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyCountingCards</effect>
+	  <effect type="CommandRemove" tech="CowboySmallBet">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+	  <effect type="CommandRemove" tech="CowboyLargeBet">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+	  <effect type="CommandRemove" tech="DETavernFolkHeroes">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+	  <effect type="CommandRemove" tech="CowboyCountingCards">
+        <target type="ProtoUnit">CowboyCanyonStronghold</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboySmallBetFood" page="1" column="0">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboySmallBetWood" page="1" column="1">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboySmallBetCoin" page="1" column="2">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboySmallBetXP" page="1" column="3">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="DETavernFolkHeroes" page="1" column="4">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboyLargeBetFood" page="2" column="0">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboyLargeBetWood" page="2" column="1">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboyLargeBetCoin" page="2" column="2">
+        <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+      <effect type="CommandAdd" tech="CowboyLargeBetXP" page="2" column="3">
+        <target type="ProtoUnit">CowboyInn</target>
       </effect>
     </effects>
   </tech>
@@ -77762,24 +77866,22 @@
     <rollovertextid>606060</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="-1.00" subtype="AllowedAge" relativity="Absolute">
-        <target type="Tech">CowboyCountingCards</target>
+      <effect type="TechStatus" status="obtainable">CowboyStackedDecksAge4</effect>
+      <effect type="TechStatus" status="obtainable">CowboyCountingCardsAge4</effect>
+	  <effect type="CommandRemove" tech="CowboyStackedDecks">
+        <target type="ProtoUnit">CowboyCanyonStronghold</target>
       </effect>
-      <effect type="Data" amount="-1.00" subtype="AllowedAge" relativity="Absolute">
-        <target type="Tech">CowboyStackedDecks</target>
+	  <effect type="CommandRemove" tech="CowboyCountingCards">
+        <target type="ProtoUnit">CowboyCanyonStronghold</target>
       </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
-        <target type="Tech">CowboyCountingCards</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
-        <target type="Tech">CowboyStackedDecks</target>
-      </effect>
+      <effect type="TechStatus" status="unobtainable">CowboyStackedDecks</effect>
+      <effect type="TechStatus" status="unobtainable">CowboyCountingCards</effect>
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   <tech name="AotWMercsBandidos" type="Normal">
     <dbid>105475</dbid>
-    <displaynameid>606062</displaynameid>
+    <displaynameid>606061</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <cost resourcetype="Gold">500.0000</cost>
     <researchpoints>60.0000</researchpoints>
@@ -77796,7 +77898,7 @@
   </tech>
   <tech name="AotWMercsDesperados" type="Normal">
     <dbid>105476</dbid>
-    <displaynameid>606063</displaynameid>
+    <displaynameid>606062</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <cost resourcetype="Gold">500.0000</cost>
     <researchpoints>60.0000</researchpoints>
@@ -77813,7 +77915,7 @@
   </tech>
   <tech name="AotWMercsCuatreros" type="Normal">
     <dbid>105477</dbid>
-    <displaynameid>606064</displaynameid>
+    <displaynameid>606063</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <cost resourcetype="Gold">600.0000</cost>
     <researchpoints>60.0000</researchpoints>
