@@ -3841,5 +3841,19 @@
     <allowduringnorush>1</allowduringnorush>
     <soundset type="StartSound" listenertype="Caster">DanishGoldenAge</soundset>
   </power>
+  <power name="PowerHighNoon" type="Informers">
+    <msgenemystringid>606066</msgenemystringid>
+    <msgselfstringid>606068</msgselfstringid>
+    <msgallystringid>606067</msgallystringid>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>20</activetime>
+    <effect type="SharedLOS">
+      <target type="General">
+      </target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <startsoundset>HighNoonPower</startsoundset>
+  </power>
   
 </powers>    

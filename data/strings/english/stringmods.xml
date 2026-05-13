@@ -3498,7 +3498,7 @@
 		<string _locid="602808">Free Boarding</string>
 		<string _locid="602809">Trade Route upgrades become free.</string>
 		<string _locid="602810">Jewelry Theft</string>
-		<string _locid="602811">Decreases the cost of General Store upgrades, late game Canyon Stronghold upgrades, Wranglers and increases their hitpoints by 30%.</string>
+		<string _locid="602811">Decreases the cost of unit upgrades and General Store upgrades.</string>
 		<string _locid="602812">Sonora Outlaw Bands</string>
 		<string _locid="602813">Ships a Cantina Wagon that can transform into a Cantina where you can train Mexican outlaws with reduced population cost and enables Farmhands to build Cantinas.</string>
 		<string _locid="602814">Mexican Miners</string>
@@ -6736,12 +6736,17 @@
         <string _locid="606057">Outback Fortifications</string>
         <string _locid="606058">Outposts and Canyon Strongholds are built much faster, and allows you to build one more Canyon Stronghold.</string>
         <string _locid="606059">Indian Casinos</string>
-        <string _locid="606060">Stacked Decks and Counting Cards techs are available one age earlier at the Canyon Stronghold.</string>
+        <string _locid="606060">Stacked Decks and Counting Cards techs are available one age earlier at the Canyon Stronghold and are cheaper to research.</string>
 		<string _locid="606061">Hire Bandidos</string>
 		<string _locid="606062">Hire Desperados</string>
 		<string _locid="606063">Hire Cuatreros</string>
 		<string _locid="606064">Raid Wagon (for AI)</string>
 		<string _locid="606065">Transforms into a Raid, only available for the AI.</string>
+		<string _locid="606066" symbol="cStringHighNoonEnemy">The High Noon shines bright! Your position has been temporarily revealed to %s!</string>
+		<string _locid="606067" symbol="cStringHighNoonTeammate">The High Noon shines bright! Your enemies' position was temporarily revealed to %s.</string>
+		<string _locid="606068" symbol="cStringHighNoonYou">The High Noon shines bright! Your enemies' position has been temporarily revealed to you.</string>
+		<string _locid="606069">Infamous Horse Artillery</string>
+		<string _locid="606070">Epic Horse Artillery</string>
 		
 	
 </Language>

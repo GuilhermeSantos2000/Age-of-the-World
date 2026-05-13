@@ -398,7 +398,7 @@
       <displayunitcount>5</displayunitcount>
     </card>
     <card>
-      <name>DEUnknownFoodRelief</name>
+      <name>DEHCSPCFoodRelief</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -1542,7 +1542,7 @@
       <tech x="0.0" y="3.0">HCMoroccansBerberWarfare</tech>
       <tech x="0.0" y="3.0">HCCavalryLOSTeam</tech>
       <tech x="0.0" y="3.0">HCMoroccansMosqueConstruction</tech>
-      <tech x="0.0" y="3.0">DEUnknownFoodRelief</tech>
+      <tech x="0.0" y="3.0">DEHCSPCFoodRelief</tech>
       <tech x="0.0" y="3.0">DEHCSPCQanats</tech>
     </obtainabletechs>
     <activetechs>
@@ -1587,7 +1587,7 @@
       <tech x="0.0" y="3.0">HCMoroccansBerberWarfare</tech>
       <tech x="0.0" y="3.0">HCCavalryLOSTeam</tech>
       <tech x="0.0" y="3.0">HCMoroccansMosqueConstruction</tech>
-      <tech x="0.0" y="3.0">DEUnknownFoodRelief</tech>
+      <tech x="0.0" y="3.0">DEHCSPCFoodRelief</tech>
       <tech x="0.0" y="3.0">DEHCSPCQanats</tech>
     </activetechs>
     <validunits>

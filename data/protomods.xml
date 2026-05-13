@@ -7979,9 +7979,9 @@
     <train row="0" page="0" column="1">deOutlawDesertArcher</train>
     <train row="0" page="0" column="1">deAllegianceBarbaryMarksman</train>
     <train row="0" page="0" column="2">deOutlawDesertRaider</train>
-    <train row="0" page="0" column="0">deSaloonDesperado</train>
-    <train row="0" page="0" column="1">deSaloonVaquero</train>
-    <train row="0" page="0" column="2">deSaloonBandido</train>
+    <train row="0" page="2" column="0">deSaloonDesperado</train>
+    <train row="0" page="2" column="1">deSaloonVaquero</train>
+    <train row="0" page="2" column="2">deSaloonBandido</train>
     <train row="0" page="0" column="0">deSaloonGunslinger</train>
     <train row="0" page="0" column="1">deSaloonOwlhoot</train>
     <train row="0" page="0" column="2">deSaloonCowboy</train>
@@ -7997,21 +7997,21 @@
     <train row="0" page="0" column="4">deSaloonOutlawKnifeThrower</train>
     <train row="0" page="0" column="5">deSaloonOutlawColoRifle</train>
     <train row="0" page="0" column="23">MercBarbaryCorsair</train>
-    <train row="0" page="0" column="10">MercBlackRider</train>
+    <train row="0" page="0" column="22">MercBlackRider</train>
     <train row="0" page="0" column="21">MercElmeti</train>
-    <train row="0" page="0" column="11">MercFusilier</train>
+    <train row="0" page="0" column="10">MercFusilier</train>
     <train row="0" page="0" column="24">MercGreatCannon</train>
     <train row="0" page="0" column="17">MercHackapell</train>
     <train row="0" page="0" column="17">deMercHarquebusier</train>
     <train row="0" page="0" column="16">MercHighlander</train>
-    <train row="0" page="0" column="9">MercJaeger</train>
+    <train row="0" page="0" column="13">MercJaeger</train>
     <train row="0" page="0" column="15">MercLandsknecht</train>
     <train row="0" page="0" column="19">MercMameluke</train>
     <train row="0" page="0" column="20">MercManchu</train>
     <train row="0" page="0" column="18">MercNinja</train>
-    <train row="0" page="0" column="13">MercRonin</train>
+    <train row="0" page="0" column="12">MercRonin</train>
     <train row="0" page="0" column="14">MercStradiot</train>
-    <train row="0" page="0" column="12">MercSwissPikeman</train>
+    <train row="0" page="0" column="11">MercSwissPikeman</train>
     <train row="0" page="0" column="4">ypDacoit</train>
     <train row="0" page="0" column="24">ypMercIronTroop</train>
     <train row="0" page="0" column="27">ypMercArsonist</train>
@@ -43474,6 +43474,12 @@
     <train row="0" page="0" column="1">deOutlawDesertArcher</train>
     <train row="0" page="0" column="1">deAllegianceBarbaryMarksman</train>
     <train row="0" page="0" column="2">deOutlawDesertRaider</train>
+    <train row="0" page="2" column="0">deSaloonDesperado</train>
+    <train row="0" page="2" column="1">deSaloonVaquero</train>
+    <train row="0" page="2" column="2">deSaloonBandido</train>
+    <train row="0" page="0" column="0">deSaloonGunslinger</train>
+    <train row="0" page="0" column="1">deSaloonOwlhoot</train>
+    <train row="0" page="0" column="2">deSaloonCowboy</train>
     <train row="0" page="0" column="3">deSaloonOutlawBuccaneer</train>
     <train row="0" page="0" column="4">deSaloonOutlawBlowgunner</train>
     <train row="0" page="0" column="3">deSaloonOutlawArsonist</train>
@@ -43486,21 +43492,21 @@
     <train row="0" page="0" column="4">deSaloonOutlawKnifeThrower</train>
     <train row="0" page="0" column="5">deSaloonOutlawColoRifle</train>
     <train row="0" page="0" column="23">MercBarbaryCorsair</train>
-    <train row="0" page="0" column="10">MercBlackRider</train>
+    <train row="0" page="0" column="22">MercBlackRider</train>
     <train row="0" page="0" column="21">MercElmeti</train>
-    <train row="0" page="0" column="11">MercFusilier</train>
+    <train row="0" page="0" column="10">MercFusilier</train>
     <train row="0" page="0" column="24">MercGreatCannon</train>
     <train row="0" page="0" column="17">MercHackapell</train>
     <train row="0" page="0" column="17">deMercHarquebusier</train>
     <train row="0" page="0" column="16">MercHighlander</train>
-    <train row="0" page="0" column="9">MercJaeger</train>
+    <train row="0" page="0" column="13">MercJaeger</train>
     <train row="0" page="0" column="15">MercLandsknecht</train>
     <train row="0" page="0" column="19">MercMameluke</train>
     <train row="0" page="0" column="20">MercManchu</train>
     <train row="0" page="0" column="18">MercNinja</train>
-    <train row="0" page="0" column="13">MercRonin</train>
+    <train row="0" page="0" column="12">MercRonin</train>
     <train row="0" page="0" column="14">MercStradiot</train>
-    <train row="0" page="0" column="12">MercSwissPikeman</train>
+    <train row="0" page="0" column="11">MercSwissPikeman</train>
     <train row="0" page="0" column="4">ypDacoit</train>
     <train row="0" page="0" column="24">ypMercIronTroop</train>
     <train row="0" page="0" column="27">ypMercArsonist</train>
@@ -43946,8 +43952,8 @@
     <tech row="0" page="1" column="0">RenownCowboyBourbonBombardier</tech>
     <tech row="0" page="1" column="0">InfamousCowboyBourbonBombardier</tech>
     <tech row="0" page="1" column="0">EpicCowboyBourbonBombardier</tech>
-    <tech row="0" page="1" column="1">HeavyHorseArtillery</tech>
-    <tech row="0" page="1" column="1">ImperialHorseArtillery</tech>
+    <tech row="0" page="1" column="1">InfamousHorseArtillery</tech>
+    <tech row="0" page="1" column="1">EpicHorseArtillery</tech>
     <tech row="0" page="1" column="2">InfamousGatlingGun</tech>
     <tech row="0" page="1" column="2">EpicGatlingGun</tech>
     <flag>CollidesWithProjectiles</flag>
@@ -44239,9 +44245,9 @@
     <autoattackrange>16.0000</autoattackrange>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>27.0000</trainpoints>
-    <bounty>18.0000</bounty>
-    <buildbounty>18.0000</buildbounty>
-    <cost resourcetype="Gold">130.0000</cost>
+    <bounty>15.0000</bounty>
+    <buildbounty>15.0000</buildbounty>
+    <cost resourcetype="Gold">150.0000</cost>
     <allowedage>2</allowedage>
     <armor type="Hand" value="0.2000">
     </armor>
@@ -44349,8 +44355,8 @@
     <los>12.0000</los>
     <unitaitype>HandCombative</unitaitype>
     <trainpoints>33.0000</trainpoints>
-    <bounty>12.0000</bounty>
-    <buildbounty>12.0000</buildbounty>
+    <bounty>20.0000</bounty>
+    <buildbounty>20.0000</buildbounty>
     <cost resourcetype="Gold">200.0000</cost>
     <allowedage>2</allowedage>
     <armor type="Hand" value="0.2000">
@@ -44463,9 +44469,9 @@
     <autoattackrange>17.0000</autoattackrange>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>34.0000</trainpoints>
-    <bounty>9.0000</bounty>
-    <buildbounty>9.0000</buildbounty>
-    <cost resourcetype="Gold">150.0000</cost>
+    <bounty>13.0000</bounty>
+    <buildbounty>13.0000</buildbounty>
+    <cost resourcetype="Gold">130.0000</cost>
     <allowedage>1</allowedage>
     <armor type="Ranged" value="0.2000">
     </armor>
@@ -44639,7 +44645,6 @@
     <projectileprotounit>InvisibleProjectile</projectileprotounit>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>35.0000</trainpoints>
-    <buildlimit>12</buildlimit>
     <bounty>16.0000</bounty>
     <buildbounty>16.0000</buildbounty>
     <cost resourcetype="Gold">160.0000</cost>
@@ -45025,9 +45030,9 @@
     <autoattackrange>16.0000</autoattackrange>
     <unitaitype>HandCombative</unitaitype>
     <trainpoints>40.0000</trainpoints>
-    <bounty>26.0000</bounty>
-    <buildbounty>26.0000</buildbounty>
-    <cost resourcetype="Gold">130.0000</cost>
+    <bounty>15.0000</bounty>
+    <buildbounty>15.0000</buildbounty>
+    <cost resourcetype="Gold">150.0000</cost>
     <carrycapacity resourcetype="Food">1.0000</carrycapacity>
     <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
     <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
@@ -45137,9 +45142,9 @@
     <projectileprotounit>InvisibleProjectile</projectileprotounit>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>30.0000</trainpoints>
-    <bounty>18.0000</bounty>
-    <buildbounty>18.0000</buildbounty>
-    <cost resourcetype="Gold">150.0000</cost>
+    <bounty>13.0000</bounty>
+    <buildbounty>13.0000</buildbounty>
+    <cost resourcetype="Gold">130.0000</cost>
     <allowedage>1</allowedage>
     <armor type="Ranged" value="0.2000">
     </armor>

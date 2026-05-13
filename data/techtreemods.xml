@@ -3954,8 +3954,8 @@
 	  <effect type="TechStatus" status="obtainable">RenownCowboyBourbonBombardier</effect>
 	  <effect type="TechStatus" status="obtainable">InfamousCowboyBourbonBombardier</effect>
 	  <effect type="TechStatus" status="obtainable">EpicCowboyBourbonBombardier</effect>
-	  <effect type="TechStatus" status="obtainable">HeavyHorseArtillery</effect>
-	  <effect type="TechStatus" status="obtainable">ImperialHorseArtillery</effect>
+	  <effect type="TechStatus" status="obtainable">InfamousHorseArtillery</effect>
+	  <effect type="TechStatus" status="obtainable">EpicHorseArtillery</effect>
 	  <effect type="TechStatus" status="obtainable">InfamousGatlingGun</effect>
 	  <effect type="TechStatus" status="obtainable">EpicGatlingGun</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -13305,7 +13305,7 @@
   </tech>
   <tech name="EpicCorsair" type="Normal">
     <dbid>800445</dbid>
-    <displaynameid>600856</displaynameid>
+    <displaynameid>600860</displaynameid>
     <cost resourcetype="Wood">1500.0000</cost>
     <cost resourcetype="Gold">1500.0000</cost>
     <researchpoints>30.0000</researchpoints>
@@ -14430,6 +14430,10 @@
         <target type="Player">
         </target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="GatlingGun" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="LegendaryAotWAfricanPalaceUnits" type="Normal">
@@ -14504,6 +14508,10 @@
 	  <effect type="SetName" proto="ZuluBattleWagon" culture="none" newname="600998">
       </effect>
       <effect type="SetName" proto="ZuluBullRam" culture="none" newname="600999">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="GatlingGun" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -27002,6 +27010,10 @@
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">xpGatlingGun</target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="xpGatlingGun" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="EpicGatlingGun" type="Normal">
@@ -27027,6 +27039,10 @@
       </effect>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">xpGatlingGun</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="xpGatlingGun" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -28336,7 +28352,7 @@
     <flag>CountsTowardMilitaryScore</flag>
     <flag>UpgradeTech</flag>
     <prereqs>
-      <techstatus status="Active">InfamousShipCannon</techstatus>
+      <techstatus status="Active">InfamousSeaMortar</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
@@ -37289,21 +37305,21 @@
     <rollovertextid>602831</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
-      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">Industrialize</techstatus>
     </prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">CowboySmallBetAge5</effect>
 	  <effect type="TechStatus" status="obtainable">CowboyLargeBetAge5</effect>
 	  <effect type="TechStatus" status="unobtainable">CowboySmallBet</effect>
 	  <effect type="TechStatus" status="unobtainable">CowboyLargeBet</effect>
-	  <effect type="TechStatus" status="unobtainable">CowboyStackedDecks</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyStackedDecksAge4</effect>
 	  <effect type="CommandRemove" tech="CowboySmallBet">
         <target type="ProtoUnit">CowboyInn</target>
       </effect>
 	  <effect type="CommandRemove" tech="CowboyLargeBet">
         <target type="ProtoUnit">CowboyInn</target>
       </effect>
-	  <effect type="CommandRemove" tech="CowboyStackedDecks">
+	  <effect type="CommandRemove" tech="CowboyStackedDecksAge4">
         <target type="ProtoUnit">CowboyCanyonStronghold</target>
       </effect>
     </effects>
@@ -37320,7 +37336,7 @@
     <rollovertextid>602833</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
-      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">Industrialize</techstatus>
     </prereqs>
     <effects>
       <effect type="TechStatus" status="obtainable">CowboySmallBetXP</effect>
@@ -37333,7 +37349,7 @@
 	  <effect type="TechStatus" status="obtainable">CowboyLargeBetCoin</effect>
 	  <effect type="TechStatus" status="unobtainable">CowboySmallBet</effect>
 	  <effect type="TechStatus" status="unobtainable">CowboyLargeBet</effect>
-	  <effect type="TechStatus" status="unobtainable">CowboyCountingCards</effect>
+	  <effect type="TechStatus" status="unobtainable">CowboyCountingCardsAge4</effect>
 	  <effect type="CommandRemove" tech="CowboySmallBet">
         <target type="ProtoUnit">CowboyInn</target>
       </effect>
@@ -37343,7 +37359,7 @@
 	  <effect type="CommandRemove" tech="DETavernFolkHeroes">
         <target type="ProtoUnit">CowboyInn</target>
       </effect>
-	  <effect type="CommandRemove" tech="CowboyCountingCards">
+	  <effect type="CommandRemove" tech="CowboyCountingCardsAge4">
         <target type="ProtoUnit">CowboyCanyonStronghold</target>
       </effect>
       <effect type="CommandAdd" tech="CowboySmallBetFood" page="1" column="0">
@@ -37372,6 +37388,61 @@
       </effect>
       <effect type="CommandAdd" tech="CowboyLargeBetXP" page="2" column="3">
         <target type="ProtoUnit">CowboyInn</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="InfamousHorseArtillery" type="Normal">
+    <dbid>801437</dbid>
+    <displaynameid>606069</displaynameid>
+    <cost resourcetype="Food">250.0000</cost>
+    <cost resourcetype="Wood">250.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\outlaws\infamous_outlaws_artillery.png</icon>
+    <rollovertextid>48897</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">DEMilitaryIndustrialAgeEnable</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">xpHorseArtillery</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">xpHorseArtillery</target>
+      </effect>
+      <effect type="SetName" proto="xpHorseArtillery" culture="none" newname="606069">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="xpHorseArtillery" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="EpicHorseArtillery" type="Normal">
+    <dbid>801438</dbid>
+    <displaynameid>606070</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\outlaws\epic_outlaws_artillery.png</icon>
+    <rollovertextid>48897</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">InfamousHorseArtillery</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">xpHorseArtillery</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">xpHorseArtillery</target>
+      </effect>
+      <effect type="SetName" proto="xpHorseArtillery" culture="none" newname="606070">
       </effect>
     </effects>
   </tech>
@@ -44837,47 +44908,11 @@
       <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
         <target type="techWithFlag">DEMarketTechnology</target>
       </effect>
-	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">ImpLegendaryNatives</target>
-      </effect>
-	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">ImpLegendaryNatives</target>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="techWithFlag">UpgradeTech</target>
       </effect>
       <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">Spies</target>
-      </effect>
-	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">CowboyAgriculturalMachines</target>
-      </effect>
-      <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">CowboyAgriculturalMachines</target>
-      </effect>
-	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">CowboySawmillWagons</target>
-      </effect>
-      <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">CowboySawmillWagons</target>
-      </effect>
-	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">CowboyOilMining</target>
-      </effect>
-	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">CowboyOilMining</target>
-      </effect>
-      <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">CowboyCountingCards</target>
-      </effect>
-      <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">CowboyStackedDecks</target>
-      </effect>
-	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">CowboyStackedDecks</target>
-      </effect>
-	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">CowboyStackedDecks</target>
-      </effect>
-	  <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">CowboySouthernBelle</target>
+        <target type="techWithFlag">UpgradeTech</target>
       </effect>
     </effects>
   </tech>
@@ -80567,7 +80602,13 @@
         <target type="ProtoUnit">MuiscaGoldsmith</target>
       </effect>
       <effect mergeMode="add" type="Data" amount="0.25" subtype="BuildPoints" relativity="Percent">
-        <target type="ProtoUnit">CalusaShellStalls</target>
+        <target type="ProtoUnit">MuiscaGoldsmith</target>
+      </effect>
+	  <effect mergeMode="add" type="Data" amount="0.60" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="ProtoUnit">CowboyRanch</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.25" subtype="BuildPoints" relativity="Percent">
+        <target type="ProtoUnit">CowboyRanch</target>
       </effect>
     </effects>
   </tech>
