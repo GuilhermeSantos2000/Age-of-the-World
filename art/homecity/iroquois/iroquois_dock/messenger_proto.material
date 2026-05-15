@@ -7,7 +7,7 @@
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>
 		<parameters variant="1">
-			<texture name="BaseColor" override="homecity\hc_politicians\iroquois_shaman_old_matA_BaseColor"/>
+			<texture name="BaseColor" override="homecity\hc_politicians\legacy_iroquois_messenger_matA_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
 		</parameters>

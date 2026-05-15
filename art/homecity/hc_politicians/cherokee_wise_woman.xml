@@ -91,9 +91,10 @@
 	</attachment>
 	<component>
 		ModelComp
-			<assetreference type="GrannyModel">
-				<file>homecity\hc_politicians\legacy_iroquois_wise_woman</file>
-			</assetreference>
+		<assetreference type="GrannyModel">
+			<file>units\HC_politicians\Sioux\wise_woman\Wise_woman</file>
+			<materialvariant index="2"/>
+		</assetreference>
 		<attach a="mortar" frombone="bone_master" tobone="bone_mortar" syncanims="1"/>
 	</component>
 	<anim>

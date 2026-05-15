@@ -26,6 +26,11 @@
 			<texture name="Normals" override="terrain\materials\sonora\ground1_son_normals"/>
 			<texture name="Masks" override="terrain\materials\sonora\ground1_son_masks"/>
 		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="terrain\materials\carolinas\ground_shoreline2_car_basecolor"/>
+			<texture name="Normals" override="terrain\materials\carolinas\ground_shoreline2_car_normals"/>
+			<texture name="Masks" override="terrain\materials\carolinas\ground_shoreline2_car_masks"/>
+		</parameters>
 	</submaterial>
 	<submaterial name="matb">
 		<materialdef name="blended_colors"/>
@@ -54,6 +59,11 @@
 			<texture name="Normals" override="terrain\materials\sonora\ground1_son_normals"/>
 			<texture name="Masks" override="terrain\materials\sonora\ground1_son_masks"/>
 		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="terrain\materials\great_plains\ground5_gp_basecolor"/>
+			<texture name="Normals" override="terrain\materials\great_plains\ground5_gp_normals"/>
+			<texture name="Masks" override="terrain\materials\great_plains\ground5_gp_masks"/>
+		</parameters>
 	</submaterial>
 	<submaterial name="matc">
 		<materialdef name="blended_colors"/>
@@ -81,6 +91,11 @@
 			<texture name="BaseColor" override="terrain\materials\sonora\ground1_son_basecolor"/>
 			<texture name="Normals" override="terrain\materials\sonora\ground1_son_normals"/>
 			<texture name="Masks" override="terrain\materials\sonora\ground1_son_masks"/>
+		</parameters>
+		<parameters variant="5">
+			<texture name="BaseColor" override="terrain\materials\great_plains\ground5_gp_basecolor"/>
+			<texture name="Normals" override="terrain\materials\great_plains\ground5_gp_normals"/>
+			<texture name="Masks" override="terrain\materials\great_plains\ground5_gp_masks"/>
 		</parameters>
 	</submaterial>
 </material>

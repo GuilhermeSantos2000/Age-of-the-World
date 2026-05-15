@@ -1,30 +1,26 @@
 <material>
-  <submaterial name="mata">
-    <materialdef name="parallax_cutout">
-    </materialdef>
-    <parameters>
-      <texture name="BaseColor" override="homecity\iroquois\shaman_proto\textures\shaman_proto_mata_basecolor">
-      </texture>
-      <texture name="Normals" override="homecity\iroquois\shaman_proto\textures\shaman_proto_mata_normals">
-      </texture>
-      <texture name="Masks" override="homecity\iroquois\shaman_proto\textures\shaman_proto_mata_masks">
-      </texture>
-      <float name="CutoutThreshold" override="1.1300">
-      </float>
-    </parameters>
-  </submaterial>
-  <submaterial name="matb">
-    <materialdef name="parallax_cutout">
-    </materialdef>
-    <parameters>
-      <texture name="BaseColor" override="homecity\iroquois\shaman_proto\textures\shaman_proto_matb_basecolor">
-      </texture>
-      <texture name="Normals" override="homecity\iroquois\shaman_proto\textures\shaman_proto_matb_normals">
-      </texture>
-      <texture name="Masks" override="homecity\iroquois\shaman_proto\textures\shaman_proto_matb_masks">
-      </texture>
-      <float name="CutoutThreshold" override="1.3800">
-      </float>
-    </parameters>
-  </submaterial>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\hc_politicians\legacy_iroquois_messenger_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\shaman_proto\textures\shaman_proto_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\iroquois\shaman_proto\textures\shaman_proto_matb_basecolor"/>
+			<texture name="Normals" override="homecity\iroquois\shaman_proto\textures\shaman_proto_matb_normals"/>
+			<texture name="Masks" override="homecity\iroquois\shaman_proto\textures\shaman_proto_matb_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matC">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\hc_politicians\legacy_iroquois_messenger_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\shaman_proto\textures\shaman_proto_mata_masks"/>
+		</parameters>
+	</submaterial>
 </material>

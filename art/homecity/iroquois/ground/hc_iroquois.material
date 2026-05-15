@@ -24,9 +24,9 @@
 			<texture name="MasksB" override="homecity\iroquois\village_ground\textures\village_ground_mata_y_Masks"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="BaseColorA" override="terrain\materials\sonora\ground1_son_basecolor"/>
-			<texture name="NormalsA" override="terrain\materials\sonora\ground1_son_normals"/>
-			<texture name="MasksA" override="terrain\materials\sonora\ground1_son_masks"/>
+			<texture name="BaseColor" override="terrain\materials\sonora\ground1_son_basecolor"/>
+			<texture name="Normals" override="terrain\materials\sonora\ground1_son_normals"/>
+			<texture name="Masks" override="terrain\materials\sonora\ground1_son_masks"/>
 			<texture name="BaseColorA" override="terrain\materials\sonora\groundforest_son_Basecolor"/>
 			<texture name="NormalsA" override="terrain\materials\sonora\groundforest_son_Normals"/>
 			<texture name="MasksA" override="terrain\materials\sonora\groundforest_son_Masks"/>

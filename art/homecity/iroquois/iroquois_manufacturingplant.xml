@@ -89,101 +89,22 @@
 			<component>attach</component>
 		</anim>
 	</attachment>
-	<attachment>
-		Hitbox
-		<component>
-			ModelComp
-			<assetreference type="GrannyModel">
-				<file>homecity\iroquois\wise_woman_proto_old</file>
-				<materialvariant index="0"/>
-			</assetreference>
-		</component>
-		<anim>
-			StateSit_Idle
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateSit_Idle</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateSit_Idle2
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateSit_Idle2</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateX_Sit2Stand
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateX_Sit2Stand</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateStand_Idle
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_idle</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateStand_Idle2
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_idle2</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateStand_Pound
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_pound</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateStand_Pound2
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateStand_pound2</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateX_Stand2Sit
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateX_Stand2Sit</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateX_Stand2Ship
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateX_Stand2Ship</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateSitShip_Idle
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateSitShip_idle</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-		<anim>
-			StateSitShip_Send
-			<assetreference type="GrannyAnim">
-				<file>homecity\iroquois\animation\manufacturingplant_WiseWoman\StateSitShip_send</file>
-			</assetreference>
-			<component>ModelComp</component>
-		</anim>
-	</attachment>
 	<component>
 		ModelComp
-		<assetreference type="GrannyModel">
-			<file>units\HC_politicians\Sioux\wise_woman\Wise_woman</file>
-			<materialvariant index="1"/>
-		</assetreference>
+		<logic type="Variation">
+			<variationid0>
+				<assetreference type="GrannyModel">
+					<file>homecity\iroquois\iroquois_manufacturingplant\wise_woman_proto</file>
+				</assetreference>
+			</variationid0>
+			<variationid1>
+				<assetreference type="GrannyModel">
+					<file>units\HC_politicians\Sioux\wise_woman\Wise_woman</file>
+					<materialvariant index="1"/>
+				</assetreference>
+			</variationid1>
+		</logic>
 		<attach a="mortar" frombone="bone_master" tobone="bone_mortar" syncanims="1"/>
-		<attach a="Hitbox0" frombone="Master" tobone="Master" syncanims="1"/>
 	</component>
 	<anim>
 		StateSit_Idle

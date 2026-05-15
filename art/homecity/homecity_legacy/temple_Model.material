@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\homecity_legacy\temple_Model"/>
+			<texture name="Normals" override="homecity\homecity_legacy\textures\sioux_legacy_shaman_body_b"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

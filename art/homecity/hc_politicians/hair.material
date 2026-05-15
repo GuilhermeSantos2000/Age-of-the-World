@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\hc_politicians\Hair_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\hc_politicians\Hair_matB_Normals"/>
+			<texture name="Masks" override="homecity\iroquois\iroquois_dock\messenger_proto\textures\messenger_proto_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>
