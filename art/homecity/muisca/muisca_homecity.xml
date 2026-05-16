@@ -369,16 +369,16 @@
 		</anim>
 	</attachment>
 	<attachment>
-		mayan_layout
+		muisca_layout
 		<component>
-			mayan_layout
+			muisca_layout
 			<assetreference type="CompositeModel">
-				<file>homecity\mayan\mayan_layout</file>
+				<file>homecity\mayan\muisca_layout</file>
 			</assetreference>
 		</component>
 		<anim>
 			Idle
-			<component>mayan_layout</component>
+			<component>muisca_layout</component>
 		</anim>
 	</attachment>
 	<component>
