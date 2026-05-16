@@ -18,24 +18,24 @@
 	<submaterial name="MatC">
 		<materialdef name="default_doublesided_cutout"/>
 		<parameters>
-			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\branchtile3"/>
-			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\branchtile3_b"/>
+			<texture name="BaseColor" override="homecity\iroquois\branchtile3"/>
+			<texture name="Normals" override="homecity\iroquois\branchtile3_b"/>
 			<texture name="Masks" override="common_Masks"/>
 		</parameters>
 	</submaterial>
 	<submaterial name="MatD">
 		<materialdef name="default_doublesided_cutout"/>
 		<parameters>
-			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\log_end"/>
-			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\log_end_b"/>
+			<texture name="BaseColor" override="homecity\iroquois\log_end"/>
+			<texture name="Normals" override="homecity\iroquois\log_end_b"/>
 			<texture name="Masks" override="common_Masks"/>
 		</parameters>
 	</submaterial>
 	<submaterial name="MatE">
 		<materialdef name="default_doublesided_cutout"/>
 		<parameters>
-			<texture name="BaseColor" override="homecity\iroquois\props\chief_shelf\textures\log_bark"/>
-			<texture name="Normals" override="homecity\iroquois\props\chief_shelf\textures\log_bark_b"/>
+			<texture name="BaseColor" override="homecity\iroquois\log_bark"/>
+			<texture name="Normals" override="homecity\iroquois\log_bark_b"/>
 			<texture name="Masks" override="common_Masks"/>
 		</parameters>
 	</submaterial>
@@ -44,7 +44,7 @@
 		<parameters>
 			<texture name="BaseColor" override="buildings\trading_post\trading_post_marker"/>
 			<texture name="Normals" override="buildings\trading_post\trading_post_marker_bump"/>
-			<texture name="Masks" override="common_Masks2"/>
+			<texture name="Masks" override="common_Masks"/>
 		</parameters>
 	</submaterial>
 </material>
