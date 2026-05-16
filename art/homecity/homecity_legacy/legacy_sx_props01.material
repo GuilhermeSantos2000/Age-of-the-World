@@ -39,4 +39,12 @@
 			<texture name="Masks" override="common_Masks"/>
 		</parameters>
 	</submaterial>
+	<submaterial name="MatF">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\trading_post\trading_post_marker"/>
+			<texture name="Normals" override="buildings\trading_post\trading_post_marker_bump"/>
+			<texture name="Masks" override="common_Masks"/>
+		</parameters>
+	</submaterial>
 </material>
