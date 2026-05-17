@@ -213,6 +213,15 @@
       <age>3</age>
       <displayunitcount>1200</displayunitcount>
     </card>
+	<card>
+		<name>HCShipCoveredWagons</name>
+		<maxcount>1</maxcount>
+		<level>0</level>
+		<prereqtech>-1</prereqtech>
+		<age>2</age>
+		<displayunitcount>1</displayunitcount>
+		<infiniteinlastage>1</infiniteinlastage>
+	</card>
     <card>
       <name>HCPolynesiansShipPigsRepeat</name>
       <maxcount>-1</maxcount>
@@ -251,6 +260,32 @@
       <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
+	<card>
+		<name>HCPolynesiansShipShamansTeam</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>1</age>
+		<displayunitcount>2</displayunitcount>
+	</card>
+	<card>
+		<name>HCPolynesiansShipShamans1</name>
+		<maxcount>1</maxcount>
+		<level>25</level>
+		<prereqtech>-1</prereqtech>
+		<age>1</age>
+		<displayunitcount>3</displayunitcount>
+		<infiniteinlastage>1</infiniteinlastage>
+	</card>
+	<card>
+		<name>HCPolynesiansShipShamans2</name>
+		<maxcount>1</maxcount>
+		<level>0</level>
+		<prereqtech>-1</prereqtech>
+		<age>2</age>
+		<displayunitcount>5</displayunitcount>
+		<infiniteinlastage>1</infiniteinlastage>
+	</card>
     <card>
       <name>HCRapaNuyWarChants</name>
       <maxcount>1</maxcount>
@@ -615,6 +650,13 @@
       <age>3</age>
     </card>
     <card>
+      <name>YPHCNativeIncorporation</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCNativeWarriors</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
       <name>HCRapaNuyShipMotoNuiSwallows</name>
       <maxcount>2</maxcount>
       <level>25</level>
@@ -632,13 +674,6 @@
       <name>HCXPPioneers2</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>YPHCNativeIncorporation</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
     </card>
@@ -683,6 +718,13 @@
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>0</age>
+    </card>
+    <card>
+      <name>HCXPNewWaysIroquois</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
     </card>
     <card>
       <name>HCRapaNuyShipChannelingMoais</name>
@@ -830,6 +872,34 @@
       <prereqtech>-1</prereqtech>
       <age>1</age>
     </card>
+	<card>
+		<name>HCXPAgrarianWays</name>
+		<maxcount>1</maxcount>
+		<level>25</level>
+		<prereqtech>HCStonemasons</prereqtech>
+		<age>2</age>
+	</card>
+	<card>
+		<name>HCXPLandGrab</name>
+		<maxcount>1</maxcount>
+		<level>25</level>
+		<prereqtech>-1</prereqtech>
+		<age>0</age>
+	</card>
+	<card>
+		<name>HCAotWOldWaysNatives</name>
+		<maxcount>1</maxcount>
+		<level>40</level>
+		<prereqtech>-1</prereqtech>
+		<age>3</age>
+	</card>
+	<card>
+		<name>HCPolynesiansPriestsOfTheMarae</name>
+		<maxcount>1</maxcount>
+		<level>0</level>
+		<prereqtech>-1</prereqtech>
+		<age>0</age>
+	</card>
     <card>
       <name>HCPolynesiansShipHeroTongiaki</name>
       <maxcount>1</maxcount>
@@ -894,11 +964,33 @@
       <displayunitcount>2</displayunitcount>
     </card>
     <card>
-      <name>HCNavalCombat</name>
+      <name>HCPolynesiansDoubleHulledCanoes</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>HCXPShipCanoes1</prereqtech>
+      <prereqtech>-1</prereqtech>
       <age>1</age>
+    </card>
+    <card>
+      <name>HCPolynesiansTidalAssault</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCPolynesiansWayfindingStars</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCPolynesiansBeachcombers</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
     </card>
     <card>
       <name>HCAotWMapucheBolasRiderAllies1</name>
@@ -952,58 +1044,95 @@
       <age>3</age>
       <displayunitcount>10</displayunitcount>
     </card>
-    <card>
-      <name>HCAotWQuechuaBolasWarriorAllies1</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-      <displayunitcount>9</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWQuechuaBolasWarriorAllies2</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>22</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWQuechuaBolasWarriorAlliesRepeat</name>
-      <maxcount>-1</maxcount>
-      <level>40</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>13</displayunitcount>
-    </card>
-    <card>
-      <name>HCAotWQuechuaHuamincaAllies1</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-      <displayunitcount>6</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWQuechuaHuamincaAllies2</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>20</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWQuechuaHuamincaAlliesRepeat</name>
-      <maxcount>-1</maxcount>
-      <level>40</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>10</displayunitcount>
-    </card>
+	<card>
+		<name>HCRapaNuyAnakenaSupport</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>3</age>
+		<displayunitcount>16</displayunitcount>
+	</card>
+	<card>
+		<name>HCRapaNuyMaungaTeaTeaSupport</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>2</age>
+		<displayunitcount>10</displayunitcount>
+	</card>
+	<card>
+		<name>HCRapaNuyHangaRoaSupport</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>2</age>
+		<displayunitcount>6</displayunitcount>
+	</card>
+	<card>
+		<name>HCRapaNuyRanoRarakuSupport</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>3</age>
+		<displayunitcount>15</displayunitcount>
+	</card>
+	<card>
+		<name>HCRapaNuyAkahangaSupport</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>2</age>
+		<displayunitcount>12</displayunitcount>
+	</card>
+	<card>
+		<name>HCRapaNuyOrongoSupport</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>2</age>
+		<displayunitcount>4</displayunitcount>
+	</card>
+	<card>
+		<name>HCRapaNuyEasternRapaNuiSupport</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>3</age>
+		<displayunitcount>10</displayunitcount>
+	</card>
+	<card>
+		<name>HCRapaNuyMotoNuiSupport</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>3</age>
+		<displayunitcount>17</displayunitcount>
+	</card>
+	<card>
+		<name>HCRapaNuyKingdom</name>
+		<maxcount>1</maxcount>
+		<level>40</level>
+		<prereqtech>-1</prereqtech>
+		<age>0</age>
+	</card>
+	<card>
+		<name>HCXPBuccaneers</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>1</age>
+		<displayunitcount>3</displayunitcount>
+		<infiniteinlastage>1</infiniteinlastage>
+	</card>
+	<card>
+		<name>HCXPBuccaneers2</name>
+		<maxcount>1</maxcount>
+		<level>25</level>
+		<prereqtech>HCXPBuccaneers</prereqtech>
+		<age>3</age>
+		<displayunitcount>4</displayunitcount>
+		<infiniteinlastage>1</infiniteinlastage>
+	</card>
   </cards>
   <decks>
     <deck>
@@ -1127,11 +1256,15 @@
       <tech x="1.7" y="5.0">HCShipFoodCrates5</tech>
       <tech x="2.4" y="5.0">HCShipCoinCrates5</tech>
       <tech x="0.2" y="3.0">HCShipWoodCrates6</tech>
+      <tech x="0.2" y="3.0">HCShipCoveredWagons</tech>
       <tech x="0.2" y="3.0">HCPolynesiansShipPigsRepeat</tech>
       <tech x="0.2" y="3.0">HCPolynesiansShipPigs1</tech>
       <tech x="0.2" y="3.0">HCPolynesiansShipPigs2</tech>
       <tech x="3.7" y="5.0">HCRapaNuyBirdmanCompetition</tech>
       <tech x="3.7" y="5.0">HCRapaNuyWarriorDance</tech>
+      <tech x="3.7" y="5.0">HCPolynesiansShipShamansTeam</tech>
+      <tech x="3.7" y="5.0">HCPolynesiansShipShamans1</tech>
+      <tech x="3.7" y="5.0">HCPolynesiansShipShamans2</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="0.7" y="1.0">HCXPShipVillagers1</tech>
@@ -1153,11 +1286,15 @@
       <tech x="1.7" y="5.0">HCShipFoodCrates5</tech>
       <tech x="2.4" y="5.0">HCShipCoinCrates5</tech>
       <tech x="0.2" y="3.0">HCShipWoodCrates6</tech>
+      <tech x="0.2" y="3.0">HCShipCoveredWagons</tech>
       <tech x="0.2" y="3.0">HCPolynesiansShipPigsRepeat</tech>
       <tech x="0.2" y="3.0">HCPolynesiansShipPigs1</tech>
       <tech x="0.2" y="3.0">HCPolynesiansShipPigs2</tech>
       <tech x="3.7" y="5.0">HCRapaNuyBirdmanCompetition</tech>
       <tech x="3.7" y="5.0">HCRapaNuyWarriorDance</tech>
+      <tech x="3.7" y="5.0">HCPolynesiansShipShamansTeam</tech>
+      <tech x="3.7" y="5.0">HCPolynesiansShipShamans1</tech>
+      <tech x="3.7" y="5.0">HCPolynesiansShipShamans2</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -1287,17 +1424,17 @@
       <tech x="0.7" y="5.0">HCXPBloodBrothers</tech>
       <tech x="1.5" y="4.0">HCNativeCombat</tech>
       <tech x="3.1" y="5.0">HCXPKinshipTies</tech>
+      <tech x="3.1" y="5.0">YPHCNativeIncorporation</tech>
       <tech x="3.7" y="5.0">HCRapaNuyShipMotoNuiSwallows</tech>
       <tech x="3.7" y="5.0">HCPioneers</tech>
       <tech x="3.7" y="5.0">HCXPPioneers2</tech>
-      <tech x="3.7" y="5.0">HCNativeWarriors</tech>
-      <tech x="3.7" y="5.0">YPHCNativeIncorporation</tech>
       <tech x="3.7" y="5.0">HCAdvancedTradingPost</tech>
       <tech x="3.7" y="5.0">HCFencingSchool</tech>
       <tech x="3.7" y="5.0">HCRapaNuyOrongoVillageKahus</tech>
       <tech x="3.7" y="5.0">HCImprovedBuildings</tech>
       <tech x="3.7" y="5.0">HCAdvancedMarket</tech>
       <tech x="3.7" y="5.0">HCAdvancedDock</tech>
+      <tech x="3.7" y="5.0">HCXPNewWaysIroquois</tech>
       <tech x="3.7" y="5.0">HCRapaNuyShipChannelingMoais</tech>
       <tech x="3.7" y="5.0">HCRapaNuyShipInspiringMoais</tech>
       <tech x="3.7" y="5.0">HCRapaNuyShipHealingMoais</tech>
@@ -1310,17 +1447,17 @@
       <tech x="0.7" y="5.0">HCXPBloodBrothers</tech>
       <tech x="1.5" y="4.0">HCNativeCombat</tech>
       <tech x="3.1" y="5.0">HCXPKinshipTies</tech>
+      <tech x="3.1" y="5.0">YPHCNativeIncorporation</tech>
       <tech x="3.7" y="5.0">HCRapaNuyShipMotoNuiSwallows</tech>
       <tech x="3.7" y="5.0">HCPioneers</tech>
       <tech x="3.7" y="5.0">HCXPPioneers2</tech>
-      <tech x="3.7" y="5.0">HCNativeWarriors</tech>
-      <tech x="3.7" y="5.0">YPHCNativeIncorporation</tech>
       <tech x="3.7" y="5.0">HCAdvancedTradingPost</tech>
       <tech x="3.7" y="5.0">HCFencingSchool</tech>
       <tech x="3.7" y="5.0">HCRapaNuyOrongoVillageKahus</tech>
       <tech x="3.7" y="5.0">HCImprovedBuildings</tech>
       <tech x="3.7" y="5.0">HCAdvancedMarket</tech>
       <tech x="3.7" y="5.0">HCAdvancedDock</tech>
+      <tech x="3.7" y="5.0">HCXPNewWaysIroquois</tech>
       <tech x="3.7" y="5.0">HCRapaNuyShipChannelingMoais</tech>
       <tech x="3.7" y="5.0">HCRapaNuyShipInspiringMoais</tech>
       <tech x="3.7" y="5.0">HCRapaNuyShipHealingMoais</tech>
@@ -1364,6 +1501,10 @@
       <tech x="7.2" y="3.0">HCXPWhaleOil</tech>
       <tech x="7.2" y="3.0">HCRapaNuyDreamOfIvaAtua</tech>
       <tech x="7.2" y="3.0">HCRapaNuyRongorongo</tech>
+      <tech x="7.2" y="3.0">HCXPAgrarianWays</tech>
+      <tech x="7.2" y="3.0">HCXPLandGrab</tech>
+      <tech x="7.2" y="3.0">HCAotWOldWaysNatives</tech>
+      <tech x="7.2" y="3.0">HCPolynesiansPriestsOfTheMarae</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="0.0" y="3.0">HCStonemasons</tech>
@@ -1383,6 +1524,10 @@
       <tech x="7.2" y="3.0">HCXPWhaleOil</tech>
       <tech x="7.2" y="3.0">HCRapaNuyDreamOfIvaAtua</tech>
       <tech x="7.2" y="3.0">HCRapaNuyRongorongo</tech>
+      <tech x="7.2" y="3.0">HCXPAgrarianWays</tech>
+      <tech x="7.2" y="3.0">HCXPLandGrab</tech>
+      <tech x="7.2" y="3.0">HCAotWOldWaysNatives</tech>
+      <tech x="7.2" y="3.0">HCPolynesiansPriestsOfTheMarae</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -1412,19 +1557,26 @@
       <tech x="1.0" y="5.0">HCPolynesiansShipTongiakis1</tech>
       <tech x="1.0" y="5.0">HCPolynesiansShipTongiakis2</tech>
       <tech x="1.0" y="5.0">HCPolynesiansShipHokulea</tech>
-      <tech x="2.0" y="3.0">HCNavalCombat</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansDoubleHulledCanoes</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansTidalAssault</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansWayfindingStars</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansBeachcombers</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheBolasRiderAllies1</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheBolasRiderAllies2</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheBolasRiderAlliesRepeat</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheClubmanAllies1</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheClubmanAllies2</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheClubmanAlliesRepeat</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaBolasWarriorAllies1</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaBolasWarriorAllies2</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaBolasWarriorAlliesRepeat</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaHuamincaAllies1</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaHuamincaAllies2</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaHuamincaAlliesRepeat</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyAnakenaSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyMaungaTeaTeaSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyHangaRoaSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyRanoRarakuSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyAkahangaSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyOrongoSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyEasternRapaNuiSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyMotoNuiSupport</tech>
+      <tech x="2.0" y="3.0">HCXPBuccaneers</tech>
+      <tech x="2.0" y="3.0">HCXPBuccaneers2</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="1.0" y="1.0">HCPolynesiansShipHeroTongiaki</tech>
@@ -1435,19 +1587,26 @@
       <tech x="1.0" y="5.0">HCPolynesiansShipTongiakis1</tech>
       <tech x="1.0" y="5.0">HCPolynesiansShipTongiakis2</tech>
       <tech x="1.0" y="5.0">HCPolynesiansShipHokulea</tech>
-      <tech x="2.0" y="3.0">HCNavalCombat</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansDoubleHulledCanoes</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansTidalAssault</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansWayfindingStars</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansBeachcombers</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheBolasRiderAllies1</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheBolasRiderAllies2</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheBolasRiderAlliesRepeat</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheClubmanAllies1</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheClubmanAllies2</tech>
       <tech x="2.0" y="3.0">HCAotWMapucheClubmanAlliesRepeat</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaBolasWarriorAllies1</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaBolasWarriorAllies2</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaBolasWarriorAlliesRepeat</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaHuamincaAllies1</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaHuamincaAllies2</tech>
-      <tech x="2.0" y="3.0">HCAotWQuechuaHuamincaAlliesRepeat</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyAnakenaSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyMaungaTeaTeaSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyHangaRoaSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyRanoRarakuSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyAkahangaSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyOrongoSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyEasternRapaNuiSupport</tech>
+      <tech x="2.0" y="3.0">HCRapaNuyMotoNuiSupport</tech>
+      <tech x="2.0" y="3.0">HCXPBuccaneers</tech>
+      <tech x="2.0" y="3.0">HCXPBuccaneers2</tech>
     </activetechs>
     <validunits>
     </validunits>

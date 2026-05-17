@@ -1,7 +1,7 @@
 <composite>
 	<!-- Wall Left -->
 	<object>
-		<model>buildings\rapanuy_war_settlement\barracks_age4</model>
+		<model>buildings\rapanuy_war_settlement\rapanuy_traininggrounds_age2</model>
 		<translation>0,0,0</translation>
 		<rotation>0,90,0</rotation>
 		<scale>0.75,0.75,0.75</scale>

@@ -1,7 +1,7 @@
 <composite>
 	<!-- Wall Left -->
 	<object>
-		<model>buildings\rapanuy_moais\moai</model>
+		<model>homecity\rapanuy\moai</model>
 		<translation>0,0,0</translation>
 		<rotation>0,0,0</rotation>
 		<scale>1.5,1.5,1.5</scale>

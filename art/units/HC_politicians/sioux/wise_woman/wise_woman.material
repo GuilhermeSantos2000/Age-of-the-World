@@ -36,11 +36,6 @@
 			<texture name="Normals" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matA_Masks"/>
 		</parameters>
-		<parameters variant="7">
-			<texture name="BaseColor" override="homecity\hc_politicians\muisca_wise_woman_matA_BaseColor"/>
-			<texture name="Normals" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matA_Normals"/>
-			<texture name="Masks" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matA_Masks"/>
-		</parameters>
 	</submaterial>
 	<submaterial name="matb">
 		<materialdef name="default_doublesided_cutout"/>
@@ -76,11 +71,6 @@
 		</parameters>
 		<parameters variant="6">
 			<texture name="BaseColor" override="homecity\hc_politicians\inuit_wise_woman_matb_BaseColor"/>
-			<texture name="Normals" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matB_Normals"/>
-			<texture name="Masks" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matB_Masks"/>
-		</parameters>
-		<parameters variant="7">
-			<texture name="BaseColor" override="homecity\hc_politicians\muisca_wise_woman_matb_BaseColor"/>
 			<texture name="Normals" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matB_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matB_Masks"/>
 		</parameters>
@@ -122,11 +112,6 @@
 			<texture name="Normals" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Normals"/>
 			<texture name="Masks" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Masks"/>
 		</parameters>
-		<parameters variant="7">
-			<texture name="BaseColor" override="homecity\hc_politicians\muisca_wise_woman_matC_BaseColor"/>
-			<texture name="Normals" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Normals"/>
-			<texture name="Masks" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Masks"/>
-		</parameters>
 	</submaterial>
 	<submaterial name="matd">
 		<materialdef name="default_doublesided_cutout"/>
@@ -165,11 +150,6 @@
 			<texture name="Normals" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matA_Normals"/>
 			<texture name="Masks" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matA_Masks"/>
 		</parameters>
-		<parameters variant="7">
-			<texture name="BaseColor" override="homecity\hc_politicians\muisca_wise_woman_matA_BaseColor"/>
-			<texture name="Normals" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matA_Normals"/>
-			<texture name="Masks" override="homecity\iroquois\wise_woman_proto\textures\wise_woman_proto_matA_Masks"/>
-		</parameters>
 	</submaterial>
 	<submaterial name="mate">
 		<materialdef name="default_doublesided_cutout"/>
@@ -205,11 +185,6 @@
 		</parameters>
 		<parameters variant="6">
 			<texture name="BaseColor" override="homecity\hc_politicians\inuit_wise_woman_matC_BaseColor"/>
-			<texture name="Normals" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Normals"/>
-			<texture name="Masks" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Masks"/>
-		</parameters>
-		<parameters variant="7">
-			<texture name="BaseColor" override="homecity\hc_politicians\muisca_wise_woman_matC_BaseColor"/>
 			<texture name="Normals" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Normals"/>
 			<texture name="Masks" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matC_Masks"/>
 		</parameters>

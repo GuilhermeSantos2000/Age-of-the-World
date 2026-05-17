@@ -250,65 +250,6 @@
 		</anim>
 	</attachment>
 	<attachment>
-		outlaw
-		<attachment>
-			hat
-			<component>
-				hat
-				<assetreference type="GrannyModel">
-					<file>units\wildwest_units\black_hat\black_hat</file>
-				</assetreference>
-			</component>
-			<anim>
-				Idle
-				<component>hat</component>
-			</anim>
-		</attachment>
-		<attachment>
-			shovel
-			<component>
-				shovel
-				<assetreference type="GrannyModel">
-					<file>units\spc\pirates\attachment_shovel</file>
-				</assetreference>
-			</component>
-			<anim>
-				Idle
-				<component>shovel</component>
-			</anim>
-		</attachment>
-		<component>
-			outlaw
-			<assetreference type="GrannyModel">
-				<file>units\spc\outlaws\outlaw_pistol</file>
-			</assetreference>
-			<attach a="hat" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
-			<attach a="shovel" frombone="Bip01 Prop2" tobone="Bip01 Prop2" syncanims="0"/>
-		</component>
-		<anim>
-			Idle
-			<assetreference type="GrannyAnim">
-				<file>units\asians\mercenaries\blind_monk\blindMonk_nugget2Idle00</file>
-			</assetreference>
-			<assetreference type="GrannyAnim">
-				<file>units\asians\mercenaries\blind_monk\blindMonk_nugget2Idle01</file>
-			</assetreference>
-			<assetreference type="GrannyAnim">
-				<file>units\asians\mercenaries\blind_monk\blindMonk_nugget2Idle02</file>
-			</assetreference>
-			<assetreference type="GrannyAnim">
-				<file>units\asians\mercenaries\blind_monk\blindMonk_nugget2Idle03</file>
-			</assetreference>
-			<assetreference type="GrannyAnim">
-				<file>units\asians\mercenaries\blind_monk\blindMonk_nugget2Idle04</file>
-			</assetreference>
-			<assetreference type="GrannyAnim">
-				<file>units\asians\mercenaries\blind_monk\blindMonk_nugget2Idle05</file>
-			</assetreference>
-			<component>outlaw</component>
-		</anim>
-	</attachment>
-	<attachment>
 		night_lights
 		<attachment>
 			nlight
@@ -606,8 +547,6 @@
 		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee12" syncanims="0"/>
 		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee13" syncanims="0"/>
 		<attach a="settlement_small" frombone="ATTACHPOINT" tobone="bone_teepee14" syncanims="0"/>
-		<attach a="outlaw" frombone="ATTACHPOINT" tobone="bone_dogpath_01" syncanims="0"/>
-		<attach a="Outlaw2" frombone="ATTACHPOINT" tobone="bone_dogpath_02" syncanims="0"/>
 		<attach a="polynesian_post" frombone="ATTACHPOINT" tobone="bone_centered" syncanims="0"/>
 		<attach a="pirates_horse" frombone="ATTACHPOINT" tobone="bone_stretcher" syncanims="0"/>
 	</component>

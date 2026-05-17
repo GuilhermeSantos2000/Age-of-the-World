@@ -834,20 +834,6 @@
     <command>unitSetTactic("XP")</command>
   </protounitcommand>
   <protounitcommand>
-    <name>MarketBuy3</name>
-    <command>resourceMarket(-1,"influence",100.0,"gold")</command>
-    <icon>resources\images\icons\command\trade_buy_influence.png</icon>
-    <rollovertextid>19222</rollovertextid>
-    <valuetext>{marketBuy(influence)}</valuetext>
-  </protounitcommand>
-  <protounitcommand>
-    <name>MarketSell3</name>
-    <command>resourceMarket(-1,"influence",-100.0,"gold")</command>
-    <icon>resources\images\icons\command\trade_sell_influence.png</icon>
-    <rollovertextid>19224</rollovertextid>
-    <valuetext>{marketSell(influence)}</valuetext>
-  </protounitcommand>
-  <protounitcommand>
     <name>PirogaAttackTransform</name>
     <icon>resources\images\icons\command\stationarcher.png</icon>
     <command>uiTransformSelectedUnit("PirogaAttack", true, %d)</command>

@@ -2,6 +2,7 @@
 <StringTable>
 <Language name="Spanish">
 	<!--Traducción en español hecha por Innigop-->
+	<string _locid="47123">Permite ciertas mejoras del arsenal europeo en las casas.</string>
 	<string _locid="212002" symbol="cStringResourceNameFame">Contribución a la ceremonia</string>
     <string _locid="212003">Contribución a la ceremonia recolectada</string>
     <string _locid="212004">Tasa de contribución a la ceremonia (por minuto)</string>
@@ -20,16 +21,16 @@
 	<string _locid="103223">Desbloquea mejoras únicas songhai en tu universidad o plantación de argán.</string>
 	<!--string _locid="103159">Desbloquea mejoras hausa únicas en tu universidad o plantación de argán.</string-->
 	<string _locid="103248">Desbloquea mejoras nativas sudanesas en tu monumento o monasterio de montaña.</string>
-	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y plantaciones de algodón más rápido.</string>
-	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y plantaciones de algodón más rápido.</string>
-    <string _locid="47222">Durante el resto del juego, un goteo constante de monedas te enriquece y tus plantaciones o plantaciones de seda son más productivas.</string>
-    <string _locid="47138">Las mejoras de granjas, plantaciones, plantaciones de algodón y pasturas disponibles antes de la Era imperial ahora son gratuitas.</string>
+	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y apiarios más rápido.</string>
+	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y apiarios más rápido.</string>
+    <string _locid="47222">Durante el resto del juego, un goteo constante de monedas te enriquece y tus fincas o plantaciones de seda son más productivas.</string>
+    <string _locid="47138">Las mejoras de granjas, plantaciones, fincas y pasturas disponibles antes de la era imperial ahora son gratuitas.</string>
     <string _locid="110265">Cartas de era:</string>
     <string _locid="69440">Un samurái se reúne en cada castillo o torre.</string>
     <string _locid="101565">Las torres reciben un ataque de cañón y más puntos de resistencia (las torres construidas sobre muros no se beneficiarán del aumento de puntos de resistencia).</string>
     <string _locid="29871">Los puestos de avanzada reciben un ataque de cañón y más puntos de resistencia (los puestos de avanzada construidos sobre muros no se beneficiarán del aumento de puntos de resistencia).</string>
     <string _locid="101232">Envía 2 constructores de palacios y 3 constructores de campamentos. Investiga ciudades fortificadas.</string>
-    <string _locid="112905">Investiga cerámica tonalá, que aumenta el ritmo al que los aldeanos se reúnen en las fincas y los apiarios. Envía arcones de monedas por cada envío enviado hasta ahora en este juego.</string>
+    <string _locid="112905">Investiga cerámica tonalá, que aumenta el ritmo al que los aldeanos recolectan en las fincas y los apiarios. Envía arcones de monedas por cada envío enviado hasta ahora en este juego.</string>
     <string _locid="23600">Guerrero iroqués que lanza hachas de guerra a la batalla.</string>
     <string _locid="23601">Tomahawk iroqués</string>
 	<string _locid="126589">Barracones avanzados</string>
@@ -530,7 +531,7 @@
     <string _locid="599693">Entrena guaycurúes, jaguares y otros animales domesticados por los tupí.</string>
     <string _locid="599694">Artillería coreana de rápido movimiento que dispara cohetes de fuegos artificiales desde una gran distancia.</string>
     <string _locid="599695">Cañón de fuegos artificiales</string>
-    <string _locid="599696">Los aldeanos recolectan monedas de las plantaciones de algodón más rápido.</string>
+    <string _locid="599696">Los aldeanos recolectan monedas de las fincas más rápido.</string>
     <string _locid="599697">Tela decorativa cherokee</string>
     <string _locid="599698">Artesanía textil</string>
     <string _locid="599699">Los cherokee compran la American Railroad Company, lo que permite que los trabajadores ferroviarios se entrenen en la fundición de artillería y sean enviados desde su metrópoli. Además, genera un goteo de monedas según la cantidad de puestos ferroviarios que tengas en el mapa.</string>
@@ -2354,7 +2355,7 @@
         <string _locid="601657">Mejora el daño y los puntos de resistencia de las canoas con estabilizadores, tongiakis y hokule'as.</string>
 		<string _locid="601658">Mejora los puntos de resistencia de las canoas con estabilizadores, tongiakis y hokule'as.</string>
         <string _locid="601659">Mejora el daño y los puntos de resistencia de las canoas con estabilizadores, tongiakis y hokule'as, y los puntos de resistencia de las hare paengas.</string>
-		<string _locid="601660">Choza del barco</string>
+		<string _locid="601660">Choza con muelle</string>
 		<string _locid="601661">AotW-Alaska</string>
 		<string _locid="601662">AotW - Territorios Árticos</string>
         <string _locid="601663">Sociedades de guerreros inuit</string>
@@ -2526,7 +2527,7 @@
         <string _locid="601829">Ganadería benim</string>
 		<string _locid="601830">Desbloquea mejoras únicas benim en tu oja.</string>
         <string _locid="601831">Tecnologías benim</string>
-		<string _locid="601832">Agricultura privada: los aldeanos producen monedas lentamente cuando se reúnen en los campos.</string>
+		<string _locid="601832">Agricultura privada: los aldeanos producen monedas lentamente cuando recolectan en los campos.</string>
         <string _locid="601833">Comercio de pólvora: las tropas de pólvora obtienen un mayor daño en todas sus acciones.</string>
 		<string _locid="601834">Orishas africanos</string>
 		<string _locid="601835">Reduce todos los costos de influencia.</string>
@@ -2652,14 +2653,14 @@
 		<string _locid="601955">Cartografía: aumenta el área de visión de las unidades y edificios.</string>
         <string _locid="601956">Reclamación de tierras: las unidades causan daño adicional contra guerreros nativos, forajidos y mercenarios.</string>		
 		<string _locid="601957">Capitalismo</string>
-		<string _locid="601958">Permite el intercambio de monedas por influencia y viceversa en el mercado ganadero.</string>
+		<string _locid="601958">Todos tus alimentos actuales se intercambian por una cantidad mayor de monedas.</string>
 		<string _locid="601959">Dominio industrial</string>
 		<string _locid="601960">Los aldeanos recogen mucho más rápido de las minas, incluidas las minas de sal marroquíes.</string>
 		<string _locid="601961">Desbloquea la milicia estatal en el palacio.</string>
         <string _locid="601962">Unidades de Estados Unidos</string>
 		<string _locid="601963">Desbloquea mejoras únicas de Estados Unidos en tu plantación de argán.</string>
         <string _locid="601964">Tecnologías de Estados Unidos</string>
-		<string _locid="601965">Capitalismo: Permite el intercambio de monedas por influencia y viceversa en el mercado Ganadero.</string>
+		<string _locid="601965">Capitalismo: Todos tus alimentos actuales se intercambian por una cantidad mayor de monedas.</string>
         <string _locid="601966">Dominio industrial: los aldeanos recogen mucho más rápido de las minas, incluidas las minas de sal marroquíes.</string>
 		<string _locid="601967" symbol="cStringBuyGold">Compra 100 &lt;icon="(32)(resources/images/hud/resource_gold.png)"&gt; con influencia.</string>
         <string _locid="601968" symbol="cStringSellGold">Vende 100 &lt;icon="(32)(resources/images/hud/resource_gold.png)"&gt; por influencia.</string>
@@ -2932,7 +2933,7 @@
         <string _locid="602237">Hogueras de caza</string>
         <string _locid="602238">Envía 2 travois de hoguera y permite a los aldeanos construirlas. Las hogueras atraen animales de caza, aumentan la tasa de recolección de animales cazados cercanos y curan a las unidades inactivas cercanas.</string>
         <string _locid="602239">Telares mejorados</string>
-        <string _locid="602240">Los aldeanos recolectan monedas de las plantaciones de algodón mucho más rápido.</string>
+        <string _locid="602240">Los aldeanos recolectan monedas de las fincas mucho más rápido.</string>
         <string _locid="602241">Hoguera</string>
         <string _locid="602242">Atrae animales de caza, mejora la tasa de recolección de alimento de los animales cazados cercanos y cura a las unidades inactivas cercanas.</string>
         <string _locid="602243">Travois de hoguera</string>
@@ -3341,7 +3342,7 @@
 		<string _locid="602650">Ataque de caza</string>
         <string _locid="602651" symbol="cStringCultureCowboys">Vaqueros</string>
 		<string _locid="602652" symbol="cStringCivNameCowboys">Vaqueros</string>
-        <string _locid="602653" symbol="cStringCivRolloverCowboys">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; forajidos legendarios\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nAvanza de edad al participar en incursiones con su jinete de pinta que torgan cartas únicas. Tienen acceso a su edificio de monedas en la edad colonial, una edad antes a la mayoría de las otras civilizaciones, que se beneficia de actualizaciones mineras periódicas. Sus aldeanos, los peones, son muy efectivos, pero también cuestan oro. Altamente dependiente del oro, pero con bajos costos de alimentos. Se puede asignar al ganado a los ranchos para que gotee oro lentamente mientras engorda.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPistolero, escopetero, owlhoot, domador, tirador fuerte, vaquero, jinete escopetero, bombardero borbón, ametralladora Gatling, vagón de pólvora negra.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nTienda general, rancho, aserradero, salón, mina de carbón, campamento nativo, guarida.\n&lt;color=1.0, 1.0, 0.0&gt;Fortaleza única:&lt;/color&gt;\nFortaleza del cañón\n\nNewman Haynes “Viejo” Clanton y sus hijos llegaron al territorio de Arizona en 1873, donde inicialmente se dedicaron al transporte de mercancías y a la ganadería. En 1878, los Clanton estaban ávidamente involucrados en actividades ilegales. Con el “Viejo” Clanton al mando de la pandilla, los “Cowboys” controlaron el territorio desde Tombstone, Arizona, hasta el Valle Animas de Nuevo México, operando impávidos hasta que el mariscal Virgil Earp comenzó a atacarlos cuando fue elegido. Esto llevó al famoso tiroteo en Corral OK el 26 de octubre de 1881.</string>
+        <string _locid="602653" symbol="cStringCivRolloverCowboys">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; forajidos legendarios\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nAvanza de edad al participar en incursiones con su jinete de pinta que torgan cartas únicas. Tienen acceso a su edificio de monedas en la edad colonial, una edad antes a la mayoría de las otras civilizaciones, que se beneficia de actualizaciones mineras periódicas. Sus aldeanos, los peones, son muy efectivos, pero también cuestan oro. Altamente dependiente del oro, pero con bajos costos de alimentos. Se puede asignar al ganado a los ranchos para que gotee oro lentamente mientras engorda.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPistolero, escopetero, owlhoot, domador, tirador fuerte, vaquero, jinete escopetero, bombardero bourbon, hondero de dinamita, ametralladora Gatling, vagón de pólvora negra.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nTienda general, rancho, aserradero, salón, mina de carbón, campamento nativo, guarida.\n&lt;color=1.0, 1.0, 0.0&gt;Fortaleza única:&lt;/color&gt;\nFortaleza del cañón\n\nNewman Haynes “Viejo Man” Clanton y sus hijos llegaron al territorio de Arizona en 1873, donde inicialmente se dedicaron al transporte de mercancías y a la ganadería. En 1878, los Clanton estaban ávidamente involucrados en actividades ilegales. Con el “Viejo” Clanton al mando de la pandilla, los “Cowboys” controlaron el territorio desde Tombstone, Arizona, hasta el Valle Animas de Nuevo México, operando impávidos hasta que el mariscal Virgil Earp comenzó a atacarlos cuando fue elegido. Esto llevó al famoso tiroteo en OK Corral el 26 de octubre de 1881.</string>
 	    <string _locid="602654">Lápida sepulcral</string>
 	    <string _locid="602655">Mina de carbón</string>
 	    <string _locid="602656">Una mina de carbón que se puede extraer para obtener un suministro infinito de monedas. Limitado a 10 recolectores.</string>
@@ -3437,7 +3438,7 @@
         <string _locid="602746">Caballería a distancia que porta una pistola. Tiene un ataque cargado de largo alcance. Puede desmontar para convertirse en pistolero.</string>
         <string _locid="602747">Owlhoot montado</string>
         <string _locid="602748">Caballería a distancia que inflige daño en un área pequeña. Buena contra la caballería. Puede desmontar en un owlhoot.</string>
-        <string _locid="602749">Cowboy</string>
+        <string _locid="602749">Vaquero</string>
         <string _locid="602750">Caballería a distancia que laza a los enemigos, ralentizándolos. Eficaz contra la caballería. Puede desmontar para convertirse en un domador.</string>
         <string _locid="602751">Jinete con lazo</string>
         <string _locid="602752">Un vagón lleno de pólvora que explota cuando apunta a edificios y causa grandes daños. También tiene un ataque a distancia débil para defenderse de los atacantes.</string>
@@ -4442,7 +4443,7 @@
         <string _locid="603754">Jefe Rojo</string>
         <string _locid="603755">Tu jefe guerrero aprende las formas de guerra de los jefes rojos cherokee, obteniendo un mayor ataque, un mayor alcance y siendo capaz de realizar golpes críticos en los ataques.</string>
         <string _locid="603756">Las rosas cherokees</string>
-        <string _locid="603757">Cura todas las unidades cuando llega este envío y las plantaciones de algodón se vuelven más productivas.</string>
+        <string _locid="603757">Cura todas las unidades cuando llega este envío y las fincas se vuelven más productivas.</string>
         <string _locid="603758">Bravos cherokee</string>
         <string _locid="603759">Envía varios rifles montados cherokee del regimiento cherokee bravo y todos los rifles montados se vuelven más fuertes cuando están en grupos.</string>
         <string _locid="603760">Guerreros de la canoa de arrastre</string>
@@ -5889,12 +5890,12 @@
                 <string _locid="605209">Permite mejoras militares más poderosas en los respectivos edificios de producción militar.</string>
                 <string _locid="605210">Anillo para el pulgar</string>
                 <string _locid="605211">Las unidades de tipo arquero disparan más rápido.</string>
-                <string _locid="605212">Entrena, mejora e investiga mejoras para la infantería cuerpo a cuerpo y de pólvora.</string>
-                <string _locid="605213">Entrena, mejora e investiga mejoras para la caballería cuerpo a cuerpo y con pólvora.</string>
+                <string _locid="605212">Entrena e investiga mejoras para la infantería cuerpo a cuerpo y de pólvora.</string>
+                <string _locid="605213">Entrena e investiga mejoras para la caballería cuerpo a cuerpo y de pólvora.</string>
                 <string _locid="605214">Campo de tiro con arco</string>
-                <string _locid="605215">Entrena, mejora e investiga mejoras para unidades de arqueros.</string>        
+                <string _locid="605215">Entrena e investiga mejoras para unidades con arco.</string>        
                 <string _locid="605216">Arqueros de Cheshire</string>
-                <string _locid="605217">Espada larga con mejor ataque y puntos de resistencia y podrán beneficiarse de las promociones de combate para recibir puntos de resistencia y daño adicionales por cada unidad militar enemiga derrotada.</string>
+                <string _locid="605217">Arqueros de tiro largo con mejor ataque y puntos de resistencia, y ahora podrán beneficiarse de las promociones de combate para recibir puntos de resistencia y daño adicionales por cada unidad militar enemiga derrotada.</string>
                 <string _locid="605218">Arquero de Chesire</string>
                 <string _locid="605219">Arquero de Chesire imperial</string>
                 <string _locid="605220">Arquero de Chesire con mucho mejor ataque y puntos de resistencia.</string>
@@ -6601,7 +6602,7 @@
 		<string _locid="605921">Húsares de la guardia</string>
 		<string _locid="605922">Húsar de la guardia</string>
 		<string _locid="605923">Húsares de la guardia imperiales</string>
-		<string _locid="605924">Húsar de la guardia imperial</string>
+		<string _locid="605924">Húsares de la guardia imperial</string>
 		<string _locid="605925">Húsar de la guardia con mejor ataque y puntos de resistencia.</string>
 		<string _locid="605926">Húsar con mejor ataque y puntos de resistencia y con un aura de escudo.</string>
 		<string _locid="605927">Jutlander real veterano</string>
@@ -6748,8 +6749,38 @@
 		<string _locid="606068" symbol="cStringHighNoonYou">¡El mediodía brilla con fuerza! La posición de tus enemigos te ha sido revelada temporalmente.</string>
 		<string _locid="606069">Artillería a caballo infame</string>
 		<string _locid="606070">Artillería a caballo épica</string>
-
-
+		<string _locid="606071">Chamán</string>
+		<string _locid="606072">Sana a las unidades heridas y puede trabajar en el templo, generando experiencia.</string>
+		<string _locid="606073">EQ. 2 chamanes</string>
+		<string _locid="606074">3 chamanes</string>
+		<string _locid="606075">5 chamanes</string>
+		<string _locid="606076">Apoyo anakena</string>
+		<string _locid="606077">El jefe de los anakena en vía 8 lanceros mata'a y 8 lanzajabalinas mata'a.</string>
+		<string _locid="606078">Apoyo maunga tea-tea</string>
+		<string _locid="606079">El jefe de los maunga tea-tea envía 10 honderos de rocas calientes y les permite entrenarse más rápido.</string>
+		<string _locid="606080">Apoyo hanga roa</string>
+		<string _locid="606081">El jefe de los hanga roa envía 6 balsas de pesca y aumenta la velocidad de recolección de todos tus pesqueros.</string>
+		<string _locid="606082">Apoyo rano raraku Support</string>
+		<string _locid="606083">El jefe de los rano raraku envía 15 matatoas.</string>
+		<string _locid="606084">Apoyo akahanga</string>
+		<string _locid="606085">El jefe de los akahanga envía 12 atqueros de obsidiana.</string>
+		<string _locid="606086">Apoyo orongo</string>
+		<string _locid="606087">El jefe de los orongo envía 4 constructores de campamento y aumenta los puntos de resistencia de todos tus edificios.</string>
+		<string _locid="606088">Apoyo rapa nui del este</string>
+		<string _locid="606089">El jefe de los rapa nui del este te envía 10 aldeanos y te permite tener 20 de población sin la necesidad de construir hare paengas (no aumenta la población total).</string>
+		<string _locid="606090">Apoyo moto nui</string>
+		<string _locid="606091">El jefe de los moto nui envía 17 corredores manu y aumenta el radio de visión de todas tus unidades.</string>
+		<string _locid="606092">Reino de Rapa Nui</string>
+		<string _locid="606093">Sacerdotes de los Marae</string>
+		<string _locid="606094">Aumenta la efectividad de los chamanes asignados en el templo.</string>
+		<string _locid="606095">Canoas con doble casco</string>
+		<string _locid="606096">Aumenta los puntos de resistencia de todos los barcos.</string>
+		<string _locid="606097">Asalte oleante</string>
+		<string _locid="606098">Buques de guerra con mejor ataque.</string>
+		<string _locid="606099">Observación de las estrellas</string>
+		<string _locid="606100">Buques de guerra con mayor velocidad y rango de visión.</string>
+		<string _locid="606101">Buscadores de conchas</string>
+		<string _locid="606102">Envía 8 mercenarios aleatorios.</string>
 		
 			<!--INNIGOP'S VANILLA FIXES-->
 		

@@ -2454,6 +2454,17 @@
   <unit name="Manor">
     <animfile>buildings\british_manor\british_manor.xml</animfile>
   </unit>
+  <unit name="xpMedicineMan">
+    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Influence">1.0000</carrycapacity>
+    <protoaction>
+      <name>Gather</name>
+      <rate type="CommunityPlaza">0.100000</rate>
+	  <rate type="PolynesianCeremonialSite">0.100000</rate>
+    </protoaction>
+  </unit>
   <unit mergeMode='replace' id="1710" name="CommunityPlaza">
     <dbid>2281</dbid>
     <displaynameid>72505</displaynameid>
@@ -14451,9 +14462,6 @@
     <unittype>Military</unittype>
     <unittype>Unit</unittype>
     <unittype>AbstractInfantry</unittype>
-    <sharedselectionunittypes>
-      <unittype>deNatSomaliDarood</unittype>
-    </sharedselectionunittypes>
     <flag>CollidesWithProjectiles</flag>
     <flag>ApplyHandicapTraining</flag>
     <flag>CorpseDecays</flag>
@@ -14465,15 +14473,7 @@
     <command page="10" column="1">Stop</command>
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
-    <tactics>yorubacannoneer.tactics</tactics>
-    <protoaction>
-      <name>ShipAttack</name>
-      <damage>18.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <maxrange>25.000000</maxrange>
-      <rof>3.000000</rof>
-      <damagebonus type="Ship">4.000000</damagebonus>
-    </protoaction>
+    <tactics>abus.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
       <damage>35.000000</damage>
@@ -14506,7 +14506,15 @@
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
       <damagebonus type="AbstractArtillery">2.000000</damagebonus>
-      <damagebonus type="Ship">4.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerHandAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractHeavyInfantry">1.500000</damagebonus>
+      <damagebonus type="AbstractHeavyCavalry">0.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">0.500000</damagebonus>
     </protoaction>
     <protoaction>
       <name>StaggerHandAttack</name>
@@ -14514,17 +14522,6 @@
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
       <damagebonus type="AbstractArtillery">2.000000</damagebonus>
-      <damagebonus type="Ship">4.000000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>StaggerRangedAttack</name>
-      <damage>15.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <minrange>2.000000</minrange>
-      <maxrange>25.000000</maxrange>
-      <rof>3.000000</rof>
-      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
-      <damagebonus type="Ship">4.000000</damagebonus>
     </protoaction>
     <protoaction>
       <name>VolleyHandAttack</name>
@@ -14532,7 +14529,6 @@
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
       <damagebonus type="AbstractArtillery">2.000000</damagebonus>
-      <damagebonus type="Ship">4.000000</damagebonus>
     </protoaction>
     <protoaction>
       <name>VolleyRangedAttack</name>
@@ -21931,6 +21927,12 @@
     <unittype>Economic</unittype>
     <unittype>Building</unittype>
     <tech row="0" page="2" column="0">BigHouseRapaNuy</tech>
+    <tech row="0" page="4" column="0">Caracole</tech>
+    <tech row="0" page="5" column="0">GunnersQuadrant</tech>
+    <tech row="0" page="4" column="1">CavalryCuirass</tech>
+    <tech row="0" page="5" column="1">HeatedShot</tech>
+    <tech row="0" page="1" column="0">InfantryBreastplate</tech>
+    <tech row="0" page="1" column="1">Rifling</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
@@ -28331,27 +28333,28 @@
 	<unittype>AgeUpBuilding</unittype>
 	<unittype>AbstractFarmBuilding</unittype>
     <unittype>AbstractFindOtherEconomicBuilding</unittype>
-	<tech row="0" page="1" column="0">TribalRapaNuyWarGod2</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyWarGod3</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyWarGod4</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyWarGod5</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyGoldGod2</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyGoldGod3</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyGoldGod4</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyGoldGod5</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyWoodGod2</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyWoodGod3</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyWoodGod4</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyWoodGod5</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyFoodGod2</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyFoodGod3</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyFoodGod4</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyFoodGod5</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyUniqueGod2</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyUniqueGod3</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyUniqueGod4</tech>
-    <tech row="0" page="1" column="0">TribalRapaNuyUniqueGod5</tech>
-	<tech row="0" page="2" column="0">BigTemplePenRapaNuy</tech>
+    <train row="0" page="1" column="0">xpMedicineMan</train>
+	<tech row="0" page="1" column="1">TribalRapaNuyWarGod2</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyWarGod3</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyWarGod4</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyWarGod5</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyGoldGod2</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyGoldGod3</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyGoldGod4</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyGoldGod5</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyWoodGod2</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyWoodGod3</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyWoodGod4</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyWoodGod5</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyFoodGod2</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyFoodGod3</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyFoodGod4</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyFoodGod5</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyUniqueGod2</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyUniqueGod3</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyUniqueGod4</tech>
+    <tech row="0" page="1" column="1">TribalRapaNuyUniqueGod5</tech>
+	<tech row="0" page="2" column="1">BigTemplePenRapaNuy</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
@@ -34682,8 +34685,8 @@
     <animfile>units\naval\outrigger_canoe\legendary_canoe.xml</animfile>
     <impacttype>Wood</impacttype>
     <physicsinfo>house</physicsinfo>
-    <icon>resources\art\units\outriggercanoe_icon.png</icon>
-    <portraiticon>resources\art\units\outriggercanoe_portrait.png</portraiticon>
+    <icon>resources\art\units\legendarycanoe_icon.png</icon>
+    <portraiticon>resources\art\units\legendarycanoe_portrait.png</portraiticon>
     <rollovertextid>601618</rollovertextid>
     <shortrollovertextid>43507</shortrollovertextid>
     <initialhitpoints>250.0000</initialhitpoints>
@@ -66569,5 +66572,10 @@
       <rate type="PirateRaid">1.330000</rate>
       <rate type="CowboyRaid">1.330000</rate>
     </protoaction>
+  </unit>
+  <unit id="6812" name="PolynesianShamanIcon">
+    <dbid>10812</dbid>
+    <icon>resources\art\units\polynesianshaman_icon.png</icon>
+    <portraiticon>resources\art\units\polynesianshaman_portrait.png</portraiticon>
   </unit>
 </protomods>

@@ -241,27 +241,6 @@
 			<age>3</age>
 		</card>
 		<card>
-			<name>DEHCREVMXMayaJungleVillages</name>
-			<maxcount>1</maxcount>
-			<level>0</level>
-			<prereqtech>-1</prereqtech>
-			<age>0</age>
-		</card>
-		<card>
-			<name>DEHCREVMXMayaKowojTraditions</name>
-			<maxcount>1</maxcount>
-			<level>0</level>
-			<prereqtech>-1</prereqtech>
-			<age>1</age>
-		</card>
-		<card>
-			<name>DEHCREVMXMayaCeramics</name>
-			<maxcount>1</maxcount>
-			<level>0</level>
-			<prereqtech>-1</prereqtech>
-			<age>0</age>
-		</card>
-		<card>
 			<name>HCShipCoveredWagons</name>
 			<maxcount>1</maxcount>
 			<level>0</level>
@@ -1016,7 +995,7 @@
 			<age>0</age>
 		</card>
 		<card>
-			<name>HCXPOldWaysMuisca</name>
+			<name>HCAotWOldWaysNatives</name>
 			<maxcount>1</maxcount>
 			<level>40</level>
 			<prereqtech>-1</prereqtech>
@@ -1661,7 +1640,7 @@
 			<tech x="4.0" y="1.0">HCStonemasons</tech>
 			<tech x="4.0" y="1.0">HCXPAgrarianWays</tech>
 			<tech x="4.0" y="1.0">HCXPLandGrab</tech>
-			<tech x="4.0" y="1.0">HCXPOldWaysMuisca</tech>
+			<tech x="4.0" y="1.0">HCAotWOldWaysNatives</tech>
 			<tech x="4.0" y="1.0">DEHCMedicineWheels</tech>
 		</obtainabletechs>
 		<activetechs>
@@ -1687,7 +1666,7 @@
 			<tech x="4.0" y="1.0">HCStonemasons</tech>
 			<tech x="4.0" y="1.0">HCXPAgrarianWays</tech>
 			<tech x="4.0" y="1.0">HCXPLandGrab</tech>
-			<tech x="4.0" y="1.0">HCXPOldWaysMuisca</tech>
+			<tech x="4.0" y="1.0">HCAotWOldWaysNatives</tech>
 			<tech x="4.0" y="1.0">DEHCMedicineWheels</tech>
 		</activetechs>
 		<validunits>
