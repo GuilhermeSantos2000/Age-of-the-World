@@ -1953,9 +1953,9 @@
 		<string _locid="601236">Ka'amondosara campeón</string>
 		<string _locid="601237">Ka'amondosara legendario</string>
 		<string _locid="601238">Aumenta el ataque y los puntos de resistencia del ka'amondosara.</string>
-		<string _locid="601239">Pokababá campeón</string>
-		<string _locid="601240">Pokababá legendario</string>
-		<string _locid="601241">Aumenta el ataque y los puntos de resistencia del pokababá.</string>
+		<string _locid="601239">Pokababa campeón</string>
+		<string _locid="601240">Pokababa legendario</string>
+		<string _locid="601241">Aumenta el ataque y los puntos de resistencia del pokababa.</string>
 		<string _locid="601242">Guaycurú de élite</string>
 		<string _locid="601243">Guaycurú campeón</string>
 		<string _locid="601244">Guaycurú legendario</string>
@@ -2766,7 +2766,7 @@
 		<string _locid="602071">Apoyo tupínambá</string>
 		<string _locid="602072">Los tupínambás envían 15 ka'amondosaras y 500 alimentos.</string>
 		<string _locid="602073">Soporte gotoca</string>
-		<string _locid="602074">Los gotoca envían 14 pokababás y aumentan sus puntos de resistencia en un 25%.</string>
+		<string _locid="602074">Los gotoca envían 14 pokababas y aumentan sus puntos de resistencia en un 25%.</string>
 		<string _locid="602075">Apoyo guaianá</string>
 		<string _locid="602076">Los guaianás envían 7 jaguares y 7 otros animales al azar.</string>
 		<string _locid="602077">Soporte tamoio</string>
@@ -3341,7 +3341,7 @@
 		<string _locid="602650">Ataque de caza</string>
         <string _locid="602651" symbol="cStringCultureCowboys">Vaqueros</string>
 		<string _locid="602652" symbol="cStringCivNameCowboys">Vaqueros</string>
-        <string _locid="602653" symbol="cStringCivRolloverCowboys">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; forajidos legendarios\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nAvanza de edad al participar en incursiones con su jinete de pinta que torgan cartas únicas. Tienen acceso a su edificio de monedas en la edad colonial, una edad antes a la mayoría de las otras civilizaciones, que se beneficia de actualizaciones mineras periódicas. Sus aldeanos, los peones, son muy efectivos, pero también cuestan oro. Altamente dependiente del oro, pero con bajos costos de alimentos. Se puede asignar al ganado a los ranchos para que gotee oro lentamente mientras engorda.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPistolero, escopetero, owlhoot, domador, tirador fuerte, vaquero, jinete escopetero, bombardero borbón, ametralladora Gatling, vagón de pólvora negra.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nTienda general, rancho, aserradero, salón, mina de carbón, campamento nativo, guarida.\n&lt;color=1.0, 1.0, 0.0&gt;Fortaleza única:&lt;/color&gt;\nFortaleza del cañón\n\nNewman Haynes “Viejo” Clanton y sus hijos llegaron al territorio de Arizona en 1873, donde inicialmente se dedicaron al transporte de mercancías y a la ganadería. En 1878, los Clanton estaban ávidamente involucrados en actividades ilegales. Con el “Viejo” Clanton al mando de la pandilla, los “Cowboys” controlaron el territorio desde Tombstone, Arizona, hasta el Valle Animas de Nuevo México, operando impávidos hasta que el mariscal Virgil Earp comenzó a atacarlos cuando fue elegido. Esto llevó al famoso tiroteo en Corral OK el 26 de octubre de 1881.</string>
+        <string _locid="602653" symbol="cStringCivRolloverCowboys">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; forajidos legendarios\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nAvanza de edad al participar en incursiones con su jinete de pinta que torgan cartas únicas. Tienen acceso a su edificio de monedas en la edad colonial, una edad antes a la mayoría de las otras civilizaciones, que se beneficia de actualizaciones mineras periódicas. Sus aldeanos, los peones, son muy efectivos, pero también cuestan oro. Altamente dependiente del oro, pero con bajos costos de alimentos. Se puede asignar al ganado a los ranchos para que gotee oro lentamente mientras engorda.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPistolero, escopetero, owlhoot, domador, tirador fuerte, vaquero, jinete escopetero, bombardero bourbon, hondero de dinamita, ametralladora Gatling, vagón de pólvora negra.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nTienda general, rancho, aserradero, salón, mina de carbón, campamento nativo, guarida.\n&lt;color=1.0, 1.0, 0.0&gt;Fortaleza única:&lt;/color&gt;\nFortaleza del cañón\n\nNewman Haynes “Viejo Man” Clanton y sus hijos llegaron al territorio de Arizona en 1873, donde inicialmente se dedicaron al transporte de mercancías y a la ganadería. En 1878, los Clanton estaban ávidamente involucrados en actividades ilegales. Con el “Viejo” Clanton al mando de la pandilla, los “Cowboys” controlaron el territorio desde Tombstone, Arizona, hasta el Valle Animas de Nuevo México, operando impávidos hasta que el mariscal Virgil Earp comenzó a atacarlos cuando fue elegido. Esto llevó al famoso tiroteo en OK Corral el 26 de octubre de 1881.</string>
 	    <string _locid="602654">Lápida sepulcral</string>
 	    <string _locid="602655">Mina de carbón</string>
 	    <string _locid="602656">Una mina de carbón que se puede extraer para obtener un suministro infinito de monedas. Limitado a 10 recolectores.</string>
@@ -3499,7 +3499,7 @@
 		<string _locid="602808">Embarque gratuito</string>
 		<string _locid="602809">Las mejoras de la ruta comercial se vuelven gratuitas.</string>
 		<string _locid="602810">Robo de joyas</string>
-		<string _locid="602811">Disminuye el costo de las mejoras de unidades y de la tienda general.</string>
+		<string _locid="602811">Disminuye el costo de las mejoras de la tienda general, las mejoras tardías de la fortaleza cañón y de los domadores. Además, aumenta sus puntos de resistencia en un 30%.</string>
 		<string _locid="602812">Bandas de forajidos de Sonora</string>
 		<string _locid="602813">Envía un vagón de cantina que puede transformarse en una cantina donde puedes entrenar a forajidos mexicanos que cuestan menos población y permite a los peones construir cantinas.</string>
 		<string _locid="602814">Mineros mexicanos</string>
@@ -3518,7 +3518,7 @@
         <string _locid="602827">Haz una apuesta grande en los juegos en curso en la posada.\n 60% de probabilidad de obtener una caja de recursos grande.\n 20% de probabilidad de obtener una caja de recursos pequeña.\n 20% de probabilidad de no obtener nada.</string>
         <string _locid="602828">Haz una pequeña apuesta en los juegos en curso en la posada.\n 75 % de posibilidades de obtener una caja de recursos pequeña.\n 25 % de posibilidades de obtener una caja de recursos grande.</string>
         <string _locid="602829">Haz una apuesta grande en los juegos en curso en la posada.\n 75 % de posibilidades de obtener una caja de recursos grande.\n 25 % de posibilidades de obtener una caja de recursos pequeña.</string>
-		<string _locid="602830">Contar las cartas</string>
+		<string _locid="602830">Contando cartas</string>
         <string _locid="602831">Elimina la posibilidad de no obtener nada al realizar apuestas en la posada, aumentando las posibilidades de obtener mayores recompensas.</string>
 		<string _locid="602832">Baraja trucada</string>
         <string _locid="602833">Puedes apostar por recursos específicos en la posada, pero tienes una probabilidad ligeramente mayor de no obtener nada. Desactiva la investigación de contar las cartas.</string>
@@ -6190,7 +6190,7 @@
                 <string _locid="605510">Maroon campeón</string>
                 <string _locid="605511">Maroon legendario</string>
                 <string _locid="605512">Guerrero con cerbatana</string>
-				<string _locid="605513">Arquero ombú</string>
+				<string _locid="605513">Blackwood Archer</string>
 		<string _locid="605514">Piragua</string>
 		<string _locid="605515">BAR Piragua</string>
         <string _locid="605516">Barco pesquero rápido que obtiene alimento de los peces o monedas de las ballenas.</string>
@@ -6601,7 +6601,7 @@
 		<string _locid="605921">Húsares de la guardia</string>
 		<string _locid="605922">Húsar de la guardia</string>
 		<string _locid="605923">Húsares de la guardia imperiales</string>
-		<string _locid="605924">Húsar de la guardia imperial</string>
+		<string _locid="605924">Húsares de la guardia imperial</string>
 		<string _locid="605925">Húsar de la guardia con mejor ataque y puntos de resistencia.</string>
 		<string _locid="605926">Húsar con mejor ataque y puntos de resistencia y con un aura de escudo.</string>
 		<string _locid="605927">Jutlander real veterano</string>
@@ -6675,11 +6675,11 @@
         <string _locid="605995">Reformas danesas</string>
         <string _locid="605996">Otorga a tu iglesia mejoras únicas danesas.</string>
         <string _locid="605997">Rigsrådet</string>
-        <string _locid="605998">Envía 13 unidades aleatorias danesas, suecas y noruegas.</string>
+        <string _locid="605998">Incluye 13 unidades aleatorias danesas, suecas y noruegas.</string>
         <string _locid="605999">La disputa del conde</string>
         <string _locid="606000">Envía 8 cazadores reales y 8 mosqueteros del norte.</string>
         <string _locid="606001">Duque de Holstein</string>
-        <string _locid="606002">Envía 10 lansquenetes.</string>
+        <string _locid="606002">Envía 10 landsknecht.</string>
         <string _locid="606003">Armada con daño extra</string>
         <string _locid="606004">Armada con más puntos de resistencia</string>
         <string _locid="606005">EQ. Caza de ballenas en el Atlántico Norte</string>
@@ -6736,20 +6736,11 @@
         <string _locid="606056">Cuando esta carta llegue, revela la ubicación de los enemigos durante 20 segundos.</string>
         <string _locid="606057">Fortificaciones del Outback</string>
         <string _locid="606058">Los puestos avanzados y las fortalezas del cañón se construyen antes, y te permite tener una fortaleza del cañón adicional.</string>
-		<string _locid="606059">Casinos indios</string>
-        <string _locid="606060">Las técnicas de "baraja trucada" y "contar las cartas" están disponibles una edad antes en la fortaleza del cañón y son más baratas.</string>
-		<string _locid="606061">Contratar bandidos</string>
-		<string _locid="606062">Contratar desperados</string>
-		<string _locid="606063">Contratar cuatreros</string>
-		<string _locid="606064">Vagón de asalto (sólo IA)</string>
-		<string _locid="606065">Se transforma en un asalto, sólo disponible para jugadores IA.</string>
-		<string _locid="606066" symbol="cStringHighNoonEnemy">¡El mediodía brilla con fuerza! ¡Tu posición ha sido revelada temporalmente a %s!</string>
-		<string _locid="606067" symbol="cStringHighNoonTeammate">¡El mediodía brilla con fuerza! La posición de tus enemigos fue revelada temporalmente a %s.</string>
-		<string _locid="606068" symbol="cStringHighNoonYou">¡El mediodía brilla con fuerza! La posición de tus enemigos te ha sido revelada temporalmente.</string>
-		<string _locid="606069">Artillería a caballo infame</string>
-		<string _locid="606070">Artillería a caballo épica</string>
-
-
+        <string _locid="606060">Casinos indios</string>
+        <string _locid="606061">Las técnicas de "baraja trucada" y "contar las cartas" están disponibles una edad antes en la fortaleza del cañón.</string>
+		<string _locid="606062">Contratar bandidos</string>
+		<string _locid="606063">Contratar desperados</string>
+		<string _locid="606064">Contratar cuatreros</string>
 		
 			<!--INNIGOP'S VANILLA FIXES-->
 		

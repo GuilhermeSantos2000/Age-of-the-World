@@ -2,6 +2,7 @@
 <StringTable>
 <Language name="English">
 	
+    <string _locid="47123">Enables certain European Arsenal improvements in your houses.</string>
 	<string _locid="212002" symbol="cStringResourceNameFame">Ceremony Contribution</string>
     <string _locid="212003">Ceremony Contribution Collected</string>
     <string _locid="212004">Ceremony Contribution gather rate (per minute)</string>
@@ -19,10 +20,10 @@
 	<string _locid="103091">Unlocks unique British improvements at your University, Ikhanda or Argan Plantation.</string>
 	<string _locid="103223">Unlocks unique Songhai improvements at your University or Argan Plantation.</string>
 	<string _locid="103248">Unlocks native Sudanese improvements at your Mountain Monastery or Monument.</string>
-	<string _locid="35379">Villagers gather Coin from Estates, Rice Paddies and Cotton Plantations faster.</string>
-	<string _locid="35379">Villagers gather Coin from Estates, Rice Paddies and Cotton Plantations faster.</string>
+	<string _locid="35379">Villagers gather Coin from Estates, Rice Paddies and Apiaries faster.</string>
+	<string _locid="35379">Villagers gather Coin from Estates, Rice Paddies and Apiaries faster.</string>
     <string _locid="47222">For the rest of the game, a steady trickle of Coin enriches you, and your Estates or Silk Plantations are more productive.</string>
-    <string _locid="47138">Farm, Estate, Cotton Plantation and Pasture upgrades available before the Imperial Age are now free.</string>
+    <string _locid="47138">Farm, Estate, Pasture and Vegetable Patch upgrades available before the Imperial Age are now free.</string>
     <string _locid="110265">Age-Up Cards:</string>
     <string _locid="69440">A Samurai musters at every Castle or Tower.</string>
     <string _locid="101565">Towers get a cannon attack and more hitpoints (Towers built on walls will not benefit from the hitpoints increase).</string>
@@ -2651,14 +2652,14 @@
 		<string _locid="601955">Cartography: Increases unit and building line of sight.</string>
         <string _locid="601956">Land Claim: Units deal extra damage against native warriors, outlaws and mercenaries.</string>		
 		<string _locid="601957">Capitalism</string>
-		<string _locid="601958">Allows the exchange of Coin for Influence and vice-versa at the Livestock Market.</string>
+		<string _locid="601958">All of your current Food is exchanged for a greater amount of Coin.</string>
 		<string _locid="601959">Industrial Dominance</string>
 		<string _locid="601960">Villagers gather from Mines, including Moroccan Salt Mines, much faster.</string>
 		<string _locid="601961">Unlocks State Militia at the Palace.</string>
         <string _locid="601962">United States Units</string>
 		<string _locid="601963">Unlocks unique United States improvements at your Argan Plantation.</string>
         <string _locid="601964">United States Technologies</string>
-		<string _locid="601965">Capitalism: Allows the exchange of Coin for Influence and vice-versa at the Livestock Market.</string>
+		<string _locid="601965">Capitalism: All of your current Food is exchanged for a greater amount of Coin.</string>
         <string _locid="601966">Industrial Dominance: Villagers gather from Mines, including Moroccan Salt Mines, much faster.</string>
 		<string _locid="601967" symbol="cStringBuyGold">Buy 100 &lt;icon="(32)(resources/images/hud/resource_gold.png)"&gt; with Influence.</string>
         <string _locid="601968" symbol="cStringSellGold">Sell 100 &lt;icon="(32)(resources/images/hud/resource_gold.png)"&gt; for Influence.</string>
@@ -6747,6 +6748,38 @@
 		<string _locid="606068" symbol="cStringHighNoonYou">The High Noon shines bright! Your enemies' position has been temporarily revealed to you.</string>
 		<string _locid="606069">Infamous Horse Artillery</string>
 		<string _locid="606070">Epic Horse Artillery</string>
+		<string _locid="606071">Shaman</string>
+		<string _locid="606072">Heals injured units and can work at the Temple, generating XP in the process.</string>
+		<string _locid="606073">TEAM 2 Shamans</string>
+		<string _locid="606074">3 Shamans</string>
+		<string _locid="606075">5 Shamans</string>
+		<string _locid="606076">Anakena Support</string>
+		<string _locid="606077">The chief of Anakena sends 8 Mata'a Spearman and 8 Mata'a Spear Throwers.</string>
+		<string _locid="606078">Maunga Tea-Tea Support</string>
+		<string _locid="606079">The chief of Maunga Tea-Tea sends 10 Hot Rock Slingers and allows them to be trained faster.</string>
+		<string _locid="606080">Hanga Roa Support</string>
+		<string _locid="606081">The chief of Hanga Roa sends 6 Fishing Rafts and increases the gather rates of all your fishing ships.</string>
+		<string _locid="606082">Rano Raraku Support</string>
+		<string _locid="606083">The chief of Rano Raraku sends 15 Matatoas.</string>
+		<string _locid="606084">Akahanga Support</string>
+		<string _locid="606085">The chief of Akahanga sends 12 Obsidian Archers.</string>
+		<string _locid="606086">Orongo Support</string>
+		<string _locid="606087">The chief of the Orongo Village sends 4 Camp Builders and increases the hitpoints of your buildings.</string>
+		<string _locid="606088">Eastern Rapa Nui Support</string>
+		<string _locid="606089">The chief of Eastern Rapa Nui sends 10 Villagers and allows you to support 20 population without the need for Hare Paengas or Town Centers (total population is not increased).</string>
+		<string _locid="606090">Moto Nui Support</string>
+		<string _locid="606091">The chief of Moto Nui sends 17 Manu Runners and increases the line of sight of all your units.</string>
+		<string _locid="606092">Kingdom of Rapa Nui</string>
+		<string _locid="606093">Priests of the Marae</string>
+		<string _locid="606094">Improves the effectiveness of Shamans tasked to the Temple.</string>
+		<string _locid="606095">Double-Hulled Canoes</string>
+		<string _locid="606096">Increases the hitpoints of all ships.</string>
+		<string _locid="606097">Tidal Assault</string>
+		<string _locid="606098">All warships damage increased.</string>
+		<string _locid="606099">Wayfinding Stars</string>
+		<string _locid="606100">All Warships speed and line of sight increased.</string>
+		<string _locid="606101">Beachcombers</string>
+		<string _locid="606102">Ships 8 random mercenaries.</string>
 		
 	
 </Language>

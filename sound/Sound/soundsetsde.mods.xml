@@ -1560,27 +1560,43 @@
     </sound>
   </soundset>
   <soundset name="RapaNuiChiefSelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\RapaNui\RapaNuiMilitarySelect1.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefSelect1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\RapaNui\RapaNuiMilitarySelect2.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefSelect2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\RapaNui\RapaNuiMilitarySelect3.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefSelect3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="RapaNuiChiefAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\RapaNui\RapaNuiMilitaryOrder1.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefMove1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\RapaNui\RapaNuiMilitaryOrder2.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefMove2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\RapaNui\RapaNuiMilitaryOrder3.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefMove3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="RapaNuiChiefAttack" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\RapaNui\RapaNuiMilitaryAttack1.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefAttack1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\RapaNui\RapaNuiMilitaryAttack2.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefAttack2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\RapaNui\RapaNuiMilitaryAttack3.wav" volume="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiChiefAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RapaNuiPriestSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiPriestSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\RapaNui\RapaNuiPriestSelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\RapaNui\RapaNuiPriestSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RapaNuiPriestAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\RapaNui\RapaNuiPriestOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\RapaNui\RapaNuiPriestOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\RapaNui\RapaNuiPriestOrder3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="CharruaVillagerMaleSelect" volume="1.0000" maxnum="4" distance="1.0000">

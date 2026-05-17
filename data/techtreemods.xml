@@ -2400,6 +2400,26 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">NativeEmbassy</target>
       </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">xpMedicineMan</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">xpMedicineMan</target>
+      </effect>
+      <effect type="Data" action="AutoGatherXP" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">xpMedicineMan</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="xpMedicineMan" relativity="Absolute">
+        <target type="ProtoUnit">PolynesianShamanIcon</target>
+      </effect>
+      <effect type="SetName" proto="xpMedicineMan" culture="none" newname="606071" newrollover="606072">
+      </effect>
+      <effect type="Data" amount="75.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="ProtoUnit">xpMedicineMan</target>
+      </effect>
+      <effect type="Data" amount="75.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="ProtoUnit">xpMedicineMan</target>
+      </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">PolynesianLivestockPen</target>
       </effect>
@@ -20268,7 +20288,7 @@
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\MightyInsuksuk.png</icon>
-    <rollovertextid>601651</rollovertextid>
+    <rollovertextid>6015651</rollovertextid>
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
@@ -22821,11 +22841,7 @@
 	<rollovertextid>601958</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
-      <effect type="CommandAdd" command="MarketBuy3" page="7" column="2">
-        <target type="ProtoUnit">MoroccanMarket</target>
-      </effect>
-	  <effect type="CommandAdd" command="MarketSell3" page="7" column="3">
-        <target type="ProtoUnit">MoroccanMarket</target>
+      <effect type="ResourceExchange" multiplier="1.25" toresource="Gold" fromresource="Food">
       </effect>
 	</effects>
   </tech>
@@ -32165,7 +32181,7 @@
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\Chainmail.png</icon>
-    <rollovertextid>604308</rollovertextid>
+    <rollovertextid>6043058</rollovertextid>
     <flag>CountsTowardMilitaryScore</flag>
     <flag>UpgradeTech</flag>
     <prereqs>
@@ -39701,7 +39717,7 @@
     <cost resourcetype="Food">800.0000</cost>
     <researchpoints>90.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_ii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage2.png</icon>
     <rollovertextid>601541</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39726,7 +39742,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>105.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage3.png</icon>
     <rollovertextid>601542</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39750,7 +39766,7 @@
     <cost resourcetype="Gold">1200.0000</cost>
     <researchpoints>90.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <icon>resources\images\icons\techs\polynesianage4.png</icon>
     <rollovertextid>601543</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39773,7 +39789,7 @@
     <cost resourcetype="Gold">4000.0000</cost>
     <researchpoints>90.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_v.png</icon>
+    <icon>resources\images\icons\techs\polynesianage5.png</icon>
     <rollovertextid>601544</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39794,7 +39810,7 @@
     <cost resourcetype="Food">800.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_ii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage2.png</icon>
     <rollovertextid>601545</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39819,7 +39835,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage3.png</icon>
     <rollovertextid>601546</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39843,7 +39859,7 @@
     <cost resourcetype="Gold">1200.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <icon>resources\images\icons\techs\polynesianage4.png</icon>
     <rollovertextid>601547</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39866,7 +39882,7 @@
     <cost resourcetype="Gold">4000.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_v.png</icon>
+    <icon>resources\images\icons\techs\polynesianage5.png</icon>
     <rollovertextid>601548</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39887,7 +39903,7 @@
     <cost resourcetype="Food">800.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_ii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage2.png</icon>
     <rollovertextid>599599</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39912,7 +39928,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage3.png</icon>
     <rollovertextid>599598</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39936,7 +39952,7 @@
     <cost resourcetype="Gold">1200.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <icon>resources\images\icons\techs\polynesianage4.png</icon>
     <rollovertextid>599597</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39959,7 +39975,7 @@
     <cost resourcetype="Gold">4000.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_v.png</icon>
+    <icon>resources\images\icons\techs\polynesianage5.png</icon>
     <rollovertextid>599596</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -39980,7 +39996,7 @@
     <cost resourcetype="Food">800.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_ii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage2.png</icon>
     <rollovertextid>599595</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -40009,7 +40025,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage3.png</icon>
     <rollovertextid>599594</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -40037,7 +40053,7 @@
     <cost resourcetype="Gold">1200.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <icon>resources\images\icons\techs\polynesianage4.png</icon>
     <rollovertextid>599593</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -40064,7 +40080,7 @@
     <cost resourcetype="Gold">4000.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_v.png</icon>
+    <icon>resources\images\icons\techs\polynesianage5.png</icon>
     <rollovertextid>599592</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -40089,7 +40105,7 @@
     <cost resourcetype="Food">800.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_ii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage2.png</icon>
     <rollovertextid>600631</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -40115,7 +40131,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <icon>resources\images\icons\techs\polynesianage3.png</icon>
     <rollovertextid>600632</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -40144,7 +40160,7 @@
     <cost resourcetype="Gold">1200.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <icon>resources\images\icons\techs\polynesianage4.png</icon>
     <rollovertextid>600633</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -40172,7 +40188,7 @@
     <cost resourcetype="Gold">4000.0000</cost>
     <researchpoints>145.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_v.png</icon>
+    <icon>resources\images\icons\techs\polynesianage5.png</icon>
     <rollovertextid>600634</rollovertextid>
     <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
@@ -57557,7 +57573,7 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCXPOldWaysCherokee" type="Normal">
+  <tech name="HCAotWOldWaysNatives" type="Normal">
     <dbid>950575</dbid>
     <displaynameid>46932</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -57568,67 +57584,16 @@
     <flag>HomeCity</flag>
     <flag>DEHideAdvancedRollover</flag>
     <effects>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigArtilleryFoundryCherokee</target>
-      </effect>
       <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigArtilleryFoundryCherokee</target>
+        <target type="techWithFlag">NativeDance</target>
       </effect>
       <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigWarSettlementCherokee</target>
+        <target type="techWithFlag">NativeDance</target>
       </effect>
       <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigWarSettlementCherokee</target>
+        <target type="techWithFlag">NativeDance</target>
       </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigCorralCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="TextOutput">46934</effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigPlantationCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigPlantationCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigFarmCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigFarmCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigHouseCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigHouseCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigCherokeeRaidingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigCherokeeRaidingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigCherokeeScoutingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">DEBigTribalMarketplaceCoopHaudenosaunee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">DEBigTribalMarketplaceCoopHaudenosaunee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">deBigEmbassyGunRunning</target>
-      </effect>
+      <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   <tech name="HCCherokeeBisonSpirit" type="Normal">
@@ -58382,80 +58347,6 @@
         </target>
       </effect>
       <effect type="TextOutput">69790</effect>
-    </effects>
-  </tech>
-  <tech name="HCXPOldWaysCharrua" type="Normal">
-    <dbid>950618</dbid>
-    <displaynameid>46932</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\native\Old_Ways.png</icon>
-    <rollovertextid>46933</rollovertextid>
-    <flag>HomeCity</flag>
-    <flag>DEHideAdvancedRollover</flag>
-    <effects>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigArtilleryFoundryCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigArtilleryFoundryCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigWarSettlementCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigWarSettlementCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigCorralCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="TextOutput">46934</effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigPlantationCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigPlantationCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigFarmCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigFarmCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigHouseCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigHouseCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigCherokeeRaidingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigCherokeeRaidingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigCherokeeScoutingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">DEBigTribalMarketplaceCoopHaudenosaunee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">DEBigTribalMarketplaceCoopHaudenosaunee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">deBigEmbassyGunRunning</target>
-      </effect>
     </effects>
   </tech>
   <tech name="HCSilversmithCharrua" type="Normal">
@@ -64922,7 +64813,7 @@
   </tech>
   <tech name="HCSeminoleMaroonAlliesRepeat" type="Normal">
     <dbid>950932</dbid>
-    <displaynameid>603898</displaynameid>
+    <displaynameid>6038968</displaynameid>
     <cost resourcetype="Gold">1000.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>60.0000</researchpoints>
@@ -76445,81 +76336,6 @@
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
-  <tech name="HCXPOldWaysMuisca" type="Normal">
-    <dbid>105404</dbid>
-    <displaynameid>46932</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\native\Old_Ways.png</icon>
-    <rollovertextid>46933</rollovertextid>
-    <flag>HomeCity</flag>
-    <flag>DEHideAdvancedRollover</flag>
-    <effects>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigArtilleryFoundryCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigArtilleryFoundryCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigWarSettlementCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigWarSettlementCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigCorralCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigMarketCherokee</target>
-      </effect>
-      <effect type="TextOutput">46934</effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigPlantationCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigPlantationCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigFarmCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigFarmCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">BigHouseCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigHouseCherokee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">BigCherokeeRaidingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigCherokeeRaidingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">BigCherokeeScoutingParty</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">DEBigTribalMarketplaceCoopHaudenosaunee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">DEBigTribalMarketplaceCoopHaudenosaunee</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">deBigEmbassyGunRunning</target>
-      </effect>
-      <effect type="TextOutputTechName">110130</effect>
-    </effects>
-  </tech>
   <tech name="HCMuiscaPascaRaft" type="Normal">
     <dbid>105405</dbid>
     <displaynameid>605810</displaynameid>
@@ -77963,6 +77779,367 @@
         <target type="Player">
         </target>
       </effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansShipShamansTeam" type="Normal">
+    <dbid>105478</dbid>
+    <displaynameid>606073</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\TEAM_PolynesianShaman.png</icon>
+    <flag>HomeCity</flag>
+    <flag>TeamTech</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="xpMedicineMan" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansShipShamans1" type="Normal">
+    <dbid>105479</dbid>
+    <displaynameid>606074</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\polynesianshaman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="xpMedicineMan" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansShipShamans2" type="Normal">
+    <dbid>105480</dbid>
+    <displaynameid>606075</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\polynesianshaman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="xpMedicineMan" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRapaNuyAnakenaSupport" type="Normal">
+    <dbid>105481</dbid>
+    <displaynameid>606076</displaynameid>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+	<rollovertextid>606077</rollovertextid>
+    <icon>resources\images\icons\techs\RapaNuyAnakenaSupport.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="GreenJavelineer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="RapaNuyLasher" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRapaNuyMaungaTeaTeaSupport" type="Normal">
+    <dbid>105482</dbid>
+    <displaynameid>606078</displaynameid>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+	<rollovertextid>606079</rollovertextid>
+    <icon>resources\art\units\hotrockslinger_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="FireArcher" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="TrainPoints" relativity="Percent">
+        <target type="ProtoUnit">FireArcher</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRapaNuyHangaRoaSupport" type="Normal">
+    <dbid>105483</dbid>
+    <displaynameid>606080</displaynameid>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+	<rollovertextid>606081</rollovertextid>
+    <icon>resources\art\units\fishingraft_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="FishingRaft" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="AbstractFish" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractFishingBoat</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="AbstractWhale" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractFishingBoat</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRapaNuyRanoRarakuSupport" type="Normal">
+    <dbid>105484</dbid>
+    <displaynameid>606082</displaynameid>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+	<rollovertextid>606083</rollovertextid>
+    <icon>resources\art\units\matatoa_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="ShieldWarrior" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRapaNuyAkahangaSupport" type="Normal">
+    <dbid>105485</dbid>
+    <displaynameid>606084</displaynameid>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+	<rollovertextid>606085</rollovertextid>
+    <icon>resources\art\units\obsidianarcher_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="PoisonBlowgunner" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRapaNuyOrongoSupport" type="Normal">
+    <dbid>105486</dbid>
+    <displaynameid>606086</displaynameid>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+	<rollovertextid>606087</rollovertextid>
+    <icon>resources\art\units\trade\travois_icon_64.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="RapaNuyCampTravois" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Building</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRapaNuyEasternRapaNuiSupport" type="Normal">
+    <dbid>105487</dbid>
+    <displaynameid>606088</displaynameid>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+	<rollovertextid>606089</rollovertextid>
+    <icon>resources\art\units\rapanuyvillager_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="SettlerNative" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="20.00" subtype="PopulationCap" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRapaNuyMotoNuiSupport" type="Normal">
+    <dbid>105488</dbid>
+    <displaynameid>606090</displaynameid>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+	<rollovertextid>606091</rollovertextid>
+    <icon>resources\art\units\manurunner_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="17.00" subtype="FreeHomeCityUnit" unittype="ManuRunner" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="3.00" subtype="LOS" relativity="Absolute">
+        <target type="ProtoUnit">EconomicUnit</target>
+      </effect>
+      <effect type="Data" amount="3.00" subtype="LOS" relativity="Absolute">
+        <target type="ProtoUnit">Military</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>  
+  <tech name="HCRapaNuyKingdom" type="Normal">
+    <dbid>105489</dbid>
+    <displaynameid>606092</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RapaNuyKingdom.png</icon>
+    <rollovertextid>47181</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCAotWMapucheClubmanAllies1</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCAotWMapucheClubmanAllies1</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCAotWMapucheClubmanAlliesRepeat</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCAotWMapucheBolasRiderAllies1</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCAotWMapucheBolasRiderAllies2</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCAotWMapucheBolasRiderAlliesRepeat</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCRapaNuyAnakenaSupport</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCRapaNuyMaungaTeaTeaSupport</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCRapaNuyHangaRoaSupport</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCRapaNuyRanoRarakuSupport</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCRapaNuyAkahangaSupport</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCRapaNuyOrongoSupport</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCRapaNuyEasternRapaNuiSupport</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCRapaNuyMotoNuiSupport</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCXPBuccaneers</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCXPBuccaneers2</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansPriestsOfTheMarae" type="Normal">
+    <dbid>105490</dbid>
+    <displaynameid>606093</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\PolynesiansPriestsOfTheMarae.png</icon>
+    <rollovertextid>606094</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="Gather" amount="1.35" subtype="WorkRate" unittype="PolynesianCeremonialSite" relativity="BasePercent">
+        <target type="ProtoUnit">xpMedicineMan</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansDoubleHulledCanoes" type="Normal">
+    <dbid>105491</dbid>
+    <displaynameid>606095</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\PolynesiansDoubleHulledCanoes.png</icon>
+    <rollovertextid>606096</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Ship</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansTidalAssault" type="Normal">
+    <dbid>105492</dbid>
+    <displaynameid>606097</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\PolynesiansTidalAssault.png</icon>
+    <rollovertextid>606098</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWarShip</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansWayfindingStars" type="Normal">
+    <dbid>105493</dbid>
+    <displaynameid>606099</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\PolynesiansWayfindingStars.png</icon>
+    <rollovertextid>606100</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="LOS" relativity="Absolute">
+        <target type="ProtoUnit">AbstractWarShip</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="MaximumVelocity" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWarship</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansBeachcombers" type="Normal">
+    <dbid>105494</dbid>
+    <displaynameid>606101</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\PolynesiansBeachcombers.png</icon>
+    <rollovertextid>606102</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnitRandom" unittype="LogicalTypePickableMercOutlaw" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   <tech name="ColonializePirates" type="Normal">
@@ -80610,6 +80787,12 @@
       <effect mergeMode="add" type="Data" amount="0.25" subtype="BuildPoints" relativity="Percent">
         <target type="ProtoUnit">CowboyRanch</target>
       </effect>
+	  <effect mergeMode="add" type="Data" amount="0.60" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="ProtoUnit">RapaNuyVegetablePatch</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.25" subtype="BuildPoints" relativity="Percent">
+        <target type="ProtoUnit">RapaNuyVegetablePatch</target>
+      </effect>
     </effects>
   </tech>
   <tech name="HCXPAgrarianWays">
@@ -80661,6 +80844,60 @@
       </effect>
       <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
         <target type="Tech">CalusaJewelryMaking</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">CeremonyOfMakeMake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">CeremonyOfMakeMake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">CelebrationOfMakeMake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">CelebrationOfMakeMake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">FestivalOfMakeMake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">FestivalOfMakeMake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">CeremonyOfUoke</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">CeremonyOfUoke</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">CelebrationOfUoke</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">CelebrationOfUoke</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">FestivalOfUoke</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">FestivalOfUoke</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">CeremonyOfMananaTake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">CeremonyOfMananaTake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">CelebrationOfMananaTake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">CelebrationOfMananaTake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">FestivalOfMananaTake</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">FestivalOfMananaTake</target>
       </effect>
     </effects>
   </tech>
