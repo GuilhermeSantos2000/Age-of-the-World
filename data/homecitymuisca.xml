@@ -1548,7 +1548,7 @@
 		<widescreencamera>muisca\muisca_homecity_cathedral_widescreencamera.cam</widescreencamera>
 		<unlocklevel>0</unlocklevel>
 		<portrait>homecity\buildings_west\cathedral_icon</portrait>
-		<displaynamestringid>605861</displaynamestringid>
+		<displaynamestringid>43801</displaynamestringid>
 		<rolloverstringid>25538</rolloverstringid>
 		<obtainabletechs>
 			<tech x="0.7" y="1.0">HCNativeLore</tech>
