@@ -20,21 +20,21 @@
 	<string _locid="103223">Desbloquea mejoras únicas songhai en tu universidad o plantación de argán.</string>
 	<!--string _locid="103159">Desbloquea mejoras hausa únicas en tu universidad o plantación de argán.</string-->
 	<string _locid="103248">Desbloquea mejoras nativas sudanesas en tu monumento o monasterio de montaña.</string>
-	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y plantaciones de algodón más rápido.</string>
-	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y plantaciones de algodón más rápido.</string>
-    <string _locid="47222">Durante el resto del juego, un goteo constante de monedas te enriquece y tus plantaciones o plantaciones de seda son más productivas.</string>
-    <string _locid="47138">Las mejoras de granjas, plantaciones, plantaciones de algodón y pasturas disponibles antes de la Era imperial ahora son gratuitas.</string>
+	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y apiarios más rápido.</string>
+	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y apiarios más rápido.</string>
+    <string _locid="47222">Durante el resto del juego, un goteo constante de monedas te enriquece y tus fincas son más productivas.</string>
+    <string _locid="47138">Las mejoras de granjas, fincas, manavai y pasturas disponibles antes de la Era imperial ahora son gratuitas.</string>
     <string _locid="110265">Cartas de era:</string>
     <string _locid="69440">Un samurái se reúne en cada castillo o torre.</string>
     <string _locid="101565">Las torres reciben un ataque de cañón y más puntos de resistencia (las torres construidas sobre muros no se beneficiarán del aumento de puntos de resistencia).</string>
     <string _locid="29871">Los puestos de avanzada reciben un ataque de cañón y más puntos de resistencia (los puestos de avanzada construidos sobre muros no se beneficiarán del aumento de puntos de resistencia).</string>
     <string _locid="101232">Envía 2 constructores de palacios y 3 constructores de campamentos. Investiga ciudades fortificadas.</string>
-    <string _locid="112905">Investiga cerámica tonalá, que aumenta el ritmo al que los aldeanos se reúnen en las fincas y los apiarios. Envía arcones de monedas por cada envío enviado hasta ahora en este juego.</string>
+    <string _locid="112905">Investiga cerámica tonalá, que aumenta el ritmo al que los aldeanos recolectan de las fincas y los apiarios. Envía arcones de monedas por cada envío enviado hasta ahora en este juego.</string>
     <string _locid="23600">Guerrero iroqués que lanza hachas de guerra a la batalla.</string>
     <string _locid="23601">Tomahawk iroqués</string>
 	<string _locid="126589">Barracones avanzados</string>
     <string _locid="126590">Los barracones con mayor límite de construcción. Además, aumenta velocidad de entrenamiento e investigación de los barracones.</string>
-	<string _locid="113168">Los salteadores y la infantería cruzob se vuelven más fuertes al pelear cerca de recursos naturales (árboles, minas, animales de caza, etc.).</string>
+	<string _locid="113168">Los salteadores y la infantería cruzo'ob se vuelven más fuertes al pelear cerca de recursos naturales (árboles, minas, animales de caza, etc.).</string>
 	<string _locid="43828">Cura a las unidades heridas y puede trabajar en los recintos ceremoniales.</string>
     <string _locid="43964">Asigna aldeanos al recinto ceremonial para realizar poderosas ceremonias.</string>
     <string _locid="43965">Recinto ceremonial</string>
@@ -438,7 +438,7 @@
     <string _locid="599598">6 arqueros de obsidiana\n \nPoder divino: Bendición de la creación: reduce temporalmente el tiempo de entrenamiento de tus unidades militares terrestres en un 35 %.</string>
     <string _locid="599599">3 arqueros de obsidiana\n \nPoder divino: Bendición de la creación: reduce temporalmente el tiempo de entrenamiento de tus unidades militares terrestres en un 25 %.</string>
     <string _locid="599600" symbol="cStringCivNameRapaNui">Rapa Nui</string>
-    <string _locid="599601" symbol="cStringCivRolloverRapaNui">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; polinesia\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nLas civilizaciones polinesias avanzan de edad seleccionando una deidad diferente en cada época en el templo, convirtiéndose en el templo de dicha deidad y desbloqueando un poder divino único. Cada civilización también tiene una estatua distintiva que proporciona una variedad de efectos. En el caso de rapa nui, estas estatuas son moais.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\n lancero mata'a, arquero de obsidiana, lanzallamas mata'a, tomatal, corredor manu, lanzador de rocas calientes, ariete llameante, honda gigante.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nHare paenga, huerto, kahus de asedio.\n&lt;color=1.0, 1.0, 0.0&gt;Estatua única:&lt;/color&gt;\nMoai\n\nLos rapa nui son los pueblos polinesios indígenas de la Isla de Pascua. Hotu Matuꞌa condujo a su pueblo desde Hiva y luego desembarcó en la playa de Anakena, donde se extendieron por toda la isla, la subdividieron entre clanes que afirmaban ser descendientes de sus hijos y vivieron durante más de mil años en su aislada isla de origen en el extremo sureste del Triángulo Polinesio.</string>
+    <string _locid="599601" symbol="cStringCivRolloverRapaNui">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; polinesia\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nLas civilizaciones polinesias avanzan de edad seleccionando una deidad diferente en cada época en el templo, convirtiéndose en el templo de dicha deidad y desbloqueando un poder divino único. Cada civilización también tiene una estatua distintiva que proporciona una variedad de efectos. En el caso de rapa nui, estas estatuas son moais.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\n lancero mata'a, arquero de obsidiana, lanzallamas mata'a, tomatal, corredor manu, lanzador de rocas calientes, ariete llameante, honda gigante.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nHare paenga, manavai, kahus de asedio.\n&lt;color=1.0, 1.0, 0.0&gt;Estatua única:&lt;/color&gt;\nMoai\n\nLos rapa nui son los pueblos polinesios indígenas de la Isla de Pascua. Hotu Matuꞌa condujo a su pueblo desde Hiva y luego desembarcó en la playa de Anakena, donde se extendieron por toda la isla, la subdividieron entre clanes que afirmaban ser descendientes de sus hijos y vivieron durante más de mil años en su aislada isla de origen en el extremo sureste del Triángulo Polinesio.</string>
     <string _locid="599602">Hanga Roa</string>
     <string _locid="599603">Rapa Nui</string>
     <string _locid="599604">Árbol - Olivo</string>
@@ -462,8 +462,8 @@
     <string _locid="599622">5 unniaks</string>
     <string _locid="599623">9 unniaks</string>
     <string _locid="599624">15 unniaks</string>
-    <string _locid="599625">Las cábalas deben construirse cerca de una plaza.</string>
-    <string _locid="599630">Las cábalas no pueden construirse tan cerca unas de otras.</string>
+    <string _locid="599625">Los cabales deben construirse cerca de una plaza.</string>
+    <string _locid="599630">Los cabales no pueden construirse tan cerca unas de otras.</string>
     <string _locid="599631">Mercenarios de malta que lanzan aros en llamas.</string>
     <string _locid="599632">15 arqueros ombú</string>
     <string _locid="599633">10 arqueros ombú</string>
@@ -515,7 +515,7 @@
 	<string _locid="599678">Cerco de animales</string>
 	<string _locid="599679">Casa del árbol</string>
     <string _locid="599680" symbol="cStringCivNameTupi">Tupíes</string>
-    <string _locid="599681" symbol="cStringCivRolloverTupi">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nCivilización nativa de la selva tropical: no se puede recolectar oro. Y no lo usan en absoluto, teniendo una economía basada únicamente en alimentos y madera. Su jefe guerrero puede convertir animales que pueden entrenarse.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nArquero ombú, iaguarabá, ka'amondosara, pokababá, incendiario tamoio, guayacurú y jaguar.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nOca, escuela, abatiyba, cerco de animales.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia de Regeneración del Amazonas\n\nEl pueblo tupí habitaba casi toda la costa de Brasil cuando los portugueses llegaron allí por primera vez. Su población se estimaba en 1 millón de personas, casi igual a la población de Portugal en ese momento. Estaban divididos en tribus, cada tribu contaba entre 300 y 2.000 personas.</string>
+    <string _locid="599681" symbol="cStringCivRolloverTupi">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nCivilización nativa de la selva tropical: no se puede recolectar oro. Y no lo usan en absoluto, teniendo una economía basada únicamente en alimentos y madera. Su jefe guerrero puede convertir animales que pueden entrenarse. Los animales de rebaño capturados pueden reclutarse en la abatiyba.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nArquero ombú, iaguarabá, ka'amondosara, pokababá, incendiario tamoio, guayacurú y jaguar.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nOca, escuela, abatiyba, cerco de animales.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia de Regeneración del Amazonas\n\nEl pueblo tupí habitaba casi toda la costa de Brasil cuando los portugueses llegaron allí por primera vez. Su población se estimaba en 1 millón de personas, casi igual a la población de Portugal en ese momento. Estaban divididos en tribus, cada tribu contaba entre 300 y 2.000 personas.</string>
 	<string _locid="599682">Iperoig</string>
     <string _locid="599683" symbol="cStringCultureTupi">Tupí</string>
     <string _locid="599684">Aumenta el límite de construcción de aldeanos en 45.</string>
@@ -530,7 +530,7 @@
     <string _locid="599693">Entrena guaycurúes, jaguares y otros animales domesticados por los tupí.</string>
     <string _locid="599694">Artillería coreana de rápido movimiento que dispara cohetes de fuegos artificiales desde una gran distancia.</string>
     <string _locid="599695">Cañón de fuegos artificiales</string>
-    <string _locid="599696">Los aldeanos recolectan monedas de las plantaciones de algodón más rápido.</string>
+    <string _locid="599696">Los aldeanos recolectan monedas de las fincas más rápido.</string>
     <string _locid="599697">Tela decorativa cherokee</string>
     <string _locid="599698">Artesanía textil</string>
     <string _locid="599699">Los cherokee compran la American Railroad Company, lo que permite que los trabajadores ferroviarios se entrenen en la fundición de artillería y sean enviados desde su metrópoli. Además, genera un goteo de monedas según la cantidad de puestos ferroviarios que tengas en el mapa.</string>
@@ -693,7 +693,7 @@
     <string _locid="599910" symbol="cStringCultureMayan">Maya</string>
 	<string _locid="599911">Tikal</string>
     <string _locid="599912" symbol="cStringCivNameMayans">Mayas</string>
-    <string _locid="599913" symbol="cStringCivRolloverMayans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nLas plazas reemplazan a los centros urbanos y, con las mejoras de la era del descubrimiento, también funcionan como mercados. Los mayas pueden establecer una red de cábalas que generen recursos con el tiempo.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nGuerrero holcan, lanzador de jabalinas hul'che, infantería cruzob, lancero cruzob, arquero emplumado, lanzador de avispones, chamán cruzob.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nchoza nah, tulum, templo de la cruz parlante, cábala, torre palenque y apiario.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia de Fortaleza\n\nLos mayas fueron una civilización mesoamericana destacada por su escritura logosilábica, el sistema de escritura más sofisticado y altamente desarrollado de la América precolombina, así como por su arte, arquitectura, matemáticas, calendario y conocimientos astronómicos.</string>
+    <string _locid="599913" symbol="cStringCivRolloverMayans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nLas plazas reemplazan a los centros urbanos y, con las mejoras de la era del descubrimiento, también funcionan como mercados. Los mayas pueden establecer una red de cabales que generen recursos con el tiempo.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nGuerrero holcan, lanzador de jabalinas hul'che, infantería cruzo'ob, lancero cruzo'ob, arquero emplumado, lanzador de avispones, chamán cruzo'ob.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nchoza nah, tulum, templo de la cruz parlante, cabal, torre palenque y apiario.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia de Fortaleza\n\nLos mayas fueron una civilización mesoamericana destacada por su escritura logosilábica, el sistema de escritura más sofisticado y altamente desarrollado de la América precolombina, así como por su arte, arquitectura, matemáticas, calendario y conocimientos astronómicos.</string>
 	<string _locid="599914">Templo de guerra</string>
 	<string _locid="599915">Wigwam</string>
 	<string _locid="599916">Puesto centinela</string>
@@ -816,7 +816,7 @@
 		<string _locid="600062">Lanzador de avispones</string>
 		<string _locid="600063">Lanzacuchillos maya</string>
 		<string _locid="600064">Guerrero macuahuitl</string>
-		<string _locid="600065">Lancero cruzob</string>
+		<string _locid="600065">Lancero cruzo'ob</string>
 		<string _locid="600066">Jinete holcan</string>
 		<string _locid="600067">Enredador maya</string>
 		<string _locid="600069">Balista</string>
@@ -988,7 +988,7 @@
 		<string _locid="600251">Vertedero de pescado</string>
 		<string _locid="600252">Flotador de piel de foca</string>
 		<string _locid="600253">Plantas de hoja perenne</string>
-		<string _locid="600254">Chamán cruzoob</string>
+		<string _locid="600254">Chamán cruzo'ob</string>
 		<string _locid="600255">Cura unidades heridas, puede convertir unidades enemigas y también es extremadamente efectivo al asignarse al recinto ceremonial.</string>
 		<string _locid="600256">Ignacio de Loyola</string>
 		<string _locid="600257">Ignacio de Loyola, venerado como San Ignacio de Loyola, fue un sacerdote y teólogo católico español que, con Pedro Faber y Francisco Javier, fundó la orden religiosa de la Compañía de Jesús (Los jesuitas) y se convirtió en su primer Superior General. Imaginó que el propósito de la Compañía de Jesús sería la enseñanza y el trabajo misionero.</string>
@@ -1055,8 +1055,8 @@
 		<string _locid="600318">Oja</string>
 		<string _locid="600319">Mejora las tasas de recolección cercanas y atrae a los animales de caza. Se construye lentamente pero de forma gratuita. Contiene mejoras de caza y agricultura. Genera influencia lentamente, aumentada por los aldeanos que trabajan dentro de su aura.</string>
 		<string _locid="600320">Mejora las tasas de recolección de alimentos y campos cercanos y atrae a los animales de caza. Se construye lentamente pero de forma gratuita. Genera influencia.</string>
-		<string _locid="600321">Huerto</string>
-		<string _locid="600322">Un huerto que puede cambiar entre diferentes cultivos y permite que hasta 3 aldeanos recojan uno de los tres recursos.</string>
+		<string _locid="600321">Manavai</string>
+		<string _locid="600322">Un manavai que puede cambiar entre diferentes cultivos y permite que hasta 3 aldeanos recojan uno de los tres recursos.</string>
 		<string _locid="600323">Hare paenga</string>
 		<string _locid="600324">Atan Makemake</string>
 		<string _locid="600325">Iko Pakarati</string>
@@ -1087,9 +1087,9 @@
 		<string _locid="600351">Ceremonia Manana Take</string>
 		<string _locid="600352">Celebración de Manana Take</string>
 		<string _locid="600353">Festival de Mañana Toma</string>
-		<string _locid="600354">Los aldeanos recolectan alimentos de los huertos más rápido.</string>
-		<string _locid="600355">Los aldeanos recolectan madera de los huertos más rápido.</string>
-		<string _locid="600356">Los aldeanos recolectan oro de los huertos más rápido.</string>
+		<string _locid="600354">Los aldeanos recolectan alimentos de los manavai más rápido.</string>
+		<string _locid="600355">Los aldeanos recolectan madera de los manavai más rápido.</string>
+		<string _locid="600356">Los aldeanos recolectan oro de los manavai más rápido.</string>
 		<string _locid="600357">Flecha explosiva</string>
 		<string _locid="600358">Cabina</string>
 		<string _locid="600359">Salón de Valhalha</string>
@@ -1251,14 +1251,14 @@
 		<string _locid="600525">La emperatriz aprecia la artesanía de los albañiles mayas y encarga la construcción de un tulum más.</string>
 		<string _locid="600528">Homenaje a Cabrakan</string>
 		<string _locid="600529">Cabrakan acepta tu tributo y aumenta el daño de tus soldados contra los edificios.</string>
-		<string _locid="600530">Pólvora cruzoob</string>
+		<string _locid="600530">Pólvora cruzo'ob</string>
 		<string _locid="600531">Llega un cargamento de pólvora que permite entrenar instantáneamente 3 cañones ligeros en el punto de reunión de tu metrópoli.</string>
 		<string _locid="600532">Homenaje a Chaac</string>
 		<string _locid="600533">Chaac acepta tu tributo y rocía tus cultivos con lluvia fertilizante, lo que proporciona 500 de alimentos extra por cada 10 minutos de duración del juego, hasta 30 minutos.</string>
 		<string _locid="600534">Homenaje a Itzamná</string>
 		<string _locid="600535">Itzamná acepta tu tributo y fortifica tus Tulums, aumentando sus puntos de resistencia y daño.</string>
 		<string _locid="600536">El regreso de los dioses antiguos</string>
-		<string _locid="600537">Los antiguos dioses de rapa nui reenfocan su energía en rapa nui, haciendo que las mejoras del huerto sean más baratas.</string>
+		<string _locid="600537">Los antiguos dioses de rapa nui reenfocan su energía en rapa nui, haciendo que las mejoras del manavai sean más baratas.</string>
 		<string _locid="600538">Festival Tapati</string>
 		<string _locid="600539">Un Festival Tapati exitoso te proporciona 2.000 de experiencia.</string>
 		<string _locid="600540">Palmeras de la Isla de Pascua</string>
@@ -1362,17 +1362,17 @@
 		<string _locid="600638">Campo de entrenamiento</string>
 		<string _locid="600639">Balsa de pesca</string>
 		<string _locid="600640">Cerdo</string>
-		<string _locid="600641">Cultura cazadora-recolectora</string>
-		<string _locid="600642">Habitantes de la naturaleza</string>
-		<string _locid="600643">Escultura en piedra</string>
-		<string _locid="600644">Herramientas metálicas</string>
-		<string _locid="600645">Registros de totara</string>
-		<string _locid="600646">Tallas de madera de koa</string>
-		<string _locid="600647">Bosques sagrados</string>
+		<string _locid="600641">Rastreo</string>
+		<string _locid="600642">Caza de aves</string>
+		<string _locid="600643">Herramientas de obsidiana</string>
+		<string _locid="600644">Canteras isleñas</string>
+		<string _locid="600645">Bosques sagrados</string>
+		<string _locid="600646">Madera de hierro</string>
+		<string _locid="600647">Tallados en madera</string>
 		<string _locid="600648">Alimento de bellota</string>
-		<string _locid="600649">Cebo vivo</string>
-		<string _locid="600650">Pesca submarina</string>
-		<string _locid="600651">Hierbas medicinales polinesias</string>
+		<string _locid="600649">Ganchos de hueso</string>
+		<string _locid="600650">Piedras hundidas</string>
+		<string _locid="600651">Herbología</string>
 		<string _locid="600652">Los aldeanos recolectan alimentos de los arbustos de bayas y cazan animales más rápido.</string>
 		<string _locid="600653">Canoa con estabilizadores</string>
 		<string _locid="600654">Tongiaki</string>
@@ -1921,16 +1921,16 @@
 		<string _locid="601204">Jabalinero hul'che campeón</string>
 		<string _locid="601205">Jabalinero hul'che legendario</string>
 		<string _locid="601206">Aumenta el ataque y los puntos de resistencia del jabalinero hul'che.</string>
-		<string _locid="601207">Corredor cruzoob de élite</string>
-		<string _locid="601208">Corredor cruzoob campeón</string>
-		<string _locid="601209">Corredor cruzoob legendario</string>
-		<string _locid="601210">Aumenta el ataque y los puntos de resistencia del corredor cruzob.</string>
-		<string _locid="601211">Infantería cruzoob campeona</string>
-		<string _locid="601212">Infantería cruzoob legendaria</string>
-		<string _locid="601213">Aumenta el ataque y los puntos de resistencia de la infantería cruzoob.</string>
-		<string _locid="601214">Lancero cruzoob campeón</string>
-		<string _locid="601215">Lancero cruzoob legendario</string>
-		<string _locid="601216">Aumenta el ataque y los puntos de resistencia del lancero cruzoob.</string>
+		<string _locid="601207">Corredor cruzo'ob de élite</string>
+		<string _locid="601208">Corredor cruzo'ob campeón</string>
+		<string _locid="601209">Corredor cruzo'ob legendario</string>
+		<string _locid="601210">Aumenta el ataque y los puntos de resistencia del corredor cruzo'ob.</string>
+		<string _locid="601211">Infantería cruzo'ob campeona</string>
+		<string _locid="601212">Infantería cruzo'ob legendaria</string>
+		<string _locid="601213">Aumenta el ataque y los puntos de resistencia de la infantería cruzo'ob.</string>
+		<string _locid="601214">Lancero cruzo'ob campeón</string>
+		<string _locid="601215">Lancero cruzo'ob legendario</string>
+		<string _locid="601216">Aumenta el ataque y los puntos de resistencia del lancero cruzo'ob.</string>
 		<string _locid="601217">Arquero emplumado de élite</string>
 		<string _locid="601218">Arquero emplumado campeón</string>
 		<string _locid="601219">Arquero emplumado legendario</string>
@@ -1953,9 +1953,9 @@
 		<string _locid="601236">Ka'amondosara campeón</string>
 		<string _locid="601237">Ka'amondosara legendario</string>
 		<string _locid="601238">Aumenta el ataque y los puntos de resistencia del ka'amondosara.</string>
-		<string _locid="601239">Pokababa campeón</string>
-		<string _locid="601240">Pokababa legendario</string>
-		<string _locid="601241">Aumenta el ataque y los puntos de resistencia del pokababa.</string>
+		<string _locid="601239">Pokababá campeón</string>
+		<string _locid="601240">Pokababá legendario</string>
+		<string _locid="601241">Aumenta el ataque y los puntos de resistencia del Pokababá.</string>
 		<string _locid="601242">Guaycurú de élite</string>
 		<string _locid="601243">Guaycurú campeón</string>
 		<string _locid="601244">Guaycurú legendario</string>
@@ -2061,9 +2061,9 @@
 		<string _locid="601364">Arpones de caza</string>
 		<string _locid="601365">Caza en la tundra</string>
 		<string _locid="601366">Ofrece una cantidad aleatoria de animales cazables.</string>
-        <string _locid="601367">Salteadores, insurgentes yucatecos, guerreros holcan, lanzajabalinas hul'che y lanceros cruzoob infligen daño de veneno al atacar.</string>
+        <string _locid="601367">Salteadores, insurgentes yucatecos, guerreros holcan, lanzajabalinas hul'che y lanceros cruzo'ob infligen daño de veneno al atacar.</string>
 		<string _locid="601368">El recién fundado estado maya investiga todas las mejoras de élite y de campeón para todas las unidades mayas y reduce el coste de las mejoras legendarias en un 50%.</string>
-		<string _locid="601369">La infantería cruzoob y los salteadores son más fuertes cuando están cerca de recursos naturales (árboles, minas, cazables, etc.).</string>
+		<string _locid="601369">La infantería cruzo'ob y los salteadores son más fuertes cuando están cerca de recursos naturales (árboles, minas, cazables, etc.).</string>
 		<string _locid="601370">6 guerreros holcan</string>
 		<string _locid="601371">9 guerreros holcan</string>
 		<string _locid="601372">16 guerreros holcan</string>
@@ -2073,12 +2073,12 @@
 		<string _locid="601376">13 lanzajabalinas hul'che</string>
 		<string _locid="601377">9 lanzajabalinas hul'che</string>
 		<string _locid="601378">16 lanzajabalinas hul'che</string>
-		<string _locid="601379">8 infantería cruzoob</string>
-		<string _locid="601380">16 infantería cruzoob</string>
-		<string _locid="601381">7 infantería cruzoob</string>
-		<string _locid="601382">9 lanceros cruzoob</string>
-		<string _locid="601383">5 lanceros cruzoob</string>
-		<string _locid="601384">15 lanceros cruzoob</string>
+		<string _locid="601379">8 infantería cruzo'ob</string>
+		<string _locid="601380">16 infantería cruzo'ob</string>
+		<string _locid="601381">7 infantería cruzo'ob</string>
+		<string _locid="601382">9 lanceros cruzo'ob</string>
+		<string _locid="601383">5 lanceros cruzo'ob</string>
+		<string _locid="601384">15 lanceros cruzo'ob</string>
 		<string _locid="601385">7 lanzadores de avispones</string>
 		<string _locid="601386">13 lanzadores de avispones</string>
 		<string _locid="601387">11 lanzadores de avispones</string>
@@ -2239,10 +2239,10 @@
 		<string _locid="601542">Brazadas de 800 de madera\n \nPoder divino: arrasar: aumenta temporalmente el daño de todas tus unidades contra edificios en un 50%.</string>
 		<string _locid="601543">Brazadas de 1.200 de madera\n \nPoder divino: arrasar: aumenta temporalmente el daño de todas tus unidades contra edificios en un 70%.</string>
 		<string _locid="601544">Brazadas de 2.000 de madera\n \nPoder divino: arrasar: aumenta temporalmente el daño de todas tus unidades contra edificios en un 100%.</string>
-		<string _locid="601545">Cajones de 500 alimentos\n \nPoder divino: crecimiento repentino: aumenta temporalmente las tasas de recolección de tus aldeanos en el huerto en un 50%.</string>
-		<string _locid="601546">Cajones de 1.000 alimentos\n \nPoder divino: crecimiento repentino: aumenta temporalmente las tasas de recolección de tus aldeanos en el huerto en un 100%.</string>
-		<string _locid="601547">Cajones de 1.500 alimentos\n \nPoder divino: crecimiento repentino: aumenta temporalmente las tasas de recolección de tus aldeanos en el huerto en un 150%.</string>
-		<string _locid="601548">Cajones de 2.500 alimentos\n \nPoder divino: crecimiento repentino: aumenta temporalmente las tasas de recolección de tus aldeanos en el huerto en un 200 %.</string>
+		<string _locid="601545">Cajones de 500 alimentos\n \nPoder divino: crecimiento repentino: aumenta temporalmente las tasas de recolección de tus aldeanos en el manavai en un 50%.</string>
+		<string _locid="601546">Cajones de 1.000 alimentos\n \nPoder divino: crecimiento repentino: aumenta temporalmente las tasas de recolección de tus aldeanos en el manavai en un 100%.</string>
+		<string _locid="601547">Cajones de 1.500 alimentos\n \nPoder divino: crecimiento repentino: aumenta temporalmente las tasas de recolección de tus aldeanos en el manavai en un 150%.</string>
+		<string _locid="601548">Cajones de 2.500 alimentos\n \nPoder divino: crecimiento repentino: aumenta temporalmente las tasas de recolección de tus aldeanos en el manavai en un 200 %.</string>
 		<string _locid="601549" symbol="cStringAbilityNameUokeRaze">Arrasar</string>
         <string _locid="601550" symbol="cStringAbilityRolloverUokeRaze">Aumenta temporalmente el daño de tus unidades contra edificios.</string>
 		<string _locid="601551" symbol="cStringAbilityNameEraNukuFertilization">Crecimiento repentino</string>
@@ -2253,12 +2253,12 @@
         <string _locid="601556" symbol="cStringAbilityRolloverMakeMakeCreation">Aumenta temporalmente la velocidad de entrenamiento de todas las unidades militares terrestres.</string>
 		<string _locid="601557" symbol="cStringAbilityNameMananaTakeBlessing">Regalo de los cielos</string>
         <string _locid="601558" symbol="cStringAbilityRolloverMananaTakeBlessing">Genera cajones de recursos aleatorios que los aldeanos pueden recolectar.</string>
-		<string _locid="601559">Configure este huerto para cultivar raíces de taro que se pueden cosechar como alimento.</string>
-		<string _locid="601560">En este huerto vegetal se cultivan raíces de taro que se pueden cosechar como alimento.</string>
-		<string _locid="601561">Configure este huerto para cultivar plantas de ti que se pueden cosechar para obtener oro.</string>
-		<string _locid="601562">Este huerto vegetal está cultivando plantas de ti que se pueden cosechar para obtener oro.</string>
-		<string _locid="601563">Configure este huerto para cultivar paschalococos que se pueden cosechar para obtener madera.</string>
-		<string _locid="601564">En este huerto de vegetales se cultivan paschalococos que se pueden cosechar para obtener madera.</string>
+		<string _locid="601559">Configura este manavai para cultivar raíces de taro que se pueden cosechar como alimento.</string>
+		<string _locid="601560">Este manavai está cultivando raíces de taro que se pueden cosechar como alimento.</string>
+		<string _locid="601561">Configura este manavai para cultivar plantas de ti que se pueden cosechar para obtener oro.</string>
+		<string _locid="601562">Este manavai está cultivando plantas de ti que se pueden cosechar para obtener oro.</string>
+		<string _locid="601563">Configura este manavai para cultivar paschalococos que se pueden cosechar para obtener madera.</string>
+		<string _locid="601564">Este manavai está cultivando paschalococos que se pueden cosechar para obtener madera.</string>
 		<string _locid="601565">Manu Tangata</string>
 		<string _locid="601566">Líder de la tribu rapa nui</string>
 		<string _locid="601567">El tangata manu, el actual gobernante anual de la tribu rapa nui. Explora, lucha, construye centros urbanos y puestos comerciales y tiene acceso a poderosas habilidades.</string>
@@ -2278,7 +2278,7 @@
 		<string _locid="601581">Repoblación forestal</string>
 		<string _locid="601582">Aumenta las tasas de recolección de los árboles por parte de los aldeanos y aumenta considerablemente su rendimiento.</string>
 		<string _locid="601583">Campos de estanques irrigados lo'i</string>
-		<string _locid="601584">Aumenta las tasas de recolección de los aldeanos en los huertos.</string>
+		<string _locid="601584">Aumenta las tasas de recolección de los aldeanos en los manavai.</string>
 		<string _locid="601585">Agricultura de secano</string>
 		<string _locid="601586">Sistemas agroforestales de secano</string>
 		<string _locid="601587">Tragar</string>
@@ -2354,7 +2354,7 @@
         <string _locid="601657">Mejora el daño y los puntos de resistencia de las canoas con estabilizadores, tongiakis y hokule'as.</string>
 		<string _locid="601658">Mejora los puntos de resistencia de las canoas con estabilizadores, tongiakis y hokule'as.</string>
         <string _locid="601659">Mejora el daño y los puntos de resistencia de las canoas con estabilizadores, tongiakis y hokule'as, y los puntos de resistencia de las hare paengas.</string>
-		<string _locid="601660">Choza del barco</string>
+		<string _locid="601660">Choza con muelle</string>
 		<string _locid="601661">AotW-Alaska</string>
 		<string _locid="601662">AotW - Territorios Árticos</string>
         <string _locid="601663">Sociedades de guerreros inuit</string>
@@ -2526,7 +2526,7 @@
         <string _locid="601829">Ganadería benim</string>
 		<string _locid="601830">Desbloquea mejoras únicas benim en tu oja.</string>
         <string _locid="601831">Tecnologías benim</string>
-		<string _locid="601832">Agricultura privada: los aldeanos producen monedas lentamente cuando se reúnen en los campos.</string>
+		<string _locid="601832">Agricultura privada: los aldeanos producen monedas lentamente cuando recolectan en los campos.</string>
         <string _locid="601833">Comercio de pólvora: las tropas de pólvora obtienen un mayor daño en todas sus acciones.</string>
 		<string _locid="601834">Orishas africanos</string>
 		<string _locid="601835">Reduce todos los costos de influencia.</string>
@@ -2652,14 +2652,14 @@
 		<string _locid="601955">Cartografía: aumenta el área de visión de las unidades y edificios.</string>
         <string _locid="601956">Reclamación de tierras: las unidades causan daño adicional contra guerreros nativos, forajidos y mercenarios.</string>		
 		<string _locid="601957">Capitalismo</string>
-		<string _locid="601958">Permite el intercambio de monedas por influencia y viceversa en el mercado ganadero.</string>
+		<string _locid="601958">Todos tus alimentos actuales se intercambian por una cantidad mayor de monedas.</string>
 		<string _locid="601959">Dominio industrial</string>
 		<string _locid="601960">Los aldeanos recogen mucho más rápido de las minas, incluidas las minas de sal marroquíes.</string>
 		<string _locid="601961">Desbloquea la milicia estatal en el palacio.</string>
         <string _locid="601962">Unidades de Estados Unidos</string>
 		<string _locid="601963">Desbloquea mejoras únicas de Estados Unidos en tu plantación de argán.</string>
         <string _locid="601964">Tecnologías de Estados Unidos</string>
-		<string _locid="601965">Capitalismo: Permite el intercambio de monedas por influencia y viceversa en el mercado Ganadero.</string>
+		<string _locid="601965">Capitalismo: Todos tus alimentos actuales se intercambian por una cantidad mayor de monedas.</string>
         <string _locid="601966">Dominio industrial: los aldeanos recogen mucho más rápido de las minas, incluidas las minas de sal marroquíes.</string>
 		<string _locid="601967" symbol="cStringBuyGold">Compra 100 &lt;icon="(32)(resources/images/hud/resource_gold.png)"&gt; con influencia.</string>
         <string _locid="601968" symbol="cStringSellGold">Vende 100 &lt;icon="(32)(resources/images/hud/resource_gold.png)"&gt; por influencia.</string>
@@ -2766,7 +2766,7 @@
 		<string _locid="602071">Apoyo tupínambá</string>
 		<string _locid="602072">Los tupínambás envían 15 ka'amondosaras y 500 alimentos.</string>
 		<string _locid="602073">Soporte gotoca</string>
-		<string _locid="602074">Los gotoca envían 14 pokababas y aumentan sus puntos de resistencia en un 25%.</string>
+		<string _locid="602074">Los gotoca envían 14 pokababás y aumentan sus puntos de resistencia en un 25%.</string>
 		<string _locid="602075">Apoyo guaianá</string>
 		<string _locid="602076">Los guaianás envían 7 jaguares y 7 otros animales al azar.</string>
 		<string _locid="602077">Soporte tamoio</string>
@@ -2932,7 +2932,7 @@
         <string _locid="602237">Hogueras de caza</string>
         <string _locid="602238">Envía 2 travois de hoguera y permite a los aldeanos construirlas. Las hogueras atraen animales de caza, aumentan la tasa de recolección de animales cazados cercanos y curan a las unidades inactivas cercanas.</string>
         <string _locid="602239">Telares mejorados</string>
-        <string _locid="602240">Los aldeanos recolectan monedas de las plantaciones de algodón mucho más rápido.</string>
+        <string _locid="602240">Los aldeanos recolectan monedas de las fincas mucho más rápido.</string>
         <string _locid="602241">Hoguera</string>
         <string _locid="602242">Atrae animales de caza, mejora la tasa de recolección de alimento de los animales cazados cercanos y cura a las unidades inactivas cercanas.</string>
         <string _locid="602243">Travois de hoguera</string>
@@ -3258,8 +3258,8 @@
         <string _locid="602567">Tus campamentos de caza se convierten en campamentos de pesca y también aumentarán el ritmo al que tus aldeanos recolectan en los agujeros de pesca en el hielo.</string>
         <string _locid="602568">Campamento de pesca</string>	 
         <string _locid="602569">Contiene mejoras de caza, atrae animales de caza y aumenta la tasa de recolección de animales cazados y agujeros de pesca en hielo de los aldeanos cercanos.</string>
-        <string _locid="602570">Fiesta cruzob</string>	 
-        <string _locid="602571">¡5 chamanes cruzob llegan al punto de reunión de tu metrópoli para participar en las festividades!</string>
+        <string _locid="602570">Fiesta cruzo'ob</string>	 
+        <string _locid="602571">¡5 chamanes cruzo'ob llegan al punto de reunión de tu metrópoli para participar en las festividades!</string>
         <string _locid="602572">Espíritu del bisonte</string>	 
         <string _locid="602573">Mejora la efectividad de los aldeanos y bisontes (si se ha enviado la carta adoración del bisonte) asignados al recinto ceremonial.</string>
         <string _locid="602574">Chichimécatl</string>
@@ -3437,7 +3437,7 @@
         <string _locid="602746">Caballería a distancia que porta una pistola. Tiene un ataque cargado de largo alcance. Puede desmontar para convertirse en pistolero.</string>
         <string _locid="602747">Owlhoot montado</string>
         <string _locid="602748">Caballería a distancia que inflige daño en un área pequeña. Buena contra la caballería. Puede desmontar en un owlhoot.</string>
-        <string _locid="602749">Cowboy</string>
+        <string _locid="602749">Vaquero</string>
         <string _locid="602750">Caballería a distancia que laza a los enemigos, ralentizándolos. Eficaz contra la caballería. Puede desmontar para convertirse en un domador.</string>
         <string _locid="602751">Jinete con lazo</string>
         <string _locid="602752">Un vagón lleno de pólvora que explota cuando apunta a edificios y causa grandes daños. También tiene un ataque a distancia débil para defenderse de los atacantes.</string>
@@ -3499,7 +3499,7 @@
 		<string _locid="602808">Embarque gratuito</string>
 		<string _locid="602809">Las mejoras de la ruta comercial se vuelven gratuitas.</string>
 		<string _locid="602810">Robo de joyas</string>
-		<string _locid="602811">Disminuye el costo de las mejoras de la tienda general, las mejoras tardías de la fortaleza cañón y de los domadores. Además, aumenta sus puntos de resistencia en un 30%.</string>
+		<string _locid="602811">Disminuye el costo de las mejoras de unidades y de la tienda general.</string>
 		<string _locid="602812">Bandas de forajidos de Sonora</string>
 		<string _locid="602813">Envía un vagón de cantina que puede transformarse en una cantina donde puedes entrenar a forajidos mexicanos que cuestan menos población y permite a los peones construir cantinas.</string>
 		<string _locid="602814">Mineros mexicanos</string>
@@ -3518,7 +3518,7 @@
         <string _locid="602827">Haz una apuesta grande en los juegos en curso en la posada.\n 60% de probabilidad de obtener una caja de recursos grande.\n 20% de probabilidad de obtener una caja de recursos pequeña.\n 20% de probabilidad de no obtener nada.</string>
         <string _locid="602828">Haz una pequeña apuesta en los juegos en curso en la posada.\n 75 % de posibilidades de obtener una caja de recursos pequeña.\n 25 % de posibilidades de obtener una caja de recursos grande.</string>
         <string _locid="602829">Haz una apuesta grande en los juegos en curso en la posada.\n 75 % de posibilidades de obtener una caja de recursos grande.\n 25 % de posibilidades de obtener una caja de recursos pequeña.</string>
-		<string _locid="602830">Contando cartas</string>
+		<string _locid="602830">Contar las cartas</string>
         <string _locid="602831">Elimina la posibilidad de no obtener nada al realizar apuestas en la posada, aumentando las posibilidades de obtener mayores recompensas.</string>
 		<string _locid="602832">Baraja trucada</string>
         <string _locid="602833">Puedes apostar por recursos específicos en la posada, pero tienes una probabilidad ligeramente mayor de no obtener nada. Desactiva la investigación de contar las cartas.</string>
@@ -4176,8 +4176,8 @@
 		<string _locid="603487">Mejora el ataque y los puntos de resistencia del cohete robado.</string>
 		<string _locid="603488">Merodeador caribe de élite</string>
 		<string _locid="603489">Luchador con hachas kalinago de élite</string>
-		<string _locid="603490">Infantería cruzob de élite</string>
-		<string _locid="603491">Lancero cruzob de élite</string>
+		<string _locid="603490">Infantería cruzo'ob de élite</string>
+		<string _locid="603491">Lancero cruzo'ob de élite</string>
 		<string _locid="603492">Ghigau de élite</string>
 		<string _locid="603493">Fusilero cherokee de élite</string>
 		<string _locid="603494">Ka'amondosara de élite</string>
@@ -4329,14 +4329,14 @@
         <string _locid="603641" symbol="cStringAbilityRolloverCannonSalvo">¡Desata todo el poder de los cañones del fuerte sobre tus enemigos!</string>
 		<string _locid="603642">2 canoas petate</string>
 		<string _locid="603643">3 canoas petate</string>
-		<string _locid="603644">EQUIPO 2 chamanes cruzob</string>
-		<string _locid="603645">3 chamanes cruzob</string>
-		<string _locid="603646">5 chamanes cruzob</string>
+		<string _locid="603644">EQUIPO 2 chamanes cruzo'ob</string>
+		<string _locid="603645">3 chamanes cruzo'ob</string>
+		<string _locid="603646">5 chamanes cruzo'ob</string>
         <string _locid="603647">Suku la mascota pantera</string>
         <string _locid="603648">Pantera mascota</string>
         <string _locid="603649">Una pantera mansa que es eficaz contra los guardianes.</string>
         <string _locid="603650">Popol vuh</string>
-        <string _locid="603651">Mejora a tu jefe guerrero en combate. Los chamanes cruzob son más efectivos en el recinto ceremonial.</string>
+        <string _locid="603651">Mejora a tu jefe guerrero en combate. Los chamanes cruzo'ob son más efectivos en el recinto ceremonial.</string>
         <string _locid="603652">EQUIPO 3 mascotas panteras</string>
         <string _locid="603653">EQUIPO Los mayas envían a todos los jugadores unas adorables panteras como mascota.</string>
         <string _locid="603654">4 mascotas panteras</string>
@@ -4352,13 +4352,13 @@
         <string _locid="603664">Apoyo del Templo de Chaac</string>
         <string _locid="603665">Los sacerdotes de Chaac envían 8 aldeanos y aumentan la tasa de recolección de granjas, apiarios y sembradíos de arboledas en un 10 %.</string>
         <string _locid="603666">Apoyo del Gran Templo de Ix Chel</string>
-        <string _locid="603667">La suma sacerdotisa de Ix Chel envía 11 lanceros cruzob y revela todos los centros urbanos y tesoros del mapa.</string>
+        <string _locid="603667">La suma sacerdotisa de Ix Chel envía 11 lanceros cruzo'ob y revela todos los centros urbanos y tesoros del mapa.</string>
         <string _locid="603668">Apoyo al Templo de Kinich Ahau</string>
         <string _locid="603669">Los sacerdotes de Kinich Ahau envían 7 arqueros emplumados, aumentan su daño contra edificios y mejoran su línea de visión.</string>
         <string _locid="603670">Apoyo del Templo de Ah Puch</string>
         <string _locid="603671">Los sacerdotes de Ah Puch envían 8 jabalineros hul'che más 1 más por cada 2 que hayas perdido en esta partida hasta 8 más.</string>
         <string _locid="603672">Apoyo del Templo de Ek Chuah</string>
-        <string _locid="603673">Los sacerdotes de Ek Chuah envían 7 guerreros holcan y 5 infantería cruzob.</string>
+        <string _locid="603673">Los sacerdotes de Ek Chuah envían 7 guerreros holcan y 5 infantería cruzo'ob.</string>
         <string _locid="603674">Apoyo al Templo de Kukulcán</string>
         <string _locid="603675">Los sacerdotes de Kukulcán envían 5 cañones ligeros y aumentan su alcance.</string>
         <string _locid="603676">9 aliados caribe</string>
@@ -4442,7 +4442,7 @@
         <string _locid="603754">Jefe Rojo</string>
         <string _locid="603755">Tu jefe guerrero aprende las formas de guerra de los jefes rojos cherokee, obteniendo un mayor ataque, un mayor alcance y siendo capaz de realizar golpes críticos en los ataques.</string>
         <string _locid="603756">Las rosas cherokees</string>
-        <string _locid="603757">Cura todas las unidades cuando llega este envío y las plantaciones de algodón se vuelven más productivas.</string>
+        <string _locid="603757">Cura todas las unidades cuando llega este envío y las fincas se vuelven más productivas.</string>
         <string _locid="603758">Bravos cherokee</string>
         <string _locid="603759">Envía varios rifles montados cherokee del regimiento cherokee bravo y todos los rifles montados se vuelven más fuertes cuando están en grupos.</string>
         <string _locid="603760">Guerreros de la canoa de arrastre</string>
@@ -5741,14 +5741,14 @@
                 <string _locid="605061" symbol="cStringCommand">Coloca un cimiento de torre palenque: reemplaza este conector de murallas con un cimiento de torre palenque. Puede mejorarse a una torre palenque.</string>
         <string _locid="605062">Plaza</string>
         <string _locid="605063">Centro urbano maya que también ofrece las funciones comerciales de un mercado y proporciona mejoras en la tasa de recolección de alimentos y madera de la Era del Descubrimiento.</string>
-        <string _locid="605064">Cábala</string>
+        <string _locid="605064">Cabal</string>
         <string _locid="605065">Proporciona mejoras económicas y de juego tardío y genera recursos.</string>
-        <string _locid="605066">Configura todas las cábalas para producir monedas.</string>
-        <string _locid="605067">Las cábalas están produciendo monedas.</string>
-        <string _locid="605068">Configura todas las cábalas para producir alimentos.</string>
-        <string _locid="605069">Las cábalas están produciendo alimentos.</string>
-        <string _locid="605070">Configura todas las cábalas para producir madera.</string>
-        <string _locid="605071">Las cábalas están produciendo madera.</string>
+        <string _locid="605066">Configura todos los cabales para producir monedas.</string>
+        <string _locid="605067">Los cabales están produciendo monedas.</string>
+        <string _locid="605068">Configura todos los cabales para producir alimentos.</string>
+        <string _locid="605069">Los cabales están produciendo alimentos.</string>
+        <string _locid="605070">Configura todos los cabales para producir madera.</string>
+        <string _locid="605071">Los cabales están produciendo madera.</string>
         <string _locid="605072" symbol="cStringCivNameComanche">Comanche</string>
         <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nPuede enviar una gran cantidad de colonos encarcelados desde su metrópoli e investigar una gran tecnología en el puesto de trabajo ferroviario que permite entrenar a los trabajadores del ferrocarril en la fundición de artillería.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nHalcón de guerra, arquero quahadi, rifle naishan, aguijón rápido, lancero charitica, penateka, jinete del viento, escuderos rawhide.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCampamento de jinetes.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia del castor, ceremonia del baile del águila\n\nLos comanches son una tribu nativa americana de las llanuras del sur de los actuales Estados Unidos. Lucharon en numerosos conflictos contra los ejércitos español y, posteriormente, mexicano y estadounidense. Estos conflictos fueron tanto expedicionarios, como en las incursiones a México, como defensivos. Los comanches eran conocidos como guerreros feroces que lucharon con vigor por su tierra natal, la comanchería.</string>
         <string _locid="605074">Comanchería</string>
@@ -5889,12 +5889,12 @@
                 <string _locid="605209">Permite mejoras militares más poderosas en los respectivos edificios de producción militar.</string>
                 <string _locid="605210">Anillo para el pulgar</string>
                 <string _locid="605211">Las unidades de tipo arquero disparan más rápido.</string>
-                <string _locid="605212">Entrena, mejora e investiga mejoras para la infantería cuerpo a cuerpo y de pólvora.</string>
-                <string _locid="605213">Entrena, mejora e investiga mejoras para la caballería cuerpo a cuerpo y con pólvora.</string>
+                <string _locid="605212">Entrena e investiga mejoras para la infantería cuerpo a cuerpo y de pólvora.</string>
+                <string _locid="605213">Entrena e investiga mejoras para la caballería cuerpo a cuerpo y con pólvora.</string>
                 <string _locid="605214">Campo de tiro con arco</string>
                 <string _locid="605215">Entrena, mejora e investiga mejoras para unidades de arqueros.</string>        
                 <string _locid="605216">Arqueros de Cheshire</string>
-                <string _locid="605217">Espada larga con mejor ataque y puntos de resistencia y podrán beneficiarse de las promociones de combate para recibir puntos de resistencia y daño adicionales por cada unidad militar enemiga derrotada.</string>
+                <string _locid="605217">Arqueros de tiro largo con mejor ataque y puntos de resistencia y podrán beneficiarse de las promociones de combate para recibir puntos de resistencia y daño adicionales por cada unidad militar enemiga derrotada.</string>
                 <string _locid="605218">Arquero de Chesire</string>
                 <string _locid="605219">Arquero de Chesire imperial</string>
                 <string _locid="605220">Arquero de Chesire con mucho mejor ataque y puntos de resistencia.</string>
@@ -6132,8 +6132,8 @@
                 <string _locid="605452">11 ballesteros con brigantina</string>
                 <string _locid="605453">9 ballesteros con brigantina</string>
                 <string _locid="605454">19 ballesteros con brigantina</string>
-                <string _locid="605455">Entrena y mejora unidades cruzob mayas.</string>
-                <string _locid="605456">Templo cruzob</string>
+                <string _locid="605455">Entrena y mejora unidades cruzo'ob mayas.</string>
+                <string _locid="605456">Templo cruzo'ob</string>
                 <string _locid="605457">Jabalinero hul'che</string>
                 <string _locid="605458">Genera arcones de monedas</string>
                 <string _locid="605459">Guyana holandesa</string>
@@ -6190,7 +6190,7 @@
                 <string _locid="605510">Maroon campeón</string>
                 <string _locid="605511">Maroon legendario</string>
                 <string _locid="605512">Guerrero con cerbatana</string>
-				<string _locid="605513">Blackwood Archer</string>
+				<string _locid="605513">Arquero ombú</string>
 		<string _locid="605514">Piragua</string>
 		<string _locid="605515">BAR Piragua</string>
         <string _locid="605516">Barco pesquero rápido que obtiene alimento de los peces o monedas de las ballenas.</string>
@@ -6302,7 +6302,7 @@
 		<string _locid="605622">Bandas de guerra k’iche</string>
 		<string _locid="605623">Envía un lancero holcan, un lanzajabalinas hul'che y un arquero emplumado por cada 6 minutos de duración del juego, hasta un máximo de 30 minutos.</string>
 		<string _locid="605624">Mausers</string>
-		<string _locid="605625">Infantería cruzob con más ataque y cadencia de fuego.</string>
+		<string _locid="605625">Infantería cruzo'ob con más ataque y cadencia de fuego.</string>
 		<string _locid="605626">Hoguera</string>
 		<string _locid="605627">Cura a las unidades cercanas y puede recibir envíos.</string>
 		<string _locid="605628">Hogueras acogedoras</string>
@@ -6675,11 +6675,11 @@
         <string _locid="605995">Reformas danesas</string>
         <string _locid="605996">Otorga a tu iglesia mejoras únicas danesas.</string>
         <string _locid="605997">Rigsrådet</string>
-        <string _locid="605998">Incluye 13 unidades aleatorias danesas, suecas y noruegas.</string>
+        <string _locid="605998">Envía 13 unidades aleatorias danesas, suecas y noruegas.</string>
         <string _locid="605999">La disputa del conde</string>
         <string _locid="606000">Envía 8 cazadores reales y 8 mosqueteros del norte.</string>
         <string _locid="606001">Duque de Holstein</string>
-        <string _locid="606002">Envía 10 landsknecht.</string>
+        <string _locid="606002">Envía 10 landsquenetes.</string>
         <string _locid="606003">Armada con daño extra</string>
         <string _locid="606004">Armada con más puntos de resistencia</string>
         <string _locid="606005">EQ. Caza de ballenas en el Atlántico Norte</string>
@@ -6736,11 +6736,53 @@
         <string _locid="606056">Cuando esta carta llegue, revela la ubicación de los enemigos durante 20 segundos.</string>
         <string _locid="606057">Fortificaciones del Outback</string>
         <string _locid="606058">Los puestos avanzados y las fortalezas del cañón se construyen antes, y te permite tener una fortaleza del cañón adicional.</string>
-        <string _locid="606060">Casinos indios</string>
-        <string _locid="606061">Las técnicas de "baraja trucada" y "contar las cartas" están disponibles una edad antes en la fortaleza del cañón.</string>
-		<string _locid="606062">Contratar bandidos</string>
-		<string _locid="606063">Contratar desperados</string>
-		<string _locid="606064">Contratar cuatreros</string>
+		<string _locid="606059">Casinos indios</string>
+        <string _locid="606060">Las técnicas de "baraja trucada" y "contar las cartas" están disponibles una edad antes en la fortaleza del cañón y son más baratas.</string>
+		<string _locid="606061">Contratar bandidos</string>
+		<string _locid="606062">Contratar desperados</string>
+		<string _locid="606063">Contratar cuatreros</string>
+		<string _locid="606064">Vagón de asalto (sólo IA)</string>
+		<string _locid="606065">Se transforma en un asalto, sólo disponible para jugadores IA.</string>
+		<string _locid="606066" symbol="cStringHighNoonEnemy">¡El mediodía brilla con fuerza! ¡Tu posición ha sido revelada temporalmente a %s!</string>
+		<string _locid="606067" symbol="cStringHighNoonTeammate">¡El mediodía brilla con fuerza! La posición de tus enemigos fue revelada temporalmente a %s.</string>
+		<string _locid="606068" symbol="cStringHighNoonYou">¡El mediodía brilla con fuerza! La posición de tus enemigos te ha sido revelada temporalmente.</string>
+		<string _locid="606069">Artillería a caballo infame</string>
+		<string _locid="606070">Artillería a caballo épica</string>
+		<string _locid="606071">Chamán</string>
+		<string _locid="606072">Sana a las unidades heridas y puede trabajar en el templo, generando experiencia.</string>
+		<string _locid="606073">EQ. 2 chamanes</string>
+		<string _locid="606074">3 chamanes</string>
+		<string _locid="606075">5 chamanes</string>
+		<string _locid="606076">Apoyo anakena</string>
+		<string _locid="606077">El jefe de los anakena en vía 8 lanceros mata'a y 8 lanzajabalinas mata'a.</string>
+		<string _locid="606078">Apoyo maunga tea-tea</string>
+		<string _locid="606079">El jefe de los maunga tea-tea envía 10 honderos de rocas calientes y les permite entrenarse más rápido.</string>
+		<string _locid="606080">Apoyo hanga roa</string>
+		<string _locid="606081">El jefe de los hanga roa envía 6 balsas de pesca y aumenta la velocidad de recolección de todos tus pesqueros.</string>
+		<string _locid="606082">Apoyo rano raraku Support</string>
+		<string _locid="606083">El jefe de los rano raraku envía 15 matatoas.</string>
+		<string _locid="606084">Apoyo akahanga</string>
+		<string _locid="606085">El jefe de los akahanga envía 12 atqueros de obsidiana.</string>
+		<string _locid="606086">Apoyo orongo</string>
+		<string _locid="606087">El jefe de los orongo envía 4 constructores de campamento y aumenta los puntos de resistencia de todos tus edificios.</string>
+		<string _locid="606088">Apoyo rapa nui del este</string>
+		<string _locid="606089">El jefe de los rapa nui del este te envía 10 aldeanos y te permite tener 20 de población sin la necesidad de construir hare paengas (no aumenta la población total).</string>
+		<string _locid="606090">Apoyo moto nui</string>
+		<string _locid="606091">El jefe de los moto nui envía 17 corredores manu y aumenta el radio de visión de todas tus unidades.</string>
+		<string _locid="606092">Reino de Rapa Nui</string>
+		<string _locid="606093">Sacerdotes de los Marae</string>
+		<string _locid="606094">Aumenta la efectividad de los chamanes asignados en el templo.</string>
+		<string _locid="606095">Canoas con doble casco</string>
+		<string _locid="606096">Aumenta los puntos de resistencia de todos los barcos.</string>
+		<string _locid="606097">Asalte oleante</string>
+		<string _locid="606098">Buques de guerra con mejor ataque.</string>
+		<string _locid="606099">Observación de las estrellas</string>
+		<string _locid="606100">Buques de guerra con mayor velocidad y rango de visión.</string>
+		<string _locid="606101">Buscadores de conchas</string>
+		<string _locid="606102">Envía 8 mercenarios aleatorios.</string>
+		<string _locid="606103">Los aldeanos recolectan más rápido alimentos de las bayas y madera.</string>
+		<string _locid="606104">Cavado en conchas</string>
+		<string _locid="606105">Aumenta notablemente la capacidad de pesca de los barcos de guerra polinesios.</string>
 		
 			<!--INNIGOP'S VANILLA FIXES-->
 		
