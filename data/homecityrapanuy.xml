@@ -964,6 +964,13 @@
       <displayunitcount>2</displayunitcount>
     </card>
     <card>
+      <name>HCPolynesiansShellLures</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
       <name>HCPolynesiansDoubleHulledCanoes</name>
       <maxcount>1</maxcount>
       <level>10</level>
@@ -1557,6 +1564,7 @@
       <tech x="1.0" y="5.0">HCPolynesiansShipTongiakis1</tech>
       <tech x="1.0" y="5.0">HCPolynesiansShipTongiakis2</tech>
       <tech x="1.0" y="5.0">HCPolynesiansShipHokulea</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansShellLures</tech>
       <tech x="2.0" y="3.0">HCPolynesiansDoubleHulledCanoes</tech>
       <tech x="2.0" y="3.0">HCPolynesiansTidalAssault</tech>
       <tech x="2.0" y="3.0">HCPolynesiansWayfindingStars</tech>
@@ -1587,6 +1595,7 @@
       <tech x="1.0" y="5.0">HCPolynesiansShipTongiakis1</tech>
       <tech x="1.0" y="5.0">HCPolynesiansShipTongiakis2</tech>
       <tech x="1.0" y="5.0">HCPolynesiansShipHokulea</tech>
+      <tech x="2.0" y="3.0">HCPolynesiansShellLures</tech>
       <tech x="2.0" y="3.0">HCPolynesiansDoubleHulledCanoes</tech>
       <tech x="2.0" y="3.0">HCPolynesiansTidalAssault</tech>
       <tech x="2.0" y="3.0">HCPolynesiansWayfindingStars</tech>

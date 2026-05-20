@@ -1017,7 +1017,7 @@ minInterval 180 // Research to be started 3 minutes into the Commerce Age.
    }
    else if (cMyCiv == cCivRapaNuy)
    {
-      villagerHPTechID = cTechPolynesianMedicinalHerbs;
+      villagerHPTechID = cTechPolynesianHerbology;
    }
    else // European.
    {

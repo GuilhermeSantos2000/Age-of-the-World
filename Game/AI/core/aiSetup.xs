@@ -110,9 +110,9 @@ void initCivUnitTypes()
          gFarmFoodTactic = cTacticFieldFood;
          gFarmGoldTactic = cTacticFieldCoin;
          gFarmWoodTactic = cTacticFieldWood;
-		 cMaxSettlersPerFarm = 3;
-         cMaxSettlersPerPlantation = 3;
-         cMaxSettlersPerWoodBuilding = 3;
+		 cMaxSettlersPerFarm = 5;
+         cMaxSettlersPerPlantation = 5;
+         cMaxSettlersPerWoodBuilding = 5;
       }
 	  
 	  if (cMyCiv == cCivCowboys)
@@ -418,13 +418,16 @@ void initCivUnitTypes()
 		 gTowerUnit = cUnitTypedeTower;
 	     gFarmUnit = cUnitTypeYorubaField;
 	     gPlantationUnit = cUnitTypeYorubaField;
+         gWoodUnit = cUnitTypeYorubaField;
          gFrigateUnit = cUnitTypedeMercDhow;
 	  
-         cMaxSettlersPerFarm = 5;
-         cMaxSettlersPerPlantation = 5;
+		 cMaxSettlersPerFarm = 10;
+		 cMaxSettlersPerWoodBuilding = 10;
+         cMaxSettlersPerPlantation = 10;
 
          gFarmFoodTactic = cTacticFieldFood;
          gFarmGoldTactic = cTacticFieldCoin;
+		 gFarmWoodTactic = cTacticFieldWood;
       }
 	  if (cMyCiv == cCivEgyptians)
       {

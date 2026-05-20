@@ -1784,9 +1784,9 @@
       <rate type="AbstractInfiniteCrate">8.000000</rate>
       <rate type="deTorpBush2">0.670000</rate>
       <rate type="deMountainMonastery">0.600000</rate>
-      <rate type="RapaNuyVegetablePatch" resource="Food">0.340000</rate>
-      <rate type="RapaNuyVegetablePatch" resource="Wood">0.340000</rate>
-      <rate type="RapaNuyVegetablePatch" resource="Gold">0.340000</rate>
+      <rate type="RapaNuyVegetablePatch" resource="Food">0.500000</rate>
+      <rate type="RapaNuyVegetablePatch" resource="Wood">0.500000</rate>
+      <rate type="RapaNuyVegetablePatch" resource="Gold">0.500000</rate>
       <rate type="InuitPlantation" resource="Gold">0.500000</rate>
       <rate type="InuitPlantation" resource="Wood">0.500000</rate>
       <rate type="deField" resource="Food">0.500000</rate>
@@ -2025,14 +2025,14 @@
     <tech row="0" page="1" column="0">CharruaHuntingBolas</tech>
     <tech row="0" page="1" column="0">CharruaPitTrap</tech>
     <tech row="0" page="1" column="0">CharruaHuntingParties</tech>
-    <tech row="0" page="1" column="0">HunterGathererCulture</tech>
-	<tech row="0" page="1" column="0">NatureDwellers</tech>
+    <tech row="0" page="1" column="0">PolynesianTracking</tech>
+	<tech row="0" page="1" column="0">PolynesianBirdHunting</tech>
     <tech row="0" page="1" column="0">LatinHuntingDogs</tech>
 	<tech row="0" page="1" column="0">HuntingRifles</tech>
     <tech row="0" page="0" column="0">TupiHuntingDogs</tech>
-    <tech row="0" page="1" column="1">TotaraLogs</tech>
-	<tech row="0" page="1" column="1">KoaWoodCarvings</tech>
-	<tech row="0" page="1" column="1">SacredWoods</tech>
+    <tech row="0" page="1" column="1">PolynesianSacredWoods</tech>
+	<tech row="0" page="1" column="1">PolynesianIronwood</tech>
+	<tech row="0" page="1" column="1">PolynesianWoodCarvings</tech>
 	<tech row="0" page="1" column="1">DeforestationPolynesian</tech>
     <tech row="0" page="1" column="1">JesuitDeforestation</tech>
     <tech row="0" page="1" column="1">SharpenedAxes</tech>
@@ -2045,8 +2045,8 @@
     <tech row="0" page="0" column="1">TupiForestSpiritCeremony</tech>
     <tech row="0" page="0" column="1">TupiImpDeforestationNative</tech>
     <tech row="0" page="0" column="1">TupiForestPeopleCeremony</tech>
-    <tech row="0" page="1" column="2">StoneSculpting</tech>
-	<tech row="0" page="1" column="2">MetalTools</tech>
+    <tech row="0" page="1" column="2">PolynesianObsidianTools</tech>
+	<tech row="0" page="1" column="2">PolynesianIslandQuarries</tech>
 	<tech row="0" page="1" column="2">SteelPickaxes</tech>
 	<tech row="0" page="1" column="2">SmeltingFurnaces</tech>
 	<tech row="0" page="1" column="2">Flashlights</tech>
@@ -2054,7 +2054,7 @@
 	<tech row="0" page="1" column="2">Quarrying</tech>
 	<tech row="0" page="0" column="2">TupiForestBounty</tech>
 	<tech row="0" page="0" column="2">TupiForragingKnowledge</tech>
-    <tech row="0" page="1" column="3">PolynesianMedicinalHerbs</tech>
+    <tech row="0" page="1" column="3">PolynesianHerbology</tech>
     <tech row="0" page="1" column="3">FastBurningGunPowder</tech>
     <tech row="0" page="1" column="3">VillagePatrols</tech>
     <tech row="0" page="1" column="3">SpiritMedicine</tech>
@@ -2264,8 +2264,8 @@
 	<train row="0" page="0" column="2">MalteseGalleon</train>
 	<train row="0" page="0" column="3">Hokulea</train>
 	<train row="0" page="0" column="3">PetatesCanoe</train>
-    <tech row="0" page="1" column="0">LiveBait</tech>
-    <tech row="0" page="1" column="0">SpearFishing</tech>
+    <tech row="0" page="1" column="0">PolynesianBoneHooks</tech>
+    <tech row="0" page="1" column="0">PolynesianStoneSinkers</tech>
     <tech row="0" page="1" column="0">TupiGillNets</tech>
     <tech row="0" page="1" column="0">TupiLongLines</tech>		
     <tech row="0" page="1" column="2">TupiWarCanoeDamage</tech>
@@ -18704,6 +18704,18 @@
     <unittype>Building</unittype>
     <unittype>Economic</unittype>
     <unittype>BuildingClass</unittype>
+    <train row="0" page="0" column="0">Cow</train>
+    <train row="0" page="0" column="0">ypGoat</train>
+    <train row="0" page="0" column="0">Llama</train>
+    <train row="0" page="0" column="0">ypSacredCow</train>
+    <train row="0" page="0" column="0">deSangaCattle</train>
+    <train row="0" page="0" column="0">Sheep</train>
+    <train row="0" page="0" column="0">ypWaterBuffalo</train>
+    <train row="0" page="0" column="0">ypYak</train>
+    <train row="0" page="0" column="0">deZebuCattle</train>
+    <train row="0" page="0" column="0">Pig</train>
+    <train row="0" page="0" column="0">Chicken</train>
+    <train row="0" page="0" column="0">NguniCow</train>
     <tech row="0" page="1" column="0">Varzeas</tech>
     <tech row="0" page="1" column="0">CoivaraCycle</tech>
     <tech row="0" page="1" column="0">EarthRenewalCeremony</tech>
@@ -21780,12 +21792,14 @@
   <unit id="6268" name="RapaNuyVegetablePatch">
     <dbid>10268</dbid>
     <displaynameid>600321</displaynameid>
-    <obstructionradiusx>1.5000</obstructionradiusx>
-    <obstructionradiusz>1.5000</obstructionradiusz>
+    <obstructionradiusx>4.0000</obstructionradiusx>
+    <obstructionradiusz>4.0000</obstructionradiusz>
+    <farmingradiusx>2.0000</farmingradiusx>
+    <farmingradiusz>2.0000</farmingradiusz>
     <maxvelocity>0.0000</maxvelocity>
     <movementtype>land</movementtype>
     <animfile>buildings\rapanuy_vegetable_patch\rapanuy_vegetable_patch.xml</animfile>
-    <deadreplacement>BuildingRubble3x3</deadreplacement>
+    <deadreplacement>BuildingRubble4x4</deadreplacement>
     <deadreplacementlifespan>15</deadreplacementlifespan>
     <impacttype>Wood</impacttype>
     <physicsinfo>mill</physicsinfo>
@@ -21795,13 +21809,13 @@
     <rollovertextid>600322</rollovertextid>
     <shortrollovertextid>599771</shortrollovertextid>
     <legacyhotkeycontext>RicePaddyAccel</legacyhotkeycontext>
-    <initialhitpoints>500.0000</initialhitpoints>
-    <maxhitpoints>500.0000</maxhitpoints>
+    <initialhitpoints>1250.0000</initialhitpoints>
+    <maxhitpoints>1250.0000</maxhitpoints>
     <los>12.0000</los>
     <buildpoints>15.0000</buildpoints>
-    <bounty>20.0000</bounty>
-    <buildbounty>15.0000</buildbounty>
-    <cost resourcetype="Wood">80.0000</cost>
+    <bounty>80.0000</bounty>
+    <buildbounty>40.0000</buildbounty>
+    <cost resourcetype="Wood">200.0000</cost>
     <carrycapacity resourcetype="Food">100.0000</carrycapacity>
     <carrycapacity resourcetype="Gold">100.0000</carrycapacity>
     <carrycapacity resourcetype="Wood">100.0000</carrycapacity>
@@ -21813,8 +21827,8 @@
     <allowedage>0</allowedage>
     <armor type="Siege" value="0.0000">
     </armor>
-    <gathererlimit>3</gathererlimit>
-    <builderlimit>3</builderlimit>
+    <gathererlimit>5</gathererlimit>
+    <builderlimit>5</builderlimit>
     <unittype>LogicalTypeValidSabotage</unittype>
     <unittype>LogicalTypeMinimapFilterEconomic</unittype>
     <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
@@ -21858,6 +21872,8 @@
     <flag>PaintTextureWhenPlacing</flag>
     <flag>UnlimitedSupply</flag>
     <flag>ColonyBuilding</flag>
+    <flag>UseFarmingAnims</flag>
+    <flag>NonSolid</flag>
     <flag>Tracked</flag>
     <flag>BuildingShowTactics</flag>
     <command page="10" column="7">Delete</command>
@@ -25557,10 +25573,16 @@
     <unittype>ExcludeFromRansom</unittype>
     <train row="0" page="6" column="0">TownCenter</train>
     <train row="0" page="6" column="1">TradingPost</train>
-    <train row="0" page="6" column="3">WarDog</train>
-    <train row="0" page="6" column="3">PetJaguar</train>
+    <train row="0" page="6" column="2">ZuluRoyalHut</train>
+    <train row="0" page="6" column="3">deUniversity</train>
     <train row="0" page="6" column="4">NatBlowgunAmbusher</train>
-    <train row="0" page="6" column="5">NatClubmanLoyal</train>
+    <train row="0" page="6" column="4">WarDog</train>
+    <train row="0" page="6" column="4">NatClubmanLoyal</train>
+    <train row="0" page="6" column="4">PetCoyote</train>
+    <train row="0" page="6" column="4">YPPetTiger</train>
+    <train row="0" page="6" column="5">YPPetRhino</train>
+    <train row="0" page="6" column="4">YPPetWhiteTiger</train>
+    <train row="0" page="6" column="4">ypPetLion</train>
     <train row="0" page="6" column="5">PetCougar</train>
     <flag>CollidesWithProjectiles</flag>
     <flag>ApplyHandicapTraining</flag>
@@ -28564,7 +28586,7 @@
     <unittype>Resource</unittype>
     <unittype>Building</unittype>
     <train row="0" page="0" column="0">Pig</train>
-    <tech row="0" page="1" column="5">AcornFeed</tech>
+    <tech row="0" page="1" column="5">PolynesianAcornFeed</tech>
 	<tech row="0" page="2" column="0">BigLivestockPenRapaNuy</tech>
     <flag>UnlimitedSupply</flag>
     <flag>CollidesWithProjectiles</flag>
@@ -34535,7 +34557,7 @@
     <maxrunvelocity>6.0000</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>5.0000</turnrate>
-    <animfile>units\trade\indian_travois\native_travois.xml</animfile>
+    <animfile>units\villagers\covered_wagon\covered_wagon.xml</animfile>
     <impacttype>Wood</impacttype>
     <icon>resources\art\units\trade\travois_icon_64.png</icon>
     <portraiticon>resources\art\units\trade\travois_icon_portrait.png</portraiticon>
@@ -36421,6 +36443,17 @@
     <train row="0" page="6" column="1">TownCenter</train>
     <train row="0" page="6" column="2">MercBarbaryCorsair</train>
     <train row="0" page="6" column="3">deMercZenata</train>
+    <train row="0" page="6" column="2">dePalace</train>
+    <train row="0" page="6" column="3">deUniversity</train>
+    <train row="0" page="6" column="4">NatBlowgunAmbusher</train>
+    <train row="0" page="6" column="4">WarDog</train>
+    <train row="0" page="6" column="4">NatClubmanLoyal</train>
+    <train row="0" page="6" column="4">PetCoyote</train>
+    <train row="0" page="6" column="4">YPPetTiger</train>
+    <train row="0" page="6" column="5">YPPetRhino</train>
+    <train row="0" page="6" column="4">YPPetWhiteTiger</train>
+    <train row="0" page="6" column="4">ypPetLion</train>
+    <train row="0" page="6" column="5">PetCougar</train>
 	<flag>HeroName2</flag>
     <flag>ConstrainOrientation</flag>
     <flag>OrientUnitWithGround</flag>
@@ -49747,6 +49780,17 @@
     <train row="0" page="6" column="1">TownCenter</train>
     <train row="0" page="6" column="2">MercBarbaryCorsair</train>
     <train row="0" page="6" column="3">deMercZenata</train>
+    <train row="0" page="6" column="2">dePalace</train>
+    <train row="0" page="6" column="3">deUniversity</train>
+    <train row="0" page="6" column="4">NatBlowgunAmbusher</train>
+    <train row="0" page="6" column="4">WarDog</train>
+    <train row="0" page="6" column="4">NatClubmanLoyal</train>
+    <train row="0" page="6" column="4">PetCoyote</train>
+    <train row="0" page="6" column="4">YPPetTiger</train>
+    <train row="0" page="6" column="5">YPPetRhino</train>
+    <train row="0" page="6" column="4">YPPetWhiteTiger</train>
+    <train row="0" page="6" column="4">ypPetLion</train>
+    <train row="0" page="6" column="5">PetCougar</train>
 	<flag>HeroName2</flag>
     <flag>ConstrainOrientation</flag>
     <flag>OrientUnitWithGround</flag>
@@ -53083,7 +53127,7 @@
     <maxrunvelocity>6.0000</maxrunvelocity>
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
-    <animfile>units\priests\calusa_shell_shaman\calusa_shell_shaman.xml</animfile>
+    <animfile>units\natives\iroquois\priest\priest.xml</animfile>
     <impacttype>Flesh</impacttype>
     <physicsinfo>dude</physicsinfo>
     <icon>resources\art\units\calusashellshaman_icon.png</icon>
@@ -66521,6 +66565,7 @@
     <projectileprotounit>InvisibleProjectile</projectileprotounit>
     <unitaitype>Civilian</unitaitype>
     <trainpoints>30.0000</trainpoints>
+    <buildlimit>1</buildlimit>
     <carrycapacity resourcetype="Food">1.0000</carrycapacity>
     <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
     <carrycapacity resourcetype="Gold">1.0000</carrycapacity>

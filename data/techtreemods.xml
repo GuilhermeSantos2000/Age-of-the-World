@@ -2423,7 +2423,7 @@
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">PolynesianLivestockPen</target>
       </effect>
-	  <effect type="TechStatus" status="obtainable">AcornFeed</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianAcornFeed</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Pig</target>
       </effect>
@@ -2471,15 +2471,15 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Market</target>
       </effect>
-	  <effect type="TechStatus" status="obtainable">HunterGathererCulture</effect>
-	  <effect type="TechStatus" status="obtainable">NatureDwellers</effect>
-	  <effect type="TechStatus" status="obtainable">TotaraLogs</effect>
-	  <effect type="TechStatus" status="obtainable">KoaWoodCarvings</effect>
-	  <effect type="TechStatus" status="obtainable">SacredWoods</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianTracking</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianBirdHunting</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianSacredWoods</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianIronwood</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianWoodCarvings</effect>
 	  <effect type="TechStatus" status="obtainable">DeforestationPolynesian</effect>
-	  <effect type="TechStatus" status="obtainable">StoneSculpting</effect>
-	  <effect type="TechStatus" status="obtainable">MetalTools</effect>
-	  <effect type="TechStatus" status="obtainable">PolynesianMedicinalHerbs</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianObsidianTools</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianIslandQuarries</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianHerbology</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">RapaNuyArtilleryFoundry</target>
       </effect>
@@ -2558,8 +2558,8 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Dock</target>
       </effect>
-	  <effect type="TechStatus" status="obtainable">LiveBait</effect>
-	  <effect type="TechStatus" status="obtainable">SpearFishing</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianBoneHooks</effect>
+	  <effect type="TechStatus" status="obtainable">PolynesianStoneSinkers</effect>
 	  <effect type="TechStatus" status="obtainable">PolynesianBoatDamage</effect>
 	  <effect type="TechStatus" status="obtainable">RapaNuyBoatHitpoints</effect>
 	  <effect type="TechStatus" status="obtainable">RapaNuyLegendaryBoats</effect>
@@ -11427,56 +11427,50 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HunterGathererCulture" type="Normal">
+  <tech name="PolynesianTracking" type="Normal">
     <dbid>800372</dbid>
     <displaynameid>600641</displaynameid>
     <cost resourcetype="Wood">50.0000</cost>
     <cost resourcetype="Gold">50.0000</cost>
     <researchpoints>20.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\HunterGathererCulture.png</icon>
-    <rollovertextid>600652</rollovertextid>
+    <icon>resources\images\icons\techs\PolynesianTracking.png</icon>
+    <rollovertextid>23400</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
       <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-	  <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="AbstractBerryBush" relativity="BasePercent">
-        <target type="ProtoUnit">AbstractVillager</target>
-      </effect>
     </effects>
   </tech>
-  <tech name="NatureDwellers" type="Normal">
+  <tech name="PolynesianBirdHunting" type="Normal">
     <dbid>800373</dbid>
     <displaynameid>600642</displaynameid>
     <cost resourcetype="Wood">125.0000</cost>
     <cost resourcetype="Gold">125.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\NatureDwellers.png</icon>
-    <rollovertextid>600652</rollovertextid>
+    <icon>resources\images\icons\techs\PolynesianBirdHunting.png</icon>
+    <rollovertextid>30448</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
-      <techstatus status="Active">HunterGathererCulture</techstatus>
+      <techstatus status="Active">PolynesianTracking</techstatus>
       <techstatus status="Active">Colonialize</techstatus>
     </prereqs>
     <effects>
       <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
-	  <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="AbstractBerryBush" relativity="BasePercent">
-        <target type="ProtoUnit">AbstractVillager</target>
-      </effect>
     </effects>
   </tech>
-  <tech name="StoneSculpting" type="Normal">
+  <tech name="PolynesianObsidianTools" type="Normal">
     <dbid>800374</dbid>
     <displaynameid>600643</displaynameid>
     <cost resourcetype="Food">75.0000</cost>
     <cost resourcetype="Wood">75.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\StoneSculpting.png</icon>
+    <icon>resources\images\icons\techs\PolynesianObsidianTools.png</icon>
     <rollovertextid>28749</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
@@ -11488,19 +11482,19 @@
       </effect>
     </effects>
   </tech>
-  <tech name="MetalTools" type="Normal">
+  <tech name="PolynesianIslandQuarries" type="Normal">
     <dbid>800375</dbid>
     <displaynameid>600644</displaynameid>
     <cost resourcetype="Food">200.0000</cost>
     <cost resourcetype="Wood">200.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\MetalTools.png</icon>
+    <icon>resources\images\icons\techs\PolynesianIslandQuarries.png</icon>
     <rollovertextid>28747</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
       <techstatus status="Active">Colonialize</techstatus>
-      <techstatus status="Active">StoneSculpting</techstatus>
+      <techstatus status="Active">PolynesianObsidianTools</techstatus>
     </prereqs>
     <effects>
       <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="AbstractMine" relativity="BasePercent">
@@ -11511,15 +11505,15 @@
       </effect>
     </effects>
   </tech>
-  <tech name="TotaraLogs" type="Normal">
+  <tech name="PolynesianSacredWoods" type="Normal">
     <dbid>800376</dbid>
     <displaynameid>600645</displaynameid>
     <cost resourcetype="Food">100.0000</cost>
     <cost resourcetype="Gold">150.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\TotaraLogs.png</icon>
-    <rollovertextid>44609</rollovertextid>
+    <icon>resources\images\icons\techs\PolynesianSacredWoods.png</icon>
+    <rollovertextid>606103</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
       <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="Tree" relativity="BasePercent">
@@ -11528,20 +11522,23 @@
       <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="ypGroveBuilding" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+	  <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="AbstractBerryBush" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
     </effects>
   </tech>
-  <tech name="KoaWoodCarvings" type="Normal">
+  <tech name="PolynesianIronwood" type="Normal">
     <dbid>800377</dbid>
     <displaynameid>600646</displaynameid>
     <cost resourcetype="Food">150.0000</cost>
     <cost resourcetype="Gold">235.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\KoaWoodCarvings.png</icon>
+    <icon>resources\images\icons\techs\PolynesianIronwood.png</icon>
     <rollovertextid>44607</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
-      <techstatus status="Active">TotaraLogs</techstatus>
+      <techstatus status="Active">PolynesianSacredWoods</techstatus>
       <techstatus status="Active">Colonialize</techstatus>
     </prereqs>
     <effects>
@@ -11553,19 +11550,19 @@
       </effect>
     </effects>
   </tech>
-  <tech name="SacredWoods" type="Normal">
+  <tech name="PolynesianWoodCarvings" type="Normal">
     <dbid>800378</dbid>
     <displaynameid>600647</displaynameid>
     <cost resourcetype="Food">250.0000</cost>
     <cost resourcetype="Gold">400.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\SacredWoods.png</icon>
+    <icon>resources\images\icons\techs\PolynesianWoodCarvings.png</icon>
     <rollovertextid>44605</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
       <techstatus status="Active">Fortressize</techstatus>
-      <techstatus status="Active">KoaWoodCarvings</techstatus>
+      <techstatus status="Active">PolynesianIronwood</techstatus>
     </prereqs>
     <effects>
       <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="Tree" relativity="BasePercent">
@@ -11587,7 +11584,7 @@
     <rollovertextid>45661</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
-      <techstatus status="Active">SacredWoods</techstatus>
+      <techstatus status="Active">PolynesianWoodCarvings</techstatus>
       <techstatus status="Active">Imperialize</techstatus>
     </prereqs>
     <effects>
@@ -11599,14 +11596,14 @@
       </effect>
     </effects>
   </tech>
-  <tech name="AcornFeed" type="Normal">
+  <tech name="PolynesianAcornFeed" type="Normal">
     <dbid>800380</dbid>
     <displaynameid>600648</displaynameid>
     <cost resourcetype="Wood">75.0000</cost>
     <cost resourcetype="Gold">75.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\AcornFeed.png</icon>
+    <icon>resources\images\icons\techs\PolynesianAcornFeed.png</icon>
     <rollovertextid>23402</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
@@ -11633,14 +11630,14 @@
       </effect>
     </effects>
   </tech>
-  <tech name="LiveBait" type="Normal">
+  <tech name="PolynesianBoneHooks" type="Normal">
     <dbid>800381</dbid>
     <displaynameid>600649</displaynameid>
     <cost resourcetype="Wood">90.0000</cost>
     <cost resourcetype="Gold">90.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\LiveBait.png</icon>
+    <icon>resources\images\icons\techs\PolynesianBoneHooks.png</icon>
     <rollovertextid>24303</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
@@ -11658,19 +11655,19 @@
       </effect>
     </effects>
   </tech>
-  <tech name="SpearFishing" type="Normal">
+  <tech name="PolynesianStoneSinkers" type="Normal">
     <dbid>800382</dbid>
     <displaynameid>600650</displaynameid>
     <cost resourcetype="Wood">200.0000</cost>
     <cost resourcetype="Gold">200.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\SpearFishing.png</icon>
+    <icon>resources\images\icons\techs\PolynesianStoneSinkers.png</icon>
     <rollovertextid>24305</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <prereqs>
       <techstatus status="Active">Colonialize</techstatus>
-      <techstatus status="Active">LiveBait</techstatus>
+      <techstatus status="Active">PolynesianBoneHooks</techstatus>
     </prereqs>
     <effects>
       <effect type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="AbstractFish" relativity="BasePercent">
@@ -11687,13 +11684,13 @@
       </effect>
     </effects>
   </tech>
-  <tech name="PolynesianMedicinalHerbs" type="Normal">
+  <tech name="PolynesianHerbology" type="Normal">
     <dbid>800383</dbid>
     <displaynameid>600651</displaynameid>
     <cost resourcetype="Food">120.0000</cost>
     <researchpoints>30.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\PolynesianMedicinalHerbs.png</icon>
+    <icon>resources\images\icons\techs\PolynesianHerbology.png</icon>
     <rollovertextid>44603</rollovertextid>
     <flag>UpgradeTech</flag>
     <flag>CountsTowardEconomicScore</flag>
@@ -18797,7 +18794,19 @@
 	  <effect type="TechStatus" status="obtainable">deGuardianBoarUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">deGuardianWildDogBearUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">deGuardianBeastOfGevaudanUnlockShadow</effect>
-	  <effect type="TechStatus" status="obtainable">deGuardianBeastUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">deGuardianBeastUnlockShadow</effect>	  
+	  <effect type="TechStatus" status="obtainable">CowUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">GoatUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">LlamaUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">SacredCowUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">SangaCattleUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">SheepUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">WaterBuffaloUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">YakUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">ZebuCattleUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">PigUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">ChickenUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">NguniCowUnlockShadow</effect>
     </effects>
   </tech>
   <tech name="EliteTamoioFireStarter" type="Normal">
@@ -55035,46 +55044,46 @@
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">HunterGathererCulture</target>
+        <target type="Tech">PolynesianTracking</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HunterGathererCulture</target>
+        <target type="Tech">PolynesianTracking</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">NatureDwellers</target>
+        <target type="Tech">PolynesianBirdHunting</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">NatureDwellers</target>
+        <target type="Tech">PolynesianBirdHunting</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">StoneSculpting</target>
+        <target type="Tech">PolynesianObsidianTools</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">StoneSculpting</target>
+        <target type="Tech">PolynesianObsidianTools</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">MetalTools</target>
+        <target type="Tech">PolynesianIslandQuarries</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">MetalTools</target>
+        <target type="Tech">PolynesianIslandQuarries</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">TotaraLogs</target>
+        <target type="Tech">PolynesianSacredWoods</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">TotaraLogs</target>
+        <target type="Tech">PolynesianSacredWoods</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">KoaWoodCarvings</target>
+        <target type="Tech">PolynesianIronwood</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">KoaWoodCarvings</target>
+        <target type="Tech">PolynesianIronwood</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">SacredWoods</target>
+        <target type="Tech">PolynesianWoodCarvings</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">SacredWoods</target>
+        <target type="Tech">PolynesianWoodCarvings</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
         <target type="Tech">DeforestationPolynesian</target>
@@ -55083,25 +55092,25 @@
         <target type="Tech">DeforestationPolynesian</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">AcornFeed</target>
+        <target type="Tech">PolynesianAcornFeed</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">AcornFeed</target>
+        <target type="Tech">PolynesianAcornFeed</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">LiveBait</target>
+        <target type="Tech">PolynesianBoneHooks</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">LiveBait</target>
+        <target type="Tech">PolynesianBoneHooks</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">SpearFishing</target>
+        <target type="Tech">PolynesianStoneSinkers</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">SpearFishing</target>
+        <target type="Tech">PolynesianStoneSinkers</target>
       </effect>
 	  <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
-        <target type="Tech">PolynesianMedicinalHerbs</target>
+        <target type="Tech">PolynesianHerbology</target>
       </effect>
     </effects>
   </tech>
@@ -72442,8 +72451,9 @@
     <icon>resources\images\icons\techs\MoroccansAmghar.png</icon>
     <rollovertextid>605384</rollovertextid>
     <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects> 
-	  <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="BerberSultan" relativity="Absolute">
+      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="BerberSultan" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -72463,8 +72473,9 @@
     <icon>resources\images\icons\techs\MoroccansQaid.png</icon>
     <rollovertextid>605386</rollovertextid>
     <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects> 
-	  <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="BerberSultan" relativity="Absolute">
+      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="BerberSultan" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -78071,6 +78082,9 @@
       <effect type="Data" action="Gather" amount="1.35" subtype="WorkRate" unittype="PolynesianCeremonialSite" relativity="BasePercent">
         <target type="ProtoUnit">xpMedicineMan</target>
       </effect>
+      <effect type="Data" action="AutoGatherXP" amount="1.20" subtype="WorkRate" unittype="XP" relativity="BasePercent">
+        <target type="ProtoUnit">xpMedicineMan</target>
+      </effect>
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
@@ -78138,6 +78152,37 @@
       <effect type="Data" amount="8.00" subtype="FreeHomeCityUnitRandom" unittype="LogicalTypePickableMercOutlaw" relativity="Absolute">
         <target type="Player">
         </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCPolynesiansShellLures" type="Normal">
+    <dbid>105495</dbid>
+    <displaynameid>606104</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\PolynesiansShellLures.png</icon>
+    <rollovertextid>606105</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="Gather" amount="0.55" subtype="WorkRate" unittype="AbstractFish" relativity="Absolute">
+        <target type="ProtoUnit">OutriggerCanoe</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.33" subtype="WorkRate" unittype="AbstractWhale" relativity="Absolute">
+        <target type="ProtoUnit">OutriggerCanoe</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.55" subtype="WorkRate" unittype="AbstractFish" relativity="Absolute">
+        <target type="ProtoUnit">Tongiaki</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.33" subtype="WorkRate" unittype="AbstractWhale" relativity="Absolute">
+        <target type="ProtoUnit">Tongiaki</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.55" subtype="WorkRate" unittype="AbstractFish" relativity="Absolute">
+        <target type="ProtoUnit">Hokulea</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.33" subtype="WorkRate" unittype="AbstractWhale" relativity="Absolute">
+        <target type="ProtoUnit">Hokulea</target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
     </effects>
@@ -80689,6 +80734,198 @@
     <effects>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">TupideGuardianBeast</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="CowUnlockShadow" type="Normal">
+    <dbid>901035</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="Cow" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GoatUnlockShadow" type="Normal">
+    <dbid>901036</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="ypGoat" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ypGoat</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="LlamaUnlockShadow" type="Normal">
+    <dbid>901037</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="Llama" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Llama</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="SacredCowUnlockShadow" type="Normal">
+    <dbid>901038</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="ypSacredCow" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ypSacredCow</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="SangaCattleUnlockShadow" type="Normal">
+    <dbid>901039</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="deSangaCattle" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deSangaCattle</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="SheepUnlockShadow" type="Normal">
+    <dbid>901040</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="Sheep" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Sheep</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="WaterBuffaloUnlockShadow" type="Normal">
+    <dbid>901041</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="ypWaterBuffalo" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ypWaterBuffalo</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="YakUnlockShadow" type="Normal">
+    <dbid>901042</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="ypYak" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ypYak</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ZebuCattleUnlockShadow" type="Normal">
+    <dbid>901043</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="deZebuCattle" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deZebuCattle</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="PigUnlockShadow" type="Normal">
+    <dbid>901044</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="Pig" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Pig</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChickenUnlockShadow" type="Normal">
+    <dbid>901045</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="Chicken" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Chicken</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="NguniCowUnlockShadow" type="Normal">
+    <dbid>901046</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="NguniCow" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">NguniCow</target>
       </effect>
     </effects>
   </tech>

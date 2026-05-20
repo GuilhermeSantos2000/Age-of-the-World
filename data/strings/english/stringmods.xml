@@ -23,7 +23,7 @@
 	<string _locid="35379">Villagers gather Coin from Estates, Rice Paddies and Apiaries faster.</string>
 	<string _locid="35379">Villagers gather Coin from Estates, Rice Paddies and Apiaries faster.</string>
     <string _locid="47222">For the rest of the game, a steady trickle of Coin enriches you, and your Estates or Silk Plantations are more productive.</string>
-    <string _locid="47138">Farm, Estate, Pasture and Vegetable Patch upgrades available before the Imperial Age are now free.</string>
+    <string _locid="47138">Farm, Estate, Pasture and Manavai upgrades available before the Imperial Age are now free.</string>
     <string _locid="110265">Age-Up Cards:</string>
     <string _locid="69440">A Samurai musters at every Castle or Tower.</string>
     <string _locid="101565">Towers get a cannon attack and more hitpoints (Towers built on walls will not benefit from the hitpoints increase).</string>
@@ -438,7 +438,7 @@
     <string _locid="599598">6 Obsidian Archers\n \nGod Power: Blessing of Creation - Temporarily decreases the train time of your land military units by 35%.</string>
     <string _locid="599599">3 Obsidian Archers\n \nGod Power: Blessing of Creation - Temporarily decreases the train time of your land military units by 25%.</string>
     <string _locid="599600" symbol="cStringCivNameRapaNui">Rapa Nui</string>
-    <string _locid="599601" symbol="cStringCivRolloverRapaNui">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Polynesian\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nPolynesian civilizations age up by selecting a different deity each age at the Temple, becoming said deity's temple and unlocking a unique God Power. Each civilization also has a signature statue that provides an array of effects - In the case of the Rapa Nui, these statues are Moais.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nMata'A Spearman, Obsidian Archer, Mata'A Spear Thrower, Matatoa, Manu Runner, Hot Rock Slinger, Flaming Ram, Giant Slingshot.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nHare Paenga, Vegetable Patch, Siege Kahus.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Statue:&lt;/color&gt;\nMoai\n\nThe Rapa Nui are the Polynesian peoples indigenous to Easter Island. Hotu Matuꞌa led his people from Hiva and then landed at Anakena beach, where they spread out across the island, sub-divided it between clans claiming descent from his sons, and lived for more than a thousand years in their isolated island home at the southeastern tip of the Polynesian Triangle.</string>
+    <string _locid="599601" symbol="cStringCivRolloverRapaNui">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Polynesian\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nPolynesian civilizations age up by selecting a different deity each age at the Temple, becoming said deity's temple and unlocking a unique God Power. Each civilization also has a signature statue that provides an array of effects - In the case of the Rapa Nui, these statues are Moais.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nMata'A Spearman, Obsidian Archer, Mata'A Spear Thrower, Matatoa, Manu Runner, Hot Rock Slinger, Flaming Ram, Giant Slingshot.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nHare Paenga, Manavai, Siege Kahus.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Statue:&lt;/color&gt;\nMoai\n\nThe Rapa Nui are the Polynesian peoples indigenous to Easter Island. Hotu Matuꞌa led his people from Hiva and then landed at Anakena beach, where they spread out across the island, sub-divided it between clans claiming descent from his sons, and lived for more than a thousand years in their isolated island home at the southeastern tip of the Polynesian Triangle.</string>
     <string _locid="599602">Hanga Roa</string>
     <string _locid="599603">Rapa Nui</string>
     <string _locid="599604">Tree - Olive</string>
@@ -515,7 +515,7 @@
 	<string _locid="599678">Animal Husbandry</string>
 	<string _locid="599679">Tree House</string>
     <string _locid="599680" symbol="cStringCivNameTupi">Tupi</string>
-    <string _locid="599681" symbol="cStringCivRolloverTupi">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Native American\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nRainforest Native Civilization - Cannot gather Gold. And they don't use it whatsoever, having an economy based on Food and Wood alone. Their War Chief can convert animal treasure guardians and allow a small number of them to be trained at the Animal Husbandry.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nBlackwood Archer, Iaguarabá, Ka'amondosara, Pokababá, Tamoio Fire Starter, Guayacuru, Jaguar, Piroga, and recruited Animal Treasure Guardians.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nOca, Abatiyba, Animal Husbandry.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Ceremonies:&lt;/color&gt;\nAmazon Regeneration Ceremony\n\nThe Tupi people inhabited almost all of Brazil's coast when the Portuguese first arrived there. Their population was estimated at 1 million people, nearly equal to the population of Portugal at the time. They were divided into tribes, each tribe numbering from 300 to 2,000 people.</string>
+    <string _locid="599681" symbol="cStringCivRolloverTupi">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Native American\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nRainforest Native Civilization - Cannot gather Gold. And they don't use it whatsoever, having an economy based on Food and Wood alone. Their War Chief can convert animal treasure guardians and allow a small number of them to be trained at the Animal Husbandry. Captured herdables (excluding HC exclusives) also become available at the Abatiyba.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nBlackwood Archer, Iaguarabá, Ka'amondosara, Pokababá, Tamoio Fire Starter, Guayacuru, Jaguar, Piroga, and recruited Animal Treasure Guardians.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nOca, Abatiyba, Animal Husbandry.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Ceremonies:&lt;/color&gt;\nAmazon Regeneration Ceremony\n\nThe Tupi people inhabited almost all of Brazil's coast when the Portuguese first arrived there. Their population was estimated at 1 million people, nearly equal to the population of Portugal at the time. They were divided into tribes, each tribe numbering from 300 to 2,000 people.</string>
 	<string _locid="599682">Iperoig</string>
     <string _locid="599683" symbol="cStringCultureTupi">Tupi</string>
     <string _locid="599684">Increases the build limit for Villagers by 45.</string>
@@ -1055,8 +1055,8 @@
 		<string _locid="600318">Oja</string>
 		<string _locid="600319">Improves nearby gather rates and lures hunt. Builds slowly but for free. Contains hunting and farming upgrades. Slowly generates Influence, increased by Villagers working within it's aura.</string>
 		<string _locid="600320">Improves nearby Food and Field gather rates and lures hunt. Builds slowly but for free. Generates Influence.</string>
-		<string _locid="600321">Vegetable Patch</string>
-		<string _locid="600322">A Vegetable Patch that can switch between different crops that allow up to 3 Villagers to gather one of the three resources.</string>
+		<string _locid="600321">Manavai</string>
+		<string _locid="600322">A Manavai that can switch between different crops that allow up to 3 Villagers to gather one of the three resources.</string>
 		<string _locid="600323">Hare Paenga</string>
 		<string _locid="600324">Atan Makemake</string>
 		<string _locid="600325">Iko Pakarati</string>
@@ -1087,9 +1087,9 @@
 		<string _locid="600351">Ceremony Manana Take</string>
 		<string _locid="600352">Celebration of Manana Take</string>
 		<string _locid="600353">Festival of Manana Take</string>
-		<string _locid="600354">Villagers gather Food from Vegetable Patches faster.</string>
-		<string _locid="600355">Villagers gather Wood from Vegetable Patches faster.</string>
-		<string _locid="600356">Villagers gather Gold from Vegetable Patches faster.</string>
+		<string _locid="600354">Villagers gather Food from Manavais faster.</string>
+		<string _locid="600355">Villagers gather Wood from Manavais faster.</string>
+		<string _locid="600356">Villagers gather Gold from Manavais faster.</string>
 		<string _locid="600357">Exploding Arrow</string>
 		<string _locid="600358">Cabin</string>
 		<string _locid="600359">Hall of Valhalha</string>
@@ -1258,7 +1258,7 @@
 		<string _locid="600534">Tribute to Itzamna</string>
 		<string _locid="600535">Itzamna accepts your tribute and fortifies your Tulums, increasing their hitpoints and damage.</string>
 		<string _locid="600536">Return of the Old Gods</string>
-		<string _locid="600537">The Old Rapa Nui Gods re-focus their energy into the Rapa Nui making the Vegetable Patch Upgrades cheaper.</string>
+		<string _locid="600537">The Old Rapa Nui Gods re-focus their energy into the Rapa Nui making the Manavai Upgrades cheaper.</string>
 		<string _locid="600538">Tapati Festival</string>
 		<string _locid="600539">A successful Tapati Festival provides you with 2000 Experience Points.</string>
 		<string _locid="600540">Easter Island Palm Trees</string>
@@ -1362,17 +1362,17 @@
 		<string _locid="600638">Training Camp</string>
 		<string _locid="600639">Fishing Raft</string>
 		<string _locid="600640">Pig</string>
-		<string _locid="600641">Hunter-Gatherer Culture</string>
-		<string _locid="600642">Nature Dwellers</string>
-		<string _locid="600643">Stone Sculpting</string>
-		<string _locid="600644">Metal Tools</string>
-		<string _locid="600645">Totara Logs</string>
-		<string _locid="600646">Koa Wood Carvings</string>
-		<string _locid="600647">Sacred Woods</string>
+		<string _locid="600641">Tracking</string>
+		<string _locid="600642">Bird Hunting</string>
+		<string _locid="600643">Obsidian Tools</string>
+		<string _locid="600644">Island Quarries</string>
+		<string _locid="600645">Sacred Woods</string>
+		<string _locid="600646">Ironwood</string>
+		<string _locid="600647">Wood Carvings</string>
 		<string _locid="600648">Acorn Feed</string>
-		<string _locid="600649">Live Bait</string>
-		<string _locid="600650">Spear Fishing</string>
-		<string _locid="600651">Polynesian Medicinal Herbs</string>
+		<string _locid="600649">Bone Hooks</string>
+		<string _locid="600650">Stone Sinkers</string>
+		<string _locid="600651">Herbology</string>
 		<string _locid="600652">Villagers gather Food from Berry Bushes and hunted animals faster.</string>
 		<string _locid="600653">Outrigger Canoe</string>
 		<string _locid="600654">Tongiaki</string>
@@ -2239,25 +2239,25 @@
 		<string _locid="601542">Crates of 800 Wood\n \nGod Power: Raze - Temporarily increases all of your units' damage against buildings by 50%.</string>
 		<string _locid="601543">Crates of 1200 Wood\n \nGod Power: Raze - Temporarily increases all of your units' damage against buildings by 70%.</string>
 		<string _locid="601544">Crates of 2000 Wood\n \nGod Power: Raze - Temporarily increases all of your units' damage against buildings by 100%.</string>
-		<string _locid="601545">Crates of 500 Food\n \nGod Power: Sudden Growth - Temporarily increases your Villagers' gather rates at the Vegetable Patch by 50%.</string>
-		<string _locid="601546">Crates of 1000 Food\n \nGod Power: Sudden Growth - Temporarily increases your Villagers' gather rates at the Vegetable Patch by 100%.</string>
-		<string _locid="601547">Crates of 1500 Food\n \nGod Power: Sudden Growth - Temporarily increases your Villagers' gather rates at the Vegetable Patch by 150%.</string>
-		<string _locid="601548">Crates of 2500 Food\n \nGod Power: Sudden Growth - Temporarily increases your Villagers' gather rates at the Vegetable Patch by 200%.</string>
+		<string _locid="601545">Crates of 500 Food\n \nGod Power: Sudden Growth - Temporarily increases your Villagers' gather rates at the Manavai by 50%.</string>
+		<string _locid="601546">Crates of 1000 Food\n \nGod Power: Sudden Growth - Temporarily increases your Villagers' gather rates at the Manavai by 100%.</string>
+		<string _locid="601547">Crates of 1500 Food\n \nGod Power: Sudden Growth - Temporarily increases your Villagers' gather rates at the Manavai by 150%.</string>
+		<string _locid="601548">Crates of 2500 Food\n \nGod Power: Sudden Growth - Temporarily increases your Villagers' gather rates at the Manavai by 200%.</string>
 		<string _locid="601549" symbol="cStringAbilityNameUokeRaze">Raze</string>
         <string _locid="601550" symbol="cStringAbilityRolloverUokeRaze">Temporarily increases your units' damage against buildings.</string>
 		<string _locid="601551" symbol="cStringAbilityNameEraNukuFertilization">Sudden Growth</string>
-        <string _locid="601552" symbol="cStringAbilityRolloverEraNukuFertilization">Temporarily increases your Villagers' gather rates at the Vegetable Patches.</string>
+        <string _locid="601552" symbol="cStringAbilityRolloverEraNukuFertilization">Temporarily increases your Villagers' gather rates at the Manavais.</string>
 		<string _locid="601553" symbol="cStringAbilityNameHinaOioMarineScouts">Marine Scouts</string>
         <string _locid="601554" symbol="cStringAbilityRolloverHinaOioMarineScouts">Temporarily reveals the location of every Dock, Ship, Fish and Whale on the map and increases the gather rates of your ships from fish and whales.</string>
 		<string _locid="601555" symbol="cStringAbilityNameMakeMakeCreation">Blessing of Creation</string>
         <string _locid="601556" symbol="cStringAbilityRolloverMakeMakeCreation">Temporarily increases the train rate of all land military units.</string>
 		<string _locid="601557" symbol="cStringAbilityNameMananaTakeBlessing">Gift of the Skies</string>
         <string _locid="601558" symbol="cStringAbilityRolloverMananaTakeBlessing">Spawns random resources crates that can be gathered from by Villagers.</string>
-		<string _locid="601559">Configure this Vegetable Patch to grow Taro Roots that can be harvested for Food</string>
+		<string _locid="601559">Configure this Manavai to grow Taro Roots that can be harvested for Food</string>
 		<string _locid="601560">This Vegatable Patch is growing Taro Roots that can be harvested for Food</string>
-		<string _locid="601561">Configure this Vegetable Patch to grow Ti Plants that can be harvested for Gold</string>
+		<string _locid="601561">Configure this Manavai to grow Ti Plants that can be harvested for Gold</string>
 		<string _locid="601562">This Vegatable Patch is growing Ti Plants that can be harvested for Gold</string>
-		<string _locid="601563">Configure this Vegetable Patch to grow Paschalococos that can be harvested for Wood</string>
+		<string _locid="601563">Configure this Manavai to grow Paschalococos that can be harvested for Wood</string>
 		<string _locid="601564">This Vegatable Patch is growing Paschalococos that can be harvested for Wood</string>
 		<string _locid="601565">Tangata Manu</string>
 		<string _locid="601566">Rapa Nui Tribe Leader</string>
@@ -2278,7 +2278,7 @@
 		<string _locid="601581">Reforestation</string>
 		<string _locid="601582">Increases Villagers' gather rates from trees and greatly increases their yield.</string>
 		<string _locid="601583">lo'i Irrigated Pond Fields</string>
-		<string _locid="601584">Increases Villagers' gather rates from Vegetable Patches.</string>
+		<string _locid="601584">Increases Villagers' gather rates from Manavais.</string>
 		<string _locid="601585">Dryland Agriculture</string>
 		<string _locid="601586">Rainfed Agroforestry Systems</string>
 		<string _locid="601587">Swallow</string>
@@ -6780,6 +6780,9 @@
 		<string _locid="606100">All Warships speed and line of sight increased.</string>
 		<string _locid="606101">Beachcombers</string>
 		<string _locid="606102">Ships 8 random mercenaries.</string>
+		<string _locid="606103">Villagers gather Wood and Berries faster.</string>
+		<string _locid="606104">Shell Lures</string>
+		<string _locid="606105">Highly increases the fishing capabilities of polynesian War Ships.</string>
 		
 	
 </Language>
