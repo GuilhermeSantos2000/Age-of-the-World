@@ -2,6 +2,7 @@
 <StringTable>
 <Language name="SimplifiedChinese">
 	
+	<string _locid="47123">你的房屋可以升级一些欧洲兵火库的科技。</string>
 	<string _locid="212002" symbol="cStringResourceNameFame">仪式贡献值</string>
     <string _locid="212003">获得仪式贡献值</string>
     <string _locid="212004">仪式贡献值收集效率（每分钟）</string>
@@ -3421,17 +3422,17 @@
         <string _locid="602731">训练和升级攻坚单位和加特林机枪。</string>
         <string _locid="602732">牧场</string>
 		<string _locid="602733" symbol="cStringCommand">放置灯塔哨站底座：该围墙连接点替换为灯塔哨站底座。可以升级为灯塔哨站。</string>
-        <string _locid="602734">神射手</string>
-        <string _locid="602735">亡命徒，用弩作战，攻击可及范围较小，不过生命值较高且百发百中。擅于对付步兵。</string>
-        <string _locid="602736">南方美人</string>
-        <string _locid="602737">远距离散兵，攻击力较低，可使邻近敌方单位攻击力降低 1.5%，集群行动最多可降低 15%。</string>
-        <string _locid="602738">迷人魅力</string>
-        <string _locid="602739">南方美人吸引攻击可及范围内敌方单位，使其伤害力降低 1.5%，集群行动最多可降低 15%。</string>
+        <string _locid="602734">霰弹枪手</string>
+        <string _locid="602735">重型步兵，近距离使用霰弹枪扫射敌人，造成范围伤害。可以骑乘成为霰弹枪骑兵。</string>
+        <string _locid="602736">牧马人</string>
+        <string _locid="602737">远程步兵，能用套索套住敌人，减缓他们的速度。近战使用匕首也很有效。可以骑乘变成牛仔。</string>
+        <string _locid="602738">套索步兵</string>
+        <string _locid="602739">重型远程步兵。拥有冲锋快速拔枪攻击。可以骑乘成为骑射手。</string>
         <string _locid="602740">火车强盗</string>
         <string _locid="602741">骑乘亡命徒，佩备霰弹枪。可以短距离轰飞敌方单位和造成区域伤害。擅于对付轻步兵。</string>
         <string _locid="602742">猎圈</string>
         <string _locid="602743">波旁投弹手</string>
-        <string _locid="602744">弓箭步兵，投掷燃烧的波旁酒瓶，对建筑造成大量伤害。擅于对付建筑和其他集群行动单位。</string>
+        <string _locid="602744">攻城步兵，投掷燃烧的波旁酒瓶，对建筑造成大量伤害。擅于对付建筑和其他集群行动单位。</string>
         <string _locid="602745">流氓奔袭兵</string>
         <string _locid="602746">曾经的奔袭兵，配备一把弩。擅于对付骑兵，拥有蓄力远距飞刀攻击能力，可以对步兵造成严重伤害。</string>
         <string _locid="602747">小刀投掷</string>
@@ -3521,22 +3522,22 @@
         <string _locid="602831">在旅店赌博不再一无所获，获得更大奖赏概率提升。</string>
 		<string _locid="602832">牛仔马术竞技</string>
         <string _locid="602833">牛仔骑兵人口成本降为 1，所有骑兵速度提升。</string>
-        <string _locid="602834">知名快枪手</string>
-        <string _locid="602835">恶名快枪手</string>
-        <string _locid="602836">垂名快枪手</string>
-        <string _locid="602837">快枪手攻击力和生命值提升。</string>
-        <string _locid="602838">知名神射手</string>
-        <string _locid="602839">恶名神射手</string>
-        <string _locid="602840">垂名神射手</string>
-        <string _locid="602841">神射手攻击力和生命值提升。</string>
+        <string _locid="602834">知名霰弹枪手</string>
+        <string _locid="602835">恶名霰弹枪手</string>
+        <string _locid="602836">垂名霰弹枪手</string>
+        <string _locid="602837">霰弹枪手攻击力和生命值提升。</string>
+        <string _locid="602838">知名牧马人</string>
+        <string _locid="602839">恶名牧马人</string>
+        <string _locid="602840">垂名牧马人</string>
+        <string _locid="602841">牧马人攻击力和生命值提升。</string>
         <string _locid="602842">知名枭匪</string>
         <string _locid="602843">恶名枭匪</string>
         <string _locid="602844">垂名枭匪</string>
         <string _locid="602845">枭匪攻击力和生命值提升。</string>
-        <string _locid="602846">知名南方美人</string>
-        <string _locid="602847">恶名南方美人</string>
-        <string _locid="602848">垂名南方美人</string>
-        <string _locid="602849">南方美人攻击力和生命值提升。</string>
+        <string _locid="602846">知名枭影兵</string>
+        <string _locid="602847">恶名枭影兵</string>
+        <string _locid="602848">垂名枭影兵</string>
+        <string _locid="602849">枭影兵攻击力和生命值提升。</string>
         <string _locid="602850">知名流氓奔袭兵</string>
         <string _locid="602851">恶名流氓奔袭兵</string>
         <string _locid="602852">垂名流氓奔袭兵</string>
