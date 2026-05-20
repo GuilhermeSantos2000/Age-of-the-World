@@ -2,9 +2,9 @@
 	<submaterial name="mata">
 		<materialdef name="default_doublesided"/>
 		<parameters>
-			<texture name="BaseColor" override="homecity\hc_politicians\peasant_class_female_matA_BaseColor"/>
-			<texture name="Normals" override="homecity\hc_politicians\peasant_class_female_matA_Normals"/>
-			<texture name="Masks" override="common_Masks"/>
+			<texture name="BaseColor" override="homecity\homecity_units\peasant_class_female\textures\peasant_class_female_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\homecity_units\peasant_class_female\textures\peasant_class_female_matA_Normals"/>
+			<texture name="Masks" override="homecity\homecity_units\peasant_class_female\textures\peasant_class_female_matA_Masks"/>
 		</parameters>
 	</submaterial>
 	<submaterial name="matb">
@@ -18,9 +18,9 @@
 	<submaterial name="matc">
 		<materialdef name="default_doublesided"/>
 		<parameters>
-			<texture name="BaseColor" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matB_BaseColor"/>
-			<texture name="Normals" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matB_Normals"/>
-			<texture name="Masks" override="units\hc_politicians\sioux\wise_woman\textures\wise_woman_matB_Masks"/>
+			<texture name="BaseColor" override="homecity\homecity_units\peasant_class_female\textures\peasant_class_female_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\homecity_units\peasant_class_female\textures\peasant_class_female_matA_Normals"/>
+			<texture name="Masks" override="homecity\homecity_units\peasant_class_female\textures\peasant_class_female_matA_Masks"/>
 		</parameters>
 	</submaterial>
 </material>
