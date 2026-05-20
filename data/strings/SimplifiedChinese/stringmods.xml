@@ -1,8 +1,8 @@
 ﻿<stringmods>
 <StringTable>
-<Language name="SimplifiedChinese">
+<Language name="English">
 	
-	<string _locid="47123">你的房屋可以升级一些欧洲兵火库的科技。</string>
+    <string _locid="47123">可以在房舍获得部分欧洲兵工厂改良。</string>
 	<string _locid="212002" symbol="cStringResourceNameFame">仪式贡献值</string>
     <string _locid="212003">获得仪式贡献值</string>
     <string _locid="212004">仪式贡献值收集效率（每分钟）</string>
@@ -20,10 +20,10 @@
 	<string _locid="103091">可以在大学、伊坎达营舍或阿甘树种植园获得不列颠人特有改良。</string>
 	<string _locid="103223">可以在大学或阿甘树种植园获得桑海人特有改良。</string>
 	<string _locid="103248">可以在山地修道院或纪念地标获得原住民苏丹人改良。</string>
-	<string _locid="35379">村民从农庄、稻田和棉花种植园收集钱币变快。</string>
-	<string _locid="35379">村民从农庄、稻田和棉花种植园收集钱币变快。</string>
+	<string _locid="35379">村民从农庄、稻田和养蜂场收集钱币变快。</string>
+	<string _locid="35379">村民从农庄、稻田和养蜂场收集钱币变快。</string>
     <string _locid="47222">在游戏剩余时间，获得稳定的钱币涓流充实库存，农庄或棉花种植园产出提升。</string>
-    <string _locid="47138">农场、农庄、棉花种植园和放牧场帝国时代前可获得升级免费。</string>
+    <string _locid="47138">农场、农庄、放牧场和石围园地帝国时代前可获得升级变为免费。</string>
     <string _locid="110265">新时代卡片：</string>
     <string _locid="69440">每座城堡或塔楼唤来 1 武侍。</string>
     <string _locid="101565">塔楼获得火炮攻击能力并且生命值提升（不提升围墙塔楼生命值）。</string>
@@ -438,7 +438,7 @@
     <string _locid="599598">6 黑曜石弓兵\n \n神力：创造之佑 - 短暂地使陆地军事单位训练时间降低 35%。</string>
     <string _locid="599599">3 黑曜石弓兵\n \n神力：创造之佑 - 短暂地使陆地军事单位训练时间降低 25%。</string>
     <string _locid="599600" symbol="cStringCivNameRapaNui">大拉帕人</string>
-    <string _locid="599601" symbol="cStringCivRolloverRapaNui">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;波利尼西亚人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n波利尼西亚人文明通过在神庙选取神祇进入新时代，神庙成为所选神祇供奉处，同时解锁特有神力。各文明拥有标志性雕像用于提供一系列效果——大拉帕人所拥有的是莫艾巨像。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n马塔阿矛兵、黑曜石弓兵、马塔阿矛投掷者、马塔托阿无畏者、飞鸟疾行兵、灼岩投石兵、燃火冲锤、巨型弹弓。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n艇形屋、菜圃、攻坚卡胡斯。\n&lt;color=1.0, 1.0, 0.0&gt;特有雕像：&lt;/color&gt;\n莫艾巨像\n\n大拉帕人（Rapa Nui）是居住在复活节岛（Easter Island）的波利尼西亚人（Polynesian）。霍图·马图阿（Hotu Matuꞌa）带领人们离开希瓦岛（Hiva），登陆阿纳克纳（Anakena）的海滩，随后在岛上开枝散叶。拉帕努伊人可以细分为多个氏族，各自声称是霍图·马图阿的后裔，在这个波利尼西亚三角（Polynesian Triangle）东南端的岛屿与世隔绝地生活了上千年。</string>
+    <string _locid="599601" symbol="cStringCivRolloverRapaNui">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;波利尼西亚人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n波利尼西亚人文明通过在神庙选取神祇进入新时代，神庙成为所选神祇供奉处，同时解锁特有神力。各文明拥有标志性雕像用于提供一系列效果——大拉帕人所拥有的是莫艾巨像。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n马塔阿矛兵、黑曜石弓兵、马塔阿矛投掷者、马塔托阿无畏者、飞鸟疾行兵、灼岩投石兵、燃火冲锤、巨型弹弓。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n艇形屋、石围园地、攻坚卡胡斯。\n&lt;color=1.0, 1.0, 0.0&gt;特有雕像：&lt;/color&gt;\n莫艾巨像\n\n大拉帕人（Rapa Nui）是居住在复活节岛（Easter Island）的波利尼西亚人（Polynesian）。霍图·马图阿（Hotu Matuꞌa）带领人们离开希瓦岛（Hiva），登陆阿纳克纳（Anakena）的海滩，随后在岛上开枝散叶。拉帕努伊人可以细分为多个氏族，各自声称是霍图·马图阿的后裔，在这个波利尼西亚三角（Polynesian Triangle）东南端的岛屿与世隔绝地生活了上千年。</string>
     <string _locid="599602">安加罗阿</string>
     <string _locid="599603">大拉帕人</string>
     <string _locid="599604">树 - 橄榄</string>
@@ -515,7 +515,7 @@
 	<string _locid="599678">畜牧栏</string>
 	<string _locid="599679">树屋</string>
     <string _locid="599680" symbol="cStringCivNameTupi">图皮人</string>
-    <string _locid="599681" symbol="cStringCivRolloverTupi">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n雨林原住民文明 - 无法收集黄金。他们并不使用黄金，经济依赖食物和木材。战酋可以收服动物类宝藏守护者，同时可以在畜牧栏训练它们。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n黑木弓兵、亚瓜拉巴虎兵、卡阿蒙多萨拉猎兵、波卡巴巴兵、塔莫约点火者、瓜亚库鲁人、美洲豹、皮罗格艇、招得动物宝藏守护者。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n奥卡屋、阿巴蒂伊巴农地、畜牧栏。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n亚马孙再生仪式\n\n葡萄牙人（Portuguese）首次抵达时，图皮人（ Tupi）在巴西（Brazil）几乎所有海岸地区都有分布。他们的人口最多达到了 100 万，差不多等同于同一时期的葡萄牙（Portugal）。图皮人以部族形式居住生活，每个部族的人口从 300 到 2.000 不等。</string>
+    <string _locid="599681" symbol="cStringCivRolloverTupi">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n雨林原住民文明 - 无法收集黄金。他们并不使用黄金，经济依赖食物和木材。战酋可以收服动物类宝藏守护者，同时可以在畜牧栏训练它们。牲畜（除限定从主城获得者）据为己有后可以在阿巴蒂伊巴农地获得。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n黑木弓兵、亚瓜拉巴虎兵、卡阿蒙多萨拉猎兵、波卡巴巴兵、塔莫约点火者、瓜亚库鲁人、美洲豹、皮罗格艇、招得动物宝藏守护者。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n奥卡屋、阿巴蒂伊巴农地、畜牧栏。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n亚马孙再生仪式\n\n葡萄牙人（Portuguese）首次抵达时，图皮人（ Tupi）在巴西（Brazil）几乎所有海岸地区都有分布。他们的人口最多达到了 100 万，差不多等同于同一时期的葡萄牙（Portugal）。图皮人以部族形式居住生活，每个部族的人口从 300 到 2.000 不等。</string>
 	<string _locid="599682">伊佩罗伊格</string>
     <string _locid="599683" symbol="cStringCultureTupi">图皮人</string>
     <string _locid="599684">村民建造上限提升 45。</string>
@@ -1055,8 +1055,8 @@
 		<string _locid="600318">奥贾市集</string>
 		<string _locid="600319">增强邻近资源收集效率，吸引可猎动物。建造缓慢但是免费。带有狩猎和耕作升级。缓慢产出影响力，提升光环范围内村民工作效率。</string>
 		<string _locid="600320">增强邻近食物和田地收集效率，吸引猎物。建造缓慢但是免费。产出影响力。</string>
-		<string _locid="600321">菜圃</string>
-		<string _locid="600322">菜圃，可以切换不同作物，最多可供 3 村民收集三种资源中的一种。</string>
+		<string _locid="600321">石围园地</string>
+		<string _locid="600322">石围园地，可以切换不同作物，最多可供 3 村民收集三种资源中的一种。</string>
 		<string _locid="600323">艇形屋</string>
 		<string _locid="600324">阿坦·马凯马凯</string>
 		<string _locid="600325">伊科·帕卡拉蒂</string>
@@ -1087,9 +1087,9 @@
 		<string _locid="600351">马纳纳·塔克仪式</string>
 		<string _locid="600352">马纳纳·塔克庆典</string>
 		<string _locid="600353">马纳纳·塔克节庆</string>
-		<string _locid="600354">村民从菜圃收集食物变快。</string>
-		<string _locid="600355">村民从菜圃收集木材变快。</string>
-		<string _locid="600356">村民从菜圃收集黄金变快。</string>
+		<string _locid="600354">村民从石围园地收集食物变快。</string>
+		<string _locid="600355">村民从石围园地收集木材变快。</string>
+		<string _locid="600356">村民从石围园地收集黄金变快。</string>
 		<string _locid="600357">爆炸箭</string>
 		<string _locid="600358">小房</string>
 		<string _locid="600359">瓦尔哈拉英灵殿</string>
@@ -1258,7 +1258,7 @@
 		<string _locid="600534">供奉伊察姆纳</string>
 		<string _locid="600535">伊察姆纳收下你的贡品，图卢姆生命值和伤害力提升。</string>
 		<string _locid="600536">旧神归来</string>
-		<string _locid="600537">大拉帕旧神重新将能量投放在大拉帕，菜圃升级变低廉。</string>
+		<string _locid="600537">大拉帕旧神重新将能量投放在大拉帕，石围园地升级变低廉。</string>
 		<string _locid="600538">塔帕蒂节</string>
 		<string _locid="600539">成功的塔帕蒂节，送来 2000 经验值。</string>
 		<string _locid="600540">复活节岛棕榈树</string>
@@ -1362,17 +1362,17 @@
 		<string _locid="600638">训练营地</string>
 		<string _locid="600639">捕鱼筏</string>
 		<string _locid="600640">猪</string>
-		<string _locid="600641">狩猎采集文化</string>
-		<string _locid="600642">自然住民</string>
-		<string _locid="600643">石雕</string>
-		<string _locid="600644">金属工具</string>
-		<string _locid="600645">罗汉松原木</string>
-		<string _locid="600646">科阿木雕</string>
-		<string _locid="600647">圣木</string>
+		<string _locid="600641">跟踪</string>
+		<string _locid="600642">猎鸟</string>
+		<string _locid="600643">黑曜石工具</string>
+		<string _locid="600644">岛屿采挖场</string>
+		<string _locid="600645">圣木</string>
+		<string _locid="600646">硬木</string>
+		<string _locid="600647">木雕</string>
 		<string _locid="600648">橡子饲料</string>
-		<string _locid="600649">活饵</string>
-		<string _locid="600650">鱼叉捕鱼</string>
-		<string _locid="600651">波利尼西亚药草</string>
+		<string _locid="600649">骨钩</string>
+		<string _locid="600650">石沉子</string>
+		<string _locid="600651">草药学研究</string>
 		<string _locid="600652">村民从浆果灌木丛和被猎动物收集食物变快。</string>
 		<string _locid="600653">辅杆划艇</string>
 		<string _locid="600654">唐吉亚基艇</string>
@@ -2239,25 +2239,25 @@
 		<string _locid="601542">含 800 木材的补给\n \n神力：夷平 - 短暂地提升所有单位对建筑伤害力 50%。</string>
 		<string _locid="601543">含 1200 木材的补给\n \n神力：夷平 - 短暂地提升所有单位对建筑伤害力 70%。</string>
 		<string _locid="601544">含 2000 木材的补给\n \n神力：夷平 - 短暂地提升所有单位对建筑伤害力 100%。</string>
-		<string _locid="601545">含 500 食物的补给\n \n神力：突长 - 短暂地提升村民在菜圃收集效率 50%。</string>
-		<string _locid="601546">含 1000 食物的补给\n \n神力：突长 - 短暂地提升村民在菜圃收集效率 100%。</string>
-		<string _locid="601547">含 1500 食物的补给\n \n神力：突长 - 短暂地提升村民在菜圃收集效率 150%。</string>
-		<string _locid="601548">含 2500 食物的补给\n \n神力：突长 - 短暂地提升村民在菜圃收集效率 200%。</string>
+		<string _locid="601545">含 500 食物的补给\n \n神力：突长 - 短暂地提升村民在石围园地收集效率 50%。</string>
+		<string _locid="601546">含 1000 食物的补给\n \n神力：突长 - 短暂地提升村民在石围园地收集效率 100%。</string>
+		<string _locid="601547">含 1500 食物的补给\n \n神力：突长 - 短暂地提升村民在石围园地收集效率 150%。</string>
+		<string _locid="601548">含 2500 食物的补给\n \n神力：突长 - 短暂地提升村民在石围园地收集效率 200%。</string>
 		<string _locid="601549" symbol="cStringAbilityNameUokeRaze">夷平</string>
         <string _locid="601550" symbol="cStringAbilityRolloverUokeRaze">短暂地提升单位对建筑伤害力。</string>
 		<string _locid="601551" symbol="cStringAbilityNameEraNukuFertilization">突长</string>
-        <string _locid="601552" symbol="cStringAbilityRolloverEraNukuFertilization">短暂地提升村民在菜圃收集效率。</string>
+        <string _locid="601552" symbol="cStringAbilityRolloverEraNukuFertilization">短暂地提升村民在石围园地收集效率。</string>
 		<string _locid="601553" symbol="cStringAbilityNameHinaOioMarineScouts">海上侦察</string>
         <string _locid="601554" symbol="cStringAbilityRolloverHinaOioMarineScouts">短暂地显露地图上所有船坞、船舶、鱼类和鲸类，船舶从鱼类和鲸类收集资源变快。</string>
 		<string _locid="601555" symbol="cStringAbilityNameMakeMakeCreation">创造之佑</string>
         <string _locid="601556" symbol="cStringAbilityRolloverMakeMakeCreation">短暂地提升陆地军事单位训练效率。</string>
 		<string _locid="601557" symbol="cStringAbilityNameMananaTakeBlessing">天空礼赠</string>
         <string _locid="601558" symbol="cStringAbilityRolloverMananaTakeBlessing">生成随机资源箱，可以派村民收集。</string>
-		<string _locid="601559">配置该菜圃种植芋头，食物来源。</string>
+		<string _locid="601559">配置该石围园地种植芋头，食物来源。</string>
 		<string _locid="601560">该菜圃正在种植芋头，食物来源。</string>
-		<string _locid="601561">配置该菜圃种植朱蕉，黄金来源。</string>
+		<string _locid="601561">配置该石围园地种植朱蕉，黄金来源。</string>
 		<string _locid="601562">该菜圃正在种植朱蕉，黄金来源。</string>
-		<string _locid="601563">配置该菜圃种植棕榈，木材来源。</string>
+		<string _locid="601563">配置该石围园地种植棕榈，木材来源。</string>
 		<string _locid="601564">该菜圃正在种植棕榈，木材来源。</string>
 		<string _locid="601565">塔雅塔·马努</string>
 		<string _locid="601566">大拉帕部族领袖</string>
@@ -2278,7 +2278,7 @@
 		<string _locid="601581">重新造林</string>
 		<string _locid="601582">村民从树木收集资源效率和产出提升。</string>
 		<string _locid="601583">约伊田灌溉池</string>
-		<string _locid="601584">村民从菜圃收集资源效率提升。</string>
+		<string _locid="601584">村民从石围园地收集资源效率提升。</string>
 		<string _locid="601585">旱地农业</string>
 		<string _locid="601586">雨养农林系统</string>
 		<string _locid="601587">燕子</string>
@@ -2428,7 +2428,7 @@
         <string _locid="601731">恩德贝莱单位</string>
 		<string _locid="601732">可以在伊坎达营舍获得恩德贝莱人特有改良。</string>
         <string _locid="601733">恩德贝莱科技</string>
-		<string _locid="601734">恩德贝莱农庄“乌穆齐：伊乌夸内屋提供人口空间提升。</string>
+		<string _locid="601734">恩德贝莱农庄“乌穆齐”：伊乌夸内屋提供人口空间提升。</string>
         <string _locid="601735">伊齐邦戈诗歌：沙加河伊科西酋长各支持一定人口空间。</string>
 		<string _locid="601736">恩古尼皮甲</string>
 		<string _locid="601737">步兵生命值提升。</string>
@@ -2652,14 +2652,14 @@
 		<string _locid="601955">制图学：单位和建筑可视范围提升。</string>
         <string _locid="601956">土地权：单位对原住民战士、亡命徒和雇佣兵伤害力提升。</string>		
 		<string _locid="601957">资本主义</string>
-		<string _locid="601958">可以在牲畜市场进行钱币和影响力互相兑换。</string>
+		<string _locid="601958">当前库存食物兑换成数量更多的钱币。</string>
 		<string _locid="601959">工业主导</string>
 		<string _locid="601960">村民从矿区（含摩洛哥盐矿）收集资源变快。</string>
 		<string _locid="601961">可以通过宫殿获得州民兵。</string>
         <string _locid="601962">合众国单位</string>
 		<string _locid="601963">可以在阿甘树种植园获得合众国特有改良。</string>
         <string _locid="601964">合众国科技</string>
-		<string _locid="601965">资本主义：可以在牲畜市场进行钱币和影响力互相兑换。</string>
+		<string _locid="601965">资本主义：当前库存食物兑换成数量更多的钱币。</string>
         <string _locid="601966">工业主导：村民从矿区（含摩洛哥盐矿）收集资源变快。</string>
 		<string _locid="601967" symbol="cStringBuyGold">使用影响力购买 100 &lt;icon="(32)(resources/images/hud/resource_gold.png)"&gt;。</string>
         <string _locid="601968" symbol="cStringSellGold">出售 100 &lt;icon="(32)(resources/images/hud/resource_gold.png)"&gt; 获得影响力。</string>
@@ -3341,7 +3341,7 @@
 		<string _locid="602650">狩猎攻击</string>
         <string _locid="602651" symbol="cStringCultureCowboys">牛仔</string>
 		<string _locid="602652" symbol="cStringCivNameCowboys">牛仔</string>
-        <string _locid="602653" symbol="cStringCivRolloverCowboys">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;传奇亡命徒\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过领头骑手出外掠袭进入新时代，每次掠袭获得 2 特有家乡城市卡片。进入殖民时代后可以获得黄金建筑，受常规采矿升级影响。村民是农场工人，骑行移动且效率较高，食物成本较为高昂。对黄金需求较大，食物则较小。牛可以派往牧场增肥，同时缓慢产出黄金。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n快枪手、神射手、枭匪、南方美人、流氓奔袭兵、牛仔、火车强盗、波旁投弹手、炸药投掷手、加特林机枪、黑火药车。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n杂货店、牧场、酒馆（特有）、炸药店、煤矿、贮木场、旅店、原住民营地。\n&lt;color=1.0, 1.0, 0.0&gt;特有要塞：&lt;/color&gt;\n峡谷要塞\n\n纽曼·海恩斯·“老人”·克兰顿（Newman Haynes “Old Man” Clanton）和自己的儿子在 1873 年抵达亚利桑那（Arizona），最初从事货运和牧场经营工作。1878 年，克兰顿一家在贪欲的驱使下接触亡命徒勾当。“老人”克兰顿为首的“牛仔（Cowboy）”团伙控制了大片地区，从亚利桑那的汤姆斯通（Tombstone）到新墨西哥（New Mexico）的阿尼马斯谷（Animas Valley）都在其掌握之中。他们十分顽强，直至法警弗吉尔·厄普（Marshal Virgil Earp）当选后出手对付才得以平定。1881 年十月 26 日那场著名的 O.K.牧场枪战（Gunfight at the O.K. Corral）正是由此而来。</string>
+        <string _locid="602653" symbol="cStringCivRolloverCowboys">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;传奇亡命徒\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过领头骑手出外掠袭进入新时代，每次掠袭获得 2 特有家乡城市卡片。进入殖民时代后可以获得黄金建筑，受常规采矿升级影响。村民是农场工人，骑行移动且效率较高，食物成本较为高昂。对黄金需求较大，食物则较小。牛可以派往牧场增肥，同时缓慢产出黄金。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n快枪手、猎枪手、枭匪、放牧人、流氓奔袭兵、牛仔、猎枪骑手、波旁投弹手、炸药投掷手、加特林机枪、黑火药车。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n杂货店、牧场、酒馆（特有）、炸药店、煤矿、贮木场、旅店、原住民营地。\n&lt;color=1.0, 1.0, 0.0&gt;特有要塞：&lt;/color&gt;\n峡谷要塞\n\n纽曼·海恩斯·“老人”·克兰顿（Newman Haynes “Old Man” Clanton）和自己的儿子在 1873 年抵达亚利桑那（Arizona），最初从事货运和牧场经营工作。1878 年，克兰顿一家在贪欲的驱使下接触亡命徒勾当。“老人”克兰顿为首的“牛仔（Cowboy）”团伙控制了大片地区，从亚利桑那的汤姆斯通（Tombstone）到新墨西哥（New Mexico）的阿尼马斯谷（Animas Valley）都在其掌握之中。他们十分顽强，直至法警弗吉尔·厄普（Marshal Virgil Earp）当选后出手对付才得以平定。1881 年十月 26 日那场著名的 O.K.牧场枪战（Gunfight at the O.K. Corral）正是由此而来。</string>
 	    <string _locid="602654">汤姆斯通</string>
 	    <string _locid="602655">煤矿</string>
 	    <string _locid="602656">煤矿，可以开采，无限的钱币来源。收集者上限 10。</string>
@@ -3422,24 +3422,24 @@
         <string _locid="602731">训练和升级攻坚单位和加特林机枪。</string>
         <string _locid="602732">牧场</string>
 		<string _locid="602733" symbol="cStringCommand">放置灯塔哨站底座：该围墙连接点替换为灯塔哨站底座。可以升级为灯塔哨站。</string>
-        <string _locid="602734">霰弹枪手</string>
-        <string _locid="602735">重型步兵，近距离使用霰弹枪扫射敌人，造成范围伤害。可以骑乘成为霰弹枪骑兵。</string>
-        <string _locid="602736">牧马人</string>
-        <string _locid="602737">远程步兵，能用套索套住敌人，减缓他们的速度。近战使用匕首也很有效。可以骑乘变成牛仔。</string>
+        <string _locid="602734">猎枪手</string>
+        <string _locid="602735">重步兵，以猎枪短距离轰飞敌方单位，造成区域伤害。可以上骑变为猎枪骑手。</string>
+        <string _locid="602736">放牧人</string>
+        <string _locid="602737">远距步兵，以套索减慢敌方单位。近身距离使用匕首攻击。可以上骑变为牛仔。</string>
         <string _locid="602738">套索步兵</string>
-        <string _locid="602739">重型远程步兵。拥有冲锋快速拔枪攻击。可以骑乘成为骑射手。</string>
-        <string _locid="602740">火车强盗</string>
-        <string _locid="602741">骑乘亡命徒，佩备霰弹枪。可以短距离轰飞敌方单位和造成区域伤害。擅于对付轻步兵。</string>
+        <string _locid="602739">远距重步兵。拥有蓄力快速拔枪攻击。 可以上骑变为骑乘快枪手。</string>
+        <string _locid="602740">猎枪骑手</string>
+        <string _locid="602741">骑乘亡命徒，佩备猎枪。可以短距离轰飞敌方单位，造成区域伤害。擅于对付轻步兵。可以下骑变为猎枪手。</string>
         <string _locid="602742">猎圈</string>
         <string _locid="602743">波旁投弹手</string>
-        <string _locid="602744">攻城步兵，投掷燃烧的波旁酒瓶，对建筑造成大量伤害。擅于对付建筑和其他集群行动单位。</string>
-        <string _locid="602745">流氓奔袭兵</string>
-        <string _locid="602746">曾经的奔袭兵，配备一把弩。擅于对付骑兵，拥有蓄力远距飞刀攻击能力，可以对步兵造成严重伤害。</string>
-        <string _locid="602747">小刀投掷</string>
-        <string _locid="602748">奔袭兵对邻近步兵单位投掷小刀，造成严重近身伤害。</string>
-        <string _locid="602749">炸药投掷手</string>
-        <string _locid="602750">攻坚骑兵。投掷炸药对建筑造成严重伤害，对单位造成范围较大的伤害。</string>
-        <string _locid="602751">攻坚骑兵</string>
+        <string _locid="602744">攻坚步兵，投掷燃烧的波旁酒瓶，对建筑造成大量伤害。擅于对付建筑和其他集群行动单位。</string>
+        <string _locid="602745">骑乘快枪手</string>
+        <string _locid="602746">远距骑兵，佩备手枪。拥有蓄力远距离攻击。可以下骑变为快枪手。</string>
+        <string _locid="602747">骑乘枭匪</string>
+        <string _locid="602748">远距骑兵，造成范围较小的区域伤害。擅于对付骑兵。可以下骑变为枭匪。</string>
+        <string _locid="602749">牛仔</string>
+        <string _locid="602750">远距骑兵，以套索减慢敌方单位。擅于对付骑兵。可以下骑变为放牧人。</string>
+        <string _locid="602751">套索骑兵</string>
         <string _locid="602752">载满火药的运载车，冲向建筑引发爆炸造成严重伤害。拥有较弱的远距攻击能力，碰到攻击者时可以保卫自己。</string>
         <string _locid="602753">领头骑手</string>
         <string _locid="602754">团伙的领袖。探索、战斗、建造城镇中心以及贸易站，拥有强大的能力，可以通过发起掠袭进入新时代！</string>
@@ -3499,7 +3499,7 @@
 		<string _locid="602808">免费搭乘</string>
 		<string _locid="602809">贸易路线升级免费。</string>
 		<string _locid="602810">珠宝大盗</string>
-		<string _locid="602811">杂货店升级、峡谷要塞后期升级、南方美人升级成本降低，生命值提升 30%。</string>
+		<string _locid="602811">所有单位升级和杂货店升级成本降低。</string>
 		<string _locid="602812">索诺拉亡命匪帮</string>
 		<string _locid="602813">运送 1 坎蒂纳餐馆运载车，可以转变为一座坎蒂纳餐馆，用于以较低人口成本训练墨西哥亡命徒，农场工人可以建造坎蒂纳餐馆。</string>
 		<string _locid="602814">墨西哥采矿队</string>
@@ -3519,45 +3519,45 @@
         <string _locid="602828">在旅店小赌一把。\n 75% 概率获得 1 较小的资源箱。\n 25% 概率获得 1 较大的资源箱。</string>
         <string _locid="602829">在旅店豪赌一把。\n 75% 概率获得 1 较大的资源箱。\n 25% 概率获得 1 较小的资源箱。</string>
 		<string _locid="602830">数牌</string>
-        <string _locid="602831">在旅店赌博不再一无所获，获得更大奖赏概率提升。</string>
-		<string _locid="602832">牛仔马术竞技</string>
-        <string _locid="602833">牛仔骑兵人口成本降为 1，所有骑兵速度提升。</string>
-        <string _locid="602834">知名霰弹枪手</string>
-        <string _locid="602835">恶名霰弹枪手</string>
-        <string _locid="602836">垂名霰弹枪手</string>
-        <string _locid="602837">霰弹枪手攻击力和生命值提升。</string>
-        <string _locid="602838">知名牧马人</string>
-        <string _locid="602839">恶名牧马人</string>
-        <string _locid="602840">垂名牧马人</string>
-        <string _locid="602841">牧马人攻击力和生命值提升。</string>
-        <string _locid="602842">知名枭匪</string>
-        <string _locid="602843">恶名枭匪</string>
-        <string _locid="602844">垂名枭匪</string>
-        <string _locid="602845">枭匪攻击力和生命值提升。</string>
-        <string _locid="602846">知名枭影兵</string>
-        <string _locid="602847">恶名枭影兵</string>
-        <string _locid="602848">垂名枭影兵</string>
-        <string _locid="602849">枭影兵攻击力和生命值提升。</string>
-        <string _locid="602850">知名流氓奔袭兵</string>
-        <string _locid="602851">恶名流氓奔袭兵</string>
-        <string _locid="602852">垂名流氓奔袭兵</string>
-        <string _locid="602853">流氓奔袭兵攻击力和生命值提升。</string>
+        <string _locid="602831">在旅店赌博不再一无所获，获得更大奖赏概率提升。无法研究【预叠牌组】。</string>
+		<string _locid="602832">预叠牌组</string>
+        <string _locid="602833">可以在旅店赌博获得特定资源，但是一无所有的概率提升。无法研究【数牌】。</string>
+        <string _locid="602834">知名猎枪手</string>
+        <string _locid="602835">恶名猎枪手</string>
+        <string _locid="602836">垂名猎枪手</string>
+        <string _locid="602837">猎枪手攻击力和生命值提升。</string>
+        <string _locid="602838">知名放牧人</string>
+        <string _locid="602839">恶名放牧人</string>
+        <string _locid="602840">垂名放牧人</string>
+        <string _locid="602841">放牧人攻击力和生命值提升。</string>
+        <string _locid="602842">知名快枪手</string>
+        <string _locid="602843">恶名快枪手</string>
+        <string _locid="602844">垂名快枪手</string>
+        <string _locid="602845">快枪手攻击力和生命值提升。</string>
+        <string _locid="602846">知名枭匪</string>
+        <string _locid="602847">恶名枭匪</string>
+        <string _locid="602848">垂名枭匪</string>
+        <string _locid="602849">枭匪攻击力和生命值提升。</string>
+        <string _locid="602850">知名猎枪骑手</string>
+        <string _locid="602851">恶名猎枪骑手</string>
+        <string _locid="602852">垂名猎枪骑手</string>
+        <string _locid="602853">猎枪骑手攻击力和生命值提升。</string>
         <string _locid="602854">知名牛仔</string>
         <string _locid="602855">恶名牛仔</string>
         <string _locid="602856">垂名牛仔</string>
         <string _locid="602857">牛仔攻击力和生命值提升。</string>
-        <string _locid="602858">知名火车强盗</string>
-        <string _locid="602859">恶名火车强盗</string>
-        <string _locid="602860">垂名火车强盗</string>
-        <string _locid="602861">火车强盗攻击力和生命值提升。</string>
+        <string _locid="602858">知名骑乘快枪手</string>
+        <string _locid="602859">恶名骑乘快枪手</string>
+        <string _locid="602860">垂名骑乘快枪手</string>
+        <string _locid="602861">骑乘快枪手攻击力和生命值提升。</string>
         <string _locid="602862">知名波旁投弹手</string>
         <string _locid="602863">恶名波旁投弹手</string>
         <string _locid="602864">垂名波旁投弹手</string>
         <string _locid="602865">波旁投弹手攻击力和生命值提升。</string>
-        <string _locid="602866">知名炸药投掷手</string>
-        <string _locid="602867">恶名炸药投掷手</string>
-        <string _locid="602868">垂名炸药投掷手</string>
-        <string _locid="602869">炸药投掷手攻击力和生命值提升。</string>
+        <string _locid="602866">知名骑乘枭匪</string>
+        <string _locid="602867">恶名骑乘枭匪</string>
+        <string _locid="602868">垂名骑乘枭匪</string>
+        <string _locid="602869">骑乘枭匪攻击力和生命值提升。</string>
         <string _locid="602870">恶名加特林机枪</string>
         <string _locid="602871">垂名加特林机枪</string>
         <string _locid="602872">加特林机枪攻击力和生命值提升。</string>
@@ -3573,31 +3573,31 @@
 		<string _locid="602882">牛仔图书馆</string>
 		<string _locid="602883">杂货店</string>
 		<string _locid="602884">留铜旅店</string>
-		<string _locid="602885">6 神射手</string>
-		<string _locid="602886">9 神射手</string>
-		<string _locid="602887">8 神射手</string>
-		<string _locid="602888">16 神射手</string>
-		<string _locid="602889">6 快枪手</string>
-		<string _locid="602890">9 快枪手</string>
-		<string _locid="602891">8 快枪手</string>
-		<string _locid="602892">15 快枪手</string>
-		<string _locid="602893">5 南方美人</string>
-		<string _locid="602894">7 南方美人</string>
-		<string _locid="602895">12 南方美人</string>
-		<string _locid="602896">5 枭匪</string>
-		<string _locid="602897">7 枭匪</string>
-		<string _locid="602898">12 枭匪</string>
-		<string _locid="602899">5 牛仔</string>
-		<string _locid="602900">7 牛仔</string>
-		<string _locid="602901">5 流氓奔袭兵</string>
-		<string _locid="602902">6 流氓奔袭兵</string>
-		<string _locid="602903">5 火车强盗</string>
-		<string _locid="602904">6 火车强盗</string>
-		<string _locid="602905">6 波旁投弹手</string>
-		<string _locid="602906">9 波旁投弹手</string>
-		<string _locid="602907">8 波旁投弹手</string>
-		<string _locid="602908">4 炸药投掷手</string>
-		<string _locid="602909">6 炸药投掷手</string>
+		<string _locid="602885">6 猎枪手/猎枪骑手</string>
+		<string _locid="602886">9 猎枪手/猎枪骑手</string>
+		<string _locid="602887">8 猎枪手/猎枪骑手</string>
+		<string _locid="602888">16 猎枪手/猎枪骑手</string>
+		<string _locid="602889">6 放牧人/牛仔</string>
+		<string _locid="602890">9 放牧人/牛仔</string>
+		<string _locid="602891">8 放牧人/牛仔</string>
+		<string _locid="602892">16 放牧人/牛仔</string>
+		<string _locid="602893">5 快枪手/骑乘快枪手</string>
+		<string _locid="602894">7 快枪手/骑乘快枪手</string>
+		<string _locid="602895">12 快枪手/骑乘快枪手</string>
+		<string _locid="602896">5 枭匪/骑乘枭匪</string>
+		<string _locid="602897">7 枭匪/骑乘枭匪</string>
+		<string _locid="602898">12 枭匪/骑乘枭匪</string>
+		<string _locid="602899">4 骑马炮兵</string>
+		<string _locid="602900">亡命战斗力</string>
+		<string _locid="602901">牛仔单位和其他亡命徒单位攻击力和生命值提升。</string>
+		<string _locid="602902">亡命徒生命值</string>
+		<string _locid="602903">牛仔单位和其他亡命徒单位生命值提升。</string>
+		<string _locid="602904">亡命徒伤害力</string>
+		<string _locid="602905">牛仔单位和其他亡命徒单位攻击力提升。</string>
+		<string _locid="602906">老西部</string>
+		<string _locid="602907">消灭敌方单位另外获得钱币馈赏，但是自己单位被消灭时敌人另外获得经验值馈赏。</string>
+		<string _locid="602908">牛仔马术竞技</string>
+		<string _locid="602909">所有骑兵移动和训练变快。</string>
 		<string _locid="602910">4 加特林机枪</string>
 		<string _locid="602911">烈酒</string>
 		<string _locid="602912">波旁投弹手每隔一段时间在目标脚下点起一片火，对其上敌方单位造成伤害。</string>
@@ -6701,12 +6701,88 @@
 		<string _locid="606021">由于父亲克里斯蒂安七世患有精神疾病，腓特烈六世在正式继位前便已经是事实上的摄政，直至父亲病逝。腓特烈六世是一名相当开明的君主，他不得不面对拿破仑时代为自己国家带来的挑战。</string>
         <string _locid="606022">纺织会馆</string>
         <string _locid="606023">提供早期经济改良技术和兑换资源，可以发送资源船运。</string>
-		<string _locid="605924">滑雪兵</string>
-		<string _locid="605925">MERC 滑雪兵</string>
-		<string _locid="605926">挪威雇佣散兵。擅于对付步兵。</string>
-		<string _locid="605927">开路者</string>
-		<string _locid="605928">VIL 开路者</string>
-		<string _locid="605929">美利坚村民，建造建筑和收集资源。从资源箱获取资源效率较高。</string>
+		<string _locid="606024">滑雪兵</string>
+		<string _locid="606025">MERC 滑雪兵</string>
+		<string _locid="606026">挪威雇佣散兵。擅于对付步兵。</string>
+		<string _locid="606027">开路者</string>
+		<string _locid="606028">VIL 开路者</string>
+		<string _locid="606029">美利坚村民，建造建筑和收集资源。从资源箱获取资源效率较高。</string>
+		<string _locid="606030">危险的亡命徒，配备枪械，擅于对付重步兵。可以上骑变为骑乘枭匪。</string>
+		<string _locid="606031">训练和升极步兵版牛仔单位。</string>
+		<string _locid="606032">训练和升极骑兵版牛仔单位。</string>
+		<string _locid="606033">该建筑周围需要留出空间，从而容纳收集者收集资源。</string>
+		<string _locid="606034">小赌经验值</string>
+        <string _locid="606035">在旅店小赌一把。\n 50% 概率获得 1 较小的经验值资源箱。\n 16.6% 概率获得 1 较大的经验值资源箱。\n 33.3% 概率一无所得。</string>
+		<string _locid="606036">小赌食物</string>
+        <string _locid="606037">在旅店小赌一把。\n 50% 概率获得 1 较小的食物资源箱。\n 16.6% 概率获得 1 较大的食物资源箱。\n 33.3% 概率一无所得。</string>
+		<string _locid="606038">小赌木材</string>
+        <string _locid="606039">在旅店小赌一把。\n 50% 概率获得 1 较小的木材资源箱。\n 16.6% 概率获得 1 较大的木材资源箱。\n 33.3% 概率一无所得。</string>
+		<string _locid="606040">小赌钱币</string>
+        <string _locid="606041">在旅店小赌一把。\n 50% 概率获得 1 较小的钱币资源箱。\n 16.6% 概率获得 1 较大的钱币资源箱。\n 33.3% 概率一无所得。</string>
+		<string _locid="606042">豪赌经验值</string>
+        <string _locid="606043">在旅店豪赌一把。\n 50% 概率获得 1 较大的经验值资源箱。\n 16.6% 概率获得 1 较小的经验值资源箱。\n 20% 概率一无所得。</string>
+		<string _locid="606044">豪赌食物</string>
+        <string _locid="606045">在旅店豪赌一把。\n 50% 概率获得 1 较大的食物资源箱。\n 16.6% 概率获得 1 较小的食物资源箱。\n 20% 概率一无所得。</string>
+		<string _locid="606046">豪赌木材</string>
+        <string _locid="606047">在旅店豪赌一把。\n 50% 概率获得 1 较大的木材资源箱。\n 16.6% 概率获得 1 较小的木材资源箱。\n 20% 概率一无所得。</string>
+		<string _locid="606048">豪赌钱币</string>
+        <string _locid="606049">在旅店豪赌一把。\n 50% 概率获得 1 较大的钱币资源箱。\n 16.6% 概率获得 1 较小的钱币资源箱。\n 20% 概率一无所得。</string>
+		<string _locid="606050">警长</string>
+        <string _locid="606051">猎枪手、放牧人、快枪手、枭匪、猎枪骑手、牛仔、骑乘快枪手和骑乘枭匪可以通过战斗晋升提升能力，每次消灭敌方军事单位增强生命值和伤害力。</string>
+		<string _locid="606052">2 黑火药车</string>
+        <string _locid="606053">4 黑火药车</string>
+        <string _locid="606054">波旁酒厂</string>
+        <string _locid="606055">正午时分</string>
+        <string _locid="606056">该卡片运抵达时，显露所有敌方单位位置，维持 20 秒。</string>
+        <string _locid="606057">内陆防御工事</string>
+        <string _locid="606058">哨站和峡谷要塞建造变快，可以建造多一座峡谷要塞。</string>
+        <string _locid="606059">印第安赌场</string>
+        <string _locid="606060">峡谷要塞科技【预叠牌组】和【数牌】可以提早一个时代获得，研究成本降低。</string>
+		<string _locid="606061">聘请盗匪贼</string>
+		<string _locid="606062">聘请暴悍徒</string>
+		<string _locid="606063">聘请盗畜贼</string>
+		<string _locid="606064">掠袭运载车（AI 用）</string>
+		<string _locid="606065">转变为一场掠袭，仅 AI 可用。</string>
+		<string _locid="606066" symbol="cStringHighNoonEnemy">正午十分，太阳高挂！%s短暂地看到你的部署！</string>
+		<string _locid="606067" symbol="cStringHighNoonTeammate">正午十分，太阳高挂！%s短暂地看到你敌人的部署。</string>
+		<string _locid="606068" symbol="cStringHighNoonYou">正午十分，太阳高挂！你短暂地看到自己敌人的部署。</string>
+		<string _locid="606069">恶名骑马炮兵</string>
+		<string _locid="606070">垂名骑马炮兵</string>
+		<string _locid="606071">通灵者</string>
+		<string _locid="606072">治疗受创单位，可以在神庙工作产出经验值。</string>
+		<string _locid="606073">【队伍】2 通灵者</string>
+		<string _locid="606074">3 通灵者</string>
+		<string _locid="606075">5 通灵者</string>
+		<string _locid="606076">阿纳克纳支援</string>
+		<string _locid="606077">阿纳克纳的酋长送来 8 马塔阿矛兵和 8 马塔阿矛投掷者。</string>
+		<string _locid="606078">毛雅特阿特阿支援</string>
+		<string _locid="606079">毛雅特阿特阿的酋长送来 10 灼岩投石兵，灼岩投石兵训练变快。</string>
+		<string _locid="606080">安加罗阿支援</string>
+		<string _locid="606081">安加罗阿的酋长送来 6 捕鱼筏，捕鱼船舶收集资源效率提升。</string>
+		<string _locid="606082">拉诺拉拉库支援</string>
+		<string _locid="606083">拉诺拉拉库的酋长送来 15 马塔托阿无畏者。</string>
+		<string _locid="606084">阿卡哈雅支援</string>
+		<string _locid="606085">阿卡哈雅的酋长送来 12 黑曜石弓兵。</string>
+		<string _locid="606086">奥罗鄂支援</string>
+		<string _locid="606087">奥罗鄂村的酋长送来 4 营地建造者，建筑生命值提升。</string>
+		<string _locid="606088">东大拉帕支援</string>
+		<string _locid="606089">东大拉帕的酋长送来 10 村民，不需要艇形屋或城镇中心即可支持 20 人口（总人口不提升）。</string>
+		<string _locid="606090">莫图努伊支援</string>
+		<string _locid="606091">莫图努伊的酋长送来 17 飞鸟疾行兵，所有单位可视范围提升。</string>
+		<string _locid="606092">大拉帕王国</string>
+		<string _locid="606093">马拉埃广场祭司</string>
+		<string _locid="606094">通灵者在神庙效率增强。</string>
+		<string _locid="606095">双体划艇队</string>
+		<string _locid="606096">所有船舶生命值提升。</string>
+		<string _locid="606097">潮汐突击</string>
+		<string _locid="606098">所有战船伤害力提升。</string>
+		<string _locid="606099">向导星辰</string>
+		<string _locid="606100">所有战船速度和可视范围提升。</string>
+		<string _locid="606101">海滩浪子</string>
+		<string _locid="606102">运送 8 随机雇佣兵。</string>
+		<string _locid="606103">村民收集木材和浆果变快。</string>
+		<string _locid="606104">贝壳诱饵</string>
+		<string _locid="606105">波利尼西亚战船捕鱼能力提升。</string>
 		
 	
 </Language>
