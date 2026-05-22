@@ -4,8 +4,7 @@
 	<component>
 		ModelComp
 		<assetreference type="GrannyModel">
-			<file>homecity\iroquois\iroquois_dock\messenger_proto</file>
-			<materialvariant index="9"/>
+			<file>units\spc\neamaltha\igc_neamaltha</file>
 		</assetreference>
 	</component>
 	<anim>
