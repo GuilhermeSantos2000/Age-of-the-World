@@ -360,7 +360,7 @@
 		<component>
 			props2
 			<assetreference type="GrannyModel">
-				<file>homecity\homecity_legacy\legacy_sx_props02</file>
+				<file>homecity\homecity_legacy\sx_props02</file>
 			</assetreference>
 		</component>
 		<anim>
