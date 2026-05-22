@@ -1,26 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+
 <material>
-  <submaterial name="matA">
-    <materialdef name="default_doublesided">
-    </materialdef>
-    <parameters>
-      <texture name="BaseColor" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_basecolor">
-      </texture>
-      <texture name="Normals" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_normals">
-      </texture>
-      <texture name="Masks" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_masks">
-      </texture>
-    </parameters>
-  </submaterial>
-  <submaterial name="matB">
-    <materialdef name="default_doublesided">
-    </materialdef>
-    <parameters>
-      <texture name="BaseColor" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_basecolor">
-      </texture>
-      <texture name="Normals" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_normals">
-      </texture>
-      <texture name="Masks" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_masks">
-      </texture>
-    </parameters>
-  </submaterial>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_normals"/>
+			<texture name="Masks" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matB">
+		<materialdef name="default_doublesided"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_basecolor"/>
+			<texture name="Normals" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_normals"/>
+			<texture name="Masks" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_masks"/>
+		</parameters>
+	</submaterial>
 </material>

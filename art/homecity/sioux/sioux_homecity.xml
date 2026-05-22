@@ -167,45 +167,6 @@
 				<component>fire_A</component>
 			</anim>
 		</attachment>
-		<attachment>
-			ground_fire_attachment_A
-			<component>
-				ground_fire_A
-				<assetreference type="ParticleSystem">
-					<file>effects\homecity\hc_ground_fire_A.prt</file>
-				</assetreference>
-			</component>
-			<anim>
-				Idle
-				<component>ground_fire_A</component>
-			</anim>
-		</attachment>
-		<attachment>
-			embers_attachment_A
-			<component>
-				embers_A
-				<assetreference type="ParticleSystem">
-					<file>effects\homecity\hc_embers_A.prt</file>
-				</assetreference>
-			</component>
-			<anim>
-				Idle
-				<component>embers_A</component>
-			</anim>
-		</attachment>
-		<attachment>
-			smoke_attachment_A
-			<component>
-				smoke_A
-				<assetreference type="ParticleSystem">
-					<file>effects\homecity\hc_white_smoke_A.prt</file>
-				</assetreference>
-			</component>
-			<anim>
-				Idle
-				<component>smoke_A</component>
-			</anim>
-		</attachment>
 		<component>
 			campfire
 			<assetreference type="GrannyModel">

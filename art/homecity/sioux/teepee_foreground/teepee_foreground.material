@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matB">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_normals">
+      </texture>
+      <texture name="Masks" override="homecity\sioux\teepee_foreground\textures\teepee_foreground_matb_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

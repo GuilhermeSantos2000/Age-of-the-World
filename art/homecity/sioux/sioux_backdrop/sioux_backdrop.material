@@ -14,7 +14,7 @@
 			<texture name="Texture" override="homecity\sioux\sioux_backdrop\textures\variationid3\sioux_backdrop_mata_basecolor"/>
 		</parameters>
 		<parameters variant="4">
-			<texture name="Texture" override="homecity\inca\inca_background\textures\machu picchu 4"/>
+			<texture name="Texture" override="homecity\inca\inca_background\textures\machu picchu 1"/>
 		</parameters>
 	</submaterial>
 	<submaterial name="matb">
@@ -32,7 +32,7 @@
 			<texture name="Texture" override="homecity\sioux\sioux_backdrop\textures\variationid3\sioux_backdrop_matb_basecolor"/>
 		</parameters>
 		<parameters variant="4">
-			<texture name="Texture" override="homecity\inca\inca_background\textures\machu picchu 1"/>
+			<texture name="Texture" override="homecity\inca\inca_background\textures\machu picchu 2"/>
 		</parameters>
 	</submaterial>
 	<submaterial name="matc">
@@ -50,7 +50,7 @@
 			<texture name="Texture" override="homecity\sioux\sioux_backdrop\textures\variationid3\sioux_backdrop_matc_basecolor"/>
 		</parameters>
 		<parameters variant="4">
-			<texture name="Texture" override="homecity\inca\inca_background\textures\machu picchu 2"/>
+			<texture name="Texture" override="homecity\inca\inca_background\textures\machu picchu 3"/>
 		</parameters>
 	</submaterial>
 	<submaterial name="matd">
@@ -68,7 +68,7 @@
 			<texture name="Texture" override="homecity\sioux\sioux_backdrop\textures\variationid3\sioux_backdrop_matd_basecolor"/>
 		</parameters>
 		<parameters variant="4">
-			<texture name="Texture" override="homecity\inca\inca_background\textures\machu picchu 3"/>
+			<texture name="Texture" override="homecity\inca\inca_background\textures\machu picchu 4"/>
 		</parameters>
 	</submaterial>
 </material>

@@ -373,7 +373,7 @@
 		<component>
 			muisca_layout
 			<assetreference type="CompositeModel">
-				<file>homecity\mayan\muisca_layout</file>
+				<file>homecity\muisca\muisca_layout</file>
 			</assetreference>
 		</component>
 		<anim>
