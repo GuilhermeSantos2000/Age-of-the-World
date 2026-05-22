@@ -389,7 +389,7 @@
 		<attach a="encampment_fire" frombone="ATTACHPOINT" tobone="bone_fire" syncanims="0"/>
 		<attach a="sioux_props_01" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="sioux_props_02" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
-		<attach a="mayan_layout" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="muisca_layout" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="" frombone="ATTACHPOINT" tobone="object04_end" syncanims="0"/>
 		<attach a="the_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="distant_ground" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
