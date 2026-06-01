@@ -301,6 +301,9 @@
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">PirateRaid</target>
       </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">PirateRaidAI</target>
+      </effect>
       <effect type="TechStatus" status="obtainable">PirateRaidGambiaCastle2</effect>
       <effect type="TechStatus" status="obtainable">PirateRaidGambiaCastle3</effect>
       <effect type="TechStatus" status="obtainable">PirateRaidGambiaCastle4</effect>
@@ -324,6 +327,9 @@
       <effect type="TechStatus" status="obtainable">PirateCancelRaid</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">deTorpGeneric</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="PirateDocks" relativity="Absolute">
+        <target type="ProtoUnit">ypDockWagon</target>
       </effect>
 	</effects>
   </tech>
@@ -2381,6 +2387,12 @@
 	  <effect type="TechStatus" status="obtainable">PolynesianTCShadowAge1</effect>
 	  <effect type="TechStatus" status="active">deCardIgnoreBuildLimit</effect>
       <effect type="TechStatus" status="active">DERansom</effect>
+      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
+        <target type="ProtoUnit">AbstractFish</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
+        <target type="ProtoUnit">AbstractWhale</target>
+      </effect>
 	  <effect type="CommandAdd" tech="PolynesianTCShadowAge1" page="1" column="0">
         <target type="ProtoUnit">TownCenter</target>
       </effect>
@@ -3858,9 +3870,6 @@
         <target type="ProtoUnit">TownCenter</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">RaidWagonAI</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboyPointRider</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -4080,6 +4089,9 @@
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CowboyRaid</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">CowboyRaidAI</target>
       </effect>
       <effect type="TechStatus" status="obtainable">CowboyRaidFortApache2</effect>
       <effect type="TechStatus" status="obtainable">CowboyRaidFortApache3</effect>
@@ -4670,6 +4682,9 @@
 	  <effect type="TechStatus" status="obtainable">TribalCalusaYouth3</effect>
 	  <effect type="TechStatus" status="obtainable">TribalCalusaYouth4</effect>
 	  <effect type="TechStatus" status="obtainable">TribalCalusaYouth5</effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="CalusaWatercourt" relativity="Absolute">
+        <target type="ProtoUnit">ypDockWagon</target>
+      </effect>
     </effects>
   </tech>
   <tech name="Age0Georgians" type="Normal">
@@ -13145,6 +13160,10 @@
       <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">PirateBuccaneer</target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="PirateBuccaneer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="InfamousBuccaneers" type="Normal">
@@ -13170,6 +13189,10 @@
       </effect>
       <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">PirateBuccaneer</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="PirateBuccaneer" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -13222,6 +13245,10 @@
       <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">PirateRifleman</target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="PirateRifleman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="InfamousPirateRifleman" type="Normal">
@@ -13247,6 +13274,10 @@
       </effect>
       <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">PirateRifleman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="PirateRifleman" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -13297,7 +13328,7 @@
   </tech>
   <tech name="InfamousCorsair" type="Normal">
     <dbid>800444</dbid>
-    <displaynameid>600855</displaynameid>
+    <displaynameid>600859</displaynameid>
     <cost resourcetype="Wood">600.0000</cost>
     <cost resourcetype="Gold">600.0000</cost>
     <researchpoints>30.0000</researchpoints>
@@ -13317,6 +13348,10 @@
       </effect>
       <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">DangerousFugitive</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="DangerousFugitive" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -13387,6 +13422,10 @@
       </effect>
       <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">PirateFalconTamer</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="PirateFalconTamer" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -20326,12 +20365,6 @@
 	<flag>YPInfiniteTech</flag>
     <effects>
       <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
-        <target type="ProtoUnit">AbstractWhale</target>
-      </effect>
-      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
-        <target type="ProtoUnit">AbstractFish</target>
-      </effect>
-      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
         <target type="ProtoUnit">LogicalTypeNavalMilitary</target>
       </effect>
       <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
@@ -20364,12 +20397,6 @@
     <flag>YPForceUnapply</flag>
 	<flag>YPInfiniteTech</flag>
     <effects>
-      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
-        <target type="ProtoUnit">AbstractWhale</target>
-      </effect>
-      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
-        <target type="ProtoUnit">AbstractFish</target>
-      </effect>
       <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
         <target type="ProtoUnit">LogicalTypeNavalMilitary</target>
       </effect>
@@ -20404,12 +20431,6 @@
 	<flag>YPInfiniteTech</flag>
     <effects>
       <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
-        <target type="ProtoUnit">AbstractWhale</target>
-      </effect>
-      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
-        <target type="ProtoUnit">AbstractFish</target>
-      </effect>
-      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
         <target type="ProtoUnit">LogicalTypeNavalMilitary</target>
       </effect>
       <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
@@ -20442,12 +20463,6 @@
     <flag>YPForceUnapply</flag>
 	<flag>YPInfiniteTech</flag>
     <effects>
-      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
-        <target type="ProtoUnit">AbstractWhale</target>
-      </effect>
-      <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
-        <target type="ProtoUnit">AbstractFish</target>
-      </effect>
       <effect type="Data" amount="0.00" subtype="RevealLOS" relativity="Absolute">
         <target type="ProtoUnit">LogicalTypeNavalMilitary</target>
       </effect>
@@ -36120,38 +36135,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="GuechaRunnerTransformCost" type="Normal">
-    <dbid>801383</dbid>
-    <cost resourcetype="Gold">60.0000</cost>
-    <researchpoints>0.0001</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\command\charrua_pack.png</icon>
-    <flag>YPInfiniteTech</flag>
-  </tech>
-  <tech name="GuechaBlowpiperTransformCost" type="Normal">
-    <dbid>801384</dbid>
-    <cost resourcetype="Gold">65.0000</cost>
-    <researchpoints>0.0001</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\command\charrua_pack.png</icon>
-    <flag>YPInfiniteTech</flag>
-  </tech>
-  <tech name="GuechaSpearmanTransformCost" type="Normal">
-    <dbid>801385</dbid>
-    <cost resourcetype="Gold">65.0000</cost>
-    <researchpoints>0.0001</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\command\charrua_pack.png</icon>
-    <flag>YPInfiniteTech</flag>
-  </tech>
-  <tech name="GuechaSlingerTransformCost" type="Normal">
-    <dbid>801386</dbid>
-    <cost resourcetype="Gold">70.0000</cost>
-    <researchpoints>0.0001</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\command\charrua_pack.png</icon>
-    <flag>YPInfiniteTech</flag>
-  </tech>
   <tech name="Tumbaga" type="Normal">
     <dbid>801387</dbid>
     <displaynameid>605819</displaynameid>
@@ -36498,6 +36481,9 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">PirateRaid</target>
       </effect>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">PirateRaidAI</target>
+      </effect>
 	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="PirateCaptain" gpunittype="PirateRaid" relativity="Absolute">
         <target type="Player">
         </target>
@@ -36518,6 +36504,9 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">CowboyRaid</target>
       </effect>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">CowboyRaidAI</target>
+      </effect>
 	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="CowboyPointRider" gpunittype="CowboyRaid" relativity="Absolute">
         <target type="Player">
         </target>
@@ -36536,6 +36525,9 @@
 	  <effect type="Data" amount="50.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">PirateRaid</target>
       </effect>
+	  <effect type="Data" amount="50.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">PirateRaidAI</target>
+      </effect>
       <effect type="TechStatus" status="unobtainable">PirateCancelRaidShadow</effect>
     </effects>
   </tech>
@@ -36548,6 +36540,9 @@
     <effects>
 	  <effect type="Data" amount="50.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">CowboyRaid</target>
+      </effect>
+	  <effect type="Data" amount="50.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">CowboyRaidAI</target>
       </effect>
       <effect type="TechStatus" status="unobtainable">CowboyCancelRaidShadow</effect>
     </effects>
@@ -37469,6 +37464,38 @@
       </effect>
       <effect type="SetName" proto="xpHorseArtillery" culture="none" newname="606070">
       </effect>
+    </effects>
+  </tech>
+  <tech name="PiratesRecoverPirateCaptain" type="Normal">
+    <dbid>801439</dbid>
+    <displaynameid>606106</displaynameid>
+    <researchpoints>0.1000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\PiratesRecoverPirateCaptain.png</icon>
+    <rollovertextid>606107</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="PirateCaptain" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+	  <effect type="TechStatus" status="unobtainable">PiratesRecoverPirateCaptain</effect>
+    </effects>
+  </tech>
+  <tech name="CowboysRecoverPointRider" type="Normal">
+    <dbid>801440</dbid>
+    <displaynameid>606108</displaynameid>
+    <researchpoints>0.1000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CowboysRecoverPointRider.png</icon>
+    <rollovertextid>606109</rollovertextid>
+    <flag>YPInfiniteTech</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="CowboyPointRider" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+	  <effect type="TechStatus" status="unobtainable">CowboysRecoverPointRider</effect>
     </effects>
   </tech>
   <tech name="TribalInuitChief2" type="Normal">
@@ -78211,10 +78238,11 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">PirateRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="PirateCaptain" gpunittype="PirateRaid" relativity="Absolute">
-        <target type="Player">
-        </target>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">PirateRaidAI</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">PiratesRecoverPirateCaptain</effect>
+      <effect type="ResetActiveOnce">PiratesRecoverPirateCaptain</effect>
       <effect type="TechStatus" status="obtainable">PirateCancelRaidShadow</effect>
       <effect type="ResetActiveOnce">PirateCancelRaidShadow</effect>
       <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="PirateRaid" relativity="Absolute">
@@ -78249,10 +78277,11 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">PirateRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="PirateCaptain" gpunittype="PirateRaid" relativity="Absolute">
-        <target type="Player">
-        </target>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">PirateRaidAI</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">PiratesRecoverPirateCaptain</effect>
+      <effect type="ResetActiveOnce">PiratesRecoverPirateCaptain</effect>
       <effect type="TechStatus" status="obtainable">PirateCancelRaidShadow</effect>
       <effect type="ResetActiveOnce">PirateCancelRaidShadow</effect>
       <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="PirateRaid" relativity="Absolute">
@@ -78285,10 +78314,11 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">PirateRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="PirateCaptain" gpunittype="PirateRaid" relativity="Absolute">
-        <target type="Player">
-        </target>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">PirateRaidAI</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">PiratesRecoverPirateCaptain</effect>
+      <effect type="ResetActiveOnce">PiratesRecoverPirateCaptain</effect>
       <effect type="TechStatus" status="obtainable">PirateCancelRaidShadow</effect>
       <effect type="ResetActiveOnce">PirateCancelRaidShadow</effect>
       <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="PirateRaid" relativity="Absolute">
@@ -78315,10 +78345,11 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">PirateRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="PirateCaptain" gpunittype="PirateRaid" relativity="Absolute">
-        <target type="Player">
-        </target>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">PirateRaidAI</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">PiratesRecoverPirateCaptain</effect>
+      <effect type="ResetActiveOnce">PiratesRecoverPirateCaptain</effect>
 	  <effect type="CommandRemove" proto="PirateRaid">
         <target type="ProtoUnit">PirateCaptain</target>
       </effect>
@@ -79231,10 +79262,11 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">CowboyRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="CowboyPointRider" gpunittype="CowboyRaid" relativity="Absolute">
-        <target type="Player">
-        </target>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">CowboyRaidAI</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">CowboysRecoverPointRider</effect>
+      <effect type="ResetActiveOnce">CowboysRecoverPointRider</effect>
       <effect type="TechStatus" status="obtainable">CowboyCancelRaidShadow</effect>
       <effect type="ResetActiveOnce">CowboyCancelRaidShadow</effect>
       <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="CowboyRaid" relativity="Absolute">
@@ -79272,10 +79304,11 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">CowboyRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="CowboyPointRider" gpunittype="CowboyRaid" relativity="Absolute">
-        <target type="Player">
-        </target>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">CowboyRaidAI</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">CowboysRecoverPointRider</effect>
+      <effect type="ResetActiveOnce">CowboysRecoverPointRider</effect>
       <effect type="TechStatus" status="obtainable">CowboyCancelRaidShadow</effect>
       <effect type="ResetActiveOnce">CowboyCancelRaidShadow</effect>
       <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="CowboyRaid" relativity="Absolute">
@@ -79311,10 +79344,11 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">CowboyRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="CowboyPointRider" gpunittype="CowboyRaid" relativity="Absolute">
-        <target type="Player">
-        </target>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">CowboyRaidAI</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">CowboysRecoverPointRider</effect>
+      <effect type="ResetActiveOnce">CowboysRecoverPointRider</effect>
       <effect type="TechStatus" status="obtainable">CowboyCancelRaidShadow</effect>
       <effect type="ResetActiveOnce">CowboyCancelRaidShadow</effect>
       <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="CowboyRaid" relativity="Absolute">
@@ -79343,12 +79377,13 @@
 	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
         <target type="ProtoUnit">CowboyRaid</target>
       </effect>
-	  <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitToGatherPoint" unittype="CowboyPointRider" gpunittype="CowboyRaid" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
+      <effect type="TechStatus" status="obtainable">CowboysRecoverPointRider</effect>
+      <effect type="ResetActiveOnce">CowboysRecoverPointRider</effect>
 	  <effect type="CommandRemove" proto="CowboyRaid">
         <target type="ProtoUnit">CowboyPointRider</target>
+      </effect>
+	  <effect type="Data" amount="0.00" subtype="Hitpoints" relativity="assign">
+        <target type="ProtoUnit">CowboyRaidAI</target>
       </effect>
 	  <effect type="CommandRemove" proto="CowboyRaid">
         <target type="ProtoUnit">CowboyFarmhand</target>

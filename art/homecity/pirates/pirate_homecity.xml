@@ -234,7 +234,7 @@
 		<component>
 			tent
 			<assetreference type="GrannyModel">
-				<file>buildings\pirate_settlement\pirate_settlement_food_age4</file>
+				<file>buildings\pirate_settlement\pirate_settlement_age4</file>
 			</assetreference>
 		</component>
 		<anim>
@@ -247,7 +247,7 @@
 		<component>
 			settlement
 			<assetreference type="GrannyModel">
-				<file>buildings\pirate_settlement\pirate_settlement_food_age4</file>
+				<file>buildings\pirate_settlement\pirate_settlement_age4</file>
 			</assetreference>
 		</component>
 		<anim>
@@ -260,7 +260,7 @@
 		<component>
 			settlement
 			<assetreference type="GrannyModel">
-				<file>buildings\pirate_settlement\pirate_settlement_food_age2</file>
+				<file>buildings\pirate_settlement\pirate_settlement_age2</file>
 			</assetreference>
 		</component>
 		<anim>

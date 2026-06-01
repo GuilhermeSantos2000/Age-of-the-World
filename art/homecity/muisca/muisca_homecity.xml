@@ -85,33 +85,16 @@
 		</anim>
 	</attachment>
 	<attachment>
-		fountain
-		<attachment>
-			fountain
-			<component>
-				foy
-				<assetreference type="popcornFx">
-					<file>water_effects\fountain_of_youth.pkfx</file>
-				</assetreference>
-			</component>
-			<anim>
-				Idle
-				<component>foy</component>
-			</anim>
-		</attachment>
-		<component>
-			spc_fountain_of_youth
-			<assetreference type="CompositeModel" shape="spc_fountainofyouth">
-				<file>buildings\spc\fountain_of_youth\spc_fountain_of_youth</file>
+		Cercado
+		<component> 
+			Cercado
+			<assetreference type="GrannyModel">
+				<file>buildings\muisca_cercado\muisca_cercado</file>
 			</assetreference>
 		</component>
 		<anim>
 			Idle
-			<component>spc_fountain_of_youth</component>
-			<simskeleton>
-				<model>buildings\spc\fountain_of_youth\spc_fountain_of_youth_damaged</model>
-			</simskeleton>
-			<attach a="fountain" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+			<component>Cercado</component>
 		</anim>
 	</attachment>
 	<attachment>
@@ -417,7 +400,7 @@
 		<attach a="tree1" frombone="ATTACHPOINT" tobone="bone_pathnode06" syncanims="0"/>
 		<attach a="house_3" frombone="ATTACHPOINT" tobone="bone_pathnode07" syncanims="0"/>
 		<attach a="tree2" frombone="ATTACHPOINT" tobone="bone_pathnode08" syncanims="0"/>
-		<attach a="fountain" frombone="ATTACHPOINT" tobone="bone_pathnode09" syncanims="0"/>
+		<attach a="Cercado" frombone="ATTACHPOINT" tobone="bone_pathnode09" syncanims="0"/>
 		<attach a="tree1" frombone="ATTACHPOINT" tobone="bone_pathnode10" syncanims="0"/>
 		<attach a="" frombone="ATTACHPOINT" tobone="bone_pathnode11" syncanims="0"/>
 		<attach a="tree1" frombone="ATTACHPOINT" tobone="bone_pathnode12" syncanims="0"/>

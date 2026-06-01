@@ -13,56 +13,56 @@
 	<anim>
 		StateIdle1_Idle
 		<assetreference type="GrannyAnim">
-			<file>animation_library\IGC\nonahkee\IGC_idleA</file>
+			<file>units\spc\john_black\john_black_idleA</file>
 		</assetreference>
 		<component>ModelComp</component>
 	</anim>
 	<anim>
 		StateX_Idle2Dance
 		<assetreference type="GrannyAnim">
-			<file>animation_library\IGC\nonahkee\IGC_idleA</file>
+			<file>units\spc\john_black\john_black_idleA</file>
 		</assetreference>
 		<component>ModelComp</component>
 	</anim>
 	<anim>
 		StateDance_Dance
 		<assetreference type="GrannyAnim">
-			<file>animation_library\IGC\nonahkee\IGC_talk2sec</file>
+			<file>units\spc\john_black\john_black_idleA</file>
 		</assetreference>
 		<component>ModelComp</component>
 	</anim>
 	<anim>
 		StateX_Dance2Idle
 		<assetreference type="GrannyAnim">
-			<file>animation_library\IGC\nonahkee\IGC_idleA</file>
+			<file>units\spc\john_black\john_black_idleA</file>
 		</assetreference>
 		<component>ModelComp</component>
 	</anim>
 	<anim>
 		StateX_Idle2Ship
 		<assetreference type="GrannyAnim">
-			<file>animation_library\IGC\nonahkee\IGC_idleA</file>
+			<file>units\spc\john_black\john_black_idleA</file>
 		</assetreference>
 		<component>ModelComp</component>
 	</anim>
 	<anim>
 		StateX_Ship2Ship
 		<assetreference type="GrannyAnim">
-			<file>animation_library\IGC\nonahkee\IGC_idleA</file>
+			<file>units\spc\john_black\john_black_idleA</file>
 		</assetreference>
 		<component>ModelComp</component>
 	</anim>
 	<anim>
 		StateShip_Idle
 		<assetreference type="GrannyAnim">
-			<file>animation_library\IGC\nonahkee\IGC_idleA</file>
+			<file>units\spc\john_black\john_black_idleA</file>
 		</assetreference>
 		<component>ModelComp</component>
 	</anim>
 	<anim>
 		StateShip_Send
 		<assetreference type="GrannyAnim">
-			<file>animation_library\IGC\nonahkee\IGC_idleA</file>
+			<file>units\spc\john_black\john_black_idleA</file>
 		</assetreference>
 		<component>ModelComp</component>
 	</anim>

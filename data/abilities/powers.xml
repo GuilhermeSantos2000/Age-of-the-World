@@ -3373,7 +3373,7 @@
     <radius>10.0</radius>
     <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
     <abstractattacktargettype>LogicalTypeRangedUnitsAttack</abstractattacktargettype>
-    <unitaction>BroadsideAttack</unitaction>
+    <unitaction>CannonSalvo</unitaction>
   </power>
   <power name="PowerLiesmiths" type="TechActivate">
     <displaynameid>603700</displaynameid>

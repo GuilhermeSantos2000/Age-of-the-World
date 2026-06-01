@@ -429,10 +429,10 @@
     <string _locid="599586">Scandinavia</string>
     <string _locid="599587" symbol="cStringCultureCherokee">Cherokee</string>
     <string _locid="599588" symbol="cStringCultureRapaNuy">RapaNuy</string>
-    <string _locid="599592">10 Villagers and 3 Rapa Nui Camp Builder\n \nGod Power: Marine Scouts - Temporarily reveals every Dock, Ship, Fish and Whale on the map and increases the gather rates of your ships from fish and whales by 200%.</string>
-    <string _locid="599593">7 Villagers and 2 Rapa Nui Camp Builder\n \nGod Power: Marine Scouts - Temporarily reveals every Dock, Ship, Fish and Whale on the map and increases the gather rates of your ships from fish and whales by 150%.</string>
-    <string _locid="599594">3 Villagers and 2 Rapa Nui Camp Builder\n \nGod Power: Marine Scouts - Temporarily reveals every Dock, Ship, Fish and Whale on the map and increases the gather rates of your ships from fish and whales by 100%.</string>
-    <string _locid="599595">2 Villagers and 1 Rapa Nui Camp Builder\n \nGod Power: Marine Scouts - Temporarily reveals every Dock, Ship, Fish and Whale on the map and increases the gather rates of your ships from fish and whales by 50%.</string>
+    <string _locid="599592">10 Villagers and 3 Rapa Nui Camp Builder\n \nGod Power: Marine Scouts - Temporarily reveals every Dock, Ship and Water Treasure Guardian on the map and temporarily increases the gather rates of your ships from fish and whales by 200%.</string>
+    <string _locid="599593">7 Villagers and 2 Rapa Nui Camp Builder\n \nGod Power: Marine Scouts - Temporarily reveals every Dock, Ship and Water Treasure Guardian on the map and temporarily increases the gather rates of your ships from fish and whales by 150%.</string>
+    <string _locid="599594">3 Villagers and 2 Rapa Nui Camp Builder\n \nGod Power: Marine Scouts - Temporarily reveals every Dock, Ship and Water Treasure Guardian on the map and temporarily increases the gather rates of your ships from fish and whales by 100%.</string>
+    <string _locid="599595">2 Villagers and 1 Rapa Nui Camp Builder\n \nGod Power: Marine Scouts - Temporarily reveals every Dock, Ship and Water Treasure Guardian on the map and temporarily increases the gather rates of your ships from fish and whales by 50%.</string>
     <string _locid="599596">15 Obsidian Archers\n \nGod Power: Blessing of Creation - Temporarily decreases the train time of your land military units by 60%.</string>
     <string _locid="599597">10 Obsidian Archers\n \nGod Power: Blessing of Creation - Temporarily decreases the train time of your land military units by 45%.</string>
     <string _locid="599598">6 Obsidian Archers\n \nGod Power: Blessing of Creation - Temporarily decreases the train time of your land military units by 35%.</string>
@@ -641,7 +641,7 @@
 	<string _locid="599821">A western marketplace where the Caribs go to sell Food and Wood in exchange for Gold, as well as research early economic improvements.</string>
 	<string _locid="599822">Infinite source of Wood. Limited to 10 gatherers.</string>
 	<string _locid="599823">Buccaneer on horseback with a powerful short ranged attack.</string>
-	<string _locid="599824">A sunken ship carrying treasure found by the pirates that they mine for Coin. Limited to 10 gatherers.</string>
+	<string _locid="599824">A wrecked ship carrying treasure found by the pirates that they mine for Coin. Limited to 10 gatherers.</string>
 	<string _locid="599825">Slow, infinite source of Food. Limited to 5 gatherers.</string>
 	<string _locid="599827">Ranged cavalry from the caribbean tribes that ally with the pirates for ransacks. Good against cavalry.</string>
 	<string _locid="599828">Pirate heavy ranged infantry with high hitpoint and a good attack.</string>
@@ -656,13 +656,13 @@
 	<string _locid="599868">Lingonberry Orchard</string>
 	<string _locid="599869">Caribbean Grove</string>
 	<string _locid="599870">Black Market</string>
-	<string _locid="599871">Mercenary Stables</string>
+	<string _locid="599871">Smuggler's Pen</string>
 	<string _locid="599872">Mounted Buccaneer</string>
 	<string _locid="599873">Corsair</string>
 	<string _locid="599874">Pirate Rifleman</string>
 	<string _locid="599875">Buccaneer</string>
 	<string _locid="599876">Siege Workshop</string>
-	<string _locid="599877">Garrison</string>
+	<string _locid="599877">Pirate Camp</string>
 	<string _locid="599879">Artillery Foundry</string>
 	<string _locid="599880">Marketplace</string>
 	<string _locid="599881">Moroccan Trade Routes</string>
@@ -772,19 +772,19 @@
         <string _locid="599990">Hangout for the Outlaws.</string>
         <string _locid="599991">A Tavern built from the hull of a ship turned upside down. Trains sinister outlaws and mercenaries and trickles Wood instead of coin.</string>
         <string _locid="599992">Legendary pirate fort.</string>
-        <string _locid="599993">A legendary pirate fort which provides a strong defense and advanced improvements</string>
+        <string _locid="599993">A legendary pirate fort which provides a strong defense and advanced improvements. Damage is stronger near Safe Ports and Safe Ports' production is increased in return.</string>
         <string _locid="599994">Pirate Villager.</string>
         <string _locid="599995">A costly but effective pirate settler.</string>
         <string _locid="599996">Explorer Monkey. Your Captain's loyal companion.</string>
         <string _locid="599997">Explorer Monkey</string>
         <string _locid="599998" symbol="cStringCivNamePirates">Caribbean Pirates</string>
-        <string _locid="599999" symbol="cStringCivRolloverPirates">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Legendary Outlaws\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nAges up by going on raids with their Captain which unlock new spoils to be divided at the Spoils Camp. Have access to their Gold building from the Colonial age which benefits from regular mining upgrades. Their villagers, the Crewmates, are extra effective, especially at gold gathering, but have a higher than usual gold cost. Highly gold dependent, but with low food costs.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nBuccaneer, Pirate Rifleman, Corsair, Falcon Tamer, White Tiger, Mounted Buccaneer, Caribbean Rider, Pirate Cannoneer, Ship Cannon, Stolen Rocket, Sea Mortar, Pirate Catamaran, Privateer, Treasure Ship, Pirate Galleon, Pirate Fluyt, Mercenary Warship.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nPirate Settlement, Black Market, Pirate Shipyard, Spoils Camp, Watch Tower, Garrison, Mercenary Stables, Siege Workshop, Weaponry Storehouse, Sunken Treasure Ship, Hull Tavern, Caribbean Grove, Boucan.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Stronghold:&lt;/color&gt;\nFort Tortuga\n\nIn the 17th century, buccaneers lived on the Caribbean island of Hispaniola and its tiny turtle-shaped neighbour, Tortuga. The governors of Caribbean islands such as Jamaica paid the buccaneers to attack Spanish treasure ships and ports, but although raids began in this way, with official backing, the buccaneers gradually became more and more out of control, eventually attacking any ship they thought carried valuable cargo, whether it belonged to an enemy country or not. The buccaneers had become true pirates.</string>
+        <string _locid="599999" symbol="cStringCivRolloverPirates">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Legendary Outlaws\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nAges up by going on raids with their Captain which unlock new spoils to be divided at the Spoils Camp. Have access to their Gold building from the Colonial age which benefits from regular mining upgrades. Their villagers, the Crewmates, are extra effective, especially at gold gathering, but have a higher than usual gold cost. Highly gold dependent, but with low food costs.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nBuccaneer, Pirate Rifleman, Corsair, Falcon Tamer, White Tiger, Mounted Buccaneer, Caribbean Rider, Pirate Cannoneer, Ship Cannon, Stolen Rocket, Sea Mortar, Pirate Catamaran, Privateer, Treasure Ship, Pirate Galleon, Pirate Fluyt, Mercenary Warship.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nPirate Settlement, Black Market, Safe Port, Spoils Camp, Watch Tower, Pirate Camp, Smuggler's Pen, Siege Workshop, Weaponry Storehouse, Treasure Ship Wreckage, Hull Tavern, Caribbean Grove, Boucan.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Stronghold:&lt;/color&gt;\nCoastal Fort\n\nIn the 17th century, buccaneers lived on the Caribbean island of Hispaniola and its tiny turtle-shaped neighbour, Tortuga. The governors of Caribbean islands such as Jamaica paid the buccaneers to attack Spanish treasure ships and ports, but although raids began in this way, with official backing, the buccaneers gradually became more and more out of control, eventually attacking any ship they thought carried valuable cargo, whether it belonged to an enemy country or not. The buccaneers had become true pirates.</string>
 	<string _locid="600000">Camp Kitchen</string>
-	<string _locid="600001">Sunken Treasure Ship</string>
+	<string _locid="600001">Treasure Ship Wreckage</string>
 	<string _locid="600002">Pirate Settlement</string>
 	<string _locid="600003">Explorer Monkey</string>
 	<string _locid="600004">Crewmate</string>
-	<string _locid="600005">Fort Tortuga</string>
+	<string _locid="600005">Coastal Fort</string>
 	<string _locid="600006">Hull Tavern</string>
 	<string _locid="600007">Caribbean Rider</string>
 	<string _locid="600009">Pirate Catamaran</string>
@@ -1329,7 +1329,7 @@
 		<string _locid="600605">Amazon Regeneration Ceremony</string>
 		<string _locid="600606">Perform an Amazon Regeneration Ceremony to spawn random Trees over time.</string>
 		<string _locid="600607">Your Villares are performing an Amazon Regeneration Ceremony to spawn Trees over time.\nCurrent Benefit:\n{danceDescription}</string>
-		<string _locid="600608">Pirate Shipyard</string>
+		<string _locid="600608">Safe Port</string>
         <string _locid="600609">Unique Pirate Dock that has an anti-ship attack and where Treasure Ships can be docked to generate Gold.</string>
 		<string _locid="600610">Green Corn Ceremony</string>
 		<string _locid="600611">Perform a Green Corn Ceremony to generate Food over time.</string>
@@ -4222,7 +4222,7 @@
 		<string _locid="603533">Compass Navigation</string>
         <string _locid="603534">Ships move faster and have a bigger line of sight.</string>
 		<string _locid="603535">Gold Rush</string>
-        <string _locid="603536">Every Sunken Treasure Ship instantly spawn a Large Crate of Coin.</string>
+        <string _locid="603536">Every Treasure Ship Wreckage instantly spawn a Large Crate of Coin.</string>
 		<string _locid="603537">Supply Gathering</string>
         <string _locid="603538">Improves the effectiveness of Pirate Doctors tasked to the Spoils Camp.</string>
         <string _locid="603539">Even the creatures of the sea side with Pirates! Sends 5 Great White Sharks and allows them to be trained at the Dock.</string>
@@ -6395,10 +6395,10 @@
 		<string _locid="605715">Transforming into a Guecha Spearman.</string>
 		<string _locid="605716">Transforming into a Guecha Slinger</string>
 		<string _locid="605717">Transforming into another unit</string>
-		<string _locid="605718">Guecha Runner - Fast moving warrior armed with a mace. Can easily get out of fights. Good against skirmishers and artillery.</string>
-		<string _locid="605719">Guecha Blowpiper - Ranged infantry carrying a blowpipe. Shoots poisoned darts that deal damage over time.</string>
-		<string _locid="605720">Guecha Spearman - Heavy infantry armed with a spear. Good against cavalry and buildings.</string>
-		<string _locid="605721">Guecha Slinger - Ranged warrior who hurls bolas for a wide area of effect. The bola slows down enemies. Good against cavalry.</string>
+		<string _locid="605718">60 COIN COST - Guecha Runner: Fast moving warrior armed with a mace. Can easily get out of fights. Good against skirmishers and artillery.</string>
+		<string _locid="605719">65 COIN COST - Guecha Blowpiper: Ranged infantry carrying a blowpipe. Shoots poisoned darts that deal damage over time.</string>
+		<string _locid="605720">65 COIN COST - Guecha Spearman: Heavy infantry armed with a spear. Good against cavalry and buildings.</string>
+		<string _locid="605721">70 COIN COST - Guecha Slinger: Ranged warrior who hurls bolas for a wide area of effect. The bola slows down enemies. Good against cavalry.</string>
 		<string _locid="605722">Generic infantry</string>
 		<string _locid="605723">Gilded Raft</string>
 		<string _locid="605724">SHP Gilded Raft</string>
@@ -6783,6 +6783,10 @@
 		<string _locid="606103">Villagers gather Wood and Berries faster.</string>
 		<string _locid="606104">Shell Lures</string>
 		<string _locid="606105">Highly increases the fishing capabilities of polynesian War Ships.</string>
+		<string _locid="606106">Recover your Captain after the Raid!</string>
+		<string _locid="606107">Your Captain respawns at your homecity gather point.</string>
+		<string _locid="606108">Recover your Point Rider after the Raid!</string>
+		<string _locid="606109">Your Point Rider respawns at your homecity gather point.</string>
 		
 	
 </Language>

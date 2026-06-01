@@ -851,28 +851,24 @@
     <name>TransformGuechaRunnerSpawner</name>
     <icon>resources\art\units\guecharunner_icon.png</icon>
     <command>uiTransformSelectedUnit("GuechaRunnerSpawner", true)</command>
-	<associatedtech>GuechaRunnerTransformCost</associatedtech>
     <rollovertextid>605718</rollovertextid>
   </protounitcommand>
   <protounitcommand>
     <name>TransformGuechaBlowpiperSpawner</name>
     <icon>resources\art\units\guechablowpiper_icon.png</icon>
     <command>uiTransformSelectedUnit("GuechaBlowpiperSpawner", true)</command>
-	<associatedtech>GuechaBlowpiperTransformCost</associatedtech>
     <rollovertextid>605719</rollovertextid>
   </protounitcommand>
   <protounitcommand>
     <name>TransformGuechaSpearmanSpawner</name>
     <icon>resources\art\units\guechaspearman_icon.png</icon>
     <command>uiTransformSelectedUnit("GuechaSpearmanSpawner", true)</command>
-	<associatedtech>GuechaSpearmanTransformCost</associatedtech>
     <rollovertextid>605720</rollovertextid>
   </protounitcommand>
   <protounitcommand>
     <name>TransformGuechaSlingerSpawner</name>
     <icon>resources\art\units\guechaslinger_icon.png</icon>
     <command>uiTransformSelectedUnit("GuechaSlingerSpawner", true)</command>
-	<associatedtech>GuechaSlingerTransformCost</associatedtech>
     <rollovertextid>605721</rollovertextid>
   </protounitcommand>
 </protounitcommandmods>

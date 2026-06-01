@@ -2971,20 +2971,20 @@ minInterval 5
    
    if ((cMyCiv == cCivPirates) == true)
    {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaid);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaid, cUnitStateAlive) < 1))
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypePirateRaid, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         planID = createSimpleBuildPlan(cUnitTypePirateRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
    
    if ((cMyCiv == cCivCowboys) == true)
    {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaid);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaid, cUnitStateAlive) < 1))
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeCowboyRaid, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         planID = createSimpleBuildPlan(cUnitTypeCowboyRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
@@ -3421,20 +3421,20 @@ minInterval 5
    
    if ((cMyCiv == cCivPirates) == true)
    {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaid);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaid, cUnitStateAlive) < 1))
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypePirateRaid, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         planID = createSimpleBuildPlan(cUnitTypePirateRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
    
    if ((cMyCiv == cCivCowboys) == true)
    {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaid);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaid, cUnitStateAlive) < 1))
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeCowboyRaid, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         planID = createSimpleBuildPlan(cUnitTypeCowboyRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
@@ -3653,20 +3653,20 @@ minInterval 5
    
    if ((cMyCiv == cCivPirates) == true)
    {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaid);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaid, cUnitStateAlive) < 1))
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypePirateRaid, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         planID = createSimpleBuildPlan(cUnitTypePirateRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
    
    if ((cMyCiv == cCivCowboys) == true)
    {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaid);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaid, cUnitStateAlive) < 1))
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeCowboyRaid, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         planID = createSimpleBuildPlan(cUnitTypeCowboyRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
@@ -3796,10 +3796,10 @@ minInterval 5
          aiPlanSetDesiredResourcePriority(planID, 75);
       }
 	  
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaid);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaid, cUnitStateAlive) < 1))
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypePirateRaid, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         planID = createSimpleBuildPlan(cUnitTypePirateRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
@@ -3813,10 +3813,10 @@ minInterval 5
          aiPlanSetDesiredResourcePriority(planID, 75);
       }
 	  
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaid);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaid, cUnitStateAlive) < 1))
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeCowboyRaid, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         planID = createSimpleBuildPlan(cUnitTypeCowboyRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
