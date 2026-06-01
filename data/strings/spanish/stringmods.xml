@@ -677,7 +677,7 @@
 	<string _locid="599890">Cañonero conquistador</string>
 	<string _locid="599891">Puesto de centinela poderoso</string>
 	<string _locid="599892">Puesto de centinela fuerte</string>
-	<string _locid="599893">Los aldeanos recolectan alimentos de las cabañas de cultivos más rápido</string>
+	<string _locid="599893">Los aldeanos recolectan alimentos de las chozas de cultivo más rápido</string>
 	<string _locid="599894">Rallador de yuca</string>
 	<string _locid="599895">Recetas kalinago</string>
     <string _locid="599896" symbol="cStringCultureYoruba">Yoruba</string>
@@ -1056,7 +1056,7 @@
 		<string _locid="600319">Mejora las tasas de recolección cercanas y atrae a los animales de caza. Se construye lentamente pero de forma gratuita. Contiene mejoras de caza y agricultura. Genera influencia lentamente, aumentada por los aldeanos que trabajan dentro de su aura.</string>
 		<string _locid="600320">Mejora las tasas de recolección de alimentos y campos cercanos y atrae a los animales de caza. Se construye lentamente pero de forma gratuita. Genera influencia.</string>
 		<string _locid="600321">Manavai</string>
-		<string _locid="600322">Un manavai que puede cambiar entre diferentes cultivos y permite que hasta 3 aldeanos recojan uno de los tres recursos.</string>
+		<string _locid="600322">Un manavai que puede cambiar entre diferentes cultivos y permite que hasta 5 aldeanos recojan uno de los tres recursos.</string>
 		<string _locid="600323">Hare paenga</string>
 		<string _locid="600324">Atan Makemake</string>
 		<string _locid="600325">Iko Pakarati</string>
@@ -2374,7 +2374,7 @@
 		<string _locid="601677">Cultivo de las tres hermanas</string>
 		<string _locid="601678">Jardines conuco</string>
 		<string _locid="601679">Terra preta</string>
-		<string _locid="601680">Aumenta la velocidad a la que los aldeanos recolectan alimentos de las chozas de cultivos y abatiybas.</string>
+		<string _locid="601680">Aumenta la velocidad a la que los aldeanos recolectan alimentos de las chozas de cultivo y abatiybas.</string>
 		<string _locid="601681">Carpintería itaúba</string>
 		<string _locid="601682">Afiladores de coral</string>
 		<string _locid="601683">Quema de bosques</string>
@@ -5892,7 +5892,7 @@
                 <string _locid="605212">Entrena e investiga mejoras para la infantería cuerpo a cuerpo y de pólvora.</string>
                 <string _locid="605213">Entrena e investiga mejoras para la caballería cuerpo a cuerpo y con pólvora.</string>
                 <string _locid="605214">Campo de tiro con arco</string>
-                <string _locid="605215">Entrena, mejora e investiga mejoras para unidades de arqueros.</string>        
+                <string _locid="605215">Entrena e investiga mejoras para unidades con arco.</string>        
                 <string _locid="605216">Arqueros de Cheshire</string>
                 <string _locid="605217">Arqueros de tiro largo con mejor ataque y puntos de resistencia y podrán beneficiarse de las promociones de combate para recibir puntos de resistencia y daño adicionales por cada unidad militar enemiga derrotada.</string>
                 <string _locid="605218">Arquero de Chesire</string>
