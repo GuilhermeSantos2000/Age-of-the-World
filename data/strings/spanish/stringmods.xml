@@ -429,9 +429,9 @@
     <string _locid="599586">Escandinavia</string>
     <string _locid="599587" symbol="cStringCultureCherokee">Cherokee</string>
     <string _locid="599588" symbol="cStringCultureRapaNuy">RapaNuy</string>
-    <string _locid="599592">10 aldeanos y 3 constructores de campamentos rapa nui\n \nPoder divino: Exploradores marinos: revela temporalmente cada muelle, barco, pez y ballena en el mapa y aumenta las tasas de recolección de peces y ballenas de tus barcos en un 200%.</string>
-    <string _locid="599593">7 aldeanos y 2 constructores de campamentos rapa nui\n \nPoder divino: Exploradores marinos: revela temporalmente cada muelle, barco, pez y ballena en el mapa y aumenta las tasas de recolección de peces y ballenas de tus barcos en un 150%.</string>
-    <string _locid="599594">3 aldeanos y 2 constructores de campamentos rapa nui\n \nPoder divino: Exploradores marinos: revela temporalmente cada muelle, barco, pez y ballena en el mapa y aumenta las tasas de recolección de peces y ballenas de tus barcos en un 100%.</string>
+    <string _locid="599592">10 aldeanos y 3 constructores de campamentos rapa nui\n \nPoder divino: Exploradores marinos: revela temporalmente cada muelle, barco y guardián de tesoros acuáticos en el mapa y aumenta las tasas de recolección de peces y ballenas de tus barcos en un 200%.</string>
+    <string _locid="599593">7 aldeanos y 2 constructores de campamentos rapa nui\n \nPoder divino: Exploradores marinos: revela temporalmente cada muelle, barco y guardián de tesoros acuáticos y aumenta las tasas de recolección de peces y ballenas de tus barcos en un 150%.</string>
+    <string _locid="599594">3 aldeanos y 2 constructores de campamentos rapa nui\n \nPoder divino: Exploradores marinos: revela temporalmente cada muelle, barco y guardián de tesoros acuáticos en el mapa y aumenta las tasas de recolección de peces y ballenas de tus barcos en un 100%.</string>
     <string _locid="599595">2 aldeanos y 1 constructor de campamento rapa nui\n \nPoder divino: Exploradores marinos: revela temporalmente cada muelle, barco, pez y ballena en el mapa y aumenta las tasas de recolección de peces y ballenas de tus barcos en un 50%.</string>
     <string _locid="599596">15 arqueros de obsidiana\n \nPoder divino: Bendición de la creación: reduce temporalmente el tiempo de entrenamiento de tus unidades militares terrestres en un 60 %.</string>
     <string _locid="599597">10 arqueros de obsidiana\n \nPoder divino: Bendición de la creación: reduce temporalmente el tiempo de entrenamiento de tus unidades militares terrestres en un 45 %.</string>
@@ -641,7 +641,7 @@
 	<string _locid="599821">Un mercado occidental donde los caribes van a vender alimentos y madera a cambio de monedas, así como a investigar mejoras económicas tempranas.</string>
 	<string _locid="599822">Fuente infinita de madera. Limitado a 10 recolectores.</string>
 	<string _locid="599823">Bucanero a caballo con un potente ataque de corto alcance.</string>
-	<string _locid="599824">Un barco hundido que transporta un tesoro encontrado por los piratas que extraen para obtener monedas. Limitado a 10 recolectores.</string>
+	<string _locid="599824">Un barco naufragado que transporta un tesoro encontrado por los piratas que extraen para obtener monedas. Limitado a 10 recolectores.</string>
 	<string _locid="599825">Fuente lenta e infinita de alimento. Limitado a 5 recolectores.</string>
 	<string _locid="599827">Caballería a distancia de las tribus caribe que se alía con los piratas para saquear. Eficaz contra la caballería.</string>
 	<string _locid="599828">Infantería pirata de gran alcance con muchos puntos de resistencia y buen ataque.</string>
@@ -656,13 +656,13 @@
 	<string _locid="599868">Huerto de arándanos rojos</string>
 	<string _locid="599869">Arboleda del Caribe</string>
 	<string _locid="599870">Mercado negro</string>
-	<string _locid="599871">Establos de mercenarios</string>
+	<string _locid="599871">Corral de contrabandistas</string>
 	<string _locid="599872">Bucanero montado</string>
 	<string _locid="599873">Corsario</string>
 	<string _locid="599874">Fusilero pirata</string>
 	<string _locid="599875">Bucanero</string>
 	<string _locid="599876">Taller de asedio</string>
-	<string _locid="599877">Guarnición</string>
+	<string _locid="599877">Campamento pirata</string>
 	<string _locid="599879">Fundición de artillería</string>
 	<string _locid="599880">Mercado</string>
 	<string _locid="599881">Rutas comerciales marroquíes</string>
@@ -772,19 +772,19 @@
         <string _locid="599990">Lugar de encuentro para los forajidos.</string>
         <string _locid="599991">Una taberna construida a partir del casco de un barco al revés. Entrena a siniestros forajidos y mercenarios y genera madera en lugar de monedas.</string>
         <string _locid="599992">Fuerte pirata legendario.</string>
-        <string _locid="599993">Un fuerte pirata legendario que proporciona una fuerte defensa y mejoras avanzadas.</string>
+        <string _locid="599993">Un fuerte pirata legendario que proporciona una fuerte defensa y mejoras avanzadas. Es más fuerte cerca de puertos seguros y aumenta la producción de los puertos seguros cercanos.</string>
         <string _locid="599994">Aldeano pirata.</string>
         <string _locid="599995">Un colono pirata costoso pero eficaz.</string>
         <string _locid="599996">Mono explorador. El fiel compañero de su capitán.</string>
         <string _locid="599997">Mono explorador</string>
         <string _locid="599998" symbol="cStringCivNamePirates">Piratas del Caribe</string>
-        <string _locid="599999" symbol="cStringCivRolloverPirates">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; forajidos legendarios\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nAvanza de edad al realizar incursiones con su capitán, que genera nuevos botines en el campamento del botín. Tienen acceso a su edificio de monedas en la edad colonial, una época anterior a la mayoría de las otras civilizaciones. Sus aldeanos, los tripulantes, son muy efectivos, especialmente en la recolección de monedas, pero tienen un costo de monedas más alto de lo habitual. Altamente dependiente del oro, pero con bajos costos de alimentos.\n&lt;color=1.0, 1.0, 0.0&gt; Unidades únicas:&lt;/color&gt;\nBucanero, fusilero pirata, corsario, domador de halcones, tigre blanco, bucanero montado, jinete caribe, lanzallamas, cohete robado, catamarán pirata, barco del tesoro, galeón pirata, buque mercenario.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nEl campamento cocina proporciona alimentos, el naufragio proporciona madera infinita, El barco del tesoro hundido proporciona oro infinito, el escondrijo de forajidos entrena mercenarios.\n&lt;color=1.0, 1.0, 0.0&gt;Fortaleza única:&lt;/color&gt;\nFuerte Tortuga\n\nEn el siglo XVII, los bucaneros vivían en la isla caribeña de Hispaniola y su diminuta vecina con forma de tortuga, Tortuga. Los gobernadores de islas caribeñas como Jamaica pagaban a los bucaneros para que atacaran barcos con tesoros y puertos españoles, pero aunque las incursiones comenzaron de esta manera, con respaldo oficial, los bucaneros gradualmente se volvieron cada vez más fuera de control, y eventualmente atacaban cualquier barco que pensaban que llevaba objetos valiosos, ya sea que perteneciera a un país enemigo o no. Los bucaneros se habían convertido en auténticos piratas.</string>
+        <string _locid="599999" symbol="cStringCivRolloverPirates">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; forajidos legendarios\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nAvanza de edad al realizar incursiones con su capitán, que genera nuevos botines en el campamento del botín. Tienen acceso a su edificio de monedas en la edad colonial, una época anterior a la mayoría de las otras civilizaciones. Sus aldeanos, los tripulantes, son muy efectivos, especialmente en la recolección de monedas, pero tienen un costo de monedas más alto de lo habitual. Altamente dependiente del oro, pero con bajos costos de alimentos.\n&lt;color=1.0, 1.0, 0.0&gt; Unidades únicas:&lt;/color&gt;\nBucanero, fusilero pirata, corsario, domador de halcones, tigre blanco, bucanero montado, jinete caribe, lanzallamas, cohete robado, catamarán pirata, barco del tesoro, galeón pirata, buque mercenario.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nAsentamiento pirata, mercado negro, puerto seguro, campamento del botín, torre de vigilancia, campamento pirate, corral de contrabandistas, almacén de armas, barco del tesoro naufragado, arboleda del caribe, taberna del casco, bucán.\n&lt;color=1.0, 1.0, 0.0&gt;Fortaleza única:&lt;/color&gt;\nFuerte Tortuga\n\nEn el siglo XVII, los bucaneros vivían en la isla caribeña de Hispaniola y su diminuta vecina con forma de tortuga, Tortuga. Los gobernadores de islas caribeñas como Jamaica pagaban a los bucaneros para que atacaran barcos con tesoros y puertos españoles, pero aunque las incursiones comenzaron de esta manera, con respaldo oficial, los bucaneros gradualmente se volvieron cada vez más fuera de control, y eventualmente atacaban cualquier barco que pensaban que llevaba objetos valiosos, ya sea que perteneciera a un país enemigo o no. Los bucaneros se habían convertido en auténticos piratas.</string>
 	<string _locid="600000">Cocina del campamento</string>
-	<string _locid="600001">Barco del tesoro hundido</string>
+	<string _locid="600001">Barco del tesoro naufragado</string>
 	<string _locid="600002">Asentamiento pirata</string>
 	<string _locid="600003">Mono explorador</string>
 	<string _locid="600004">Tripulante</string>
-	<string _locid="600005">Fuerte Tortuga</string>
+	<string _locid="600005">Fuerte costero</string>
 	<string _locid="600006">Taberna del casco</string>
 	<string _locid="600007">Jinete caribe</string>
 	<string _locid="600009">Catamarán pirata</string>
@@ -1329,7 +1329,7 @@
 		<string _locid="600605">Ceremonia de regeneración del Amazonas</string>
 		<string _locid="600606">Realiza una ceremonia de regeneración del Amazonas para generar árboles aleatorios a lo largo del tiempo.</string>
 		<string _locid="600607">Tus aldeanos están realizando una ceremonia de regeneración del Amazonas para generar árboles con el tiempo.\nBeneficio actual:\n{danceDescription}</string>
-		<string _locid="600608">Astillero Pirata</string>
+		<string _locid="600608">Perto seguro</string>
         <string _locid="600609">Muelle Pirata único que tiene un ataque antibarcos y donde se pueden atracar barcos del tesoro para generar monedas.</string>
 		<string _locid="600610">Ceremonia del maíz verde</string>
 		<string _locid="600611">Realiza una ceremonia del maíz verde para generar alimentos a lo largo del tiempo.</string>
@@ -4222,7 +4222,7 @@
 		<string _locid="603533">Navegación con brújula</string>
         <string _locid="603534">Los barcos se mueven más rápido y tienen una línea de visión más amplia.</string>
 		<string _locid="603535">Fiebre del oro</string>
-        <string _locid="603536">Cada barco del tesoro hundido genera instantáneamente una gran caja de monedas.</string>
+        <string _locid="603536">Cada barco del tesoro naufragado genera instantáneamente una gran caja de monedas.</string>
 		<string _locid="603537">Recolección de suministros</string>
         <string _locid="603538">Mejora la efectividad de los médicos piratas asignados al campamento del botín.</string>
         <string _locid="603539">¡Incluso las criaturas del mar están junto a los piratas! Envía 5 gran tiburones blancos y permite entrenarlos en el muelle.</string>
@@ -6395,10 +6395,10 @@
 		<string _locid="605715">Se transforma en un lancero guecha.</string>
 		<string _locid="605716">Se transforma en un hondero guecha.</string>
 		<string _locid="605717">Se transforma en otra unidad.</string>
-		<string _locid="605718">Corredor guecha - Guerrero ágil y veloz, armado con una maza. Puede escapar fácilmente de los combates. Eficaz contra escaramuzadores y artillería.</string>
-		<string _locid="605719">Cerbatanero guecha - Soldado de infantería a distancia que porta una cerbatana. Dispara dardos envenenados que infligen daño con el tiempo.</string>
-		<string _locid="605720">Lancero guecha - Infantería pesada armada con lanza. Eficaz contra caballería y edificios.</string>
-		<string _locid="605721">Hondero guecha - Guerrero a distancia que lanza boleadoras con un amplio alcance. La boleadora ralentiza a los enemigos. Eficaz contra la caballería.</string>
+		<string _locid="605718">CUESTA 60 DE MONEDAS - Corredor guecha : Guerrero ágil y veloz, armado con una maza. Puede escapar fácilmente de los combates. Eficaz contra escaramuzadores y artillería.</string>
+		<string _locid="605719">CUESTA 65 DE MONEDAS - Cerbatanero guecha: Soldado de infantería a distancia que porta una cerbatana. Dispara dardos envenenados que infligen daño con el tiempo.</string>
+		<string _locid="605720">CUESTA 65 DE MONEDAS - Lancero guecha: Infantería pesada armada con lanza. Eficaz contra caballería y edificios.</string>
+		<string _locid="605721">CUESTA 70 DE MONEDAS - Hondero guecha: Guerrero a distancia que lanza boleadoras con un amplio alcance. La boleadora ralentiza a los enemigos. Eficaz contra la caballería.</string>
 		<string _locid="605722">Infantería genérica</string>
 		<string _locid="605723">Balsa dorada</string>
 		<string _locid="605724">BAR Balsa dorada</string>
@@ -6783,6 +6783,10 @@
 		<string _locid="606103">Los aldeanos recolectan más rápido alimentos de las bayas y madera.</string>
 		<string _locid="606104">Cavado en conchas</string>
 		<string _locid="606105">Aumenta notablemente la capacidad de pesca de los barcos de guerra polinesios.</string>
+		<string _locid="606106">¡Recupera a tu capitán cuando termine el asalto!</string>
+		<string _locid="606107">Tu capitán regresa al punto de envío de tu metrópolis.</string>
+		<string _locid="606108">¡Recupera a tu jinete de pinta cuando termine el asalto!</string>
+		<string _locid="606109">Tu jinete de pinta regresa al punto de envío de tu metrópolis.</string>
 		
 			<!--INNIGOP'S VANILLA FIXES-->
 		
