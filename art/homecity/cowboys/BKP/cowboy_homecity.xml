@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_shipment_start</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<definebone>bone_owlhoot</definebone>
+	<definebone>bone_rider</definebone>
+	<definebone>bone_belle</definebone>
+	<definebone>bone_sharpshooter</definebone>
+	<attachment>
+		generalstore
+		<include>homecity\cowboys\general_store.xml</include>
+	</attachment>
+	<attachment>
+		ranch
+		<include>homecity\cowboys\ranch.xml</include>
+	</attachment>
+	<attachment>
+		saloon
+		<include>homecity\cowboys\saloon.xml</include>
+	</attachment>
+	<attachment>
+		owlhoot
+		<include>homecity\cowboys\owlhoot.xml</include>
+	</attachment>
+	<attachment>
+		rider
+		<include>homecity\cowboys\rider.xml</include>
+	</attachment>
+	<attachment>
+		belle
+		<include>homecity\cowboys\southern_belle.xml</include>
+	</attachment>
+	<attachment>
+		sharpshooter
+		<include>homecity\cowboys\sharpshooter.xml</include>
+	</attachment>
+	<attachment>
+		house_age1
+		<component>
+			house_age1
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\house_age1</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>house_age1</component>
+		</anim>
+	</attachment>
+	<attachment>
+		house_age2
+		<component>
+			house_age2
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\house_age2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>house_age2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		house_age4
+		<component>
+			house_age4
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\house_age4</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>house_age4</component>
+		</anim>
+	</attachment>
+	<attachment>
+		dynamiteshop
+		<component>
+			dynamiteshop
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\dynamiteshop</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>dynamiteshop</component>
+		</anim>
+	</attachment>
+	<attachment>
+		inn
+		<component>
+			inn
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\inn</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>inn</component>
+		</anim>
+	</attachment>
+	<attachment>
+		lumberyard
+		<component>
+			lumberyard
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\lumberyard</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>lumberyard</component>
+		</anim>
+	</attachment>
+	<attachment>
+		outpost
+		<component>
+			outpost
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\outpost</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>outpost</component>
+		</anim>
+	</attachment>
+	<attachment>
+		cacti
+		<component>
+			cacti
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\cacti</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>cacti</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ground
+		<component>
+			ground
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\cowboy_ground_Model</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>ground</component>
+		</anim>
+	</attachment>
+	<component>
+		attachment
+		<assetreference type="GrannyModel">
+			<file>homecity\cowboys\attachment_Model</file>
+		</assetreference>
+		<attach a="ground" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="generalstore" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="ranch" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="saloon" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="house_age1" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="house_age2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="house_age4" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="dynamiteshop" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="inn" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="lumberyard" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="outpost" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="cacti" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="rider" frombone="MASTER" tobone="bone_rider" syncanims="0"/>
+		<attach a="owlhoot" frombone="MASTER" tobone="bone_owlhoot" syncanims="0"/>
+		<attach a="belle" frombone="MASTER" tobone="bone_belle" syncanims="0"/>
+		<attach a="sharpshooter" frombone="MASTER" tobone="bone_sharpshooter" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>attachment</component>
+	</anim>
+</animfile>

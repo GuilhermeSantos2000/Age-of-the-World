@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		easthouse2
+		<assetreference type="GrannyModel">
+			<file>homecity\buildings_east\building_generic_eastern_02\building_generic_eastern_02</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>easthouse2</component>
+	</anim>
+</animfile>

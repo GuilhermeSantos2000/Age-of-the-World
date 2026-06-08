@@ -1,0 +1,393 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_market</definebone>
+	<definebone>bone_ship</definebone>
+	<definebone>bone_main</definebone>
+	<definebone>bone_shadowclip</definebone>
+	<definebone>bone_shipment_start</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<definebone>bone_shipment</definebone>
+	<definebone>bone_filler01</definebone>
+	<definebone>bone_filler02</definebone>
+	<definebone>bone_filler03</definebone>
+	<definebone>bone_filler04</definebone>
+	<definebone>bone_filler05</definebone>
+	<definebone>bone_filler06</definebone>
+	<definebone>bone_pathnode00</definebone>
+	<definebone>bone_pathnode01</definebone>
+	<definebone>bone_pathnode02</definebone>
+	<definebone>bone_pathnode03</definebone>
+	<definebone>bone_pathnode04</definebone>
+	<definebone>bone_pathnode05</definebone>
+	<definebone>bone_pathnode06</definebone>
+	<definebone>bone_pathnode07</definebone>
+	<definebone>bone_pathnode08</definebone>
+	<definebone>bone_pathnode09</definebone>
+	<definebone>bone_pathnode10</definebone>
+	<definebone>bone_pathnode11</definebone>
+	<definebone>bone_pathnode12</definebone>
+	<definebone>bone_pathnode13</definebone>
+	<definebone>bone_pathnode14</definebone>
+	<definebone>bone_pathnode15</definebone>
+	<definebone>bone_pathnode16</definebone>
+	<definebone>bone_sentry01</definebone>
+	<definebone>bone_sentry02</definebone>
+	<definebone>bone_vendor01</definebone>
+	<definebone>bone_vendor02</definebone>
+	<definebone>bone_vendor03</definebone>
+	<definebone>bone_vendor04</definebone>
+	<definebone>bone_vendor05</definebone>
+	<definebone>bone_dregs01</definebone>
+	<definebone>bone_dregs02</definebone>
+	<definebone>bone_dregs03</definebone>
+	<definebone>bone_dregs04</definebone>
+	<definebone>bone_dregs05</definebone>
+	<definebone>bone_fountain_FX01</definebone>
+	<definebone>bone_fountain_FX02</definebone>
+	<definebone>bone_fountain_FX03</definebone>
+	<definebone>bone_fountain_FX04</definebone>
+	<definebone>bone_fountain_FX05</definebone>
+	<definebone>bone_fountain_FX06</definebone>
+	<definebone>bone_FX01</definebone>
+	<definebone>bone_flowers01</definebone>
+	<definebone>bone_flowers02</definebone>
+	<definebone>bone_flowers03</definebone>
+	<definebone>bone_flowers04</definebone>
+	<definebone>bone_GuardArea01</definebone>
+	<definebone>bone_GuardArea02</definebone>
+	<definebone>bone_GuardArea03</definebone>
+	<definebone>bone_academy</definebone>
+	<definebone>bone_cathedral</definebone>
+	<definebone>bone_filler07</definebone>
+	<definebone>bone_statue</definebone>
+	<definebone>bone_testhouse</definebone>
+	<definebone>bone_stuccohouse</definebone>
+	<definebone>bone_testhouse01</definebone>
+	<definebone>bone_testhouse02</definebone>
+	<definebone>bone_stuccohouse01</definebone>
+	<definebone>bone_stuccohouse02</definebone>
+	<definebone>bone_easthouse01</definebone>
+	<definebone>bone_easthouse02</definebone>
+	<definebone>bone_easthouse03</definebone>
+	<definebone>bone_easthouse04</definebone>
+	<definebone>bone_testhouse03</definebone>
+	<definebone>bone_stuccohouse03</definebone>
+	<definebone>bone_testhouse04</definebone>
+	<attachment>
+		revolutionary_sentry
+		<include>units\infantry_ranged\minuteman\minuteman_sentry.xml</include>
+	</attachment>
+	<attachment>
+		row_houses
+		<attachment>
+			urban_rowhouse
+			<component>
+				dc_rowhouse
+				<assetreference type="GrannyModel">
+					<file>homecity\buildings_west\hctesthouse\HCtesthouse</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>dc_rowhouse</component>
+			</anim>
+		</attachment>
+		<attachment>
+			med_rowhouse
+			<component>
+				med_rowhouse
+				<assetreference type="GrannyModel">
+					<file>homecity\buildings_med\med_generic_02\med_generic_02</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>med_rowhouse</component>
+			</anim>
+		</attachment>
+		<attachment>
+			eastern_house1
+			<component>
+				easthouse1
+				<assetreference type="GrannyModel">
+					<file>homecity\buildings_east\building_generic_eastern_01\building_generic_eastern_01</file>
+					<replacetexture>
+						<from>homecity\buildings_east\generic_eastern_colormap</from>
+						<to>homecity\revolution\generic_revolution_01</to>
+					</replacetexture>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>easthouse1</component>
+			</anim>
+		</attachment>
+		<attachment>
+			eastern_house2
+			<component>
+				easthouse2
+				<assetreference type="GrannyModel">
+					<file>homecity\buildings_east\building_generic_eastern_02\building_generic_eastern_02</file>
+				</assetreference>
+			</component>
+			<anim>
+				Idle
+				<component>easthouse2</component>
+			</anim>
+		</attachment>
+		<component>
+			city_houses
+			<assetreference type="GrannyModel">
+				<file>homecity\spc\xspc_city_houses\xspc_city_houses</file>
+			</assetreference>
+			<attach a="urban_rowhouse" frombone="ATTACHPOINT" tobone="bone_testhouse" syncanims="0"/>
+			<attach a="urban_rowhouse" frombone="ATTACHPOINT" tobone="bone_testhouse01" syncanims="0"/>
+			<attach a="med_rowhouse" frombone="ATTACHPOINT" tobone="bone_stuccohouse" syncanims="0"/>
+			<attach a="med_rowhouse" frombone="ATTACHPOINT" tobone="bone_stuccohouse01" syncanims="0"/>
+			<attach a="med_rowhouse" frombone="ATTACHPOINT" tobone="bone_stuccohouse02" syncanims="0"/>
+			<attach a="eastern_house2" frombone="ATTACHPOINT" tobone="bone_easthouse01" syncanims="0"/>
+			<attach a="eastern_house1" frombone="ATTACHPOINT" tobone="bone_easthouse04" syncanims="0"/>
+			<attach a="" frombone="ATTACHPOINT" tobone="bone_easthouse02" syncanims="0"/>
+			<attach a="eastern_house2" frombone="ATTACHPOINT" tobone="bone_easthouse03" syncanims="0"/>
+			<attach a="urban_rowhouse" frombone="ATTACHPOINT" tobone="bone_testhouse03" syncanims="0"/>
+			<attach a="eastern_house1" frombone="ATTACHPOINT" tobone="bone_stuccohouse03" syncanims="0"/>
+			<attach a="urban_rowhouse" frombone="ATTACHPOINT" tobone="bone_testhouse04" syncanims="0"/>
+		</component>
+		<anim>
+			Idle
+			<component>city_houses</component>
+		</anim>
+	</attachment>
+	<attachment>
+		caravels01
+		<component>
+			caravels01
+			<assetreference type="GrannyModel">
+				<file>homecity\dutch\dutch_homecity_caravels\dutch_homecity_caravels01</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<assetreference type="GrannyAnim">
+				<file>homecity\dutch\dutch_homecity_caravels\dutch_homecity_caravels01_anim</file>
+			</assetreference>
+			<component>caravels01</component>
+		</anim>
+	</attachment>
+	<attachment>
+		filler_house
+		<component>
+			houses
+			<assetreference type="GrannyModel">
+				<file>homecity\revolution\filler_houses\filler_houses</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>houses</component>
+		</anim>
+	</attachment>
+	<attachment>
+		eastern_house2
+		<component>
+			easthouse2
+			<assetreference type="GrannyModel">
+				<file>homecity\buildings_east\building_generic_eastern_02\building_generic_eastern_02</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>easthouse2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		vegetation
+		<component>
+			plants
+			<assetreference type="CompositeModel">
+				<file>homecity\spc\xspc_trees\vegetation</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>plants</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fences
+		<component>
+			fences
+			<assetreference type="GrannyModel">
+				<file>homecity\spc\spc_fences\spc_fences</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fences</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fences2
+		<component>
+			fences2
+			<assetreference type="GrannyModel">
+				<file>homecity\revolution\fences2\fences2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>fences2</component>
+		</anim>
+	</attachment>
+	<attachment>
+		capitol_props
+		<component>
+			props01
+			<assetreference type="GrannyModel">
+				<file>homecity\spc\estate_props\estate_props</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>props01</component>
+		</anim>
+	</attachment>
+	<attachment>
+		street_lamps
+		<component>
+			street_lamps
+			<assetreference type="GrannyModel">
+				<file>homecity\revolution\street_lamps\street_lamps</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>street_lamps</component>
+		</anim>
+	</attachment>
+	<attachment>
+		churches
+		<component>
+			oldchurch
+			<assetreference type="CompositeModel">
+				<file>homecity\spc\old_northchurch\old_northchurch</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>oldchurch</component>
+		</anim>
+	</attachment>
+	<attachment>
+		xspc_fountain_streams
+		<component>
+			fountainEmitter
+			<assetreference type="popcornFx">
+				<file>homecity\xspc_fountain_streams.pkfx</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>fountainEmitter</component>
+		</anim>
+	</attachment>
+	<attachment>
+		fountain
+		<component>
+			spanish_fountain
+			<assetreference type="GrannyModel">
+				<file>homecity\spc\xspc_fountain\xspc_fountain</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>spanish_fountain</component>
+		</anim>
+	</attachment>
+	<attachment>
+		trees
+		<component>
+			trees
+			<assetreference type="CompositeModel">
+				<file>homecity\spc\xspc_trees\xspc_trees</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>trees</component>
+		</anim>
+	</attachment>
+	<attachment>
+		flower_patch
+		<component>
+			flowers
+			<logic type="CampaignAct">
+				<act1>
+					<assetreference type="CompositeModel">
+						<file>homecity\spc\xspc_trees\flower_patch</file>
+					</assetreference>
+				</act1>
+				<act2>
+					<assetreference type="CompositeModel">
+						<file>homecity\spc\xspc_trees\empty</file>
+					</assetreference>
+				</act2>
+			</logic>
+		</component>
+		<anim>
+			Idle
+			<component>flowers</component>
+		</anim>
+	</attachment>
+	<attachment>
+		HC_layout
+		<component>
+			HC_layout
+			<assetreference type="CompositeModel">
+				<file>homecity\cowboys\cowboys_layout</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>HC_layout</component>
+		</anim>
+	</attachment>
+	<component>
+		ground
+		<assetreference type="GrannyModel">
+			<file>homecity\spc\spc_hc_ground\spc_hc_ground</file>
+			<materialvariant index="1"/>
+		</assetreference>
+		<attach a="HC_layout" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="fences" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="fences2" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="fountain" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="capitol_props" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="street_lamps" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="flower_patch" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="vegetation" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="fountain" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="row_houses" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="background" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="eastern_house2" frombone="ATTACHPOINT" tobone="bone_pathnode00" syncanims="0"/>
+		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler01" syncanims="0"/>
+		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler02" syncanims="0"/>
+		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler03" syncanims="0"/>
+		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler04" syncanims="0"/>
+		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler05" syncanims="0"/>
+		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler06" syncanims="0"/>
+		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler07" syncanims="0"/>
+		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler07" syncanims="0"/>
+		<attach a="xspc_fountain_streams" frombone="ATTACHPOINT" tobone="bone_FX01" syncanims="0"/>
+		<attach a="revolutionary_sentry" frombone="ATTACHPOINT" tobone="bone_sentry01" syncanims="0"/>
+		<attach a="revolutionary_sentry" frombone="ATTACHPOINT" tobone="bone_sentry02" syncanims="0"/>
+		<attach a="nathaniel_black_statue" frombone="ATTACHPOINT" tobone="bone_statue" syncanims="0"/>
+		<attach a="caravels01" frombone="ATTACHPOINT" tobone="bone_ship" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>ground</component>
+	</anim>
+</animfile>

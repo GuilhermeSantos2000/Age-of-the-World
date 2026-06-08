@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<attachment>
+		farmlandplants
+		<component>
+			farmlandplants
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\ranch\farmlandplants</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>farmlandplants</component>
+		</anim>
+	</attachment>
+	<attachment>
+		hay
+		<component>
+			hay
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\ranch\hay</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hay</component>
+		</anim>
+	</attachment>
+	<attachment>
+		hay_age2
+		<component>
+			hay_age2
+			<assetreference type="GrannyModel">
+				<file>homecity\cowboys\ranch\hay_age2</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hay_age2</component>
+		</anim>
+	</attachment>
+	<component>
+		ranch
+		<assetreference type="GrannyModel">
+			<file>homecity\cowboys\ranch\ranch</file>
+		</assetreference>
+		<attach a="farmlandplants" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="hay" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+		<attach a="hay_age2" frombone="MASTER" tobone="MASTER" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>ranch</component>
+	</anim>
+</animfile>

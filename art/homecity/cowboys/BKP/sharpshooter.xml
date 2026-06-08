@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_hat</definebone>
+	<definebone>bone_crossbow</definebone>
+	<definebone>bone_quiver</definebone>
+	<definebone>BIP01 PROP1</definebone>
+	<definebone>bone01</definebone>
+	<attachment>
+		hats
+		<component>
+			hat
+			<assetreference type="GrannyModel">
+				<file>units\spc\outlaws\outlaw_shotgun_hat</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>hat</component>
+		</anim>
+	</attachment>
+	<attachment>
+		crossbows
+		<include>units\infantry_ranged\crossbow\crossbow_crossbows.xml</include>
+	</attachment>
+	<attachment>
+		flaming_arrow
+		<component>
+			fire emitter
+			<assetreference type="popcornFx">
+				<file>fire\arrowFire_Crossbow.pkfx</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>fire emitter</component>
+		</anim>
+	</attachment>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\spc\outlaws\outlaw_shotgun</file>
+		</assetreference>
+		<attach a="hats" frombone="bone_hat" tobone="HEAD" syncanims="0"/>
+		<attach a="crossbows" frombone="bone_crossbow" tobone="BIP01 PROP1" syncanims="0"/>
+		<decal>
+			<effecttype>default</effecttype>
+			<texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture>
+			<selectedtexture>shadows_selections\selection_circle_32x32</selectedtexture>
+			<width>1.0</width>
+			<height>1.0</height>
+		</decal>
+	</component>
+	<anim>
+		Volley_standing_idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\range\volley\crossbow_volley_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

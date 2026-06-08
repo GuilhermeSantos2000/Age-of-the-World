@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\cowboy_dynamite_shop\textures\Cowboy_Dynamite_Shop_Age4_mata_Basecolor"/>
+			<texture name="Normals" override="buildings\cowboy_dynamite_shop\textures\Cowboy_Dynamite_Shop_Age4_mata_Normals"/>
+			<texture name="Masks" override="buildings\cowboy_dynamite_shop\textures\Cowboy_Dynamite_Shop_mata_Masks"/>
+			<texture name="Details" override="buildings\cowboy_dynamite_shop\textures\Cowboy_Dynamite_Shop_mata_Details"/>
+		</parameters>
+	</submaterial>
+</material>

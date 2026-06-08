@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_FX01</definebone>
+	<definebone>bone_FX02</definebone>
+	<definebone>bone_FX03</definebone>
+	<definebone>bone_FX04</definebone>
+	<definebone>bone_FX05</definebone>
+	<definebone>bone_FX06</definebone>
+	<definebone>bone_FX07</definebone>
+	<definebone>bone_FX08</definebone>
+	<definebone>bone_FX09</definebone>
+	<definebone>bone_FX10</definebone>
+	<definebone>bone_FX11</definebone>
+	<definebone>bone_FX12</definebone>
+	<attachment>
+		Emitter_all
+		<component>
+			emitter1
+			<assetreference type="popcornFx">
+				<file>homecity\hc_fountain_streams.pkfx</file>
+			</assetreference>
+		</component>
+		<anim>
+			None
+			<component>emitter1</component>
+		</anim>
+	</attachment>
+	<component>
+		mesh
+		<assetreference type="GrannyModel">
+			<file>homecity\home_city_props\hc_fountain\hc_fountain</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>mesh</component>
+		<attach a="Emitter_all" frombone="ATTACHPOINT" tobone="bone_main" syncanims="0"/>
+	</anim>
+</animfile>
