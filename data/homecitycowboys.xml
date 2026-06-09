@@ -3,12 +3,11 @@
   <name>$$602654$$</name>
   <heroname>$$599930$$</heroname>
   <gatherpointunit>HomeCityGatherFlag</gatherpointunit>
-  <visual>cowboys\cowboy_homecity.xml</visual>
-  <watervisual>cowboys\cowboy_homecity_water.xml</watervisual>
-  <backgroundvisual>cowboys\cowboy_background.xml</backgroundvisual>
-  <pathdata>cowboys\cowboy_pathable_area.gr2</pathdata>
-  <camera>sioux\sioux_homecity_camera.cam</camera>
-  <widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
+  <visual>cowboys\cowboys_homecity.xml</visual>
+  <backgroundvisual>cowboys\cowboys_background.xml</backgroundvisual>
+  <pathdata>spc\pathable_area.gr2</pathdata>
+  <camera>cowboys\cowboys_homecity_camera.cam</camera>
+  <widescreencamera>cowboys\cowboys_homecity_widescreencamera.cam</widescreencamera>
   <transportroundtriptime>1</transportroundtriptime>
   <transportactivationtime>0</transportactivationtime>
   <level>1</level>
@@ -1242,13 +1241,13 @@
   <building>
     <name>Market</name>
     <visual>
-      <file>st_louis\st_louis_tradecenter.xml</file>
+      <file>spc\xspc_market.xml</file>
       <bone>bone_market</bone>
     </visual>
     <uix>250</uix>
     <uiy>375</uiy>
-    <camera>sioux\sioux_homecity_camera.cam</camera>
-    <widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
+    <camera>spc\xspc_market_camera.cam</camera>
+    <widescreencamera>spc\xspc_market_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\nw_trading_company_icon</portrait>
     <displaynamestringid>602880</displaynamestringid>
@@ -1335,8 +1334,8 @@
     </visual>
     <uix>460</uix>
     <uiy>125</uiy>
-    <camera>sioux\sioux_homecity_camera.cam</camera>
-    <widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
+    <camera>spc\xpsc_academy_camera.cam</camera>
+    <widescreencamera>spc\xpsc_academy_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\military_academy_icon</portrait>
     <displaynamestringid>602881</displaynamestringid>
@@ -1487,14 +1486,15 @@
   </building>
   <building>
     <name>ManufacturingPlant</name>
+    <name>ManufacturingPlant</name>
     <visual>
-      <file>cowboys\general_store.xml</file>
-      <bone>MASTER</bone>
+      <file>cowboys\cowboy_plaza.xml</file>
+      <bone>bone_easthouse02</bone>
     </visual>
     <uix>450</uix>
     <uiy>275</uiy>
-    <camera>sioux\sioux_homecity_camera.cam</camera>
-    <widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
+    <camera>revolution\revolution_market_camera.cam</camera>
+    <widescreencamera>revolution\revolution_market_camera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\manufacturing_plant_icon</portrait>
     <displaynamestringid>602883</displaynamestringid>
@@ -1556,13 +1556,13 @@
   <building>
     <name>Dock</name>
     <visual>
-      <file>st_louis\st_louis_dock.xml</file>
-      <bone>bone_dock</bone>
+      <file>cowboys\cowboy_statue.xml</file>
+      <bone>bone_FX01</bone>
     </visual>
     <uix>200</uix>
     <uiy>250</uiy>
-    <camera>sioux\sioux_homecity_camera.cam</camera>
-    <widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
+    <camera>cowboys\cowboys_homecity_dock_widescreencamera.cam</camera>
+    <widescreencamera>cowboys\cowboys_homecity_dock_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\harbor_icon</portrait>
     <displaynamestringid>602884</displaynamestringid>
@@ -1712,14 +1712,212 @@
       <exit>1</exit>
     </waypoint>
   </waypoints>
+  <building>
+    <name>Customization</name>
+    <camera>revolution\revolution_market_camera.cam</camera>
+    <widescreencamera>revolution\revolution_market_camera.cam</widescreencamera>
+    <unlocklevel>0</unlocklevel>
+    <portrait>homecity\buildings_west\dock_icon</portrait>
+    <displaynamestringid>24966</displaynamestringid>
+    <rolloverstringid>25540</rolloverstringid>
+    <customizationbuilding>1</customizationbuilding>
+  </building>
+  <waypoints>
+    <waypoint>
+      <bone>bone_pathnode_01</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_02</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_03</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_04</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_05</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_06</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_07</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_08</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_09</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_10</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_11</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_12</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_13</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_14</bone>
+      <dock>1</dock>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_15</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_16</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_17</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_18</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_19</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_20</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_21</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_GuardArea01</bone>
+      <guardarea>1</guardarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_GuardArea02</bone>
+      <guardarea>1</guardarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_GuardArea03</bone>
+      <guardarea>1</guardarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_fishing</bone>
+      <fishingarea>1</fishingarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_shipment_start</bone>
+      <shipmentstart>1</shipmentstart>
+    </waypoint>
+    <waypoint>
+      <bone>bone_shipment_end</bone>
+      <shipmentend>1</shipmentend>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs01</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs02</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs03</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs04</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs05</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs06</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor01</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor02</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor03</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor04</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor05</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor06</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor07</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor08</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework01</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework02</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework03</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework04</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework05</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework06</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+  </waypoints>
   <obtainableprops>
-    <prop>NiceLady</prop>
-    <prop>Thug</prop>
-    <prop>PeasantPainter</prop>
-    <prop>Drunk</prop>
-    <prop>Torchy</prop>
-    <prop>Juggler</prop>
-    <prop>PeasantVendor</prop>
-    <prop>MiddleClassMusician</prop>
+    <prop active="1">MiddleClassBeefeater</prop>
+    <prop active="1">JackTheRipper</prop>
+    <prop active="1">StageCoachRoyal</prop>
+    <prop active="1">Torchy</prop>
+    <prop active="1">Juggler</prop>
+    <prop active="1">PeasantVendor</prop>
+    <prop active="1">MiddleClassMusician</prop>
+    <prop active="1">MiddleClassPreacher</prop>
+    <prop active="1">PeasantPainter</prop>
+    <prop active="1">Drunk</prop>
+    <prop active="1">NiceLady</prop>
+    <prop active="1">PeasantFisherman</prop>
+    <prop active="1">Thug</prop>
+    <prop active="1">UnitChats</prop>
   </obtainableprops>
 </homecity>
