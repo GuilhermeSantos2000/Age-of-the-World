@@ -1,0 +1,11 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\bunting\textures\bunting_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\bunting\textures\bunting_matA_Normals"/>
+			<texture name="Masks" override="homecity\russian\bunting\textures\bunting_matA_Masks"/>
+			<texture name="Details" override=""/>
+		</parameters>
+	</submaterial>
+</material>

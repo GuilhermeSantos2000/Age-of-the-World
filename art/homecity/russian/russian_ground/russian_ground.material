@@ -1,0 +1,92 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\russian_ground\textures\russian_ground_MatA_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\russian_ground\textures\russian_ground_MatA_Normals"/>
+			<texture name="Masks" override="homecity\russian\russian_ground\textures\russian_ground_MatA_Masks"/>
+			<texture name="BaseColorA" override="homecity\russian\russian_ground\textures\russian_ground_MatA_x_BaseColor"/>
+			<texture name="NormalsA" override="homecity\russian\russian_ground\textures\russian_ground_MatA_x_Normals"/>
+			<texture name="MasksA" override="homecity\russian\russian_ground\textures\russian_ground_MatA_x_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\china\china_hc_ground\textures\china_hc_ground_matD_BaseColor"/>
+			<texture name="Normals" override="homecity\china\china_hc_ground\textures\china_hc_ground_matD_Normals"/>
+			<texture name="Masks" override="homecity\china\china_hc_ground\textures\china_hc_ground_matD_Masks"/>
+			<texture name="BaseColorA" override="homecity\china\china_hc_ground\textures\china_hc_ground_matA_x_BaseColor"/>
+			<texture name="NormalsA" override="homecity\china\china_hc_ground\textures\china_hc_ground_matA_x_Normals"/>
+			<texture name="MasksA" override="homecity\china\china_hc_ground\textures\china_hc_ground_matA_x_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\russian_ground\textures\russian_ground_MatB_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\russian_ground\textures\russian_ground_MatB_Normals"/>
+			<texture name="Masks" override="homecity\russian\russian_ground\textures\russian_ground_MatB_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\russian\russian_ground\textures\russian_ground_2_MatB_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\russian_ground\textures\russian_ground_MatB_Normals"/>
+			<texture name="Masks" override="homecity\russian\russian_ground\textures\russian_ground_MatB_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\russian_ground\textures\russian_ground_MatC_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\russian_ground\textures\russian_ground_MatC_Normals"/>
+			<texture name="Masks" override="homecity\russian\russian_ground\textures\russian_ground_MatC_Masks"/>
+			<texture name="BaseColorA" override="homecity\russian\russian_ground\textures\russian_ground_MatC_x_BaseColor"/>
+			<texture name="NormalsA" override="homecity\russian\russian_ground\textures\russian_ground_MatC_x_Normals"/>
+			<texture name="MasksA" override="homecity\russian\russian_ground\textures\russian_ground_MatC_x_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="terrain\materials\great_lakes\ground_grass1_gls_BaseColor"/>
+			<texture name="Normals" override="terrain\materials\great_lakes\ground_grass1_gls_Normals"/>
+			<texture name="Masks" override="terrain\materials\great_lakes\ground_grass1_gls_Masks"/>
+			<texture name="BaseColorA" override="terrain\materials\great_lakes\ground_grass1_gl_BaseColor"/>
+			<texture name="NormalsA" override="terrain\materials\great_lakes\ground_grass1_gl_Normals"/>
+			<texture name="MasksA" override="terrain\materials\great_lakes\ground_grass1_gl_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\russian_ground\textures\Fence1_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\russian_ground\textures\Fence1_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\russian_ground\textures\Fence1_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\russian\russian_ground\textures\Fence1_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\russian_ground\textures\Fence1_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\russian_ground\textures\Fence1_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\german\german_props01\textures\german_props01_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\german\german_props01\textures\german_props01_matb_Normals"/>
+			<texture name="Masks" override="homecity\german\german_props01\textures\german_props01_matb_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\german\german_props01\textures\german_props01_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\german\german_props01\textures\german_props01_matb_Normals"/>
+			<texture name="Masks" override="homecity\german\german_props01\textures\german_props01_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\aztec\aztec_ground\textures\aztec_ground_matE_BaseColor"/>
+			<texture name="Normals" override="homecity\aztec\aztec_ground\textures\aztec_ground_matE_Normal"/>
+			<texture name="Masks" override="homecity\aztec\aztec_ground\textures\aztec_ground_matE_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\aztec\aztec_ground\textures\aztec_ground_matE_BaseColor"/>
+			<texture name="Normals" override="homecity\aztec\aztec_ground\textures\aztec_ground_matE_Normal"/>
+			<texture name="Masks" override="homecity\aztec\aztec_ground\textures\aztec_ground_matE_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

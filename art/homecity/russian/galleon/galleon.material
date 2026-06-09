@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\naval\galleon\textures\russian_galleon_mata_BaseColor"/>
+			<texture name="Normals" override="units\naval\galleon\textures\russian_galleon_mata_Normals"/>
+			<texture name="Masks" override="units\naval\galleon\textures\russian_galleon_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="units\naval\galleon\textures\galleon_matB_BaseColor"/>
+			<texture name="Normals" override="units\naval\galleon\textures\galleon_matB_Normals"/>
+			<texture name="Masks" override="units\naval\galleon\textures\galleon_matB_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

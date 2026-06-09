@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\frozen_fountain\textures\frozen_fountain_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\frozen_fountain\textures\frozen_fountain_matA_Normals"/>
+			<texture name="Masks" override="homecity\russian\frozen_fountain\textures\frozen_fountain_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

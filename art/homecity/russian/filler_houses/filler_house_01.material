@@ -1,0 +1,28 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\filler_houses\textures\filler_house_01_mata_basecolor"/>
+			<texture name="Normals" override="homecity\russian\filler_houses\textures\filler_house_01_mata_normals"/>
+			<texture name="Masks" override="homecity\russian\filler_houses\textures\filler_house_01_mata_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_mata_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_mata_normals"/>
+			<texture name="Masks" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\filler_houses\textures\filler_house_01_matb_basecolor"/>
+			<texture name="Normals" override="homecity\russian\filler_houses\textures\filler_house_01_matb_normals"/>
+			<texture name="Masks" override="homecity\russian\filler_houses\textures\filler_house_01_matb_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_matB_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_matB_normals"/>
+			<texture name="Masks" override="homecity\french\french_homecity_fillerhouse\textures\french_homecity_fillerhouse_matB_masks"/>
+		</parameters>
+	</submaterial>
+</material>

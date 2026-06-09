@@ -1,0 +1,18 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\icey_rider\textures\icey_rider_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\icey_rider\textures\icey_rider_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\icey_rider\textures\icey_rider_mata_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\Icicles\Textures\Icicles_v2_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\Icicles\Textures\Icicles_v2_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\Icicles\Textures\Icicles_v2_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>
