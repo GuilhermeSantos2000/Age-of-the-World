@@ -1,0 +1,92 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColorB" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_basecolor"/>
+			<texture name="NormalsB" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_normals"/>
+			<texture name="MasksB" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_masks"/>
+			<texture name="BaseColorA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_basecolor"/>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_basecolor"/>
+			<texture name="BaseColorC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_basecolor"/>
+			<float name="MaskMaxB" override="1.2300"/>
+			<float name="MaskMinB" override="-0.0600"/>
+			<float name="MaskMaxA" override="1.6900"/>
+			<float name="MaskMinA" override="0.1500"/>
+			<texture name="NormalsA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_normals"/>
+			<texture name="MasksA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_masks"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_masks"/>
+			<texture name="NormalsC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_normals"/>
+			<texture name="MasksC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_masks"/>
+			<float name="MaskMaxC" override="1.4600"/>
+			<float name="MaskMinC" override="0.0500"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColorB" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_basecolor"/>
+			<texture name="NormalsB" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_normals"/>
+			<texture name="MasksB" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_masks"/>
+			<texture name="BaseColorA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_basecolor"/>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_basecolor"/>
+			<texture name="BaseColorC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_basecolor"/>
+			<float name="MaskMaxB" override="1.2300"/>
+			<float name="MaskMinB" override="-0.0600"/>
+			<float name="MaskMaxA" override="1.6900"/>
+			<float name="MaskMinA" override="0.1500"/>
+			<texture name="NormalsA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_normals"/>
+			<texture name="MasksA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_masks"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_masks"/>
+			<texture name="NormalsC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_normals"/>
+			<texture name="MasksC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_masks"/>
+			<float name="MaskMaxC" override="1.4600"/>
+			<float name="MaskMinC" override="0.0500"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_masks"/>
+			<texture name="BaseColorA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_basecolor"/>
+			<texture name="NormalsA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_normals"/>
+			<texture name="MasksA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_masks"/>
+			<float name="MaskMaxA" override="0.2900"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_masks"/>
+			<texture name="BaseColorA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_basecolor"/>
+			<texture name="NormalsA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_normals"/>
+			<texture name="MasksA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_masks"/>
+			<float name="MaskMaxA" override="0.2900"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="terrain\materials\Texas\ground3_tex_basecolor"/>
+			<texture name="Normals" override="terrain\materials\Texas\ground3_tex_normals"/>
+			<texture name="Masks" override="terrain\materials\Texas\ground3_tex_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_masks"/>
+		</parameters>
+	</submaterial>
+</material>
