@@ -1,0 +1,8 @@
+<composite>
+	<object>
+		<model>buildings\cowboy_inn\cowboy_inn_age4</model>
+		<translation>0,0,0</translation>
+		<rotation>0,0,0</rotation>
+		<scale>1.85,1.85,1.85</scale>
+	</object>
+</composite>

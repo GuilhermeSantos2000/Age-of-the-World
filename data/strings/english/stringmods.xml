@@ -3570,7 +3570,7 @@
 		<string _locid="602879">Newman Haynes Clanton, more commonly known as, "Old Man" Clanton, led a large gang of outlaws, "The Cowboys" who operated along the Mexican border, stealing cattle, robbing stagecoaches, ambushing teamsters, and committing murder.</string>
 		<string _locid="602880">The Town Hall</string>
 		<string _locid="602881">The Four Deuces Saloon</string>
-		<string _locid="602882">The Rodeo Library</string>
+		<string _locid="602882">The Town Square</string>
 		<string _locid="602883">The General Store</string>
 		<string _locid="602884">The Copper Stay Inn</string>
 		<string _locid="602885">6 Shotgunners/Shotgun Riders</string>
@@ -5750,13 +5750,13 @@
         <string _locid="605070">Configure all Cabals to trickle Wood.</string>
         <string _locid="605071">Cabals are currently trickling Wood.</string>
         <string _locid="605072" symbol="cStringCivNameComanche">Comanche</string>
-        <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Native American\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nCan ship a large number of Emprisoned Settlers from their homecity, and research a Big tech in the Railroad Work Post that allows dynamite throwing Railroad Workers to be trained at the Artillery Foundry.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nWar Hawk, Quahadi Bowman, Naishan Rifle, Quick-Stinger, Charitica Lancer, Penateka, Wind Rider, Rawhide Shieldbearers.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nHorsemen Camp.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Ceremonies:&lt;/color&gt;\nBeaver Ceremony, Eagle Dance Ceremony\n\nThe Comanche are a Native American tribe from the Southern Plains of the present-day United States. They fought a number of conflicts against Spanish and later Mexican and American armies. These were both expeditionary, as with the raids into Mexico, and defensive. The Comanche were noted as fierce warriors who fought vigorously for their homeland of Comancheria.</string>
+        <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Native American\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nCan ship a large number of Emprisoned Settlers from their homecity, and research a Big tech in the Railroad Work Post that allows dynamite throwing Railroad Workers to be trained at the Artillery Foundry.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nWar Hawk, Quahadi Bowman, Naishan Rifle, Quick-Stinger, Charitica Lancer, Penateka, Wind Rider, Rawhide Shieldbearers, Medicine Hat Horses.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nHorsemen Camp, Paddock.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Ceremonies:&lt;/color&gt;\nBeaver Ceremony, Eagle Dance Ceremony\n\nThe Comanche are a Native American tribe from the Southern Plains of the present-day United States. They fought a number of conflicts against Spanish and later Mexican and American armies. These were both expeditionary, as with the raids into Mexico, and defensive. The Comanche were noted as fierce warriors who fought vigorously for their homeland of Comancheria.</string>
         <string _locid="605074">Comancheria</string>
         <string _locid="605075">Quanah Parker</string>
         <string _locid="605076">Quanah Parker was a Comanche leader who, as the last chief of the Kwahadi band, mounted a war against white expansion in northwestern Texas. He later became the main spokesman and peacetime leader of the Native Americans in the region, a role he performed for 30 years.</string>
         <string _locid="605077">XP Comanche War Chief</string>
         <string _locid="605078">Horse</string>
-        <string _locid="605079">Unmounted Comanche horse. Boosts the production rate of Horsemen Camps and can participate in ceremonies at Ceremonial Grounds.</string>
+        <string _locid="605079">Unmounted Comanche horse. Can transform into any Comanche cavalry unit instantly for a reduced cost.</string>
         <string _locid="605080">Support Unit</string>
         <string _locid="605081">Rudolf II</string>
         <string _locid="605082">Rudolf II, amongst his many other titles, was the king of Bohemia from 1575 and 1611. He was a secretive leader fascinated by the arts and science, being credited as a key part of the Renaissance.</string>		
@@ -6787,6 +6787,12 @@
 		<string _locid="606107">Your Captain respawns at your homecity gather point.</string>
 		<string _locid="606108">Recover your Point Rider after the Raid!</string>
 		<string _locid="606109">Your Point Rider respawns at your homecity gather point.</string>
+		<string _locid="606110">Paddock</string>
+		<string _locid="606111">Slowly spawns horses that can transform into cavalry units instantly and for free.</string>
+		<string _locid="606112">Special Building</string>
+		<string _locid="606113">Horsemen Camp</string>
+		<string _locid="606114">Supports 15 population and trains and upgrades cavalry.</string>
+		<string _locid="606115">Supports 15 population and trains cavalry.</string>
 		
 	
 </Language>

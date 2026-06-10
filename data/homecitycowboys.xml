@@ -1241,13 +1241,13 @@
   <building>
     <name>Market</name>
     <visual>
-      <file>spc\xspc_market.xml</file>
-      <bone>bone_market</bone>
+      <file>st_louis\st_louis_academy.xml</file>
+      <bone>bone_academy</bone>
     </visual>
     <uix>250</uix>
     <uiy>375</uiy>
-    <camera>spc\xspc_market_camera.cam</camera>
-    <widescreencamera>spc\xspc_market_widescreencamera.cam</widescreencamera>
+    <camera>spc\xpsc_academy_camera.cam</camera>
+    <widescreencamera>spc\xpsc_academy_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\nw_trading_company_icon</portrait>
     <displaynamestringid>602880</displaynamestringid>
@@ -1329,13 +1329,13 @@
   <building>
     <name>Academy</name>
     <visual>
-      <file>st_louis\st_louis_academy.xml</file>
-      <bone>bone_academy</bone>
+      <file>cowboys\cowboy_saloon.xml</file>
+      <bone>bone_easthouse02</bone>
     </visual>
     <uix>460</uix>
     <uiy>125</uiy>
-    <camera>spc\xpsc_academy_camera.cam</camera>
-    <widescreencamera>spc\xpsc_academy_widescreencamera.cam</widescreencamera>
+    <camera>revolution\revolution_market_camera.cam</camera>
+    <widescreencamera>revolution\revolution_market_camera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\military_academy_icon</portrait>
     <displaynamestringid>602881</displaynamestringid>
@@ -1419,13 +1419,13 @@
   <building>
     <name>Cathedral</name>
     <visual>
-      <file>st_louis\st_louis_cathedral.xml</file>
-      <bone>bone_cathedral</bone>
+      <file>cowboys\cowboy_statue.xml</file>
+      <bone>bone_FX01</bone>
     </visual>
     <uix>80</uix>
     <uiy>475</uiy>
-    <camera>spc\xspc_cathedral_camera.cam</camera>
-    <widescreencamera>spc\xspc_cathedral_widescreencamera.cam</widescreencamera>
+    <camera>cowboys\cowboys_homecity_dock_widescreencamera.cam</camera>
+    <widescreencamera>cowboys\cowboys_homecity_dock_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\cathedral_icon</portrait>
     <displaynamestringid>602882</displaynamestringid>
@@ -1486,15 +1486,14 @@
   </building>
   <building>
     <name>ManufacturingPlant</name>
-    <name>ManufacturingPlant</name>
     <visual>
-      <file>cowboys\cowboy_plaza.xml</file>
-      <bone>bone_easthouse02</bone>
+      <file>spc\xspc_market.xml</file>
+      <bone>bone_market</bone>
     </visual>
     <uix>450</uix>
     <uiy>275</uiy>
-    <camera>revolution\revolution_market_camera.cam</camera>
-    <widescreencamera>revolution\revolution_market_camera.cam</widescreencamera>
+    <camera>spc\xspc_market_camera.cam</camera>
+    <widescreencamera>spc\xspc_market_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\manufacturing_plant_icon</portrait>
     <displaynamestringid>602883</displaynamestringid>
@@ -1556,13 +1555,13 @@
   <building>
     <name>Dock</name>
     <visual>
-      <file>cowboys\cowboy_statue.xml</file>
-      <bone>bone_FX01</bone>
+      <file>cowboys\cowboy_inn.xml</file>
+      <bone>bone_cathedral</bone>
     </visual>
     <uix>200</uix>
     <uiy>250</uiy>
-    <camera>cowboys\cowboys_homecity_dock_widescreencamera.cam</camera>
-    <widescreencamera>cowboys\cowboys_homecity_dock_widescreencamera.cam</widescreencamera>
+    <camera>spc\xspc_cathedral_camera.cam</camera>
+    <widescreencamera>spc\xspc_cathedral_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\harbor_icon</portrait>
     <displaynamestringid>602884</displaynamestringid>
@@ -1635,83 +1634,6 @@
     </units>
     <trainbuilding>1</trainbuilding>
   </building>
-  <waypoints>
-    <waypoint>
-      <bone>bone_shipment_start</bone>
-      <shipmentstart>1</shipmentstart>
-    </waypoint>
-    <waypoint>
-      <bone>bone_shipment_end</bone>
-      <shipmentend>1</shipmentend>
-      <exit>1</exit>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_01</bone>
-      <exit>1</exit>
-      <vendorentry>1</vendorentry>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_02</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_03</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_04</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_05</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_06</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_07</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_08</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_09</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_10</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_11</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_12</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_13</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_14</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_15</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_16</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_17</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_18</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_19</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_20</bone>
-      <exit>1</exit>
-    </waypoint>
-  </waypoints>
   <building>
     <name>Customization</name>
     <camera>revolution\revolution_market_camera.cam</camera>
@@ -1724,96 +1646,75 @@
   </building>
   <waypoints>
     <waypoint>
-      <bone>bone_pathnode_01</bone>
+      <bone>bone_pathnode00</bone>
       <exit>1</exit>
       <vendorentry>1</vendorentry>
     </waypoint>
     <waypoint>
-      <bone>bone_pathnode_02</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_03</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_04</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_05</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_06</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_07</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_08</bone>
+      <bone>bone_pathnode01</bone>
       <exit>1</exit>
       <vendorentry>1</vendorentry>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_09</bone>
-      <exit>1</exit>
-      <vendorentry>1</vendorentry>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_10</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_11</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_12</bone>
-      <exit>1</exit>
-      <vendorentry>1</vendorentry>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_13</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_14</bone>
       <dock>1</dock>
     </waypoint>
     <waypoint>
-      <bone>bone_pathnode_15</bone>
+      <bone>bone_pathnode02</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
     </waypoint>
     <waypoint>
-      <bone>bone_pathnode_16</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_17</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode_18</bone>
+      <bone>bone_pathnode03</bone>
       <performancearea>1</performancearea>
     </waypoint>
     <waypoint>
-      <bone>bone_pathnode_19</bone>
+      <bone>bone_pathnode04</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
     </waypoint>
     <waypoint>
-      <bone>bone_pathnode_20</bone>
+      <bone>bone_pathnode05</bone>
+      <performancearea>1</performancearea>
     </waypoint>
     <waypoint>
-      <bone>bone_pathnode_21</bone>
+      <bone>bone_pathnode06</bone>
     </waypoint>
     <waypoint>
-      <bone>bone_GuardArea01</bone>
-      <guardarea>1</guardarea>
+      <bone>bone_pathnode07</bone>
+      <performancearea>1</performancearea>
     </waypoint>
     <waypoint>
-      <bone>bone_GuardArea02</bone>
-      <guardarea>1</guardarea>
+      <bone>bone_pathnode08</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
     </waypoint>
     <waypoint>
-      <bone>bone_GuardArea03</bone>
-      <guardarea>1</guardarea>
+      <bone>bone_pathnode09</bone>
     </waypoint>
     <waypoint>
-      <bone>bone_fishing</bone>
-      <fishingarea>1</fishingarea>
+      <bone>bone_pathnode10</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode11</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode12</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode13</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode14</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode15</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode16</bone>
+      <performancearea>1</performancearea>
     </waypoint>
     <waypoint>
       <bone>bone_shipment_start</bone>
@@ -1868,56 +1769,30 @@
       <vendorarea>1</vendorarea>
     </waypoint>
     <waypoint>
-      <bone>bone_vendor06</bone>
-      <vendorarea>1</vendorarea>
+      <bone>bone_GuardArea01</bone>
+      <guardarea>1</guardarea>
     </waypoint>
     <waypoint>
-      <bone>bone_vendor07</bone>
-      <vendorarea>1</vendorarea>
+      <bone>bone_GuardArea02</bone>
+      <guardarea>1</guardarea>
     </waypoint>
     <waypoint>
-      <bone>bone_vendor08</bone>
-      <vendorarea>1</vendorarea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_firework01</bone>
-      <fireworks>1</fireworks>
-    </waypoint>
-    <waypoint>
-      <bone>bone_firework02</bone>
-      <fireworks>1</fireworks>
-    </waypoint>
-    <waypoint>
-      <bone>bone_firework03</bone>
-      <fireworks>1</fireworks>
-    </waypoint>
-    <waypoint>
-      <bone>bone_firework04</bone>
-      <fireworks>1</fireworks>
-    </waypoint>
-    <waypoint>
-      <bone>bone_firework05</bone>
-      <fireworks>1</fireworks>
-    </waypoint>
-    <waypoint>
-      <bone>bone_firework06</bone>
-      <fireworks>1</fireworks>
+      <bone>bone_GuardArea03</bone>
+      <guardarea>1</guardarea>
     </waypoint>
   </waypoints>
   <obtainableprops>
-    <prop active="1">MiddleClassBeefeater</prop>
-    <prop active="1">JackTheRipper</prop>
-    <prop active="1">StageCoachRoyal</prop>
-    <prop active="1">Torchy</prop>
-    <prop active="1">Juggler</prop>
-    <prop active="1">PeasantVendor</prop>
-    <prop active="1">MiddleClassMusician</prop>
-    <prop active="1">MiddleClassPreacher</prop>
-    <prop active="1">PeasantPainter</prop>
-    <prop active="1">Drunk</prop>
-    <prop active="1">NiceLady</prop>
-    <prop active="1">PeasantFisherman</prop>
-    <prop active="1">Thug</prop>
-    <prop active="1">UnitChats</prop>
+    <prop>Torchy</prop>
+    <prop>Juggler</prop>
+    <prop>PeasantVendor</prop>
+    <prop>UnitChats</prop>
+    <prop>NobleClassFrenchMale</prop>
+    <prop>NobleClassFrenchFemale</prop>
+    <prop>MiddleClassMusician</prop>
+    <prop>MiddleClassPreacher</prop>
+    <prop>PeasantPainter</prop>
+    <prop>Thug</prop>
+    <prop>Drunk</prop>
+    <prop>NiceLady</prop>
   </obtainableprops>
 </homecity>

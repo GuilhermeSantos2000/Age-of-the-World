@@ -4,8 +4,10 @@
     <culture>WesternEurope</culture>
     <culture>Mediterranean</culture>
     <culture>EasternEurope</culture>
+    <culture>NorthernEurope</culture>
     <culture>LatinAmerica</culture>
     <culture>Caucasus</culture>
+    <culture>Cowboys</culture>
   </protounitculturegroup>
   <protounitculturegroup>
     <name>Aztec</name>
@@ -63,7 +65,9 @@
     <culture>WesternEurope</culture>
     <culture>Mediterranean</culture>
     <culture>EasternEurope</culture>
+    <culture>NorthernEurope</culture>
     <culture>Caucasus</culture>
+    <culture>Cowboys</culture>
     <excludeciv>DEMexicans</excludeciv>
   </protounitculturegroup>
   <protounitculturegroup>

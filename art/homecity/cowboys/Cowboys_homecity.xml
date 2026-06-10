@@ -75,10 +75,6 @@
 	<definebone>bone_stuccohouse03</definebone>
 	<definebone>bone_testhouse04</definebone>
 	<attachment>
-		revolutionary_sentry
-		<include>units\infantry_ranged\minuteman\minuteman_sentry.xml</include>
-	</attachment>
-	<attachment>
 		row_houses
 		<attachment>
 			urban_rowhouse
@@ -157,22 +153,6 @@
 		<anim>
 			Idle
 			<component>city_houses</component>
-		</anim>
-	</attachment>
-	<attachment>
-		caravels01
-		<component>
-			caravels01
-			<assetreference type="GrannyModel">
-				<file>homecity\dutch\dutch_homecity_caravels\dutch_homecity_caravels01</file>
-			</assetreference>
-		</component>
-		<anim>
-			Idle
-			<assetreference type="GrannyAnim">
-				<file>homecity\dutch\dutch_homecity_caravels\dutch_homecity_caravels01_anim</file>
-			</assetreference>
-			<component>caravels01</component>
 		</anim>
 	</attachment>
 	<attachment>
@@ -381,10 +361,7 @@
 		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler07" syncanims="0"/>
 		<attach a="filler_house" frombone="ATTACHPOINT" tobone="bone_filler07" syncanims="0"/>
 		<attach a="xspc_fountain_streams" frombone="ATTACHPOINT" tobone="bone_FX01" syncanims="0"/>
-		<attach a="revolutionary_sentry" frombone="ATTACHPOINT" tobone="bone_sentry01" syncanims="0"/>
-		<attach a="revolutionary_sentry" frombone="ATTACHPOINT" tobone="bone_sentry02" syncanims="0"/>
 		<attach a="nathaniel_black_statue" frombone="ATTACHPOINT" tobone="bone_statue" syncanims="0"/>
-		<attach a="caravels01" frombone="ATTACHPOINT" tobone="bone_ship" syncanims="0"/>
 	</component>
 	<anim>
 		Idle

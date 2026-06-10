@@ -1,0 +1,4 @@
+<animfile>
+  <component>Saloon<assetreference type="CompositeModel"><file>homecity\cowboys\cowboys_saloon</file></assetreference></component>
+  <anim>Idle<component>Saloon</component></anim>
+</animfile>

@@ -142,9 +142,6 @@
 	  <effect type="TechStatus" status="obtainable">FastBurningGunPowder</effect>
 	  <effect type="TechStatus" status="obtainable">LeatherVests</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">LivestockPen</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">WallConnector</target>
       </effect>
 	  <effect type="CommandAdd" command="TransformPirateLookoutWallSocket" page="6" column="0">
@@ -5783,6 +5780,9 @@
         <target type="ProtoUnit">TownCenter</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ComancheHorsemenCamp</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Market</target>
       </effect>
 	  <effect type="TechStatus" status="obtainable">DEFurDressing</effect>
@@ -5820,6 +5820,9 @@
 	  <effect type="TechStatus" status="obtainable">ImpLegendaryRams</effect>
 	  <effect type="TechStatus" status="obtainable">FieldCannon</effect>
 	  <effect type="TechStatus" status="obtainable">ImpLegendaryLightCannon</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ComanchePaddock</target>
+      </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">WallConnector</target>
       </effect>
