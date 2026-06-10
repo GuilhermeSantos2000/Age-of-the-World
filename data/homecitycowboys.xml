@@ -1424,8 +1424,8 @@
     </visual>
     <uix>80</uix>
     <uiy>475</uiy>
-    <camera>sioux\sioux_homecity_camera.cam</camera>
-    <widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
+    <camera>spc\xspc_cathedral_camera.cam</camera>
+    <widescreencamera>spc\xspc_cathedral_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\cathedral_icon</portrait>
     <displaynamestringid>602882</displaynamestringid>
