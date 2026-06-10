@@ -1,0 +1,62 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\spc\xspc_background\xspc_background\textures\xspc_sky_a"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\cowboys\textures\cowboys_background_1_mata_basecolor"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\cowboys\textures\cowboys_background_2_mata_basecolor"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\spc\xspc_background\xspc_background\textures\xspc_sky_b"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\cowboys\textures\cowboys_background_1_matb_basecolor"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\cowboys\textures\cowboys_background_2_matb_basecolor"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\spc\xspc_background\xspc_background\textures\xspc_sky_c"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\cowboys\textures\cowboys_background_1_matc_basecolor"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\cowboys\textures\cowboys_background_1_matc_basecolor"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\spc\xspc_background\xspc_background\textures\xspc_sky_d"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\cowboys\textures\cowboys_background_1_matd_basecolor"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\cowboys\textures\cowboys_background_2_matd_basecolor"/>
+			<float name="Factor" override="1.2000"/>
+		</parameters>
+	</submaterial>
+</material>
