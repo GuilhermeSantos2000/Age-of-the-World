@@ -1,0 +1,97 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background_mata_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_1_mata_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_mata_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_mata_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matB">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background_matb_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_1_matb_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_matb_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_matb_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matC">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background_matc_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_1_matc_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_matc_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_matc_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matD">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background_matd_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_1_matd_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_matd_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_matd_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matE">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background_mate_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_1_mate_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_mate_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_mate_basecolor"/>
+			<float name="Factor" override="0.8000"/>
+		</parameters>
+	</submaterial>
+</material>
