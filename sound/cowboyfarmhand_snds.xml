@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="CowboyFarmhand">
+		<soundtype name="Select">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="FarmhandSelect"/>
+				</choice>
+				<choice name="1">
+					<soundset name="FarmhandFemaleSelect"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<variationlogic>
+				<choice name="0">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="FarmhandAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="FarmhandAttack"/>
+						</choice>
+						<choice name="build">
+							<soundset name="FarmhandBuild"/>
+						</choice>
+						<choice name="Huntable">
+							<soundset name="FarmhandGatherMeat"/>
+						</choice>
+						<choice name="Tree">
+							<soundset name="FarmhandGatherWood"/>
+						</choice>
+						<choice name="CowboyLumberyard">
+							<soundset name="FarmhandGatherWood"/>
+						</choice>
+						<choice name="AbstractMine">
+							<soundset name="FarmhandGatherCoin"/>
+						</choice>
+						<choice name="AbstractFarm">
+							<soundset name="FarmhandFarm"/>
+						</choice>
+						<choice name="AbstractResourceCrate">
+							<soundset name="FarmhandAcknowledge"/>
+						</choice>
+						<choice name="AbstractFruit">
+							<soundset name="FarmhandGatherFruit"/>
+						</choice>
+					</targetlogic>
+				</choice>
+				<choice name="1">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="FarmhandFemaleAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="FarmhandFemaleAttack"/>
+						</choice>
+						<choice name="build">
+							<soundset name="FarmhandFemaleBuild"/>
+						</choice>
+						<choice name="Huntable">
+							<soundset name="FarmhandFemaleGatherMeat"/>
+						</choice>
+						<choice name="Tree">
+							<soundset name="FarmhandFemaleGatherWood"/>
+						</choice>
+						<choice name="CowboyLumberyard">
+							<soundset name="FarmhandFemaleGatherWood"/>
+						</choice>
+						<choice name="AbstractMine">
+							<soundset name="FarmhandFemaleGatherCoin"/>
+						</choice>
+						<choice name="AbstractFarm">
+							<soundset name="FarmhandFemaleFarm"/>
+						</choice>
+						<choice name="AbstractResourceCrate">
+							<soundset name="FarmhandFemaleAcknowledge"/>
+						</choice>
+						<choice name="AbstractFruit">
+							<soundset name="FarmhandFemaleGatherFruit"/>
+						</choice>
+					</targetlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Grunt">
+			<variationlogic>
+				<choice name="1">
+					<soundset name="GenericFemaleGrunt"/>
+				</choice>
+				<choice name="0">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<variationlogic>
+				<choice name="1">
+					<soundset name="GenericFemaleDeath"/>
+				</choice>
+				<choice name="0">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

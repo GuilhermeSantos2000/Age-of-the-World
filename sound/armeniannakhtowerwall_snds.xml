@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="ArmenianNakhTowerWall">
+		<soundtype name="Select">
+			<soundset name="UI_Building_Military"/>
+		</soundtype>
+		<soundtype name="SelectSecondary">
+			<soundset name="UI_Select_Building_Outpost"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="BuildingDestruction"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="UI_Select_Building_Outpost"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

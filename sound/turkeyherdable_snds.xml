@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="TurkeyHerdable">
+		<soundtype name="Select">
+			<soundset name="TurkeyDeath"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="TurkeyDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="TurkeyDeath"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

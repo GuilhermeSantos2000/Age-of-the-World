@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="BerberNomad">
+		<soundtype name="Select">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="DEBerberVMSelect"/>
+				</choice>
+				<choice name="1">
+					<soundset name="DEBerberVFSelect"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Grunt">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+				<choice name="1">
+					<soundset name="GenericFemaleGrunt"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+				<choice name="1">
+					<soundset name="GenericFemaleDeath"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<variationlogic>
+				<choice name="0">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="DEBerberVMAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="DEBerberVMAcknowledge"/>
+						</choice>
+						<choice name="build">
+							<soundset name="DEBerberVMBuild"/>
+						</choice>
+						<choice name="Huntable">
+							<soundset name="DEBerberVMGatherMeat"/>
+						</choice>
+						<choice name="Tree">
+							<soundset name="DEBerberVMGatherWood"/>
+						</choice>
+						<choice name="AbstractMine">
+							<soundset name="DEBerberVMGatherCoin"/>
+						</choice>
+						<choice name="AbstractFarm">
+							<soundset name="DEBerberVMFarmer"/>
+						</choice>
+						<choice name="AbstractResourceCrate">
+							<soundset name="DEBerberVMAcknowledge"/>
+						</choice>
+						<choice name="AbstractFruit">
+							<soundset name="DEBerberVMGatherMeat"/>
+						</choice>
+					</targetlogic>
+				</choice>
+				<choice name="1">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="DEBerberVFAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="DEBerberVFAcknowledge"/>
+						</choice>
+						<choice name="build">
+							<soundset name="DEBerberVFBuild"/>
+						</choice>
+						<choice name="Huntable">
+							<soundset name="DEBerberVFGatherMeat"/>
+						</choice>
+						<choice name="Tree">
+							<soundset name="DEBerberVFGatherWood"/>
+						</choice>
+						<choice name="AbstractMine">
+							<soundset name="DEBerberVFGatherCoin"/>
+						</choice>
+						<choice name="AbstractFarm">
+							<soundset name="DEBerberVFFarmer"/>
+						</choice>
+						<choice name="AbstractResourceCrate">
+							<soundset name="DEBerberVFAcknowledge"/>
+						</choice>
+						<choice name="AbstractFruit">
+							<soundset name="DEBerberVFGatherMeat"/>
+						</choice>
+					</targetlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

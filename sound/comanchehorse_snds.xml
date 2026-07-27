@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="ComancheHorse">
+		<soundtype name="Select">
+			<soundset name="HorseSelect"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="HorseDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="HorseAcknowledge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

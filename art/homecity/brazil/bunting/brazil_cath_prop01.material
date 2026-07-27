@@ -1,0 +1,10 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\brazil\bunting\textures\prop_bunting_all_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\dutch\prop_dutch_bunting\textures\prop_dutch_market_bunting_mata_normals"/>
+			<texture name="Masks" override="homecity\dutch\prop_dutch_bunting\textures\prop_dutch_market_bunting_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

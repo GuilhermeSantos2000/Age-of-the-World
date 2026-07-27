@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="AfricanMosque">
+		<soundtype name="Select">
+			<techlogic>
+				<choice name="decivhasmosque">
+					<soundset name="UI_Building_Economic"/>
+				</choice>
+				<choice name="none">
+					<soundset name="UI_Select_Building_Church"/>
+				</choice>
+			</techlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="BuildingDestruction"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<techlogic>
+				<choice name="decivhasmosque">
+					<soundset name="UI_Building_Economic"/>
+				</choice>
+				<choice name="none">
+					<soundset name="UI_Select_Building_Church"/>
+				</choice>
+			</techlogic>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

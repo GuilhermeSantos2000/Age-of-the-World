@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="PetatesCanoe">
+		<soundtype name="Select">
+			<soundset name="MayaHolcanSpearmanSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="GenericMaleGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="ShipDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="ShipBirth"/>
+		</soundtype>
+		<soundtype name="Exists">
+			<soundset name="AmbienceShip"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="MayaHolcanSpearmanAcknowledge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

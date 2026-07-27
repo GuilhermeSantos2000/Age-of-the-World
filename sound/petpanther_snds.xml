@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="PetPanther">
+		<soundtype name="Select">
+			<soundset name="BlackPantherSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="BlackPantherGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="BlackPantherDie"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="BlackPantherAcknowledge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

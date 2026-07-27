@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="deSaloonInquisitor">
+		<soundtype name="Select">
+			<techlogic>
+				<choice name="none">
+					<soundset name="DEItalianSpySelect"/>
+				</choice>
+				<choice name="ChurchCouncilOfBasel">
+					<soundset name="BohemianMilitarySelect"/>
+				</choice>
+			</techlogic>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="CavalryGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="GenericMaleDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="MilitaryBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<targetlogic>
+				<choice name="default">
+					<techlogic>
+						<choice name="none">
+							<soundset name="DEItalianSpyAcknowledge"/>
+						</choice>
+						<choice name="ChurchCouncilOfBasel">
+							<soundset name="BohemianMilitaryAcknowledge"/>
+						</choice>
+					</techlogic>
+				</choice>
+				<choice name="enemy">
+					<techlogic>
+						<choice name="none">
+							<soundset name="DEItalianSpyAttack"/>
+						</choice>
+						<choice name="ChurchCouncilOfBasel">
+							<soundset name="BohemianMilitaryAttack"/>
+						</choice>
+					</techlogic>
+				</choice>
+			</targetlogic>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

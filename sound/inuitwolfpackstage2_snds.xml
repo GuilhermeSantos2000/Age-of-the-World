@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="InuitWolfPackStage3">
+		<soundtype name="Select">
+			<soundset name="DogSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="DogGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="DogDie"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="DogAcknowledge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

@@ -1,0 +1,26 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\dutch\dutch_homecity_background\textures\dutch_homecity_backround_day"/>
+			<float name="Factor" override="1.1000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\brazil\brazil_homecity_background\textures\brazil_homecity_backround_day"/>
+			<float name="Factor" override="1.1000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatB">
+		<materialdef name="default"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\spc\fountain_of_youth\textures\damaged_rock_basecolor"/>
+			<texture name="Normals" override="buildings\spc\fountain_of_youth\textures\damaged_rock_normal"/>
+			<texture name="Masks" override="buildings\spc\fountain_of_youth\textures\damaged_rock_masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="buildings\spc\fountain_of_youth\textures\damaged_rock_basecolor"/>
+			<texture name="Normals" override="buildings\spc\fountain_of_youth\textures\damaged_rock_normal"/>
+			<texture name="Masks" override="buildings\spc\fountain_of_youth\textures\damaged_rock_masks"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="HCSwashbuckler">
+		<soundtype name="Select">
+			<soundset name="BritishGrenadierSelect"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<targetlogic>
+				<choice name="default">
+					<soundset name="BritishGrenadierAcknowledge"/>
+				</choice>
+				<choice name="enemy">
+					<soundset name="BritishGrenadierAttack"/>
+				</choice>
+			</targetlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="GenericMaleDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="MilitaryBirth"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

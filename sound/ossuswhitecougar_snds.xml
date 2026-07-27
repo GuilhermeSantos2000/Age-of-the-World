@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="OssusWhiteCougar">
+		<soundtype name="Select">
+			<soundset name="CougarSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="CougarGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="CougarDie"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="MilitaryBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="CougarAcknowledge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

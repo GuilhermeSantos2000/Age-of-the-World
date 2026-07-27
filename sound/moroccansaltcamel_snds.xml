@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="MoroccanSaltCamel">
+		<soundtype name="Select">
+			<soundset name="CamelSelect"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="CamelDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="CamelSelect"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="CamelMove"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

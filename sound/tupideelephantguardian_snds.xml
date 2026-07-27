@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="TupideElephantGuardian">
+		<soundtype name="Death">
+			<soundset name="ElephantDeath"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="WildElephantGrunt"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

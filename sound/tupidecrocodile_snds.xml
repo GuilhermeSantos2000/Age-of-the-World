@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="TupideCrocodile">
+		<soundtype name="Select">
+			<soundset name="AlligatorSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="AlligatorGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="AlligatorDie"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="AlligatorAcknowledge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

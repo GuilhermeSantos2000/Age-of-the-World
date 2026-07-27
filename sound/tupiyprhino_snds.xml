@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="TupiypRhino">
+		<soundtype name="Select">
+			<soundset name="RhinoSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="RhinoGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="RhinoDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="MilitaryBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="RhinoMove"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

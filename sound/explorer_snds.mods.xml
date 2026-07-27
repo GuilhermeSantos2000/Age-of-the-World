@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsoundmods>
+	<protounit name="Explorer">
+		<soundtype name="Select">
+			<civlogic>
+				<choice name="Jesuits">
+					<soundset name="SpanishExplorerSelect"/>
+				</choice>
+				<choice name="Finnish">
+					<soundset name="FinnishExplorerSelect"/>
+				</choice>
+				<choice name="Bohemians">
+					<soundset name="BohemianExplorerSelect"/>
+				</choice>
+				<choice name="Danes">
+					<soundset name="DanishExplorerSelect"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="Grunt">
+			<civlogic>
+				<choice name="Jesuits">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+				<choice name="Finnish">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+				<choice name="Bohemians">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+				<choice name="Danes">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<civlogic>
+				<choice name="Jesuits">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+				<choice name="Finnish">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+				<choice name="Bohemians">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+				<choice name="Danes">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="MilitaryBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<civlogic>
+				<choice name="Jesuits">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="SpanishExplorerAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="SpanishExplorerAttack"/>
+						</choice>
+					</targetlogic>
+				</choice>
+				<choice name="Finnish">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="FinnishExplorerAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="FinnishExplorerAttack"/>
+						</choice>
+					</targetlogic>
+				</choice>
+				<choice name="Bohemians">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="BohemianExplorerAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="BohemianExplorerAttack"/>
+						</choice>
+					</targetlogic>
+				</choice>
+				<choice name="Danes">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="DanishExplorerAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="DanishExplorerAttack"/>
+						</choice>
+					</targetlogic>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="Claim">
+			<civlogic>
+				<choice name="Jesuits">
+					<soundset name="SpanishExplorerClaim"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="KnockOut">
+			<civlogic>
+				<choice name="Jesuits">
+					<soundset name="SpanishExplorerDisabled"/>
+				</choice>
+				<choice name="Finnish">
+					<soundset name="JohnBlackDeath"/>
+				</choice>
+				<choice name="Bohemians">
+					<soundset name="JohnBlackDeath"/>
+				</choice>
+				<choice name="Danes">
+					<soundset name="JohnBlackDeath"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="KnockOutRevived">
+			<civlogic>
+				<choice name="Jesuits">
+					<soundset name="SpanishExplorerRevived"/>
+				</choice>
+				<choice name="Finnish">
+					<soundset name="JohnBlackRevive"/>
+				</choice>
+				<choice name="Bohemians">
+					<soundset name="JohnBlackRevive"/>
+				</choice>
+				<choice name="Danes">
+					<soundset name="JohnBlackRevive"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="Ransomed">
+			<civlogic>
+				<choice name="Jesuits">
+					<soundset name="SpanishExplorerRansomed"/>
+				</choice>
+				<choice name="Finnish">
+					<soundset name="JohnBlackRevive"/>
+				</choice>
+				<choice name="Bohemians">
+					<soundset name="JohnBlackRevive"/>
+				</choice>
+				<choice name="Danes">
+					<soundset name="JohnBlackRevive"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+	</protounit>
+</protounitsoundmods>

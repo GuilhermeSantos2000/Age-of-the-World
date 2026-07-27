@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="JesuitMissionary">
+		<soundtype name="Select">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="SpanishSettlerMaleSelect"/>
+				</choice>
+				<choice name="1">
+					<soundset name="SpanishSettlerFemaleSelect"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Grunt">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+				<choice name="1">
+					<soundset name="GenericFemaleGrunt"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+				<choice name="1">
+					<soundset name="GenericFemaleDeath"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<variationlogic>
+				<choice name="0">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="SpanishSettlerMaleAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="SpanishSettlerMaleAttack"/>
+						</choice>
+						<choice name="build">
+							<soundset name="SpanishSettlerMaleBuild"/>
+						</choice>
+						<choice name="Huntable">
+							<soundset name="SpanishSettlerMaleGatherMeat"/>
+						</choice>
+						<choice name="Tree">
+							<soundset name="SpanishSettlerMaleGatherWood"/>
+						</choice>
+						<choice name="AbstractFarm">
+							<soundset name="SpanishSettlerMaleFarm"/>
+						</choice>
+						<choice name="AbstractMine">
+							<soundset name="SpanishSettlerMaleGatherCoin"/>
+						</choice>
+						<choice name="AbstractResourceCrate">
+							<soundset name="SpanishSettlerMaleAcknowledge"/>
+						</choice>
+						<choice name="AbstractFruit">
+							<soundset name="SpanishSettlerMaleGatherFruit"/>
+						</choice>
+					</targetlogic>
+				</choice>
+				<choice name="1">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="SpanishSettlerFemaleAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="SpanishSettlerFemaleAttack"/>
+						</choice>
+						<choice name="build">
+							<soundset name="SpanishSettlerFemaleBuild"/>
+						</choice>
+						<choice name="Huntable">
+							<soundset name="SpanishSettlerFemaleGatherMeat"/>
+						</choice>
+						<choice name="Tree">
+							<soundset name="SpanishSettlerFemaleGatherWood"/>
+						</choice>
+						<choice name="AbstractFarm">
+							<soundset name="SpanishSettlerFemaleFarm"/>
+						</choice>
+						<choice name="AbstractMine">
+							<soundset name="SpanishSettlerFemaleGatherCoin"/>
+						</choice>
+						<choice name="AbstractResourceCrate">
+							<soundset name="SpanishSettlerFemaleAcknowledge"/>
+						</choice>
+						<choice name="AbstractFruit">
+							<soundset name="SpanishSettlerFemaleGatherFruit"/>
+						</choice>
+					</targetlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

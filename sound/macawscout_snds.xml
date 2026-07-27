@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="MacawScout">
+		<soundtype name="Select">
+			<soundset name="MacawSelect"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="MacawDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="MacawAcknowledge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

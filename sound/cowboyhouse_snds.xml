@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="CowboyHouse">
+		<soundtype name="Select">
+			<soundset name="UI_Building_Economic"/>
+		</soundtype>
+		<soundtype name="SelectSecondary">
+			<soundset name="UI_Select_Building_House"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="BuildingDestruction"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="UI_Select_Building_House"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

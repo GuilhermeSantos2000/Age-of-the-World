@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="SettlerKhmer">
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+				<choice name="1">
+					<soundset name="GenericFemaleGrunt"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+				<choice name="1">
+					<soundset name="GenericFemaleDeath"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<variationlogic>
+				<choice name="0">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="KhmerVillagerMaleAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="KhmerVillagerMaleAcknowledge"/>
+						</choice>
+						<choice name="build">
+							<soundset name="KhmerVillagerMaleBuild"/>
+						</choice>
+						<choice name="Huntable">
+							<soundset name="KhmerVillagerMaleGatherMeat"/>
+						</choice>
+						<choice name="Tree">
+							<soundset name="KhmerVillagerMaleGatherWood"/>
+						</choice>
+						<choice name="AbstractMine">
+							<soundset name="KhmerVillagerMaleGatherCoin"/>
+						</choice>
+						<choice name="AbstractFarm">
+							<soundset name="KhmerVillagerMaleFarm"/>
+						</choice>
+						<choice name="AbstractResourceCrate">
+							<soundset name="KhmerVillagerMaleAcknowledge"/>
+						</choice>
+						<choice name="AbstractFruit">
+							<soundset name="KhmerVillagerMaleGatherFruit"/>
+						</choice>
+					</targetlogic>
+				</choice>
+				<choice name="1">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="KhmerVillagerFemaleAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="KhmerVillagerFemaleAcknowledge"/>
+						</choice>
+						<choice name="build">
+							<soundset name="KhmerVillagerFemaleBuild"/>
+						</choice>
+						<choice name="Huntable">
+							<soundset name="KhmerVillagerFemaleGatherMeat"/>
+						</choice>
+						<choice name="Tree">
+							<soundset name="KhmerVillagerFemaleGatherWood"/>
+						</choice>
+						<choice name="AbstractMine">
+							<soundset name="KhmerVillagerFemaleGatherCoin"/>
+						</choice>
+						<choice name="AbstractFarm">
+							<soundset name="KhmerVillagerFemaleFarm"/>
+						</choice>
+						<choice name="AbstractResourceCrate">
+							<soundset name="KhmerVillagerFemaleAcknowledge"/>
+						</choice>
+						<choice name="AbstractFruit">
+							<soundset name="KhmerVillagerFemaleGatherFruit"/>
+						</choice>
+					</targetlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Select">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="KhmerVillagerMaleSelect"/>
+				</choice>
+				<choice name="1">
+					<soundset name="KhmerVillagerFemaleSelect"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

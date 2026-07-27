@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		bunting
+		<assetreference type="GrannyModel">
+			<file>homecity\spanish\bunting\prop_spn_fact_bunting</file>
+			<materialvariant index="1"/>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<component>bunting</component>
+	</anim>
+</animfile>

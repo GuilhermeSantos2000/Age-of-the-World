@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="TupideHoneyBadger">
+		<soundtype name="Select">
+			<soundset name="HoneyBadgerAcknlowedge"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="HoneyBadgerAcknlowedge"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="HoneyBadgerDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="HoneyBadgerAcknlowedge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="ZuluMatriarch">
+		<soundtype name="Select">
+			<soundset name="ZuluVillagerFemaleSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="GenericFemaleGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="GenericFemaleDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<targetlogic>
+				<choice name="default">
+					<soundset name="ZuluVillagerFemaleAcknowledge"/>
+				</choice>
+				<choice name="enemy">
+					<soundset name="ZuluVillagerFemaleAttack"/>
+				</choice>
+			</targetlogic>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

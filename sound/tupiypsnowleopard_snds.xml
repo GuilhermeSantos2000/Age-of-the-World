@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="TupiypSnowLeopard">
+		<soundtype name="Select">
+			<soundset name="SnowLeopardSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="SnowLeopardGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="SnowLeopardDeath"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="SnowLeopardMove"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

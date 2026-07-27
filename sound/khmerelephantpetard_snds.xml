@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="KhmerElephantPetard">
+		<soundtype name="Creation">
+			<soundset name="MilitaryBirth"/>
+		</soundtype>
+		<soundtype name="Select">
+			<soundset name="WildElephantGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="ElephantDeath"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="WildElephantGrunt"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="WildElephantGrunt"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

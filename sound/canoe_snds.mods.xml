@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsoundmods>
+	<protounit name="Canoe">
+		<soundtype name="Select">
+			<civlogic>
+				<choice name="CaribsMain">
+					<soundset name="CaribBlowgunnerSelect"/>
+				</choice>
+				<choice name="CherokeeMain">
+					<soundset name="CherokeeRiflemanSelect"/>
+				</choice>
+				<choice name="Inuit">
+					<soundset name="InuitMilitarySelect"/>
+				</choice>
+				<choice name="Mayans">
+					<soundset name="MayaHolcanSpearmanSelect"/>
+				</choice>
+				<choice name="TupiMain">
+					<soundset name="TupiBlackwoodArcherSelect"/>
+				</choice>
+				<choice name="Charrua">
+					<soundset name="CharruaMilitarySelect"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="GenericMaleGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="ShipDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="ShipBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<civlogic>
+				<choice name="CaribsMain">
+					<soundset name="CaribBlowgunnerAcknowlegde"/>
+				</choice>
+				<choice name="CherokeeMain">
+					<soundset name="CherokeeRiflemanAcknowledge"/>
+				</choice>
+				<choice name="Inuit">
+					<soundset name="InuitMilitaryAcknowledge"/>
+				</choice>
+				<choice name="Mayans">
+					<soundset name="MayaHolcanSpearmanAcknowledge"/>
+				</choice>
+				<choice name="TupiMain">
+					<soundset name="TupiBlackwoodArcherAcknowledge"/>
+				</choice>
+				<choice name="Charrua">
+					<soundset name="CharruaMilitaryAcknowledge"/>
+				</choice>
+			</civlogic>
+		</soundtype>
+		<soundtype name="Exists">
+			<soundset name="AmbienceShip"/>
+		</soundtype>
+	</protounit>
+</protounitsoundmods>

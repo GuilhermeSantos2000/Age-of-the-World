@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="HerdableBison">
+		<soundtype name="Death">
+			<soundset name="BisonDie"/>
+		</soundtype>
+		<soundtype name="Select">
+			<soundset name="BisonDie"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="BisonDie"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

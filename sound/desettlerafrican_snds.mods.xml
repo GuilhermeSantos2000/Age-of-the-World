@@ -1,0 +1,325 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsoundmods>
+	<protounit name="deSettlerAfrican">
+		<soundtype name="Acknowledge">
+			<variationlogic>
+				<choice name="0">
+					<civlogic>
+						<choice name="YorubaMain">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="YorubaVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="AbstractResourceCrate">
+									<soundset name="YorubaVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="enemy">
+									<soundset name="YorubaVillagerMaleAttack"/>
+								</choice>
+								<choice name="build">
+									<soundset name="YorubaVillagerMaleBuild"/>
+								</choice>
+								<choice name="AbstractFarm">
+									<soundset name="YorubaVillagerMaleFarm"/>
+								</choice>
+								<choice name="AbstractMine">
+									<soundset name="YorubaVillagerMaleGatherCoin"/>
+								</choice>
+								<choice name="AbstractFruit">
+									<soundset name="YorubaVillagerMaleGatherFruit"/>
+								</choice>
+								<choice name="Huntable">
+									<soundset name="YorubaVillagerMaleGatherMeat"/>
+								</choice>
+								<choice name="Tree">
+									<soundset name="YorubaVillagerMaleGatherWood"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Zulu">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="ZuluVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="AbstractResourceCrate">
+									<soundset name="ZuluVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="enemy">
+									<soundset name="ZuluVillagerMaleAttack"/>
+								</choice>
+								<choice name="build">
+									<soundset name="ZuluVillagerMaleBuild"/>
+								</choice>
+								<choice name="AbstractFarm">
+									<soundset name="ZuluVillagerMaleFarm"/>
+								</choice>
+								<choice name="AbstractMine">
+									<soundset name="ZuluVillagerMaleGatherCoin"/>
+								</choice>
+								<choice name="AbstractFruit">
+									<soundset name="ZuluVillagerMaleGatherFruit"/>
+								</choice>
+								<choice name="Huntable">
+									<soundset name="ZuluVillagerMaleGatherMeat"/>
+								</choice>
+								<choice name="Tree">
+									<soundset name="ZuluVillagerMaleGatherWood"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Egyptians">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="EgyptianVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="AbstractResourceCrate">
+									<soundset name="EgyptianVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="enemy">
+									<soundset name="EgyptianVillagerMaleAttack"/>
+								</choice>
+								<choice name="build">
+									<soundset name="EgyptianVillagerMaleBuild"/>
+								</choice>
+								<choice name="AbstractFarm">
+									<soundset name="EgyptianVillagerMaleFarm"/>
+								</choice>
+								<choice name="AbstractMine">
+									<soundset name="EgyptianVillagerMaleGatherCoin"/>
+								</choice>
+								<choice name="AbstractFruit">
+									<soundset name="EgyptianVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="Huntable">
+									<soundset name="EgyptianVillagerMaleGatherMeat"/>
+								</choice>
+								<choice name="Tree">
+									<soundset name="EgyptianVillagerMaleGatherWood"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Moroccans">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="MoroccanVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="AbstractResourceCrate">
+									<soundset name="MoroccanVillagerMaleAcknowledge"/>
+								</choice>
+								<choice name="enemy">
+									<soundset name="MoroccanVillagerMaleAttack"/>
+								</choice>
+								<choice name="build">
+									<soundset name="MoroccanVillagerMaleBuild"/>
+								</choice>
+								<choice name="AbstractFarm">
+									<soundset name="MoroccanVillagerMaleFarm"/>
+								</choice>
+								<choice name="AbstractMine">
+									<soundset name="MoroccanVillagerMaleGatherCoin"/>
+								</choice>
+								<choice name="AbstractFruit">
+									<soundset name="MoroccanVillagerMaleGatherFruit"/>
+								</choice>
+								<choice name="Huntable">
+									<soundset name="MoroccanVillagerMaleGatherMeat"/>
+								</choice>
+								<choice name="Tree">
+									<soundset name="MoroccanVillagerMaleGatherWood"/>
+								</choice>
+							</targetlogic>
+						</choice>
+					</civlogic>
+				</choice>
+				<choice name="1">
+					<civlogic>
+						<choice name="YorubaMain">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="YorubaVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="AbstractResourceCrate">
+									<soundset name="YorubaVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="enemy">
+									<soundset name="YorubaVillagerFemaleAttack"/>
+								</choice>
+								<choice name="build">
+									<soundset name="YorubaVillagerFemaleBuild"/>
+								</choice>
+								<choice name="AbstractFarm">
+									<soundset name="YorubaVillagerFemaleFarm"/>
+								</choice>
+								<choice name="AbstractMine">
+									<soundset name="YorubaVillagerFemaleGatherCoin"/>
+								</choice>
+								<choice name="AbstractFruit">
+									<soundset name="YorubaVillagerFemaleGatherFruit"/>
+								</choice>
+								<choice name="Huntable">
+									<soundset name="YorubaVillagerFemaleGatherMeat"/>
+								</choice>
+								<choice name="Tree">
+									<soundset name="YorubaVillagerFemaleGatherWood"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Zulu">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="ZuluVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="AbstractResourceCrate">
+									<soundset name="ZuluVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="enemy">
+									<soundset name="ZuluVillagerFemaleAttack"/>
+								</choice>
+								<choice name="build">
+									<soundset name="ZuluVillagerFemaleBuild"/>
+								</choice>
+								<choice name="AbstractFarm">
+									<soundset name="ZuluVillagerFemaleFarm"/>
+								</choice>
+								<choice name="AbstractMine">
+									<soundset name="ZuluVillagerFemaleGatherCoin"/>
+								</choice>
+								<choice name="AbstractFruit">
+									<soundset name="ZuluVillagerFemaleGatherFruit"/>
+								</choice>
+								<choice name="Huntable">
+									<soundset name="ZuluVillagerFemaleGatherMeat"/>
+								</choice>
+								<choice name="Tree">
+									<soundset name="ZuluVillagerFemaleGatherWood"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Egyptians">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="EgyptianVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="AbstractResourceCrate">
+									<soundset name="EgyptianVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="enemy">
+									<soundset name="EgyptianVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="build">
+									<soundset name="EgyptianVillagerFemaleBuild"/>
+								</choice>
+								<choice name="AbstractFarm">
+									<soundset name="EgyptianVillagerFemaleFarm"/>
+								</choice>
+								<choice name="AbstractMine">
+									<soundset name="EgyptianVillagerFemaleGatherCoin"/>
+								</choice>
+								<choice name="AbstractFruit">
+									<soundset name="EgyptianVillagerFemaleGatherFruit"/>
+								</choice>
+								<choice name="Huntable">
+									<soundset name="EgyptianVillagerFemaleGatherMeat"/>
+								</choice>
+								<choice name="Tree">
+									<soundset name="EgyptianVillagerFemaleGatherWood"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Moroccans">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="MoroccanVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="AbstractResourceCrate">
+									<soundset name="MoroccanVillagerFemaleAcknowledge"/>
+								</choice>
+								<choice name="enemy">
+									<soundset name="MoroccanVillagerFemaleAttack"/>
+								</choice>
+								<choice name="build">
+									<soundset name="MoroccanVillagerFemaleBuild"/>
+								</choice>
+								<choice name="AbstractFarm">
+									<soundset name="MoroccanVillagerFemaleFarm"/>
+								</choice>
+								<choice name="AbstractMine">
+									<soundset name="MoroccanVillagerFemaleGatherCoin"/>
+								</choice>
+								<choice name="AbstractFruit">
+									<soundset name="MoroccanVillagerFemaleGatherFruit"/>
+								</choice>
+								<choice name="Huntable">
+									<soundset name="MoroccanVillagerFemaleGatherMeat"/>
+								</choice>
+								<choice name="Tree">
+									<soundset name="MoroccanVillagerFemaleGatherWood"/>
+								</choice>
+							</targetlogic>
+						</choice>
+					</civlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Select">
+			<variationlogic>
+				<choice name="0">
+					<civlogic>
+						<choice name="YorubaMain">
+							<soundset name="YorubaVillagerMaleSelect"/>
+						</choice>
+						<choice name="Zulu">
+							<soundset name="ZuluVillagerMaleSelect"/>
+						</choice>
+						<choice name="Egyptians">
+							<soundset name="EgyptianVillagerMaleSelect"/>
+						</choice>
+						<choice name="Moroccans">
+							<soundset name="MoroccanVillagerMaleSelect"/>
+						</choice>
+					</civlogic>
+				</choice>
+				<choice name="1">
+					<civlogic>
+						<choice name="YorubaMain">
+							<soundset name="YorubaVillagerFemaleSelect"/>
+						</choice>
+						<choice name="Zulu">
+							<soundset name="ZuluVillagerFemaleSelect"/>
+						</choice>
+						<choice name="Egyptians">
+							<soundset name="EgyptianVillagerFemaleSelect"/>
+						</choice>
+						<choice name="Moroccans">
+							<soundset name="MoroccanVillagerFemaleSelect"/>
+						</choice>
+					</civlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Grunt">
+			<variationlogic>
+				<choice name="1">
+					<soundset name="GenericFemaleGrunt"/>
+				</choice>
+				<choice name="0">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<variationlogic>
+				<choice name="1">
+					<soundset name="GenericFemaleDeath"/>
+				</choice>
+				<choice name="0">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+	</protounit>
+</protounitsoundmods>

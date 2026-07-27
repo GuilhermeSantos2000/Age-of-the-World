@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<component>
+		ModelComp
+		<assetreference type="GrannyModel">
+			<file>units\villagers\black_slave</file>
+		</assetreference>
+	</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Bored
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_bored1</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_bored2</file>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_bored3</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Walk
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_walk1</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.33</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.73</tag>
+		</assetreference>
+		<assetreference type="GrannyAnim">
+			<file>animation_library\villager\villager_male_walk2</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.33</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.73</tag>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_A
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_a</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_B
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_b</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_C
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_c</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_D
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_d</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		Applause_E
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\cheer_e</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		OpenDoor
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\doorOpen</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+	<anim>
+		CloseDoor
+		<assetreference type="GrannyAnim">
+			<file>animation_library\shared\doorClose</file>
+		</assetreference>
+		<component>ModelComp</component>
+	</anim>
+</animfile>

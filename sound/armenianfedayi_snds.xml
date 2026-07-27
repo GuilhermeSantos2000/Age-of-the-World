@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="ArmenianFedayi">
+		<soundtype name="Select">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="ArmenianMilitarySelect"/>
+				</choice>
+				<choice name="1">
+					<soundset name="ArmenianMilitaryFemaleSelect"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Grunt">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="GenericMaleGrunt"/>
+				</choice>
+				<choice name="1">
+					<soundset name="GenericFemaleGrunt"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<variationlogic>
+				<choice name="0">
+					<soundset name="GenericMaleDeath"/>
+				</choice>
+				<choice name="1">
+					<soundset name="GenericFemaleDeath"/>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="MilitaryBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<variationlogic>
+				<choice name="0">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="ArmenianMilitaryAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="ArmenianMilitaryAttack"/>
+						</choice>
+					</targetlogic>
+				</choice>
+				<choice name="1">
+					<targetlogic>
+						<choice name="default">
+							<soundset name="ArmenianMilitaryFemaleAcknowledge"/>
+						</choice>
+						<choice name="enemy">
+							<soundset name="ArmenianMilitaryFemaleAttack"/>
+						</choice>
+					</targetlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="Chicken">
+		<soundtype name="Select">
+			<soundset name="Chicken_Selection"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="Chicken_Death"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="SettlerBirth"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="Chicken_Move"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

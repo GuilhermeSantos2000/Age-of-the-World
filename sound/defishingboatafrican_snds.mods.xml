@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsoundmods>
+	<protounit name="deFishingBoatAfrican">
+		<soundtype name="Acknowledge">
+			<variationlogic>
+				<choice name="1">
+					<civlogic>
+						<choice name="Egyptians">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="EgyptianVillagerFemaleAcknowledge"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Moroccans">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="DEBerberVFAcknowledge"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="YorubaMain">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="YorubaVillagerFemaleAcknowledge"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Zulu">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="ZuluVillagerFemaleAcknowledge"/>
+								</choice>
+							</targetlogic>
+						</choice>
+					</civlogic>
+				</choice>
+				<choice name="0">
+					<civlogic>
+						<choice name="Egyptians">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="EgyptianVillagerMaleAcknowledge"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Moroccans">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="DEBerberVMAcknowledge"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="YorubaMain">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="YorubaVillagerMaleAcknowledge"/>
+								</choice>
+							</targetlogic>
+						</choice>
+						<choice name="Zulu">
+							<targetlogic>
+								<choice name="default">
+									<soundset name="ZuluVillagerMaleAcknowledge"/>
+								</choice>
+							</targetlogic>
+						</choice>
+					</civlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Select">
+			<variationlogic>
+				<choice name="1">
+					<civlogic>
+						<choice name="Egyptians">
+							<soundset name="EgyptianVillagerFemaleSelect"/>
+						</choice>
+						<choice name="Moroccans">
+							<soundset name="DEBerberVFSelect"/>
+						</choice>
+						<choice name="YorubaMain">
+							<soundset name="YorubaVillagerFemaleSelect"/>
+						</choice>
+						<choice name="Zulu">
+							<soundset name="ZuluVillagerFemaleSelect"/>
+						</choice>
+					</civlogic>
+				</choice>
+				<choice name="0">
+					<civlogic>
+						<choice name="Egyptians">
+							<soundset name="EgyptianVillagerMaleSelect"/>
+						</choice>
+						<choice name="Moroccans">
+							<soundset name="DEBerberVMSelect"/>
+						</choice>
+						<choice name="YorubaMain">
+							<soundset name="YorubaVillagerMaleSelect"/>
+						</choice>
+						<choice name="Zulu">
+							<soundset name="ZuluVillagerMaleSelect"/>
+						</choice>
+					</civlogic>
+				</choice>
+			</variationlogic>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="ShipDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="ShipBirth"/>
+		</soundtype>
+		<soundtype name="Exists">
+			<soundset name="AmbienceShip"/>
+		</soundtype>
+	</protounit>
+</protounitsoundmods>

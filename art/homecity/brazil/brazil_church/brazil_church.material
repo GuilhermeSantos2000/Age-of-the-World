@@ -1,0 +1,58 @@
+<material>
+	<submaterial name="MatA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matA_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matA_02_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matA_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matA_03_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matA_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matA_04_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matA_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matA_05_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matA_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="MatB">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matB_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matB_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matB_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matB_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+		<parameters variant="4">
+			<texture name="BaseColor" override="homecity\brazil\brazil_church\textures\cathedral_matB_BaseColor"/>
+			<texture name="Normals" override="homecity\brazil\brazil_church\textures\cathedral_matB_Normals"/>
+			<texture name="Masks" override="homecity\brazil\brazil_church\textures\cathedral_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

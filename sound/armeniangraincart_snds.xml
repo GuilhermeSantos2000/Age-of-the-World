@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="ArmenianGrainCart">
+		<soundtype name="Select">
+			<soundset name="DonkeySelect"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="DonkeyDeath"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="DonkeySelect"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="DonkeyAcknowledge"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

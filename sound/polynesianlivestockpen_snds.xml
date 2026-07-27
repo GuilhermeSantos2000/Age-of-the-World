@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="PolynesianLivestockPen">
+		<soundtype name="Select">
+			<soundset name="UI_Building_Economic"/>
+		</soundtype>
+		<soundtype name="SelectSecondary">
+			<soundset name="UI_Select_Building_Polynesian_Livestock_Pen"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="BuildingDestruction"/>
+		</soundtype>
+		<soundtype name="Creation">
+			<soundset name="UI_Select_Building_Polynesian_Livestock_Pen"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>

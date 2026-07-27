@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<protounitsounddef>
+	<protounit name="TupiypMonitorLizard">
+		<soundtype name="Select">
+			<soundset name="KDragonSelect"/>
+		</soundtype>
+		<soundtype name="Grunt">
+			<soundset name="KDragonGrunt"/>
+		</soundtype>
+		<soundtype name="Death">
+			<soundset name="KDragonDeath"/>
+		</soundtype>
+		<soundtype name="Acknowledge">
+			<soundset name="KDragonMove"/>
+		</soundtype>
+	</protounit>
+</protounitsounddef>
