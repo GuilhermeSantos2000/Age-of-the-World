@@ -5,7 +5,7 @@
   <gatherpointunit>HomeCityGatherFlag</gatherpointunit>
   <visual>romanians\romanians_homecity.xml</visual>
   <watervisual>romanians\romanians_homecity_water.xml</watervisual>
-  <backgroundvisual>romanians\background\romanians_background.xml</backgroundvisual>
+  <backgroundvisual>romanians\romanians_background.xml</backgroundvisual>
 	<pathdata>russian\pathable_area_object.gr2</pathdata>
 	<camera>russian\russian_homecity_camera.cam</camera>
 	<widescreencamera>russian\russian_homecity_widescreencamera.cam</widescreencamera>
