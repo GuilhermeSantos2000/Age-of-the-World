@@ -110,7 +110,7 @@
 		<component>
 			trees
 			<assetreference type="CompositeModel">
-				<file>homecity\armenians\trees</file>
+				<file>homecity\romanians\trees</file>
 			</assetreference>
 		</component>
 		<anim>
@@ -207,7 +207,7 @@
 			backtrees
 			<notshadowcaster/>
 			<assetreference type="CompositeModel">
-				<file>homecity\armenians\backtrees</file>
+				<file>homecity\romanians\backtrees</file>
 			</assetreference>
 		</component>
 		<anim>
