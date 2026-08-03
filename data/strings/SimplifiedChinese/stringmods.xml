@@ -429,10 +429,10 @@
     <string _locid="599586">斯堪的纳维亚</string>
     <string _locid="599587" symbol="cStringCultureCherokee">切罗基人</string>
     <string _locid="599588" symbol="cStringCultureRapaNuy">大拉帕人</string>
-    <string _locid="599592">10 村民和 3 大拉帕营地建造者\n \n神力：海上侦察 - 短暂地显露地图上所有船坞、船舶、鱼类和鲸类，船舶从鱼类和鲸类收集资源变快 200%。</string>
-    <string _locid="599593">7 村民和 2 大拉帕营地建造者\n \n神力：海上侦察 - 短暂地显露地图上所有船坞、船舶、鱼类和鲸类，船舶从鱼类和鲸类收集资源变快 150%。</string>
-    <string _locid="599594">3 村民和 2 大拉帕营地建造者\n \n神力：海上侦察 - 短暂地显露地图上所有船坞、船舶、鱼类和鲸类，船舶从鱼类和鲸类收集资源变快 100%。</string>
-    <string _locid="599595">2 村民和 1 大拉帕营地建造者\n \n神力：海上侦察 - 短暂地显露地图上所有船坞、船舶、鱼类和鲸类，船舶从鱼类和鲸类收集资源变快 50%。</string>
+    <string _locid="599592">10 村民和 3 大拉帕营地建造者\n \n神力：海上侦察 - 短暂地显露地图上所有船坞、船舶和水上宝藏守护者，船舶从鱼类和鲸类收集资源短暂地变快 200%。</string>
+    <string _locid="599593">7 村民和 2 大拉帕营地建造者\n \n神力：海上侦察 - 短暂地显露地图上所有船坞、船舶和水上宝藏守护者，船舶从鱼类和鲸类收集资源短暂地变快 150%。</string>
+    <string _locid="599594">3 村民和 2 大拉帕营地建造者\n \n神力：海上侦察 - 短暂地显露地图上所有船坞、船舶和水上宝藏守护者，船舶从鱼类和鲸类收集资源短暂地变快 100%。</string>
+    <string _locid="599595">2 村民和 1 大拉帕营地建造者\n \n神力：海上侦察 - 短暂地显露地图上所有船坞、船舶和水上宝藏守护者，船舶从鱼类和鲸类收集资源短暂地变快 50%。</string>
     <string _locid="599596">15 黑曜石弓兵\n \n神力：创造之佑 - 短暂地使陆地军事单位训练时间降低 60%。</string>
     <string _locid="599597">10 黑曜石弓兵\n \n神力：创造之佑 - 短暂地使陆地军事单位训练时间降低 45%。</string>
     <string _locid="599598">6 黑曜石弓兵\n \n神力：创造之佑 - 短暂地使陆地军事单位训练时间降低 35%。</string>
@@ -641,7 +641,7 @@
 	<string _locid="599821">西式市集，加勒比人可在此出售食物和木材换取黄金，以及训练早期经济改良。</string>
 	<string _locid="599822">无限的木材来源。收集者上限 10。</string>
 	<string _locid="599823">骑马的巴克尼尔海盗，拥有强大的短距攻击能力。</string>
-	<string _locid="599824">沉船残骸，载有海盗发现的珍宝，可以从中收集钱币。收集者上限 10。</string>
+	<string _locid="599824">船舶残骸，载有海盗发现的珍宝，可以从中收集钱币。收集者上限 10。</string>
 	<string _locid="599825">缓慢、无限的食物来源。收集者上限 5。</string>
 	<string _locid="599827">远距骑兵，来自和海盗结盟并参与劫掠的加勒比部族。擅于对付骑兵。</string>
 	<string _locid="599828">海盗远距重步兵，拥有较高的生命值和可观的攻击力。</string>
@@ -656,13 +656,13 @@
 	<string _locid="599868">越橘果园</string>
 	<string _locid="599869">加勒比树园</string>
 	<string _locid="599870">黑市</string>
-	<string _locid="599871">雇佣兵马厩</string>
+	<string _locid="599871">走私犯畜栏</string>
 	<string _locid="599872">骑乘巴克尼尔海盗</string>
 	<string _locid="599873">科塞尔海盗</string>
 	<string _locid="599874">海盗步枪兵</string>
 	<string _locid="599875">巴克尼尔海盗</string>
 	<string _locid="599876">攻坚作坊</string>
-	<string _locid="599877">驻防地</string>
+	<string _locid="599877">海盗营地</string>
 	<string _locid="599879">炮械铸造厂</string>
 	<string _locid="599880">市集</string>
 	<string _locid="599881">摩洛哥贸易路线</string>
@@ -772,19 +772,19 @@
         <string _locid="599990">亡命徒的聚会去处。</string>
         <string _locid="599991">酒店，使用反转的船身建造而成。训练心术不正的亡命徒和雇佣兵，持续产出木材而非钱币。</string>
         <string _locid="599992">传奇海盗堡垒。</string>
-        <string _locid="599993">传奇海盗堡垒，拥有强大的防卫能力，可以提供先进改良</string>
+        <string _locid="599993">传奇海盗堡垒，拥有强大的防卫能力，可以提供先进改良。邻近避风港时伤害力提升，同时避风港生产能力提升。</string>
         <string _locid="599994">海盗村民。</string>
         <string _locid="599995">成本高昂而效率可观的海盗定居者。</string>
         <string _locid="599996">探险家猴子。船长的忠实伙伴。</string>
         <string _locid="599997">探险家猴子</string>
         <string _locid="599998" symbol="cStringCivNamePirates">加勒比海盗</string>
-        <string _locid="599999" symbol="cStringCivRolloverPirates">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;传奇亡命徒\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过跟随船长掠袭进入新时代，可以在战利品营地解锁新战利品。进入殖民时代后可以获得黄金建筑，常规采矿升级对其有效。村民是船员，工作效率较高，尤其擅于收集黄金，不过黄金成本较高。十分依赖黄金，对食物需求较低。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n巴克尼尔海盗、海盗步枪兵、科塞尔海盗、猎鹰驯服者、白虎、骑乘巴克尼尔、加勒比骑手、海盗铳手、船用火炮、盗获火箭、海上臼炮、海盗双体船、私掠船、珍宝船、火船、海盗加莱翁船、海盗弗勒伊特船、雇佣战船。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n海盗住地、黑市、战利品营地、瞭望塔楼、驻防地、雇佣兵马厩、攻坚作坊、武器仓库、沉没珍宝船、船壳酒店、加勒比树园、烤肉架。\n&lt;color=1.0, 1.0, 0.0&gt;特有要塞：&lt;/color&gt;\n托尔图加堡\n\n17 世纪，众多私掠者（Buccaneer）生活在加勒比海（Caribbean Sea）的伊斯帕尼奥拉岛（Hispaniola）和旁边形似乌龟的托尔图加岛（Tortuga）。当时加勒比海诸岛如牙买加（Jamaica）的管治者会雇佣这些私掠者袭击西班牙人（Spanish）的珍宝船以及港口。尽管早期的劫掠通常是以这种有官方认可的形式展开，但是这些私掠者陆续不受控制，最终所有运载价值可观的货物的船只都成为了他们的目标，完全不理会船只是否属于敌国。此时，私掠者成为了真正的海盗。</string>
+        <string _locid="599999" symbol="cStringCivRolloverPirates">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;传奇亡命徒\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过跟随船长掠袭进入新时代，可以在战利品营地解锁新战利品。进入殖民时代后可以获得黄金建筑，常规采矿升级对其有效。村民是船员，工作效率较高，尤其擅于收集黄金，不过黄金成本较高。十分依赖黄金，对食物需求较低。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n巴克尼尔海盗、海盗步枪兵、科塞尔海盗、猎鹰驯服者、白虎、骑乘巴克尼尔、加勒比骑手、海盗铳手、船用火炮、盗获火箭、海上臼炮、海盗双体船、私掠船、珍宝船、火船、海盗加莱翁船、海盗弗勒伊特船、雇佣战船。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n海盗住地、黑市、避风港、战利品营地、瞭望塔楼、海盗营地、走私者畜栏、攻坚作坊、武器仓库、珍宝船残骸、船壳酒店、加勒比树园、烤肉架。\n&lt;color=1.0, 1.0, 0.0&gt;特有要塞：&lt;/color&gt;\n岸防堡垒\n\n17 世纪，众多私掠者（Buccaneer）生活在加勒比海（Caribbean Sea）的伊斯帕尼奥拉岛（Hispaniola）和旁边形似乌龟的托尔图加岛（Tortuga）。当时加勒比海诸岛如牙买加（Jamaica）的管治者会雇佣这些私掠者袭击西班牙人（Spanish）的珍宝船以及港口。尽管早期的劫掠通常是以这种有官方认可的形式展开，但是这些私掠者陆续不受控制，最终所有运载价值可观的货物的船只都成为了他们的目标，完全不理会船只是否属于敌国。此时，私掠者成为了真正的海盗。</string>
 	<string _locid="600000">营地厨房</string>
-	<string _locid="600001">沉没珍宝船</string>
+	<string _locid="600001">珍宝船残骸</string>
 	<string _locid="600002">海盗住地</string>
 	<string _locid="600003">探险家猴子</string>
 	<string _locid="600004">船员</string>
-	<string _locid="600005">托尔图加堡</string>
+	<string _locid="600005">岸防堡垒</string>
 	<string _locid="600006">船壳酒店</string>
 	<string _locid="600007">加勒比骑手</string>
 	<string _locid="600009">海盗双体船</string>
@@ -1329,7 +1329,7 @@
 		<string _locid="600605">亚马孙再生仪式</string>
 		<string _locid="600606">举行【亚马孙再生仪式】从而持续生成随机树木。</string>
 		<string _locid="600607">你的村民正在举行【亚马孙再生仪式】从而持续生成树木。\n当前效果：\n{danceDescription}</string>
-		<string _locid="600608">海盗造船厂</string>
+		<string _locid="600608">避风港</string>
         <string _locid="600609">海盗特有船坞，拥有对船舶攻击，可以停泊珍宝船从而产出黄金。</string>
 		<string _locid="600610">绿玉米仪式</string>
 		<string _locid="600611">举行【绿玉米仪式】从而持续产生食物。</string>
@@ -3570,7 +3570,7 @@
 		<string _locid="602879">纽曼·海恩斯·克兰顿，绰号“老人”，带领大批名为“牛仔”的亡命徒游走于墨西哥边境，四处偷牛、劫车、伏击赶畜者和杀人。</string>
 		<string _locid="602880">市镇厅</string>
 		<string _locid="602881">四二酒馆</string>
-		<string _locid="602882">牛仔图书馆</string>
+		<string _locid="602882">城镇广场</string>
 		<string _locid="602883">杂货店</string>
 		<string _locid="602884">留铜旅店</string>
 		<string _locid="602885">6 猎枪手/猎枪骑手</string>
@@ -4222,7 +4222,7 @@
 		<string _locid="603533">罗盘导航</string>
         <string _locid="603534">船舶移动变快，可视范围变大。</string>
 		<string _locid="603535">淘金热</string>
-        <string _locid="603536">每一沉没珍宝船瞬间生成巨大钱币资源箱。</string>
+        <string _locid="603536">每一珍宝船残骸瞬间生成巨大钱币资源箱。</string>
 		<string _locid="603537">补给收集</string>
         <string _locid="603538">海盗医生在战利品营地效率增强。</string>
         <string _locid="603539">就连海里的动物也追随海盗！运送 5 大白鲨，可以在船坞获得大白鲨。</string>
@@ -5750,13 +5750,13 @@
         <string _locid="605070">配置所有凯巴尔市集产出木材。</string>
         <string _locid="605071">凯巴尔市集正在产出木材。</string>
         <string _locid="605072" symbol="cStringCivNameComanche">科曼切人</string>
-        <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以从家乡城市运送大量被囚定居者，在铁路工作站点研究大按钮科技后可以在炮械铸造厂获得投掷炸药的铁路工人。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n征战飞鹰、夸哈迪弓手、纳伊尚步枪兵、快针、食狗者枪骑兵、食蜜者、驭风骑手、生皮盾手。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n马兵营地。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n河狸仪式、鹰舞仪式\n\n科曼切人（Comanche）是居住在当今合众国（United States）南部平原的原住民。他们曾经和西班牙人（Spanish）、墨西哥人（Mexican）以及美利坚人（American）的军队爆发多次冲突，当中既有掠袭墨西哥（Mexico）的远征也有谋求自保的防守战。科曼切人誓死捍卫家园科曼切里亚（Comancheria），他们的英勇善战的一面给世人留下了深刻印象。</string>
+        <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以从家乡城市运送大量被囚定居者，在铁路工作站点研究大按钮科技后可以在炮械铸造厂获得投掷炸药的铁路工人。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n征战飞鹰、夸哈迪弓手、纳伊尚步枪兵、快针、食狗者枪骑兵、食蜜者、驭风骑手、生皮盾手、药师帽马。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n马兵营地、牧圈。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n河狸仪式、鹰舞仪式\n\n科曼切人（Comanche）是居住在当今合众国（United States）南部平原的原住民。他们曾经和西班牙人（Spanish）、墨西哥人（Mexican）以及美利坚人（American）的军队爆发多次冲突，当中既有掠袭墨西哥（Mexico）的远征也有谋求自保的防守战。科曼切人誓死捍卫家园科曼切里亚（Comancheria），他们的英勇善战的一面给世人留下了深刻印象。</string>
         <string _locid="605074">科曼切里亚</string>
         <string _locid="605075">夸纳·帕克</string>
         <string _locid="605076">夸纳·帕克是科曼切人的领袖，曾是夸哈迪人最后一任酋长。他曾经发起对抗白人的战争，阻止他们在德克萨斯东北部扩张。其后，夸纳·帕克成为了这片地区的重要原住民发言人以及和平时期领袖——这一职责持续了足足 30 年。</string>
         <string _locid="605077">XP 科曼切战酋</string>
         <string _locid="605078">马</string>
-        <string _locid="605079">无人骑乘的科曼切马匹。提升马兵营地产出效率，可以在仪式广场参与仪式。</string>
+        <string _locid="605079">无人骑乘的科曼切马匹。可以花费较低成本瞬间转变为任意科曼切骑兵单位。</string>
         <string _locid="605080">支援单位</string>
         <string _locid="605081">鲁道夫二世</string>
         <string _locid="605082">鲁道夫二世一生有过多个头衔，当中曾在 1575 至 1611 年间担任波希米亚的君主。他是一位神秘的领袖，痴迷于艺术和科学，被认为是文艺复兴的重要人物。</string>		
@@ -5873,7 +5873,7 @@
 		<string _locid="605193">你的村民正在举行【巫觋仪式】从而持续生成北极熊。\n当前效果：\n{danceDescription}</string>
 		<string _locid="605194">研究耕作升级，加快牲畜增肥，在周围免费建造作物耕地。提升邻近村民收集效率（每次进入新时代增强）。</string>
 		<string _locid="605195" symbol="cStringCivNameDanes">丹麦人</string>
-		<string _locid="605196" symbol="cStringCivRolloverDanes">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每次进入新时代开始一段全新的黄金时代，村民收集资源效率提升，同时收集资源时产出经验值。黄金时代效果会随着进入新时代而变强。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长戟兵（步卫兵）、工程兵（石勒苏益格工程兵）、胡萨尔骑兵（卫队胡萨尔骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n斯纳普哈内匪兵、工程兵、御前内卫、日特兰兵、炮舰、胡斯卡尔禁卫兵、庭勇。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n木板教堂、锚地、牛车。\n\n在北欧（Northern Europe）多场战争当中，丹麦人（Danes）都扮演着极为重要的角色，他们通常是与挪威（Norway）一同对抗瑞典人（Swedes）。拿破仑战争（Napoleonic Wars）期间，丹麦人则是在被不列颠人（British）攻击后选择与法兰西人（French）合作。</string>
+		<string _locid="605196" symbol="cStringCivRolloverDanes">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每次进入新时代开始一段全新的黄金时代，村民收集资源效率提升，同时收集资源时产出经验值。黄金时代效果会随着进入新时代而变强。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长戟兵（步卫兵）、工程兵（石勒苏益格工程兵）、胡萨尔骑兵（卫队胡萨尔骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n斯纳普哈内匪兵、工程兵、御前内卫、日德兰兵、炮舰、胡斯卡尔禁卫兵、庭勇。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n木板教堂、锚地、牛车。\n\n在北欧（Northern Europe）多场战争当中，丹麦人（Danes）都扮演着极为重要的角色，他们通常是与挪威（Norway）一同对抗瑞典人（Swedes）。拿破仑战争（Napoleonic Wars）期间，丹麦人则是在被不列颠人（British）攻击后选择与法兰西人（French）合作。</string>
 		<string _locid="605197" symbol="cStringCivNameRomanians">罗马尼亚人</string>
 		<string _locid="605198" symbol="cStringCivRolloverRomanians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n亡命徒类单位占用人口空间降低 1。马蒂拉农场可以同时提供两种资源。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（近卫长枪兵）、哈卡佩尔（熊城哈卡佩利塔）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n卡累利阿猎兵、卡累利阿矛兵、白卫兵、哈卡佩尔骑兵和芬兰骑手。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n雇佣兵旅舍、萨米驯鹿农场、芬兰船坞、马蒂拉农场、越橘果园（家乡城市）。\n\n在很长一段时间里，芬兰人（Finnish）和瑞典人（Swedes）的历史难以分开，芬兰人常常以雇佣兵的身份出现在瑞典人的军队之中。后来，芬兰人被俄罗斯人（Russian）征服，不久前才通过抗争获得独立。</string>
 		<string _locid="605199">哥本哈根</string>
@@ -6395,10 +6395,10 @@
 		<string _locid="605715">转变为圭查矛兵。</string>
 		<string _locid="605716">转变为圭查投石兵</string>
 		<string _locid="605717">转变为另一单位</string>
-		<string _locid="605718">圭查疾行兵——移动迅速的战士，配备棍锤。可以轻易脱离战斗。擅于对付散兵和炮械。</string>
-		<string _locid="605719">圭查吹管手——远距步兵，使用吹管。发射带毒飞镖，造成持续伤害。</string>
-		<string _locid="605720">圭查矛兵——重步兵，配备长矛。擅于对付骑兵和建筑。</string>
-		<string _locid="605721">圭查投石兵——远距战士，投掷流星索造成区域效果。流星索可以减慢敌人。擅于对付骑兵。</string>
+		<string _locid="605718">60 钱币成本——圭查疾行兵：移动迅速的战士，配备棍锤。可以轻易脱离战斗。擅于对付散兵和炮械。</string>
+		<string _locid="605719">65 钱币成本——圭查吹管手：远距步兵，使用吹管。发射带毒飞镖，造成持续伤害。</string>
+		<string _locid="605720">65 铅笔成本——圭查矛兵：重步兵，配备长矛。擅于对付骑兵和建筑。</string>
+		<string _locid="605721">70 钱币成本——圭查投石兵：远距战士，投掷流星索造成区域效果。流星索可以减慢敌人。擅于对付骑兵。</string>
 		<string _locid="605722">通用步兵</string>
 		<string _locid="605723">金饰筏</string>
 		<string _locid="605724">SHP 金饰筏</string>
@@ -6559,8 +6559,8 @@
 		<string _locid="605879">建造和升级渔船和战船。维修邻近船舶。降低临近敌方船舶速度。</string>
 		<string _locid="605880">白虎群</string>
 		<string _locid="605881">友好的白虎，在营地中穿梭。</string>
-		<string _locid="605882">炮舰</string>
-		<string _locid="605883">SHP 炮舰</string>
+		<string _locid="605882">炮艇</string>
+		<string _locid="605883">SHP 炮艇</string>
 		<string _locid="605884">小而灵活的船舶，可以远距离攻击其他船舶和建筑。</string>
 		<string _locid="605885">炮舰。丹麦人特有船舶</string>
 		<string _locid="605886">斯纳普哈内匪兵</string>
@@ -6571,7 +6571,7 @@
 		<string _locid="605891">御前内卫</string>
 		<string _locid="605892">御用散兵。可以通过晋升提升攻击力和攻击可及范围，集群行动时生命力提升。</string>
 		<string _locid="605893">御用步兵</string>
-		<string _locid="605894">日特兰兵</string>
+		<string _locid="605894">日德兰兵</string>
 		<string _locid="605895">远距骑兵，造成范围较小的区域伤害。擅于对付骑兵。</string>
 		<string _locid="605896">埃斯平戈尔排筒</string>
 		<string _locid="605897">炮械，一次射出多枚弹丸。对付步兵强于对付建筑。</string>
@@ -6604,10 +6604,10 @@
 		<string _locid="605924">帝国卫队胡萨尔骑兵</string>
 		<string _locid="605925">卫队胡萨尔骑兵攻击力和生命值提升。</string>
 		<string _locid="605926">胡萨尔骑兵攻击力和生命值提升，获得护盾光环。</string>
-		<string _locid="605927">骨干御用日特兰兵</string>
-		<string _locid="605928">卫队御用日特兰兵</string>
-		<string _locid="605929">帝国御用日特兰兵</string>
-		<string _locid="605930">御用日特兰兵攻击力和生命值提升。</string>
+		<string _locid="605927">骨干御用日德兰兵</string>
+		<string _locid="605928">卫队御用日德兰兵</string>
+		<string _locid="605929">帝国御用日德兰兵</string>
+		<string _locid="605930">御用日德兰兵攻击力和生命值提升。</string>
 		<string _locid="605931">卫队埃斯平戈尔排筒</string>
 		<string _locid="605932">帝国埃斯平戈尔排筒</string>
 		<string _locid="605933">埃斯平戈尔排筒攻击力和生命值提升。</string>
@@ -6644,11 +6644,11 @@
 		<string _locid="605964">10 工程兵</string>
 		<string _locid="605965">12 御前内卫</string>
 		<string _locid="605966">8 御前内卫</string>
-		<string _locid="605967">4 日特兰兵</string>
-		<string _locid="605968">日特兰团</string>
-		<string _locid="605969">运送 6 日特兰兵，日特兰兵训练时间降低。</string>
-		<string _locid="605970">5 日特兰兵</string>
-		<string _locid="605971">8 日特兰兵</string>
+		<string _locid="605967">4 日德兰兵</string>
+		<string _locid="605968">日德兰团</string>
+		<string _locid="605969">运送 6 日德兰兵，日德兰兵训练时间降低。</string>
+		<string _locid="605970">5 日德兰兵</string>
+		<string _locid="605971">8 日德兰兵</string>
 		<string _locid="605972">3 埃斯平戈尔排筒</string>
 		<string _locid="605973">5 埃斯平戈尔排筒</string>
 		<string _locid="605974">连发步枪</string>
@@ -6783,6 +6783,16 @@
 		<string _locid="606103">村民收集木材和浆果变快。</string>
 		<string _locid="606104">贝壳诱饵</string>
 		<string _locid="606105">波利尼西亚战船捕鱼能力提升。</string>
+		<string _locid="606106">掠袭后重新见到你的船长！</string>
+		<string _locid="606107">你的船长在家乡城市集结点重新出现。</string>
+		<string _locid="606108">掠袭后重新见到你的领头骑手！</string>
+		<string _locid="606109">你的领头骑手在家乡城市集结点重新出现。</string>
+		<string _locid="606110">牧圈</string>
+		<string _locid="606111">缓慢生成马匹，马匹可以免费瞬间转变为骑兵单位。</string>
+		<string _locid="606112">特殊建筑</string>
+		<string _locid="606113">马兵营地</string>
+		<string _locid="606114">支持 15 人口，训练和升级骑兵。</string>
+		<string _locid="606115">支持 15 人口，训练骑兵。</string>
 		
 	
 </Language>
