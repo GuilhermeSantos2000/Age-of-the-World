@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\tupi_clubman\textures\Borduna_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\tupi_clubman\textures\Borduna_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\tupi_clubman\textures\Borduna_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\tupi_clubman\textures\Borduna_age3_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

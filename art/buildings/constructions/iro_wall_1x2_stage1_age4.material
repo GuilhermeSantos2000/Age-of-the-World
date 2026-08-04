@@ -1,0 +1,36 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_civs/wall/textures/wall_wicker_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_civs/wall/textures/wall_wicker_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_civs/wall/textures/wall_wicker_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/native_civs/wall/textures/wall_wicker_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings/native_civs/wall/textures/wall_wicker_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_civs/wall/textures/wall_wicker_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_civs/wall/textures/wall_wicker_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/native_civs/wall/textures/wall_wicker_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings/native_civs/wall/textures/wall_wicker_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_civs/wall/textures/wall_wicker_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_civs/wall/textures/wall_wicker_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/native_civs/wall/textures/wall_wicker_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

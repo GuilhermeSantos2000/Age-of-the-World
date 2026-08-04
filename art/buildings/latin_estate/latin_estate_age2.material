@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\latin_estate\textures\latin_estate_Age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\latin_estate\textures\latin_estate_Age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\latin_estate\textures\latin_estate_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\latin_estate\textures\latin_estate_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

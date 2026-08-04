@@ -1,0 +1,34 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\gifts\textures\gifts_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\gifts\textures\gifts_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\gifts\textures\gifts_mata_masks">
+      </texture>
+      <texture name="Emissive" override="buildings\props_colony\gifts\textures\gifts_mata_basecolor">
+      </texture>
+      <float name="EmissiveIntensity" override="0.1000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matB">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\props_treasure\atlas\props_treasure_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\props_treasure\atlas\props_treasure_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\props_treasure\atlas\props_treasure_masks">
+      </texture>
+      <texture name="Emissive" override="homecity\home_city_props\props_additional\props_treasure\atlas\props_treasure_basecolor">
+      </texture>
+      <float name="EmissiveIntensity" override="0.1000">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,44 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\zulu_musket_warrior\textures\zulu_musket_warrior_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\zulu_musket_warrior\textures\zulu_musket_warrior_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\zulu_musket_warrior\textures\zulu_musket_warrior_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\zulu_musket_warrior\textures\zulu_musket_warrior_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\zulu_accessories\textures\zulu_accessories_age3_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\zulu_accessories\textures\zulu_accessories_matb_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\zulu_accessories\textures\zulu_accessories_matb_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\zulu_accessories\textures\zulu_accessories_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\africans\ethiopians\oromo\textures\oromo_rider_age4_hat_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\africans\ethiopians\oromo\textures\oromo_rider_age4_hat_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\africans\ethiopians\oromo\textures\oromo_rider_age4_hat_mata_masks">
+      </texture>
+      <texture name="Details" override="units\africans\ethiopians\oromo\textures\oromo_rider_age4_hat_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

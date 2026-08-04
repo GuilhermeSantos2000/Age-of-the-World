@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\yoruba_eso_rider\textures\yoruba_rider_shield_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\natives\yoruba_cavalry\textures\yoruba_rider_shield_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\africans\natives\yoruba_cavalry\textures\yoruba_rider_shield_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\yoruba_eso_rider\textures\yoruba_rider_shield_age2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

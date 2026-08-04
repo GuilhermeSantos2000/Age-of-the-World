@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/spc/barbary_spearman/textures/barbary_spearman_age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/spc/barbary_spearman/textures/barbary_spearman_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units/spc/barbary_spearman/textures/barbary_spearman_matA_Masks">
+      </texture>
+      <texture name="Details" override="units/spc/barbary_spearman/textures/barbary_spearman_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\africans\natives\berber_nomad\textures\male_nomad_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\natives\berber_nomad\textures\male_nomad_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\africans\natives\berber_nomad\textures\male_nomad_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\barbary_spearman\textures\barbary_spearman_age4_hat_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

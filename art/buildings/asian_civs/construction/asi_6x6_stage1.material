@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\asian_scaffolding\asian_scaffolding_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\asian_scaffolding\asian_scaffolding_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\asian_scaffolding\asian_scaffolding_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\asian_accessories01\asian_accessories01_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\asian_accessories01\asian_accessories01_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\asian_accessories01\asian_accessories01_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

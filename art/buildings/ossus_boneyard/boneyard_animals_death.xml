@@ -1,0 +1,10 @@
+<animfile>
+  <definebone>bone_jaguar</definebone>
+  <definebone>bone_cougar</definebone>
+  <definebone>bone_wolf</definebone>
+  <attachment>wolf<include>buildings\ossus_boneyard\white_wolf_death.xml</include></attachment>
+  <attachment>cougar<include>buildings\ossus_boneyard\white_cougar_death.xml</include></attachment>
+  <attachment>jaguar<include>buildings\ossus_boneyard\white_jaguar_death.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\ossus_boneyard\attachment_Model</file></assetreference><attach a="wolf" frombone="MASTER" tobone="bone_wolf" syncanims="0"></attach><attach a="cougar" frombone="MASTER" tobone="bone_cougar" syncanims="0"></attach><attach a="jaguar" frombone="MASTER" tobone="bone_jaguar" syncanims="0"></attach></component>
+  <anim>Death<component>attachment</component></anim>
+</animfile>

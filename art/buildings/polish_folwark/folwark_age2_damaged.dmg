@@ -1,0 +1,56 @@
+<damagetemplate>
+  <model name="buildings\polish_folwark\folwark_age2_damaged">
+    <impactpoint name="bone_impact00" bone="bone_impact00" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris00" bone="debris00" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact01" bone="bone_impact01" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris01" bone="debris01" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact02" bone="bone_impact02" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris02" bone="debris02" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact03" bone="bone_impact03" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris03" bone="debris03" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact04" bone="bone_impact04" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris04" bone="debris04" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact05" bone="bone_impact05" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris05" bone="debris05" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact06" bone="bone_impact06" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris06" bone="debris06" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact07" bone="bone_impact07" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris07" bone="debris07" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact08" bone="bone_impact08" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris08" bone="debris08" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact09" bone="bone_impact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris09" bone="debris09" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact10" bone="bone_impact10" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris10" bone="debris10" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact11" bone="bone_impact11" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris11" bone="debris11" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="bone_impact12" bone="bone_impact12" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris12" bone="debris12" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+  </model>
+</damagetemplate>

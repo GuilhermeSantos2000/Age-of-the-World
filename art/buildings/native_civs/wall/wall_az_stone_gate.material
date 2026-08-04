@@ -1,0 +1,24 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\wall\textures\wall_az_stone_gate_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\wall\textures\wall_az_stone_gate_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\wall\textures\wall_az_stone_gate_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings/wall/mayan_walls/textures/Mayan_gate_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/wall/mayan_walls/textures/Mayan_gate_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/wall/mayan_walls/textures/Mayan_gate_matA_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/wall/mayan_walls/textures/Mayan_gate_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

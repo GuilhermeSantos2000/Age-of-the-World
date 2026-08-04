@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\lakota\club_warrior\textures\club_warrior_3_club_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\lakota\club_warrior\textures\club_warrior_3_club_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\lakota\club_warrior\textures\club_warrior_3_club_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

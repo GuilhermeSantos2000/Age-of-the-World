@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\caucasus\textures\Caucasian_Dock_Age2_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\caucasus\textures\Caucasian_Dock_Age2_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\caucasian_fortified_church\textures\Caucasian_Fortified_Church_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\latin\textures\Latin_Dock_Age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\latin\textures\Latin_Dock_Age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\latin\textures\Latin_Dock_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

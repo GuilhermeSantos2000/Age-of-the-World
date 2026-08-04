@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\jesuit_textures\jesuit_house_03_mata_age4_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\jesuit_textures\jesuit_house_03_mata_age4_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\jesuit_house_03\textures\jesuit_house_03_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\jesuit_textures\jesuit_house_03_mata_age4_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\jesuit_textures\jesuit_house_03_mata_age4_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\jesuit_house_03\textures\jesuit_house_03_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

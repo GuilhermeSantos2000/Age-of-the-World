@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\huron_rifleman\textures\huron_rifleman_torso_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\chayton\textures\chayton_white_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\spc\chayton\textures\chayton_white_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

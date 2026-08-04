@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_artillery_scrapyard\textures\Carib_Artillery_Scrapyard_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_artillery_scrapyard\textures\Carib_Artillery_Scrapyard_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_artillery_scrapyard\textures\Carib_Artillery_Scrapyard_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_wigwam\textures\wigwam_con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_wigwam\textures\wigwam_con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_wigwam\textures\wigwam_matA_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

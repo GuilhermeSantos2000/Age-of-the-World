@@ -1,0 +1,114 @@
+<tactics>
+  <action>
+    <name stringid="38118">BuildingAttack</name>
+    <type>Attack</type>
+    <rangedlogic>1</rangedlogic>
+    <maxrange>6</maxrange>
+    <rate type="LogicalTypeShipsAndBuildings">1.0 </rate>
+    <attackaction>1</attackaction>
+    <speedboost>1</speedboost>
+    <anim>Raze_Attack</anim>
+    <idleanim>Raze_Idle</idleanim>
+    <impacteffect>effects\impacts\torch</impacteffect>
+    <projectile>TorchProjectile</projectile>
+  </action>
+  <action>
+    <name stringid="38134">HandAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <handlogic>1</handlogic>
+    <anim>HandAttack</anim>
+    <maxrange>2</maxrange>
+    <rate type="Military">1.0 </rate>
+    <rate type="Economic">1.0 </rate>
+    <rate type="Guardian">1.0 </rate>
+    <rate type="Herdable">1.0 </rate>
+    <impacteffect>effects\impacts\melee</impacteffect>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnVillagersAge1</name>
+    <type>Maintain</type>
+    <rate type="deSettlerAfrican">1.0</rate>
+    <maintaintrainpoints>75.0000</maintaintrainpoints>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnVillagersAge2</name>
+    <type>Maintain</type>
+    <rate type="deSettlerAfrican">1.0</rate>
+    <maintaintrainpoints>62.5000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnVillagersAge3</name>
+    <type>Maintain</type>
+    <rate type="deSettlerAfrican">1.0</rate>
+    <maintaintrainpoints>50.0000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnVillagersAge4</name>
+    <type>Maintain</type>
+    <rate type="deSettlerAfrican">1.0</rate>
+    <maintaintrainpoints>37.5000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnVillagersAge5</name>
+    <type>Maintain</type>
+    <rate type="deSettlerAfrican">1.0</rate>
+    <maintaintrainpoints>25.0000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnAssegais</name>
+    <type>Maintain</type>
+    <rate type="ZuluAssegai">1.0</rate>
+    <maintaintrainpoints>60.0000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnImpis</name>
+    <type>Maintain</type>
+    <rate type="ZuluImpi">1.0</rate>
+    <maintaintrainpoints>70.0000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnMusketWarriors</name>
+    <type>Maintain</type>
+    <rate type="ZuluMusketWarrior">1.0</rate>
+    <maintaintrainpoints>84.0000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnIbuthos</name>
+    <type>Maintain</type>
+    <rate type="ZuluIbutho">1.0</rate>
+    <maintaintrainpoints>80.0000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68971">MatriarchSpawnFireSpears</name>
+    <type>Maintain</type>
+    <rate type="ZuluFireSpear">1.0</rate>
+    <maintaintrainpoints>60.0000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <tactic>MatriarchSpawnVillagers<speedmodifier>1.0</speedmodifier><action priority="100">BuildingAttack</action><action priority="25">HandAttack</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><action>MatriarchSpawnVillagersAge5</action><action>MatriarchSpawnVillagersAge4</action><action>MatriarchSpawnVillagersAge3</action><action>MatriarchSpawnVillagersAge2</action><action>MatriarchSpawnVillagersAge1</action><transition><tactic>MatriarchSpawnAssegais</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnImpis</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnMusketWarriors</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnIbuthos</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnFireSpears</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>MatriarchSpawnAssegais<speedmodifier>1.0</speedmodifier><action priority="100">BuildingAttack</action><action priority="25">HandAttack</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><action>MatriarchSpawnAssegais</action><transition><tactic>MatriarchSpawnVillagers</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnImpis</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnMusketWarriors</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnIbuthos</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnFireSpears</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>MatriarchSpawnImpis<speedmodifier>1.0</speedmodifier><action priority="100">BuildingAttack</action><action priority="25">HandAttack</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><action>MatriarchSpawnImpis</action><transition><tactic>MatriarchSpawnVillagers</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnAssegais</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnMusketWarriors</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnIbuthos</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnFireSpears</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>MatriarchSpawnMusketWarriors<speedmodifier>1.0</speedmodifier><action priority="100">BuildingAttack</action><action priority="25">HandAttack</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><action>MatriarchSpawnMusketWarriors</action><transition><tactic>MatriarchSpawnVillagers</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnAssegais</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnImpis</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnIbuthos</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnFireSpears</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>MatriarchSpawnIbuthos<speedmodifier>1.0</speedmodifier><action priority="100">BuildingAttack</action><action priority="25">HandAttack</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><action>MatriarchSpawnIbuthos</action><transition><tactic>MatriarchSpawnVillagers</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnAssegais</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnImpis</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnMusketWarriors</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnFireSpears</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>MatriarchSpawnFireSpears<speedmodifier>1.0</speedmodifier><action priority="100">BuildingAttack</action><action priority="25">HandAttack</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><action>MatriarchSpawnFireSpears</action><transition><tactic>MatriarchSpawnVillagers</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnAssegais</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnImpis</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnMusketWarriors</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MatriarchSpawnIbuthos</tactic><length>2</length><exit>1</exit></transition></tactic>
+</tactics>

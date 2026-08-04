@@ -1,0 +1,29 @@
+<tactics>
+  <action>
+    <name stringid="38134">HandAttack</name>
+    <type>HandAttack</type>
+    <maxrange>1.0</maxrange>
+    <rate type="Unit">1.0 </rate>
+    <attackaction>1</attackaction>
+    <handlogic>1</handlogic>
+    <anim>Attack</anim>
+    <impacteffect>effects\impacts\melee</impacteffect>
+  </action>
+  <action>
+    <name stringid="69155">Heal</name>
+    <type>Heal</type>
+    <maxrange>12</maxrange>
+    <rate type="LogicalTypeHealed">10.0 </rate>
+    <anim>Heal</anim>
+  </action>
+  <action>
+    <name stringid="69155">HealNonIdle</name>
+    <type>Heal</type>
+    <active>0</active>
+    <maxrange>12</maxrange>
+    <healnonidle>1</healnonidle>
+    <rate type="LogicalTypeHealed">10.0</rate>
+    <anim>Heal</anim>
+  </action>
+  <tactic>Normal<action priority="100">HealNonIdle</action><action priority="95">Heal</action><action>HandAttack</action><attacktype>LogicalTypeHandUnitsAttack</attacktype><runaway>1</runaway><autoretarget>1</autoretarget></tactic>
+</tactics>

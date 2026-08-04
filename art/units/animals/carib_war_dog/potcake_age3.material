@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\animals\carib_war_dog\textures\potcake_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\wardogs\wardog1\textures\wardog1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\wardogs\wardog1\textures\wardog1_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\wardogs\wardog1\textures\wardog1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\animals\carib_war_dog\textures\potcake_collar_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\carib_war_dog\textures\potcake_collar_age3_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\carib_war_dog\textures\potcake_collar_age3_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

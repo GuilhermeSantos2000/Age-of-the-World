@@ -1,0 +1,71 @@
+<tactics>
+  <action>
+    <name stringid="38133">RangedAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <anim>RangedAttack</anim>
+    <accuracy>1</accuracy>
+    <aimbonus>0</aimbonus>
+    <maxspread>35</maxspread>
+    <spreadfactor>100</spreadfactor>
+    <trackrating>100</trackrating>
+    <scalebycontainedunittype>
+      <rate type="Military">0.101</rate>
+    </scalebycontainedunittype>
+    <damagefactorcap>3.5</damagefactorcap>
+    <projectile>ArrowFlaming</projectile>
+    <impacteffect>effects\impacts\torch</impacteffect>
+    <perfectaccuracy>1</perfectaccuracy>
+    <rate type="Unit">1.0 </rate>
+    <throw>1</throw>
+    <instantballistics>0</instantballistics>
+  </action>
+  <action>
+    <name stringid="38121">AntiShipAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <anim>RangedAttack</anim>
+    <maxheight>0</maxheight>
+    <accuracy>1.0</accuracy>
+    <aimbonus>0</aimbonus>
+    <maxspread>8</maxspread>
+    <spreadfactor>0.40</spreadfactor>
+    <trackrating>12</trackrating>
+    <unintentionaldamagemultiplier>0.7</unintentionaldamagemultiplier>
+    <projectile>ArrowFlaming</projectile>
+    <impacteffect>effects\impacts\torch</impacteffect>
+    <perfectaccuracy>1</perfectaccuracy>
+    <rate type="AbstractWarship">1.0 </rate>
+  </action>
+  <action>
+    <name stringid="48954">UniversityAutoGatherBonus</name>
+    <type>AutoRangedModify</type>
+    <maxrange>30</maxrange>
+    <modifyprotoid>deUniversity</modifyprotoid>
+    <persistent>1</persistent>
+    <singleunit>1</singleunit>
+    <nostack>1</nostack>
+    <modifytype>AutoGatherAbsolute</modifytype>
+    <modifyamount>0.75</modifyamount>
+  </action>
+  <action>
+    <name stringid="69158">SpawnMaigadi</name>
+    <type>Spawn</type>
+    <rate type="deMaigadi">1.0 </rate>
+    <singleuse>1</singleuse>
+    <animationrate>1</animationrate>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="69776">SpawnFoundryWagonOnce</name>
+    <type>Spawn</type>
+    <rate type="deArtilleryFoundryWagon">1</rate>
+    <active>1</active>
+    <persistent>0</persistent>
+    <singleuse>1</singleuse>
+  </action>
+  <tactic>Normal<attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><action priority="100">AntiShipAttack</action><action priority="75">RangedAttack</action><action>UniversityAutoGatherBonus</action><action>SpawnMaigadi</action></tactic>
+</tactics>

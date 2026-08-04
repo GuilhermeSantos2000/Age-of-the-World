@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\pirate_falcon_tamer\textures\falcon_tamer_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\pirates\textures\pirate_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\pirates\textures\pirate_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\pirate_falcon_tamer\textures\falcon_tamer_age3_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\pirate_falcon_tamer\textures\falcon_tamer_age3_hat_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\ethiopians\shotel_warrior\textures\shotel_warrior_lvl2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\africans\ethiopians\shotel_warrior\textures\shotel_warrior_lvl2_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

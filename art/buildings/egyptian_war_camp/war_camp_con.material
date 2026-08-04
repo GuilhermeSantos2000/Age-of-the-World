@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\egyptian_war_camp\textures\Egyptian_WarCamp_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\egyptian_war_camp\textures\Egyptian_WarCamp_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\egyptian_war_camp\textures\Egyptian_WarCamp_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

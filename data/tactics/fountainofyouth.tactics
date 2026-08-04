@@ -1,0 +1,14 @@
+<tactics>
+  <action>
+    <name stringid="112252">AreaHeal</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>LogicalTypeHealed</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifyamount>10</modifyamount>
+    <restricttoidleunits>1</restricttoidleunits>
+    <modelattachment>effects\areaheal.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Normal<action>AreaHeal</action></tactic>
+</tactics>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\ossus_great_cannon\textures\ossus_wagon_horse_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\villagers\covered_wagon\textures\covered_wagon_horse_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\villagers\covered_wagon\textures\covered_wagon_horse_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\covered_wagon\textures\covered_wagon_horse_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

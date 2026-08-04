@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>bone_sword</definebone>
+  <definebone>Bip01 Prop1</definebone>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\spc\stuart_black\stuart_black_spc</file></assetreference></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\range\idle_grenadier_A</file></assetreference><component>ModelComp</component></anim>
+</animfile>

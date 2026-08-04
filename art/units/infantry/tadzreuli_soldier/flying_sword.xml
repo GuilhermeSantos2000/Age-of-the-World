@@ -1,0 +1,5 @@
+<animfile>
+  <definebone>bone_sword</definebone>
+  <component>ModelComp<logic type="Tech"><none><assetreference type="GrannyModel"><file>units\infantry\tadzreuli_soldier\flying_sword_age2</file></assetreference></none><guardtadzreulisoldier><assetreference type="GrannyModel"><file>units\infantry\tadzreuli_soldier\flying_sword_age4</file></assetreference></guardtadzreulisoldier></logic></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>units\infantry\tadzreuli_soldier\flying_sword_anim</file></assetreference><component>ModelComp</component></anim>
+</animfile>

@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\zulu_granary_kraal\textures\Zulu_Granary_Kraal_mata_Damaged_V4_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\zulu_granary_kraal\textures\Zulu_Granary_Kraal_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\zulu_granary_kraal\textures\Zulu_Granary_Kraal_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\zulu_granary_kraal\textures\Zulu_Granary_Kraal_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\zulu_granary_kraal\textures\farm_mata_Damaged_V4_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

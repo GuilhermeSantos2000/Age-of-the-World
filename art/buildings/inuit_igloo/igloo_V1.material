@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/inuit_igloo/textures/Inuit_Igloo_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings/inuit_igloo/textures/Inuit_Igloo_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/inuit_igloo/textures/Inuit_Igloo_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/inuit_igloo/textures/Inuit_Igloo_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

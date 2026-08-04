@@ -1,0 +1,32 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_emissive">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\cooker\textures\cooker_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\cooker\textures\cooker_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\cooker\textures\cooker_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\cherokee_campfire\textures\campfire_matA_Details">
+      </texture>
+      <float name="EmissiveIntensity" override="5.0000">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

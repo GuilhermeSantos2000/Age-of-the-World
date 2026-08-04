@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\capitol\anglos\textures\anglos_capital_age3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\capitol\anglos\textures\anglos_capital_age3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\capitol\anglos\textures\anglos_capital_age3_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\capitol\west\age_3\textures\west_capital_age3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

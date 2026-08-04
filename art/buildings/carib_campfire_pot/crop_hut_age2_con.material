@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_wigwam\textures\wigwam_con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_wigwam\textures\wigwam_con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_wigwam\textures\wigwam_matA_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

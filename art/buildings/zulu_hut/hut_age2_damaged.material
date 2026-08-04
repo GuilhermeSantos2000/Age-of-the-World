@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\zulu_hut\textures\Zulu_Hut_Age2_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\zulu_hut\textures\Zulu_Hut_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\zulu_hut\textures\Zulu_Hut_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\zulu_hut\textures\Zulu_Hut_Age2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,31 @@
+<animfile>
+  <definebone>bone_plants1</definebone>
+  <definebone>bone_plants2</definebone>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_tree3</definebone>
+  <definebone>bone_tree4</definebone>
+  <definebone>bone_tree5</definebone>
+  <definebone>bone_tree6</definebone>
+  <definebone>bone_tree7</definebone>
+  <definebone>bone_tree8</definebone>
+  <definebone>bone_tree9</definebone>
+  <definebone>bone_tree10</definebone>
+  <attachment>gold<component>gold<assetreference type="CompositeModel"><file>buildings\african_civs\field\field_indigo</file></assetreference></component><anim>Idle<component>gold</component></anim></attachment>
+  <attachment>food<component>food<assetreference type="CompositeModel"><file>buildings\african_civs\field\field_teff</file></assetreference></component><anim>Idle<component>food</component></anim></attachment>
+  <attachment>tree<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_saharancypress_a</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <component>Food<assetreference type="GrannyModel"><file>buildings\egyptian_farm\plantsAttachment_Model</file></assetreference><attach a="food" frombone="MASTER" tobone="bone_plants1" syncanims="0"></attach><attach a="food" frombone="MASTER" tobone="bone_plants2" syncanims="0"></attach></component>
+  <component>Coin<assetreference type="GrannyModel"><file>buildings\egyptian_farm\plantsAttachment_Model</file></assetreference><attach a="gold" frombone="MASTER" tobone="bone_plants1" syncanims="0"></attach><attach a="gold" frombone="MASTER" tobone="bone_plants2" syncanims="0"></attach></component>
+  <component>Wood<assetreference type="GrannyModel"><file>buildings\egyptian_farm\treesAttachment_Model</file></assetreference><attach a="tree" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree10" syncanims="0"></attach></component>
+  <component>DeathFood<assetreference type="GrannyModel"><file>buildings\egyptian_farm\plantsAttachment_Model</file></assetreference><attach a="food" frombone="MASTER" tobone="bone_plants1" syncanims="0"></attach><attach a="food" frombone="MASTER" tobone="bone_plants2" syncanims="0"></attach></component>
+  <component>DeathCoin<assetreference type="GrannyModel"><file>buildings\egyptian_farm\plantsAttachment_Model</file></assetreference><attach a="gold" frombone="MASTER" tobone="bone_plants1" syncanims="0"></attach><attach a="gold" frombone="MASTER" tobone="bone_plants2" syncanims="0"></attach></component>
+  <component>DeathWood<assetreference type="GrannyModel"><file>buildings\egyptian_farm\treesAttachment_Model</file></assetreference><attach a="tree" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree10" syncanims="0"></attach></component>
+  <anim>Idle<component>Food</component></anim>
+  <anim>IdleFood<component>Food</component></anim>
+  <anim>IdleCoin<component>Coin</component></anim>
+  <anim>IdleWood<component>Wood</component></anim>
+  <anim>DeathFood<assetreference type="GrannyAnim"><file>buildings\egyptian_farm\plants_deathanim</file></assetreference><component>DeathFood</component></anim>
+  <anim>DeathCoin<assetreference type="GrannyAnim"><file>buildings\egyptian_farm\plants_deathanim</file></assetreference><component>DeathCoin</component></anim>
+  <anim>DeathWood<assetreference type="GrannyAnim"><file>buildings\egyptian_farm\trees_deathanim</file></assetreference><component>DeathWood</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file>buildings\egyptian_farm\plants_deathanim</file></assetreference><component>DeathFood</component></anim>
+</animfile>

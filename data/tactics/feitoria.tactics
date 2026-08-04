@@ -1,0 +1,105 @@
+<tactics>
+  <action>
+    <name stringid="38133">RangedAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <activeifcontainsunits>1</activeifcontainsunits>
+    <damagefactorcap>10</damagefactorcap>
+    <scalebycontainedunits>1</scalebycontainedunits>
+    <anim>RangedAttack</anim>
+    <maxheight>0</maxheight>
+    <accuracy>1.0</accuracy>
+    <aimbonus>0</aimbonus>
+    <maxspread>5</maxspread>
+    <spreadfactor>0.25</spreadfactor>
+    <trackrating>120</trackrating>
+    <unintentionaldamagemultiplier>0.7</unintentionaldamagemultiplier>
+    <projectile>InvisibleProjectile</projectile>
+    <impacteffect>effects\impacts\gun</impacteffect>
+    <rate type="Unit">1.0</rate>
+    <instantballistics>1</instantballistics>
+    <perfectaccuracy>1</perfectaccuracy>
+  </action>
+  <action>
+    <name stringid="38121">AntiShipAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <activeifcontainsunits>1</activeifcontainsunits>
+    <damagefactorcap>10</damagefactorcap>
+    <scalebycontainedunits>1</scalebycontainedunits>
+    <anim>RangedAttackShip</anim>
+    <maxheight>0</maxheight>
+    <accuracy>1.0</accuracy>
+    <aimbonus>0</aimbonus>
+    <maxspread>5</maxspread>
+    <spreadfactor>0.25</spreadfactor>
+    <trackrating>120</trackrating>
+    <unintentionaldamagemultiplier>0.7</unintentionaldamagemultiplier>
+    <projectile>Cannonball</projectile>
+    <impacteffect>effects\impacts\cannon</impacteffect>
+    <perfectaccuracy>1</perfectaccuracy>
+    <rate type="Ship">1.0</rate>
+  </action>
+  <action>
+    <name stringid="43294">AutoGatherCoin</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43295">AutoGatherFood</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43296">AutoGatherWood</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="61766">AutoGatherXP</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43294">AutoGatherCoinMixed</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43295">AutoGatherFoodMixed</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43296">AutoGatherWoodMixed</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43297">SpawnCannon</name>
+    <type>Maintain</type>
+    <rate type="Cannon">1.0 </rate>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="110152">IncreasedProductionNearDocks</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <active>1</active>
+    <maxrange>32</maxrange>
+    <rate type="AbstractDock">0.15</rate>
+    <persistent>1</persistent>
+    <modifytype>AutoGatherRate</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.15</modifyratecap>
+  </action>
+  <tactic>Normal<protounitcommand>FeitoriaProduceCoin</protounitcommand><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><action priority="100">AntiShipAttack</action><action priority="75">RangedAttack</action><action>AutoGatherCoin</action><action>IncreasedProductionNearDocks</action><transition><tactic>Food</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Wood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Mixed</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Cannon</tactic><length>2</length><exit>1</exit></transition><transition><tactic>XP</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>Food<protounitcommand>FeitoriaProduceFood</protounitcommand><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><action priority="100">AntiShipAttack</action><action priority="75">RangedAttack</action><action>AutoGatherFood</action><action>IncreasedProductionNearDocks</action><transition><tactic>Normal</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Wood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Mixed</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Cannon</tactic><length>2</length><exit>1</exit></transition><transition><tactic>XP</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>Wood<protounitcommand>FeitoriaProduceWood</protounitcommand><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><action priority="100">AntiShipAttack</action><action priority="75">RangedAttack</action><action>AutoGatherWood</action><action>IncreasedProductionNearDocks</action><transition><tactic>Normal</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Food</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Mixed</tactic><length>2</length><exit>1</exit></transition><transition><tactic>XP</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Cannon</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>Mixed<protounitcommand>FeitoriaProduceMixed</protounitcommand><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><action priority="100">AntiShipAttack</action><action priority="75">RangedAttack</action><action>AutoGatherCoinMixed</action><action>AutoGatherFoodMixed</action><action>AutoGatherWoodMixed</action><action>IncreasedProductionNearDocks</action><transition><tactic>Normal</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Food</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Wood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>XP</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Cannon</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>XP<protounitcommand>FeitoriaProduceXP</protounitcommand><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><action priority="100">AntiShipAttack</action><action priority="75">RangedAttack</action><action>AutoGatherXP</action><action>IncreasedProductionNearDocks</action><transition><tactic>Normal</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Food</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Wood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Mixed</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Cannon</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>Cannon<protounitcommand>FeitoriaProduceCanon</protounitcommand><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><action priority="100">AntiShipAttack</action><action priority="75">RangedAttack</action><action>SpawnCannon</action><action>IncreasedProductionNearDocks</action><transition><tactic>Normal</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Food</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Wood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>Mixed</tactic><length>2</length><exit>1</exit></transition><transition><tactic>XP</tactic><length>2</length><exit>1</exit></transition></tactic>
+</tactics>

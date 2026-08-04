@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>bone_fire</definebone>
+  <attachment>fire<component>torch<assetreference type="popcornFx"><file>fire\fire_torch_a.pkfx</file></assetreference></component><anim>None<component>torch</component></anim></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\infantry\zulu_fire_starter\firespear_charged</file></assetreference><attach a="fire" frombone="MASTER" tobone="bone_fire" syncanims="0"></attach></component>
+  <anim>Idle<component>ModelComp</component></anim>
+</animfile>

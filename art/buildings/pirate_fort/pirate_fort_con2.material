@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_fort\textures\Pirate_Fort_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_fort\textures\Pirate_Fort_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_fort\textures\Pirate_Fort_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\Falconet\Textures\falconet_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\Falconet\Textures\falconet_matC_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\Falconet\Textures\falconet_matC_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\Falconet\Textures\falconet_matC_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_matb_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

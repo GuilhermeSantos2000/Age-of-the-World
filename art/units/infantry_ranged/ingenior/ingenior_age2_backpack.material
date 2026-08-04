@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/infantry_ranged/ingenior/textures/ingenior_age2_backpack_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/infantry_ranged/cacadore/textures/cacadore_2age_pack_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units/infantry_ranged/cacadore/textures/cacadore_2age_pack_matA_Masks">
+      </texture>
+      <texture name="Details" override="units/infantry_ranged/cacadore/textures/cacadore_2age_pack_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

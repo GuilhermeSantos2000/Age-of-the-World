@@ -1,0 +1,12 @@
+<animfile>
+  <definebone>bone_tree</definebone>
+  <definebone>bone_goat1</definebone>
+  <definebone>bone_goat2</definebone>
+  <definebone>bone_goat3</definebone>
+  <definebone>bone_goat4</definebone>
+  <definebone>bone_goat5</definebone>
+  <attachment>goat<include>units\animals\veld_goat\veld_goat.xml</include></attachment>
+  <attachment>tree<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_polyepis_01</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\moroccan_plantation\arganAttachment_Model</file></assetreference><attach a="tree" frombone="MASTER" tobone="bone_tree" syncanims="0"></attach><attach a="goat" frombone="MASTER" tobone="bone_goat1" syncanims="0"></attach><attach a="goat" frombone="MASTER" tobone="bone_goat2" syncanims="0"></attach><attach a="goat" frombone="MASTER" tobone="bone_goat3" syncanims="0"></attach><attach a="goat" frombone="MASTER" tobone="bone_goat4" syncanims="0"></attach><attach a="goat" frombone="MASTER" tobone="bone_goat5" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

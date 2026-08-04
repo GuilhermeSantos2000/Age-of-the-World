@@ -1,0 +1,90 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_campfire_pot\textures\crophut_1_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_campfire_pot\textures\crophut_1_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_campfire_pot\textures\crophut_1_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_campfire_pot\textures\Crop_Hut_Props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_campfire_pot\textures\Crop_Hut_Props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_ruins\ivy_ruins\textures\ivyatlas_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_ruins\ivy_ruins\textures\ivyatlas_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_ruins\ivy_ruins\textures\ivyatlas_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_damage_farm_01_export\tree_damage_farm_01_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_damage_farm_01_export\tree_damage_farm_01_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_damage_farm_01_export\cornstalkstem_v4_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_damage_farm_01_export\cornstalkstem_v4_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

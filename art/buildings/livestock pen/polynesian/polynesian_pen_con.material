@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\livestock pen\polynesian\textures\Polynesian_Livestock_Pen_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\livestock pen\polynesian\textures\Polynesian_Livestock_Pen_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\livestock pen\polynesian\textures\Polynesian_Livestock_Pen_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

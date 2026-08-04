@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\church\finnish\textures\Finnish_Church_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\church\finnish\textures\Finnish_Church_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\church\finnish\textures\Finnish_Church_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_basecolor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

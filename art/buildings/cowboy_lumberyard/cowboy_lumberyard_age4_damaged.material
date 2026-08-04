@@ -1,0 +1,54 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_lumberyard\textures\Cowboy_Lumberyard_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_lumberyard\textures\Cowboy_Lumberyard_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_lumberyard\textures\Cowboy_Lumberyard_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_lumberyard\textures\Cowboy_Lumberyard_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_lumberyard\textures\wood_a_bucket_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\wood_a_bucket\textures\wood_a_bucket_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\wood_a_bucket\textures\wood_a_bucket_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_lumberyard\textures\wood_a_bucket_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

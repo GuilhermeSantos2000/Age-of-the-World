@@ -1,0 +1,36 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\outlaws\textures\outlaw_shotgun_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\outlaws\textures\outlaw_shotgun_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\outlaws\textures\outlaw_shotgun_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\outlaws\textures\outlaw_shotgun_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\cowboy_units\bourbon_bombardier\textures\outlaw_shotgun_age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\outlaws\textures\outlaw_shotgun_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\outlaws\textures\outlaw_shotgun_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\cowboy_units\bourbon_bombardier\textures\outlaw_shotgun_age2_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\cowboy_units\bourbon_bombardier\textures\outlaw_shotgun_age3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\outlaws\textures\outlaw_shotgun_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\outlaws\textures\outlaw_shotgun_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\cowboy_units\bourbon_bombardier\textures\outlaw_shotgun_age3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

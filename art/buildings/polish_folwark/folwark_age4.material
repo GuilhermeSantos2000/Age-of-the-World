@@ -1,0 +1,132 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\polish_folwark\textures\Polish_Folwark_Age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\polish_folwark\textures\Polish_Folwark_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\polish_folwark\textures\Polish_Folwark_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\polish_folwark\textures\Polish_Folwark_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\hacienda\textures\hacienda_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\hacienda\textures\hacienda_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\hacienda\textures\hacienda_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\hacienda\textures\hacienda_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\market_generic\textures\market_generic_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\market_generic\textures\market_generic_matC_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\market_generic\textures\market_generic_matC_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\market_generic\textures\market_generic_props_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\market_generic\textures\market_generic_props_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\market_generic\textures\market_generic_props_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_settlement/wood_fence/textures/wood_fence_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/wood_fence/textures/wood_fence_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/wood_fence/textures/wood_fence_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <float name="FFT Displace" override="0.0430">
+      </float>
+      <float name="Reflection Normal" override="0.7560">
+      </float>
+      <float name="Refraction Normal" override="0.1530">
+      </float>
+      <float name="Surface Roughness" override="0.0580">
+      </float>
+      <float name="Reflection Intensity" override="0.7560">
+      </float>
+      <float name="Blur Intensity" override="0.5490">
+      </float>
+      <float name="Scatter Amount" override="0.3180">
+      </float>
+      <float name="Fog Color Mult" override="0.5640">
+      </float>
+      <float name="Fog Density" override="0.4740">
+      </float>
+      <float name="Caustics Scale" override="0.4000">
+      </float>
+      <float name="Caustics Intensity" override="1.2300">
+      </float>
+      <float name="Caustics Scroll Speed" override="0.0500">
+      </float>
+      <float name="Caustics Depth" override="1.0900">
+      </float>
+      <vector4 name="Scatter Color" override="0.013, 0.398, 0.374, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="0.000, 0.110, 0.191, 1.000">
+      </vector4>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\polish_folwark\textures\Polish_Folwark_Age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\polish_folwark\textures\Polish_Folwark_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\polish_folwark\textures\Polish_Folwark_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\polish_folwark\textures\Polish_Folwark_Age2_mata_Details">
+      </texture>
+      <texture name="Emissive" override="buildings\polish_folwark\textures\Polish_Folwark_mata_Emissive">
+      </texture>
+      <float name="EmissiveIntensity" override="2.0000">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

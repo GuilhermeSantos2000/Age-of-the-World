@@ -1,0 +1,92 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_artillery_foundry\textures\Pirate_Siege_Workshop_Age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_artillery_foundry\textures\Pirate_Siege_Workshop_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_artillery_foundry\textures\Pirate_Siege_Workshop_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\pirate_artillery_foundry\textures\Pirate_Siege_Workshop_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_hull_tavern\textures\Pirate_Hull_Tavern_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_hull_tavern\textures\Pirate_Hull_Tavern_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_hull_tavern\textures\Pirate_Hull_Tavern_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\pirate_hull_tavern\textures\Pirate_Hull_Tavern_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\artillery_depot\west\age_2\textures\west_artillerydepot_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\artillery_depot\west\age_2\textures\west_artillerydepot_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\artillery_depot\west\age_2\textures\west_artillerydepot_age2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\artillery_depot\west\age_2\textures\west_artillerydepot_age2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\cannons\prop_cannon_cradle\textures\prop_cannon_cradle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\cannons\prop_cannon_cradle\textures\prop_cannon_cradle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\cannons\prop_cannon_cradle\textures\prop_cannon_cradle_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

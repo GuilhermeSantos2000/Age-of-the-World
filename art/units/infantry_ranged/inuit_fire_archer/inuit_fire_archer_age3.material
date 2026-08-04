@@ -1,0 +1,54 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\inuit_fire_archer\textures\inuit_fire_archer_age3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\inuit_fire_archer\textures\inuit_fire_archer_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\inuit_fire_archer\textures\inuit_fire_archer_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\inuit_fire_archer\textures\inuit_fire_archer_age3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\ally\klamath\textures\klamath_rifleman_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\ally\klamath\textures\klamath_rifleman_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\ally\klamath\textures\klamath_rifleman_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\ally\klamath\textures\klamath_rifleman_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\inuit_fire_archer\textures\inuit_fire_archer_cap_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\trade\american_trader\textures\andean_cap_matA_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\tupi_archer\textures\tupi_archer_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\tupi_archer\textures\tupi_archer_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\tupi_archer\textures\tupi_archer_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\tupi_archer\textures\tupi_archer_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\holcan_warrior\textures\holcan_warrior_age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\holcan_warrior\textures\holcan_warrior_age4_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\holcan_warrior\textures\holcan_warrior_age4_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\holcan_warrior\textures\holcan_warrior_age4_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\holcan_warrior\textures\holcan_warrior_age2_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\holcan_warrior\textures\holcan_warrior_matB_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\holcan_warrior\textures\holcan_warrior_matB_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\holcan_warrior\textures\holcan_warrior_matB_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

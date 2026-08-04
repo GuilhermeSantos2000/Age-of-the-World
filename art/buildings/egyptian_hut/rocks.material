@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\egyptian_hut\egyptian_hut_MatA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\egyptian_hut\egyptian_hut_MatA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\egyptian_hut\egyptian_hut_MatA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\egyptian_hut\egyptian_hut_MatB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\egyptian_hut\egyptian_hut_MatB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\egyptian_hut\egyptian_hut_MatB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

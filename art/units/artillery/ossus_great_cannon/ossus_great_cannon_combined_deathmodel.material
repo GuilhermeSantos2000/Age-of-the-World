@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/spc/fixed_gun/textures/fixed_gun_ruins_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/spc/fixed_gun/textures/fixed_gun_ruins_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/spc/fixed_gun/textures/fixed_gun_ruins_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\spc\fixed_gun\textures\fixed_gun_base_ruins_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\fixed_gun\textures\fixed_gun_base_ruins_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\fixed_gun\textures\fixed_gun_base_ruins_mata_masks">
+      </texture>
+      <float name="AO Intensity" override="0.8980">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

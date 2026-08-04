@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_ranch\textures\Cowboy_Ranch_Age1_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_ranch\textures\Cowboy_Ranch_Age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_ranch\textures\Cowboy_Ranch_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_ranch\textures\Cowboy_Ranch_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

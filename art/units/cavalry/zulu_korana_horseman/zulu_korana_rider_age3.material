@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/cavalry/zulu_korana_horseman/textures/korana_horseman_rider_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/spc/bedouin_horse_archer/textures/bedouin_horse_archer_1_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units/spc/bedouin_horse_archer/textures/bedouin_horse_archer_1_matA_Masks">
+      </texture>
+      <texture name="Details" override="units/cavalry/zulu_korana_horseman/textures/korana_horseman_rider_age3_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

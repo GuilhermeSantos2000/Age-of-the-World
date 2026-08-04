@@ -4,9 +4,8 @@
   <attachment>torch<include>effects\projectiles\torch_cavalry.xml</include></attachment>
   <attachment>axe<include>units\natives\iroquois\axe_rider\axe_rider_axe.xml</include></attachment>
   <attachment>hat<component>hat<assetreference type="GrannyModel"><file>units\spc\outlaws\outlaw_shotgun_hat</file></assetreference></component><anim>Idle<component>hat</component></anim></attachment>
-  <attachment>feather<component>feather<assetreference type="GrannyModel"><file>units\spc\africa_east\knife_thrower\knife_thrower_feather</file></assetreference></component><anim>Idle<component>feather</component></anim></attachment>
   <attachment>cape<include>units\natives\zacateca_rider\zacateca_rider_cape.xml</include></attachment>
-  <component>ModelComp<assetreference type="GrannyModel"><file>units\natives\zacateca_rider\zacateca_rider</file></assetreference><attach a="cape" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="hat" frombone="bone_hat" tobone="HEAD" syncanims="0"></attach><attach a="feather" frombone="bone_hat" tobone="HEAD" syncanims="0"></attach></component>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\natives\zacateca_rider\zacateca_rider</file></assetreference><attach a="cape" frombone="MASTER" tobone="MASTER" syncanims="1"></attach><attach a="hat" frombone="bone_hat" tobone="HEAD" syncanims="0"></attach></component>
   <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\cavalry\sword_canter</file></assetreference><component>ModelComp</component><attach a="axe" frombone="bone_axe" tobone="bip01 prop1" syncanims="0"></attach></anim>
   <anim>Jog<assetreference type="GrannyAnim"><file>animation_library\cavalry\sword_jog</file></assetreference><component>ModelComp</component><attach a="axe" frombone="bone_axe" tobone="bip01 prop1" syncanims="0"></attach></anim>
   <anim>Run<assetreference type="GrannyAnim"><file>animation_library\cavalry\sword_gallop</file></assetreference><component>ModelComp</component><attach a="axe" frombone="bone_axe" tobone="bip01 prop1" syncanims="0"></attach></anim>

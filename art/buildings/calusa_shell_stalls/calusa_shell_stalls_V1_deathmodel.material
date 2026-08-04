@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\calusa_shell_stalls\textures\Calusa_Shell_Stalls_V1_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\calusa_shell_stalls\textures\Calusa_Shell_Stalls_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\calusa_shell_stalls\textures\Calusa_Shell_Stalls_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\calusa_shell_stalls\textures\Calusa_Shell_Stalls_V1_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

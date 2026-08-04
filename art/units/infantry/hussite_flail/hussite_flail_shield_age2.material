@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\hussite_flail\textures\hussite_flail_shield_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\hussite_flail\textures\hussite_flail_shield_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\hussite_flail\textures\hussite_flail_shield_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\hussite_flail\textures\hussite_flail_shield_age2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

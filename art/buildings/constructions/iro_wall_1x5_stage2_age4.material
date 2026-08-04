@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\wall\textures\wall_iro_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\wall\textures\wall_iro_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\wall\textures\wall_iro_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\wall\inuit\wall_inuit_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\wall\textures\wall_iro_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\wall\textures\wall_iro_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\wall\rapanuy_walls\wall_rapanuy_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\wall\rapanuy_walls\wall_rapanuy_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\wall\rapanuy_walls\wall_rapanuy_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

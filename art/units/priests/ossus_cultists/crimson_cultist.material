@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\priests\ossus_cultists\textures\crimson_cultist_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\priests\ossus_cultists\textures\cultist_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\priests\ossus_cultists\textures\cultist_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\priests\ossus_cultists\textures\cultist_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

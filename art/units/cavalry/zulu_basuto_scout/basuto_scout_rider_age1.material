@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/cavalry/zulu_basuto_scout/textures/basuto_scout_rider_age1_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/asians/shared/villager/textures/indian_male_peasant_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units/asians/shared/villager/textures/indian_male_peasant_matA_Masks">
+      </texture>
+      <texture name="Details" override="units/asians/shared/villager/textures/indian_male_peasant_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

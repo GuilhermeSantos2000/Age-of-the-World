@@ -1,0 +1,333 @@
+<tactics>
+  <action>
+    <name stringid="112436">ClanMacGregorBuildingWorkRateBonusAge1</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifytype>BuildingWorkRate</modifytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="112436">ClanMacGregorBuildingWorkRateBonusAge2</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifytype>BuildingWorkRate</modifytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.15</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="112436">ClanMacGregorBuildingWorkRateBonusAge3</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifytype>BuildingWorkRate</modifytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.20</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="112436">ClanMacGregorBuildingWorkRateBonusAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifytype>BuildingWorkRate</modifytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.25</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="112436">ClanMacGregorBuildingWorkRateBonusAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifytype>BuildingWorkRate</modifytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.35</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="68959">ClanDouglasBuildingDamageIncreaseAge1</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifyabstracttype>LogicalTypeBuildingsHasRangedAttack</modifyabstracttype>
+    <modifymultiplier>1.05</modifymultiplier>
+    <modifytype>Damage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanDouglasBuildingHitpointsIncreaseAge1</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.05</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanDouglasBuildingDamageIncreaseAge2</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>LogicalTypeBuildingsHasRangedAttack</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modifytype>Damage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanDouglasBuildingHitpointsIncreaseAge2</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanDouglasBuildingDamageIncreaseAge3</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>LogicalTypeBuildingsHasRangedAttack</modifyabstracttype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modifytype>Damage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanDouglasBuildingHitpointsIncreaseAge3</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanDouglasBuildingDamageIncreaseAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>LogicalTypeBuildingsHasRangedAttack</modifyabstracttype>
+    <modifymultiplier>1.20</modifymultiplier>
+    <modifytype>Damage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanDouglasBuildingHitpointsIncreaseAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.20</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanDouglasBuildingDamageIncreaseAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>LogicalTypeBuildingsHasRangedAttack</modifyabstracttype>
+    <modifymultiplier>1.25</modifymultiplier>
+    <modifytype>Damage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanDouglasBuildingHitpointsIncreaseAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <modifymultiplier>1.25</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68779">ClanCampbellAuraAge2</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>GatherRate</modifytype>
+    <modifymultiplier>1.075</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="68779">ClanCampbellAuraAge3</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>GatherRate</modifytype>
+    <modifymultiplier>1.10</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="68779">ClanCampbellAuraAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>GatherRate</modifytype>
+    <modifymultiplier>1.125</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="68779">ClanCampbellAuraAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>GatherRate</modifytype>
+    <modifymultiplier>1.15</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="68959">ClanMacDonaldInfantryDamageIncreaseAge2</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractInfantry</modifyabstracttype>
+    <modifymultiplier>1.05</modifymultiplier>
+    <modifytype>UnitDamage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanMacDonaldInfantryHitpointsIncreaseAge2</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractInfantry</modifyabstracttype>
+    <modifymultiplier>1.05</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanMacDonaldInfantryDamageIncreaseAge3</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractInfantry</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modifytype>UnitDamage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanMacDonaldInfantryHitpointsIncreaseAge3</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractInfantry</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanMacDonaldInfantryDamageIncreaseAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractInfantry</modifyabstracttype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modifytype>UnitDamage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanMacDonaldInfantryHitpointsIncreaseAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractInfantry</modifyabstracttype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanMacDonaldInfantryDamageIncreaseAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractInfantry</modifyabstracttype>
+    <modifymultiplier>1.20</modifymultiplier>
+    <modifytype>UnitDamage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanMacDonaldInfantryHitpointsIncreaseAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractInfantry</modifyabstracttype>
+    <modifymultiplier>1.20</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanElliotCavalryDamageIncreaseAge3</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractCavalry</modifyabstracttype>
+    <modifymultiplier>1.05</modifymultiplier>
+    <modifytype>UnitDamage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanElliotCavalryHitpointsIncreaseAge3</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractCavalry</modifyabstracttype>
+    <modifymultiplier>1.05</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanElliotCavalryDamageIncreaseAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractCavalry</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modifytype>UnitDamage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanElliotCavalryHitpointsIncreaseAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractCavalry</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="68959">ClanElliotCavalryDamageIncreaseAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractCavalry</modifyabstracttype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modifytype>UnitDamage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">ClanElliotCavalryHitpointsIncreaseAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractCavalry</modifyabstracttype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <action>
+    <name stringid="112252">ClanStewartHealAge3</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>LogicalTypeHealed</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifyamount>5</modifyamount>
+    <restricttoidleunits>1</restricttoidleunits>
+    <modelattachment>effects\areaheal.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="112252">ClanStewartHealAge4</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <modifyabstracttype>LogicalTypeHealed</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifyamount>10</modifyamount>
+    <restricttoidleunits>1</restricttoidleunits>
+    <modelattachment>effects\areaheal.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="112252">ClanStewartHealAge5</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <modifyabstracttype>LogicalTypeHealed</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifyamount>15</modifyamount>
+    <restricttoidleunits>1</restricttoidleunits>
+    <modelattachment>effects\areaheal.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Normal<transition><tactic>ClanMacGregorSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanDouglasSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanCampbellSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanMacDonaldSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanElliotSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanStewartSupport</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>ClanMacGregorSupport<action>ClanMacGregorBuildingWorkRateBonusAge1</action><action>ClanMacGregorBuildingWorkRateBonusAge2</action><action>ClanMacGregorBuildingWorkRateBonusAge3</action><action>ClanMacGregorBuildingWorkRateBonusAge4</action><action>ClanMacGregorBuildingWorkRateBonusAge5</action><protounitcommand>ClanMacGregor</protounitcommand><transition><tactic>ClanDouglasSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanCampbellSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanMacDonaldSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanElliotSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanStewartSupport</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>ClanDouglasSupport<action>ClanDouglasBuildingDamageIncreaseAge1</action><action>ClanDouglasBuildingHitpointsIncreaseAge1</action><action>ClanDouglasBuildingDamageIncreaseAge2</action><action>ClanDouglasBuildingHitpointsIncreaseAge2</action><action>ClanDouglasBuildingDamageIncreaseAge3</action><action>ClanDouglasBuildingHitpointsIncreaseAge3</action><action>ClanDouglasBuildingDamageIncreaseAge4</action><action>ClanDouglasBuildingHitpointsIncreaseAge4</action><action>ClanDouglasBuildingDamageIncreaseAge5</action><action>ClanDouglasBuildingHitpointsIncreaseAge5</action><protounitcommand>ClanDouglas</protounitcommand><transition><tactic>ClanMacGregorSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanCampbellSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanMacDonaldSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanElliotSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanStewartSupport</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>ClanCampbellSupport<action>ClanCampbellAuraAge2</action><action>ClanCampbellAuraAge3</action><action>ClanCampbellAuraAge4</action><action>ClanCampbellAuraAge5</action><protounitcommand>ClanCampbell</protounitcommand><transition><tactic>ClanMacGregorSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanDouglasSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanMacDonaldSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanElliotSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanStewartSupport</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>ClanMacDonaldSupport<action>ClanMacDonaldInfantryDamageIncreaseAge2</action><action>ClanMacDonaldInfantryHitpointsIncreaseAge2</action><action>ClanMacDonaldInfantryDamageIncreaseAge3</action><action>ClanMacDonaldInfantryHitpointsIncreaseAge3</action><action>ClanMacDonaldInfantryDamageIncreaseAge4</action><action>ClanMacDonaldInfantryHitpointsIncreaseAge4</action><action>ClanMacDonaldInfantryDamageIncreaseAge5</action><action>ClanMacDonaldInfantryHitpointsIncreaseAge5</action><protounitcommand>ClanMacDonald</protounitcommand><transition><tactic>ClanMacGregorSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanDouglasSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanCampbellSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanElliotSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanStewartSupport</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>ClanElliotSupport<action>ClanElliotCavalryDamageIncreaseAge3</action><action>ClanElliotCavalryHitpointsIncreaseAge3</action><action>ClanElliotCavalryDamageIncreaseAge4</action><action>ClanElliotCavalryHitpointsIncreaseAge4</action><action>ClanElliotCavalryDamageIncreaseAge5</action><action>ClanElliotCavalryHitpointsIncreaseAge5</action><protounitcommand>ClanElliot</protounitcommand><transition><tactic>ClanMacGregorSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanDouglasSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanCampbellSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanMacDonaldSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanStewartSupport</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>ClanStewartSupport<action>ClanStewartHealAge3</action><action>ClanStewartHealAge4</action><action>ClanStewartHealAge5</action><protounitcommand>ClanStewart</protounitcommand><transition><tactic>ClanMacGregorSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanDouglasSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanCampbellSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanMacDonaldSupport</tactic><length>2</length><exit>1</exit></transition><transition><tactic>ClanElliotSupport</tactic><length>2</length><exit>1</exit></transition></tactic>
+</tactics>

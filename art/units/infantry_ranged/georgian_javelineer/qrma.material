@@ -1,0 +1,56 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\georgian_javelineer\textures\georgian_javelineer_age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\georgian_javelineer\textures\georgian_javelineer_age4_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\georgian_javelineer\textures\georgian_javelineer_age4_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\georgian_javelineer\textures\georgian_javelineer_age4_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\georgian_javelineer\textures\qrma_cape_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\asians\spc\huang\textures\igc_huang_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\asians\spc\huang\textures\igc_huang_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\georgian_javelineer\textures\qrma_cape_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\europeans\winged_hussar\textures\winged_hussar_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\europeans\winged_hussar\textures\winged_hussar_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\europeans\winged_hussar\textures\winged_hussar_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\mercenaries\cannoneer\textures\cannoneer_hat_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\cannoneer\textures\cannoneer_hat_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\cannoneer\textures\cannoneer_hat_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\cannoneer\textures\cannoneer_hat_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

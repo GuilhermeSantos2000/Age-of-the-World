@@ -963,4 +963,20 @@
   </politicianengineerdanish>
   <politicianroyalistdanish portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/politician_royalist.png">
   </politicianroyalistdanish>
+  <politicianthebravescottish portraitfilename="ui\ingame\politicians\politician_brave_scottish" portraitfilenamewpf="resources/images/icons/politicians/politician_brave_scottish.png">
+  </politicianthebravescottish>
+  <politicianmerccontractorscottish portraitfilename="ui\ingame\politicians\politician_gentlemen_pirate" nativeciv="Finnish" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_mercenary_contractor.png">
+  </politicianmerccontractorscottish>
+  <politicianadventurerscottish portraitfilename="ui\ingame\politicians\politician_adventurer" portraitfilenamewpf="resources/images/icons/politicians/politician_adventurer.png">
+  </politicianadventurerscottish>
+  <politicianlairdscottish portraitfilename="ui\ingame\politicians\politician_laird_scottish" portraitfilenamewpf="resources/images/icons/politicians/politician_laird_scottish.png">
+  </politicianlairdscottish>
+  <politicianjacobitescottish portraitfilename="ui\ingame\politicians\politician_jacobite_scottish" portraitfilenamewpf="resources/images/icons/politicians/politician_jacobite_scottish.png">
+  </politicianjacobitescottish>
+  <politicianclanchiefscottish portraitfilename="ui\ingame\politicians\politician_clanchief_scottish" portraitfilenamewpf="resources/images/icons/politicians/politician_clanchief_scottish.png">
+  </politicianclanchiefscottish>
+  <politicianhighlandmarshallscottish portraitfilename="ui\ingame\politicians\politician_highlandmarshal_scottish" portraitfilenamewpf="resources/images/icons/politicians/politician_highlandmarshal_scottish.png">
+  </politicianhighlandmarshallscottish>
+  <politicianblackdukescottish portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/politician_black_duke.png">
+  </politicianblackdukescottish>
 </politicianmods>

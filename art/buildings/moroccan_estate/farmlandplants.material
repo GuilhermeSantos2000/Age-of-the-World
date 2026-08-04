@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="MatA">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\mill\plants_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\mill\plants_normals">
+      </texture>
+      <texture name="Masks" override="buildings\mill\plants_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

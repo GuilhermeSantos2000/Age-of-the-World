@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\scottish_burgh\textures\Scottish_Burgh_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\scottish_burgh\textures\Scottish_Burgh_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\scottish_burgh\textures\Scottish_Burgh_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_basecolor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\market_generic\textures\market_generic_props_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\market_generic\textures\market_generic_props_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\market_generic\textures\market_generic_props_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

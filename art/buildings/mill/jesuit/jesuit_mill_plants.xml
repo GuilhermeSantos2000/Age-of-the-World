@@ -1,0 +1,19 @@
+<animfile>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_tree3</definebone>
+  <definebone>bone_tree4</definebone>
+  <definebone>bone_tree5</definebone>
+  <definebone>bone_tree6</definebone>
+  <definebone>bone_tree7</definebone>
+  <definebone>bone_tree8</definebone>
+  <definebone>bone_tree9</definebone>
+  <definebone>bone_tree10</definebone>
+  <definebone>bone_tree11</definebone>
+  <definebone>bone_tree12</definebone>
+  <definebone>bone_tree13</definebone>
+  <definebone>bone_tree14</definebone>
+  <attachment>tree<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_damage_farm_01</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\mill\jesuit\attachment_Model</file></assetreference><attach a="tree" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree4" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree5" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree6" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree7" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree8" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree9" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree10" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree11" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree12" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree13" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree14" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

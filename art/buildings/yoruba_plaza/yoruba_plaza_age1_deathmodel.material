@@ -1,0 +1,68 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\market\textures\market_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\market\textures\market_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\market\textures\market_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\market\textures\market_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\market_generic\textures\market_generic_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\market_generic\textures\market_generic_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\market_generic\textures\market_generic_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\market\textures\market_age2_eth_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\market\textures\market_age2_eth_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\market\textures\market_age2_eth_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\market\textures\market_age2_eth_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

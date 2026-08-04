@@ -1,0 +1,54 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\livestock pen\caucasus\textures\Caucasian_Livestock_Pen_Age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\livestock pen\caucasus\textures\Caucasian_Livestock_Pen_Age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\livestock pen\caucasus\textures\Caucasian_Livestock_Pen_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\livestock pen\caucasus\textures\Caucasian_Livestock_Pen_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\zulu_royal_hut\textures\Zulu_Royal_Hut_Age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\zulu_royal_hut\textures\Zulu_Royal_Hut_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\zulu_royal_hut\textures\Zulu_Royal_Hut_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\wall\zulu_walls\textures\Zulu_Wall_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/wall_wood_a/textures/wall_wood_a_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/wall_wood_a/textures/wall_wood_a_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\town_center\textures\town_center_age2_eth_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\town_center\textures\town_center_age2_eth_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\town_center\textures\town_center_age2_eth_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

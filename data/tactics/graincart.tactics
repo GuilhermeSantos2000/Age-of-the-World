@@ -1,0 +1,17 @@
+<tactics>
+  <action>
+    <name stringid="68961">GatherRateBonus</name>
+    <type>AutoRangedModify</type>
+    <maxrange>17</maxrange>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <modifytype>GatherRate</modifytype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modelattachment>effects\ypack_auras\econpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Normal<speedmodifier>1.0</speedmodifier><action>GatherRateBonus</action></tactic>
+</tactics>

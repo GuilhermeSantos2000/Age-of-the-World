@@ -1,0 +1,44 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_mata_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_mata_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_mata_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_mata_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_mata_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_mata_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_mata_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_mata_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_matc_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_matc_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_matc_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dance_pit\textures\sioux_dance_pit_matc_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

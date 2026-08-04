@@ -3855,5 +3855,54 @@
     <allowduringnorush>1</allowduringnorush>
     <startsoundset>HighNoonPower</startsoundset>
   </power>
+  <power name="CurrachTailwindAbility" type="SelfModify">
+    <displaynameid>606130</displaynameid>
+    <rolloverid>606131</rolloverid>
+    <activetime>4</activetime>
+	<icon>resources\images\icons\abilities\CurrachTailwindAbility.png</icon>
+    <unitmodify amount="1.75" apply="multiply">Speed</unitmodify>
+	<startsoundset>TailwindAbility</startsoundset>
+  </power>
+  <power name="deChargeAbilityClaymoreChop" type="GeneralEffect">
+    <displaynameid>130916</displaynameid>
+    <rolloverid>130917</rolloverid>
+    <icon>resources\images\icons\abilities\passive_chop.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerCalps" type="CeaseFire2">
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>20</activetime>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="All">PowerCalps</soundset>
+  </power>
+  <power name="PowerHighlandGames" type="GeneralEffect">
+    <timerrolloverid>606247</timerrolloverid>
+    <displaynameid>606244</displaynameid>
+    <rolloverid>606246</rolloverid>
+	<icon>resources\images\icons\abilities\HighlandGames.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>45</activetime>
+    <effect type="TrainPoints" relativity="BasePercent" amount="0.75">
+      <target type="ProtoUnit">Unit</target>
+    </effect>
+    <effect type="MaximumVelocity" relativity="BasePercent" amount="1.15">
+      <target type="ProtoUnit">Unit</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="All">PowerCalps</soundset>
+  </power>
+  <power name="deBagpiperAura" type="GeneralEffect">
+    <displaynameid>104912</displaynameid>
+    <rolloverid>63758</rolloverid>
+    <icon>resources\images\icons\abilities\passive_gaelic_support.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="deBagpiperFrightenAura" type="GeneralEffect">
+    <displaynameid>41865</displaynameid>
+    <rolloverid>41860</rolloverid>
+    <icon>resources\images\icons\abilities\passive_pipes_death.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
   
 </powers>    

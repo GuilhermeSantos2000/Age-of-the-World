@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\fence_rock_a\textures\fence_rock_a_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\fence_rock_a\textures\fence_rock_a_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\fence_rock_a\textures\fence_rock_a_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <vector4 name="Water Color" override="0.433, 0.370, 0.329, 1.000">
+      </vector4>
+      <float name="FFT Displace" override="0.2430">
+      </float>
+      <float name="TexScale" override="4.0160">
+      </float>
+      <float name="Reflection Normal" override="0.5060">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

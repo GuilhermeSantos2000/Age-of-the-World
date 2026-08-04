@@ -1,0 +1,63 @@
+<tactics>
+  <action>
+    <name stringid="38134">HandAttack</name>
+    <type>HandAttack</type>
+    <maxrange>1.0</maxrange>
+    <rate type="Unit">1.0 </rate>
+    <attackaction>1</attackaction>
+    <handlogic>1</handlogic>
+    <anim>Attack</anim>
+    <impacteffect>effects\impacts\melee</impacteffect>
+  </action>
+  <action>
+    <name stringid="69155">Heal</name>
+    <type>Heal</type>
+    <maxrange>12</maxrange>
+    <rate type="LogicalTypeHealed">5.0 </rate>
+    <anim>Heal</anim>
+  </action>
+  <action>
+    <name stringid="42178">Gather</name>
+    <active>0</active>
+    <type>Gather</type>
+    <maxrange>0.5</maxrange>
+    <rate type="CommunityPlaza">1.0</rate>
+  </action>
+  <action>
+    <name stringid="48958">ExtraDamage</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>Military</modifyabstracttype>
+    <forbidabstracttype>AbstractArtillery</forbidabstracttype>
+    <forbidabstracttype>AbstractWarShip</forbidabstracttype>
+    <active>0</active>
+    <maxrange>34</maxrange>
+    <persistent>1</persistent>
+    <modifytype>Damage</modifytype>
+    <modifymultiplier>1.025</modifymultiplier>
+    <modelattachment>effects\ypack_auras\malta_power.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="69155">Convert</name>
+    <type>Convert</type>
+    <active>1</active>
+    <maxrange>12</maxrange>
+    <anim>Convert</anim>
+    <rof>1.000000</rof>
+    <conversiondelay>6.000000</conversiondelay>
+  </action>
+  <action>
+    <name stringid="604298">HolyHandGrenade</name>
+    <type>Attack</type>
+    <active>0</active>
+    <rangedlogic>1</rangedlogic>
+    <maxrange>6</maxrange>
+    <rate type="LogicalTypeShipsAndBuildings">1.0 </rate>
+    <attackaction>1</attackaction>
+    <speedboost>1</speedboost>
+    <anim>BuildingAttack</anim>
+    <projectile>Grenade</projectile>
+    <impacteffect>effects\impacts\grenade</impacteffect>
+  </action>
+  <tactic>Normal<action>HolyHandGrenade</action><action>HandAttack</action><action>Heal</action><action>ExtraDamage</action><action>Gather</action><action>Convert</action><attacktype>LogicalTypeHandUnitsAttack</attacktype><runaway>1</runaway><autoretarget>1</autoretarget></tactic>
+</tactics>

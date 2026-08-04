@@ -1,0 +1,84 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\comanche_horsemen_camp\textures\Comanche_Horseman_Camp_V2_BaseColor_Damaged_4_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\comanche_horsemen_camp\textures\Comanche_Horseman_Camp_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\comanche_horsemen_camp\textures\Comanche_Horseman_Camp_Masks">
+      </texture>
+      <texture name="Details" override="buildings\comanche_horsemen_camp\textures\Comanche_Horseman_Camp_V2_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_emissive">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\cooker\textures\cooker_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\cooker\textures\cooker_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\cooker\textures\cooker_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\cherokee_campfire\textures\campfire_matA_Details">
+      </texture>
+      <float name="EmissiveIntensity" override="5.0000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\calusa_war_settlement\textures\Calusa_War_Settlement_Age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\calusa_war_settlement\textures\Calusa_War_Settlement_Age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\calusa_war_settlement\textures\Calusa_War_Settlement_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\calusa_war_settlement\textures\Calusa_War_Settlement_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\corral\textures\corral_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\corral\textures\corral_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\corral\textures\corral_age4_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

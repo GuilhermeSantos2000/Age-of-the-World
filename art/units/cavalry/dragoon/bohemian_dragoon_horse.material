@@ -1,0 +1,18 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\dragoon\textures\bohemian_dragoon_horse_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\dragoon\textures\dragoon_horse_age4_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\dragoon\textures\dragoon_horse_age4_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\dragoon\textures\bohemian_dragoon_horse_matA_Details">
+      </texture>
+      <float name="AO Intensity" override="0.0000">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="nuggets\asian\abandoned_tower\textures\abandoned_tower_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="nuggets\asian\abandoned_tower\textures\abandoned_tower_mata_normals">
+      </texture>
+      <texture name="Masks" override="nuggets\asian\abandoned_tower\textures\abandoned_tower_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\asians_accessories\textures\asians_accessories_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

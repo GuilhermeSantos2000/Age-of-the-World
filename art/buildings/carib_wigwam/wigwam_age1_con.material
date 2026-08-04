@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_wigwam\textures\wigwam_con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_wigwam\textures\wigwam_con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_wigwam\textures\wigwam_matA_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

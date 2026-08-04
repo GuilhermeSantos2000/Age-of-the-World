@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\animals\white_wolf\textures\white_wolf_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\wolf\textures\wolf_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\wolf\textures\wolf_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\animals\wolf\textures\wolf_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

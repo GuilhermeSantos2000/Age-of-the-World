@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_matb_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\coastal_japan\shoreline_rock_big_japan_2\textures\shoreline_rock_big_japan_2_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\japan\gardensstuff\textures\gardensstuff_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\japan\gardensstuff\textures\gardensstuff_matB_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\japan\gardensstuff\textures\gardensstuff_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\asians_accessories\textures\Asians_accessories_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\asians_accessories\textures\Asians_accessories_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\asians_accessories\textures\Asians_accessories_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

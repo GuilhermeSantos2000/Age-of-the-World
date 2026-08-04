@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\mercenaries\elmeti\textures\red_knight_horse_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\cav_archer\textures\cav_archer_3age_horse_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\cav_archer\textures\cav_archer_3age_horse_mata_masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\elmeti\textures\red_knight_horse_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

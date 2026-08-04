@@ -1,0 +1,23 @@
+<tactics>
+  <action>
+    <name stringid="43019">AutoGather</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="61766">AutoGatherXP</name>
+    <type>AutoGather</type>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="605158">MaintainCoinChests</name>
+    <type>Maintain</type>
+    <active>0</active>
+    <rate type="CaribCrateofCoinLarge">1.0</rate>
+    <maintaintrainpoints>40.0000</maintaintrainpoints>
+    <persistent>1</persistent>
+  </action>
+  <tactic>Normal<action>AutoGather</action><action>MaintainCoinChests</action><transition><tactic>XP</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>XP<action>AutoGatherXP</action><transition><tactic>Normal</tactic><length>2</length><exit>1</exit></transition></tactic>
+</tactics>

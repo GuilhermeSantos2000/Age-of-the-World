@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>eagle<include>units\animals\eagle\eagle.xml</include></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\infantry_ranged\pirate_falcon_tamer\falconprojectileAttachment_Model</file></assetreference><attach a="eagle" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
+  <anim>Idle<component>ModelComp</component></anim>
+</animfile>

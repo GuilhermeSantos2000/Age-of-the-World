@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\zulu_hut\textures\Zulu_Hut_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\zulu_hut\textures\Zulu_Hut_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\zulu_hut\textures\Zulu_Hut_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\zulu_sangoma_hut\textures\Zulu_Zangoma_Hut_Age2_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\zulu_sangoma_hut\textures\Zulu_Zangoma_Hut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\zulu_sangoma_hut\textures\Zulu_Zangoma_Hut_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

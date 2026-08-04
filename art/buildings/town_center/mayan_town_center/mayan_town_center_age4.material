@@ -1,0 +1,120 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\mayan_town_center\textures\Mayan_Town_Center_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\mayan_town_center\textures\Mayan_Town_Center_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\mayan_town_center\textures\Mayan_Town_Center_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\mayan_town_center\textures\Mayan_Town_Center_Age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\textures\inc_market_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\textures\inc_market_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\textures\inc_market_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\market\textures\inc_market_age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inca\props\textures\prop_a_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inca\props\textures\prop_a_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inca\props\textures\prop_a_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inca\props\textures\prop_b_MatA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inca\props\textures\prop_b_MatA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inca\props\textures\prop_b_MatA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\textures\inc_market_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\textures\inc_market_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\textures\inc_market_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\market\textures\inc_market_age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <float name="FFT Displace" override="0.0430">
+      </float>
+      <float name="Reflection Normal" override="0.7560">
+      </float>
+      <float name="Refraction Normal" override="0.1530">
+      </float>
+      <float name="Surface Roughness" override="0.0580">
+      </float>
+      <float name="Reflection Intensity" override="0.7560">
+      </float>
+      <float name="Blur Intensity" override="0.5490">
+      </float>
+      <float name="Scatter Amount" override="0.3180">
+      </float>
+      <float name="Fog Color Mult" override="0.5640">
+      </float>
+      <float name="Fog Density" override="0.4740">
+      </float>
+      <float name="Caustics Scale" override="0.4000">
+      </float>
+      <float name="Caustics Intensity" override="1.2300">
+      </float>
+      <float name="Caustics Scroll Speed" override="0.0500">
+      </float>
+      <float name="Caustics Depth" override="1.0900">
+      </float>
+      <vector4 name="Scatter Color" override="0.013, 0.398, 0.374, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="0.000, 0.110, 0.191, 1.000">
+      </vector4>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="opaque_scroll">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\inc\textures\inc_tc_age4_matg_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\inc\textures\inc_tc_age4_matg_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\inc\textures\inc_tc_age4_matg_masks">
+      </texture>
+      <float name="ScrollSpeed" override="1.7700">
+      </float>
+      <float name="ScrollSideways" override="0.1400">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

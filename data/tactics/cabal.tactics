@@ -1,0 +1,20 @@
+<tactics>
+  <action>
+    <name stringid="43294">AutoGatherCoin</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43295">AutoGatherFood</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43296">AutoGatherWood</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <tactic>CabalGold<protounitcommand>CabalGold</protounitcommand><action>AutoGatherCoin</action><transition><tactic>CabalFood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>CabalWood</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>CabalFood<protounitcommand>CabalFood</protounitcommand><action>AutoGatherFood</action><transition><tactic>CabalGold</tactic><length>2</length><exit>1</exit></transition><transition><tactic>CabalWood</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>CabalWood<protounitcommand>CabalWood</protounitcommand><action>AutoGatherWood</action><transition><tactic>CabalGold</tactic><length>2</length><exit>1</exit></transition><transition><tactic>CabalFood</tactic><length>2</length><exit>1</exit></transition></tactic>
+</tactics>

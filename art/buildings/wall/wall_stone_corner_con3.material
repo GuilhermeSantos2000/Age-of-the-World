@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\wall\wall_stone_corner\textures\wall_stone_corner_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\wall\wall_stone_corner\textures\wall_stone_corner_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\wall\wall_stone_corner\textures\wall_stone_corner_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\wall\wall_stone_corner\textures\wall_stone_corner_mata_details">
+      </texture>
+      <float name="AO Intensity" override="0.4000">
+      </float>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\wall\latin_walls\textures\wall_stone_latin_corner_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\wall\wall_stone_corner\textures\wall_stone_corner_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\wall\wall_stone_corner\textures\wall_stone_corner_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\wall\wall_stone_corner\textures\wall_stone_corner_mata_details">
+      </texture>
+      <float name="AO Intensity" override="0.4000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

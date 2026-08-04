@@ -1,0 +1,122 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\yoruba_textures\yoruba_hall_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\yoruba_textures\yoruba_gate_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age2_eth_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age2_eth_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age2_eth_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\hausa\hausa_props\textures\hausa_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\hausa\hausa_props\textures\hausa_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\hausa\hausa_props\textures\hausa_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\market_generic\textures\market_generic_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\market_generic\textures\market_generic_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\market_generic\textures\market_generic_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mati">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\animals\chicken\textures\large_chicken_cage_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\chicken\textures\large_chicken_cage_matc_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\chicken\textures\large_chicken_cage_matc_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matj">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -22,4 +22,3 @@
   <anim>Attack<assetreference type="GrannyAnim"><file>animation_library\natives\puma_lord\alt\charge_attack1</file><tag type="Attack">0.45</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\natives\puma_lord\alt\charge_attack2</file><tag type="Attack">0.57</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\natives\puma_lord\alt\charge_attack3</file><tag type="Attack">0.47</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\natives\puma_lord\alt\charge_attack4</file><tag type="Attack">0.50</tag></assetreference><component>ModelComp</component></anim>
   <anim>BuildingAttack<assetreference type="GrannyAnim"><file>animation_library\natives\inca\maceman_attack_2</file><tag type="Attack">0.50</tag><tag type="SpecificSoundSet" checkvisible="1" set="RamImpact">0.46</tag></assetreference><component>ModelComp</component></anim>
 </animfile>
-  

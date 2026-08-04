@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti1_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti1_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti1_Masks">
+      </texture>
+      <texture name="Details" override="buildings\ashanti_yam_field\textures\ashanti1_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti2_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

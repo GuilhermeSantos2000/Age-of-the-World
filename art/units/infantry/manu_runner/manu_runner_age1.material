@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\manu_runner\textures\manu_runner_age1_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\manu_runner\textures\manu_runner_age1_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\manu_runner\textures\manu_runner_age1_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\manu_runner\textures\manu_runner_age1_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\manu_runner\textures\manu_runner_accessories_age1_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\manu_runner\textures\manu_runner_accessories_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\manu_runner\textures\manu_runner_accessories_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\manu_runner\textures\manu_runner_accessories_age1_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

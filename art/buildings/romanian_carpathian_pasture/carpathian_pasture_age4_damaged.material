@@ -1,0 +1,66 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\romanian_carpathian_pasture\textures\Carpathian_Pasture_Age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\romanian_carpathian_pasture\textures\Carpathian_Pasture_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\romanian_carpathian_pasture\textures\Carpathian_Pasture_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\romanian_carpathian_pasture\textures\Carpathian_Pasture_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

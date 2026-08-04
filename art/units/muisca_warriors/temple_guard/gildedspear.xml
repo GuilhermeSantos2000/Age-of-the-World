@@ -1,0 +1,4 @@
+<animfile>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\muisca_warriors\temple_guard\gildedspear</file></assetreference></component>
+  <anim>Idle<component>ModelComp</component></anim>
+</animfile>

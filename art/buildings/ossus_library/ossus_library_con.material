@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\ossus_library\textures\ossus_library_Con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\ossus_library\textures\ossus_library_Con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\ossus_library\textures\ossus_library_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

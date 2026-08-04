@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\light_cavalry\textures\danish_hussar_rider_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\europeans\crabat\textures\crabat_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\europeans\crabat\textures\crabat_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\light_cavalry\textures\danish_hussar_rider_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\revolution\death_hussar\textures\death_hussar_rider_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\revolution\death_hussar\textures\death_hussar_rider_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\light_cavalry\textures\light_cavalry_age2_rider_mata_masks">
+      </texture>
+      <texture name="Details" override="units\revolution\death_hussar\textures\death_hussar_rider_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

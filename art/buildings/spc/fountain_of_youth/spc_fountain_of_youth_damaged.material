@@ -1,0 +1,588 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\spc\fountain_of_youth\textures\Ossus_Fountain_Of_Youth_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_masks">
+      </texture>
+      <texture name="Details" override="buildings\spc\fountain_of_youth\textures\Ossus_Fountain_Of_Youth_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="parallax">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\spc\fountain_of_youth\textures\damaged_rock_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\fountain_of_youth\textures\damaged_rock_normal">
+      </texture>
+      <texture name="Masks" override="buildings\spc\fountain_of_youth\textures\damaged_rock_masks">
+      </texture>
+      <texture name="Height" override="buildings\spc\fountain_of_youth\textures\damaged_rock_height">
+      </texture>
+      <float name="ParallaxHeight" override="1.4400">
+      </float>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\spc\fountain_of_youth\textures\damaged_rock_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\fountain_of_youth\textures\damaged_rock_normal">
+      </texture>
+      <texture name="Masks" override="buildings\spc\fountain_of_youth\textures\damaged_rock_masks">
+      </texture>
+      <texture name="Height" override="buildings\spc\fountain_of_youth\textures\damaged_rock_height">
+      </texture>
+      <float name="ParallaxHeight" override="1.4400">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_fountain_palm_01_export\tree_fountain_palm_01_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_palm_01_export\tree_fountain_palm_01_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+      <texture name="SubSurface" override="terrain\trees\tree_fountain_palm_01_export\tree_fountain_palm_01_ss">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\trees\tree_fountain_palm_01_export\tree_fountain_palm_01_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_palm_01_export\tree_fountain_palm_01_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+      <texture name="SubSurface" override="terrain\trees\tree_fountain_palm_01_export\tree_fountain_palm_01_ss">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_fountain_palm_01_export\bark_1_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_palm_01_export\bark_1_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\trees\tree_fountain_palm_01_export\bark_1_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_palm_01_export\bark_1_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_fountain_palm_01_export\stem_green_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_palm_01_export\stem_green_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\trees\tree_fountain_palm_01_export\stem_green_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_palm_01_export\stem_green_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\textures\underbrush_forest_bush1_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\textures\underbrush_forest_bush1_matb_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\textures\underbrush_forest_bush1_matb_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\textures\underbrush_forest_bush1_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\textures\underbrush_forest_bush1_matb_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\textures\underbrush_forest_bush1_matb_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_borneo_palm_04_export\tree_borneo_palm_04_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_borneo_palm_04_export\tree_borneo_palm_04_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\trees\tree_borneo_palm_04_export\tree_borneo_palm_04_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\trees\tree_borneo_palm_04_export\tree_borneo_palm_04_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_borneo_palm_04_export\tree_borneo_palm_04_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\trees\tree_borneo_palm_04_export\tree_borneo_palm_04_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_forest_rock4\textures\underbrush_forest_rock4_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_forest_rock4\textures\underbrush_forest_rock4_mata_normals">
+      </texture>
+      <texture name="Masks" override="terrain\underbrush\underbrush_forest_rock4\textures\underbrush_forest_rock4_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_forest_rock4\textures\underbrush_forest_rock4_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_forest_rock4\textures\underbrush_forest_rock4_mata_normals">
+      </texture>
+      <texture name="Masks" override="terrain\underbrush\underbrush_forest_rock4\textures\underbrush_forest_rock4_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matj">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_06_export\underbrush_borneo_06_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_06_export\underbrush_borneo_06_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_06_export\underbrush_borneo_06_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_06_export\underbrush_borneo_06_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_06_export\underbrush_borneo_06_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_06_export\underbrush_borneo_06_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matk">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_06_export\bark_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_palm_01_export\stem_green_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_06_export\bark_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_palm_01_export\stem_green_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matl">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_rock_03_export\underbrush_borneo_rock_03_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_rock_03_export\underbrush_borneo_rock_03_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_rock_03_export\underbrush_borneo_rock_03_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_rock_03_export\underbrush_borneo_rock_03_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_rock_03_export\underbrush_borneo_rock_03_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_rock_03_export\underbrush_borneo_rock_03_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matm">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_jungle_ivy_export\underbrush_jungle_ivy_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_jungle_ivy_export\underbrush_jungle_ivy_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_jungle_ivy_export\underbrush_jungle_ivy_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_jungle_ivy_export\underbrush_jungle_ivy_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matn">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_fountain_fan_01_export\tree_fountain_fan_01_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_fan_01_export\tree_fountain_fan_01_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\trees\tree_fountain_fan_01_export\tree_fountain_fan_01_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_fountain_fan_01_export\tree_fountain_fan_01_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mato">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_08_export\underbrush_borneo_08_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_08_export\underbrush_borneo_08_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_08_export\underbrush_borneo_08_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_08_export\underbrush_borneo_08_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_08_export\underbrush_borneo_08_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_08_export\underbrush_borneo_08_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matq">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_jungle_plant10_export\underbrush_jungle_plant10_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_jungle_plant10_export\underbrush_jungle_plant10_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_jungle_plant10_export\underbrush_jungle_plant10_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_jungle_plant10_export\underbrush_jungle_plant10_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_jungle_plant10_export\underbrush_jungle_plant10_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_jungle_plant10_export\underbrush_jungle_plant10_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matr">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_jungle_plant10_export\twig_green_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_jungle_plant10_export\twig_green_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_jungle_plant10_export\twig_green_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_jungle_plant10_export\twig_green_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matv">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_underbrush_03_export\underbrush_borneo_underbrush_03_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_underbrush_03_export\underbrush_borneo_underbrush_03_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_underbrush_03_export\underbrush_borneo_underbrush_03_ss">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_underbrush_03_export\underbrush_borneo_underbrush_03_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_underbrush_03_export\underbrush_borneo_underbrush_03_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_underbrush_03_export\underbrush_borneo_underbrush_03_ss">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matx">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_underbrush_02_export\underbrush_borneo_underbrush_02_color">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_underbrush_02_export\underbrush_borneo_underbrush_02_color">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mats">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_forest_rock6\textures\underbrush_forest_rock6_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_forest_rock6\textures\underbrush_forest_rock6_mata_normals">
+      </texture>
+      <texture name="Masks" override="terrain\underbrush\underbrush_forest_rock6\textures\underbrush_forest_rock6_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_forest_rock6\textures\underbrush_forest_rock6_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_forest_rock6\textures\underbrush_forest_rock6_mata_normals">
+      </texture>
+      <texture name="Masks" override="terrain\underbrush\underbrush_forest_rock6\textures\underbrush_forest_rock6_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matt">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_forest_log3\textures\underbrush_forest_log3_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_forest_log3\textures\underbrush_forest_log3_matb_normals">
+      </texture>
+      <texture name="Masks" override="terrain\underbrush\underbrush_forest_log3\textures\underbrush_forest_log3_matb_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_forest_log3\textures\underbrush_forest_log3_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_forest_log3\textures\underbrush_forest_log3_matb_normals">
+      </texture>
+      <texture name="Masks" override="terrain\underbrush\underbrush_forest_log3\textures\underbrush_forest_log3_matb_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matu">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_lake_bush1_export\underbrush_lake_bush1_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_lake_bush1_export\underbrush_lake_bush1_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_lake_bush1_export\underbrush_lake_bush1_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_lake_bush1_export\underbrush_lake_bush1_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_lake_bush1_export\underbrush_lake_bush1_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_lake_bush1_export\underbrush_lake_bush1_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mataj">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_lake_bush1_export\trunk_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_lake_bush1_export\trunk_normal">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_lake_bush1_export\trunk_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_lake_bush1_export\trunk_normal">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matw">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <float name="FFT Displace" override="0.5340">
+      </float>
+      <float name="Reflection Normal" override="0.7560">
+      </float>
+      <float name="Refraction Normal" override="0.1530">
+      </float>
+      <float name="Surface Roughness" override="0.0000">
+      </float>
+      <float name="Reflection Intensity" override="0.1400">
+      </float>
+      <float name="Blur Intensity" override="0.4970">
+      </float>
+      <float name="Scatter Amount" override="0.0740">
+      </float>
+      <float name="Fog Color Mult" override="1.0000">
+      </float>
+      <float name="Fog Density" override="0.4740">
+      </float>
+      <float name="Caustics Scale" override="0.5500">
+      </float>
+      <float name="Caustics Intensity" override="1.2300">
+      </float>
+      <float name="Caustics Scroll Speed" override="0.0500">
+      </float>
+      <float name="Caustics Depth" override="1.0900">
+      </float>
+      <vector4 name="Scatter Color" override="0.145, 0.689, 0.656, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="1.000, 0.400, 0.000, 1.000">
+      </vector4>
+    </parameters>
+    <parameters variant="1">
+      <float name="FFT Displace" override="0.5340">
+      </float>
+      <float name="Reflection Normal" override="0.7560">
+      </float>
+      <float name="Refraction Normal" override="0.1530">
+      </float>
+      <float name="Surface Roughness" override="0.0000">
+      </float>
+      <float name="Reflection Intensity" override="0.1400">
+      </float>
+      <float name="Blur Intensity" override="0.4970">
+      </float>
+      <float name="Scatter Amount" override="0.0740">
+      </float>
+      <float name="Fog Color Mult" override="1.0000">
+      </float>
+      <float name="Fog Density" override="0.4740">
+      </float>
+      <float name="Caustics Scale" override="0.5500">
+      </float>
+      <float name="Caustics Intensity" override="1.2300">
+      </float>
+      <float name="Caustics Scroll Speed" override="0.0500">
+      </float>
+      <float name="Caustics Depth" override="1.0900">
+      </float>
+      <vector4 name="Scatter Color" override="0.145, 0.689, 0.656, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="1.000, 0.400, 0.000, 1.000">
+      </vector4>
+    </parameters>
+  </submaterial>
+  <submaterial name="maty">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_underbrush_01_export\underbrush_borneo_underbrush_01_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_underbrush_01_export\underbrush_borneo_underbrush_01_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_underbrush_01_export\underbrush_borneo_underbrush_01_ss">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_borneo_underbrush_01_export\underbrush_borneo_underbrush_01_color">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_borneo_underbrush_01_export\underbrush_borneo_underbrush_01_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+      <texture name="SubSurface" override="terrain\underbrush\underbrush_borneo_underbrush_01_export\underbrush_borneo_underbrush_01_ss">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

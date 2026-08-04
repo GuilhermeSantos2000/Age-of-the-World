@@ -1,0 +1,30 @@
+<damagetemplate>
+  <model name="buildings\sentry_post\mayan\mayan_sentry_post_age2_damaged">
+    <impactpoint name="boneimpact00" bone="boneimpact00" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debrs00" bone="debris00" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact01" bone="boneimpact01" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debrs01" bone="debris01" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact02" bone="boneimpact02" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debrs02" bone="debris02" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+      <part mesh="debrs11" bone="debris11" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact03" bone="boneimpact03" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debrs03" bone="debris03" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact04" bone="boneimpact04" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debrs04" bone="debris04" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact05" bone="boneimpact05" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debrs05" bone="debris05" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+  </model>
+</damagetemplate>

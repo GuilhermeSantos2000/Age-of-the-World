@@ -1,0 +1,52 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_corral\textures\Pirate_Corral_Age2_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_corral\textures\Pirate_Corral_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_corral\textures\Pirate_Corral_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\pirate_corral\textures\Pirate_Corral_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

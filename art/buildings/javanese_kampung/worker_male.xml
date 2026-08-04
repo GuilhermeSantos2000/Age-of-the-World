@@ -1,0 +1,9 @@
+<animfile>
+  <definebone>bone_sword</definebone>
+  <definebone>bone_hat</definebone>
+  <definebone>bone_gun</definebone>
+  <definebone>bip01 prop1</definebone>
+  <attachment>hoe<component>hoe<assetreference type="GrannyModel"><file>units\attachments\hoe_villager</file></assetreference></component><anim>Idle<component>hoe</component></anim></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>buildings\javanese_kampung\worker_male</file></assetreference></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\villager\villager_male_gatherfarmhoe</file><tag type="SpecificSoundSet" checkvisible="1" set="GatherFarm">0.16</tag><tag type="SpecificSoundSet" checkvisible="1" set="GatherFarm">0.27</tag><tag type="SpecificSoundSet" checkvisible="1" set="GatherFarm">0.39</tag><tag type="SpecificSoundSet" checkvisible="1" set="GatherFarm">0.67</tag><tag type="SpecificSoundSet" checkvisible="1" set="GatherFarm">0.78</tag><tag type="SpecificSoundSet" checkvisible="1" set="GatherFarm">0.89</tag></assetreference><component>ModelComp</component><attach a="hoe" frombone="MASTER" tobone="bip01 prop1" syncanims="0"></attach></anim>
+</animfile>

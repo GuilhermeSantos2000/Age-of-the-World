@@ -1,0 +1,22 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/spc_woodfort_wall/spc_woodfort_wall_large/textures/spc_woodfort_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/spc_woodfort_wall/spc_woodfort_wall_large/textures/spc_woodfort_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/spc_woodfort_wall/spc_woodfort_wall_large/textures/spc_woodfort_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\wall\zulu_walls\textures\Zulu_Gate_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/spc_woodfort_wall/spc_woodfort_wall_large/textures/spc_woodfort_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/spc_woodfort_wall/spc_woodfort_wall_large/textures/spc_woodfort_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

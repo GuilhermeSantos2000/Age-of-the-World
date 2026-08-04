@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\animals\turkey\textures\turkey_herdable_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\turkey\textures\turkey_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\animals\turkey\textures\turkey_mata_masks">
+      </texture>
+      <texture name="Details" override="units\animals\turkey\textures\turkey_herdable_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

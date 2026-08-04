@@ -1,0 +1,68 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\zulu_town_center\textures\Zulu_Town_Center_Age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\zulu_town_center\textures\Zulu_Town_Center_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\zulu_town_center\textures\Zulu_Town_Center_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\zulu_town_center\textures\Zulu_Town_Center_Age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\town_center\textures\town_center_age2_eth_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\town_center\textures\town_center_age2_eth_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\town_center\textures\town_center_age2_eth_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\town_center\textures\town_center_age2_eth_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\wall\zulu_walls\textures\Zulu_Wall_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/wall_wood_a/textures/wall_wood_a_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/wall_wood_a/textures/wall_wood_a_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\wall\zulu_walls\textures\Zulu_Wall_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

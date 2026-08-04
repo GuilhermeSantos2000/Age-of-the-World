@@ -1,0 +1,26 @@
+<composite>
+  <object>
+    <model>terrain\trees\tree_fir_snow_a</model>
+    <translation>2.40813,0,-2.46195</translation>
+    <rotation>0,0,0</rotation>
+    <scale>0.50,0.50,0.50</scale>
+  </object>
+  <object>
+    <model>terrain\great_plains\green_grass02</model>
+    <translation>1.68301,0,-2.52194</translation>
+    <rotation>0,-45,0</rotation>
+    <scale>1,1,1</scale>
+  </object>
+  <object>
+    <model>terrain\great_plains\green_grass01</model>
+    <translation>2.14311,0,-2.02955</translation>
+    <rotation>0,-20,0</rotation>
+    <scale>1,1,1</scale>
+  </object>
+  <object>
+    <model>terrain\great_plains\green_grass02</model>
+    <translation>2.72429,0,-1.99726</translation>
+    <rotation>0,45,0</rotation>
+    <scale>1,1,1</scale>
+  </object>
+</composite>

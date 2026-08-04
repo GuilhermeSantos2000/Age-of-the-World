@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\mayan_cabal\textures\Mayan_Cabal_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\mayan_cabal\textures\Mayan_Cabal_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\mayan_cabal\textures\Mayan_Cabal_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

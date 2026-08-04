@@ -1,0 +1,56 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\market\textures\market_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\market\textures\market_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\market\textures\market_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\market\textures\market_age1_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\moroccan_plantation\textures\market_age1_Damaged_V1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\market\textures\market_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\market\textures\market_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\market\textures\market_age1_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\moroccan_plantation\textures\market_age1_Damaged_V2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\market\textures\market_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\market\textures\market_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\market\textures\market_age1_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\moroccan_plantation\textures\market_age1_Damaged_V3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\market\textures\market_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\market\textures\market_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\market\textures\market_age1_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\moroccan_plantation\textures\market_age1_Damaged_V4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\market\textures\market_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\market\textures\market_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\market\textures\market_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

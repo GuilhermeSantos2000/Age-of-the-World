@@ -1,0 +1,154 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\flagpole_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_sentry_post\textures\flagpole_normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_sentry_post\textures\flagpole_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\flagpole_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_sentry_post\textures\flagpole_normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_sentry_post\textures\flagpole_masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\flagpole_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_sentry_post\textures\flagpole_normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_sentry_post\textures\flagpole_masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\flagpole_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_sentry_post\textures\flagpole_normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_sentry_post\textures\flagpole_masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\flagpole_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_sentry_post\textures\flagpole_normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_sentry_post\textures\flagpole_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\insuksuk_a_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_sentry_post\textures\insuksuk_a_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\insuksuk_a_Damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_sentry_post\textures\insuksuk_a_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\insuksuk_a_Damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_sentry_post\textures\insuksuk_a_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\insuksuk_a_Damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_sentry_post\textures\insuksuk_a_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\inuit_sentry_post\textures\insuksuk_a_Damaged_4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_sentry_post\textures\insuksuk_a_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\spc_aztec_temple\textures\spc_aztec_temple_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

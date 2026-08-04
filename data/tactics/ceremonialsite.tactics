@@ -1,0 +1,32 @@
+<tactics>
+  <action>
+    <name stringid="600636">SpeedAgeUp</name>
+    <type>DanceBonus</type>
+    <active>1</active>
+    <persistent>1</persistent>
+    <dancebonustype>UnitModification</dancebonustype>
+    <modifyprotoid>PolynesianCeremonialSite</modifyprotoid>
+    <modifymultiplier>0.2</modifymultiplier>
+    <modifyexponent>1.05</modifyexponent>
+    <modifybase>1.0</modifybase>
+    <modifytype>ResearchRate</modifytype>
+  </action>
+  <action>
+    <name stringid="600637">SpawnMoaisTravois</name>
+    <type>DanceBonus</type>
+    <dancebonustype>UnitSpawn</dancebonustype>
+    <modifyprotoid>MoaisTravois</modifyprotoid>
+    <modifymultiplier>0.12462</modifymultiplier>
+    <modifyexponent>0.908173</modifyexponent>
+    <modifybase>1.00</modifybase>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43295">ModifyGatherNoResource</name>
+    <type>ModifyGather</type>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <tactic>RapaNuyAgeUpTactic<action>SpeedAgeUp</action><action>SpawnMoaisTravois</action><action>ModifyGatherNoResource</action></tactic>
+</tactics>

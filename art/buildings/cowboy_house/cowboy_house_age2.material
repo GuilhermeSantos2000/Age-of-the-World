@@ -1,0 +1,36 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_house\textures\Cowboy_House_Age2V1_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_house\textures\Cowboy_House_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_house\textures\Cowboy_House_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_house\textures\Cowboy_House_Age2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\cowboy_house\textures\Cowboy_House_Age2V2_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_house\textures\Cowboy_House_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_house\textures\Cowboy_House_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_house\textures\Cowboy_House_Age2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\cowboy_house\textures\Cowboy_House_Age2V3_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_house\textures\Cowboy_House_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_house\textures\Cowboy_House_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_house\textures\Cowboy_House_Age2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

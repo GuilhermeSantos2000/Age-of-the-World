@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/rainforest_sentry_post\tupi/textures/wall_wood_a_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/wall_wood_a/textures/wall_wood_a_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/wall_wood_a/textures/wall_wood_a_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/asian_civs/spc/japanese_outpost/asian_outpost/textures/asian_outpost_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/asian_civs/spc/japanese_outpost/asian_outpost/textures/asian_outpost_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/asian_civs/spc/japanese_outpost/asian_outpost/textures/asian_outpost_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,104 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_wigwam\textures\wigwam_a_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_wigwam\textures\wigwam_a_matA_normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_wigwam\textures\wigwam_matA_masks">
+      </texture>
+      <texture name="Details" override="buildings\carib_wigwam\textures\wigwam_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\carib_town_center\textures\Carib_Town_Center_Age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\aztec_props\Atlas\aztec_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\aztec_props\Atlas\aztec_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\aztec_props\Atlas\aztec_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matj">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\india_props\Atlas\india_props_Basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\india_props\Atlas\india_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\india_props\Atlas\india_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matk">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\market_props\Atlas\market_generic_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\market_props\Atlas\market_generic_matC_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\market_props\Atlas\market_generic_matC_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

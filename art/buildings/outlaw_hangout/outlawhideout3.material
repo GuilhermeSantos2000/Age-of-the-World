@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="nuggets\abandoned_cabin\abandoned_cabin\textures\abandoned_cabin_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="nuggets\abandoned_cabin\abandoned_cabin\textures\abandoned_cabin_mata_normals">
+      </texture>
+      <texture name="Masks" override="nuggets\abandoned_cabin\abandoned_cabin\textures\abandoned_cabin_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\japan\gardensstuff\wip\3d\smalltree\textures\smalltree_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\japan\gardensstuff\wip\3d\smalltree\textures\smalltree_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\japan\gardensstuff\wip\3d\smalltree\textures\smalltree_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="objects\spc\igc_shipwreck\textures\debris01_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="objects\spc\igc_shipwreck\textures\debris01_mata_normals">
+      </texture>
+      <texture name="Masks" override="objects\spc\igc_shipwreck\textures\debris01_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="nuggets\abandoned_cabin\abandoned_cabin\textures\abandoned_cabin_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="nuggets\abandoned_cabin\abandoned_cabin\textures\abandoned_cabin_mata_normals">
+      </texture>
+      <texture name="Masks" override="nuggets\abandoned_cabin\abandoned_cabin\textures\abandoned_cabin_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

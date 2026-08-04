@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\khmer_dock\textures\Khmer_dock_age1_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\khmer_dock\textures\Khmer_dock_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\khmer_dock\textures\Khmer_dock_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\khmer_dock\textures\Khmer_dock_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

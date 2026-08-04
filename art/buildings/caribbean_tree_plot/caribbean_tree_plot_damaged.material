@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\caribbean_tree_plot\textures\Caribbean_Tree_Plot_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\caribbean_tree_plot\textures\Caribbean_Tree_Plot_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\caribbean_tree_plot\textures\Caribbean_Tree_Plot_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\caribbean_tree_plot\textures\Caribbean_Tree_Plot_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\nat_wood_crates_small_b_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\nat_wood_crates_small_b_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\nat_wood_crates_small_b_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

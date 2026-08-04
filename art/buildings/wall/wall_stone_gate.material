@@ -1,0 +1,54 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_details">
+      </texture>
+      <float name="AO Intensity" override="0.4000">
+      </float>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\wall\latin_walls\textures\wall_stone_latin_gate_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_details">
+      </texture>
+      <float name="AO Intensity" override="0.4000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\wall\latin_walls\textures\wall_stone_latin_gate_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\wall\wall_stone_gate\textures\wall_stone_gate_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

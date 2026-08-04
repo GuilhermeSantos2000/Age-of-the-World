@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\yoruba_textures\yoruba_hall_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\yoruba_textures\yoruba_hall_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\yoruba_textures\yoruba_hall_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\yoruba_textures\yoruba_hall_age2_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\yoruba_textures\yoruba_hall_age2_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\yoruba_textures\yoruba_hall_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

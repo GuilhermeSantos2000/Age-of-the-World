@@ -1,0 +1,54 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_3_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\Falconet\Textures\falconet_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\Falconet\Textures\falconet_matC_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\Falconet\Textures\falconet_matC_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\Falconet\Textures\falconet_matC_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_Normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

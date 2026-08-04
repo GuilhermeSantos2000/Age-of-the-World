@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\west\age_3\textures\west_dock_age3_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\west\age_3\textures\west_dock_age3_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\west\age_3\textures\west_dock_age3_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\west\age_3\textures\west_dock_age3_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\west\age_3\textures\west_dock_age3_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\west\age_3\textures\west_dock_age3_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\cowboy\textures\cowboy_dock_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\cowboy\textures\cowboy_dock_age3_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\cowboy\textures\cowboy_dock_age3_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\dock\west\age_3\textures\west_dock_age3_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\stolen_rocket\textures\rocket_guy_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\stolen_rocket\textures\rocket_guy_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\stolen_rocket\textures\rocket_guy_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\stolen_rocket\textures\rocket_guy_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

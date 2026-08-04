@@ -1,0 +1,80 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="destructible_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\tupi_town_center\textures\tupi_tc_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\tupi_town_center\textures\tupi_tc_1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\tupi_town_center\textures\tupi_tc_1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\tupi_town_center\textures\tupi_tc_1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\animals\cow\textures\cow_brown_middle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\cow\textures\cow_brown_middle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\cow\textures\cow_brown_middle_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\animals\cow\textures\cow_brown_middle_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\tupi_town_center\textures\tupi_tc_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\tupi_town_center\textures\tupi_tc_1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\tupi_town_center\textures\tupi_tc_1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\tupi_town_center\textures\tupi_tc_1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\market_props\Atlas\market_generic_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\market_props\Atlas\market_generic_matC_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\market_props\Atlas\market_generic_matC_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\india_props\Atlas\india_props_Basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\india_props\Atlas\india_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\india_props\Atlas\india_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

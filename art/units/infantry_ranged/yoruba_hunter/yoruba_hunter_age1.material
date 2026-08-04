@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\yoruba_hunter\textures\yoruba_hunter_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\natives\akan\textures\akan_musketeer_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\yoruba_hunter\textures\yoruba_hunter_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\yoruba_hunter\textures\yoruba_hunter_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

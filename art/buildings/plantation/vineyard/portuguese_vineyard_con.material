@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\vineyard\textures\Portuguese_Vineyard_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\vineyard\textures\Portuguese_Vineyard_Con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\vineyard\textures\Portuguese_Vineyard_Con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\vineyard\textures\Vines_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\vineyard\textures\Vines_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\vineyard\textures\Vines_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

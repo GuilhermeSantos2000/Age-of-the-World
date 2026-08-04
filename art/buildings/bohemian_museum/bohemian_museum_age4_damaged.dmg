@@ -1,0 +1,40 @@
+<damagetemplate>
+  <model name="buildings\bohemian_museum\bohemian_museum_age4_damaged">
+    <impactpoint name="boneimpact00" bone="boneimpact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_01" bone="debris_01" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact01" bone="boneimpact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_02" bone="debris_02" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact02" bone="boneimpact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_03" bone="debris_03" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact03" bone="boneimpact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_04" bone="debris_04" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact05" bone="boneimpact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_05" bone="debris_05" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact06" bone="boneimpact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_06" bone="debris_06" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact09" bone="boneimpact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_07" bone="debris_07" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact10" bone="boneimpact09" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_08" bone="debris_08" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact11" bone="boneimpact11" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris_09" bone="debris_09" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+  </model>
+</damagetemplate>

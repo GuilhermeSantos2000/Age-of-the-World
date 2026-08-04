@@ -124,6 +124,8 @@
         </excludetype>
         <excludetype type="TupiJaguar">
         </excludetype>
+        <excludetype type="InuitDogVillager">
+        </excludetype>
       </filter>
       <point x="0.0" y="3.7" dir="180">
       </point>
@@ -186,6 +188,8 @@
         </allowedtype>
         <allowedtype type="TupiJaguar">
         </allowedtype>
+        <allowedtype type="InuitDogVillager">
+        </allowedtype>
       </filter>
       <point x="0.0" y="0.0">
       </point>
@@ -200,6 +204,8 @@
         <allowedtype type="AnimalGuardian">
         </allowedtype>
         <allowedtype type="TupiJaguar">
+        </allowedtype>
+        <allowedtype type="InuitDogVillager">
         </allowedtype>
       </filter>
       <point x="0.0" y="0.0">

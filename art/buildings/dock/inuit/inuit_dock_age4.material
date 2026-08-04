@@ -1,0 +1,272 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\iroquois\props\textures\hc_canoe_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\iroquois\props\textures\hc_canoe_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\iroquois\props\textures\hc_canoe_matA_Masks">
+      </texture>
+      <texture name="Details" override="homecity\iroquois\props\textures\hc_canoe_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="homecity\iroquois\props\textures\hc_canoe_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\iroquois\props\textures\hc_canoe_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\iroquois\props\textures\hc_canoe_matA_Masks">
+      </texture>
+      <texture name="Details" override="homecity\iroquois\props\textures\hc_canoe_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="homecity\iroquois\props\textures\hc_canoe_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\iroquois\props\textures\hc_canoe_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\iroquois\props\textures\hc_canoe_matA_Masks">
+      </texture>
+      <texture name="Details" override="homecity\iroquois\props\textures\hc_canoe_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="homecity\iroquois\props\textures\hc_canoe_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\iroquois\props\textures\hc_canoe_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\iroquois\props\textures\hc_canoe_matA_Masks">
+      </texture>
+      <texture name="Details" override="homecity\iroquois\props\textures\hc_canoe_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="homecity\iroquois\props\textures\hc_canoe_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\iroquois\props\textures\hc_canoe_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\iroquois\props\textures\hc_canoe_matA_Masks">
+      </texture>
+      <texture name="Details" override="homecity\iroquois\props\textures\hc_canoe_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_Damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_Damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_Damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_Damaged_4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

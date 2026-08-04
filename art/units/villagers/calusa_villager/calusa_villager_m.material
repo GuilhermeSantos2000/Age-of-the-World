@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\villagers\calusa_villager\textures\calusa_villager_m_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\villagers\native_villager_m\textures\native_villager_m_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\villagers\native_villager_m\textures\native_villager_m_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\calusa_villager\textures\calusa_villager_m_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\villagers\calusa_villager\textures\calusa_villager_m_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\villagers\native_villager_m\textures\native_villager_m_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\villagers\native_villager_m\textures\native_villager_m_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\calusa_villager\textures\calusa_villager_m_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

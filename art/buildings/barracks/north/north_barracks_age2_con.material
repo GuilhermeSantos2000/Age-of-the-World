@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\barracks\north\textures\north_barracks_age2_con_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\barracks\east\age_2\textures\east_barracks_age2_con_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\barracks\east\age_2\textures\east_barracks_age2_con_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

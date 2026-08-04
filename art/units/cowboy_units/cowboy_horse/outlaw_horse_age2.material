@@ -1,0 +1,46 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cowboy_units\cowboy_horse\textures\outlaw_horse_age2_V1_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\outlaws\textures\outlaw_horse_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\outlaws\textures\outlaw_horse_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\outlaws\textures\outlaw_horse_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\cowboy_units\cowboy_horse\textures\outlaw_horse_age2_V2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\outlaws\textures\outlaw_horse_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\outlaws\textures\outlaw_horse_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\outlaws\textures\outlaw_horse_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\cowboy_units\cowboy_horse\textures\outlaw_horse_age2_V3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\outlaws\textures\outlaw_horse_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\outlaws\textures\outlaw_horse_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\outlaws\textures\outlaw_horse_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="units\cowboy_units\cowboy_horse\textures\outlaw_horse_age2_V4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\outlaws\textures\outlaw_horse_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\outlaws\textures\outlaw_horse_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\outlaws\textures\outlaw_horse_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

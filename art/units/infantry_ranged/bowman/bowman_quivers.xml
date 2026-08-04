@@ -1,0 +1,4 @@
+<animfile>
+  <component>quivers<logic type="Tech"><none><assetreference type="GrannyModel"><file>units\infantry_ranged\longbow\longbow_2age_quiver</file></assetreference></none><veteranbowman><assetreference type="GrannyModel"><file>units\infantry_ranged\longbow\longbow_3age_quiver</file></assetreference></veteranbowman><guardbowman><assetreference type="GrannyModel"><file>units\infantry_ranged\longbow\longbow_4age_quiver</file></assetreference></guardbowman></logic></component>
+  <anim>Idle<component>quivers</component></anim>
+</animfile>

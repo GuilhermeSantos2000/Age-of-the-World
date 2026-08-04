@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="patch/plymouth/male_pilgrim/textures/male_pilgrim_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="patch/plymouth/male_pilgrim/textures/male_pilgrim_mata_Normals">
+      </texture>
+      <texture name="Masks" override="patch/plymouth/male_pilgrim/textures/male_pilgrim_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\jesuit_villager/textures/male_pilgrim_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

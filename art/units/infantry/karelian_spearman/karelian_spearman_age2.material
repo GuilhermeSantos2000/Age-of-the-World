@@ -1,0 +1,24 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\karelian_spearman\textures\karelian_spearman_Age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\karelian_spearman\textures\karelian_spearman_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\karelian_spearman\textures\karelian_spearman_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\karelian_spearman\textures\karelian_spearman_Age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\karelian_spearman\textures\karelian_spearman_matb_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,37 @@
+<tactics>
+  <action>
+    <name stringid="38127">VolleyRangedAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <anim>Attack</anim>
+    <idleanim>Idle</idleanim>
+    <accuracy>1.0</accuracy>
+    <accuracyreductionfactor>0.5</accuracyreductionfactor>
+    <aimbonus>0</aimbonus>
+    <maxspread>5</maxspread>
+    <spreadfactor>0.25</spreadfactor>
+    <trackrating>12</trackrating>
+    <unintentionaldamagemultiplier>0.7</unintentionaldamagemultiplier>
+    <projectile>ArrowFlaming</projectile>
+    <rate type="Unit">1.0 </rate>
+    <numberprojectiles>4</numberprojectiles>
+    <displayednumberprojectiles>4</displayednumberprojectiles>
+  </action>
+  <action>
+    <name stringid="38118">BuildingAttack</name>
+    <type>Attack</type>
+    <maxrange>6</maxrange>
+    <rate type="LogicalTypeShipsAndBuildings">1.0 </rate>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <speedboost>1</speedboost>
+    <impacteffect>effects\impacts\torch</impacteffect>
+    <projectile>ArrowFlaming</projectile>
+    <anim>Attack</anim>
+    <idleanim>Idle</idleanim>
+    <numberprojectiles>4</numberprojectiles>
+    <displayednumberprojectiles>4</displayednumberprojectiles>
+  </action>
+  <tactic>Volley<action priority="100">VolleyRangedAttack</action><action priority="75">BuildingAttack</action><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>1</runaway><autoretarget>1</autoretarget><idleanim>Idle</idleanim><boredanim>Bored</boredanim><deathanim>Death_by_melee</deathanim><walkanim>Walk</walkanim><joganim>Jog</joganim><runanim>Eun</runanim></tactic>
+</tactics>

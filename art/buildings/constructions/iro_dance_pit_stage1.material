@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\iro_dance_pit_stage3\textures\iro_rock_circle_ntc_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\iro_dance_pit_stage3\textures\iro_rock_circle_ntc_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\iro_dance_pit_stage3\textures\iro_rock_circle_ntc_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\homecity_units\resource_haulers\wood_bundle\textures\wood_bundle_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\homecity_units\resource_haulers\wood_bundle\textures\wood_bundle_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\homecity_units\resource_haulers\wood_bundle\textures\wood_bundle_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

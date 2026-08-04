@@ -1,0 +1,24 @@
+<tactics>
+  <action>
+    <name stringid="112252">AreaHeal</name>
+    <type>AutoRangedModify</type>
+    <maxrange>20</maxrange>
+    <modifyabstracttype>LogicalTypeHealed</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifyamount>20</modifyamount>
+    <modifytargetlimit>50</modifytargetlimit>
+    <restricttoidleunits>1</restricttoidleunits>
+    <modelattachment>effects\areaheal.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="604267">MaintainHospitallers</name>
+    <type>Maintain</type>
+    <rate type="Footman">1.0</rate>
+    <maintaintrainpoints>70.0000</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <tactic>Normal<action>AreaHeal</action><action>MaintainHospitallers</action></tactic>
+</tactics>

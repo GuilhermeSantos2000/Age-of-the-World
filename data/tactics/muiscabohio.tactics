@@ -1,0 +1,11 @@
+<tactics>
+  <action>
+    <name stringid="69158">SpawnGuechaWarrior</name>
+    <type>Spawn</type>
+    <singleuse>1</singleuse>
+    <animationrate>1</animationrate>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <tactic>Normal<action>SpawnGuechaWarrior</action></tactic>
+</tactics>

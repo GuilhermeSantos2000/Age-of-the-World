@@ -402,6 +402,14 @@
     <tech row="0" page="1" column="0">PoliticianAdmiralDanish</tech>
     <tech row="0" page="1" column="0">PoliticianEngineerDanish</tech>
     <tech row="0" page="1" column="0">PoliticianRoyalistDanish</tech>
+    <tech row="0" page="1" column="0">PoliticianTheBraveScottish</tech>
+    <tech row="0" page="1" column="0">PoliticianMercContractorScottish</tech>
+    <tech row="0" page="1" column="0">PoliticianAdventurerScottish</tech>
+    <tech row="0" page="1" column="0">PoliticianLairdScottish</tech>
+    <tech row="0" page="1" column="0">PoliticianJacobiteScottish</tech>
+    <tech row="0" page="1" column="0">PoliticianClanChiefScottish</tech>
+    <tech row="0" page="1" column="0">PoliticianHighlandMarshallScottish</tech>
+    <tech row="0" page="1" column="0">PoliticianBlackDukeScottish</tech>
 	<contain>ZuluMatriarch</contain>
     <protoaction>
       <name>RangedAttackStJohn</name>
@@ -466,6 +474,7 @@
 	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
+	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
     <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
@@ -574,6 +583,7 @@
     <train row="0" page="6" column="4">ArmenianGrainCartBuilding</train>
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
+    <train row="0" page="6" column="17">ScottishCouncil</train>
     <train row="0" page="6" column="14">BohemianMuseum</train>
     <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
@@ -674,6 +684,7 @@
 	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
+	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
     <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
@@ -782,6 +793,7 @@
     <train row="0" page="6" column="4">ArmenianGrainCartBuilding</train>
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
+    <train row="0" page="6" column="17">ScottishCouncil</train>
     <train row="0" page="6" column="14">BohemianMuseum</train>
     <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
@@ -884,6 +896,7 @@
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
+	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
     <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
@@ -992,6 +1005,7 @@
     <train row="0" page="6" column="4">ArmenianGrainCartBuilding</train>
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
+    <train row="0" page="6" column="17">ScottishCouncil</train>
     <train row="0" page="6" column="14">BohemianMuseum</train>
     <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
@@ -1092,6 +1106,7 @@
 	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
+	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
     <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
@@ -1200,6 +1215,7 @@
     <train row="0" page="6" column="4">ArmenianGrainCartBuilding</train>
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
+    <train row="0" page="6" column="17">ScottishCouncil</train>
     <train row="0" page="6" column="14">BohemianMuseum</train>
     <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
@@ -1445,6 +1461,7 @@
 	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
+	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
     <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
@@ -1466,6 +1483,7 @@
     <train row="0" page="6" column="4">ArmenianGrainCartBuilding</train>
     <train row="0" page="6" column="10">Chapel</train>
     <train row="0" page="6" column="17">GrandHospital</train>
+    <train row="0" page="6" column="17">ScottishCouncil</train>
     <train row="0" page="255" column="1">PlantedForest</train>
     <flag>ForceFullTechUpdate</flag>
     <protoaction mergeMode='replace'>
@@ -1513,6 +1531,7 @@
 	<train row="0" page="6" column="0">HouseAnglos</train>
 	<train row="0" page="6" column="0">HouseLatin</train>
 	<train row="0" page="6" column="0">FinnishHouse</train>
+	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
     <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
@@ -1914,6 +1933,10 @@
 	<tech row="0" page="1" column="14">ChurchKnightsOfTheRedCross</tech>
 	<tech row="0" page="1" column="15">ChurchCouncilOfBasel</tech>
 	<tech row="0" page="1" column="15">ChurchCompactaOfPrague</tech>
+	<tech row="0" page="1" column="13">ChurchTacksmen</tech>
+	<tech row="0" page="1" column="14">ChurchTudorConquestOfIreland</tech>
+	<tech row="0" page="1" column="14">ChurchJacobitism</tech>
+	<tech row="0" page="1" column="15">ChurchHighlandHost</tech>
 </unit>
 <unit name="ypMonastery">
 	<tech row="0" page="1" column="0">ypKhmerMonasteryPetAura</tech>
@@ -2095,17 +2118,21 @@
 <unit name="FortFrontier">
     <train row="0" page="0" column="0">Arbalester</train>
     <train row="0" page="0" column="0">OssusPikeman</train>
+    <train row="0" page="0" column="0">ScottishClansman</train>
     <train row="0" page="0" column="1">Ranseur</train>
     <train row="0" page="0" column="1">OssusBoneguardMusketeer</train>
     <train row="0" page="0" column="1">DanishSnapphane</train>
     <train row="0" page="0" column="1">HussiteFlail</train>
+    <train row="0" page="0" column="1">ScottishKern</train>
     <train row="0" page="0" column="2">DanishIngenior</train>
     <train row="0" page="0" column="2">KarelianJaeger</train>
     <train row="0" page="0" column="2">Footman</train>
     <train row="0" page="0" column="2">OssusBoneguardSwordsman</train>
+    <train row="0" page="0" column="2">ScottishLowlander</train>
     <train row="0" page="0" column="3">KarelianSpearman</train>
     <train row="0" page="0" column="3">Bowman</train>
     <train row="0" page="0" column="3">OssusPistoleer</train>
+    <train row="0" page="0" column="3">ScottishGallowglass</train>
 	<train row="0" page="0" column="4">FinnishWhiteGuard</train>
     <train row="0" page="0" column="4">BohemianHandgunner</train>
     <train row="0" page="0" column="5">DanishRoyalLivgarde</train>
@@ -2118,21 +2145,28 @@
     <train row="0" page="0" column="7">OssusFlameThrower</train>
 	<train row="0" page="0" column="7">HussiteWagon</train>
     <train row="0" page="0" column="7">HoopThrower</train>
+    <train row="0" page="0" column="7">ScottishReiver</train>
     <train row="0" page="0" column="8">Tarasnice</train>
     <train row="0" page="0" column="9">SiegeRam</train>
     <train row="0" page="0" column="9">Espingol</train>
     <train row="0" page="0" column="10">Trebuchet</train>
     <train row="0" page="0" column="10">OssusFixedGunWagon</train>
+    <tech row="0" page="1" column="0">DunReinforcements</tech>
+    <tech row="0" page="1" column="1">DunDoubleWalls</tech>
 </unit>
 <unit name="Barracks">
     <train row="0" page="0" column="0">Arbalester</train>
+    <train row="0" page="0" column="0">ScottishClansman</train>
     <train row="0" page="0" column="1">Ranseur</train>
     <train row="0" page="0" column="1">DanishSnapphane</train>
+    <train row="0" page="0" column="1">ScottishKern</train>
+    <train row="0" page="0" column="2">KarelianJaeger</train>
     <train row="0" page="0" column="2">DanishIngenior</train>
     <train row="0" page="0" column="2">Footman</train>
+    <train row="0" page="0" column="2">ScottishLowlander</train>
     <train row="0" page="0" column="3">Bowman</train>
-    <train row="0" page="0" column="2">KarelianJaeger</train>
     <train row="0" page="0" column="3">KarelianSpearman</train>
+    <train row="0" page="0" column="3">ScottishGallowglass</train>
 	<train row="0" page="0" column="4">FinnishWhiteGuard</train>
     <train row="0" page="0" column="0">ArmenianMilitia</train>
     <train row="0" page="0" column="1">ArmenianFedayi</train>
@@ -2144,9 +2178,15 @@
     <train row="0" page="0" column="5">DanishRoyalLivgarde</train>
     <tech row="0" page="1" column="0">GuardFinnishPikeman</tech>
     <tech row="0" page="1" column="0">ImperialFinnishPikeman</tech>
+    <tech row="0" page="1" column="0">VeteranClansman</tech>
+    <tech row="0" page="1" column="0">RGCovenanters</tech>
+    <tech row="0" page="1" column="0">ImperialCovenanters</tech>
     <tech row="0" page="1" column="1">VeteranSnapphane</tech>
 	<tech row="0" page="1" column="1">GuardSnapphane</tech>
     <tech row="0" page="1" column="1">ImperialSnapphane</tech>
+    <tech row="0" page="1" column="1">VeteranKern</tech>
+    <tech row="0" page="1" column="1">GuardKern</tech>
+    <tech row="0" page="1" column="1">ImperialKern</tech>
     <tech row="0" page="1" column="2">VeteranIngenior</tech>
 	<tech row="0" page="1" column="2">RGShcleswigIngeniors</tech>
     <tech row="0" page="1" column="2">ImperialShcleswigIngenior</tech>
@@ -2155,10 +2195,17 @@
 	<tech row="0" page="1" column="2">VeteranKarelianJaeger</tech>
     <tech row="0" page="1" column="2">GuardKarelianJaeger</tech>
     <tech row="0" page="1" column="2">ImperialKarelianJaeger</tech>
+    <tech row="0" page="1" column="2">VeteranLowlander</tech>
+    <tech row="0" page="1" column="2">RGHighlanders</tech>
+    <tech row="0" page="1" column="2">ImperialHighlanders</tech>
     <tech row="0" page="1" column="3">ImperialKarelianSpearman</tech>
     <tech row="0" page="1" column="3">GuardKarelianSpearman</tech>
+    <tech row="0" page="1" column="3">GuardGallowglass</tech>
+    <tech row="0" page="1" column="3">ImperialGallowglass</tech>
 	<tech row="0" page="1" column="4">ImperialFinnishWhiteGuard</tech>
     <tech row="0" page="1" column="4">GuardFinnishWhiteGuard</tech>
+    <tech row="0" page="1" column="4">RGUlsterBrigadiers</tech>
+    <tech row="0" page="1" column="4">ImperialUlsterBrigadiers</tech>
     <tech row="0" page="1" column="0">VeteranArbalester</tech>
     <tech row="0" page="1" column="0">GuardArbalester</tech>
     <tech row="0" page="1" column="0">ImperialArbalester</tech>
@@ -2201,6 +2248,7 @@
 	<train row="0" page="0" column="1">Jyllaender</train>
 	<train row="0" page="0" column="0">ArmenianAyruzdiCavalry</train>
 	<train row="0" page="0" column="1">ArmenianAspet</train>
+	<train row="0" page="0" column="1">ScottishReiver</train>
 	<train row="0" page="0" column="3">HussiteWagon</train>
 	<tech row="0" page="1" column="0">VeteranFinnishHakkapel</tech>
     <tech row="0" page="1" column="0">GuardFinnishHakkapel</tech>
@@ -2213,6 +2261,8 @@
     <tech row="0" page="1" column="0">ImperialAyruzdiCavalry</tech>
     <tech row="0" page="1" column="0">RGGuardHussars</tech>
     <tech row="0" page="1" column="0">ImperialGuardHussars</tech>
+    <tech row="0" page="1" column="0">RGHobelars</tech>
+    <tech row="0" page="1" column="0">ImperialHobelars</tech>
     <tech row="0" page="1" column="1">GuardFinnishRider</tech>
     <tech row="0" page="1" column="1">ImperialFinnishRider</tech>
     <tech row="0" page="1" column="1">VeteranCranequinier</tech>
@@ -2220,6 +2270,8 @@
     <tech row="0" page="1" column="1">ImperialCranequinier</tech>
     <tech row="0" page="1" column="1">GuardAspet</tech>
     <tech row="0" page="1" column="1">ImperialAspet</tech>
+    <tech row="0" page="1" column="1">GuardReiver</tech>
+    <tech row="0" page="1" column="1">ImperialReiver</tech>
     <tech row="0" page="1" column="2">RGBohemianDragoons</tech>
     <tech row="0" page="1" column="2">ImperialRGBohemianDragoons</tech>
     <tech row="0" page="1" column="2">GuardJyllaender</tech>
@@ -2269,6 +2321,7 @@
     <train row="0" page="0" column="0">FishingRaft</train>
 	<train row="0" page="0" column="0">Umiak</train>
     <train row="0" page="0" column="0">Piroga</train>
+    <train row="0" page="0" column="0">ScottishCurrach</train>
 	<train row="0" page="0" column="1">StJohnGalley</train>
 	<train row="0" page="0" column="1">DanishGunboat</train>
 	<train row="0" page="0" column="1">NokaCanoe</train>
@@ -2441,9 +2494,12 @@
     <populationcount>1</populationcount>
 </unit>
 <unit name="FishingBoat">
+    <train row="0" page="0" column="0">CalusaFishTrap</train>
+    <train row="0" page="0" column="0">ScottishBurgh</train>
     <protoaction>
       <name>Build</name>
       <rate type="CalusaFishTrap">1.000000</rate>
+      <rate type="ScottishBurgh">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="deFishingBoatAfrican">
@@ -11442,8 +11498,8 @@
     <portraiticon>resources\art\buildings\nahhut_portrait.png</portraiticon>
     <rollovertextid>600677</rollovertextid>
     <shortrollovertextid>25701</shortrollovertextid>
-    <initialhitpoints>600.0000</initialhitpoints>
-    <maxhitpoints>600.0000</maxhitpoints>
+    <initialhitpoints>1500.0000</initialhitpoints>
+    <maxhitpoints>1500.0000</maxhitpoints>
     <los>12.0000</los>
     <buildpoints>15.0000</buildpoints>
     <buildlimit>40</buildlimit>
@@ -46338,7 +46394,6 @@
     <flag>Doppled</flag>
     <flag>SelectWithObstruction</flag>
     <flag>DisplayRange</flag>
-    <flag>ShowAreaHealRate</flag>
     <flag>PaintTextureWhenPlacing</flag>
     <flag>FlattenGround</flag>
     <flag>ColonyBuilding</flag>
@@ -59276,8 +59331,8 @@
   <unit id="6734" name="ComancheWarSettlement">
     <dbid>10734</dbid>
     <displaynameid>600076</displaynameid>
-    <obstructionradiusx>4.0000</obstructionradiusx>
-    <obstructionradiusz>4.0000</obstructionradiusz>
+    <obstructionradiusx>4.5000</obstructionradiusx>
+    <obstructionradiusz>4.5000</obstructionradiusz>
     <maxvelocity>0.0000</maxvelocity>
     <movementtype>land</movementtype>
     <animfile>buildings\comanche_war_settlement\comanche_war_settlement.xml</animfile>
@@ -59358,8 +59413,8 @@
   <unit id="6735" name="ComancheArtilleryFoundry">
     <dbid>10735</dbid>
     <displaynameid>43506</displaynameid>
-    <obstructionradiusx>4.5000</obstructionradiusx>
-    <obstructionradiusz>4.5000</obstructionradiusz>
+    <obstructionradiusx>4.0000</obstructionradiusx>
+    <obstructionradiusz>4.0000</obstructionradiusz>
     <maxvelocity>0.0000</maxvelocity>
     <movementtype>land</movementtype>
     <animfile>buildings\comanche_siege_workshop\comanche_siege_workshop.xml</animfile>
@@ -66853,6 +66908,1113 @@
     <protoaction>
       <name>AutoGatherGold</name>
       <rate type="Gold">0.60000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6816" name="ScottishCrannog">
+    <dbid>10816</dbid>
+    <displaynameid>606116</displaynameid>
+    <populationcapaddition>10</populationcapaddition>
+    <obstructionradiusx>3.0000</obstructionradiusx>
+    <obstructionradiusz>3.0000</obstructionradiusz>
+    <maxvelocity>0.0000</maxvelocity>
+    <movementtype>water</movementtype>
+    <animfile>buildings\scottish_crannog\scottish_crannog.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <physicsinfo>house</physicsinfo>
+    <icon>resources\art\buildings\crannog_icon.png</icon>
+    <portraiticon>resources\art\buildings\crannog_portrait.png</portraiticon>
+    <rollovertextid>606117</rollovertextid>
+    <shortrollovertextid>606118</shortrollovertextid>
+    <initialhitpoints>1200.0000</initialhitpoints>
+    <maxhitpoints>1200.0000</maxhitpoints>
+    <los>12.0000</los>
+    <buildpoints>10.0000</buildpoints>
+    <freebuildpoints>80.0000</freebuildpoints>
+    <buildlimit>20</buildlimit>
+    <bounty>40.0000</bounty>
+    <buildbounty>20.0000</buildbounty>
+    <cost resourcetype="Wood">150.0000</cost>
+    <buildingworkrate>1.0000</buildingworkrate>
+    <displayedrange>20.0000</displayedrange>
+    <maxcontained>20</maxcontained>
+    <allowedage>0</allowedage>
+    <armor type="Siege" value="0.0000">
+    </armor>
+    <builderlimit>8</builderlimit>
+    <buildingworkrate>0.5000</buildingworkrate>
+    <unittype>LogicalTypeValidSabotage</unittype>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeBuildingsNotWalls</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeShipsAndBuildings</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeBuildingsNotWallsOrGroves</unittype>
+    <unittype>BuildingClass</unittype>
+    <unittype>Economic</unittype>
+    <unittype>ColonyBuilding</unittype>
+    <unittype>AbstractHouse</unittype>
+    <unittype>Building</unittype>
+    <unittype>LogicalTypeBuildingsNoRangedAttack</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>HasBountyValue</unittype>
+    <train row="0" page="0" column="0">ScottishCurrach</train>
+    <flag>EnterHotkeyContext</flag>
+    <flag>AllowAutoGarrison</flag>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>StartsAtFullEfficiency</flag>
+    <flag>Immoveable</flag>
+    <flag>NoBloodOnDeath</flag>
+    <flag>ObscuresUnits</flag>
+    <flag>NoIdleActions</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>Doppled</flag>
+    <flag>SelectWithObstruction</flag>
+    <flag>PaintTextureWhenPlacing</flag>
+    <flag>DecalStickToWaterSurface</flag>
+    <flag>DisplayRange</flag>
+    <flag>RangeDisplayedAsSquare</flag>
+    <flag>TieToWaterSurface</flag>
+    <flag>FlattenGround</flag>
+    <flag>ColonyBuilding</flag>
+    <flag>ColonyPlacementL</flag>
+    <flag>Tracked</flag>
+    <flag>HasGatherPoint</flag>
+    <contain>ScottishCurrach</contain>
+    <contain>ypFishingBoatAsian</contain>
+    <contain>xpTlalocCanoe</contain>
+    <contain>FishingBoat</contain>
+    <contain>xpWarCanoe</contain>
+    <contain>deFishingBoatAfrican</contain>
+    <contain indelay="3.0" outdelay="0.0">Canoe</contain>
+    <command page="10" column="7">Delete</command>
+    <command page="10" column="5">Eject</command>
+    <command page="10" column="2">SetGatherPointEconomy</command>
+    <command page="10" column="3">SetGatherPointMilitary</command>
+    <command page="10" column="8">CancelAllQueued</command>
+    <tactics>crannog.tactics</tactics>
+    <protoaction>
+      <name>AntiShipAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Siege</damagetype>
+      <maxrange>32.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractSiegeTrooper">0.500000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6817" name="ScottishBurgh">
+    <dbid>10817</dbid>
+    <displaynameid>606125</displaynameid>
+    <populationcapaddition>15</populationcapaddition>
+    <obstructionradiusx>4.0000</obstructionradiusx>
+    <obstructionradiusz>4.0000</obstructionradiusz>
+    <maxvelocity>0.0000</maxvelocity>
+    <movementtype>land</movementtype>
+    <animfile>buildings\scottish_burgh\scottish_burgh.xml</animfile>
+    <deadreplacement>BuildingRubble4x4</deadreplacement>
+    <deadreplacementlifespan>15</deadreplacementlifespan>
+    <impacttype>Wood</impacttype>
+    <physicsinfo>house</physicsinfo>
+    <placementfile>buildingsmall.xml</placementfile>
+    <icon>resources\art\buildings\scottishburgh_icon.png</icon>
+    <portraiticon>resources\art\buildings\scottishburgh_portrait.png</portraiticon>
+    <rollovertextid>606126</rollovertextid>
+    <shortrollovertextid>25701</shortrollovertextid>
+    <initialhitpoints>1500.0000</initialhitpoints>
+    <maxhitpoints>1500.0000</maxhitpoints>
+    <los>12.0000</los>
+    <displayedrange>24.0000</displayedrange>
+    <buildpoints>15.0000</buildpoints>
+    <buildlimit>14</buildlimit>
+    <bounty>20.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Wood">150.0000</cost>
+    <buildingworkrate>1.0000</buildingworkrate>
+    <allowedage>0</allowedage>
+    <armor type="Siege" value="0.0000">
+    </armor>
+    <builderlimit>8</builderlimit>
+    <buildingworkrate>0.5000</buildingworkrate>
+    <unittype>LogicalTypeValidSabotage</unittype>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeBuildingsNotWalls</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeShipsAndBuildings</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeBuildingsNotWallsOrGroves</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractHouse</unittype>
+    <unittype>ColonyBuilding</unittype>
+    <unittype>BuildingClass</unittype>
+    <unittype>Economic</unittype>
+    <unittype>Building</unittype>
+    <tech row="0" page="1" column="4">GreatCoat</tech>
+    <tech row="0" page="1" column="3">Blunderbuss</tech>
+    <tech row="0" page="1" column="0">HuntingDogs</tech>
+    <tech row="0" page="1" column="1">Gangsaw</tech>
+    <tech row="0" page="1" column="2">PlacerMines</tech>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>StartsAtFullEfficiency</flag>
+    <flag>Immoveable</flag>
+	<flag>AllowAutoGarrison</flag>
+    <flag>NoBloodOnDeath</flag>
+    <flag>ObscuresUnits</flag>
+    <flag>NoIdleActions</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>Doppled</flag>
+    <flag>SelectWithObstruction</flag>
+    <flag>PaintTextureWhenPlacing</flag>
+    <flag>DisplayRange</flag>
+    <flag>RangeDisplayedAsSquare</flag>
+    <flag>FlattenGround</flag>
+    <flag>ColonyBuilding</flag>
+    <flag>ColonyPlacementL</flag>
+    <flag>HasGatherPoint</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="2">SetGatherPointEconomy</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>burgh.tactics</tactics>
+    <protoaction>
+      <name>Autogather</name>
+      <rate type="Gold">0.100000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6818" name="ScottishDunIcon">
+    <dbid>10818</dbid>
+    <icon>resources\art\buildings\dun_icon.png</icon>
+    <portraiticon>resources\art\buildings\dun_portrait.png</portraiticon>
+  </unit>
+  <unit id="6819" name="ScottishCurrach">
+    <dbid>10819</dbid>
+    <displaynameid>606127</displaynameid>
+    <editornameid>606128</editornameid>
+    <populationcount>2</populationcount>
+    <obstructionradiusx>0.9900</obstructionradiusx>
+    <obstructionradiusz>1.9900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.0000</maxvelocity>
+    <maxrunvelocity>6.0000</maxrunvelocity>
+    <movementtype>water</movementtype>
+    <turnrate>6.0000</turnrate>
+    <animfile>units\naval\currach\scottish_currach.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <physicsinfo>house</physicsinfo>
+    <icon>resources\art\units\currach_icon.png</icon>
+    <portraiticon>resources\art\units\currach_portrait.png</portraiticon>
+    <rollovertextid>606129</rollovertextid>
+    <shortrollovertextid>25636</shortrollovertextid>
+    <initialhitpoints>220.0000</initialhitpoints>
+    <maxhitpoints>220.0000</maxhitpoints>
+    <los>18.0000</los>
+    <unitaitype>Civilian</unitaitype>
+    <trainpoints>25.0000</trainpoints>
+    <buildlimit>45</buildlimit>
+    <bounty>7.0000</bounty>
+    <buildbounty>7.0000</buildbounty>
+    <cost resourcetype="Wood">120.0000</cost>
+    <autogathertype>AbstractFishOrWhale</autogathertype>
+    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
+    <maxcontained>10</maxcontained>
+    <allowedage>0</allowedage>
+    <armor type="Ranged" value="0.5000">
+    </armor>
+    <unittype>LogicalTypeValidSabotage</unittype>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeEasySelectAvoid</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeAffectedByTownBell</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeShipsAndBuildings</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMalteseCivBonusArtilleryAndShips</unittype>
+    <unittype>LogicalTypeMalteseCivBonus</unittype>
+    <unittype>LogicalTypeMalteseCivBonusHealsWhenIdle</unittype>
+    <unittype>Ship</unittype>
+    <unittype>Transport</unittype>
+    <unittype>Economic</unittype>
+    <unittype>EconomicUnit</unittype>
+    <unittype>AbstractVillager</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Unit</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>ValidIdleVillager</unittype>
+    <unittype>AbstractFishingBoat</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <train row="0" page="0" column="1">deFishTrap</train>
+    <train row="0" page="0" column="0">ScottishCrannog</train>
+    <flag>TieToWaterSurface</flag>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>DecalStickToWaterSurface</flag>
+    <flag>FadeOutDecalOnDeath</flag>
+    <flag>AllowAutoGarrison</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>NoBloodOnDeath</flag>
+    <flag>Tracked</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <contain indelay="1.5" outdelay="0.0">AbstractArtillery</contain>
+    <contain>LogicalTypeGarrisonInShips</contain>
+    <command page="10" column="5">Eject</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="7">Delete</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>currach.tactics</tactics>
+    <protoaction>
+      <name>Gather</name>
+      <rate type="AbstractWhale">1.000000</rate>
+      <rate type="AbstractFish">1.340000</rate>
+    </protoaction>
+    <protoaction>
+      <name>Build</name>
+      <rate type="ScottishBurgh">1.000000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6820" name="ScottishClansman">
+    <dbid>10820</dbid>
+    <displaynameid>606132</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Body</formationcategory>
+    <maxvelocity>6.5000</maxvelocity>
+    <maxrunvelocity>8.500</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\infantry\scottish_clansman\clansman.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\natives\europeans\clansman_icon.png</icon>
+    <portraiticon>resources\art\units\natives\europeans\clansman_portrait.png</portraiticon>
+    <rollovertextid>606133</rollovertextid>
+    <shortrollovertextid>25702</shortrollovertextid>
+    <initialhitpoints>140.0000</initialhitpoints>
+    <maxhitpoints>140.0000</maxhitpoints>
+    <los>12.0000</los>
+    <unitaitype>HandCombative</unitaitype>
+    <trainpoints>30.0000</trainpoints>
+    <bounty>11.0000</bounty>
+    <buildbounty>11.0000</buildbounty>
+    <cost resourcetype="Food">70.0000</cost>
+    <cost resourcetype="Wood">40.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Hand" value="0.1500">
+    </armor>
+    <veterancybonus>
+      <rank id="0">
+        <veterancymodify modifytype="Damage">1.2000</veterancymodify>
+      </rank>
+      <rank id="1">
+        <veterancymodify modifytype="Damage">1.3000</veterancymodify>
+      </rank>
+      <rank id="2">
+        <veterancymodify modifytype="Damage">1.4000</veterancymodify>
+      </rank>
+    </veterancybonus>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractHandInfantry</unittype>
+    <unittype>AbstractCoyoteMan</unittype>
+    <unittype>AbstractLightInfantry</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>Tracked</flag>
+    <flag>ExperienceUnit</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>swordsman.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>16.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>CoverBuildingAttack</name>
+      <damage>8.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>CoverHandAttack</name>
+      <damage>7.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.750000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.750000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.750000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6821" name="ScottishLowlander">
+    <dbid>10821</dbid>
+    <displaynameid>606134</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Ranged</formationcategory>
+    <maxvelocity>4.2500</maxvelocity>
+    <maxrunvelocity>6.2500</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\infantry_ranged\scottish_lowlander\lowlander.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\natives\europeans\lowlander_foot_icon.png</icon>
+    <portraiticon>resources\art\units\natives\europeans\lowlander_foot_portrait.png</portraiticon>
+    <rollovertextid>606135</rollovertextid>
+    <shortrollovertextid>25669</shortrollovertextid>
+    <initialhitpoints>130.0000</initialhitpoints>
+    <maxhitpoints>130.0000</maxhitpoints>
+    <los>16.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>30.0000</trainpoints>
+    <bounty>10.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Food">50.0000</cost>
+    <cost resourcetype="Gold">40.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Hand" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractHeavyInfantry</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractGunpowderTrooper</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>AbstractMusketeer</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>musketBayonet.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>19.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">3.00000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.25000</damagebonus>
+      <handattackdisplayrange>1</handattackdisplayrange>
+    </protoaction>
+    <protoaction>
+      <name>DefendRangedAttack</name>
+      <damage>19.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">3.00000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.25000</damagebonus>
+      <handattackdisplayrange>1</handattackdisplayrange>
+    </protoaction>
+    <protoaction>
+      <name>StaggerHandAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">3.00000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.25000</damagebonus>
+      <handattackdisplayrange>1</handattackdisplayrange>
+    </protoaction>
+    <protoaction>
+      <name>StaggerRangedAttack</name>
+      <damage>19.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>VolleyHandAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">3.00000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.25000</damagebonus>
+      <handattackdisplayrange>1</handattackdisplayrange>
+    </protoaction>
+    <protoaction>
+      <name>VolleyRangedAttack</name>
+      <damage>19.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+    </protoaction>
+  </unit>
+  <unit id="6822" name="ScottishKern">
+    <dbid>10822</dbid>
+    <displaynameid>606138</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Ranged</formationcategory>
+    <maxvelocity>4.5000</maxvelocity>
+    <maxrunvelocity>6.5000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\infantry_ranged\scottish_kern\kern.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\kern_icon.png</icon>
+    <portraiticon>resources\art\units\kern_portrait.png</portraiticon>
+    <rollovertextid>606139</rollovertextid>
+    <shortrollovertextid>42032</shortrollovertextid>
+    <initialhitpoints>125.0000</initialhitpoints>
+    <maxhitpoints>125.0000</maxhitpoints>
+    <los>16.0000</los>
+    <projectileprotounit>Javelin</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>30.0000</trainpoints>
+    <bounty>10.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Food">55.0000</cost>
+    <cost resourcetype="Wood">40.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Hand" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractSkirmisher</unittype>
+    <unittype>AbstractArcher</unittype>
+    <unittype>AbstractFootArcher</unittype>
+    <unittype>AbstractArchaicInfantry</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>javelineer.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>8.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">5.000000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">3.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyHandAttack</name>
+      <damage>8.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">5.000000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">3.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyRangedAttack</name>
+      <damage>22.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>13.000000</maxrange>
+      <rof>3.000000</rof>
+      <projectile>Javelin</projectile>
+    </protoaction>
+  </unit>
+  <unit id="6823" name="ScottishGallowglass">
+    <dbid>10823</dbid>
+    <displaynameid>606136</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Body</formationcategory>
+    <maxvelocity>5.5000</maxvelocity>
+    <maxrunvelocity>7.500</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\infantry\scottish_gallowglass\gallowglass.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\mercenaries\gallowglass\gallowglass_icon.png</icon>
+    <portraiticon>resources\art\units\mercenaries\gallowglass\gallowglass_portrait.png</portraiticon>
+    <rollovertextid>606137</rollovertextid>
+    <shortrollovertextid>25696</shortrollovertextid>
+    <initialhitpoints>240.0000</initialhitpoints>
+    <maxhitpoints>240.0000</maxhitpoints>
+    <los>12.0000</los>
+    <rechargetime>36.0000</rechargetime>
+    <unitaitype>HandCombative</unitaitype>
+    <trainpoints>40.0000</trainpoints>
+    <bounty>30.0000</bounty>
+    <buildbounty>30.0000</buildbounty>
+    <cost resourcetype="Food">80.0000</cost>
+    <cost resourcetype="Gold">80.0000</cost>
+    <allowedage>2</allowedage>
+    <armor type="Hand" value="0.2500">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractHeavyInfantry</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>Unit</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractHandInfantry</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="7">Delete</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>gallowglass.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>30.000000</damage>
+      <damagetype>Siege</damagetype>
+      <maxrange>9.000000</maxrange>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>CoverBuildingAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Siege</damagetype>
+      <maxrange>9.000000</maxrange>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>CoverHandAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagecap>52.50000</damagecap>
+      <damagearea>2.000000</damagearea>
+      <damageflags>Enemy</damageflags>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>30.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagecap>105.00000</damagecap>
+      <damagearea>2.000000</damagearea>
+      <damageflags>Enemy</damageflags>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>ChargeSwashbucklerAttack</name>
+      <damage>50.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagecap>135.000000</damagecap>
+      <damagearea>2.000000</damagearea>
+      <damageflags>Enemy</damageflags>
+    </protoaction>
+    <protoaction>
+      <name>ChargeSwashbucklerCoverAttack</name>
+      <damage>25.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagecap>90.000000</damagecap>
+      <damagearea>2.000000</damagearea>
+      <damageflags>Enemy</damageflags>
+    </protoaction>
+    <protoaction>
+      <name>GuardianAttack</name>
+      <damage>30.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+    </protoaction>
+    <protoaction>
+      <name>GuardianCoverAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+    </protoaction>
+  </unit>
+  <unit id="6824" name="ScottishReiver">
+    <dbid>10824</dbid>
+    <displaynameid>606140</displaynameid>
+    <populationcount>2</populationcount>
+    <obstructionradiusx>0.7900</obstructionradiusx>
+    <obstructionradiusz>0.7900</obstructionradiusz>
+    <formationcategory>Mobile</formationcategory>
+    <maxvelocity>6.7500</maxvelocity>
+    <maxrunvelocity>8.7500</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\cavalry\scottish_reiver\scottish_reiver_horse.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>cav</physicsinfo>
+    <icon>resources\art\units\borderreiver_icon.png</icon>
+    <portraiticon>resources\art\units\borderreiver_portrait.png</portraiticon>
+    <rollovertextid>606141</rollovertextid>
+    <shortrollovertextid>46300</shortrollovertextid>
+    <initialhitpoints>230.0000</initialhitpoints>
+    <maxhitpoints>230.0000</maxhitpoints>
+    <los>14.0000</los>
+    <projectileprotounit>Tomahawk</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>40.0000</trainpoints>
+    <bounty>18.0000</bounty>
+    <buildbounty>18.0000</buildbounty>
+    <cost resourcetype="Food">100.0000</cost>
+    <cost resourcetype="Gold">75.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Hand" value="0.3000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractRangedCavalry</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>AbstractLightCavalry</unittype>
+    <unittype>AbstractArcher</unittype>
+    <unittype>AbstractCavalry</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>tomahawkcavalry.tactics</tactics>
+    <protoaction>
+      <name>RangedAttack</name>
+      <damage>19.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractHeavyCavalry">2.50000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">2.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.50000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.00000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractWall">0.500000</damagebonus>
+      <damagebonus type="AbstractResourceEnclosure">1.500000</damagebonus>
+      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>ChargeAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractHeavyCavalry">4.500000</damagebonus>
+      <damagebonus type="AbstractCoyoteMan">3.000000</damagebonus>
+      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6825" name="ScottishCouncil">
+    <dbid>10825</dbid>
+    <displaynameid>606266</displaynameid>
+    <obstructionradiusx>7.0000</obstructionradiusx>
+    <obstructionradiusz>3.0000</obstructionradiusz>
+    <maxvelocity>0.0000</maxvelocity>
+    <movementtype>land</movementtype>
+    <animfile>buildings\scottish_council\scottish_council.xml</animfile>
+    <impacttype>Stone</impacttype>
+    <physicsinfo>house</physicsinfo>
+    <placementfile>buildinglarge.xml</placementfile>
+    <icon>resources\art\buildings\scottishcouncil_icon.png</icon>
+    <portraiticon>resources\art\buildings\scottishcouncil_portrait.png</portraiticon>
+    <rollovertextid>606267</rollovertextid>
+    <shortrollovertextid>606266</shortrollovertextid>
+    <initialhitpoints>2500.0000</initialhitpoints>
+    <maxhitpoints>2500.0000</maxhitpoints>
+    <los>34.0000</los>
+    <buildpoints>20.0000</buildpoints>
+    <initialtactic>Normal</initialtactic>
+    <buildlimit>1</buildlimit>
+    <bounty>100.0000</bounty>
+    <buildbounty>100.0000</buildbounty>
+    <cost resourcetype="Wood">150.0000</cost>
+    <buildingworkrate>1.0000</buildingworkrate>
+    <allowedage>0</allowedage>
+    <armor type="Siege" value="0.0000">
+    </armor>
+    <builderlimit>8</builderlimit>
+    <unittype>LogicalTypeValidSabotage</unittype>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeBuildingsNotWalls</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeShipsAndBuildings</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeBuildingsNotWallsOrGroves</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>BuildingClass</unittype>
+    <unittype>Economic</unittype>
+    <unittype>ColonyBuilding</unittype>
+    <unittype>Building</unittype>
+    <unittype>LogicalTypeBuildingsNoRangedAttack</unittype>
+    <unittype>AbstractFindOtherEconomicBuilding</unittype>
+	<train row="0" page="1" column="0">ScottishBagpiper</train>
+    <tech row="0" page="2" column="6">ImpDeforestation</tech>
+    <tech row="0" page="2" column="7">ImpExcessiveTaxation</tech>
+    <tech row="0" page="2" column="3">ImpKnighthood</tech>
+    <tech row="0" page="2" column="4">ImpImmigrants</tech>
+    <tech row="0" page="2" column="5">ImpLargeScaleAgriculture</tech>
+    <tech row="0" page="2" column="3">ImpPeerage</tech>
+    <tech row="0" page="2" column="9">ImpLegendaryNatives</tech>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>Immoveable</flag>
+    <flag>NoBloodOnDeath</flag>
+    <flag>ObscuresUnits</flag>
+    <flag>NoIdleActions</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>Doppled</flag>
+    <flag>SelectWithObstruction</flag>
+    <flag>PaintTextureWhenPlacing</flag>
+    <flag>FlattenGround</flag>
+    <flag>ColonyBuilding</flag>
+    <flag>HasGatherPoint</flag>
+    <flag>Tracked</flag>
+    <flag>BuildingShowTactics</flag>
+    <command page="0" column="0">ClanMacGregor</command>
+    <command page="0" column="1">ClanDouglas</command>
+    <command page="10" column="3">SetGatherPointMilitary</command>
+    <command page="10" column="8">CancelAllQueued</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>standingcouncil.tactics</tactics>
+  </unit>
+  <unit id="6826" name="ScottishBagpiper">
+    <dbid>10826</dbid>
+    <displaynameid>130619</displaynameid>
+    <populationcount>0</populationcount>
+    <buildlimit>5</buildlimit>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.5000</maxvelocity>
+    <maxrunvelocity>6.5000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\natives\europeans\bagpiper\bagpiper.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\natives\europeans\bagpiper_icon.png</icon>
+    <portraiticon>resources\art\units\natives\europeans\bagpiper_portrait.png</portraiticon>
+    <rollovertextid>130638</rollovertextid>
+    <shortrollovertextid>122231</shortrollovertextid>
+    <initialhitpoints>250.0000</initialhitpoints>
+    <maxhitpoints>250.0000</maxhitpoints>
+    <los>24.0000</los>
+    <autoattackrange>18.0000</autoattackrange>
+    <projectileprotounit>InvisibleProjectileNoTracer</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>30.0000</trainpoints>
+    <bounty>30.0000</bounty>
+    <buildbounty>30.0000</buildbounty>
+    <cost resourcetype="Food">150.0000</cost>
+    <cost resourcetype="Gold">150.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Hand" value="0.1000">
+    </armor>
+    <sharedselectionunittypes>
+      <unittype>deNatMercBagpiper</unittype>
+    </sharedselectionunittypes>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Unit</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>AbstractGunpowderTrooper</unittype>
+    <unittype>AbstractNativeWarrior</unittype>
+    <unittype>Military</unittype>
+    <unittype>Ranged</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <flag>CanAutoHeal</flag>
+    <command page="11" column="0">Abilities</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <command page="10" column="1">Stop</command>
+    <tactics>bagpiper.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+      <maxrange>6.000000</maxrange>
+    </protoaction>
+    <protoaction>
+      <name>HandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+    </protoaction>
+    <protoaction>
+      <name>VolleyRangedAttack</name>
+      <damage>20.00000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+    </protoaction>
+  </unit>
+  <unit id="6827" name="ScottishCouncilWagon">
+    <dbid>10827</dbid>
+    <displaynameid>606286</displaynameid>
+    <editornameid>606287</editornameid>
+    <obstructionradiusx>0.9900</obstructionradiusx>
+    <obstructionradiusz>0.9900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.0000</maxvelocity>
+    <maxrunvelocity>6.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>5.0000</turnrate>
+    <animfile>units\trade\supply_cart\supply_cart_bank.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <icon>resources\art\units\bank_wagon_icon.png</icon>
+    <portraiticon>resources\art\units\bank_wagon_portrait.png</portraiticon>
+    <rollovertextid>606288</rollovertextid>
+    <shortrollovertextid>606288</shortrollovertextid>
+    <initialhitpoints>250.0000</initialhitpoints>
+    <maxhitpoints>250.0000</maxhitpoints>
+    <los>18.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>Civilian</unitaitype>
+    <trainpoints>60.0000</trainpoints>
+    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
+    <allowedage>0</allowedage>
+    <armor type="Siege" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>Economic</unittype>
+    <unittype>EconomicUnit</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>ValidIdleVillager</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractWagon</unittype>
+    <unittype>LogicalTypeEasySelectAvoid</unittype>
+    <unittype>CannotConvertHill</unittype>
+    <train row="0" page="6" column="0">ScottishCouncil</train>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>DeadReplacementWhenDestroyed</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>coveredwagon.tactics</tactics>
+    <protoaction>
+      <name>Build</name>
+      <rate type="ScottishCouncil">3.000000</rate>
     </protoaction>
   </unit>
 </protomods>

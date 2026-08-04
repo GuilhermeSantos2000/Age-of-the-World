@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\east_plantation_age2_con\east_plantation_age2_con_basecolor">
+      </texture>
+      <texture name="Normals" override="textures\construction\east_plantation_age2_con\east_plantation_age2_con_normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\east_plantation_age2_con\east_plantation_age2_con_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\north\textures\north_plantation_age2_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\east\age2\textures\east_plantation_age2_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\east\age2\textures\east_plantation_age2_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\east\age2\textures\vines_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\east\age2\textures\vines_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\east\age2\textures\vines_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

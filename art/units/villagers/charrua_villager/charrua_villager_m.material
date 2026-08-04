@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\villagers\charrua_villager\textures\charrua_villager_m_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\villagers\az_villager_m\textures\az_villager_m_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\villagers\az_villager_m\textures\az_villager_m_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\charrua_villager\textures\charrua_villager_m_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

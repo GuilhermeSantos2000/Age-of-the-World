@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\ship_cannon\textures\ship_cannon_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\revolution\cetbang\textures\cetbang_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\revolution\cetbang\textures\cetbang_mata_masks">
+      </texture>
+      <texture name="Details" override="units\artillery\ship_cannon\textures\ship_cannon_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\ship_cannon\textures\ship_cannon_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\revolution\cetbang\textures\cetbang_matb_normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\ship_cannon\textures\ship_cannon_matb_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\ship_cannon\textures\ship_cannon_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

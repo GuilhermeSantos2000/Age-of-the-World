@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\wall\yoruba_walls\textures\yoruba_gate_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\wall\yoruba_walls\textures\yoruba_gate_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\wall\yoruba_walls\textures\yoruba_gate_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\ethiopian_wall\textures\ethiopian_walls_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

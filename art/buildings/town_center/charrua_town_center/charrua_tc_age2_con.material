@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_Age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

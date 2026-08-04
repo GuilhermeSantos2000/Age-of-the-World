@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_war_settlement\textures\Carib_War_Settlement_Con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_war_settlement\textures\Carib_War_Settlement_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_war_settlement\textures\Carib_War_Settlement_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

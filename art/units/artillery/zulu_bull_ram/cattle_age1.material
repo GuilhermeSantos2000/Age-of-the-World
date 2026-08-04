@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\zulu_bull_ram\textures\zulu_cattle_ram_small_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\zulu_bull_ram\textures\zulu_cattle_ram_small_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\musk_ox\textures\musk ox_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\zulu_bull_ram\textures\zulu_cattle_ram_small_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\nupe_cavalry\textures\nupe_cavalry_horse_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\natives\sudanese_horseman\textures\SudaneseHorseman_horse_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\africans\natives\sudanese_horseman\textures\SudaneseHorseman_horse_mata_masks">
+      </texture>
+      <texture name="Details" override="units\africans\natives\sudanese_horseman\textures\SudaneseHorseman_horse_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

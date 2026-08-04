@@ -1,0 +1,58 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\tupi_town_center\textures\tupi_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\tupi_town_center\textures\tupi_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\tupi_town_center\textures\tupi_age2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\iro\textures\tc_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\tupi_town_center\textures\tupi_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\tupi_town_center\textures\tupi_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\tupi_town_center\textures\tupi_age2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\iro\textures\tc_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

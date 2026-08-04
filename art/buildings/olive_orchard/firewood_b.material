@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_settlement/firewood_b/textures/firewood_b_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/firewood_b/textures/firewood_b_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/firewood_b/textures/firewood_b_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

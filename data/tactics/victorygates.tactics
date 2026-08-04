@@ -1,0 +1,20 @@
+<tactics>
+  <action>
+    <name stringid="68959">UnitDamageIncrease2</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifyabstracttype>LogicalTypeLandMilitary</modifyabstracttype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modifytype>UnitDamage</modifytype>
+  </action>
+  <action>
+    <name stringid="68960">UnitHitpointsIncrease2</name>
+    <type>AutoRangedModify</type>
+    <persistent>1</persistent>
+    <modifyabstracttype>LogicalTypeLandMilitary</modifyabstracttype>
+    <modifymultiplier>1.1</modifymultiplier>
+    <modifytype>MaxHP</modifytype>
+  </action>
+  <tactic>UnitDamage<action>UnitDamageIncrease2</action><protounitcommand>KhmerTacticUnitDamage</protounitcommand><transition><tactic>UnitHitpoints</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>UnitHitpoints<action>UnitHitpointsIncrease2</action><protounitcommand>KhmerTacticUnitHitpoints</protounitcommand><transition><tactic>UnitDamage</tactic><length>2</length><exit>1</exit></transition></tactic>
+</tactics>

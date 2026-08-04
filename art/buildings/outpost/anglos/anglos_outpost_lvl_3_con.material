@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_3_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

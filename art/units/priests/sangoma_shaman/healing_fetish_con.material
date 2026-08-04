@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_ashanti\textures\ashanti2_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_settlement/native prop basket 1/textures/native prop basket 1_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/native prop basket 1/textures/native prop basket 1_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/native prop basket 1/textures/native prop basket 1_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_settlement/native prop bag 5/textures/native prop bag 5_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/native prop bag 5/textures/native prop bag 5_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/native prop bag 5/textures/native prop bag 5_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

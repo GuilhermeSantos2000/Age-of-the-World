@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\jesuit_cantonment\textures\Jesuit_Cantonment_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\jesuit_cantonment\textures\Jesuit_Cantonment_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\jesuit_cantonment\textures\Jesuit_Cantonment_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

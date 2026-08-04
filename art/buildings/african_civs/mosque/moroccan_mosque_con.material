@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\east_somali\textures\east_somali_mosque_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\east_somali\textures\east_somali_mosque_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\east_somali\textures\east_somali_mosque_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\east_somali\textures\east_somali_mosque_matd_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\east_somali\textures\east_somali_mosque_matd_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\east_somali\textures\east_somali_mosque_matd_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

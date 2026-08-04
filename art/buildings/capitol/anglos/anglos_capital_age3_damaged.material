@@ -1,0 +1,54 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\capitol\anglos\textures\anglos_capital_age3_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\capitol\anglos\textures\anglos_capital_age3_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\capitol\anglos\textures\anglos_capital_age3_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\capitol\west\age_3\textures\west_capital_age3_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matF">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_buildingdamage_01_export\tree_buildingdamage_01_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_buildingdamage_01_export\tree_buildingdamage_01_normal">
+      </texture>
+      <texture name="SubSurface" override="terrain\trees\tree_buildingdamage_01_export\tree_buildingdamage_01_ss">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="maty">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

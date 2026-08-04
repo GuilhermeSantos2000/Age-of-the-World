@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\scottish_gallowglass\textures\gallowglass_sword_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\scottish_gallowglass\textures\gallowglass_sword_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\scottish_gallowglass\textures\gallowglass_sword_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

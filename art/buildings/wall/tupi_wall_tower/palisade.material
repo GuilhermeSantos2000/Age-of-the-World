@@ -1,0 +1,94 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_4_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_4_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_4_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_4_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\market\nat_market_generic_basecolor">
+      </texture>
+      <texture name="Normals" override="textures\market\nat_market_generic_normals">
+      </texture>
+      <texture name="Masks" override="textures\market\nat_market_generic_masks">
+      </texture>
+      <texture name="Details" override="textures\market\nat_market_generic_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\lak_war_hut_age2_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\lak_war_hut_age2_normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\lak_war_hut_age2_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

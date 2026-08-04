@@ -1,0 +1,16 @@
+<animfile>
+  <definebone>bone_guy1</definebone>
+  <definebone>bone_guy2</definebone>
+  <definebone>bone_guy3</definebone>
+  <definebone>bone_guy4</definebone>
+  <attachment>guy<include>units\artillery\trebuchet\trebuchet_crew.xml</include></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\artillery\trebuchet\attachment_Model</file></assetreference><attach a="guy" frombone="MASTER" tobone="bone_guy1" syncanims="1"></attach><attach a="guy" frombone="MASTER" tobone="bone_guy2" syncanims="1"></attach><attach a="guy" frombone="MASTER" tobone="bone_guy3" syncanims="1"></attach><attach a="guy" frombone="MASTER" tobone="bone_guy4" syncanims="1"></attach></component>
+  <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\range\march_rifleman</file><tag type="FootstepLeft" footprinttype="HumanLeft">0.62</tag><tag type="FootstepRight" footprinttype="HumanRight">0.08</tag></assetreference><component>ModelComp</component></anim>
+  <anim>Jog<assetreference type="GrannyAnim"><file>animation_library\range\march_rifleman_run</file><tag type="FootstepLeft" footprinttype="HumanLeft">0.58</tag><tag type="FootstepRight" footprinttype="HumanRight">0.11</tag></assetreference><component>ModelComp</component></anim>
+  <anim>Run<assetreference type="GrannyAnim"><file>animation_library\range\march_rifleman_run</file><tag type="FootstepLeft" footprinttype="HumanLeft">0.58</tag><tag type="FootstepRight" footprinttype="HumanRight">0.11</tag></assetreference><component>ModelComp</component></anim>
+  <anim>idle<assetreference type="GrannyAnim"><file>animation_library\range\volley\volley_standing_idle</file></assetreference><component>ModelComp</component></anim>
+  <anim>bored<assetreference type="GrannyAnim"><file>animation_library\range\volley\volley_standing_boredA</file></assetreference><component>ModelComp</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file>animation_library\shared\death_by_rangeA</file><tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.50</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\death_by_rangeB</file><tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.55</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\death_by_rangeC</file><tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.45</tag></assetreference><component>ModelComp</component></anim>
+  <anim>Cheer<assetreference type="GrannyAnim"><file>animation_library\shared\cheer_A</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\cheer_B</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\cheer_C</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\cheer_D</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\shared\cheer_E</file></assetreference><component>ModelComp</component></anim>
+  <anim>RangedAttack<assetreference type="GrannyAnim"><file>animation_library\range\volley\volley_standing_idle</file></assetreference><component>ModelComp</component></anim>
+</animfile>

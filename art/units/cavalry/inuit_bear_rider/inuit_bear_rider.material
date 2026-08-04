@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/cavalry/inuit_bear_rider/textures/inuit_bear_rider_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/cavalry/inuit_bear_rider/textures/inuit_bear_rider_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units/cavalry/inuit_bear_rider/textures/inuit_bear_rider_mata_Masks">
+      </texture>
+      <texture name="Details" override="units/cavalry/inuit_bear_rider/textures/inuit_bear_rider_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/cavalry/inuit_bear_rider/textures/inuit_bear_rider_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/asians/natives/tatar/textures/tatar_matb_Normals">
+      </texture>
+      <texture name="Masks" override="units/asians/natives/tatar/textures/tatar_matb_Masks">
+      </texture>
+      <texture name="Details" override="units/cavalry/inuit_bear_rider/textures/inuit_bear_rider_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

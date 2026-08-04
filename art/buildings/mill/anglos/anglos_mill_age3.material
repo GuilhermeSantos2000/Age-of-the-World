@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\mill\anglos\textures\anglos_mill_age3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\mill\anglos\textures\anglos_mill_age3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\mill\anglos\textures\anglos_mill_age3_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\mill\west\age_3\textures\west_mill_age3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\market_generic\textures\market_generic_props_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\market_generic\textures\market_generic_props_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\market_generic\textures\market_generic_props_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

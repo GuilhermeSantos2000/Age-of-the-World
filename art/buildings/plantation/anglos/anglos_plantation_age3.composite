@@ -1,0 +1,14 @@
+<composite>
+  <object>
+    <model>buildings\plantation\anglos\anglos_plantation_age3</model>
+    <translation>0,0,0</translation>
+    <rotation>0,0,0</rotation>
+    <scale>1,1,1</scale>
+  </object>
+  <object>
+    <model>terrain\trees\tree_damage_grape_02</model>
+    <translation>0.517023,0,-1.60567</translation>
+    <rotation>-0,-90,0</rotation>
+    <scale>1,1,1</scale>
+  </object>
+</composite>

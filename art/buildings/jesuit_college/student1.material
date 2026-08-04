@@ -1,0 +1,24 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\jesuit_peasants\textures\jesuit_peasants_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\jesuit_peasants\textures\jesuit_peasants_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\jesuit_peasants\textures\jesuit_peasants_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_settlement\jesuit_peasants\textures\jesuit_peasants_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\jesuit_estate\textures\Invisible_matA_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,10 @@
+<tacticdisplay>
+  <unittype>Factory</unittype>
+  <unittype>deHanoverFactory</unittype>
+  <unittype>deUniversity</unittype>
+  <unittype tech="DEHCAutarky">deHouseInca</unittype>
+  <unittype>deSejm</unittype>
+  <unittype tech="DEHCREVFrankfurtAssembly">Capitol</unittype>
+  <unittype>Feitoria</unittype>
+  <unittype>ScottishCouncil</unittype>
+</tacticdisplay>

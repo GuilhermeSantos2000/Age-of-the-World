@@ -1,0 +1,138 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\javanese_kampung\textures\Javanese_Kampung_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\javanese_kampung\textures\Javanese_Kampung_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\javanese_kampung\textures\Javanese_Kampung_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\asians_accessories\Textures\Asians_accessories_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\asians_accessories\Textures\Asians_accessories_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\asians_accessories\Textures\Asians_accessories_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\rice_paddy\textures\paddy_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\rice_paddy\textures\paddy_matc_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\latin_farm\textures\latin_farm_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\rice_paddy\textures\paddy_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\rice_paddy\textures\paddy_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\latin_farm\textures\latin_farm_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <float name="FFT Displace" override="0.0430">
+      </float>
+      <float name="Reflection Normal" override="0.7560">
+      </float>
+      <float name="Refraction Normal" override="0.1530">
+      </float>
+      <float name="Surface Roughness" override="0.0580">
+      </float>
+      <float name="Reflection Intensity" override="0.7560">
+      </float>
+      <float name="Blur Intensity" override="0.5490">
+      </float>
+      <float name="Scatter Amount" override="0.3180">
+      </float>
+      <float name="Fog Color Mult" override="0.5640">
+      </float>
+      <float name="Fog Density" override="0.4740">
+      </float>
+      <float name="Caustics Scale" override="0.4000">
+      </float>
+      <float name="Caustics Intensity" override="1.2300">
+      </float>
+      <float name="Caustics Scroll Speed" override="0.0500">
+      </float>
+      <float name="Caustics Depth" override="1.0900">
+      </float>
+      <vector4 name="Scatter Color" override="0.013, 0.398, 0.374, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="0.000, 0.110, 0.191, 1.000">
+      </vector4>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="opaque_scroll">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\inc\textures\inc_tc_age4_matg_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\inc\textures\inc_tc_age4_matg_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\inc\textures\inc_tc_age4_matg_masks">
+      </texture>
+      <float name="ScrollSpeed" override="1.7700">
+      </float>
+      <float name="ScrollSideways" override="0.1400">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

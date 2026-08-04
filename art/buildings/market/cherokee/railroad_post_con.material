@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\cherokee\textures\railroad_post_con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\cherokee\textures\railroad_post_con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\cherokee\textures\railroad_post_con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\cherokee\textures\cherokee_railroad_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\cherokee\textures\cherokee_railroad_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\cherokee\textures\cherokee_railroad_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

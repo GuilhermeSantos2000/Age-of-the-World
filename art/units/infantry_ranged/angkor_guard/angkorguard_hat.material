@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\angkor_guard\textures\angkorguard_hat_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\asians\natives\sepoy\textures\sepoy_01_hat_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\asians\natives\sepoy\textures\sepoy_01_hat_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

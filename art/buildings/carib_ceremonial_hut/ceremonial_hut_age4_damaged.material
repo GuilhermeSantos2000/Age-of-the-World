@@ -1,0 +1,118 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <float name="FFT Displace" override="0.0430">
+      </float>
+      <float name="Reflection Normal" override="0.7560">
+      </float>
+      <float name="Refraction Normal" override="0.1530">
+      </float>
+      <float name="Surface Roughness" override="0.0580">
+      </float>
+      <float name="Reflection Intensity" override="0.7560">
+      </float>
+      <float name="Blur Intensity" override="0.5490">
+      </float>
+      <float name="Scatter Amount" override="0.3180">
+      </float>
+      <float name="Fog Color Mult" override="0.5640">
+      </float>
+      <float name="Fog Density" override="0.4740">
+      </float>
+      <float name="Caustics Scale" override="0.4000">
+      </float>
+      <float name="Caustics Intensity" override="1.2300">
+      </float>
+      <float name="Caustics Scroll Speed" override="0.0500">
+      </float>
+      <float name="Caustics Depth" override="1.0900">
+      </float>
+      <vector4 name="Scatter Color" override="0.013, 0.398, 0.374, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="0.000, 0.110, 0.191, 1.000">
+      </vector4>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age4_matD_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age4_matD_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age4_matD_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age4_matD_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

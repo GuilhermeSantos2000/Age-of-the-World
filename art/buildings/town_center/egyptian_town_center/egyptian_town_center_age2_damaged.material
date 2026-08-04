@@ -1,0 +1,78 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\egyptian_town_center\textures\Egyptian_Town_Center_Age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\egyptian_town_center\textures\Egyptian_Town_Center_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\egyptian_town_center\textures\Egyptian_Town_Center_Age2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\egyptian_town_center\textures\Egyptian_Town_Center_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\market\textures\market_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\market\textures\market_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\market\textures\market_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\market\textures\market_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\town_center\textures\town_center_age2_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\town_center\textures\town_center_age2_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\town_center\textures\town_center_age2_hau_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

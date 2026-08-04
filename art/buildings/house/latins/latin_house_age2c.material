@@ -1,0 +1,64 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\house\latins\textures\latin_house_Age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\house\latins\textures\latin_house_Age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\house\latins\textures\latin_house_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\house\latins\textures\latin_house_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity/home_city_props/generic_props/textures/generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/generic_props/textures/generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/generic_props/textures/generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <float name="FFT Displace" override="0.0430">
+      </float>
+      <float name="Reflection Normal" override="0.7560">
+      </float>
+      <float name="Refraction Normal" override="0.1530">
+      </float>
+      <float name="Surface Roughness" override="0.0580">
+      </float>
+      <float name="Reflection Intensity" override="0.7560">
+      </float>
+      <float name="Blur Intensity" override="0.5490">
+      </float>
+      <float name="Scatter Amount" override="0.3180">
+      </float>
+      <float name="Fog Color Mult" override="0.5640">
+      </float>
+      <float name="Fog Density" override="0.4740">
+      </float>
+      <float name="Caustics Scale" override="0.4000">
+      </float>
+      <float name="Caustics Intensity" override="1.2300">
+      </float>
+      <float name="Caustics Scroll Speed" override="0.0500">
+      </float>
+      <float name="Caustics Depth" override="1.0900">
+      </float>
+      <vector4 name="Scatter Color" override="0.013, 0.398, 0.374, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="0.000, 0.110, 0.191, 1.000">
+      </vector4>
+    </parameters>
+  </submaterial>
+</material>

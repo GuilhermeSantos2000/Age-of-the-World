@@ -1,0 +1,100 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_Damaged_1_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_Damaged_2_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_Damaged_3_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_Damaged_4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inuit_plantation\textures\Inuit_Plantation_Rock_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\inuit_plantation\textures\Inuit_Plantation_Rock_Damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\inuit_plantation\textures\Inuit_Plantation_Rock_Damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\inuit_plantation\textures\Inuit_Plantation_Rock_Damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\inuit_plantation\textures\Inuit_Plantation_Rock_Damaged_4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

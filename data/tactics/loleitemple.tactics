@@ -1,0 +1,22 @@
+<tactics>
+  <action>
+    <name stringid="43019">AutoGatherTrade</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68961">WonderExportBoost</name>
+    <type>AutoRangedModify</type>
+    <maxrange>20.0</maxrange>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <active>1</active>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <modifytype>AutoGatherRate</modifytype>
+    <modifymultiplier>3.0</modifymultiplier>
+    <modelattachment>effects\ypack_auras\econpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Normal<action>AutoGatherTrade</action><action>WonderExportBoost</action></tactic>
+</tactics>

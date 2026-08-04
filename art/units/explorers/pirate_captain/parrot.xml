@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>parrot<include>units\animals\macaw\parrot.xml</include></attachment>
+  <component>ModelComp<logic type="Tech"><none><assetreference type="GrannyModel"><file>units\explorers\pirate_captain\parrotAttachment_Model</file></assetreference></none><industrialize><assetreference type="GrannyModel"><file>units\explorers\pirate_captain\parrotAttachment_Model</file></assetreference><attach a="parrot" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></industrialize></logic></component>
+  <anim>Idle<component>ModelComp</component></anim>
+</animfile>

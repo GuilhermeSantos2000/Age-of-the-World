@@ -1,0 +1,9 @@
+<animfile>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_tree3</definebone>
+  <attachment>tree<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_palm_b</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <component>towncenter<assetreference type="GrannyModel"><file>buildings\town_center\polynesian_generic\polynesian_tc_trees_deathmodel</file></assetreference><attach a="tree" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="tree" frombone="MASTER" tobone="bone_tree3" syncanims="0"></attach></component>
+  <anim>Idle<component>towncenter</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file>buildings\town_center\polynesian_generic\polynesian_tc_trees_deathanim</file></assetreference><component>towncenter</component></anim>
+</animfile>

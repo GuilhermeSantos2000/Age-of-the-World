@@ -1,0 +1,14 @@
+<composite>
+  <object>
+    <model>terrain\trees\tree_pine_snow_a</model>
+    <translation>3.2,0,-3.2</translation>
+    <rotation>0,0,0</rotation>
+    <scale>0.75,0.75,0.75</scale>
+  </object>
+  <object>
+    <model>terrain\trees\tree_pine_snow_a</model>
+    <translation>-3.2,0,3.2</translation>
+    <rotation>0,-90,0</rotation>
+    <scale>0.75,0.75,0.75</scale>
+  </object>
+</composite>

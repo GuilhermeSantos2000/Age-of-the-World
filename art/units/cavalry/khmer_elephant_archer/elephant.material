@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\khmer_elephant_archer\textures\elephant_archer_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\asians\indians\mahout\textures\mahout_0_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\asians\indians\mahout\textures\mahout_0_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\khmer_elephant_archer\textures\elephant_archer_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\asians\indians\mahout\textures\mahout_rider_0_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\asians\indians\mahout\textures\mahout_rider_0_matB_Normals">
+      </texture>
+      <texture name="Masks" override="units\asians\indians\mahout\textures\mahout_rider_0_matB_Masks">
+      </texture>
+      <texture name="Details" override="units\asians\indians\mahout\textures\mahout_rider_0_matB_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

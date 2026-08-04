@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="patch\plymouth\female_pilgrim\textures\female_pilgrim_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\female_pilgrim\textures\female_pilgrim_matA_Normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\female_pilgrim\textures\female_pilgrim_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\jesuit_villager\textures\female_pilgrim_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\priests\muisca_priest\textures\priest_staff_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\priests\muisca_priest\textures\priest_staff_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\priests\muisca_priest\textures\priest_staff_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\priests\muisca_priest\textures\priest_staff_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

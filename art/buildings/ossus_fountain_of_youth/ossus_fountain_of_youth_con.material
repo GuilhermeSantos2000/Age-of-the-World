@@ -1,0 +1,22 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\spc\fountain_of_youth\textures\Ossus_Fountain_Of_Youth_Con_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

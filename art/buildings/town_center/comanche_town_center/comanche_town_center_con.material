@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\comanche_town_center\textures\comanche_town_center_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\comanche_town_center\textures\comanche_town_center_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\comanche_town_center\textures\comanche_town_center_Con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

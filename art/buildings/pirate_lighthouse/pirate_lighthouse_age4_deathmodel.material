@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_lighthouse\textures\Pirate_Lighthouse_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_lighthouse\textures\Pirate_Lighthouse_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_lighthouse\textures\Pirate_Lighthouse_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\pirate_lighthouse\textures\Pirate_Lighthouse_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\spc\signal_fire\textures\signal_fire_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\signal_fire\textures\signal_fire_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\signal_fire\textures\signal_fire_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

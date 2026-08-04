@@ -1,0 +1,90 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_settlement/jesuit_church_03/textures/jesuit_church_03_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/jesuit_church_03/textures/jesuit_church_03_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/jesuit_church_03/textures/jesuit_church_03_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings/jesuit_house/textures/jesuit_church_03_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\jesuit_house_03\textures\jesuit_house_03_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\jesuit_house_03\textures\jesuit_house_03_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\jesuit_house_03\textures\jesuit_house_03_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\jesuit_house_03\textures\jesuit_house_03_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\jesuit_house_03\textures\jesuit_house_03_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\jesuit_house_03\textures\jesuit_house_03_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\native_settlement_accessories\textures\jesuit_acc_01_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\native_settlement_accessories\textures\jesuit_acc_01_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\native_settlement_accessories\textures\jesuit_acc_01_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\hacienda\textures\hacienda_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\hacienda\textures\hacienda_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\hacienda\textures\hacienda_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\hacienda\textures\hacienda_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <float name="FFT Displace" override="0.1330">
+      </float>
+      <float name="Reflection Normal" override="0.0750">
+      </float>
+      <vector4 name="Scatter Color" override="0.094, 0.199, 0.273, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="0.080, 0.694, 0.632, 1.000">
+      </vector4>
+      <float name="Reflection Intensity" override="0.2460">
+      </float>
+      <float name="Fog Color Mult" override="0.0640">
+      </float>
+      <float name="Fog Density" override="0.2470">
+      </float>
+      <float name="Scatter Amount" override="0.1750">
+      </float>
+      <float name="Blur Intensity" override="0.0720">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

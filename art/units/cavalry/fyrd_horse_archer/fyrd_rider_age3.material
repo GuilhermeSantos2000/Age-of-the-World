@@ -1,0 +1,54 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\fyrd_horse_archer\textures\fyrd_rider_mata_age2_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\longbow\textures\longbow_1age_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\longbow\textures\longbow_1age_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\fyrd_horse_archer\textures\fyrd_rider_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\fyrd_horse_archer\textures\fyrd_rider_age3_hat_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\fyrd_horse_archer\textures\fyrd_rider_hat_matb_Normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\fyrd_horse_archer\textures\fyrd_rider_hat_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\musketeer\textures\redcoats_age2_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\musketeer\textures\redcoats_age2_matb_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\musketeer\textures\redcoats_age2_matb_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\musketeer\textures\redcoats_age2_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\longbow\textures\quiver_longbow_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\longbow\textures\quiver_longbow_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\longbow\textures\quiver_longbow_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

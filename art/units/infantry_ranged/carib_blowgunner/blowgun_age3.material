@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\carib_blowgunner\textures\blowgun_age3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\blowgun\textures\blowgun_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\blowgun\textures\blowgun_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\carib_blowgunner\textures\blowgun_age3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\carib_ceremonial_hut\textures\Carib_Ceremonial_hut_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

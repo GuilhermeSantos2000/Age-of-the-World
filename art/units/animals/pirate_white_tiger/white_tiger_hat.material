@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\george_washington\textures\spc_george_washington_hat_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\george_washington\textures\spc_george_washington_hat_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\george_washington\textures\spc_george_washington_hat_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\africa_east\knife_thrower\textures\knife_thrower_feather_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\africa_east\knife_thrower\textures\knife_thrower_feather_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\africa_east\knife_thrower\textures\knife_thrower_feather_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\africa_east\knife_thrower\textures\knife_thrower_feather_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

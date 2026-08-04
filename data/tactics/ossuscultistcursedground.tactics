@@ -1,0 +1,16 @@
+<tactics>
+  <action>
+    <name stringid="112252">DamageAura</name>
+    <type>AutoRangedModify</type>
+    <targetenemy>1</targetenemy>
+    <active>1</active>
+    <maxrange>10</maxrange>
+    <modifyabstracttype>Unit</modifyabstracttype>
+    <persistent>1</persistent>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>HealRate</modifytype>
+    <modifyamount>-5</modifyamount>
+  </action>
+  <tactic>Normal<action>DamageAura</action></tactic>
+</tactics>

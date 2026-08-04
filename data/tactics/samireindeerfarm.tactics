@@ -1,0 +1,12 @@
+<tactics>
+  <action>
+    <name stringid="68971">MaintainReindeersFinnish</name>
+    <type>Maintain</type>
+    <rate type="ReindeerHerdable">1.0</rate>
+    <maintaintrainpoints>75</maintaintrainpoints>
+    <active>1</active>
+    <persistent>1</persistent>
+    <buildlimitsuspend>1</buildlimitsuspend>
+  </action>
+  <tactic>Normal<action>MaintainReindeersFinnish</action></tactic>
+</tactics>

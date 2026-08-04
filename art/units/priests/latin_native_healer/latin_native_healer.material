@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\priests\latin_native_healer\textures\latin_native_healer_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\priests\latin_native_healer\textures\latin_native_healer_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\priests\latin_native_healer\textures\latin_native_healer_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\priests\latin_native_healer\textures\latin_native_healer_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\priests\latin_native_healer\textures\latin_native_healer_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\priests\latin_native_healer\textures\latin_native_healer_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\priests\latin_native_healer\textures\latin_native_healer_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\priests\latin_native_healer\textures\latin_native_healer_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

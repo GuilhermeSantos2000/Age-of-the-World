@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\bohemian_museum\textures\Bohemian_Museum_Age2_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\bohemian_museum\textures\Bohemian_Museum_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\bohemian_museum\textures\Bohemian_Museum_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

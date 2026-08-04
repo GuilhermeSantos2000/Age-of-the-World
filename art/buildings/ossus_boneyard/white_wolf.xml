@@ -1,0 +1,4 @@
+<animfile>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\animals\white_wolf\white_wolf</file></assetreference></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\quads\wolf_boreda</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\quads\wolf_boredb</file></assetreference><assetreference type="GrannyAnim"><file>animation_library\quads\wolf_idlea</file></assetreference><component>ModelComp</component></anim>
+</animfile>

@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\factory\north\textures\north_factory_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\factory\east\textures\east_factory_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\factory\east\textures\east_factory_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matB">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\east_factory_con\east_factory_con_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\east_factory_con\east_factory_con_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\east_factory_con\east_factory_con_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\kartlian_spearman\textures\kartlian_spearman_shield_age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\redolero\textures\redolero_sheild_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\redolero\textures\redolero_sheild_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\kartlian_spearman\textures\kartlian_spearman_shield_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

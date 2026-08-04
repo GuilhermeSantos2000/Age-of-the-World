@@ -239,6 +239,7 @@
   <explorer>
     <ability>PowerSharpshooter<rof>60</rof></ability>
     <ability>PowerCrackshot<tech>Industrialize</tech><rof>90</rof></ability>
+    <ability>dePromotionHpDMG<tech>HCExplorerScottish</tech><alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
     <ability>PowerLOS<tech>DESpyglassEnableShadow</tech><rof>90</rof><activetimecooldown>true</activetimecooldown></ability>
     <ability>PowerHeal<tech>HCExplorerFrench</tech><civ>French</civ><rof>120</rof><activetimecooldown>true</activetimecooldown></ability>
     <ability>PowerSwashbuckler<tech>HCExplorerBritish</tech><civ>British</civ><rof>90</rof></ability>
@@ -481,6 +482,7 @@
   </ypspcemperorbahadarsharzafar>
   <explorerdog>
     <ability>deUnitHealthRegen<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+    <ability>dePromotionHpDMG<tech>HCExplorerScottish</tech><alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
   </explorerdog>
   <derevbolivar>
     <ability>PowerCrackshot<rof>90</rof></ability>
@@ -501,7 +503,9 @@
     <ability>deNatSomaliLighthouse<tech>DEAllegianceSomaliLighthouseShadow</tech><rof>60</rof><castonself>true</castonself></ability>
     <ability>AbuSimbelSunFestival<tech>HCEgyptiansAbuSimbelSunFestival</tech><rof>60</rof><castonself>true</castonself></ability>
     <ability>deAllegianceSonghaiLevyRaiders<rof>160</rof><nevershowingrid>true</nevershowingrid><alwaysdisabledingrid>false</alwaysdisabledingrid></ability>
+    <ability>deNatSomaliLighthouse<tech>DEAllegianceSomaliLighthouseShadow</tech><rof>180</rof><castonself>true</castonself></ability>
     <ability>deRansom<rof>90</rof><nevershowingrid>true</nevershowingrid><alwaysdisabledingrid>false</alwaysdisabledingrid></ability>
+    <ability>PowerHighlandGames<tech>HCScottishHighlandGames</tech><usebigabilitybutton3>true</usebigabilitybutton3><rof>180</rof><castonself>true</castonself><activetimecooldown>true</activetimecooldown></ability>
   </towncenter>
   <merclandsknecht>
     <ability>deChargeAbilitySwashbuckler<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
@@ -1334,4 +1338,17 @@
   <cowboyowlhootfoot>
     <ability>dePowerMount<rof>1</rof><castonself>true</castonself><forceshowrollover>true</forceshowrollover></ability>
   </cowboyowlhootfoot>
+  <scottishcurrach>
+    <ability>CurrachTailwindAbility<rof>60</rof><castonself>true</castonself><activetimecooldown>true</activetimecooldown></ability>
+  </scottishcurrach>
+  <scottishbagpiper>
+    <ability>deBagpiperAura<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+    <ability>deBagpiperFrightenAura<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+  </scottishbagpiper>
+  <scottishgallowglass>
+    <ability>deChargeAbilityClaymoreChop<bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
+  </scottishgallowglass>
+  <scottishclansman>
+    <ability>dePromotionHpDMG<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+  </scottishclansman>
 </abilities>

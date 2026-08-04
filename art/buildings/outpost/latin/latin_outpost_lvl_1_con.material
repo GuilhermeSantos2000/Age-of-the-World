@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/outpost/latin/textures/latin_outpost_Con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/outpost/latin/textures/latin_outpost_Con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/outpost/latin/textures/latin_outpost_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/moroccan_details/Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/moroccan_details/Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

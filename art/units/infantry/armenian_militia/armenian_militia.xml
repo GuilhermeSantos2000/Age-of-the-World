@@ -35,4 +35,4 @@
   <anim>Charge_Jog<assetreference type="GrannyAnim"><file>animation_library\range\unique_infantry\jannisary_jog</file><tag type="FootstepLeft" footprinttype="HumanLeft">0.70</tag><tag type="FootstepRight" footprinttype="HumanRight">0.15</tag></assetreference><component>ModelComp</component></anim>
   <anim>Charge_Run<assetreference type="GrannyAnim"><file>animation_library\range\unique_infantry\jannisary_run</file><tag type="FootstepLeft" footprinttype="HumanLeft">0.70</tag><tag type="FootstepRight" footprinttype="HumanRight">0.15</tag></assetreference><component>ModelComp</component></anim>
   <anim>Spear_Throw<assetreference type="GrannyAnim"><file>animation_library\africa\volley_standing_attack_a</file><tag type="Attack">0.25</tag><tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.25</tag></assetreference><assetreference type="GrannyAnim"><file>animation_library\africa\volley_standing_attack_b</file><tag type="Attack">0.25</tag><tag type="SpecificSoundSet" checkvisible="1" set="Arrows">0.25</tag></assetreference><component>ModelComp</component></anim>
-  </animfile>
+</animfile>

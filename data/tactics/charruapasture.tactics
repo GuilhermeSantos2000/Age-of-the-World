@@ -1,0 +1,39 @@
+<tactics>
+  <action>
+    <name stringid="68971">MaintainCharruaWildCattle</name>
+    <type>Maintain</type>
+    <rate type="CharruaWildCattle">1.0</rate>
+    <maintaintrainpoints>140</maintaintrainpoints>
+    <active>1</active>
+    <persistent>1</persistent>
+    <buildlimitsuspend>1</buildlimitsuspend>
+  </action>
+  <action>
+    <name stringid="68971">MaintainCharruaRubiaGallegaCattle</name>
+    <type>Maintain</type>
+    <rate type="CharruaRubiaGalegaCattle">1.0</rate>
+    <maintaintrainpoints>140</maintaintrainpoints>
+    <active>0</active>
+    <persistent>1</persistent>
+    <buildlimitsuspend>1</buildlimitsuspend>
+  </action>
+  <action>
+    <name stringid="68971">SpawnCharruaWildCattle1</name>
+    <type>Maintain</type>
+    <rate type="CharruaWildCattle">1</rate>
+    <maintaintrainpoints>0</maintaintrainpoints>
+    <active>1</active>
+    <persistent>1</persistent>
+    <singleuse>1</singleuse>
+  </action>
+  <action>
+    <name stringid="68971">SpawnCharruaWildCattle2</name>
+    <type>Maintain</type>
+    <rate type="CharruaWildCattle">1</rate>
+    <maintaintrainpoints>0</maintaintrainpoints>
+    <active>1</active>
+    <persistent>1</persistent>
+    <singleuse>1</singleuse>
+  </action>
+  <tactic>Normal<action>MaintainCharruaWildCattle</action><action>MaintainCharruaRubiaGallegaCattle</action><action>SpawnCharruaWildCattle1</action><action>SpawnCharruaWildCattle2</action></tactic>
+</tactics>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\nakharar\textures\nakharar_age4_hat_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/asians/spc/igc_indian_villager/textures/igc_hc_man_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units/asians/spc/igc_indian_villager/textures/igc_hc_man_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\nakharar\textures\nakharar_age4_hat_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

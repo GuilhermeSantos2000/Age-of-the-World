@@ -4597,9 +4597,6 @@
       <effect type="Data" action="Build" amount="1.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">FishingBoat</target>
       </effect>	  
-	  <effect type="CommandAdd" proto="CalusaFishTrap" page="0" column="0">
-        <target type="ProtoUnit">FishingBoat</target>
-      </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CalusaFishTrap</target>
       </effect>	
@@ -5988,7 +5985,7 @@
 	  <effect type="TechStatus" status="obtainable">TribalComancheYouth5</effect>
     </effects>
   </tech>
-  <tech name="Age0Poles" type="Normal">
+  <tech name="Age0Scots" type="Normal">
     <dbid>2000026</dbid>
     <status>UNOBTAINABLE</status>
     <flag>Shadow</flag>
@@ -5998,6 +5995,45 @@
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="CommandAdd" tech="HCBlockade" page="2" column="0">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="CommandAdd" tech="Spies" page="2" column="1">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">PlantedForest</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ForestPlanter</target>
+      </effect>
+      <effect type="Data" action="DunGatherRateBonus" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="Data" action="DunDamageNearBurghs" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="Data" amount="26.00" subtype="DisplayedRange" relativity="Assign" hidetooltip="">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="SquareAura" relativity="Assign">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="FortFrontier" relativity="Absolute">
+        <target type="ProtoUnit">ScottishDunIcon</target>
+      </effect>
+      <effect type="SetName" proto="FortFrontier" culture="none" newname="606119" newrollover="606120" newshortrollover="606121">
+      </effect>
+      <effect type="SetName" proto="FortWagon" culture="none" newname="606122" newrollover="606123" newshortrollover="606124">
+      </effect>
+      <effect type="TechStatus" status="obtainable">DunReinforcements</effect>
+      <effect type="TechStatus" status="obtainable">DunDoubleWalls</effect>
+	  <effect type="CommandRemove" tech="Revetment">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+	  <effect type="CommandRemove" tech="StarFort">
+        <target type="ProtoUnit">FortFrontier</target>
       </effect>
       <effect type="TechStatus" status="active">AAStandardStartingTechs</effect>
       <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
@@ -6013,27 +6049,28 @@
         <target type="ProtoUnit">WallConnector</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">HouseEast</target>
+        <target type="ProtoUnit">ScottishBurgh</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Settler</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">PolishFolwark</target>
+        <target type="ProtoUnit">Mill</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">PolishCrops</target>
+        <target type="ProtoUnit">Plantation</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Market</target>
       </effect>
-	  <effect type="SetName" proto="Market" culture="none" newname="606022" newrollover="606023">
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="Market" relativity="Absolute">
-        <target type="ProtoUnit">PolishMarketIcon</target>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Capitol</target>
+        <target type="ProtoUnit">LivestockPen</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Barracks</target>
@@ -6066,6 +6103,9 @@
         <target type="ProtoUnit">Dock</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCrannog</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Arsenal</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -6075,7 +6115,7 @@
         <target type="ProtoUnit">Church</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">FishingBoat</target>
+        <target type="ProtoUnit">ScottishCurrach</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Mortar</target>
@@ -6115,12 +6155,9 @@
       <effect type="TechStatus" status="obtainable">ImperialCannon</effect>
       <effect type="TechStatus" status="obtainable">ImperialFieldGun</effect>
       <effect type="TechStatus" status="obtainable">FieldGun</effect>
-      <effect type="TechStatus" status="obtainable">VeteranDragoonsShadow</effect>
       <effect type="TechStatus" status="obtainable">VeteranSkirmishersShadow</effect>
       <effect type="TechStatus" status="obtainable">ImperialManOWar</effect>
       <effect type="TechStatus" status="obtainable">ImperialMonitors</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionHungaryGerman</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionRomania</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpPetard</target>
       </effect>
@@ -6132,45 +6169,54 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpSpy</target>
       </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishBagpiper</target>
+      </effect>
       <effect type="TechStatus" status="obtainable">ShipHowitzers</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">deFinnishRider</target>
+        <target type="ProtoUnit">ScottishReiver</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranFinnishRider</effect>
-      <effect type="TechStatus" status="obtainable">GuardFinnishRider</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFinnishRider</effect>
+      <effect type="TechStatus" status="obtainable">VeteranReiver</effect>
+      <effect type="TechStatus" status="obtainable">GuardReiver</effect>
+      <effect type="TechStatus" status="obtainable">ImperialReiver</effect>
 	  <effect type="SetName" proto="deFinnishRider" culture="none" newname="600800">
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">FinnishHakkapel</target>
+        <target type="ProtoUnit">Hussar</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">VeteranHussar</effect>
+      <effect type="TechStatus" status="obtainable">RGHobelars</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHobelars</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Pikeman</target>
+        <target type="ProtoUnit">ScottishClansman</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranPikemen</effect>
-      <effect type="TechStatus" status="obtainable">GuardFinnishPikeman</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFinnishPikeman</effect>
-      <effect type="TechStatus" status="obtainable">VeteranFinnishHakkapel</effect>
-      <effect type="TechStatus" status="obtainable">GuardFinnishHakkapel</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFinnishHakkapel</effect>
+      <effect type="TechStatus" status="obtainable">VeteranClansman</effect>
+      <effect type="TechStatus" status="obtainable">RGCovenanters</effect>
+      <effect type="TechStatus" status="obtainable">ImperialCovenanters</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranKern</effect>
+      <effect type="TechStatus" status="obtainable">GuardKern</effect>
+      <effect type="TechStatus" status="obtainable">ImperialKern</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">KarelianJaeger</target>
+        <target type="ProtoUnit">ScottishLowlander</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranKarelianJaeger</effect>
-      <effect type="TechStatus" status="obtainable">GuardKarelianJaeger</effect>
-      <effect type="TechStatus" status="obtainable">ImperialKarelianJaeger</effect>
+      <effect type="TechStatus" status="obtainable">VeteranLowlander</effect>
+      <effect type="TechStatus" status="obtainable">RGHighlanders</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHighlanders</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">KarelianSpearman</target>
+        <target type="ProtoUnit">ScottishGallowglass</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranKarelianSpearman</effect>
-      <effect type="TechStatus" status="obtainable">GuardKarelianSpearman</effect>
-      <effect type="TechStatus" status="obtainable">ImperialKarelianSpearman</effect>
+      <effect type="TechStatus" status="obtainable">VeteranGallowglass</effect>
+      <effect type="TechStatus" status="obtainable">GuardGallowglass</effect>
+      <effect type="TechStatus" status="obtainable">ImperialGallowglass</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">FinnishWhiteGuard</target>
+        <target type="ProtoUnit">Skirmisher</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranFinnishWhiteGuard</effect>
-      <effect type="TechStatus" status="obtainable">GuardFinnishWhiteGuard</effect>
-	  <effect type="TechStatus" status="obtainable">ImperialFinnishWhiteGuard</effect>
+      <effect type="TechStatus" status="obtainable">VeteranSkirmishersShadow</effect>
+      <effect type="TechStatus" status="obtainable">RGUlsterBrigadiers</effect>
+	  <effect type="TechStatus" status="obtainable">ImperialUlsterBrigadiers</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Falconet</target>
       </effect>
@@ -6182,26 +6228,26 @@
       <effect type="TechStatus" status="active">SaloonLandsknecht</effect>
       <effect type="TechStatus" status="active">SaloonSwissPikeman</effect>
 	  
-      <effect type="TechStatus" status="obtainable">DEPoliticianLogisticianSwedish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianBotanistFinnish</effect>
       <effect type="TechStatus" status="obtainable">PoliticianGovernor</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianLogisticianColonialBritish</effect>
       <effect type="TechStatus" status="obtainable">PoliticianPhilosopherPrince</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianNaturalist</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianInventorColonial</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianMercContractorFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianFarmlandLordFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianMarksmanFinnish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianAdmiral</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianTheBraveScottish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianAdventurerScottish</effect>
       <effect type="TechStatus" status="obtainable">PoliticianBishopFortress</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianExiledPrince</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianKarelianEmbassadorFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianCavalierFinnish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianMercContractorScottish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianLairdScottish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianTycoon</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianViceroyBritish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianJacobiteScottish</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianLogistician</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianEngineer</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianSeaAdmiralFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianWhiteGeneralFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianPresidente</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianKnight</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianHighlandMarshallScottish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianClanChiefScottish</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianMercContractor</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianInventor</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianKnight</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianBlackDukeScottish</effect>
     </effects>
   </tech>
   <tech name="Age0Danes" type="Normal">
@@ -37501,6 +37547,749 @@
 	  <effect type="TechStatus" status="unobtainable">CowboysRecoverPointRider</effect>
     </effects>
   </tech>
+  <tech name="VeteranClansman" type="Normal">
+    <dbid>801441</dbid>
+    <displaynameid>606142</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_sword_infantry\veteran_sword_infantry.png</icon>
+    <rollovertextid>606143</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="SetName" proto="ScottishClansman" culture="none" newname="606142">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ScottishClansman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGCovenanters" type="Normal">
+    <dbid>801442</dbid>
+    <displaynameid>606144</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_sword_infantry\guard_sword_infantry.png</icon>
+    <rollovertextid>606149</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranClansman</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="ScottishClansman" culture="none" newname="606145">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="Data" amount="0.25" subtype="DamageBonus" unittype="AbstractVillager" allactions="1" relativity="Absolute">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="Data" amount="0.25" subtype="DamageBonus" unittype="AbstractHealer" allactions="1" relativity="Absolute">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ScottishClansman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialCovenanters" type="Normal">
+    <dbid>801443</dbid>
+    <displaynameid>606146</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_sword_infantry\imperial_sword_infantry.png</icon>
+    <rollovertextid>606148</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGCovenanters</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="SetName" proto="ScottishClansman" culture="none" newname="606147">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranKern" type="Normal">
+    <dbid>801444</dbid>
+    <displaynameid>606150</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_archer_infantry\veteran_archer_infantry.png</icon>
+    <rollovertextid>606153</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+      <effect type="SetName" proto="ScottishKern" culture="none" newname="606150">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ScottishKern" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardKern" type="Normal">
+    <dbid>801445</dbid>
+    <displaynameid>606151</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_archer_infantry\guard_archer_infantry.png</icon>
+    <rollovertextid>606153</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranKern</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="ScottishKern" culture="none" newname="606151">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ScottishKern" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialKern" type="Normal">
+    <dbid>801446</dbid>
+    <displaynameid>606152</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_archer_infantry\imperial_archer_infantry.png</icon>
+    <rollovertextid>606153</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardKern</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+      <effect type="SetName" proto="ScottishKern" culture="none" newname="606152">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranLowlander" type="Normal">
+    <dbid>801447</dbid>
+    <displaynameid>606154</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_infantry\veteran_infantry.png</icon>
+    <rollovertextid>606155</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="SetName" proto="ScottishLowlander" culture="none" newname="606154">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGHighlanders" type="Normal">
+    <dbid>801448</dbid>
+    <displaynameid>606156</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
+    <rollovertextid>606161</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranLowlander</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="ScottishLowlander" culture="none" newname="606157">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="Data" amount="3.00" subtype="LOS" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialHighlanders" type="Normal">
+    <dbid>801449</dbid>
+    <displaynameid>606158</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
+    <rollovertextid>606160</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGHighlanders</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="SetName" proto="ScottishLowlander" culture="none" newname="606159">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranGallowglass" type="Normal">
+    <dbid>801450</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="SetName" proto="ScottishGallowglass" culture="none" newname="606162">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardGallowglass" type="Normal">
+    <dbid>801451</dbid>
+    <displaynameid>606163</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_sword_infantry\guard_sword_infantry.png</icon>
+    <rollovertextid>606165</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="ScottishGallowglass" culture="none" newname="606163">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ScottishGallowglass" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialGallowglass" type="Normal">
+    <dbid>801452</dbid>
+    <displaynameid>606164</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_sword_infantry\imperial_sword_infantry.png</icon>
+    <rollovertextid>606165</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardGallowglass</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="SetName" proto="ScottishGallowglass" culture="none" newname="606164">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGUlsterBrigadiers" type="Normal">
+    <dbid>801453</dbid>
+    <displaynameid>606166</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
+    <rollovertextid>606171</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Skirmisher" culture="none" newname="606167">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="EnableDodge" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="15.00" subtype="DodgeChance" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Skirmisher" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialUlsterBrigadiers" type="Normal">
+    <dbid>801454</dbid>
+    <displaynameid>606168</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
+    <rollovertextid>606170</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGUlsterBrigadiers</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="SetName" proto="Skirmisher" culture="none" newname="606169">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+    </effects>
+  </tech>  
+  <tech name="RGHobelars" type="Normal">
+    <dbid>801455</dbid>
+    <displaynameid>606172</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_cavalry\guard_cavalry.png</icon>
+    <rollovertextid>606177</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Hussar" culture="none" newname="606173">
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Hussar</target>
+      </effect>
+      <effect type="Data" amount="1.40" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Hussar</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Hussar" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialHobelars" type="Normal">
+    <dbid>801456</dbid>
+    <displaynameid>606174</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
+    <rollovertextid>606176</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGHobelars</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Hussar</target>
+      </effect>
+      <effect type="SetName" proto="Hussar" culture="none" newname="606175">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Hussar</target>
+      </effect>
+    </effects>
+  </tech>  
+  <tech name="VeteranReiver" type="Normal">
+    <dbid>801457</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishReiver</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishReiver</target>
+      </effect>
+      <effect type="SetName" proto="ScottishReiver" culture="none" newname="606178">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardReiver" type="Normal">
+    <dbid>801458</dbid>
+    <displaynameid>606179</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_cavalry\guard_cavalry.png</icon>
+    <rollovertextid>606181</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="ScottishReiver" culture="none" newname="606179">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishReiver</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishReiver</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ScottishReiver" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialReiver" type="Normal">
+    <dbid>801459</dbid>
+    <displaynameid>606180</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
+    <rollovertextid>606181</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardReiver</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishReiver</target>
+      </effect>
+      <effect type="SetName" proto="ScottishReiver" culture="none" newname="606180">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishReiver</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DunReinforcements" type="Normal">
+    <dbid>801460</dbid>
+    <displaynameid>606235</displaynameid>
+    <cost resourcetype="Wood">300.0000</cost>
+    <cost resourcetype="Gold">300.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\DunReinforcements.png</icon>
+    <rollovertextid>606236</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" action="CannonAttack" amount="6.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="Data" action="BuildingAttack" amount="6.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="Data" amount="6.00" subtype="LOS" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DunDoubleWalls" type="Normal">
+    <dbid>801461</dbid>
+    <displaynameid>606237</displaynameid>
+    <cost resourcetype="Food">200.0000</cost>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\DunDoubleWalls.png</icon>
+    <rollovertextid>606238</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchTacksmen" type="Normal">
+    <dbid>801462</dbid>
+    <displaynameid>606254</displaynameid>
+    <cost resourcetype="Food">200.0000</cost>
+    <cost resourcetype="Wood">200.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\africans\natives\som_coinage.png</icon>
+    <rollovertextid>606255</rollovertextid>
+    <valuetext>{techResourceAmount(ChurchTacksmen)}</valuetext>
+    <flag>DEUsesValueText</flag>
+    <flag>UniqueTech</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="Settler" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="ScottishClansman" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="ScottishKern" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="ScottishLowlander" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="ScottishGallowglass" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="Skirmisher" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="Hussar" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="ScottishReiver" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="Grenadier" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="AbstractArtillery" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="ScottishCurrach" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="Caravel" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="Galleon" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="Frigate" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="Monitor" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="10.00" subtype="ResourceByKBQuery" resource="Gold" queryunittype="MercHighlander" querystate="Alive" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchTudorConquestOfIreland" type="Normal">
+    <dbid>801463</dbid>
+    <displaynameid>606256</displaynameid>
+    <cost resourcetype="Food">1500.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchTudorConquestOfIreland.png</icon>
+    <rollovertextid>606257</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="13.00" subtype="FreeHomeCityUnit" unittype="MercHighlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="MercHighlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetName" proto="MercHighlander" culture="none" newname="606302">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchJacobitism" type="Normal">
+    <dbid>801464</dbid>
+    <displaynameid>606258</displaynameid>
+    <cost resourcetype="Food">500.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchJacobitism.png</icon>
+    <rollovertextid>606259</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Colonialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchHighlandHost" type="Normal">
+    <dbid>801465</dbid>
+    <displaynameid>606260</displaynameid>
+    <cost resourcetype="Gold">2000.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchHighlandHost.png</icon>
+    <rollovertextid>606261</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+      <techstatus status="Active">ChurchJacobitism</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="20.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">VeteranLowlander</effect>
+      <effect type="TechStatus" status="active">RGHighlanders</effect>
+    </effects>
+  </tech>
   <tech name="TribalInuitChief2" type="Normal">
     <dbid>3000000</dbid>
     <displaynameid>45132</displaynameid>
@@ -48133,6 +48922,171 @@
       </effect>
       <effect type="TechStatus" status="active">DEVeteranOldenburg</effect>
       <effect type="TechStatus" status="active">DEGuardOldenburg</effect>
+      <effect type="SetAge">Age4</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianTheBraveScottish" type="Normal">
+    <dbid>300469</dbid>
+    <displaynameid>606289</displaynameid>
+    <cost resourcetype="Food">1200.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>45.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <rollovertextid>606290</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="CreatePower" protopower="OrendaHeal">
+      </effect>
+      <effect type="SetAge">Age2</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianMercContractorScottish" type="Normal">
+    <dbid>300470</dbid>
+    <displaynameid>91552</displaynameid>
+    <cost resourcetype="Food">1200.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>105.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <rollovertextid>606291</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="SetAge">Age2</effect>
+      <effect type="TechStatus" status="active">SaloonHighlander</effect>
+      <effect type="TechStatus" status="active">deSaloonBrigadier</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianAdventurerScottish" type="Normal">
+    <dbid>300471</dbid>
+    <displaynameid>35470</displaynameid>
+    <cost resourcetype="Food">1200.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>105.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <rollovertextid>606292</rollovertextid>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="SetAge">Age2</effect>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianLairdScottish" type="Normal">
+    <dbid>300472</dbid>
+    <displaynameid>606293</displaynameid>
+    <cost resourcetype="Food">2000.0000</cost>
+    <cost resourcetype="Gold">1200.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <rollovertextid>606294</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="Data" action="AutoGather" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishBurgh</target>
+      </effect>
+      <effect type="SetAge">Age3</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianJacobiteScottish" type="Normal">
+    <dbid>300473</dbid>
+    <displaynameid>606295</displaynameid>
+    <cost resourcetype="Food">2000.0000</cost>
+    <cost resourcetype="Gold">1200.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <rollovertextid>125013</rollovertextid>
+    <flag>CountsTowardEconomicScore</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="deCrateofXPLarge" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetAge">Age3</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianClanChiefScottish" type="Normal">
+    <dbid>300474</dbid>
+    <displaynameid>606296</displaynameid>
+    <cost resourcetype="Food">4000.0000</cost>
+    <cost resourcetype="Gold">4000.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <rollovertextid>606297</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="Data" amount="18.00" subtype="FreeHomeCityUnit" unittype="ScottishClansman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetAge">Age4</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianHighlandMarshallScottish" type="Normal">
+    <dbid>300475</dbid>
+    <displaynameid>606298</displaynameid>
+    <cost resourcetype="Food">4000.0000</cost>
+    <cost resourcetype="Gold">4000.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <rollovertextid>606299</rollovertextid>
+    <flag>CountsTowardEconomicScore</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="TechStatus" status="active">VeteranLowlander</effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">RGHighlanders</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">RGHighlanders</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">ImperialHighlanders</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">ImperialHighlanders</target>
+      </effect>
+      <effect type="SetAge">Age4</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianBlackDukeScottish" type="Normal">
+    <dbid>300476</dbid>
+    <displaynameid>125004</displaynameid>
+    <cost resourcetype="Food">4000.0000</cost>
+    <cost resourcetype="Gold">4000.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_v.png</icon>
+    <rollovertextid>606300</rollovertextid>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
+    <effects>
+      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="6.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="deNatMercBagpiper" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">DEVeteranStuart</effect>
+      <effect type="TechStatus" status="active">DEGuardStuart</effect>
       <effect type="SetAge">Age4</effect>
     </effects>
   </tech>
@@ -70624,7 +71578,7 @@
     <icon>resources\images\icons\techs\Infinite_BohemianHandgunner.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="Musketeer" relativity="Absolute">
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="BohemianHandgunner" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -78217,6 +79171,1118 @@
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
+  <tech name="HCScottishDrovers" type="Normal">
+    <dbid>105496</dbid>
+    <displaynameid>606185</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishDrovers.png</icon>
+    <rollovertextid>606186</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="LivestockFattenAura" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="Data" action="IncreaseSpeedNearHerdables" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="Data" action="IncreaseSpeedNearVillagers" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Sheep</target>
+      </effect>
+      <effect type="Data" action="IncreaseSpeedNearVillagers" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Cow</target>
+      </effect>
+      <effect type="Data" action="IncreaseSpeedNearVillagers" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Herdable</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCExplorerScottish" type="Normal">
+    <dbid>105497</dbid>
+    <displaynameid>606187</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_explorer_scottish.png</icon>
+    <rollovertextid>606188</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="ExplorerDog" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Hero</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Hero</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">ExplorerDog</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="VeterancyBonus" rank="0" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">ExplorerDog</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="VeterancyBonus" rank="0" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">ExplorerDog</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="VeterancyBonus" rank="1" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">ExplorerDog</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="VeterancyBonus" rank="1" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">ExplorerDog</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="VeterancyBonus" rank="2" modifytype="MaxHP" relativity="Assign">
+        <target type="ProtoUnit">ExplorerDog</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="VeterancyBonus" rank="2" modifytype="Damage" relativity="Assign">
+        <target type="ProtoUnit">ExplorerDog</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishTEAMOighreachd" type="Normal">
+    <dbid>105498</dbid>
+    <displaynameid>606189</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishOighreachd.png</icon>
+    <rollovertextid>606190</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>TeamTech</flag>
+    <effects>
+	  <effect type="Data" amount="0.00" subtype="RevealEnemyLOS" unittype="TownCenter" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="RevealEnemyLOS" unittype="AbstractTownCenter" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipClansmen1" type="Normal">
+    <dbid>105499</dbid>
+    <displaynameid>606191</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_clansman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="ScottishClansman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipClansmen2" type="Normal">
+    <dbid>105500</dbid>
+    <displaynameid>606192</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_clansman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="ScottishClansman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipClansmen3" type="Normal">
+    <dbid>105501</dbid>
+    <displaynameid>606193</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_clansman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="ScottishClansman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipClansmen4" type="Normal">
+    <dbid>105502</dbid>
+    <displaynameid>606194</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_clansman_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="24.00" subtype="FreeHomeCityUnit" unittype="ScottishClansman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipKerns1" type="Normal">
+    <dbid>105503</dbid>
+    <displaynameid>606195</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\kern_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="ScottishKern" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipKerns2" type="Normal">
+    <dbid>105504</dbid>
+    <displaynameid>606196</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_Kern.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="ScottishKern" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipKerns3" type="Normal">
+    <dbid>105505</dbid>
+    <displaynameid>606197</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\kern_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="24.00" subtype="FreeHomeCityUnit" unittype="ScottishKern" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipKerns4" type="Normal">
+    <dbid>105506</dbid>
+    <displaynameid>606198</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\kern_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="ScottishKern" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipKerns5" type="Normal">
+    <dbid>105507</dbid>
+    <displaynameid>606199</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\kern_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="20.00" subtype="FreeHomeCityUnit" unittype="ScottishKern" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipLowlanders1" type="Normal">
+    <dbid>105508</dbid>
+    <displaynameid>606200</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\lowlander_foot_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipLowlanders2" type="Normal">
+    <dbid>105509</dbid>
+    <displaynameid>606201</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\lowlander_foot_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipLowlanders3" type="Normal">
+    <dbid>105510</dbid>
+    <displaynameid>606202</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\lowlander_foot_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="14.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipLowlanders4" type="Normal">
+    <dbid>105511</dbid>
+    <displaynameid>606203</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\lowlander_foot_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipLowlanders5" type="Normal">
+    <dbid>105512</dbid>
+    <displaynameid>606204</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\lowlander_foot_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="16.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipLowlandersRepeat" type="Normal">
+    <dbid>105513</dbid>
+    <displaynameid>606205</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_Lowlander.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="ScottishLowlander" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipGallowglasses1" type="Normal">
+    <dbid>105514</dbid>
+    <displaynameid>606206</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\mercenaries\gallowglass\gallowglass_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="ScottishGallowglass" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipGallowglasses2" type="Normal">
+    <dbid>105515</dbid>
+    <displaynameid>606207</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\mercenaries\gallowglass\gallowglass_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="ScottishGallowglass" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipGallowglasses3" type="Normal">
+    <dbid>105516</dbid>
+    <displaynameid>606208</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\mercenaries\gallowglass\gallowglass_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="ScottishGallowglass" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipGallowglasses4" type="Normal">
+    <dbid>105517</dbid>
+    <displaynameid>606209</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\mercenaries\gallowglass\gallowglass_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="11.00" subtype="FreeHomeCityUnit" unittype="ScottishGallowglass" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipGallowglasses5" type="Normal">
+    <dbid>105518</dbid>
+    <displaynameid>606210</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\mercenaries\gallowglass\gallowglass_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="13.00" subtype="FreeHomeCityUnit" unittype="ScottishGallowglass" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipBorderReivers1" type="Normal">
+    <dbid>105519</dbid>
+    <displaynameid>606211</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\borderreiver_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="ScottishReiver" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipBorderReivers2" type="Normal">
+    <dbid>105520</dbid>
+    <displaynameid>606212</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\borderreiver_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="ScottishReiver" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipBorderReivers3" type="Normal">
+    <dbid>105521</dbid>
+    <displaynameid>606213</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\borderreiver_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="ScottishReiver" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipBorderReivers4" type="Normal">
+    <dbid>105522</dbid>
+    <displaynameid>606214</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\borderreiver_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="ScottishReiver" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishTheFine" type="Normal">
+    <dbid>105523</dbid>
+    <displaynameid>606215</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishTheFine.png</icon>
+    <rollovertextid>606216</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.50" subtype="ResearchPoints" relativity="Percent">
+        <target type="techWithFlag">UpgradeTech</target>
+      </effect>
+	  <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="techWithFlag">UpgradeTech</target>
+      </effect>
+	  <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="techWithFlag">UpgradeTech</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishTrimarchisia" type="Normal">
+    <dbid>105524</dbid>
+    <displaynameid>606217</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishTrimarchisia.png</icon>
+    <rollovertextid>606218</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>      
+      <effect type="Data" protoaction="TrimarchisiaHPBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Hussar</target>
+      </effect>
+      <effect type="Data" protoaction="TrimarchisiaDamageBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Hussar</target>
+      </effect> 
+      <effect type="Data" protoaction="TrimarchisiaHPBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">ScottishReiver</target>
+      </effect>
+      <effect type="Data" protoaction="TrimarchisiaDamageBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">ScottishReiver</target>
+      </effect> 
+      <effect type="Data" protoaction="TrimarchisiaHPBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="Data" protoaction="TrimarchisiaDamageBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishClaymores" type="Normal">
+    <dbid>105525</dbid>
+    <displaynameid>606219</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\europeans\stuart\claymores.png</icon>
+    <rollovertextid>606220</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>      
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="Data" amount="0.90" subtype="MaximumVelocity" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishSchiltronFormation" type="Normal">
+    <dbid>105526</dbid>
+    <displaynameid>606221</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishSchiltronFormation.png</icon>
+    <rollovertextid>606222</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>  
+      <effect type="Data" action="MeleeHandAttack" amount="0.50" subtype="DamageBonus" unittype="AbstractCoyoteMan" relativity="Absolute">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>    
+      <effect type="Data" action="MeleeHandAttack" amount="1.00" subtype="DamageBonus" unittype="AbstractCavalry" relativity="Absolute">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>    
+      <effect type="Data" action="MeleeHandAttack" amount="1.20" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+      <effect type="Data" action="VolleyHandAttack" amount="0.50" subtype="DamageBonus" unittype="AbstractCoyoteMan" relativity="Absolute">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>    
+      <effect type="Data" action="VolleyHandAttack" amount="1.00" subtype="DamageBonus" unittype="AbstractCavalry" relativity="Absolute">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>    
+      <effect type="Data" action="VolleyHandAttack" amount="1.20" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishKern</target>
+      </effect>
+      <effect type="Data" action="DefendHandAttack" amount="0.50" subtype="DamageBonus" unittype="AbstractCoyoteMan" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>    
+      <effect type="Data" action="DefendHandAttack" amount="1.00" subtype="DamageBonus" unittype="AbstractCavalry" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>    
+      <effect type="Data" action="DefendHandAttack" amount="1.20" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="0.50" subtype="DamageBonus" unittype="AbstractCoyoteMan" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>    
+      <effect type="Data" action="MeleeHandAttack" amount="1.00" subtype="DamageBonus" unittype="AbstractCavalry" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>    
+      <effect type="Data" action="MeleeHandAttack" amount="1.20" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="Data" action="StaggerHandAttack" amount="0.50" subtype="DamageBonus" unittype="AbstractCoyoteMan" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>    
+      <effect type="Data" action="StaggerHandAttack" amount="1.00" subtype="DamageBonus" unittype="AbstractCavalry" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>    
+      <effect type="Data" action="StaggerHandAttack" amount="1.20" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="Data" action="VolleyHandAttack" amount="0.50" subtype="DamageBonus" unittype="AbstractCoyoteMan" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>    
+      <effect type="Data" action="VolleyHandAttack" amount="1.00" subtype="DamageBonus" unittype="AbstractCavalry" relativity="Absolute">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>    
+      <effect type="Data" action="VolleyHandAttack" amount="1.20" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishLowlander</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishGolfing" type="Normal">
+    <dbid>105527</dbid>
+    <displaynameid>606223</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishGolfing.png</icon>
+    <rollovertextid>606224</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>  
+      <effect type="Data" amount="3.00" subtype="LOS" relativity="Absolute">
+        <target type="ProtoUnit">Military</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedInfantry</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedInfantry</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedInfantry</target>
+      </effect>
+      <effect type="Data" action="RangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedInfantry</target>
+      </effect>
+      <effect type="Data" action="RangedAttack" amount="2.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedCavalry</target>
+      </effect>
+      <effect type="Data" action="BowAttack" amount="2.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedCavalry</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="2.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedCavalry</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="2.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedCavalry</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="2.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractRangedCavalry</target>
+      </effect>
+      <effect type="Data" action="CannonAttack" amount="4.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractArtillery</target>
+      </effect>
+      <effect type="Data" action="CaseShotAttack" amount="4.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractArtillery</target>
+      </effect>
+      <effect type="Data" action="BombardAttack" amount="4.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractArtillery</target>
+      </effect>
+      <effect type="Data" action="BarrageAttack" amount="4.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">AbstractArtillery</target>
+      </effect>
+      <effect type="Data" action="MortarAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="MortarBuildingAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="BuildingAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishCeatharns" type="Normal">
+    <dbid>105528</dbid>
+    <displaynameid>606225</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishCeatharns.png</icon>
+    <rollovertextid>606226</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>  
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishClansman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishGallowglass</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishGunpowderInfantryAttack" type="Normal">
+    <dbid>105529</dbid>
+    <displaynameid>606227</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_gunpowder_infantry_damage\hc_gunpowder_infantry_damage.png</icon>
+    <rollovertextid>606228</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractRifleman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractMusketeer</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishGunpowderInfantryCombat" type="Normal">
+    <dbid>105530</dbid>
+    <displaynameid>606229</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_gunpowder_infantry_combat\hc_gunpowder_infantry_combat.png</icon>
+    <rollovertextid>606230</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractRifleman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractMusketeer</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractRifleman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractMusketeer</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishClansteads" type="Normal">
+    <dbid>105531</dbid>
+    <displaynameid>606231</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishClansteads.png</icon>
+    <rollovertextid>69034</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.90" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+      <effect type="Data" amount="0.90" subtype="Cost" resource="Food" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+      <effect type="Data" amount="0.90" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+      <effect type="Data" amount="0.90" subtype="Cost" resource="Influence" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractNativeWarrior</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishPeleTowers" type="Normal">
+    <dbid>105532</dbid>
+    <displaynameid>606232</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishPeleTowers.png</icon>
+    <rollovertextid>606233</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="ScottishClansman" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect type="TechStatus" status="active">FrontierOutpost</effect>
+      <effect type="TechStatus" status="active">FortifiedOutpost</effect>
+      <effect type="TechStatus" status="obtainable">HCScottishPeleTowersShadow</effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="OutpostWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishPeleTowersShadow" type="Normal">
+    <dbid>105533</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>SHADOW</flag>
+    <effects>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Outpost" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetName" proto="Outpost" culture="none" newname="606234" reqtech="FortifiedOutpost">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishBroch" type="Normal">
+    <dbid>105534</dbid>
+    <displaynameid>606239</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishBroch.png</icon>
+    <rollovertextid>606240</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="FortWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">FortFrontier</target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">DunReinforcements</target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">DunReinforcements</target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Food" relativity="Percent">
+        <target type="Tech">DunDoubleWalls</target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">DunDoubleWalls</target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">DunDoubleWalls</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishCairns" type="Normal">
+    <dbid>105535</dbid>
+    <displaynameid>606241</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishCairns.png</icon>
+    <rollovertextid>113067</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardDynamicCountResource</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="ResourceByKBStat" kbstat="unitsLost" resource="XP" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="5.00" subtype="ResourceByKBStat" kbstat="herdablesLost" resource="XP" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishCalps" type="Normal">
+    <dbid>105536</dbid>
+    <displaynameid>606242</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>5.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishCalps.png</icon>
+    <rollovertextid>606243</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="Sheep" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="CreatePower" protopower="PowerCalps">
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishHighlandGames" type="Normal">
+    <dbid>105537</dbid>
+    <displaynameid>606244</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishHighlandGames.png</icon>
+    <rollovertextid>606245</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishTEAMMercatCross" type="Normal">
+    <dbid>105538</dbid>
+    <displaynameid>606248</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishTEAMMercatCross.png</icon>
+    <rollovertextid>606249</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>TeamTech</flag>
+    <effects>
+      <effect type="TextOutputTechName">110130</effect>
+	  <effect type="Data" amount="1.00" subtype="MarketReset" relativity="Assign">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="ResearchPoints" relativity="Percent">
+        <target type="techWithFlag">HomeCity</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishLordLyonCourt" type="Normal">
+    <dbid>105539</dbid>
+    <displaynameid>606250</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishLordLyonCourt.png</icon>
+    <rollovertextid>606251</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.05" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="AbstractBerryBush" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="Herdable" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="Tree" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="AbstractMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="Plantation" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="AbstractFish" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="AbstractWhale" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" amount="0.25" subtype="UnitRegenRate" relativity="Assign">
+        <target type="ProtoUnit">Unit</target>
+      </effect>
+      <effect type="Data" amount="0.95" subtype="ResearchPoints" relativity="BasePercent">
+        <target type="techAll" ignoreageups="">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.95" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">Unit</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Building</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractDefensiveBuilding</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRoyalDecreeScottish" type="Normal">
+    <dbid>105540</dbid>
+    <displaynameid>606252</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_royal_decree\hc_royal_decree.png</icon>
+    <rollovertextid>606253</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TechStatus" status="obtainable">ChurchTacksmen</effect>
+	  <effect type="TechStatus" status="obtainable">ChurchTudorConquestOfIreland</effect>
+	  <effect type="TechStatus" status="obtainable">ChurchJacobitism</effect>
+	  <effect type="TechStatus" status="obtainable">ChurchHighlandHost</effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishShipCurrachs1" type="Normal">
+    <dbid>105541</dbid>
+    <displaynameid>606262</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\currach_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="ScottishCurrach" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishTEAMShipCurrachs" type="Normal">
+    <dbid>105542</dbid>
+    <displaynameid>606263</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\TEAN_Currach.png</icon>
+    <flag>HomeCity</flag>
+    <flag>TeamTech</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="ScottishCurrach" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCAotWBourbonAllies1" type="Normal">
+    <dbid>105540</dbid>
+    <displaynameid>124787</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_royal_musketeer_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
+    <flag>DEIndustrialMercShipment</flag>
+    <effects>
+      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="25.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">DEVeteranBourbon</effect>
+      <effect type="TechStatus" status="active">DEGuardBourbon</effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishAuldAlliance" type="Normal">
+    <dbid>105541</dbid>
+    <displaynameid>606264</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishAuldAlliance.png</icon>
+    <rollovertextid>606265</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercRoyalMusketeer</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercRoyalDragoon</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deNatMercRoyalDragoon" relativity="Absolute">
+        <target type="ProtoUnit">Stable</target>
+      </effect>
+      <effect type="TechStatus" status="active">DEVeteranBourbon</effect>
+      <effect type="TechStatus" status="active">DEGuardBourbon</effect>
+      <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
+        <target type="ProtoUnit">deNatMercRoyalMusketeer</target>
+      </effect>
+      <effect type="Data" amount="2.00" subtype="PopulationCount" relativity="Assign">
+        <target type="ProtoUnit">deNatMercRoyalDragoon</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishScotchDistilleries" type="Normal">
+    <dbid>105542</dbid>
+    <displaynameid>606301</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\polish\wodka_distillery.png</icon>
+    <rollovertextid>47005</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
   <tech name="ColonializePirates" type="Normal">
     <dbid>4000000</dbid>
     <status>UNOBTAINABLE</status>
@@ -79993,15 +82059,39 @@
       </effect>
     </effects>
   </tech>
-  <tech name="ColonializePoles" type="Normal">
+  <tech name="ColonializeScots" type="Normal">
     <dbid>4000096</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_2.png</icon>
     <effects>
       <effect type="TechStatus" status="active">Colonialize</effect>
+      <effect type="CommandAdd" command="ClanCampbell" page="0" column="2">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="CommandAdd" command="ClanMacDonald" page="0" column="3">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge1" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge2" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge1" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge1" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge2" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge2" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
     </effects>
   </tech>
-  <tech name="FortressizePoles" type="Normal">
+  <tech name="FortressizeScots" type="Normal">
     <dbid>4000097</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_3.png</icon>
@@ -80010,24 +82100,198 @@
 	  <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
       </effect>
+      <effect type="CommandAdd" command="ClanElliot" page="0" column="4">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="CommandAdd" command="ClanStewart" page="0" column="5">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge3" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge3" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge3" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge3" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge3" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge3" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishBagpiper</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishBagpiper</target>
+      </effect>
+      <effect type="SetName" proto="ScottishBagpiper" culture="none" newname="130606">
+      </effect>
     </effects>
   </tech>
-  <tech name="IndustrializePoles" type="Normal">
+  <tech name="IndustrializeScots" type="Normal">
     <dbid>4000098</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_4.png</icon>
     <flag>Shadow</flag>
     <effects>
       <effect type="TechStatus" status="active">Industrialize</effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryDamageIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryHitpointsIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryDamageIncreaseAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryHitpointsIncreaseAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanStewartHealAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanStewartHealAge4" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="1.40" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishBagpiper</target>
+      </effect>
+      <effect type="Data" amount="1.40" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishBagpiper</target>
+      </effect>
+      <effect type="SetName" proto="ScottishBagpiper" culture="none" newname="130610">
+      </effect>
     </effects>
   </tech>
-  <tech name="ImperializePoles" type="Normal">
+  <tech name="ImperializeScots" type="Normal">
     <dbid>4000099</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_5.png</icon>
     <flag>Shadow</flag>
     <effects>
       <effect type="TechStatus" status="active">Imperialize</effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryDamageIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryHitpointsIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryDamageIncreaseAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryHitpointsIncreaseAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanStewartHealAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanStewartHealAge5" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishBagpiper</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ScottishBagpiper</target>
+      </effect>
+      <effect type="SetName" proto="ScottishBagpiper" culture="none" newname="130614">
+      </effect>
     </effects>
   </tech>
   <tech name="ColonializeDanes" type="Normal">

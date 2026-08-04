@@ -1,0 +1,22 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\tarasnice\textures\tarasnice_gun_age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\abus_gun\textures\abus_gun_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\abus_gun\textures\abus_gun_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\tarasnice\textures\tarasnice_Invisible">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

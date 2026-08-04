@@ -1,0 +1,15 @@
+<tactics>
+  <action>
+    <name stringid="68994">SlowAura</name>
+    <type>AutoRangedModify</type>
+    <targetenemy>1</targetenemy>
+    <active>1</active>
+    <maxrange>10.0</maxrange>
+    <persistent>1</persistent>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>Speed</modifytype>
+    <modifymultiplier>0.50</modifymultiplier>
+  </action>
+  <tactic>Normal<action>SlowAura</action></tactic>
+</tactics>

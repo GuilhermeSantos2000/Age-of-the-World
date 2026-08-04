@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\armenian_nakh_tower\textures\Armenian_Nakh_Tower_Con_Age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\armenian_nakh_tower\textures\Armenian_Nakh_Tower_Con_Age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\armenian_nakh_tower\textures\Armenian_Nakh_Tower_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

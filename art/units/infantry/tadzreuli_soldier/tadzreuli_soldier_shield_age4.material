@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\tadzreuli_soldier\textures\tadzreuli_soldier_shield_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\tadzreuli_soldier\textures\tadzreuli_soldier_shield_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\tadzreuli_soldier\textures\tadzreuli_soldier_shield_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

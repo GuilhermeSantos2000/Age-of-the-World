@@ -1,0 +1,4 @@
+<animfile>
+  <component>crossbows<logic type="Tech"><none><assetreference type="GrannyModel"><file>units\infantry_ranged\crossbow\crossbow_1age_crossbow</file></assetreference></none><veteranbrigandine><assetreference type="GrannyModel"><file>units\infantry_ranged\crossbow\crossbow_2age_crossbow</file></assetreference></veteranbrigandine><guardbrigandine><assetreference type="GrannyModel"><file>units\infantry_ranged\crossbow\crossbow_3age_crossbow</file></assetreference></guardbrigandine><imperialbrigandine><assetreference type="GrannyModel"><file>units\infantry_ranged\crossbow\crossbow_4age_crossbow</file></assetreference></imperialbrigandine></logic></component>
+  <anim>Idle<component>crossbows</component></anim>
+</animfile>

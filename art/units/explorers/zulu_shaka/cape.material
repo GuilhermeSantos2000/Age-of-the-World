@@ -1,0 +1,22 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\explorers\zulu_shaka\textures\zulu_shaka_cape_matA_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\explorers\zulu_shaka\textures\zulu_shaka_cape_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\lakota\bow_warrior\textures\bow_warrior_1_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\natives\lakota\bow_warrior\textures\bow_warrior_1_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

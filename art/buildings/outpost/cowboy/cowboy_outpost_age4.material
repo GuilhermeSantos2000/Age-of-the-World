@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\outpost\cowboy\textures\Cowboy_Outpost_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\outpost\cowboy\textures\Cowboy_Outpost_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\outpost\cowboy\textures\Cowboy_Outpost_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\outpost\cowboy\textures\Cowboy_Outpost_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,48 @@
+<tactics>
+  <action>
+    <name stringid="43019">AutoGather</name>
+    <type>AutoGather</type>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68961">GatherRateBonus</name>
+    <type>AutoRangedModify</type>
+    <maxrange>20</maxrange>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <modifytype>GatherRate</modifytype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modelattachment>effects\ypack_auras\econpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="103418">BuildRateBonus</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <maxrange>20</maxrange>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <modifytype>BuildRate</modifytype>
+    <modifymultiplier>1.5</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="112436">MilitaryBuildingWorkRateBonus</name>
+    <type>AutoRangedModify</type>
+    <maxrange>20</maxrange>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>BuildingWorkRate</modifytype>
+    <modifyabstracttype>MilitaryBuilding</modifyabstracttype>
+    <modifymultiplier>1.50</modifymultiplier>
+  </action>
+  <tactic>AutoGatherXP<action>AutoGather</action><transition><tactic>GatherRateBonus</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MilitaryProductionBonus</tactic><length>2</length><exit>1</exit></transition><transition><tactic>BuildingConstructionBonus</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>GatherRateBonus<action>GatherRateBonus</action><transition><tactic>AutoGatherXP</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MilitaryProductionBonus</tactic><length>2</length><exit>1</exit></transition><transition><tactic>BuildingConstructionBonus</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>MilitaryProductionBonus<action>MilitaryBuildingWorkRateBonus</action><transition><tactic>GatherRateBonus</tactic><length>2</length><exit>1</exit></transition><transition><tactic>AutoGatherXP</tactic><length>2</length><exit>1</exit></transition><transition><tactic>BuildingConstructionBonus</tactic><length>2</length><exit>1</exit></transition></tactic>
+  <tactic>BuildingConstructionBonus<action>BuildRateBonus</action><transition><tactic>GatherRateBonus</tactic><length>2</length><exit>1</exit></transition><transition><tactic>MilitaryProductionBonus</tactic><length>2</length><exit>1</exit></transition><transition><tactic>AutoGatherXP</tactic><length>2</length><exit>1</exit></transition></tactic>
+</tactics>

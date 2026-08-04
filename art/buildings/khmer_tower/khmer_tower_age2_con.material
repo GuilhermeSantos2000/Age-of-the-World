@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\khmer_tower\textures\Khmer_Tower_Age2_Con_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\khmer_tower\textures\Khmer_Tower_Age2_Con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\khmer_tower\textures\Khmer_Tower_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\monaspa\textures\monaspa_lance_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\chinaco\textures\chinaco_lance_age5_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\chinaco\textures\chinaco_lance_age5_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\chinaco\textures\chinaco_lance_age5_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

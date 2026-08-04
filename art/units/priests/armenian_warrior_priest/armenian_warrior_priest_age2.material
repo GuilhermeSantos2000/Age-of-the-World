@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\priests\armenian_warrior_priest\textures\armenian_warrior_priest_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\priests\armenian_warrior_priest\textures\armenian_warrior_priest_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\priests\armenian_warrior_priest\textures\armenian_warrior_priest_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\priests\armenian_warrior_priest\textures\armenian_warrior_priest_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\priests\armenian_warrior_priest\textures\armenian_warrior_priest_cape_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\priests\armenian_warrior_priest\textures\armenian_warrior_priest_cape_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\priests\armenian_warrior_priest\textures\armenian_warrior_priest_cape_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

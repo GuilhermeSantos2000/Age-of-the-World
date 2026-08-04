@@ -1,0 +1,66 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/asian_civs/consulate/japan/age_1/textures/japan_consulate_age1_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/asian_civs/consulate/japan/age_1/textures/japan_consulate_age1_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/asian_civs/consulate/japan/age_1/textures/japan_consulate_age1_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings/asian_civs/consulate/japan/age_1/textures/japan_consulate_age1_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\khmer_retextures\consulate\khmer_consulate_age1_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/asian_civs/consulate/japan/age_1/textures/japan_consulate_age1_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/asian_civs/consulate/japan/age_1/textures/japan_consulate_age1_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings/asian_civs/consulate/japan/age_1/textures/japan_consulate_age1_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity/home_city_props/generic_props/textures/generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/generic_props/textures/generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/generic_props/textures/generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="homecity/home_city_props/generic_props/textures/generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/generic_props/textures/generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/generic_props/textures/generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity/home_city_props/props_additional/asians_accessories/Textures/Asians_accessories_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/props_additional/asians_accessories/Textures/Asians_accessories_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/props_additional/asians_accessories/Textures/Asians_accessories_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="homecity/home_city_props/props_additional/asians_accessories/Textures/Asians_accessories_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/props_additional/asians_accessories/Textures/Asians_accessories_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/props_additional/asians_accessories/Textures/Asians_accessories_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

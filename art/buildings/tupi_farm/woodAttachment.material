@@ -1,0 +1,70 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_farm\textures\farm_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\textures\nat_market_generic_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\textures\nat_market_generic_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\textures\nat_market_generic_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\market\textures\nat_market_generic_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_market\textures\az_market_age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_market\textures\az_market_age4_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_market\textures\az_market_age4_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_market\textures\az_market_age4_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\tupi_farm\textures\Tupi_Farm_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\tupi_farm\textures\Tupi_Farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\tupi_farm\textures\Tupi_Farm_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,56 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\cherokee\textures\cherokee_railroad_post_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\cherokee\textures\cherokee_railroad_post_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\cherokee\textures\cherokee_railroad_post_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\market\cherokee\textures\railroad_post_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\cherokee\textures\cherokee_railroad_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\cherokee\textures\cherokee_railroad_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\cherokee\textures\cherokee_railroad_props_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\market\cherokee\textures\cherokee_railroad_props_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_masks">
+      </texture>
+      <texture name="Emissive" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_emissive">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

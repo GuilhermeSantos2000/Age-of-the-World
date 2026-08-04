@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\gifts\textures\gifts_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\gifts\textures\gifts_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\gifts\textures\gifts_mata_masks">
+      </texture>
+      <texture name="Emissive" override="buildings\props_colony\gifts\textures\gifts_mata_basecolor">
+      </texture>
+      <float name="EmissiveIntensity" override="0.1000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\firewood_b\textures\firewood_b_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\firewood_b\textures\firewood_b_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\firewood_b\textures\firewood_b_mata_masks">
+      </texture>
+      <texture name="Emissive" override="buildings\native_settlement\firewood_b\textures\firewood_b_mata_basecolor">
+      </texture>
+      <float name="EmissiveIntensity" override="0.1000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\firewood_a\textures\firewood_a_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\firewood_a\textures\firewood_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\firewood_a\textures\firewood_a_mata_masks">
+      </texture>
+      <texture name="Emissive" override="buildings\native_settlement\firewood_a\textures\firewood_a_mata_basecolor">
+      </texture>
+      <float name="EmissiveIntensity" override="0.1000">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,34 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\great_plains\textures\flower04_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\great_plains\textures\flower04_mata_normal">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\great_plains\textures\flower04_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\great_plains\textures\flower04_matb_normal">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="effects\projectiles\beehive\textures\beehive_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="effects\projectiles\beehive\textures\beehive_matA_Normals">
+      </texture>
+      <texture name="Masks" override="effects\projectiles\beehive\textures\beehive_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

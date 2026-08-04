@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\jyllaender\textures\jyllaender_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\dragoon\textures\legion_dragoon_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\dragoon\textures\legion_dragoon_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\jyllaender\textures\jyllaender_age2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\jyllaender\textures\jyllaender_age2_hat_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\dragoon\textures\legion_dragoon_hat_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\dragoon\textures\legion_dragoon_hat_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\jyllaender\textures\jyllaender_age2_hat_mata_Details">
+      </texture>
+      <float name="Roughness Max" override="0.8930">
+      </float>
+      <float name="Roughness Metallic Max" override="0.7950">
+      </float>
+      <float name="Metallic Max" override="0.8680">
+      </float>
+      <float name="AO Intensity" override="0.7900">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

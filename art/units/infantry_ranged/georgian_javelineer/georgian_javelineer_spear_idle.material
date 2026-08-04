@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/natives/aztec/eagle_knight/textures/eagle_knight_atlatl_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/natives/aztec/eagle_knight/textures/eagle_knight_atlatl_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units/natives/aztec/eagle_knight/textures/eagle_knight_atlatl_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

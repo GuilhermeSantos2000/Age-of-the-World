@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\mill\caucasus\textures\Caucasian_Mill_Age2_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\mill\caucasus\textures\Caucasian_Mill_Age2_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\mill\caucasus\textures\Caucasian_Mill_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

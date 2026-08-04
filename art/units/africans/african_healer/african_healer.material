@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\africans\african_healer\textures\african_healer_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\african_healer\textures\african_healer_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\africans\african_healer\textures\african_healer_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\africans\african_healer\textures\african_healer_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\africans\african_healer\textures\african_healer_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\african_healer\textures\african_healer_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\africans\african_healer\textures\african_healer_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\africans\african_healer\textures\african_healer_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

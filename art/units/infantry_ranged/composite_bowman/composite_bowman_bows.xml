@@ -1,0 +1,4 @@
+<animfile>
+  <component>bows<logic type="Tech"><none><assetreference type="GrannyModel"><file>units\infantry_ranged\longbow\longbow_3age_bow</file></assetreference></none><guardcompositebowman><assetreference type="GrannyModel"><file>units\infantry_ranged\longbow\longbow_4age_bow</file></assetreference></guardcompositebowman></logic></component>
+  <anim>Idle<component>bows</component></anim>
+</animfile>

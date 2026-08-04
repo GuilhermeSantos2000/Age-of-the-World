@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\calusa_panther_prowler\textures\calusa_panther_prowler_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\calusa_panther_prowler\textures\calusa_panther_prowler_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\calusa_panther_prowler\textures\calusa_panther_prowler_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\calusa_panther_prowler\textures\calusa_panther_prowler_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\calusa_panther_prowler\textures\calusa_panther_prowler_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\calusa_panther_prowler\textures\calusa_panther_prowler_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\calusa_panther_prowler\textures\calusa_panther_prowler_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\calusa_panther_prowler\textures\calusa_panther_prowler_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

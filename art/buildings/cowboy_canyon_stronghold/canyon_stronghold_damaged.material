@@ -1,0 +1,102 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\texas\prop_texas_a_export\painter\rock2_low_defaultmaterial_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\texas\prop_texas_a_export\painter\rock2_low_defaultmaterial_normals">
+      </texture>
+      <texture name="Masks" override="terrain\texas\prop_texas_a_export\painter\rock2_low_defaultmaterial_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\trading_post\trading_post_age3\textures\trading_post_age3_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\trading_post\trading_post_age3\textures\trading_post_age3_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\trading_post\trading_post_age3\textures\trading_post_age3_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_desert_saguarocactus1\underbrush_desert_saguarocactus1_saguarocactus1_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_desert_saguarocactus1\underbrush_desert_saguarocactus1_saguarocactus1_normals">
+      </texture>
+      <texture name="Masks" override="terrain\underbrush\underbrush_desert_saguarocactus1\underbrush_desert_saguarocactus1_saguarocactus1_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\gatling_gun\textures\gatling_gun_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\gatling_gun\textures\gatling_gun_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\gatling_gun\textures\gatling_gun_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\gatling_gun\textures\gatling_gun_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity/home_city_props/generic_props/textures/generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/generic_props/textures/generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/generic_props/textures/generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity/home_city_props/props_additional/military_props/textures/military_props_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/props_additional/military_props/textures/military_props_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/props_additional/military_props/textures/military_props_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

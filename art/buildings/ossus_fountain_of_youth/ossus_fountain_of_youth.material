@@ -1,0 +1,52 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\spc\fountain_of_youth\textures\Ossus_Fountain_Of_Youth_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\fountain_of_youth\textures\spc_fountain_lambert2_masks">
+      </texture>
+      <texture name="Details" override="buildings\spc\fountain_of_youth\textures\Ossus_Fountain_Of_Youth_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="granny_legacy\water_nocolor">
+    </materialdef>
+    <parameters>
+      <float name="FFT Displace" override="0.0500">
+      </float>
+      <float name="Reflection Normal" override="0.7560">
+      </float>
+      <float name="Refraction Normal" override="0.1530">
+      </float>
+      <float name="Surface Roughness" override="0.0500">
+      </float>
+      <float name="Reflection Intensity" override="0.1990">
+      </float>
+      <float name="Blur Intensity" override="0.5090">
+      </float>
+      <float name="Scatter Amount" override="0.0740">
+      </float>
+      <float name="Fog Color Mult" override="0.5640">
+      </float>
+      <float name="Fog Density" override="0.4740">
+      </float>
+      <float name="Caustics Scale" override="0.4000">
+      </float>
+      <float name="Caustics Intensity" override="1.2300">
+      </float>
+      <float name="Caustics Scroll Speed" override="0.0500">
+      </float>
+      <float name="Caustics Depth" override="1.0900">
+      </float>
+      <vector4 name="Scatter Color" override="0.000, 0.275, 0.258, 1.000">
+      </vector4>
+      <vector4 name="Water Color" override="0.000, 0.110, 0.191, 1.000">
+      </vector4>
+    </parameters>
+  </submaterial>
+</material>

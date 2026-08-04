@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\ossus_mounted_boneguard\textures\ossus_mounted_boneguard_horse_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\ossus_mounted_boneguard\textures\ossus_mounted_boneguard_horse_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\ossus_mounted_boneguard\textures\ossus_mounted_boneguard_horse_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

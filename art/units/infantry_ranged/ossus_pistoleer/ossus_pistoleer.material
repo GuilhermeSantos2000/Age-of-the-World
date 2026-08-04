@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\ossus_pistoleer\textures\ossus_pistoleer_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\ossus_pistoleer\textures\ossus_pistoleer_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\ossus_pistoleer\textures\ossus_pistoleer_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\armored_pistoleer\textures\armored_pistoleer_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

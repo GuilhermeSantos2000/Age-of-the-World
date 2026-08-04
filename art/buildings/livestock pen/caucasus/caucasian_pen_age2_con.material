@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\livestock pen\caucasus\textures\Caucasian_Livestock_Pen_Age2_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\livestock pen\caucasus\textures\Caucasian_Livestock_Pen_Age2_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\livestock pen\caucasus\textures\Caucasian_Livestock_Pen_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\livestock pen\east\age_3\textures\e_livestock_3_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

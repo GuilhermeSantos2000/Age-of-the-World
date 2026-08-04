@@ -1,0 +1,32 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\poison_archer_rider\textures\invisible_mata_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\poison_archer_rider\textures\poison_archer_rider_hat_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\poison_archer_rider\textures\invisible_mata_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

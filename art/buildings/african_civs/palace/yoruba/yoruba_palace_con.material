@@ -1,0 +1,74 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_hall_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_b_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_b_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_b_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\yoruba_textures\yoruba_gate_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age2_eth_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age2_eth_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age2_eth_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

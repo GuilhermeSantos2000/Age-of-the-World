@@ -1,0 +1,86 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\naval\hokulea\textures\Hokule'a_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\naval\hokulea\textures\Hokule'a_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\naval\hokulea\textures\Hokule'a_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\naval\hokulea\textures\Hokule'a_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\attachments\flaming_stick\textures\flaming_stick_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\attachments\flaming_stick\textures\flaming_stick_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\attachments\flaming_stick\textures\flaming_stick_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\prop_food_containers_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\spring_mod\textures\prop_food_containers_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\spring_mod\textures\prop_food_containers_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\flower04_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\spring_mod\textures\flower04_matb_normal">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\spring_mod\textures\flower04_matb_ss">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\basket_a_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\spring_mod\textures\basket_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\spring_mod\textures\basket_a_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="Matk">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_matb_normal">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_matb_mask">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="Matl">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\spring_mod\textures\underbrush\flower04_mata_normal">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\east_somali\textures\east_somali_house_05_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\east_somali\textures\east_somali_house_05_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\east_somali\textures\east_somali_house_05_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\moroccan_details\east_somali_house_05_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="nuggets\egyptian_monument\nubian_pyramid\textures\Monument_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="nuggets\egyptian_monument\nubian_pyramid\textures\Monument_Con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

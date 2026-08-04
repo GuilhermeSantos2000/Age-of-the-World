@@ -1,0 +1,44 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\algonquin_tomahawk\textures\algonquin_tomahawk_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\tomahawk_warrior\textures\tomahawk_warrior_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\tomahawk_warrior\textures\tomahawk_warrior_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\algonquin_tomahawk\textures\algonquin_tomahawk_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\algonquin_tomahawk\textures\algonquin_tomahawk_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\tomahawk_warrior\textures\tomahawk_warrior_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\tomahawk_warrior\textures\tomahawk_warrior_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\algonquin_tomahawk\textures\algonquin_tomahawk_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\tomahawk_warrior\textures\tomahawk_warrior_3_hat_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\tomahawk_warrior\textures\tomahawk_warrior_3_hat_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\tomahawk_warrior\textures\tomahawk_warrior_3_hat_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\tomahawk_warrior\textures\tomahawk_warrior_3_hat_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,28 @@
+<damagetemplate>
+  <model name="buildings\inuit_igloo\igloo_age4_V2_damaged">
+    <impactpoint name="boneimpact00" bone="boneimpact00" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="Inuit_Igloo.004" bone="boneimpact00" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact01" bone="boneimpact01" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="Inuit_Igloo.003" bone="boneimpact01" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact02" bone="boneimpact02" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="Inuit_Igloo.001" bone="boneimpact02" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact03" bone="boneimpact03" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="Inuit_Igloo.005" bone="boneimpact03" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact04" bone="boneimpact04" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="Inuit_Igloo.006" bone="boneimpact04" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact05" bone="boneimpact05" impacttype="stone" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="Inuit_Igloo.002" bone="boneimpact05" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml" blueprint="heavypart_lowspin">
+      </part>
+    </impactpoint>
+  </model>
+</damagetemplate>

@@ -1,0 +1,44 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\villagers\rapanuy_villager\textures\rp_villager_m_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\naval\war_canoe\textures\rower1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\naval\war_canoe\textures\rower1_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\rapanuy_villager\textures\rp_villager_m_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\iroquois\ram\textures\ram_1_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\iroquois\ram\textures\ram_1_matc_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\iroquois\ram\textures\ram_1_matc_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\iroquois\ram\textures\ram_1_matc_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\iroquois\ram\textures\ram_1_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\iroquois\ram\textures\ram_1_matc_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\iroquois\ram\textures\ram_1_matc_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\iroquois\ram\textures\ram_1_matc_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

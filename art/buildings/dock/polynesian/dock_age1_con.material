@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\polynesian\textures\Polynesian_Dock_Con_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\polynesian\textures\Polynesian_Dock_Con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\polynesian\textures\Polynesian_Dock_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

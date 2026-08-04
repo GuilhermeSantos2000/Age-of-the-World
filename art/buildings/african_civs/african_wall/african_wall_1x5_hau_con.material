@@ -1,0 +1,98 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\wall\moroccan_walls\moroccan_wall_1x5_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\wall\egyptian_walls\egyptian_wall_1x5_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\ethiopian_wall\textures\ethiopian_walls_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

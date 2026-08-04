@@ -1,0 +1,56 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\stolen_rocket\textures\rocket_wagon_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\rocket\textures\rocket_wagon_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\rocket\textures\rocket_wagon_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\rocket\textures\rocket_wagon_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\rocket\textures\rocket_brush_matD_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\rocket\textures\rocket_brush_matD_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\rocket\textures\rocket_brush_matD_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\stolen_rocket\textures\rocket_guy_with_bandana_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\stolen_rocket\textures\rocket_guy_with_bandana_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\stolen_rocket\textures\rocket_guy_with_bandana_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\stolen_rocket\textures\rocket_guy_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\stolen_rocket\textures\rocket_guy_with_bandana_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\stolen_rocket\textures\rocket_guy_with_bandana_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\stolen_rocket\textures\rocket_guy_with_bandana_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\stolen_rocket\textures\rocket_guy_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

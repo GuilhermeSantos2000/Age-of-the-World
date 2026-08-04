@@ -1,0 +1,43 @@
+<tactics>
+  <action>
+    <name stringid="43294">ModifyGatherInfluence</name>
+    <type>ModifyGather</type>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43294">ModifyGatherWood</name>
+    <type>ModifyGather</type>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="69149">AutoGatherInfluence</name>
+    <type>AutoGather</type>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="69149">AutoGatherWood</name>
+    <type>AutoGather</type>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68994">FarmSlowEnemyMilitary</name>
+    <type>AutoRangedModify</type>
+    <targetenemy>1</targetenemy>
+    <active>0</active>
+    <maxrange>5</maxrange>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>Speed</modifytype>
+    <modifymultiplier>0.70</modifymultiplier>
+    <modelattachment>effects\ypack_auras\frightpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>FieldWood<action>ModifyGatherWood</action><action>AutoGatherInfluence</action><action>FarmSlowEnemyMilitary</action><transition><tactic>FieldInfluence</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleWood</idleanim><deathanim>DeathWood</deathanim></tactic>
+  <tactic>FieldInfluence<active>0</active><action>ModifyGatherInfluence</action><action>AutoGatherWood</action><action>FarmSlowEnemyMilitary</action><transition><tactic>FieldWood</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleInfluence</idleanim><deathanim>DeathInfluence</deathanim></tactic>
+</tactics>

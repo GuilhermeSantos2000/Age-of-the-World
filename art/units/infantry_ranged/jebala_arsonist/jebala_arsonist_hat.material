@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\jebala_arsonist\textures\jebala_arsonist_hat_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\asians\natives\tiger_claw\textures\tiger_claw_2_hat_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\asians\natives\tiger_claw\textures\tiger_claw_2_hat_mata_masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\jebala_arsonist\textures\jebala_arsonist_hat_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

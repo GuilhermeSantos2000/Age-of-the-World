@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inuit_hunting_camp\textures\insuksuk_con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

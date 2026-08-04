@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\long_house_a\textures\long_house_a_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\long_house_a\textures\long_house_a_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\long_house_a\textures\long_house_a_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_settlement/wood_fence/textures/wood_fence_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/wood_fence/textures/wood_fence_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/wood_fence/textures/wood_fence_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\aztec\chinampas\textures\corn_row01_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\aztec\chinampas\textures\corn_row01_mata_normals">
+      </texture>
+      <texture name="Masks" override="homecity\aztec\chinampas\textures\corn_row01_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

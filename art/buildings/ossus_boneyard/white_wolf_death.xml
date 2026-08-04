@@ -1,0 +1,4 @@
+<animfile>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\animals\white_wolf\white_wolf</file></assetreference></component>
+  <anim>Death<assetreference type="GrannyAnim"><file>animation_library\quads\wolf_deatha</file><tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.78</tag></assetreference><component>ModelComp</component></anim>
+</animfile>

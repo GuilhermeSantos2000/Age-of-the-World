@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\naval\polynesian_fishing_raft\textures\FishingRaft_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\naval\polynesian_fishing_raft\textures\FishingRaft_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\naval\polynesian_fishing_raft\textures\FishingRaft_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\naval\polynesian_fishing_raft\textures\FishingRaft_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\asians\naval\fishing_boat_asian\textures\asian_fishing_boat_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\asians\naval\fishing_boat_asian\textures\asian_fishing_boat_1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\asians\naval\fishing_boat_asian\textures\asian_fishing_boat_1_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\asians\naval\fishing_boat_asian\textures\asian_fishing_boat_1_fish_bird_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\asians\naval\fishing_boat_asian\textures\asian_fishing_boat_1_fish_bird_matc_Normals">
+      </texture>
+      <texture name="Masks" override="units\asians\naval\fishing_boat_asian\textures\asian_fishing_boat_1_fish_bird_matc_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

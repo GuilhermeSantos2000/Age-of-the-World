@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\livestock pen\anglos\textures\anglos_livestock_age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\livestock pen\anglos\textures\anglos_livestock_age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\livestock pen\anglos\textures\anglos_livestock_age2_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

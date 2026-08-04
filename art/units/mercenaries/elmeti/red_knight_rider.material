@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\mercenaries\elmeti\textures\red_knight_rider_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\elmeti\textures\red_knight_rider_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\elmeti\textures\red_knight_rider_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\elmeti\textures\red_knight_rider_matA_Details">
+      </texture>
+      <float name="AO Intensity" override="0.0000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\tarasnice\textures\tarasnice_Invisible">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

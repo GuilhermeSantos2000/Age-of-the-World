@@ -1,0 +1,139 @@
+<tactics>
+  <action>
+    <name stringid="69148">Discover</name>
+    <type>Discover</type>
+    <anim>Pickup</anim>
+    <maxrange>0.2</maxrange>
+    <rate type="AbstractNuggetLand">1.0</rate>
+  </action>
+  <action>
+    <name stringid="69147">Build</name>
+    <type>Build</type>
+    <anim>Build</anim>
+    <maxrange>1.0</maxrange>
+    <rate type="Building">1.0</rate>
+  </action>
+  <action>
+    <name stringid="48954">PeasantHitpointsAura</name>
+    <type>AutoRangedModify</type>
+    <active>1</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifyabstracttype>AbstractPeasant</modifyabstracttype>
+    <modifymultiplier>2.00</modifymultiplier>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="80562">PeasantDamageAura</name>
+    <type>AutoRangedModify</type>
+    <active>1</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractPeasant</modifyabstracttype>
+    <modifytype>Damage</modifytype>
+    <modifymultiplier>3.00</modifymultiplier>
+    <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="604657">GenerosityHeal</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>20</maxrange>
+    <modifyabstracttype>LogicalTypeHealed</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifyamount>4</modifyamount>
+    <restricttoidleunits>1</restricttoidleunits>
+    <modelattachment>effects\areaheal.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="48955">LeadTheChargeSpeed</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifytype>BaseSpeed</modifytype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="604663">InspireFedayiHitpointsAura</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifyabstracttype>ArmenianMilitia</modifyabstracttype>
+    <modifyabstracttype>ArmenianFedayi</modifyabstracttype>
+    <modifymultiplier>1.20</modifymultiplier>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="604663">InspireFedayiDamageAura</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifyabstracttype>ArmenianMilitia</modifyabstracttype>
+    <modifyabstracttype>ArmenianFedayi</modifyabstracttype>
+    <modifytype>Damage</modifytype>
+    <modifymultiplier>1.20</modifymultiplier>
+    <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="604663">InspireHitpointsAura</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifyabstracttype>LogicalTypeLandMilitary</modifyabstracttype>
+    <forbidabstracttype>AbstractPeasant</forbidabstracttype>
+    <forbidabstracttype>ArmenianMilitia</forbidabstracttype>
+    <forbidabstracttype>ArmenianFedayi</forbidabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="604663">InspireDamageAura</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifyabstracttype>LogicalTypeLandMilitary</modifyabstracttype>
+    <forbidabstracttype>AbstractPeasant</forbidabstracttype>
+    <forbidabstracttype>ArmenianMilitia</forbidabstracttype>
+    <forbidabstracttype>ArmenianFedayi</forbidabstracttype>
+    <modifytype>Damage</modifytype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="604665">StrengthenResolveAura</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <modifyabstracttype>LogicalTypeLandMilitary</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>Shield</modifytype>
+    <modifymultiplier>0.15</modifymultiplier>
+    <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Normal<action>Build</action><action>Discover</action><action>PeasantHitpointsAura</action><action>PeasantDamageAura</action><action>GenerosityHeal</action><action>LeadTheChargeSpeed</action><action>InspireFedayiHitpointsAura</action><action>InspireFedayiDamageAura</action><action>InspireHitpointsAura</action><action>InspireDamageAura</action><action>StrengthenResolveAura</action><runaway>0</runaway></tactic>
+</tactics>

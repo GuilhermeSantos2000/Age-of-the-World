@@ -1,0 +1,4 @@
+<animfile>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\artillery\ossus_great_cannon\ossus_great_cannon_socket</file></assetreference></component>
+  <anim>Idle<component>ModelComp</component></anim>
+</animfile>

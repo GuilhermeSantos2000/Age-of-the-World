@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\chichimeca_archer\textures\chichimeca_archer_accessories_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\chayton\textures\spc_chayton_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\chayton\textures\spc_chayton_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\chichimeca_archer\textures\chichimeca_archer_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\chayton\textures\chayton_pants_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\chayton\textures\chayton_pants_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\chichimeca_archer\textures\chichimeca_archer_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

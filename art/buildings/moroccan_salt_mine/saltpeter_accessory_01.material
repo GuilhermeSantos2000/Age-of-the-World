@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\saltpeter_site\textures\saltpeter_accessories_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_settlement\textures\Pirate_Settlement_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_settlement\textures\Pirate_Settlement_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_settlement\textures\Pirate_Settlement_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\pirate_settlement\textures\Pirate_Settlement_Age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

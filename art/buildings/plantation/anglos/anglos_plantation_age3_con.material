@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\anglos\textures\anglos_plantation_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\anglos\textures\anglos_plantation_age3_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\anglos\textures\anglos_plantation_age3_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\east\age2\textures\vines_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\east\age2\textures\vines_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\east\age2\textures\vines_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

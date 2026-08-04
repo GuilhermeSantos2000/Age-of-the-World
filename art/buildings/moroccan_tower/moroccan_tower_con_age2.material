@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_tower\textures\east_somali_tower_con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\moroccan_tower\textures\east_somali_tower_con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\moroccan_tower\textures\east_somali_tower_con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,8 @@
+<animfile>
+  <definebone>HS Bone Hoof Frnt Lt</definebone>
+  <definebone>HS Bone Hoof Frnt Rt</definebone>
+  <definebone>HS Bone Hoof Back Lt</definebone>
+  <definebone>HS Bone Hoof Back Rt</definebone>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\animals\wild_elephant\elephant</file><materialvariant index="2"></materialvariant></assetreference><decal><effecttype>default</effecttype><texture isfakeshadow="1">shadows_selections\shadow_circle_128x128</texture><selectedtexture>shadows_selections\selection_oval_32x64</selectedtexture><width>1.50</width><height>3.00</height></decal><attach a="rider" frombone="hotspot" tobone="Attachpoint" syncanims="1"></attach></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>units\asians\indians\mahout\mahout_idle00</file><weight>60</weight></assetreference><assetreference type="GrannyAnim"><file>units\asians\indians\mahout\mahout_idle01</file><weight>60</weight></assetreference><assetreference type="GrannyAnim"><file>units\asians\indians\mahout\mahout_idle02</file><weight>15</weight></assetreference><component>ModelComp</component></anim>
+</animfile>

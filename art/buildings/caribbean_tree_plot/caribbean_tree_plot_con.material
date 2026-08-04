@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\caribbean_tree_plot\textures\Caribbean_Tree_Plot_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\caribbean_tree_plot\textures\Caribbean_Tree_Plot_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\caribbean_tree_plot\textures\Caribbean_Tree_Plot_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

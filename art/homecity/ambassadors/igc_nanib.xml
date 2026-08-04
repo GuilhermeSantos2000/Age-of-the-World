@@ -1,0 +1,524 @@
+<animfile>
+	<definebone>bone_grip</definebone>
+	<definebone>bip01 R Hand</definebone>
+	<definebone>Bone_sheath</definebone>
+	<definebone>bip01 Prop1</definebone>
+	<definebone>bone_gun</definebone>
+	<attachment>
+		sword
+		<component>
+			sword
+			<logic type="LowPoly">
+				<normal>
+					<assetreference type="GrannyModel">
+						<file>units\asians\spc\nanib\igc_nanib_sword</file>
+					</assetreference>
+				</normal>
+				<lowpoly>
+					<assetreference type="GrannyModel">
+						<file>units\asians\spc\nanib\igc_nanib_sword</file>
+					</assetreference>
+				</lowpoly>
+			</logic>
+		</component>
+		<anim>
+			Idle
+			<component>sword</component>
+		</anim>
+	</attachment>
+	<attachment>
+		gun
+		<component>
+			gun
+			<assetreference type="GrannyModel">
+				<file>units\asians\spc\nanib\nanib_rifle</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>gun</component>
+		</anim>
+	</attachment>
+	<attachment>
+		shovel
+		<component>
+			shovel
+			<assetreference type="GrannyModel">
+				<file>units\spc\pirates\attachment_shovel</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>shovel</component>
+		</anim>
+	</attachment>
+	<component>
+		ModelComp
+		<logic type="Tech">
+			<data>
+				<logic type="LowPoly">
+					<normal>
+						<assetreference type="GrannyModel">
+							<file>units\asians\spc\nanib\igc_nanib</file>
+						</assetreference>
+					</normal>
+					<lowpoly>
+						<assetreference type="GrannyModel">
+							<file>units\asians\spc\nanib\igc_nanib</file>
+						</assetreference>
+					</lowpoly>
+				</logic>
+				<decal>
+					<effecttype>default</effecttype>
+					<texture isfakeshadow="1">shadows_selections\shadow_circle_32x32</texture>
+					<selectedtexture>shadows_selections\selection_oval_64x128</selectedtexture>
+					<width>1.0</width>
+					<height>1.0</height>
+				</decal>
+			</data>
+		</logic>
+	</component>
+	<anim>
+		Idle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_idleA</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		Walk
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_walkB</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.65</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.15</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.11</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.60</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		HandAttack
+		<assetreference type="GrannyAnim">
+			<file>units\spc\kanyenke\igc_kanyenke_handattack</file>
+			<tag type="Attack">0.45</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		Death
+		<assetreference type="GrannyAnim">
+			<file>units\spc\kanyenke\igc_kanyenke_death</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		KneelIdle
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_kneel_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		KneelTalk2Sec
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_kneel_talk2sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		Talk2Sec
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk2sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		Talk1Sec
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk1sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		KneelTalk4Sec
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_kneel_talk4sec</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		pointRightForward
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_point_righthand_ahead</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		pointLeftForward
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_point_lefthand_ahead</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		pointRightSide
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_point_righthand_side</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		pointLeftSide
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_point_lefthand_side</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		Run
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_run</file>
+			<tag type="FootstepLeft" footprinttype="HumanRight">0.75</tag>
+			<tag type="FootstepRight" footprinttype="HumanLeft">0.20</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.13</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.67</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		Jog
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_jog</file>
+			<tag type="FootstepLeft" footprinttype="HumanRight">0.75</tag>
+			<tag type="FootstepRight" footprinttype="HumanLeft">0.20</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.13</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.67</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkShrug
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk_shrug</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkShake
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk_shake</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkNod
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk_nod</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkComewith
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk_comewith</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkQuestion
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk_question</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkAngry
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_talk_angry</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		WalkTalkA
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_walkA</file>
+			<file>animation_library\IGC\shared\IGC_walktalkA</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.65</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.15</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.11</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.60</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		WalkTalkB
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_walkA</file>
+			<file>animation_library\IGC\shared\IGC_walktalkB</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.65</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.15</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.11</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.60</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		WalkTalkC
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_walkA</file>
+			<file>animation_library\IGC\shared\IGC_walktalkC</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.65</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.15</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.11</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.60</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		WalkTalkD
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_walkA</file>
+			<file>animation_library\IGC\shared\IGC_walktalkD</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.65</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.15</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.11</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.60</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkAngryPointing
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_angrypointing</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkGreetingHow
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_greeting</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkLaughA
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_laugh_A</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkLaughB
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_laugh_B</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkShakingFist
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_shakingfist</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkStartled
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_startled</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TalkWoe
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_woe</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TurnLeft
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_turn_left</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		TurnRight
+		<assetreference type="GrannyAnim">
+			<file>animation_library\IGC\shared\IGC_turn_right</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		Weapon_Idle
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_weapon_idle</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		Weapon_Walk
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_weapon_walk</file>
+			<tag type="FootstepLeft" footprinttype="HumanLeft">0.72</tag>
+			<tag type="FootstepRight" footprinttype="HumanRight">0.15</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.72</tag>
+			<tag type="SpecificSoundSet" checkvisible="1" set="GenericFootsteps">0.15</tag>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		Weapon_Talk2Sec
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_weapon_talkA</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		Weapon_Talk1Sec
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_weapon_talkB</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		FallKnees
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_fallKnees00</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		KneesIdle
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_kneesIdle00</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		KneesShaking
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_kneesShaking00</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		RifleIdle
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_rifleIdle00</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+		<attach a="gun" frombone="bone_gun" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		RiflePoint
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_riflePoint00</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+		<attach a="gun" frombone="bone_gun" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		RiflePointIdle
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_riflePointIdle00</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+		<attach a="gun" frombone="bone_gun" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		RiflePointShake
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_riflePointShake00</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+		<attach a="gun" frombone="bone_gun" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		RiflePointTalk
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_riflePointTalk00</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+		<attach a="gun" frombone="bone_gun" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		RifleIdle01
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_rifle_Idle02</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		RifleShoot
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_rifle_shoot01</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+		<attach a="gun" frombone="bone_gun" tobone="bone_gun" syncanims="0"/>
+	</anim>
+	<anim>
+		RifleStand
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_rifle_stand01</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+	<anim>
+		RifleWalkTo
+		<assetreference type="GrannyAnim">
+			<file>units\asians\spc\nanib\igc_nanib_rifle_walkTo01</file>
+		</assetreference>
+		<component>ModelComp</component>
+		<attach a="sword" frombone="bone_sword" tobone="Bone_sheath" syncanims="0"/>
+	</anim>
+</animfile>

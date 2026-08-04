@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\rapanuy_moais\textures\Moai_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\rapanuy_moais\textures\Moai_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\rapanuy_moais\textures\Moai_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\rapanuy_war_settlement\textures\Rapa_Nui_Barracks_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\rapanuy_war_settlement\textures\Rapa_Nui_Barracks_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\rapanuy_war_settlement\textures\Rapa_Nui_Barracks_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

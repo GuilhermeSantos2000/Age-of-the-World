@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\western_trade_post\textures\western_trade_post_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

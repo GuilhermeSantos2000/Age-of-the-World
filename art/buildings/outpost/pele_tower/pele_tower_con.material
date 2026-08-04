@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\outpost\pele_tower\textures\pele_tower_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\outpost\outpost_lvl_3\textures\outpost_lvl_3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\outpost\outpost_lvl_3\textures\outpost_lvl_3_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

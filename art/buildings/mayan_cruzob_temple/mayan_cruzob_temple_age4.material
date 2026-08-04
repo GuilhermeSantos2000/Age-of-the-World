@@ -1,0 +1,72 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\mayan_cruzob_temple\textures\Mayan_Cruzob_Temple_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\mayan_cruzob_temple\textures\Mayan_Cruzob_Temple_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\mayan_cruzob_temple\textures\Mayan_Cruzob_Temple_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\mayan_cruzob_temple\textures\Mayan_Cruzob_Temple_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\kallanka\textures\kallanka_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\kallanka\textures\kallanka_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\kallanka\textures\kallanka_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\kallanka\textures\kallanka_age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inca\props\textures\inca_grass01_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inca\props\textures\inca_grass01_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inca\props\textures\inca_grass01_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inca\props\textures\prop_a_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inca\props\textures\prop_a_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inca\props\textures\prop_a_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\med\age_3\textures\med_tc_age3_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\med\age_3\textures\med_tc_age3_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\med\age_3\textures\med_tc_age3_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\med\age_3\textures\med_tc_age3_mata_details">
+      </texture>
+      <float name="Lift Metallic" override="0.4000">
+      </float>
+      <float name="Roughness Metallic Max" override="0.7330">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\iro_dock_age4\textures\iro_dock_age4_con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\iro_dock_age4\textures\iro_dock_age4_con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\iro_dock_age4\textures\iro_dock_age4_con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\tupi\textures\Tupi_Dock_Con_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\tupi\textures\Tupi_Dock_Con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\tupi\textures\Tupi_Dock_Con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\dock\textures\iro_dock_age4_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

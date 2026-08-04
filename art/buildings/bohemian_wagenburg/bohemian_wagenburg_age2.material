@@ -1,0 +1,394 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\hussite_wagon\textures\hussitewagon_age2_mata_baseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\cavalry\hussite_wagon\textures\hussitewagon_age2_mata_baseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\cavalry\hussite_wagon\textures\hussitewagon_age2_mata_baseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="units\cavalry\hussite_wagon\textures\hussitewagon_age2_mata_baseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="units\cavalry\hussite_wagon\textures\hussitewagon_age2_mata_baseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\hussite_wagon\textures\hussitewagon_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\bohemian_wagenburg\textures\tents_damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\bohemian_wagenburg\textures\tents_damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\bohemian_wagenburg\textures\tents_damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\bohemian_wagenburg\textures\tents_damaged_4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\textures\war_camp_age4_hau_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\spc\cherokee_warhut\textures\cherokee_warhut_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\artillery\siege_ram\textures\Siege_Ram_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\artillery\siege_ram\textures\Siege_Ram_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\artillery\siege_ram\textures\Siege_Ram_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\artillery\siege_ram\textures\Siege_Ram_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

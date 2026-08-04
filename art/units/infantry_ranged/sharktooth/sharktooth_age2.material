@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\sharktooth\textures\sharktooth_Age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\sharktooth_bow\textures\sharktooth_bow_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\sharktooth_bow\textures\sharktooth_bow_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\sharktooth\textures\sharktooth_Age2_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\sharktooth_bow\textures\quiver_longbow_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\sharktooth_bow\textures\quiver_longbow_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\sharktooth_bow\textures\quiver_longbow_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,68 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\sioux\sioux_hc_corral\textures\sioux_hc_corral_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\sioux\sioux_hc_corral\textures\sioux_hc_corral_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\sioux\sioux_hc_corral\textures\sioux_hc_corral_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\house\iro\textures\iro_house_1a_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\house\iro\textures\iro_house_1a_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\house\iro\textures\iro_house_1a_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age4_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

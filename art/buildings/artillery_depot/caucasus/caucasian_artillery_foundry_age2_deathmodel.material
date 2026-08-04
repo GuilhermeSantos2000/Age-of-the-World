@@ -1,0 +1,64 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\artillery_depot\caucasus\textures\Caucasian_Artillery_Foundry_Age2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\artillery_depot\caucasus\textures\Caucasian_Artillery_Foundry_Age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\artillery_depot\caucasus\textures\Caucasian_Artillery_Foundry_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\artillery_depot\caucasus\textures\Caucasian_Artillery_Foundry_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\cannons\prop_cannon_cradle\textures\prop_cannon_cradle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\cannons\prop_cannon_cradle\textures\prop_cannon_cradle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\cannons\prop_cannon_cradle\textures\prop_cannon_cradle_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

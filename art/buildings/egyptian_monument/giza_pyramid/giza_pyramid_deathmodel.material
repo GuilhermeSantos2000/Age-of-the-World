@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\egyptian_monument\nubian_pyramid\textures\nubian_pyramid_BaseColor">
+      </texture>
+      <texture name="Normals" override="nuggets\african\nubian_pyramid\textures\nubian_pyramid_Normals">
+      </texture>
+      <texture name="Masks" override="nuggets\african\nubian_pyramid\textures\nubian_pyramid_Masks">
+      </texture>
+      <texture name="Details" override="buildings\egyptian_monument\nubian_pyramid\textures\nubian_pyramid_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

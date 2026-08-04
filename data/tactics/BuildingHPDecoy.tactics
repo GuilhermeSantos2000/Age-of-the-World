@@ -1,0 +1,252 @@
+<tactics>
+  <action>
+    <name stringid="124987">IncreaseHPWithBuildings</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>LogicalTypeBuildingsNotWallsOrGroves</modifyabstracttype>
+    <active>1</active>
+    <maxrange>34</maxrange>
+    <rate type="LogicalTypeBuildingsHasRangedAttack">0.07085</rate>
+    <rate type="LogicalTypeBuildingsNoRangedAttack">0.07085</rate>
+    <includeally>1</includeally>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.07085</modifyratecap>
+    <modelattachment>effects\ypack_auras\malta_power.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="124987">IncreaseHPWithFortifications</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>LogicalTypeBuildingsHasRangedAttack</modifyabstracttype>
+    <active>1</active>
+    <maxrange>34</maxrange>
+    <rate type="LogicalTypeBuildingsNotWallsOrGroves">0.07085</rate>
+    <includeally>1</includeally>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.07085</modifyratecap>
+    <modelattachment>effects\ypack_auras\malta_power.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="124987">IncreaseHPNearHuts</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>AbstractHouse</modifyabstracttype>
+    <active>1</active>
+    <maxrange>34</maxrange>
+    <rate type="LogicalTypeBuildingsNotWallsOrGroves">0.09500</rate>
+    <includeally>1</includeally>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.07085</modifyratecap>
+  </action>
+  <action>
+    <name stringid="124987">IncreaseHPNearPirateSettlements</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>LogicalTypeBuildingsNotWallsOrGroves</modifyabstracttype>
+    <active>1</active>
+    <maxrange>34</maxrange>
+    <rate type="Hideout">0.09500</rate>
+    <rate type="FishermanBounty">0.09500</rate>
+    <rate type="FishermanBountyAI">0.09500</rate>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.07085</modifyratecap>
+  </action>
+  <action>
+    <name stringid="110152">HealNearPirateSettlements</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>LogicalTypeBuildingsNotWallsOrGroves</modifyabstracttype>
+    <active>1</active>
+    <maxrange>24</maxrange>
+    <rate type="Hideout">1.5</rate>
+    <rate type="FishermanBounty">1.5</rate>
+    <rate type="FishermanBountyAI">1.5</rate>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifybase>0.0</modifybase>
+    <modifyratecap>1.5</modifyratecap>
+  </action>
+  <action>
+    <name stringid="110152">HealNearHouseAndTownCenter</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <active>1</active>
+    <maxrange>24</maxrange>
+    <rate type="TownCenter">2.0</rate>
+    <rate type="AbstractHouse">1.0</rate>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifybase>0.0</modifybase>
+    <modifyratecap>2.0</modifyratecap>
+  </action>
+  <action>
+    <name stringid="68994">FearAura</name>
+    <type>AutoRangedModify</type>
+    <targetenemy>1</targetenemy>
+    <maxrange>20.0</maxrange>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>Damage</modifytype>
+    <modifymultiplier>0.90</modifymultiplier>
+    <modelattachment>effects\ypack_auras\frightpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="68994">MoundBuildingAura</name>
+    <type>AutoRangedModify</type>
+    <targetenemy>1</targetenemy>
+    <maxrange>2.0</maxrange>
+    <persistent>1</persistent>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>SiegeDamage</modifytype>
+    <modifymultiplier>0.75</modifymultiplier>
+    <modelattachment>effects\ypack_auras\frightpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="110152">IncreaseDamageWithGeorgianJavelineers</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <maxrange>32</maxrange>
+    <rate type="GeorgianJavelineer">0.02</rate>
+    <persistent>1</persistent>
+    <modifytype>Damage</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.30</modifyratecap>
+  </action>
+  <action>
+    <name stringid="110152">PartisanWarsHPBonus</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Unit</modifyabstracttype>
+    <maxrange>32</maxrange>
+    <rate type="Mercenary">0.01</rate>
+    <rate type="AbstractNativeWarrior">0.01</rate>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.15</modifyratecap>
+  </action>
+  <action>
+    <name stringid="110152">PartisanWarsDamageBonus</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Unit</modifyabstracttype>
+    <maxrange>32</maxrange>
+    <rate type="Mercenary">0.01</rate>
+    <rate type="AbstractNativeWarrior">0.01</rate>
+    <persistent>1</persistent>
+    <modifytype>Damage</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.15</modifyratecap>
+  </action>
+  <action>
+    <name stringid="112710">ZuluShieldAura</name>
+    <type>AutoRangedModify</type>
+    <maxrange>12</maxrange>
+    <modifyabstracttype>LogicalTypeValidSharpshoot</modifyabstracttype>
+    <persistent>1</persistent>
+    <modifytype>Shield</modifytype>
+    <modifymultiplier>0.10</modifymultiplier>
+  </action>
+  <action>
+    <name stringid="605560">LandWithoutEvil</name>
+    <type>AutoRangedModify</type>
+    <targetenemy>1</targetenemy>
+    <maxrange>9.5</maxrange>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>Damage</modifytype>
+    <modifymultiplier>0.90</modifymultiplier>
+    <modelattachment>effects\ypack_auras\frightpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="110152">HealNearMinesAndGoldBuildings</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Building</modifyabstracttype>
+    <active>1</active>
+    <maxrange>24</maxrange>
+    <rate type="Gold">1.0</rate>
+    <persistent>1</persistent>
+    <modifytype>HealRate</modifytype>
+    <modifybase>0.0</modifybase>
+    <modifyratecap>2.0</modifyratecap>
+  </action>
+  <action>
+    <name stringid="124987">FodgardenIncreaseHPNearFood</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Resource</modifyabstracttype>
+    <active>1</active>
+    <maxrange>26</maxrange>
+    <rate type="AbstractFarm">0.07085</rate>
+    <rate type="AbstractBerryBush">0.07085</rate>
+    <includegaia>1</includegaia>
+    <includeally>1</includeally>
+    <includeenemy>1</includeenemy>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.07085</modifyratecap>
+  </action>
+  <action>
+    <name stringid="124988">FodgardenIncreaseDamageNearFood</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Resource</modifyabstracttype>
+    <active>1</active>
+    <maxrange>26</maxrange>
+    <rate type="AbstractFarm">0.07085</rate>
+    <rate type="AbstractBerryBush">0.07085</rate>
+    <includegaia>1</includegaia>
+    <includeally>1</includeally>
+    <includeenemy>1</includeenemy>
+    <persistent>1</persistent>
+    <modifytype>Damage</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.07085</modifyratecap>
+  </action>
+  <action>
+    <name stringid="110152">TrimarchisiaHPBonus</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Unit</modifyabstracttype>
+    <maxrange>17</maxrange>
+    <rate type="AbstractCavalry">0.075</rate>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.15</modifyratecap>
+  </action>
+  <action>
+    <name stringid="110152">TrimarchisiaDamageBonus</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Unit</modifyabstracttype>
+    <maxrange>17</maxrange>
+    <rate type="AbstractCavalry">0.075</rate>
+    <persistent>1</persistent>
+    <modifytype>Damage</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.15</modifyratecap>
+  </action>
+</tactics>

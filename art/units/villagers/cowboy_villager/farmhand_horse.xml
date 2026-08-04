@@ -1,0 +1,6 @@
+<animfile>
+  <definebone>bone_horse</definebone>
+  <attachment>horse<include>units\villagers\cowboy_villager\farmhand_horse_unit.xml</include></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\villagers\cowboy_villager\horseattachment_Model</file></assetreference><attach a="horse" frombone="MASTER" tobone="bone_horse" syncanims="1"></attach></component>
+  <anim>Idle<component>ModelComp</component></anim>
+</animfile>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\ossus_sanctuary\textures\ossus_sanctuary_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\ossus_sanctuary\textures\ossus_sanctuary_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\ossus_sanctuary\textures\ossus_sanctuary_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\ossus_sanctuary\textures\ossus_sanctuary_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

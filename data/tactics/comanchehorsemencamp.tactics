@@ -1,0 +1,16 @@
+<tactics>
+  <action>
+    <name stringid="110152">IncreaseWorkRateWithHorses</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>ComancheHorse</modifyabstracttype>
+    <active>1</active>
+    <maxrange>5</maxrange>
+    <rate type="ComancheHorse">1.00</rate>
+    <persistent>1</persistent>
+    <modifytype>BuildingWorkRate</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>4.0</modifyratecap>
+  </action>
+  <tactic>Normal<action>IncreaseWorkRateWithHorses</action></tactic>
+</tactics>

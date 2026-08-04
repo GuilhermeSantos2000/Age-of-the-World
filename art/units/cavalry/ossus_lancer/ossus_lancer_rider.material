@@ -1,0 +1,32 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\ossus_lancer\textures\ossus_lancer_rider_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\elmeti\textures\elmeti_rider_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\elmeti\textures\elmeti_rider_mata_masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\elmeti\textures\elmeti_rider_mata_details">
+      </texture>
+      <float name="AO Intensity" override="0.0000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\ossus_lancer\textures\ossus_lancer_rider_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\elmeti\textures\elmeti_rider_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\elmeti\textures\elmeti_rider_mata_masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\elmeti\textures\elmeti_rider_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

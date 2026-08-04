@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_Con_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\yoruba_plaza\textures\Yoruba_Plaza_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

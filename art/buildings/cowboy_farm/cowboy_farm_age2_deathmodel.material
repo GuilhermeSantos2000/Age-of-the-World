@@ -1,0 +1,176 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_farm\textures\Cowboy_Farm_Age2_V1_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_farm\textures\Cowboy_Farm_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_farm\textures\Cowboy_Farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_farm\textures\Cowboy_Farm_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\cowboy_farm\textures\Cowboy_Farm_Age2_V2_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_farm\textures\Cowboy_Farm_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_farm\textures\Cowboy_Farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_farm\textures\Cowboy_Farm_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\cowboy_farm\textures\Cowboy_Farm_Age2_V3_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_farm\textures\Cowboy_Farm_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_farm\textures\Cowboy_Farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_farm\textures\Cowboy_Farm_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/house/east/age_2/textures/east_house_age2a_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/house/east/age_2/textures/east_house_age2a_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/house/east/age_2/textures/east_house_age2a_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings/house/east/age_2/textures/east_house_age2a_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/house/east/age_2/textures/east_house_age2a_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/house/east/age_2/textures/east_house_age2a_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings/house/east/age_2/textures/east_house_age2a_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/house/east/age_2/textures/east_house_age2a_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/house/east/age_2/textures/east_house_age2a_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity/home_city_props/generic_props/textures/generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/generic_props/textures/generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/generic_props/textures/generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="homecity/home_city_props/generic_props/textures/generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/generic_props/textures/generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/generic_props/textures/generic_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="homecity/home_city_props/generic_props/textures/generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity/home_city_props/generic_props/textures/generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity/home_city_props/generic_props/textures/generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\latin_farm\textures\latin_farm_Age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\latin_farm\textures\latin_farm_Age4_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\latin_farm\textures\latin_farm_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\latin_farm\textures\latin_farm_Age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\latin_farm\textures\latin_farm_Age4_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\latin_farm\textures\latin_farm_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\latin_farm\textures\latin_farm_Age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\latin_farm\textures\latin_farm_Age4_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\latin_farm\textures\latin_farm_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

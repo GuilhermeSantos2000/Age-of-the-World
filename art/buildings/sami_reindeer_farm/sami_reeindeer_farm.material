@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\sami_reindeer_farm\textures\Sami_Reindeer_Farm_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\sami_reindeer_farm\textures\Sami_Reindeer_Farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\sami_reindeer_farm\textures\Sami_Reindeer_Farm_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\sami_reindeer_farm\textures\Sami_Reindeer_Farm_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

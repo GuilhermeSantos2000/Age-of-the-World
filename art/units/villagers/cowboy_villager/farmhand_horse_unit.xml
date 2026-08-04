@@ -1,0 +1,8 @@
+<animfile>
+  <definebone>HS Bone Hoof Frnt Lt</definebone>
+  <definebone>HS Bone Hoof Frnt Rt</definebone>
+  <definebone>HS Bone Hoof Back Lt</definebone>
+  <definebone>HS Bone Hoof Back Rt</definebone>
+  <component>ModelComp<logic type="Variation"><data><assetreference type="GrannyModel"><file>units\villagers\cowboy_villager\farmhand_horse</file></assetreference></data><data><assetreference type="GrannyModel"><file>units\villagers\cowboy_villager\farmhand_horse</file><materialvariant index="1"></materialvariant></assetreference></data></logic></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\cavalry\horse_bored_A</file><weight>10</weight></assetreference><assetreference type="GrannyAnim"><file>animation_library\cavalry\horse_idle_E</file><weight>10</weight></assetreference><assetreference type="GrannyAnim"><file>animation_library\cavalry\horse_idle_A</file><weight>50</weight></assetreference><assetreference type="GrannyAnim"><file>animation_library\cavalry\horse_idle_I</file><weight>50</weight></assetreference><component>ModelComp</component></anim>
+</animfile>

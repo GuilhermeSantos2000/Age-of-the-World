@@ -1,0 +1,42 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\charrua_javelin_rider\textures\charrua_javelin_rider_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\charrua_javelin_rider\textures\charrua_javelin_rider_matb_Normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\charrua_javelin_rider\textures\charrua_javelin_rider_matb_Masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\charrua_javelin_rider\textures\charrua_javelin_rider_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\charrua_javelin_rider\textures\charrua_javelin_rider_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_Masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\charrua_javelin_rider\textures\charrua_javelin_rider_matc_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\lakota\war_chief\textures\uncle_frank_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\lakota\war_chief\textures\uncle_frank_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\lakota\war_chief\textures\uncle_frank_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_canyon_stronghold\textures\Cowboy_Canyon_Stronghold_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\texas\prop_texas_a_export\painter\rock2_low_defaultmaterial_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\texas\prop_texas_a_export\painter\rock2_low_defaultmaterial_normals">
+      </texture>
+      <texture name="Masks" override="terrain\texas\prop_texas_a_export\painter\rock2_low_defaultmaterial_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\trading_post\trading_post_age3\textures\trading_post_age3_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\trading_post\trading_post_age3\textures\trading_post_age3_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\trading_post\trading_post_age3\textures\trading_post_age3_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_basecolor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

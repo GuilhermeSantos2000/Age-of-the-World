@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\danish\textures\Danish_Dock_Age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\danish\textures\Danish_Dock_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\danish\textures\Danish_Dock_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\danish\textures\Danish_Dock_Age2_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\danish\textures\Danish_Dock_age2_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\danish\textures\Danish_Dock_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_basecolor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

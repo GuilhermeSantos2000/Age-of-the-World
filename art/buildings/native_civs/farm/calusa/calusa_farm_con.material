@@ -1,0 +1,50 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\native_farm_con_stage_01\textures\farm_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\native_farm_con_stage_01\textures\farm_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\native_farm_con_stage_01\textures\farm_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\native_farm_con_stage_01\textures\farm_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\native_farm_con_stage_01\textures\farm_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\native_farm_con_stage_01\textures\farm_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\farm\calusa\textures\Calusa_Farm_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\farm\calusa\textures\Calusa_Farm_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\farm\calusa\textures\Calusa_Farm_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\cooker\textures\cooker_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\cooker\textures\cooker_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\cooker\textures\cooker_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

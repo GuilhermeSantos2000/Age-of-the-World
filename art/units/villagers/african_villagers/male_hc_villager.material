@@ -1,0 +1,36 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\villagers\african_villagers\textures\sudanese_male_hc_villager_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\homecity_units\african_villager\textures\sudanese_male_hc_villager_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\homecity_units\african_villager\textures\sudanese_male_hc_villager_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\african_villagers\textures\sudanese_male_hc_villager_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\villagers\african_villagers\textures\yoruba_male_hc_villager_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\homecity_units\african_villager\textures\yoruba_male_hc_villager_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\homecity_units\african_villager\textures\yoruba_male_hc_villager_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\african_villagers\textures\yoruba_male_hc_villager_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\villagers\african_villagers\textures\berber_male_hc_villager_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\homecity_units\african_villager\textures\berber_male_hc_villager_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\homecity_units\african_villager\textures\berber_male_hc_villager_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\villagers\african_villagers\textures\berber_male_hc_villager_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

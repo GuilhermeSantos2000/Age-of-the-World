@@ -1,0 +1,36 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\wall\moroccan_walls\moroccan_wall_1x5_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\wall\egyptian_walls\egyptian_wall_1x5_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\african_wall\textures\african_wall_1x5_hau_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

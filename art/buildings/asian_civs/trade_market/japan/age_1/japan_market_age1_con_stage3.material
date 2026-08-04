@@ -1,0 +1,42 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\khmer_retextures\market\khmer_market_age1_con_stage3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\khmer_retextures\market\khmer_market_age1_con_stage3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\trade_market\japan\age_1\textures\japan_market_age1_con_stage3_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

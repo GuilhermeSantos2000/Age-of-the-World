@@ -1,0 +1,68 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\muisca_bohio\textures\Muisca_Bohio_Age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\muisca_bohio\textures\Muisca_Bohio_Age2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\muisca_bohio\textures\Muisca_Bohio_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_ruins\ivy_ruins\textures\ivyAtlas_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_ruins\ivy_ruins\textures\ivyAtlas_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_ruins\ivy_ruins\textures\ivyAtlas_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4a_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4a_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4a_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4a_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4b_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4b_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4b_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4b_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4b_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4b_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4b_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\asian_civs\spc\aztec_house\textures\az_house_4b_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_2_con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_2_con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_2_con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_2_con_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_2_con_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\outpost\anglos\textures\anglos_outpost_lvl_2_con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

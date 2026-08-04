@@ -1,0 +1,62 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\gifts\textures\gifts_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\gifts\textures\gifts_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\gifts\textures\gifts_mata_masks">
+      </texture>
+      <texture name="Emissive" override="buildings\props_colony\gifts\textures\gifts_mata_basecolor">
+      </texture>
+      <float name="EmissiveIntensity" override="0.1000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_masks">
+      </texture>
+      <texture name="Emissive" override="homecity\home_city_props\props_additional\food_containers\atlas\prop_food_containers_basecolor">
+      </texture>
+      <float name="EmissiveIntensity" override="0.1000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_emissive_cutout_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="patch\plymouth\turkey_table\textures\turkey_table_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\turkey_table\textures\turkey_table_mata_normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\turkey_table\textures\turkey_table_mata_masks">
+      </texture>
+      <texture name="Emissive" override="patch\plymouth\turkey_table\textures\turkey_table_mata_basecolor">
+      </texture>
+      <float name="EmissiveIntensity" override="0.1000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_mata_normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\pumpkins_bundle1\textures\pumpkins_bundle_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

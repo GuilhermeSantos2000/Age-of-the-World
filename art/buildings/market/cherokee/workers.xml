@@ -1,0 +1,10 @@
+<animfile>
+  <definebone>bone_worker1</definebone>
+  <definebone>bone_worker2</definebone>
+  <definebone>bone_worker3</definebone>
+  <definebone>bone_worker4</definebone>
+  <attachment>worker<include>buildings\market\cherokee\railroad_workers.xml</include></attachment>
+  <component>ModelComp<assetreference type="GrannyModel"><file>buildings\market\cherokee\attachment_Model</file></assetreference><attach a="worker" frombone="MASTER" tobone="bone_worker1" syncanims="1"></attach><attach a="worker" frombone="MASTER" tobone="bone_worker2" syncanims="1"></attach><attach a="worker" frombone="MASTER" tobone="bone_worker3" syncanims="1"></attach><attach a="worker" frombone="MASTER" tobone="bone_worker4" syncanims="1"></attach></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>animation_library\villager\villager_male_gathermine1</file><tag type="SpecificSoundSet" checkvisible="1" set="GatherCoin">0.86</tag></assetreference><component>ModelComp</component></anim>
+  <anim>Death<assetreference type="GrannyAnim"><file>animation_library\villager\villager_male_death1</file><tag type="SpecificSoundSet" checkvisible="1" set="RagdollImpact">0.46</tag></assetreference><component>ModelComp</component></anim>
+</animfile>

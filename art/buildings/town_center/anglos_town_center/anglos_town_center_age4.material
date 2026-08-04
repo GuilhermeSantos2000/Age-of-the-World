@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\anglos_town_center\textures\anglos_town_center_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\anglos_town_center\textures\anglos_town_center_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\anglos_town_center\textures\anglos_town_center_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\anglos_town_center\textures\anglos_town_center_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\west\age_3\textures\ivy_atlas_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\west\age_3\textures\ivy_atlas_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\west\age_3\textures\ivy_atlas_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

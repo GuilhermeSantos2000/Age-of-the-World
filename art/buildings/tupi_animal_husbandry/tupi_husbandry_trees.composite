@@ -1,0 +1,14 @@
+<composite>
+  <object>
+    <model>terrain\trees\tree_palm1_b</model>
+    <translation>-5.76403,0,2.04464</translation>
+    <rotation>0,75,0</rotation>
+    <scale>0.5,0.5,0.5</scale>
+  </object>
+  <object>
+    <model>terrain\trees\tree_palm1_b</model>
+    <translation>-4.30058,0,4.34893</translation>
+    <rotation>0,165,0</rotation>
+    <scale>0.6,0.5,0.5</scale>
+  </object>
+</composite>

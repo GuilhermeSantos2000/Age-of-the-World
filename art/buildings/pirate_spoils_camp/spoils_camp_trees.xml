@@ -1,0 +1,10 @@
+<animfile>
+  <definebone>bone_tree1</definebone>
+  <definebone>bone_tree2</definebone>
+  <definebone>bone_campfire</definebone>
+  <attachment>tree1<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_palm1_a</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>tree2<component>tree<assetreference type="GrannyModel"><file>terrain\trees\tree_palm1_b</file></assetreference></component><anim>Idle<component>tree</component></anim></attachment>
+  <attachment>campfire<include>buildings\pirate_market\campfire.xml</include></attachment>
+  <component>attachment<assetreference type="GrannyModel"><file>buildings\pirate_spoils_camp\attachment_Model</file></assetreference><attach a="tree1" frombone="MASTER" tobone="bone_tree1" syncanims="0"></attach><attach a="tree1" frombone="MASTER" tobone="bone_tree2" syncanims="0"></attach><attach a="campfire" frombone="MASTER" tobone="bone_campfire" syncanims="0"></attach></component>
+  <anim>Idle<component>attachment</component></anim>
+</animfile>

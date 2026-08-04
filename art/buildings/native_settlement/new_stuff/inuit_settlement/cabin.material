@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inuit_war_settlement\cabintexture">
+      </texture>
+      <texture name="Normals" override="buildings\cabin\cabin\textures\cabin_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cabin\cabin\textures\cabin_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

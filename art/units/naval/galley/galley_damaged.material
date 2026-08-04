@@ -1,0 +1,96 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\naval\galley\textures\galley_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\naval\galley\textures\galley_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\naval\galley\textures\galley_mata_masks">
+      </texture>
+      <texture name="Details" override="units\naval\galley\textures\galley_mata_details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\naval\galley\textures\order_galley_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\naval\galley\textures\order_galley_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\naval\galley\textures\order_galley_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\naval\galley\textures\order_galley_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\naval\galley\textures\st_john_galley_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\naval\galley\textures\st_john_galley_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\naval\galley\textures\st_john_galley_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\naval\galley\textures\st_john_galley_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\naval\galley\textures\galley_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="units\naval\galley\textures\galley_matb_normals">
+      </texture>
+      <texture name="Masks" override="units\naval\galley\textures\galley_matb_masks">
+      </texture>
+      <texture name="Details" override="units\naval\galley\textures\galley_matb_details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\naval\galley\textures\order_galley_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\naval\galley\textures\galley_matb_normals">
+      </texture>
+      <texture name="Masks" override="units\naval\galley\textures\galley_matb_masks">
+      </texture>
+      <texture name="Details" override="units\naval\galley\textures\order_galley_matb_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\naval\galley\textures\st_john_galley_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\naval\galley\textures\galley_matb_normals">
+      </texture>
+      <texture name="Masks" override="units\naval\galley\textures\galley_matb_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

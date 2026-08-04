@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\sm_mixer_woman\textures\sm_mixer_woman_MatA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\sm_mixer_woman\textures\sm_mixer_woman_MatA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\sm_mixer_woman\textures\sm_mixer_woman_MatA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\new_stuff\textures\invisible_wigwam_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\sm_mixer_woman\textures\sm_mixer_woman_wigwam_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\sm_mixer_woman\textures\sm_mixer_woman_wigwam_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

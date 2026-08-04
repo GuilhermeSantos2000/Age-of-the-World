@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\pirate_cannoneer\textures\pirate_cannoneer_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\pirate_cannoneer\textures\pirate_cannoneer_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\pirate_cannoneer\textures\pirate_cannoneer_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\pirate_cannoneer\textures\pirate_cannoneer_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

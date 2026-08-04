@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\egyptian_temple\textures\obelisk_BaseColor">
+      </texture>
+      <texture name="Normals" override="nuggets\african\stela\textures\obelisk_Normals">
+      </texture>
+      <texture name="Masks" override="nuggets\african\stela\textures\obelisk_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,36 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\mercenaries\highwayman\textures\highwayman_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\highwayman\textures\highwayman_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\highwayman\textures\highwayman_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\highwayman\textures\highwayman_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\cowboy_units\shotgunner_mounted\textures\highwayman_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\highwayman\textures\highwayman_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\highwayman\textures\highwayman_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\cowboy_units\shotgunner_mounted\textures\highwayman_age2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\cowboy_units\shotgunner_mounted\textures\highwayman_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\highwayman\textures\highwayman_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\highwayman\textures\highwayman_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\cowboy_units\shotgunner_mounted\textures\highwayman_age3_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

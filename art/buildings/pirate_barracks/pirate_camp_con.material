@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_barracks\textures\PirateCamp_Age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_barracks\textures\PirateCamp_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_barracks\textures\PirateCamp_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_market\textures\Pirate_Market_Age2_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_market\textures\Pirate_Market_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_market\textures\Pirate_Market_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

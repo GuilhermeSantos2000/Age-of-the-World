@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="patch\plymouth\turkey_table\textures\turkey_table_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\turkey_table\textures\turkey_table_mata_Normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\turkey_table\textures\turkey_table_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="patch\plymouth\turkey_table\textures\turkey_table_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="patch\plymouth\turkey_table\textures\turkey_table_mata_Normals">
+      </texture>
+      <texture name="Masks" override="patch\plymouth\turkey_table\textures\turkey_table_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

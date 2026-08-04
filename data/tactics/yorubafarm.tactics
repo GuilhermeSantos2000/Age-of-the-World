@@ -1,0 +1,62 @@
+<tactics>
+  <action>
+    <name stringid="43294">AutoGatherCoin</name>
+    <type>AutoGather</type>
+    <activeifcontainsunits>1</activeifcontainsunits>
+    <scalebycontainedunittype>
+      <rate type="Settler">2.0</rate>
+      <rate type="deSettlerAfrican">2.0</rate>
+      <rate type="CoureurCree">2.5</rate>
+      <rate type="Coureur">2.5</rate>
+      <rate type="AbstractBovine">1.5</rate>
+    </scalebycontainedunittype>
+    <damagefactorcap>10</damagefactorcap>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43295">AutoGatherFood</name>
+    <type>AutoGather</type>
+    <activeifcontainsunits>1</activeifcontainsunits>
+    <scalebycontainedunittype>
+      <rate type="Settler">2.0</rate>
+      <rate type="deSettlerAfrican">2.0</rate>
+      <rate type="CoureurCree">2.5</rate>
+      <rate type="Coureur">2.5</rate>
+      <rate type="AbstractBovine">1.5</rate>
+    </scalebycontainedunittype>
+    <damagefactorcap>10</damagefactorcap>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43296">AutoGatherWood</name>
+    <type>AutoGather</type>
+    <activeifcontainsunits>1</activeifcontainsunits>
+    <scalebycontainedunittype>
+      <rate type="Settler">2.0</rate>
+      <rate type="deSettlerAfrican">2.0</rate>
+      <rate type="CoureurCree">2.5</rate>
+      <rate type="Coureur">2.5</rate>
+      <rate type="AbstractBovine">1.5</rate>
+    </scalebycontainedunittype>
+    <damagefactorcap>10</damagefactorcap>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="68994">FarmSlowEnemyMilitary</name>
+    <type>AutoRangedModify</type>
+    <targetenemy>1</targetenemy>
+    <active>0</active>
+    <maxrange>5</maxrange>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>Speed</modifytype>
+    <modifymultiplier>0.70</modifymultiplier>
+    <modelattachment>effects\ypack_auras\frightpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>FieldFood<action>AutoGatherFood</action><action>FarmSlowEnemyMilitary</action><transition><tactic>FieldCoin</tactic><length>2</length><exit>1</exit></transition><transition><tactic>FieldWood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>FieldInfluence</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleFood</idleanim><deathanim>DeathFood</deathanim></tactic>
+  <tactic>FieldCoin<active>0</active><action>AutoGatherCoin</action><action>FarmSlowEnemyMilitary</action><transition><tactic>FieldFood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>FieldWood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>FieldInfluence</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleCoin</idleanim><deathanim>DeathCoin</deathanim></tactic>
+  <tactic>FieldWood<active>0</active><action>AutoGatherWood</action><action>FarmSlowEnemyMilitary</action><transition><tactic>FieldFood</tactic><length>2</length><exit>1</exit></transition><transition><tactic>FieldCoin</tactic><length>2</length><exit>1</exit></transition><transition><tactic>FieldInfluence</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleWood</idleanim><deathanim>DeathWood</deathanim></tactic>
+</tactics>

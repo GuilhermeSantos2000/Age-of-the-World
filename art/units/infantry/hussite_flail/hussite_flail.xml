@@ -30,4 +30,4 @@
   <anim>Charge_jog<assetreference type="GrannyAnim"><file>animation_library\range\jog_rifleman_A</file><tag type="FootstepLeft" footprinttype="HumanLeft">0.04</tag><tag type="FootstepRight" footprinttype="HumanRight">0.54</tag></assetreference><component>ModelComp</component></anim>
   <anim>Charge_run<assetreference type="GrannyAnim"><file>animation_library\range\run_rifleman_A</file><tag type="FootstepLeft" footprinttype="HumanLeft">0.13</tag><tag type="FootstepRight" footprinttype="HumanRight">0.60</tag></assetreference><component>ModelComp</component></anim>
   <anim>Charge_attack<assetreference type="GrannyAnim"><file>animation_library\natives\inca\maceman_attack_1</file><tag type="Attack">0.41</tag><tag type="SpecificSoundSet" checkvisible="1" set="Swoosh">0.37</tag></assetreference><component>ModelComp</component></anim>
-  </animfile>
+</animfile>

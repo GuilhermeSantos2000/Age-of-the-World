@@ -1,0 +1,18 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_emissive">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\cooker\textures\cooker_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\cooker\textures\cooker_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\cooker\textures\cooker_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_settlement\native_women_cooking_pot\textures\native_women_cooking_pot_mata_details">
+      </texture>
+      <float name="EmissiveIntensity" override="5.0000">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

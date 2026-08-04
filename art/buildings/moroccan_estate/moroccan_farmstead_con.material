@@ -1,0 +1,42 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_estate\textures\Moroccan_Estate_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\moroccan_estate\textures\Moroccan_Estate_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\moroccan_estate\textures\Moroccan_Estate_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\moroccan_estate\textures\Moroccan_Estate_Age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\moroccan_estate\textures\Moroccan_Estate_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\moroccan_estate\textures\Moroccan_Estate_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\egyptian_monument\nubian_pyramid\textures\Monument_Con_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

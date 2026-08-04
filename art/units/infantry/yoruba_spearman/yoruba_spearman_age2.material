@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\yoruba_spearman\textures\yoruba_spearman_age2_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\africans\natives\akan\textures\akan_musketeer_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\yoruba_spearman\textures\yoruba_spearman_age1_mata_masks">
+      </texture>
+      <texture name="Details" override="units\infantry\yoruba_spearman\textures\yoruba_spearman_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\africans\shared\levy\textures\levy_archer_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\shared\levy\textures\levy_archer_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\africans\shared\levy\textures\levy_archer_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\africans\shared\levy\textures\levy_archer_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

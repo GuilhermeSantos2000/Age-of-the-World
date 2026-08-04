@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/inuit_animal_husbandry/textures/Inuit_Animal_Husbandry_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\props\rockwall_1x4\textures\rockwall_1x4_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,9 @@
+<animfile>
+  <definebone>bone_sling_bottom</definebone>
+  <definebone>bone_sling_end</definebone>
+  <attachment>fusesparks<component>fusesparks<assetreference type="ParticleSystem"><file>effects\spc\fusesparks.particle</file></assetreference></component><anim>None<component>fusesparks</component></anim></attachment>
+  <attachment>fire_trail<component>trail emitter<assetreference type="ParticleSystem"><file>effects\projectiles\flamingArrow_trail.particle</file></assetreference></component><anim>Idle<component>trail emitter</component></anim></attachment>
+  <attachment>fire<component>fire emitter<assetreference type="popcornFx"><file>fire\fire_torch_b.pkfx</file></assetreference></component><anim>Idle<component>fire emitter</component></anim></attachment>
+  <component>sling<assetreference type="GrannyModel"><file>units\natives\inca\slinger\slinger_sling</file></assetreference></component>
+  <anim>Long_Range_Siege_Attack<assetreference type="GrannyAnim"><file>animation_library\natives\macehuatlin\sling\volley_attack1</file></assetreference><component>sling</component><attach a="fire" frombone="ATTACHPOINT" tobone="bone_sling_end" syncanims="0"></attach></anim>
+</animfile>

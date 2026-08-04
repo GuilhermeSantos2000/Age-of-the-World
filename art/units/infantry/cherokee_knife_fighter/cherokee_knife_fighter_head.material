@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\cherokee_knife_fighter\textures\cherokee_knife_fighter_head_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\ally\navajo_rifleman\textures\navajo_rifleman_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\ally\navajo_rifleman\textures\navajo_rifleman_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

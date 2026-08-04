@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\yoruba_textures\yoruba_gate_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_gate_Masks">
+      </texture>
+      <texture name="Details" override="buildings\yoruba_textures\yoruba_gate_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\west_yoruba\textures\yoruba_section_a_Masks">
+      </texture>
+      <texture name="Details" override="buildings\yoruba_textures\yoruba_section_a_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

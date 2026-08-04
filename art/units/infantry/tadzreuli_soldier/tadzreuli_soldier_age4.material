@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\tadzreuli_soldier\textures\tadzreuli_soldier_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\boneguard\textures\boneguard_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\infantry\boneguard\textures\boneguard_mata_masks">
+      </texture>
+      <texture name="Details" override="units\infantry\tadzreuli_soldier\textures\tadzreuli_soldier_age4_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\tadzreuli_soldier\textures\tadzreuli_soldier_cape_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\hayreddin\textures\hayreddin_spc_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\spc\hayreddin\textures\hayreddin_spc_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

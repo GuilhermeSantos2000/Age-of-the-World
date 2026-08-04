@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\factory\latin\textures\latin_factory_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\factory\latin\textures\latin_factory_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\factory\latin\textures\latin_factory_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\factory\med\textures\med_factory_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

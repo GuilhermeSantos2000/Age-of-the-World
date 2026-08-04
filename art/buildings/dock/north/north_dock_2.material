@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ottoman\dock_prop\dock_prop_a\textures\dock_props_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\ottoman\dock_prop\dock_prop_a\textures\dock_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ottoman\dock_prop\dock_prop_a\textures\dock_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\north\textures\north_dock_2_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\east\age_2\textures\e_dock_2_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\east\age_2\textures\e_dock_2_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\dock\east\age_2\textures\e_dock_2_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

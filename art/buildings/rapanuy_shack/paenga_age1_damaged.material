@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\rapanuy_shack\textures\Hare_Paenga_age1_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\rapanuy_shack\textures\Hare_Paenga_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\rapanuy_shack\textures\Hare_Paenga_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\rapanuy_shack\textures\Hare_Paenga_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

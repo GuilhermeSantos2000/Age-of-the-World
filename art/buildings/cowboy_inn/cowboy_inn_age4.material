@@ -1,0 +1,78 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\cowboy_inn\textures\Cowboy_Inn_Age4_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\cowboy_inn\textures\Cowboy_Inn_Age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\cowboy_inn\textures\Cowboy_Inn_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\cowboy_inn\textures\Cowboy_Inn_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\dock_props\atlas\dock_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\underbrush\underbrush_desert_saguarocactus1\underbrush_desert_saguarocactus1_saguarocactus1_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\underbrush\underbrush_desert_saguarocactus1\underbrush_desert_saguarocactus1_saguarocactus1_normals">
+      </texture>
+      <texture name="Masks" override="terrain\underbrush\underbrush_desert_saguarocactus1\underbrush_desert_saguarocactus1_saguarocactus1_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\saloon\textures\saloon_age4_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\saloon\textures\saloon_age4_matb_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\saloon\textures\saloon_age4_matb_Masks">
+      </texture>
+      <texture name="Details" override="buildings\saloon\textures\saloon_age4_matb_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\outlaws\textures\outlaw_shotgun_gun_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\outlaws\textures\outlaw_shotgun_gun_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\outlaws\textures\outlaw_shotgun_gun_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

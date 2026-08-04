@@ -1,0 +1,116 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\zulu_tower\textures\Zulu_Tower_Age2_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\zulu_tower\textures\Zulu_Tower_Age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\zulu_tower\textures\Zulu_Tower_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\zulu_tower\textures\Zulu_Tower_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\iro\textures\iro_warhut_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\corral\textures\corral_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\corral\textures\corral_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\corral\textures\corral_age4_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mati">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\iro\textures\tc_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\iro\textures\tc_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\iro\textures\tc_age1_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\iro\textures\tc_age1_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\corral\textures\corral_age4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\corral\textures\corral_age4_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\corral\textures\corral_age4_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

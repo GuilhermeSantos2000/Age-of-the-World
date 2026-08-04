@@ -1,0 +1,272 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_Damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_Damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_Damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_Damaged_4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_artillery_foundry\textures\Inuit_Artillery_Foundry_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_emissive">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_details">
+      </texture>
+      <float name="EmissiveIntensity" override="5.9100">
+      </float>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_details">
+      </texture>
+      <float name="EmissiveIntensity" override="5.9100">
+      </float>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_details">
+      </texture>
+      <float name="EmissiveIntensity" override="5.9100">
+      </float>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_details">
+      </texture>
+      <float name="EmissiveIntensity" override="5.9100">
+      </float>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_details">
+      </texture>
+      <float name="EmissiveIntensity" override="5.9100">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\campfire_e\textures\campfire_e_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\siegeworkshop\textures\siege_workshop_2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\iroquois\mantlet\textures\base_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\iroquois\mantlet\textures\base_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\iroquois\mantlet\textures\base_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\iroquois\mantlet\textures\base_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\natives\iroquois\mantlet\textures\base_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\iroquois\mantlet\textures\base_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\iroquois\mantlet\textures\base_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\iroquois\mantlet\textures\base_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\natives\iroquois\mantlet\textures\base_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\iroquois\mantlet\textures\base_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\iroquois\mantlet\textures\base_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\iroquois\mantlet\textures\base_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="units\natives\iroquois\mantlet\textures\base_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\iroquois\mantlet\textures\base_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\iroquois\mantlet\textures\base_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\iroquois\mantlet\textures\base_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="units\natives\iroquois\mantlet\textures\base_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\iroquois\mantlet\textures\base_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\iroquois\mantlet\textures\base_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\iroquois\mantlet\textures\base_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

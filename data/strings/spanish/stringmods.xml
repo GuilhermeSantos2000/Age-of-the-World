@@ -3570,7 +3570,7 @@
 		<string _locid="602879">Newman Haynes Clanton, más conocido como "Viejo" Clanton, dirigió una gran banda de forajidos, "Los Vaqueros", que operaban a lo largo de la frontera con México, robando ganado, diligencias, emboscando a camioneros y cometiendo asesinatos.</string>
 		<string _locid="602880">El Ayuntamiento</string>
 		<string _locid="602881">El salón de los cuatro dos</string>
-		<string _locid="602882">La plaza del pueblo</string>
+		<string _locid="602882">La biblioteca del rodeo</string>
 		<string _locid="602883">La tienda general</string>
 		<string _locid="602884">La posada de cobre</string>
 		<string _locid="602885">6 escopeteros/escopeteros montados</string>
@@ -5750,13 +5750,13 @@
         <string _locid="605070">Configura todos los cabales para producir madera.</string>
         <string _locid="605071">Los cabales están produciendo madera.</string>
         <string _locid="605072" symbol="cStringCivNameComanche">Comanche</string>
-        <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nPuede enviar una gran cantidad de colonos encarcelados desde su metrópoli e investigar una gran tecnología en el puesto de trabajo ferroviario que permite entrenar a los trabajadores del ferrocarril en la fundición de artillería.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nHalcón de guerra, arquero quahadi, rifle naishan, aguijón rápido, lancero charitica, penateka, jinete del viento, escuderos rawhide, caballos sombrero médico.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCampamento de jinetes.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia del castor, ceremonia del baile del águila\n\nLos comanches son una tribu nativa americana de las llanuras del sur de los actuales Estados Unidos. Lucharon en numerosos conflictos contra los ejércitos español y, posteriormente, mexicano y estadounidense. Estos conflictos fueron tanto expedicionarios, como en las incursiones a México, como defensivos. Los comanches eran conocidos como guerreros feroces que lucharon con vigor por su tierra natal, la comanchería.</string>
+        <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nPuede enviar una gran cantidad de colonos encarcelados desde su metrópoli e investigar una gran tecnología en el puesto de trabajo ferroviario que permite entrenar a los trabajadores del ferrocarril en la fundición de artillería.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nHalcón de guerra, arquero quahadi, rifle naishan, aguijón rápido, lancero charitica, penateka, jinete del viento, escuderos rawhide.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCampamento de jinetes.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia del castor, ceremonia del baile del águila\n\nLos comanches son una tribu nativa americana de las llanuras del sur de los actuales Estados Unidos. Lucharon en numerosos conflictos contra los ejércitos español y, posteriormente, mexicano y estadounidense. Estos conflictos fueron tanto expedicionarios, como en las incursiones a México, como defensivos. Los comanches eran conocidos como guerreros feroces que lucharon con vigor por su tierra natal, la comanchería.</string>
         <string _locid="605074">Comanchería</string>
         <string _locid="605075">Quanah Parker</string>
         <string _locid="605076">Quanah Parker fue un líder comanche que, como último jefe de la tribu Kwahadi, libró una guerra contra la expansión blanca en el noroeste de Texas. Posteriormente, se convirtió en el principal portavoz y líder de los nativos americanos de la región en tiempos de paz, función que desempeñó durante 30 años.</string>
         <string _locid="605077">EXP Jefe de guerra comanche</string>
         <string _locid="605078">Caballo</string>
-        <string _locid="605079">Caballo comanche desmontado. Puede transformarse en cualquier unidad de caballería comanche a un costo reducido.</string>
+        <string _locid="605079">Caballo comanche desmontado. Aumenta la producción de los campamentos de jinetes y puede participar en ceremonias en los recintos ceremoniales.</string>
         <string _locid="605080">Unidad de apoyo</string>
         <string _locid="605081">Rodolfo II</string>
         <string _locid="605082">Rodolfo II, entre sus muchos otros títulos, fue rey de Bohemia entre 1575 y 1611. Fue un líder reservado fascinado por las artes y la ciencia, y se le atribuye haber sido una parte clave del Renacimiento.</string>                
@@ -6787,12 +6787,6 @@
 		<string _locid="606107">Tu capitán regresa al punto de envío de tu metrópolis.</string>
 		<string _locid="606108">¡Recupera a tu jinete de pinta cuando termine el asalto!</string>
 		<string _locid="606109">Tu jinete de pinta regresa al punto de envío de tu metrópolis.</string>
-		<string _locid="606110">Potrero</string>
-		<string _locid="606111">Genera caballos con el tiempo que pueden transformarse en unidades de caballería.</string>
-		<string _locid="606112">Edificio especial</string>
-		<string _locid="606113">Campamento de jinetes</string>
-		<string _locid="606114">Soporta 15 de población y entrena y mejora a la caballería.</string>
-		<string _locid="606115">Soporta 15 de población y entrena a la caballería.</string>
 		
 			<!--INNIGOP'S VANILLA FIXES-->
 		

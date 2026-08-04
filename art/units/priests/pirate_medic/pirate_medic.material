@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\priests\pirate_medic\textures\pirate_medic_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\priests\pirate_medic\textures\pirate_medic_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\priests\pirate_medic\textures\pirate_medic_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\priests\pirate_medic\textures\pirate_medic_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

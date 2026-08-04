@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/asians/shared/peasant/textures/staff_irr_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/asians/shared/peasant/textures/staff_irr_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units/asians/shared/peasant/textures/staff_irr_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\attachment_blowgun\textures\attachment_blowgun_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\natives\attachment_blowgun\textures\attachment_blowgun_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\natives\attachment_blowgun\textures\attachment_blowgun_mata_masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\carib_blowgunner\textures\attachment_blowgun_age2_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

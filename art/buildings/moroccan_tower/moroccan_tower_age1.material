@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\east_sudanese\textures\east_sudanese_tower_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\east_sudanese\textures\east_sudanese_tower_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\east_sudanese\textures\east_sudanese_tower_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\moroccan_details\east_somali_tower_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

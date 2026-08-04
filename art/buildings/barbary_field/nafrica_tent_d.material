@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\africa\africa_north\textures\nafrica_tent_d_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\africa\africa_north\textures\nafrica_tent_d_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\africa\africa_north\textures\nafrica_tent_d_Masks">
+      </texture>
+      <texture name="Details" override="buildings\yoruba_textures\nafrica_tent_d_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

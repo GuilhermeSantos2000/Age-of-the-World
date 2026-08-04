@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\oyo_warrior\textures\oyo_warrior_age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry\oyo_warrior\textures\oyo_warrior_age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\homecity_units\mexican_villager\textures\middle_01_male_hc_villager_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\oyo_warrior\textures\oyo_warrior_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\homecity_units\african_villager\textures\yoruba_male_hc_villager_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\homecity_units\african_villager\textures\yoruba_male_hc_villager_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\homecity_units\african_villager\textures\yoruba_male_hc_villager_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

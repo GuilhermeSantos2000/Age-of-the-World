@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\charrua_pasture\textures\Charrua_Pasture_Age1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_pasture\textures\Charrua_Pasture_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_pasture\textures\Charrua_Pasture_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_pasture\textures\Charrua_Pasture_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

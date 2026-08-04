@@ -1,0 +1,26 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\mill\north\textures\north_mill_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\mill\east_mill_age2\textures\east_mill_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\mill\east_mill_age2\textures\east_mill_age2_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\mill\north\textures\north_mill_age2_con_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\construction\east_mill_age2_con\east_mill_age2_con_Normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\east_mill_age2_con\east_mill_age2_con_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

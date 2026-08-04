@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\animals\nguni_prize_bull\textures\nguni_bull_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\sanga\textures\sanga_fat_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\sanga\textures\sanga_fat_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\animals\sanga\textures\sanga_fat_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

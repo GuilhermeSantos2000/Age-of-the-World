@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\insuksuk_a\textures\insuksuk_a_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\inuit_hunting_camp\textures\insuksuk_a_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

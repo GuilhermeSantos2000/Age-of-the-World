@@ -1,0 +1,5 @@
+<animfile>
+  <definebone>bone_sword</definebone>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\cavalry\ayruzdi_cavalry\gurz</file></assetreference></component>
+  <anim>Idle<assetreference type="GrannyAnim"><file>units\infantry\tadzreuli_soldier\flying_sword_anim</file></assetreference><component>ModelComp</component></anim>
+</animfile>

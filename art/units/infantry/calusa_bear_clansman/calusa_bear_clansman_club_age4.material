@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry\calusa_bear_clansman\textures\calusa_bear_clansman_club_age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\lakota\coup_rider\textures\coup_rider_club_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\lakota\coup_rider\textures\coup_rider_club_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry\calusa_bear_clansman\textures\calusa_bear_clansman_club_age4_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\dock\jesuits\textures\jesuit_dock_3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\dock\jesuits\textures\jesuit_dock_3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\dock\jesuits\textures\jesuit_dock_3_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\dock\east\age_3\textures\e_dock_3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\dutch\dutch_homecity_cranes\textures\dutch_homecity_cranes_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\dutch\dutch_homecity_cranes\textures\dutch_homecity_cranes_matA_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\dutch\dutch_homecity_cranes\textures\dutch_homecity_cranes_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,38 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\trading_post\socket_south_america\textures\trade_socket_south_america_1_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\trading_post\socket_south_america\textures\trade_socket_south_america_1_normal">
+      </texture>
+      <texture name="Masks" override="buildings\trading_post\socket_south_america\textures\trade_socket_south_america_1_spec">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\sioux\sioux_props\sx_props\textures\sx_props01_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\sioux\sioux_props\sx_props\textures\sx_props01_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\sioux\sioux_props\sx_props\textures\sx_props01_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\green_javelineer\textures\greenspear_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\green_javelineer\textures\greenspear_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\green_javelineer\textures\greenspear_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,24 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\villagers\crewmate\textures\buccaneer_hat_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\africans\ethiopians\shotel_warrior\textures\shotel_warrior_lvl2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\africans\ethiopians\shotel_warrior\textures\shotel_warrior_lvl2_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\africans\ethiopians\shotel_warrior\textures\shotel_warrior_lvl2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/villagers/inuit_villager/textures/inuit_male_villager_hat_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/asians/natives/tatar/textures/tatar_matb_Normals">
+      </texture>
+      <texture name="Masks" override="units/asians/natives/tatar/textures/tatar_matb_Masks">
+      </texture>
+      <texture name="Details" override="units/villagers/inuit_villager/textures/inuit_male_villager_hat_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

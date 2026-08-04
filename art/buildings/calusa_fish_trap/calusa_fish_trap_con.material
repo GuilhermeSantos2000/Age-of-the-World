@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\calusa_fish_trap\textures\Calusa_Fish_Trap_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\calusa_fish_trap\textures\Calusa_Fish_Trap_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\calusa_fish_trap\textures\Calusa_Fish_Trap_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

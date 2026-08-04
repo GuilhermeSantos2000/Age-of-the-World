@@ -1,0 +1,42 @@
+<material>
+  <submaterial name="matA">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_settlement/campfire_e/textures/campfire_e_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/campfire_e/textures/campfire_e_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/campfire_e/textures/campfire_e_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matB">
+    <materialdef name="default_emissive">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_settlement\xpk_campfire_c\textures\xpk_campfire_c_mata_details">
+      </texture>
+      <float name="EmissiveIntensity" override="6.2800">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matC">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/native_settlement/campfire_e/textures/campfire_e_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/campfire_e/textures/campfire_e_matB_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/campfire_e/textures/campfire_e_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

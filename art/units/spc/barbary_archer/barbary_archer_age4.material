@@ -1,0 +1,44 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\barbary_archer\textures\barbary_archer_age4_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\barbary_archer\textures\barbary_archer_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\barbary_archer\textures\barbary_archer_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\barbary_archer\textures\barbary_archer_age4_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\barbary_archer\textures\barbary_archer_hat_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\mameluke\textures\mameluke_rider_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\mameluke\textures\mameluke_rider_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\spc\barbary_archer\textures\barbary_archer_hat_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\dragoon\textures\dragoon_age4_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\dragoon\textures\dragoon_age4_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\dragoon\textures\dragoon_age4_mata_masks">
+      </texture>
+      <float name="AO Intensity" override="0.3000">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

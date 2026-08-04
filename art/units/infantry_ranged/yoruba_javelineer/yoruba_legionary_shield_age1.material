@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\africans\natives\yoruba_legionary\textures\yoruba_legionary_shield_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\africans\natives\yoruba_legionary\textures\yoruba_legionary_shield_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\africans\natives\yoruba_legionary\textures\yoruba_legionary_shield_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

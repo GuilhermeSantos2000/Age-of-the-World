@@ -1,0 +1,70 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="destructible_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\iro\textures\tc_age2_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\iro\textures\tc_age2_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="maty">
+    <materialdef name="destructible_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\cherokee_town_center\textures\cherokee_tc_age2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\iro\textures\tc_age2_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

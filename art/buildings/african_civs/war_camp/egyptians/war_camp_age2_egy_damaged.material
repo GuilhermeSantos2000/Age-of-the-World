@@ -1,0 +1,78 @@
+<material>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_market_props\textures\ethiopia_market_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\ethiopia\ethiopia_props\textures\ethiopia_props_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\egyptians\textures\war_camp_age2_egy_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\egyptians\textures\war_camp_age2_egy_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\egyptians\textures\war_camp_age2_egy_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\egyptians\textures\war_camp_age2_egy_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\african_civs\war_camp\egyptians\textures\war_camp_age2_egy_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\african_civs\war_camp\egyptians\textures\war_camp_age2_egy_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\african_civs\war_camp\egyptians\textures\war_camp_age2_egy_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\african_civs\war_camp\egyptians\textures\war_camp_age2_egy_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\lakota_chief\textures\spc_lakotachief_spear_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="destructible">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="generic_props\destruction\textures\destructionsheet_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="generic_props\destruction\textures\destructionsheet_mata_normals">
+      </texture>
+      <texture name="Masks" override="generic_props\destruction\textures\destructionsheet_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

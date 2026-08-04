@@ -1,0 +1,67 @@
+<tactics>
+  <action>
+    <name stringid="72551">ResourceProxyFish</name>
+    <type>ResourceProxy</type>
+    <active>0</active>
+    <modifyabstracttype>AbstractFish</modifyabstracttype>
+    <active>1</active>
+    <maxrange>2.5</maxrange>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="72551">ResourceProxyWhale</name>
+    <type>ResourceProxy</type>
+    <active>0</active>
+    <modifyabstracttype>AbstractWhale</modifyabstracttype>
+    <active>1</active>
+    <maxrange>2.5</maxrange>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherFish</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>AbstractFish</modifyabstracttype>
+    <targetgaia>1</targetgaia>
+    <active>1</active>
+    <maxrange>1.0</maxrange>
+    <persistent>1</persistent>
+    <donotignoredead>1</donotignoredead>
+    <singleunit>1</singleunit>
+    <forceupdatemode>1</forceupdatemode>
+    <modifytype>UnitResource</modifytype>
+    <modifyamount>0.67</modifyamount>
+    <modelattachment>effects\ypack_auras\torpgatherpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherWhale</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>AbstractWhale</modifyabstracttype>
+    <targetgaia>1</targetgaia>
+    <active>1</active>
+    <maxrange>1.0</maxrange>
+    <persistent>1</persistent>
+    <donotignoredead>1</donotignoredead>
+    <singleunit>1</singleunit>
+    <forceupdatemode>1</forceupdatemode>
+    <modifytype>UnitResource</modifytype>
+    <modifyamount>0.5</modifyamount>
+    <modelattachment>effects\ypack_auras\torpgatherpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="68961">FishTrapGatherBoost</name>
+    <type>AutoRangedModify</type>
+    <active>1</active>
+    <maxrange>10</maxrange>
+    <modifyabstracttype>AbstractFishingBoat</modifyabstracttype>
+    <persistent>1</persistent>
+    <squareaura>1</squareaura>
+    <nostack>1</nostack>
+    <modifytype>NaturalFoodGatherRate</modifytype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modelattachment>effects\ypack_auras\econpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Normal<action>AreaGatherFish</action><action>AreaGatherWhale</action><action>FishTrapGatherBoost</action></tactic>
+</tactics>

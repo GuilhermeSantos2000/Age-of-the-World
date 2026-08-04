@@ -1,0 +1,12 @@
+<animfile>
+  <definebone>ashanti_prop</definebone>
+  <attachment>rider<include>units\animals\yoruba_rhino\yoruba_rider.xml</include></attachment>
+  <component>Attachment<assetreference type="GrannyModel"><file>units\animals\yoruba_rhino\attachment_Model</file></assetreference><attach a="rider" frombone="MASTER" tobone="ashanti_prop" syncanims="1"></attach></component>
+  <anim>Idle<component>Attachment</component></anim>
+  <anim>Bored<component>Attachment</component></anim>
+  <anim>Walk<component>Attachment</component></anim>
+  <anim>HandAttack<component>Attachment</component></anim>
+  <anim>RazeAttack<component>Attachment</component></anim>
+  <anim>Death<component>Attachment</component></anim>
+  <anim>Flail<component>Attachment</component></anim>
+</animfile>

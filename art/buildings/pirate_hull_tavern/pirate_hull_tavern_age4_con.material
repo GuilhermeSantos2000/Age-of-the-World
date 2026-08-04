@@ -1,0 +1,52 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_hull_tavern\textures\Pirate_Hull_Tavern_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_hull_tavern\textures\Pirate_Hull_Tavern_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_hull_tavern\textures\Pirate_Hull_Tavern_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\pirate_market\textures\Pirate_Market_Age1_mata_Basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\pirate_market\textures\Pirate_Market_Age1_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\pirate_market\textures\Pirate_Market_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\props_colony_damaged\textures\palmleaves_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_masks">
+      </texture>
+      <texture name="Emissive" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_emissive">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>
