@@ -1,0 +1,32 @@
+<protounitsounddef>
+  <protounit name="SangomaShaman">
+    <soundtype name="Acknowledge">
+      <targetlogic>
+        <choice name="default">
+          <soundset name="ZuluSangomaShamanAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="enemy">
+          <soundset name="ZuluSangomaShamanAttack">
+          </soundset>
+        </choice>
+      </targetlogic>
+    </soundtype>
+    <soundtype name="Select">
+      <soundset name="ZuluSangomaShamanSelect">
+      </soundset>
+    </soundtype>
+    <soundtype name="Grunt">
+      <soundset name="GenericMaleGrunt">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="GenericMaleDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="SettlerBirth">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

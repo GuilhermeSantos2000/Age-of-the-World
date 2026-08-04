@@ -1,0 +1,56 @@
+<protounitsounddef>
+  <protounit name="FishingRaft">
+    <soundtype name="Select">
+      <variationlogic>
+        <choice name="0">
+          <civlogic>
+            <choice name="RapaNuy">
+              <soundset name="RapaNuiVillagerMaleSelect">
+              </soundset>
+            </choice>
+          </civlogic>
+        </choice>
+        <choice name="1">
+          <civlogic>
+            <choice name="RapaNuy">
+              <soundset name="RapaNuiVillagerFemaleSelect">
+              </soundset>
+            </choice>
+          </civlogic>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="ShipDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="ShipBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <variationlogic>
+        <choice name="0">
+          <civlogic>
+            <choice name="RapaNuy">
+              <soundset name="RapaNuiVillagerMaleAcknowledge">
+              </soundset>
+            </choice>
+          </civlogic>
+        </choice>
+        <choice name="1">
+          <civlogic>
+            <choice name="RapaNuy">
+              <soundset name="RapaNuiVillagerFemaleAcknowledge">
+              </soundset>
+            </choice>
+          </civlogic>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Exists">
+      <soundset name="AmbienceShip">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

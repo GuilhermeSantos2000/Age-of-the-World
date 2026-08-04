@@ -1,0 +1,20 @@
+<protounitsounddef>
+  <protounit name="CharruaPasture">
+    <soundtype name="Select">
+      <soundset name="UI_Building_Economic">
+      </soundset>
+    </soundtype>
+    <soundtype name="SelectSecondary">
+      <soundset name="CowAcknowledge">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="BuildingDestruction">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="CowAcknowledge">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

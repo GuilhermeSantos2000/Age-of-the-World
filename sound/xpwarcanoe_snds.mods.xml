@@ -1,0 +1,80 @@
+<protounitsoundmods>
+  <protounit name="xpWarCanoe">
+    <soundtype name="Select">
+      <civlogic>
+        <choice name="CaribsMain">
+          <soundset name="CaribBlowgunnerSelect">
+          </soundset>
+        </choice>
+        <choice name="CherokeeMain">
+          <soundset name="CherokeeRiflemanSelect">
+          </soundset>
+        </choice>
+        <choice name="Inuit">
+          <soundset name="InuitMilitarySelect">
+          </soundset>
+        </choice>
+        <choice name="Mayans">
+          <soundset name="MayaHolcanSpearmanSelect">
+          </soundset>
+        </choice>
+        <choice name="TupiMain">
+          <soundset name="TupiBlackwoodArcherSelect">
+          </soundset>
+        </choice>
+        <choice name="Charrua">
+          <soundset name="CharruaMilitarySelect">
+          </soundset>
+        </choice>
+        <choice name="Muisca">
+          <soundset name="MuiscaMilitarySelect">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="ShipDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="ShipBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <civlogic>
+        <choice name="CaribsMain">
+          <soundset name="CaribBlowgunnerAcknowlegde">
+          </soundset>
+        </choice>
+        <choice name="CherokeeMain">
+          <soundset name="CherokeeRiflemanAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Inuit">
+          <soundset name="InuitMilitaryAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Mayans">
+          <soundset name="MayaHolcanSpearmanAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="TupiMain">
+          <soundset name="TupiBlackwoodArcherAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Charrua">
+          <soundset name="CharruaMilitaryAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Muisca">
+          <soundset name="MuiscaMilitaryAcknowledge">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Exists">
+      <soundset name="AmbienceShip">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsoundmods>

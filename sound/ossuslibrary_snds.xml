@@ -1,0 +1,20 @@
+<protounitsounddef>
+  <protounit name="OssusLibrary">
+    <soundtype name="Select">
+      <soundset name="UI_Building_Economic">
+      </soundset>
+    </soundtype>
+    <soundtype name="SelectSecondary">
+      <soundset name="UI_Select_Building_Ossus_Library">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="BuildingDestruction">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="UI_Select_Building_Ossus_Library">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

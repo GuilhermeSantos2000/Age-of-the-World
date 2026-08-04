@@ -1,0 +1,128 @@
+<protounitsounddef>
+  <protounit name="SamiVillager">
+    <soundtype name="Select">
+      <variationlogic>
+        <choice name="0">
+          <soundset name="SamiVillagerMaleSelect">
+          </soundset>
+        </choice>
+        <choice name="1">
+          <soundset name="SamiVillagerFemaleSelect">
+          </soundset>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Grunt">
+      <variationlogic>
+        <choice name="0">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="1">
+          <soundset name="GenericFemaleGrunt">
+          </soundset>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Death">
+      <variationlogic>
+        <choice name="0">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="1">
+          <soundset name="GenericFemaleDeath">
+          </soundset>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="SettlerBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <variationlogic>
+        <choice name="0">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="SamiVillagerMaleAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="SamiVillagerMaleAttack">
+              </soundset>
+            </choice>
+            <choice name="build">
+              <soundset name="SamiVillagerMaleBuild">
+              </soundset>
+            </choice>
+            <choice name="Huntable">
+              <soundset name="SamiVillagerMaleGatherMeat">
+              </soundset>
+            </choice>
+            <choice name="Tree">
+              <soundset name="SamiVillagerMaleGatherWood">
+              </soundset>
+            </choice>
+            <choice name="AbstractMine">
+              <soundset name="SamiVillagerMaleMine">
+              </soundset>
+            </choice>
+            <choice name="AbstractFarm">
+              <soundset name="SamiVillagerMaleFarm">
+              </soundset>
+            </choice>
+            <choice name="AbstractResourceCrate">
+              <soundset name="SamiVillagerMaleAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="AbstractFruit">
+              <soundset name="SamiVillagerMaleGatherFruit">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="1">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="SamiVillagerFemaleAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="SamiVillagerFemaleAttack">
+              </soundset>
+            </choice>
+            <choice name="build">
+              <soundset name="SamiVillagerFemaleBuild">
+              </soundset>
+            </choice>
+            <choice name="Huntable">
+              <soundset name="SamiVillagerFemaleGatherMeat">
+              </soundset>
+            </choice>
+            <choice name="Tree">
+              <soundset name="SamiVillagerFemaleGatherWood">
+              </soundset>
+            </choice>
+            <choice name="AbstractMine">
+              <soundset name="SamiVillagerFemaleMine">
+              </soundset>
+            </choice>
+            <choice name="AbstractFarm">
+              <soundset name="SamiVillagerFemaleFarm">
+              </soundset>
+            </choice>
+            <choice name="AbstractResourceCrate">
+              <soundset name="SamiVillagerFemaleAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="AbstractFruit">
+              <soundset name="SamiVillagerFemaleGatherFruit">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+      </variationlogic>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

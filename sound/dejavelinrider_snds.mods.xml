@@ -1,0 +1,40 @@
+<protounitsoundmods>
+  <protounit name="deJavelinRider">
+    <soundtype name="Acknowledge">
+      <civlogic>
+        <choice name="YorubaMain">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="DEYorubaMilitaryAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="DEYorubaMilitaryAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Select">
+      <civlogic>
+        <choice name="YorubaMain">
+          <soundset name="DEYorubaMilitarySelect">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Grunt">
+      <soundset name="GenericMaleGrunt">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="GenericMaleDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="MilitaryBirth">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsoundmods>

@@ -1,0 +1,936 @@
+<protounitsoundmods>
+  <protounit name="SettlerNative">
+    <soundtype name="Select">
+      <variationlogic>
+        <choice name="0">
+          <civlogic>
+            <choice name="CherokeeMain">
+              <soundset name="CherokeeVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Inuit">
+              <soundset name="InuitVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Mayans">
+              <soundset name="MayanVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="RapaNuy">
+              <soundset name="RapaNuiVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Charrua">
+              <soundset name="CharruaVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Calusa">
+              <soundset name="CalusaVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="TupiMain">
+              <soundset name="TupiVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="CaribsMain">
+              <soundset name="CaribVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="ComancheMain">
+              <soundset name="ComancheVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Muisca">
+              <soundset name="MuiscaVillagerMaleSelect">
+              </soundset>
+            </choice>
+          </civlogic>
+        </choice>
+        <choice name="1">
+          <civlogic>
+            <choice name="CherokeeMain">
+              <soundset name="CherokeeVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Inuit">
+              <soundset name="InuitVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Mayans">
+              <soundset name="MayanVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="RapaNuy">
+              <soundset name="RapaNuiVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Charrua">
+              <soundset name="CharruaVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Calusa">
+              <soundset name="CalusaVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="TupiMain">
+              <soundset name="TupiVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="CaribsMain">
+              <soundset name="CaribVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="ComancheMain">
+              <soundset name="ComancheVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Muisca">
+              <soundset name="MuiscaVillagerFemaleSelect">
+              </soundset>
+            </choice>
+          </civlogic>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Grunt">
+      <variationlogic>
+        <choice name="0">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="1">
+          <soundset name="GenericFemaleGrunt">
+          </soundset>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Death">
+      <variationlogic>
+        <choice name="0">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="1">
+          <soundset name="GenericFemaleDeath">
+          </soundset>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="SettlerBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <variationlogic>
+        <choice name="0">
+          <civlogic>
+            <choice name="Inuit">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="InuitVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="InuitVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="InuitVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="InuitVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="InuitVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="InuitVillagerMaleFarmMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="InuitVillagerMaleFarmMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="InuitVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="InuitVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="CherokeeMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CherokeeVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CherokeeVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CherokeeVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CherokeeVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CherokeeVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CherokeeVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CherokeeVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CherokeeVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CherokeeVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="RapaNuy">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="RapaNuiVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="RapaNuiVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="RapaNuiVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="RapaNuiVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="RapaNuiVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="RapaNuiVillagerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="RapaNuiVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="RapaNuiVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="RapaNuiVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Mayans">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="MayanVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="MayanVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="MayanVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="MayanVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="MayanVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="MayanVillagerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="MayanVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="MayanVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="MayanVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Charrua">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CharruaVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CharruaVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CharruaVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CharruaVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CharruaVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CharruaVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CharruaVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CharruaVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CharruaVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Calusa">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CalusaVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CalusaVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CalusaVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CalusaVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CalusaVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CalusaVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CalusaVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CalusaVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CalusaVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="TupiMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="TupiVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="TupiVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="TupiVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="TupiVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="TupiVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="TupiVillagerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="TupiVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="TupiVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="TupiVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="CaribsMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CaribVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CaribVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CaribVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CaribVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CaribVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CaribVillagerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CaribVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CaribVillagerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CaribVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="ComancheMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="ComancheVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="ComancheVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="ComancheVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="ComancheVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="ComancheVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="ComancheVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="ComancheVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="ComancheVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="ComancheVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Muisca">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="MuiscaVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="MuiscaVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="MuiscaVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="MuiscaVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="MuiscaVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="MuiscaVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="MuiscaVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="MuiscaVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="MuiscaVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+          </civlogic>
+        </choice>
+        <choice name="1">
+          <civlogic>
+            <choice name="Inuit">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="InuitVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="InuitVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="InuitVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="InuitVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="InuitVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="InuitVillagerFemaleFarmMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="InuitVillagerFemaleFarmMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="InuitVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="InuitVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="CherokeeMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CherokeeVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CherokeeVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CherokeeVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CherokeeVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CherokeeVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CherokeeVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CherokeeVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CherokeeVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CherokeeVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="RapaNuy">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="RapaNuiVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="RapaNuiVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="RapaNuiVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="RapaNuiVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="RapaNuiVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="RapaNuiVillagerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="RapaNuiVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="RapaNuiVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="RapaNuiVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Mayans">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="MayanVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="MayanVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="MayanVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="MayanVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="MayanVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="MayanVillagerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="MayanVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="MayanVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="MayanVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Charrua">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CharruaVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CharruaVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CharruaVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CharruaVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CharruaVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CharruaVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CharruaVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CharruaVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CharruaVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Calusa">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CalusaVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CalusaVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CalusaVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CalusaVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CalusaVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CalusaVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CalusaVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CalusaVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CalusaVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="TupiMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="TupiVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="TupiVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="TupiVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="TupiVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="TupiVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="TupiVillagerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="TupiVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="TupiVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="TupiVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="CaribsMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CaribVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CaribVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CaribVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CaribVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CaribVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CaribVillagerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CaribVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CaribVillagerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CaribVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="ComancheMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="ComancheVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="ComancheVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="ComancheVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="ComancheVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="ComancheVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="ComancheVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="ComancheVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="ComancheVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="ComancheVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Muisca">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="MuiscaVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="MuiscaVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="MuiscaVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="MuiscaVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="MuiscaVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="MuiscaVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="MuiscaVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="MuiscaVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="MuiscaVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+          </civlogic>
+        </choice>
+      </variationlogic>
+    </soundtype>
+  </protounit>
+</protounitsoundmods>

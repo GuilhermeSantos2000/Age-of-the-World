@@ -1,0 +1,40 @@
+<protounitsoundmods>
+  <protounit name="ypFishingBoatAsian">
+    <soundtype name="Select">
+      <civlogic>
+        <choice name="Khmers">
+          <soundset name="KhmerVillagerMaleSelect">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="ShipDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="ShipBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <civlogic>
+        <choice name="Khmers">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="KhmerVillagerMaleAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="KhmerVillagerMaleAcknowledge">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Exists">
+      <soundset name="AmbienceShip">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsoundmods>

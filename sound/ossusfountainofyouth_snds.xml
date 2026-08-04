@@ -1,0 +1,20 @@
+<protounitsounddef>
+  <protounit name="OssusFountainOfYouth">
+    <soundtype name="Select">
+      <soundset name="UI_Building_Economic">
+      </soundset>
+    </soundtype>
+    <soundtype name="SelectSecondary">
+      <soundset name="UI_Select_Building_Fountain_Of_Youth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="BuildingDestruction">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="UI_Select_Building_Fountain_Of_Youth">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

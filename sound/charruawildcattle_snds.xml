@@ -1,0 +1,12 @@
+<protounitsounddef>
+  <protounit name="CharruaWildCattle">
+    <soundtype name="Select">
+      <soundset name="CowSelect">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="CowDie">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

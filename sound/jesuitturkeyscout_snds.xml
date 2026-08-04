@@ -1,0 +1,16 @@
+<protounitsounddef>
+  <protounit name="JesuitTurkeyScout">
+    <soundtype name="Death">
+      <soundset name="TurkeyDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="Acknowledge">
+      </soundset>
+    </soundtype>
+    <soundtype name="Select">
+      <soundset name="TurkeyDeath">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

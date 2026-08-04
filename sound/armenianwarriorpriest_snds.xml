@@ -1,0 +1,24 @@
+<protounitsounddef>
+  <protounit name="ArmenianWarriorPriest">
+    <soundtype name="Select">
+      <soundset name="ArmenianPriestSelect">
+      </soundset>
+    </soundtype>
+    <soundtype name="Grunt">
+      <soundset name="GenericMaleGrunt">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="GenericMaleDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="MilitaryBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <soundset name="ArmenianPriestAcknowledge">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

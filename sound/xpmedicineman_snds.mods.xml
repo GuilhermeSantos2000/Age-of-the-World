@@ -1,0 +1,80 @@
+<protounitsoundmods>
+  <protounit name="xpMedicineMan">
+    <soundtype name="Select">
+      <civlogic>
+        <choice name="CaribsMain">
+          <soundset name="CaribPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="CherokeeMain">
+          <soundset name="CherokeePriestSelect">
+          </soundset>
+        </choice>
+        <choice name="TupiMain">
+          <soundset name="TupiPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="Charrua">
+          <soundset name="CharruaPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="ComancheMain">
+          <soundset name="ComanchePriestSelect">
+          </soundset>
+        </choice>
+        <choice name="Muisca">
+          <soundset name="MuiscaPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="RapaNuy">
+          <soundset name="RapaNuiPriestSelect">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Grunt">
+      <soundset name="GenericMaleGrunt">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="GenericMaleDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="SettlerBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <civlogic>
+        <choice name="CaribsMain">
+          <soundset name="CaribPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="CherokeeMain">
+          <soundset name="CherokeePriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="TupiMain">
+          <soundset name="TupiPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Charrua">
+          <soundset name="CharruaPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="ComancheMain">
+          <soundset name="ComanchePriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Muisca">
+          <soundset name="MuiscaPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="RapaNuy">
+          <soundset name="RapaNuiPriestAcknowledge">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+  </protounit>
+</protounitsoundmods>

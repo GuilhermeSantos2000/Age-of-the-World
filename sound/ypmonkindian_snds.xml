@@ -1,0 +1,128 @@
+<protounitsounddef>
+  <protounit name="ypMonkIndian">
+    <soundtype name="Select">
+      <civlogic>
+        <choice name="Indians">
+          <soundset name="IndianMonkSelect">
+          </soundset>
+        </choice>
+        <choice name="Khmers">
+          <soundset name="KhmerMonkMaleSelect">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Grunt">
+      <soundset name="ElephantGrunt">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="GenericMaleDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <civlogic>
+        <choice name="Indians">
+          <soundset name="IndianMonkRevived">
+          </soundset>
+        </choice>
+        <choice name="Khmers">
+          <soundset name="SettlerBirth">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <civlogic>
+        <choice name="Indians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="IndianMonkAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="IndianMonkAttack">
+              </soundset>
+            </choice>
+            <choice name="build">
+              <soundset name="IndianMonkAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="Huntable">
+            </choice>
+            <choice name="Tree">
+            </choice>
+            <choice name="AbstractMine">
+            </choice>
+            <choice name="AbstractFarm">
+            </choice>
+            <choice name="AbstractResourceCrate">
+            </choice>
+            <choice name="AbstractFruit">
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Khmers">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="KhmerMonkAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="KhmerMonkAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="build">
+              <soundset name="KhmerMonkAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="Huntable">
+            </choice>
+            <choice name="Tree">
+            </choice>
+            <choice name="AbstractMine">
+            </choice>
+            <choice name="AbstractFarm">
+            </choice>
+            <choice name="AbstractResourceCrate">
+            </choice>
+            <choice name="AbstractFruit">
+            </choice>
+          </targetlogic>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Claim">
+      <civlogic>
+        <choice name="Indians">
+          <soundset name="IndianMonkClaim">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="KnockOut">
+      <civlogic>
+        <choice name="Indians">
+          <soundset name="IndianMonkDisabled">
+          </soundset>
+        </choice>
+        <choice name="Khmers">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="KnockOutRevived">
+      <civlogic>
+        <choice name="Indians">
+          <soundset name="IndianMonkRevived">
+          </soundset>
+        </choice>
+        <choice name="Khmers">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+  </protounit>
+</protounitsounddef>
