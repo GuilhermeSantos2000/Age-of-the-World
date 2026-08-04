@@ -2021,7 +2021,7 @@
   <building>
     <name>Cathedral</name>
 	<visual>
-        <file>brazil\brazil_church\brazil_church.xml</file>
+		<file>brazil\brazil_church\brazil_church.xml</file>
 		<bone>bone_cathedral</bone>
 	</visual>
 	<uix>80</uix>

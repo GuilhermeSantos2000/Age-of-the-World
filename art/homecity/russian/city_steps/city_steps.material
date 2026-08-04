@@ -1,0 +1,15 @@
+<material>
+	<submaterial name="matA">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\city_steps\textures\city_steps_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\city_steps\textures\city_steps_matA_Normals"/>
+			<texture name="Masks" override="homecity\russian\city_steps\textures\city_steps_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\russian\city_steps\textures\city_steps_2_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\city_steps\textures\city_steps_matA_Normals"/>
+			<texture name="Masks" override="homecity\russian\city_steps\textures\city_steps_matA_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

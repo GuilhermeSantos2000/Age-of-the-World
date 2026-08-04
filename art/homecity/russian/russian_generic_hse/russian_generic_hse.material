@@ -1,0 +1,26 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\russian_generic_hse\textures\russian_generic_hse_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\russian_generic_hse\textures\russian_generic_hse_matA_Normals"/>
+			<texture name="Masks" override="homecity\russian\russian_generic_hse\textures\russian_generic_hse_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\buildings_east\building_generic_eastern_01\textures\building_generic_eastern_01_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\building_generic_eastern_01\textures\building_generic_eastern_01_matA_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\building_generic_eastern_01\textures\building_generic_eastern_01_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\icicles\textures\Icicles_v2_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\icicles\textures\Icicles_v2_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\icicles\textures\Icicles_v2_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="invisible_basecolor"/>
+		</parameters>
+	</submaterial>
+</material>
