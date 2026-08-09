@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>bone_estate_doorway</definebone>
+	<component>
+		estate
+		<logic type="HomeCityBuilding">
+			<locked>
+				<assetreference type="GrannyModel">
+					<file>homecity\buildings_west\estate_b</file>
+				</assetreference>
+			</locked>
+			<unlocked>
+				<logic type="HomeCityBuilding">
+					<u1>
+						<assetreference type="GrannyModel">
+							<file>homecity\buildings_west\estate_b</file>
+						</assetreference>
+					</u1>
+					<u2>
+						<assetreference type="GrannyModel">
+							<file>homecity\buildings_west\estate_b</file>
+						</assetreference>
+					</u2>
+					<u3>
+						<assetreference type="GrannyModel">
+							<file>homecity\buildings_west\estate_b</file>
+						</assetreference>
+					</u3>
+					<u4>
+						<assetreference type="GrannyModel">
+							<file>homecity\buildings_west\estate_b</file>
+						</assetreference>
+					</u4>
+					<u5>
+						<assetreference type="GrannyModel">
+							<file>homecity\buildings_west\estate_b</file>
+						</assetreference>
+					</u5>
+				</logic>
+			</unlocked>
+		</logic>
+	</component>
+	<anim>
+		Idle
+		<component/>
+	</anim>
+</animfile>

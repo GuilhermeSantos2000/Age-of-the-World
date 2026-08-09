@@ -1,0 +1,71 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_matA_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_matA_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_01_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_01_matA_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_01_matA_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_02_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_02_matA_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_02_matA_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_03_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_03_matA_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_03_matA_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_matb_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_matb_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_01_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_01_matb_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_01_matb_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_02_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_02_matb_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_02_matb_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_03_matb_BaseColor"/>
+			<texture name="Normals" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_03_matb_Normals"/>
+			<texture name="Masks" override="homecity\buildings_east\russian_harbor_snow\textures\russian_harbor_snow_03_matb_Masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\russian\Icicles\Textures\Icicles_v2_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\Icicles\Textures\Icicles_v2_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\Icicles\Textures\Icicles_v2_mata_Masks"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\russian\icicles\textures\Icicles_v2_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\icicles\textures\Icicles_v2_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\icicles\textures\Icicles_v2_mata_Masks"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\russian\icicles\textures\Icicles_v2_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\icicles\textures\Icicles_v2_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\icicles\textures\Icicles_v2_mata_Masks"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\russian\icicles\textures\Icicles_v2_mata_BaseColor"/>
+			<texture name="Normals" override="homecity\russian\icicles\textures\Icicles_v2_mata_Normals"/>
+			<texture name="Masks" override="homecity\russian\icicles\textures\Icicles_v2_mata_Masks"/>
+		</parameters>
+	</submaterial>
+</material>

@@ -1,0 +1,57 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background2_mata_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_2_mata_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background2_matb_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_2_matb_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background2_matc_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_2_matc_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background2_matd_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_2_matd_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="sky_basic"/>
+		<parameters>
+			<texture name="Texture" override="homecity\russian\russian_background\textures\russian_background2_mate_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="Texture" override="homecity\finnish\finnish_background\textures\finnish_background_2_mate_basecolor"/>
+			<float name="Factor" override="2.0000"/>
+		</parameters>
+	</submaterial>
+</material>
