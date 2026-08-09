@@ -1809,7 +1809,7 @@
   <building>
     <name>Market</name>
     <visual>
-      <file>portuguese\portuguese_tradecenter.xml</file>
+      <file>german\german_tradecenter.xml</file>
       <bone>bone_market</bone>
     </visual>
     <uix>250</uix>
@@ -2341,49 +2341,81 @@
     <prop>UnitChats</prop>
     <prop>Geor_NWTCBunting</prop>
     <prop>Spanish_NWCTProp03</prop>
-    <prop active="1">Med_NWTCTexture0</prop>
-    <prop>Med_NWTCTexture1</prop>
-    <prop>Med_NWTCTexture2</prop>
-    <prop>Med_NWTCTexture3</prop>
-    <prop>Med_NWTCTexture4</prop>
-    <prop>Med_NWTCTexture5</prop>
-    <prop>Med_NWTCTexture6</prop>
-    <prop>Med_NWTCTexture7</prop>
-    <prop>Geor_AcadBunting</prop>
-    <prop active="1">Med_AcademyTexture0</prop>
-    <prop>Med_AcademyTexture1</prop>
-    <prop>Med_AcademyTexture2</prop>
-    <prop>Med_AcademyTexture3</prop>
-    <prop>Med_AcademyTexture4</prop>
-    <prop>Med_AcademyTexture5</prop>
-    <prop>Med_AcademyTexture6</prop>
-    <prop>Med_AcademyTexture7</prop>
-    <prop>Geor_CathBunting</prop>
-    <prop active="1">Med_CathedralTexture0</prop>
-    <prop>Med_CathedralTexture1</prop>
-    <prop>Med_CathedralTexture2</prop>
-    <prop>Med_CathedralTexture3</prop>
-    <prop>Geor_PlantBunting</prop>
-    <prop>British_PlantProp07</prop>
-    <prop>British_PlantProp08</prop>
-    <prop active="1">West_ManuPlantTexture0</prop>
-    <prop>West_ManuPlantTexture1</prop>
-    <prop>West_ManuPlantTexture2</prop>
-    <prop>West_ManuPlantTexture3</prop>
-    <prop>West_ManuPlantTexture4</prop>
-    <prop>West_ManuPlantTexture5</prop>
-    <prop>West_ManuPlantTexture6</prop>
-    <prop>West_ManuPlantTexture7</prop>
-    <prop>Geor_DockBunting</prop>
-    <prop>Spn_DockProp04</prop>
-    <prop>Spn_DockProp05</prop>
-    <prop active="1">Med_DockTexture0</prop>
-    <prop>Med_DockTexture1</prop>
-    <prop>Med_DockTexture2</prop>
-    <prop>Med_DockTexture3</prop>
-    <prop>Med_DockTexture4</prop>
-    <prop>Med_DockTexture5</prop>
-    <prop>Med_DockTexture6</prop>
-    <prop>Med_DockTexture7</prop>
+    <prop active="1">StageCoachRoyal</prop>
+    <prop active="1">PeasantPainter</prop>
+    <prop active="1">PeasantFisherman</prop>
+    <prop active="1">UnitChats</prop>
+    <prop active="1">German_LightSet1</prop>
+    <prop active="1">German_LightSet2</prop>
+    <prop active="1">German_CathProp01</prop>
+    <prop active="1">German_Market_Prop01</prop>
+    <prop active="1">German_Market_Prop02</prop>
+    <prop active="1">German_Market_Prop03</prop>
+    <prop active="1">EE_Market_Prop01</prop>
+    <prop active="1">EE_Market_Prop02</prop>
+    <prop active="1">EE_Market_Prop03</prop>
+    <prop active="1">German_DockProp05</prop>
+    <prop active="1">German_DockProp01</prop>
+    <prop active="1">German_DockProp02</prop>
+    <prop active="1">German_DockProp03</prop>
+    <prop active="1">German_DockProp04</prop>
+    <prop active="1">Plant_RiderStatueProp</prop>
+    <prop active="1">German_Plant_Prop04</prop>
+    <prop active="1">German_Plant_Prop01</prop>
+    <prop active="1">German_Plant_Prop02</prop>
+    <prop active="1">German_Plant_Prop06</prop>
+    <prop active="1">German_Plant_Prop07</prop>
+    <prop active="1">German_Plant_Streetlamps</prop>
+    <prop active="1">German_Plant_Prop03</prop>
+    <prop active="1">German_Plant_Prop05</prop>
+    <prop active="1">German_AcadProp01</prop>
+    <prop active="1">German_AcadProp02</prop>
+    <prop active="1">German_AcadProp03</prop>
+    <prop active="1">Acad_KingStatueProp</prop>
+    <prop active="1">German_NWTCTexture0</prop>
+    <prop active="1">German_NWTCTexture1</prop>
+    <prop active="1">German_NWTCTexture2</prop>
+    <prop active="1">German_NWTCTexture3</prop>
+    <prop active="1">German_NWTCTexture4</prop>
+    <prop active="1">German_NWTCModel0</prop>
+    <prop active="1">German_NWTCModel1</prop>
+    <prop active="1">German_NWTCModel2</prop>
+    <prop active="1">German_NWTCModel3</prop>
+    <prop active="1">German_NWTCModel4</prop>
+    <prop active="1">German_AcademyTexture0</prop>
+    <prop active="1">German_AcademyTexture1</prop>
+    <prop active="1">German_AcademyTexture2</prop>
+    <prop active="1">German_AcademyTexture3</prop>
+    <prop active="1">German_AcademyTexture4</prop>
+    <prop active="1">German_AcademyModel0</prop>
+    <prop active="1">German_AcademyModel1</prop>
+    <prop active="1">German_AcademyModel2</prop>
+    <prop active="1">German_AcademyModel3</prop>
+    <prop active="1">German_AcademyModel4</prop>
+    <prop active="1">German_ManuPlantTexture0</prop>
+    <prop active="1">German_ManuPlantTexture1</prop>
+    <prop active="1">German_ManuPlantTexture2</prop>
+    <prop active="1">German_ManuPlantTexture3</prop>
+    <prop active="1">German_ManuPlantTexture4</prop>
+    <prop active="1">German_ManuPlantModel0</prop>
+    <prop active="1">German_ManuPlantModel1</prop>
+    <prop active="1">German_ManuPlantModel2</prop>
+    <prop active="1">German_ManuPlantModel3</prop>
+    <prop active="1">German_ManuPlantModel4</prop>
+    <prop active="1">German_CathedralTexture0</prop>
+    <prop active="1">German_CathedralTexture1</prop>
+    <prop active="1">German_CathedralTexture2</prop>
+    <prop active="1">German_CathedralTexture3</prop>
+    <prop active="1">German_CathedralTexture4</prop>
+    <prop active="1">German_DockTexture0</prop>
+    <prop active="1">German_DockTexture1</prop>
+    <prop active="1">German_DockTexture2</prop>
+    <prop active="1">German_DockTexture3</prop>
+    <prop active="1">German_DockTexture4</prop>
+    <prop active="1">German_DockModel0</prop>
+    <prop active="1">German_DockModel1</prop>
+    <prop active="1">German_DockModel2</prop>
+    <prop active="1">German_DockModel3</prop>
+    <prop active="1">German_DockModel4</prop>
   </obtainableprops>
 </homecity>
