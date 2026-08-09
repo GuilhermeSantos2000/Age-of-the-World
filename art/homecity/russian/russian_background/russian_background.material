@@ -10,7 +10,7 @@
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_mata_basecolor"/>
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_mata_basecolor"/>
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="3">
@@ -29,7 +29,7 @@
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_matb_basecolor"/>
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_matb_basecolor"/>
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="3">
@@ -48,7 +48,7 @@
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_matc_basecolor"/>
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_matc_basecolor"/>
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="3">
@@ -67,7 +67,7 @@
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_matd_basecolor"/>
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_matd_basecolor"/>
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="3">
@@ -86,7 +86,7 @@
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="2">
-			<texture name="Texture" override="homecity\armenians\armenians_background\textures\armenians_background_mate_basecolor"/>
+			<texture name="Texture" override="homecity\romanians\romanians_background\textures\romanians_background_mate_basecolor"/>
 			<float name="Factor" override="0.8000"/>
 		</parameters>
 		<parameters variant="3">
