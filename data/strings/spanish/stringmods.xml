@@ -629,8 +629,8 @@
 	<string _locid="599809">Un clérigo encargado de proteger los monasterios jesuitas que puede ser reclutado para unirse a la refriega. Fuerte ataque cuerpo a cuerpo.</string>
 	<string _locid="599810">Una mujer jesuita que se ha armado para defender su fe. Tiene un fuerte ataque a distancia.</string>
 	<string _locid="599811">Entrena y mejora todas las unidades militares jesuitas.</string>
-	<string _locid="599812">Poste de vigilancia fortificada</string>
-	<string _locid="599813">Poste de vigilancia fronteriza</string>
+	<string _locid="599812">Poste de vigilancia fortificado</string>
+	<string _locid="599813">Poste de vigilancia fronterizo</string>
 	<string _locid="599814">Unidad de asedio de corto alcance.</string>
 	<string _locid="599815">Guerrero caribe con un gran garrote en ambas manos.</string>
 	<string _locid="599816">Artillería ligera que lanza calabazas llenas de pimienta para derrotar a la infantería o infligir un gran daño de asedio.</string>
@@ -1329,7 +1329,7 @@
 		<string _locid="600605">Ceremonia de regeneración del Amazonas</string>
 		<string _locid="600606">Realiza una ceremonia de regeneración del Amazonas para generar árboles aleatorios a lo largo del tiempo.</string>
 		<string _locid="600607">Tus aldeanos están realizando una ceremonia de regeneración del Amazonas para generar árboles con el tiempo.\nBeneficio actual:\n{danceDescription}</string>
-		<string _locid="600608">Perto seguro</string>
+		<string _locid="600608">Puerto seguro</string>
         <string _locid="600609">Muelle Pirata único que tiene un ataque antibarcos y donde se pueden atracar barcos del tesoro para generar monedas.</string>
 		<string _locid="600610">Ceremonia del maíz verde</string>
 		<string _locid="600611">Realiza una ceremonia del maíz verde para generar alimentos a lo largo del tiempo.</string>
@@ -2491,9 +2491,9 @@
 		<string _locid="601794">Cajones de 1.500 alimentos</string>
 		<string _locid="601795">Cajones de 2.500 alimentos</string>
 		<string _locid="601796">Nguni</string>
-		<string _locid="601797">1 constructor de embajadas nativo y arcones de 300 de monedas.</string>
-		<string _locid="601798">Arcones de 700 de monedas.</string>
-		<string _locid="601799">Arcones de 1.000 de monedas.</string>
+		<string _locid="601797">1 constructor de embajadas nativo y arcones de 300 de monedas</string>
+		<string _locid="601798">Arcones de 700 de monedas</string>
+		<string _locid="601799">Arcones de 1.000 de monedas</string>
 		<string _locid="601800">Arcones de 2.000 de monedas</string>
 		<string _locid="601801">Zulú</string>
 		<string _locid="601802">1 vagón de campamento y tomos de 400 experiencia</string>
@@ -6762,7 +6762,7 @@
 		<string _locid="606082">Apoyo rano raraku Support</string>
 		<string _locid="606083">El jefe de los rano raraku envía 15 matatoas.</string>
 		<string _locid="606084">Apoyo akahanga</string>
-		<string _locid="606085">El jefe de los akahanga envía 12 atqueros de obsidiana.</string>
+		<string _locid="606085">El jefe de los akahanga envía 12 arqueros de obsidiana.</string>
 		<string _locid="606086">Apoyo orongo</string>
 		<string _locid="606087">El jefe de los orongo envía 4 constructores de campamento y aumenta los puntos de resistencia de todos tus edificios.</string>
 		<string _locid="606088">Apoyo rapa nui del este</string>
@@ -6774,7 +6774,7 @@
 		<string _locid="606094">Aumenta la efectividad de los chamanes asignados en el templo.</string>
 		<string _locid="606095">Canoas con doble casco</string>
 		<string _locid="606096">Aumenta los puntos de resistencia de todos los barcos.</string>
-		<string _locid="606097">Asalte oleante</string>
+		<string _locid="606097">Asalto oleante</string>
 		<string _locid="606098">Buques de guerra con mejor ataque.</string>
 		<string _locid="606099">Observación de las estrellas</string>
 		<string _locid="606100">Buques de guerra con mayor velocidad y rango de visión.</string>
@@ -6794,7 +6794,7 @@
 		<string _locid="606114">Soporta 15 de población y entrena y mejora a la caballería.</string>
 		<string _locid="606115">Soporta 15 de población y entrena a la caballería.</string>
 		<string _locid="606116">Crannog</string>
-		<string _locid="606117">Soporta 10 de población, aumenta lla velocidad de recolección de los pesqueros cercanos y les permite guarecerse para ganar un ataque a distancia.</string>
+		<string _locid="606117">Soporta 10 de población, aumenta la velocidad de recolección de los pesqueros cercanos y les permite guarecerse para ganar un ataque a distancia.</string>
 		<string _locid="606118">Islote artificial</string>
 		<string _locid="606119">Dùn</string>
 		<string _locid="606120">Poderoso fuerte única con puede entrenar unidades.</string>
@@ -6936,14 +6936,14 @@
         <string _locid="606256">Conquista Tudor de Irlanda</string>
         <string _locid="606257">Envía 13 mosqueteros Tudor (highlanders).</string>
         <string _locid="606258">Jacobitismo</string>
-        <string _locid="606259">Envía 5 lowlanders y los permite entrenar en las iglesias.</string>
+        <string _locid="606259">Envía 5 lowlanders y te permite entrenarlos en las iglesias.</string>
         <string _locid="606260">Bienvenida a las tierras altas</string>
         <string _locid="606261">Envía 20 lowlanders y los mejora a highlanders.</string>
         <string _locid="606262">3 currachs</string>
         <string _locid="606263">EQUIPO 2 currachs</string>
         <string _locid="606264">Alianza Auld</string>
-        <string _locid="606265">Habilita los mosqueteros reales en los cuartekes y los dragones reales en los establos y los mejora.</string>
-        <string _locid="606266">Consejor permanente</string>
+        <string _locid="606265">Habilita los mosqueteros reales en los cuarteles y los dragones reales en los establos y los mejora.</string>
+        <string _locid="606266">Consejo permanente</string>
         <string _locid="606267">Entrena gaiteros, investiga poderosas mejoras para la fase final del juego y te permite conseguir el apoyo de un clan para obtener una bonificación global (mejorando y desbloqueando nuevas en cada era).</string>
         <string _locid="606268">Clan MacGregor</string>
         <string _locid="606269">Solicita la ayuda del clan MacGregor para reducir los tiempos de entrenamiento de unidades y los tiempos de investigación de las tecnologías.</string>
@@ -6967,8 +6967,8 @@
 		<string _locid="606287">VIL Vagón de consejo permanente</string>
 		<string _locid="606288">Se transforma en un consejo permanente</string>
 		<string _locid="606289">El bravo</string>
-		<string _locid="606290">Avanza rápidamente. Cura a todas tus unidades al completarse.</string>
-		<string _locid="606291">Permite contratar highlanders y brigadiers irlandeses en la taberna.</string>
+		<string _locid="606290">Avanza rápidamente. Cura a todas tus unidades al completarse</string>
+		<string _locid="606291">Permite contratar highlanders y brigadiers irlandeses en la taberna</string>
 		<string _locid="606292">7 lowlanders</string>
 		<string _locid="606293">El laird</string>
 		<string _locid="606294">Permite que tus burghs generen monedas</string>
@@ -6976,7 +6976,7 @@
 		<string _locid="606296">El ceannard cinnidh</string>
 		<string _locid="606297">18 hombres del clan</string>
 		<string _locid="606298">El mariscal de las tierras altas</string>
-		<string _locid="606299">Investiga la mejora lowlanders veteranos y permite investigar sus mejoras vigía e imperial a mitad de precio.</string>
+		<string _locid="606299">Investiga la mejora lowlanders veteranos y permite investigar sus mejoras vigía e imperial a mitad de precio</string>
 		<string _locid="606300">6 gaiteros</string>
 		<string _locid="606301">Destilerías de whisky escocés</string>
 		<string _locid="606302">Mosquetero Tudor</string>
