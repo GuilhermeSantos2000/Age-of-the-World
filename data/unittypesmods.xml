@@ -10,4 +10,7 @@
   <unittype>ZuluMatriarchAge2</unittype>
   <unittype>ZuluMatriarchAge3</unittype>
   <unittype>AbstractPeasant</unittype>
+  <unittype>AbstractMilitaryPeasant</unittype>
+  <unittype>AbstractRomaPeasant</unittype>
+  <unittype>AbstractAnimalVillager</unittype>
 </unittypesmods>

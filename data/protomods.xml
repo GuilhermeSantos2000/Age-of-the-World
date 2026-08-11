@@ -10,6 +10,7 @@
 	<train row="0" page="0" column="1">CaucasianPeasantSpearman</train>
 	<train row="0" page="0" column="1">ComancheHorse</train>
 	<train row="0" page="0" column="1">DanishOxCart</train>
+	<train row="0" page="0" column="1">RomanianVardo</train>
 	<train row="0" page="0" column="2">CaucasianPeasantArcher</train>
 	<train row="0" page="0" column="3">CaucasianPeasantRider</train>
     <train row="0" page="0" column="4">ForestPlanter</train>
@@ -410,6 +411,13 @@
     <tech row="0" page="1" column="0">PoliticianClanChiefScottish</tech>
     <tech row="0" page="1" column="0">PoliticianHighlandMarshallScottish</tech>
     <tech row="0" page="1" column="0">PoliticianBlackDukeScottish</tech>
+    <tech row="0" page="1" column="0">PoliticianStewardRomanian</tech>
+    <tech row="0" page="1" column="0">PoliticianMercContractorRomanian</tech>
+    <tech row="0" page="1" column="0">PoliticianHegumenRomanian</tech>
+    <tech row="0" page="1" column="0">PoliticianFrontierCaptainRomanian</tech>
+    <tech row="0" page="1" column="0">PoliticianImpalerRomanian</tech>
+    <tech row="0" page="1" column="0">PoliticianMarksmanRomanian</tech>
+    <tech row="0" page="1" column="0">PoliticianAdventurerRomanian</tech>
 	<contain>ZuluMatriarch</contain>
     <protoaction>
       <name>RangedAttackStJohn</name>
@@ -1463,8 +1471,7 @@
 	<train row="0" page="6" column="0">FinnishHouse</train>
 	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
-    <train row="0" page="6" column="3">PolishCrops</train>
-    <train row="0" page="6" column="4">PolishFolwark</train>
+    <train row="0" page="6" column="4">RomanianCarpathianPasture</train>
     <train row="0" page="6" column="19">OliveOrchard</train>
     <train row="0" page="6" column="10">OssusSanctuary</train>
     <train row="0" page="6" column="11">OssusOssuary</train>
@@ -1479,6 +1486,7 @@
     <train row="0" page="6" column="12">GeorgianKeep</train>
     <train row="0" page="6" column="10">FortifiedChurch</train>
     <train row="0" page="6" column="10">DanishChurch</train>
+    <train row="0" page="6" column="10">RomanianPaintedMonastery</train>
     <train row="0" page="6" column="6">ArmenianNakhTower</train>
     <train row="0" page="6" column="4">ArmenianGrainCartBuilding</train>
     <train row="0" page="6" column="10">Chapel</train>
@@ -2157,6 +2165,8 @@
 <unit name="Barracks">
     <train row="0" page="0" column="0">Arbalester</train>
     <train row="0" page="0" column="0">ScottishClansman</train>
+    <train row="0" page="0" column="0">RomanianLefegii</train>
+    <train row="0" page="0" column="1">Crossbowman</train>
     <train row="0" page="0" column="1">Ranseur</train>
     <train row="0" page="0" column="1">DanishSnapphane</train>
     <train row="0" page="0" column="1">ScottishKern</train>
@@ -2164,6 +2174,8 @@
     <train row="0" page="0" column="2">DanishIngenior</train>
     <train row="0" page="0" column="2">Footman</train>
     <train row="0" page="0" column="2">ScottishLowlander</train>
+    <train row="0" page="0" column="2">RomanianVanator</train>
+    <train row="0" page="0" column="3">Halberdier</train>
     <train row="0" page="0" column="3">Bowman</train>
     <train row="0" page="0" column="3">KarelianSpearman</train>
     <train row="0" page="0" column="3">ScottishGallowglass</train>
@@ -2181,12 +2193,17 @@
     <tech row="0" page="1" column="0">VeteranClansman</tech>
     <tech row="0" page="1" column="0">RGCovenanters</tech>
     <tech row="0" page="1" column="0">ImperialCovenanters</tech>
+    <tech row="0" page="1" column="0">VeteranLefegii</tech>
+    <tech row="0" page="1" column="0">GuardLefegii</tech>
+    <tech row="0" page="1" column="0">ImperialLefegii</tech>
     <tech row="0" page="1" column="1">VeteranSnapphane</tech>
 	<tech row="0" page="1" column="1">GuardSnapphane</tech>
     <tech row="0" page="1" column="1">ImperialSnapphane</tech>
     <tech row="0" page="1" column="1">VeteranKern</tech>
     <tech row="0" page="1" column="1">GuardKern</tech>
     <tech row="0" page="1" column="1">ImperialKern</tech>
+    <tech row="0" page="1" column="1">RGCiohodari</tech>
+    <tech row="0" page="1" column="1">ImperialCiohodari</tech>
     <tech row="0" page="1" column="2">VeteranIngenior</tech>
 	<tech row="0" page="1" column="2">RGShcleswigIngeniors</tech>
     <tech row="0" page="1" column="2">ImperialShcleswigIngenior</tech>
@@ -2198,6 +2215,11 @@
     <tech row="0" page="1" column="2">VeteranLowlander</tech>
     <tech row="0" page="1" column="2">RGHighlanders</tech>
     <tech row="0" page="1" column="2">ImperialHighlanders</tech>
+    <tech row="0" page="1" column="2">VeteranVanator</tech>
+    <tech row="0" page="1" column="2">GuardVanator</tech>
+    <tech row="0" page="1" column="2">ImperialVanator</tech>
+    <tech row="0" page="1" column="3">GuardHalberdiers</tech>
+    <tech row="0" page="1" column="3">ImperialHalberdiers</tech>
     <tech row="0" page="1" column="3">ImperialKarelianSpearman</tech>
     <tech row="0" page="1" column="3">GuardKarelianSpearman</tech>
     <tech row="0" page="1" column="3">GuardGallowglass</tech>
@@ -2206,6 +2228,8 @@
     <tech row="0" page="1" column="4">GuardFinnishWhiteGuard</tech>
     <tech row="0" page="1" column="4">RGUlsterBrigadiers</tech>
     <tech row="0" page="1" column="4">ImperialUlsterBrigadiers</tech>
+    <tech row="0" page="1" column="4">RGDorobants</tech>
+    <tech row="0" page="1" column="4">ImperialDorobants</tech>
     <tech row="0" page="1" column="0">VeteranArbalester</tech>
     <tech row="0" page="1" column="0">GuardArbalester</tech>
     <tech row="0" page="1" column="0">ImperialArbalester</tech>
@@ -2244,6 +2268,8 @@
 <unit name="Stable">
 	<train row="0" page="0" column="0">FinnishHakkapel</train>
 	<train row="0" page="0" column="0">Knight</train>
+	<train row="0" page="0" column="0">RomanianBoyar</train>
+	<train row="0" page="0" column="1">CavalryArcher</train>
 	<train row="0" page="0" column="1">Cranequinier</train>
 	<train row="0" page="0" column="1">Jyllaender</train>
 	<train row="0" page="0" column="0">ArmenianAyruzdiCavalry</train>
@@ -2263,6 +2289,9 @@
     <tech row="0" page="1" column="0">ImperialGuardHussars</tech>
     <tech row="0" page="1" column="0">RGHobelars</tech>
     <tech row="0" page="1" column="0">ImperialHobelars</tech>
+	<tech row="0" page="1" column="0">VeteranBoyar</tech>
+    <tech row="0" page="1" column="0">GuardBoyar</tech>
+    <tech row="0" page="1" column="0">ImperialBoyar</tech>
     <tech row="0" page="1" column="1">GuardFinnishRider</tech>
     <tech row="0" page="1" column="1">ImperialFinnishRider</tech>
     <tech row="0" page="1" column="1">VeteranCranequinier</tech>
@@ -2272,10 +2301,14 @@
     <tech row="0" page="1" column="1">ImperialAspet</tech>
     <tech row="0" page="1" column="1">GuardReiver</tech>
     <tech row="0" page="1" column="1">ImperialReiver</tech>
+    <tech row="0" page="1" column="1">RGWallachianArchers</tech>
+    <tech row="0" page="1" column="1">ImperialWallachianArchers</tech>
     <tech row="0" page="1" column="2">RGBohemianDragoons</tech>
     <tech row="0" page="1" column="2">ImperialRGBohemianDragoons</tech>
     <tech row="0" page="1" column="2">GuardJyllaender</tech>
     <tech row="0" page="1" column="2">ImperialJyllaender</tech>
+    <tech row="0" page="1" column="2">RGRosiorDragoons</tech>
+    <tech row="0" page="1" column="2">ImperialRosiorDragoons</tech>
     <tech row="0" page="1" column="3">GuardHussiteWagon</tech>
     <tech row="0" page="1" column="3">ImperialHussiteWagon</tech>
     <tech row="0" page="1" column="4">ImperialCounterDragoons</tech>
@@ -2286,6 +2319,7 @@
     <train row="0" page="0" column="0">HoopThrower</train>
     <train row="0" page="0" column="0">OssusFlameThrower</train>
     <train row="0" page="0" column="0">Espingol</train>
+    <train row="0" page="0" column="0">RomanianMuleArtillery</train>
     <train row="0" page="0" column="7">HorseBombard</train>
     <train row="0" page="0" column="1">ConquistadorCannoneer</train>	
     <train row="0" page="0" column="10">OssusFixedGunWagon</train>
@@ -2302,6 +2336,9 @@
     <tech row="0" page="1" column="0">ImperialOssusFlameThrower</tech>
     <tech row="0" page="1" column="0">GuardEspingol</tech>
     <tech row="0" page="1" column="0">ImperialEspingol</tech>
+    <tech row="0" page="1" column="0">VeteranMuleArtillery</tech>
+    <tech row="0" page="1" column="0">RGBronzeCannons</tech>
+    <tech row="0" page="1" column="0">ImperialBronzeCannons</tech>
     <tech row="0" page="1" column="5">GuardOssusFixedGun</tech>
     <tech row="0" page="1" column="5">ImperialOssusFixedGun</tech>
     <tech row="0" page="1" column="5">RGCappedRams</tech>
@@ -2701,6 +2738,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="ypGoatFat">
@@ -2712,6 +2750,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="ypYak">
@@ -2723,6 +2762,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="ypGoat">
@@ -2734,6 +2774,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="ypWaterBuffalo">
@@ -2745,6 +2786,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="Llama">
@@ -2756,6 +2798,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="Cow">
@@ -2767,6 +2810,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
     <protoaction>
       <name>GatherMill</name>
@@ -2782,6 +2826,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="deEggWoodCattle">
@@ -2793,6 +2838,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
 </unit>
 <unit name="deChonkyCattle">
@@ -2804,6 +2850,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
     <protoaction>
       <name>GatherField</name>
@@ -2830,6 +2877,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
     <protoaction>
       <name>GatherField</name>
@@ -2856,6 +2904,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
     <protoaction>
       <name>GatherField</name>
@@ -2971,6 +3020,7 @@
       <rate type="ypVillage">1.000000</rate>
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
     </protoaction>
     <protoaction>
       <name>GatherHacienda</name>
@@ -18789,6 +18839,7 @@
     <train row="0" page="0" column="0">Pig</train>
     <train row="0" page="0" column="0">Chicken</train>
     <train row="0" page="0" column="0">NguniCow</train>
+    <train row="0" page="0" column="0">CarpathianSheep</train>
     <tech row="0" page="1" column="0">Varzeas</tech>
     <tech row="0" page="1" column="0">CoivaraCycle</tech>
     <tech row="0" page="1" column="0">EarthRenewalCeremony</tech>
@@ -27602,7 +27653,7 @@
   <unit id="6343" name="InuitDogVillager">
     <dbid>10343</dbid>
     <displaynameid>600548</displaynameid>
-    <editornameid>600548</editornameid>
+    <editornameid>606313</editornameid>
     <populationcount>0</populationcount>
     <obstructionradiusx>0.4900</obstructionradiusx>
     <obstructionradiusz>0.4900</obstructionradiusz>
@@ -27612,8 +27663,7 @@
     <movementtype>land</movementtype>
     <turnrate>18.0000</turnrate>
     <animfile>units\villagers\inuit_villager_dog\inuit_villager_dog.xml</animfile>
-    <impacttype>Flesh</impacttype>
-    <physicsinfo>dude</physicsinfo>
+    <impacttype>Animal</impacttype>
     <icon>resources\art\units\inuitdogvillager_icon.png</icon>
     <portraiticon>resources\art\units\inuitdogvillager_portrait.png</portraiticon>
     <selectionpriority>10</selectionpriority>
@@ -27661,6 +27711,7 @@
     <unittype>Economic</unittype>
     <unittype>EconomicUnit</unittype>
     <unittype>AbstractVillager</unittype>
+    <unittype>AbstractAnimalVillager</unittype>
     <flag>CollidesWithProjectiles</flag>
     <flag>ApplyHandicapTraining</flag>
     <flag>CorpseDecays</flag>
@@ -56708,6 +56759,7 @@
     <unittype>CountsTowardMilitaryScore</unittype>
     <unittype>AbstractPikeman</unittype>
     <unittype>AbstractArchaicInfantry</unittype>
+    <unittype>AbstractMilitaryPeasant</unittype>
     <unittype>HasBountyValue</unittype>
     <unittype>AbstractHeavyInfantry</unittype>
     <unittype>AbstractInfantry</unittype>
@@ -57767,6 +57819,7 @@
     <unittype>HasBountyValue</unittype>
     <unittype>Ranged</unittype>
     <unittype>AbstractGunpowderTrooper</unittype>
+    <unittype>AbstractMilitaryPeasant</unittype>
     <unittype>Unit</unittype>
     <unittype>UnitClass</unittype>
     <unittype>Military</unittype>
@@ -60566,12 +60619,19 @@
     <unittype>Economic</unittype>
     <unittype>AbstractTypeHuntableMagnet</unittype>
     <unittype>AbstractHuntablePen</unittype>
+    <unittype>AbstractLivestockBuilding</unittype>
     <unittype>BuildingClass</unittype>
     <unittype>Resource</unittype>
     <unittype>Building</unittype>
     <unittype>LogicalTypeBuildingsNoRangedAttack</unittype>
-    <train row="0" page="0" column="0">CarpathianSheep</train>
-    <tech row="0" page="1" column="5">SelectiveBreeding</tech>
+    <train row="0" page="0" column="0">NatHutsulWarrior</train>
+    <train row="0" page="0" column="1">CarpathianSheep</train>
+    <tech row="0" page="1" column="0">VeteranHutsul</tech>
+    <tech row="0" page="1" column="0">GuardHutsul</tech>
+    <tech row="0" page="1" column="1">SelectiveBreeding</tech>
+    <tech row="0" page="2" column="0">HutsulAxes</tech>
+    <tech row="0" page="2" column="1">MukhaUprising</tech>
+    <tech row="0" page="2" column="2">Polonyna</tech>
     <flag>UnlimitedSupply</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
@@ -60591,20 +60651,46 @@
     <flag>ColonyPlacementL</flag>
     <flag>HasGatherPoint</flag>
     <flag>Tracked</flag>
+    <flag>AllowGatheringWhenFull</flag>
     <command page="10" column="7">Delete</command>
     <command page="10" column="2">SetGatherPointEconomy</command>
     <command page="10" column="8">CancelAllQueued</command>
+    <tactics>carpathianpasture.tactics</tactics>
+    <protoaction>
+      <name>AntiShipAttack</name>
+      <damage>100.000000</damage>
+      <damagetype>Siege</damagetype>
+      <minrange>0.000000</minrange>
+      <maxrange>40.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractSiegeTrooper">0.500000</damagebonus>
+      <accuracy>0.990000</accuracy>
+    </protoaction>
+    <protoaction>
+      <name>CannonAttack</name>
+      <damage>60.000000</damage>
+      <damagetype>Siege</damagetype>
+      <minrange>0.000000</minrange>
+      <maxrange>24.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagecap>120.000000</damagecap>
+      <damagebonus type="AbstractVillager">0.250000</damagebonus>
+      <active>0</active>
+      <damagearea>3.000000</damagearea>
+      <damageflags>GAIAEnemy</damageflags>
+      <damagebonus type="AbstractCavalry">1.500000</damagebonus>
+      <damagebonus type="AbstractSiegeTrooper">0.500000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.300000</damagebonus>
+    </protoaction>
   </unit>
   <unit id="6751" name="RomanianCircus">
     <dbid>10751</dbid>
     <displaynameid>605203</displaynameid>
-    <obstructionradiusx>6.0000</obstructionradiusx>
-    <obstructionradiusz>6.0000</obstructionradiusz>
+    <obstructionradiusx>7.5000</obstructionradiusx>
+    <obstructionradiusz>7.5000</obstructionradiusz>
     <maxvelocity>0.0000</maxvelocity>
     <movementtype>land</movementtype>
     <animfile>buildings\romanian_circus\romanian_circus.xml</animfile>
-    <deadreplacement>BuildingRubble3x3</deadreplacement>
-    <deadreplacementlifespan>15</deadreplacementlifespan>
     <impacttype>Wood</impacttype>
     <physicsinfo>mill</physicsinfo>
     <placementfile>mill.xml</placementfile>
@@ -60612,6 +60698,7 @@
     <portraiticon>resources\art\buildings\circus_portrait.png</portraiticon>
     <rollovertextid>605204</rollovertextid>
     <shortrollovertextid>605205</shortrollovertextid>
+    <legacyhotkeycontext>RicePaddyAccel</legacyhotkeycontext>
     <initialhitpoints>1200.0000</initialhitpoints>
     <maxhitpoints>1200.0000</maxhitpoints>
     <los>12.0000</los>
@@ -60622,6 +60709,7 @@
     <cost resourcetype="Wood">100.0000</cost>
     <carrycapacity resourcetype="XP">100.0000</carrycapacity>
     <initialresource resourcetype="XP">999.0000</initialresource>
+    <resourcesubtype>XP</resourcesubtype>
     <buildingworkrate>1.0000</buildingworkrate>
     <allowedage>0</allowedage>
     <armor type="Siege" value="0.0000">
@@ -60660,13 +60748,15 @@
     <flag>PaintTextureWhenPlacing</flag>
     <flag>FlattenGround</flag>
     <flag>UnlimitedSupply</flag>
+    <flag>UseDanceActions</flag>
+    <flag>EnterHotkeyContext</flag>
+    <flag>UseStaticFarmingAnims</flag>
     <flag>ColonyBuilding</flag>
     <flag>NonSolid</flag>
-    <flag>HasGatherPoint</flag>
     <flag>Tracked</flag>
     <command page="10" column="7">Delete</command>
-    <command page="10" column="2">SetGatherPointEconomy</command>
     <command page="10" column="8">CancelAllQueued</command>
+    <command page="11" column="0">Abilities</command>
   </unit>
   <unit id="6752" name="RomanianPaintedMonastery">
     <dbid>10752</dbid>
@@ -60689,16 +60779,17 @@
     <initialhitpoints>1500.0000</initialhitpoints>
     <maxhitpoints>1500.0000</maxhitpoints>
     <los>12.0000</los>
+    <displayedrange>20.0000</displayedrange>
     <buildpoints>30.0000</buildpoints>
     <bounty>60.0000</bounty>
     <buildbounty>30.0000</buildbounty>
     <cost resourcetype="Wood">150.0000</cost>
     <buildingworkrate>1.0000</buildingworkrate>
-    <allowedage>0</allowedage>
+    <allowedage>1</allowedage>
     <armor type="Siege" value="0.0000">
     </armor>
     <builderlimit>8</builderlimit>
-	<buildlimit>3</buildlimit>
+	<buildlimit>1</buildlimit>
     <unittype>LogicalTypeValidSabotage</unittype>
     <unittype>LogicalTypeMinimapFilterEconomic</unittype>
     <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
@@ -60717,17 +60808,19 @@
     <unittype>CountsTowardEconomicScore</unittype>
     <unittype>ConvertsHerds</unittype>
 	<unittype>AbstractBank</unittype>
-    <train row="0" page="0" column="0">JesuitPriest</train>
-    <tech row="0" page="1" column="0">ChurchGasLighting</tech>
-    <tech row="0" page="1" column="1">ChurchTownWatch</tech>
-    <tech row="0" page="1" column="2">ChurchMercantilism</tech>
-    <tech row="0" page="1" column="3">ChurchMissionFervor</tech>
-    <tech row="0" page="1" column="4">ChurchEnlightenment</tech>
-    <tech row="0" page="1" column="5">ChurchStandingArmy</tech>
-    <tech row="0" page="1" column="6">ChurchMassCavalry</tech>
-    <tech row="0" page="1" column="7">ImpKnighthood</tech>
-    <tech row="0" page="1" column="7">ImpPeerage</tech>
-    <tech row="0" page="1" column="8">ImpImmigrants</tech>
+    <train row="0" page="0" column="0">Priest</train>
+    <train row="0" page="0" column="1">xpSpy</train>
+    <tech row="0" page="1" column="0">Bastion</tech>
+    <tech row="0" page="1" column="1">ChurchGasLighting</tech>
+    <tech row="0" page="1" column="2">ChurchTownWatch</tech>
+    <tech row="0" page="1" column="3">ChurchMercantilism</tech>
+    <tech row="0" page="1" column="4">ChurchMissionFervor</tech>
+    <tech row="0" page="1" column="5">ChurchEnlightenment</tech>
+    <tech row="0" page="1" column="6">ChurchStandingArmy</tech>
+    <tech row="0" page="1" column="7">ChurchMassCavalry</tech>
+    <tech row="0" page="1" column="8">ChurchPrimores</tech>
+    <tech row="0" page="1" column="9">ChurchTransylvanianFortresses</tech>
+    <tech row="0" page="1" column="10">ChurchSeimeniRoyalGuards</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
@@ -60745,16 +60838,10 @@
     <flag>ColonyPlacementL</flag>
     <flag>HasGatherPoint</flag>
     <flag>Tracked</flag>
-    <flag>DisableBigButtonUI</flag>
     <command page="10" column="7">Delete</command>
     <command page="10" column="3">SetGatherPointMilitary</command>
     <command page="10" column="8">CancelAllQueued</command>
-	<command page="1" column="0">Abilities</command>
-    <tactics>autogatherer.tactics</tactics>
-    <protoaction>
-      <name>Autogather</name>
-      <rate type="XP">0.350000</rate>
-    </protoaction>
+    <tactics>paintedmonastery.tactics</tactics>
   </unit>
   <unit id="6753" name="ArcheryRange">
     <dbid>10753</dbid>
@@ -61933,8 +62020,8 @@
     <rollovertextid>605430</rollovertextid>
     <shortrollovertextid>25639</shortrollovertextid>
     <legacyhotkeycontext>FortFrontierAccel</legacyhotkeycontext>
-    <initialhitpoints>9000.0000</initialhitpoints>
-    <maxhitpoints>9000.0000</maxhitpoints>
+    <initialhitpoints>10500.0000</initialhitpoints>
+    <maxhitpoints>10500.0000</maxhitpoints>
     <los>26.0000</los>
     <projectileprotounit>Cannonball</projectileprotounit>
     <unitaitype>RangedCombative</unitaitype>
@@ -61976,129 +62063,19 @@
     <unittype>AbstractCallMinutemen</unittype>
     <unittype>HCGatherPointPri2</unittype>
     <unittype>AbstractDefensiveBuilding</unittype>
-    <train row="0" page="0" column="3">Skirmisher</train>
-    <train row="0" page="0" column="3">deBersagliere</train>
-    <train row="0" page="0" column="3">Cacadore</train>
-    <train row="0" page="0" column="3">deRifleman</train>
-    <train row="0" page="0" column="4">deNizam</train>
-    <train row="0" page="0" column="5">Hussar</train>
-    <train row="0" page="0" column="5">deLegionMagyarHussar</train>
-    <train row="0" page="0" column="6">Ruyter</train>
-    <train row="0" page="0" column="6">deFinnishRider</train>
-    <train row="0" page="0" column="6">deDeli</train>
-    <train row="0" page="0" column="6">Lancer</train>
-    <train row="0" page="0" column="6">deChinaco</train>
-    <train row="0" page="0" column="6">Cuirassier</train>
-    <train row="0" page="0" column="6">Oprichnik</train>
-    <train row="0" page="0" column="6">deItalianCavalry</train>
-    <train row="0" page="0" column="7">deCounterDragoon</train>
-    <train row="0" page="0" column="7">WarWagon</train>
-    <train row="0" page="0" column="3">Strelet</train>
-    <train row="0" page="0" column="3">deAzap</train>
-    <train row="0" page="0" column="2">Janissary</train>
-    <train row="0" page="0" column="2">Musketeer</train>
-    <train row="0" page="0" column="2">deCarolean</train>
-    <train row="0" page="0" column="2">deRegular</train>
-    <train row="0" page="0" column="2">deMalteseMusketeer</train>
-    <train row="0" page="0" column="2">deRussianMusketeer</train>
-    <train row="0" page="0" column="0">deREVUSVolunteer</train>
-    <train row="0" page="0" column="1">Pikeman</train>
-    <train row="0" page="0" column="1">deStateMilitia</train>
-    <train row="0" page="0" column="5">Cossack</train>
-    <train row="0" page="0" column="5">Uhlan</train>
-    <train row="0" page="0" column="5">ypConsulateCzapakaUhlan</train>
-    <train row="0" page="0" column="7">CavalryArcher</train>
+    <train row="0" page="0" column="0">RomanianLefegii</train>
+    <train row="0" page="0" column="1">Crossbowman</train>
+    <train row="0" page="0" column="2">RomanianVanator</train>
+    <train row="0" page="0" column="3">Halberdier</train>
+    <train row="0" page="0" column="4">Skirmisher</train>
+    <train row="0" page="0" column="5">RomanianBoyar</train>
+    <train row="0" page="0" column="6">CavalryArcher</train>
     <train row="0" page="0" column="7">Dragoon</train>
-    <train row="0" page="0" column="7">deLegionDragoon</train>
-    <train row="0" page="0" column="7">deUSCavalry</train>
-    <train row="0" page="0" column="8">deHoopThrower</train>
-    <train row="0" page="0" column="8">Grenadier</train>
-    <train row="0" page="0" column="8">deHumbaraci</train>
-    <train row="0" page="0" column="8">deLegionGrenadier</train>
-    <train row="0" page="0" column="9">xpGatlingGun</train>
-    <train row="0" page="0" column="9">AbusGun</train>
-    <train row="0" page="0" column="9">Falconet</train>
-    <train row="0" page="0" column="9">OrganGun</train>
-    <train row="0" page="0" column="9">ypFlameThrower</train>
-    <train row="0" page="0" column="9">ypHandMortar</train>
-    <train row="0" page="0" column="0">Crossbowman</train>
-    <train row="0" page="0" column="0">Longbowman</train>
-    <train row="0" page="0" column="0">dePavisier</train>
-    <train row="0" page="0" column="4">Halberdier</train>
-    <train row="0" page="0" column="4">deRussianHalberdier</train>
-    <train row="0" page="0" column="4">deHospitaller</train>
-    <train row="0" page="0" column="4">Rodelero</train>
-    <train row="0" page="0" column="4">Dopplesoldner</train>
-    <train row="0" page="0" column="0">ypOldHanArmy</train>
-    <train row="0" page="0" column="1">ypStandardArmy</train>
-    <train row="0" page="0" column="2">ypMingArmy</train>
-    <train row="0" page="0" column="3">ypTerritorialArmy</train>
-    <train row="0" page="0" column="4">ypForbiddenArmy</train>
-    <train row="0" page="0" column="5">ypImperialArmy</train>
-    <train row="0" page="0" column="6">ypMongolianArmy</train>
-    <train row="0" page="0" column="7">ypBlackFlagArmy</train>
-    <train row="0" page="0" column="0">ypRajput</train>
-    <train row="0" page="0" column="1">ypSepoy</train>
-    <train row="0" page="0" column="2">ypNatMercGurkha</train>
-    <train row="0" page="0" column="3">ypSowar</train>
-    <train row="0" page="0" column="4">ypZamburak</train>
-    <train row="0" page="0" column="5">ypMahout</train>
-    <train row="0" page="0" column="6">ypHowdah</train>
-    <train row="0" page="0" column="9">deLeatherCannon</train>
-    <train row="0" page="0" column="0">deInsurgente</train>
-    <train row="0" page="0" column="1">deSoldado</train>
-    <train row="0" page="0" column="0">xpCoyoteMan</train>
-    <train row="0" page="0" column="1">xpMacehualtin</train>
-    <train row="0" page="0" column="2">xpPumaMan</train>
-    <train row="0" page="0" column="3">xpArrowKnight</train>
-    <train row="0" page="0" column="4">xpEagleKnight</train>
-    <train row="0" page="0" column="5">xpJaguarKnight</train>
-    <train row="0" page="0" column="0">xpWarBow</train>
-    <train row="0" page="0" column="1">xpWarClub</train>
-    <train row="0" page="0" column="2">xpWarRifle</train>
-    <train row="0" page="0" column="3">xpAxeRider</train>
-    <train row="0" page="0" column="4">xpBowRider</train>
-    <train row="0" page="0" column="5">xpRifleRider</train>
-    <train row="0" page="0" column="6">xpCoupRider</train>
-    <train row="0" page="0" column="0">deJungleBowman</train>
-    <train row="0" page="0" column="1">deIncaSpearman</train>
-    <train row="0" page="0" column="2">deIncaRunner</train>
-    <train row="0" page="0" column="3">deBolasWarrior</train>
-    <train row="0" page="0" column="4">deSlinger</train>
-    <train row="0" page="0" column="5">deMaceman</train>
-    <train row="0" page="0" column="0">xpAenna</train>
-    <train row="0" page="0" column="1">xpTomahawk</train>
-    <train row="0" page="0" column="2">xpMusketWarrior</train>
-    <train row="0" page="0" column="3">xpHorseman</train>
-    <train row="0" page="0" column="4">xpMusketRider</train>
-    <train row="0" page="0" column="5">xpLightCannon</train>
-    <train row="0" page="0" column="0">deJavelinRider</train>
-    <train row="0" page="0" column="1">deOromoWarrior</train>
-    <train row="0" page="0" column="2">deGascenya</train>
-    <train row="0" page="0" column="3">deShotelWarrior</train>
-    <train row="0" page="0" column="4">deNeftenya</train>
-    <train row="0" page="0" column="1">deFulaWarrior</train>
-    <train row="0" page="0" column="2">deRaider</train>
-    <train row="0" page="0" column="3">deLifidi</train>
-    <train row="0" page="0" column="0">ypYumi</train>
-    <train row="0" page="0" column="1">ypAshigaru</train>
-    <train row="0" page="0" column="2">ypKensei</train>
-    <train row="0" page="0" column="3">ypNaginataRider</train>
-    <train row="0" page="0" column="4">ypYabusame</train>
-    <train row="0" page="0" column="5">ypFlamingArrow</train>
-    <train row="0" page="0" column="2">deEmboscador</train>
-    <train row="0" page="0" column="9">ypConsulateLifeGuard</train>
-    <train row="0" page="0" column="10">ypConsulateJinete</train>
-    <train row="0" page="0" column="11">deConsulateLongbowman</train>
-    <train row="0" page="0" column="12">deConsulateCacadore</train>
-    <train row="0" page="0" column="13">ypConsulateGarrochista</train>
-    <train row="0" page="0" column="14">ypConsulateGendarmes</train>
-    <train row="0" page="0" column="15">deConsulateOprichnik</train>
-    <train row="0" page="0" column="16">deNMPandour</train>
-    <train row="0" page="0" column="17">Boneguard</train>
-    <train row="0" page="0" column="18">BoneguardAge2</train>
-    <tech row="0" page="1" column="0">Revetment</tech>
-    <tech row="0" page="1" column="1">StarFort</tech>
+    <train row="0" page="0" column="8">RomanianMuleArtillery</train>
+    <train row="0" page="0" column="9">Grenadier</train>
+    <train row="0" page="0" column="10">Falconet</train>
+    <tech row="0" page="1" column="0">FortareataRefugeTowers</tech>
+    <tech row="0" page="1" column="1">FortareataBastions</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
@@ -62146,29 +62123,7 @@
     </protoaction>
     <protoaction>
       <name>CannonAttack</name>
-      <damage>100.000000</damage>
-      <damagetype>Ranged</damagetype>
-      <maxrange>26.000000</maxrange>
-      <rof>3.000000</rof>
-      <damagecap>300.000000</damagecap>
-      <damagebonus type="AbstractSiegeTrooper">0.500000</damagebonus>
-      <damagearea>3.000000</damagearea>
-      <damageflags>GAIAEnemy</damageflags>
-      <projectile>Cannonball</projectile>
-      <damagebonus type="AbstractArtillery">0.750000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>AntiShipAttack2</name>
-      <damage>300.000000</damage>
-      <damagetype>Siege</damagetype>
-      <maxrange>40.000000</maxrange>
-      <rof>3.000000</rof>
-      <projectile>Cannonball</projectile>
-      <damagebonus type="AbstractSiegeTrooper">0.500000</damagebonus>
-    </protoaction>
-    <protoaction>
-      <name>CannonAttack2</name>
-      <damage>150.000000</damage>
+      <damage>113.000000</damage>
       <damagetype>Ranged</damagetype>
       <maxrange>26.000000</maxrange>
       <rof>3.000000</rof>
@@ -62181,7 +62136,7 @@
     </protoaction>
     <protoaction>
       <name>BuildingAttack</name>
-      <damage>150.000000</damage>
+      <damage>113.000000</damage>
       <damagetype>Ranged</damagetype>
       <maxrange>26.000000</maxrange>
       <rof>3.000000</rof>
@@ -63147,6 +63102,8 @@
     <train row="0" page="6" column="6">Outpost</train>
     <train row="0" page="6" column="7">TradingPost</train>
     <train row="0" page="6" column="8">WallConnector</train>
+    <train row="0" page="255" column="1">WallStraight2</train>
+    <train row="0" page="255" column="1">WallStraight5</train>
     <train row="0" page="6" column="9">CommunityPlaza</train>
     <train row="0" page="6" column="11">Barracks</train>
     <train row="0" page="6" column="12">Stable</train>
@@ -68015,6 +67972,1292 @@
     <protoaction>
       <name>Build</name>
       <rate type="ScottishCouncil">3.000000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6828" name="RomanianVardo">
+    <dbid>10828</dbid>
+    <displaynameid>606303</displaynameid>
+    <editornameid>606304</editornameid>
+    <obstructionradiusx>0.9900</obstructionradiusx>
+    <obstructionradiusz>0.9900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.0000</maxvelocity>
+    <maxrunvelocity>6.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>5.0000</turnrate>
+    <animfile>units\villagers\romanians\vardo\romanian_vardo.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <icon>resources\art\units\vardo_icon.png</icon>
+    <portraiticon>resources\art\units\vardo_portrait.png</portraiticon>
+    <rollovertextid>606305</rollovertextid>
+    <shortrollovertextid>606306</shortrollovertextid>
+    <initialhitpoints>250.0000</initialhitpoints>
+    <maxhitpoints>250.0000</maxhitpoints>
+    <los>18.0000</los>
+    <displayedrange>17.0000</displayedrange>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>Civilian</unitaitype>
+    <trainpoints>40.0000</trainpoints>
+    <buildlimit>1</buildlimit>
+    <bounty>75.0000</bounty>
+    <buildbounty>32.0000</buildbounty>
+    <cost resourcetype="Wood">200.0000</cost>
+    <allowedage>0</allowedage>
+    <armor type="Siege" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>Economic</unittype>
+    <unittype>EconomicUnit</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractWagon</unittype>
+    <unittype>LogicalTypeEasySelectAvoid</unittype>
+    <unittype>CannotConvertHill</unittype>
+    <train row="0" page="0" column="0">RomaPeasant</train>
+    <train row="0" page="0" column="1">RomaTrainedBear</train>
+    <train row="0" page="1" column="0">RomanianCircus</train>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>DeadReplacementWhenDestroyed</flag>
+    <flag>DisplayRange</flag>
+    <flag>RangeDisplayedAsSquare</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>ForceFullTechUpdate</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>vardo.tactics</tactics>
+    <protoaction>
+      <name>Build</name>
+      <rate type="RomanianCircus">3.000000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6829" name="RomaPeasant">
+    <dbid>10829</dbid>
+    <displaynameid>606307</displaynameid>
+    <editornameid>606308</editornameid>
+    <populationcount>0</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.0000</maxvelocity>
+    <maxrunvelocity>6.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\villagers\romanians\roma_peasant\roma_peasant.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\romapeasant_icon.png</icon>
+    <portraiticon>resources\art\units\romapeasant_portrait.png</portraiticon>
+    <selectionpriority>10</selectionpriority>
+    <rollovertextid>606309</rollovertextid>
+    <shortrollovertextid>43685</shortrollovertextid>
+    <initialhitpoints>150.0000</initialhitpoints>
+    <maxhitpoints>150.0000</maxhitpoints>
+    <los>14.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>Civilian</unitaitype>
+    <trainpoints>25.0000</trainpoints>
+    <buildlimit>4</buildlimit>
+    <bounty>10.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Food">100.0000</cost>
+    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Influence">1.0000</carrycapacity>
+    <carrycapacity resourcetype="XP">1.0000</carrycapacity>
+    <allowedage>0</allowedage>
+    <armor type="Hand" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeEasySelectAvoid</unittype>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeAffectedByTownBell</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeLandEconomy</unittype>
+    <unittype>LogicalTypeMalteseCivBonus</unittype>
+    <unittype>LogicalTypeMalteseCivBonusHealsWhenIdle</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Economic</unittype>
+    <unittype>EconomicUnit</unittype>
+    <unittype>AbstractVillager</unittype>
+    <unittype>AbstractRomaPeasant</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>ValidIdleVillager</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AffectedByTownBell</unittype>
+    <unittype>CannotConvertHill</unittype>
+    <train row="0" page="6" column="0">HouseEast</train>
+    <train row="0" page="6" column="2">Market</train>
+    <train row="0" page="6" column="3">Mill</train>
+    <train row="0" page="6" column="4">RomanianCarpathianPasture</train>
+    <train row="0" page="6" column="5">Dock</train>
+    <train row="0" page="6" column="6">Outpost</train>
+    <train row="0" page="6" column="7">TradingPost</train>
+    <train row="0" page="6" column="8">WallConnector</train>
+    <train row="0" page="255" column="1">WallStraight2</train>
+    <train row="0" page="255" column="1">WallStraight5</train>
+    <train row="0" page="6" column="10">RomanianPaintedMonastery</train>
+    <train row="0" page="6" column="11">Barracks</train>
+    <train row="0" page="6" column="12">Stable</train>
+    <train row="0" page="6" column="13">ArtilleryDepot</train>
+    <train row="0" page="6" column="14">Arsenal</train>
+    <train row="0" page="6" column="15">Plantation</train>
+    <train row="0" page="6" column="16">deTavern</train>
+    <train row="0" page="6" column="18">Capitol</train>
+    <train row="0" page="6" column="19">NativeEmbassy</train>
+    <train row="0" page="6" column="20">TownCenter</train>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>DeadReplacementWhenDestroyed</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>settler.tactics</tactics>
+    <protoaction>
+      <name>AutoGatherTrade</name>
+      <type>AutoGather</type>
+      <rate type="Trade">0.030000</rate>
+    </protoaction>
+    <protoaction>
+      <name>BlunderbussAttack</name>
+      <damage>3.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>12.000000</maxrange>
+      <typedminrange type="Huntable">0</typedminrange>
+      <typedmaxrange type="Huntable">12</typedmaxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="Huntable">4.000000</damagebonus>
+      <damagebonus type="AbstractPet">2.000000</damagebonus>
+      <damagebonus type="AbstractArtillery">2.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>Build</name>
+      <rate type="Building">1.000000</rate>
+      <rate type="Manor">1.000000</rate>
+      <rate type="CommunityPlaza">1.000000</rate>
+      <rate type="House">1.000000</rate>
+      <rate type="Church">1.000000</rate>
+    </protoaction>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>5.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractResourceEnclosure">3.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>ChopAttack</name>
+      <damage>8.000000</damage>
+      <damagetype>Hand</damagetype>
+    </protoaction>
+    <protoaction>
+      <name>CrateGather</name>
+      <rate type="AbstractResourceCrate">8.000000</rate>
+    </protoaction>
+    <protoaction>
+      <name>Gather</name>
+      <rate type="Tree">0.500000</rate>
+      <rate type="Farm">0.500000</rate>
+      <rate type="Plantation">0.500000</rate>
+      <rate type="Herdable">2.000000</rate>
+      <rate type="Huntable">0.840000</rate>
+      <rate type="AbstractMine">0.600000</rate>
+      <rate type="AbstractBerryBush">0.670000</rate>
+      <rate type="CommunityPlaza">0.100000</rate>
+      <rate type="RomanianCircus">0.500000</rate>
+      <rate type="Mill">0.670000</rate>
+      <rate type="ypRicePaddy" resource="Food">0.500000</rate>
+      <rate type="AbstractTradeMarket">1.500000</rate>
+      <rate type="ypBerryBuilding">0.670000</rate>
+      <rate type="ypRicePaddy" resource="Gold">0.340000</rate>
+      <rate type="ypGroveBuilding">0.500000</rate>
+      <rate type="deSPCFarmAfrican">0.000010</rate>
+      <rate type="deFurTrade" yield="1.100000">0.600000</rate>
+      <rate type="AbstractInfiniteCrate">8.000000</rate>
+      <rate type="deTorpBush2">0.670000</rate>
+      <rate type="AbstractMountainMonastery">0.600000</rate>
+      <rate type="deField" resource="Food">0.500000</rate>
+      <rate type="deField" resource="Gold">0.377000</rate>
+      <rate type="deField" resource="Wood">0.34000</rate>
+      <rate type="deField" resource="Influence">0.340000</rate>
+      <rate type="deHacienda">0.500000</rate>
+      <rate type="deHacienda" resource="Food">0.500000</rate>
+      <rate type="deHacienda" resource="Gold">0.340000</rate>
+      <rate type="deHacienda" resource="Wood">0.500000</rate>
+      <rate type="PlantedForest">1.000000</rate>
+    </protoaction>
+    <protoaction>
+      <name>HandAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="Llama">5.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>HandAttackCrate</name>
+      <damage>10.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+    </protoaction>
+    <protoaction>
+      <name>Hunting</name>
+      <rate type="Herdable">1.000000</rate>
+      <rate type="Huntable">1.000000</rate>
+      <rate type="Tree">1.000000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6830" name="RomaTrainedBear">
+    <dbid>10830</dbid>
+    <displaynameid>606310</displaynameid>
+    <editornameid>606311</editornameid>
+    <populationcount>0</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>5.0000</maxvelocity>
+    <maxrunvelocity>6.5000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\villagers\romanians\trained_bear\trained_bear.xml</animfile>
+    <impacttype>Animal</impacttype>
+    <icon>resources\art\units\grizzlybear_icon.png</icon>
+    <portraiticon>resources\art\units\animals\bear\beargrizzly_portrait.png</portraiticon>
+    <selectionpriority>10</selectionpriority>
+    <rollovertextid>606312</rollovertextid>
+    <shortrollovertextid>43685</shortrollovertextid>
+    <initialhitpoints>220.0000</initialhitpoints>
+    <maxhitpoints>220.0000</maxhitpoints>
+    <los>14.0000</los>
+    <unitaitype>Civilian</unitaitype>
+    <trainpoints>25.0000</trainpoints>
+    <buildlimit>10</buildlimit>
+    <bounty>12.0000</bounty>
+    <buildbounty>12.0000</buildbounty>
+    <cost resourcetype="Food">120.0000</cost>
+    <carrycapacity resourcetype="XP">1.0000</carrycapacity>
+    <allowedage>0</allowedage>
+    <armor type="Hand" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeEasySelectAvoid</unittype>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeAffectedByTownBell</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeLandEconomy</unittype>
+    <unittype>LogicalTypeSettlerBuildLimit</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AffectedByTownBell</unittype>
+    <unittype>CannotConvertHill</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>ValidIdleVillager</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Economic</unittype>
+    <unittype>EconomicUnit</unittype>
+    <unittype>AbstractVillager</unittype>
+    <unittype>AbstractAnimalVillager</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>DeadReplacementWhenDestroyed</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>bearvillager.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>12.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+      <damagebonus type="deMountainMonastery">3.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>Gather</name>
+      <rate type="RomanianCircus">0.50000</rate>
+    </protoaction>
+    <protoaction>
+      <name>HandAttack</name>
+      <damage>12.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="Llama">5.000000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6831" name="RomanianVanator">
+    <dbid>10831</dbid>
+    <displaynameid>606315</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.000</maxvelocity>
+    <maxrunvelocity>6.000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\infantry_ranged\romanian_vanator\vanator.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\vanator_icon.png</icon>
+    <portraiticon>resources\art\units\vanator_portrait.png</portraiticon>
+    <rollovertextid>606316</rollovertextid>
+    <shortrollovertextid>25669</shortrollovertextid>
+    <initialhitpoints>145.0000</initialhitpoints>
+    <maxhitpoints>145.0000</maxhitpoints>
+    <los>22.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <autoattackrange>17.0000</autoattackrange>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>30.0000</trainpoints>
+    <bounty>10.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Food">75.0000</cost>
+    <cost resourcetype="Gold">25.0000</cost>
+    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
+    <allowedage>1</allowedage>
+    <armor type="Hand" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractHeavyInfantry</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>AbstractGunpowderTrooper</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>AbstractMusketeer</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>vanator.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>22.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">3.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">2.250000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>DefendRangedAttack</name>
+      <damage>25.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+	  <attachprotounit>deLongRangeAttackRevealer</attachprotounit>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">3.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">2.250000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerHandAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">3.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">2.250000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerRangedAttack</name>
+      <damage>25.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+	  <attachprotounit>deLongRangeAttackRevealer</attachprotounit>
+    </protoaction>
+    <protoaction>
+      <name>VolleyHandAttack</name>
+      <damage>14.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">3.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">2.250000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyRangedAttack</name>
+      <damage>25.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <maxrange>12.000000</maxrange>
+      <rof>3.000000</rof>
+	  <attachprotounit>deLongRangeAttackRevealer</attachprotounit>
+    </protoaction>
+    <protoaction>
+      <name>Gather</name>
+      <rate type="Huntable">0.8400000</rate>
+    </protoaction>
+    <protoaction>
+      <name>Hunting</name>
+      <rate type="Huntable">1.000000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6832" name="RomanianLefegii">
+    <dbid>10832</dbid>
+    <displaynameid>606317</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Body</formationcategory>
+    <maxvelocity>5.0000</maxvelocity>
+    <maxrunvelocity>7.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\infantry\romanian_lefegii\lefegii.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\lefegii_icon.png</icon>
+    <portraiticon>resources\art\units\lefegii_portrait.png</portraiticon>
+    <rollovertextid>606318</rollovertextid>
+    <shortrollovertextid>43891</shortrollovertextid>
+    <initialhitpoints>135.0000</initialhitpoints>
+    <maxhitpoints>135.0000</maxhitpoints>
+    <los>12.0000</los>
+    <unitaitype>HandCombative</unitaitype>
+    <trainpoints>29.0000</trainpoints>
+    <bounty>9.0000</bounty>
+    <buildbounty>9.0000</buildbounty>
+    <cost resourcetype="Food">55.0000</cost>
+    <cost resourcetype="Wood">45.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Hand" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractHeavyInfantry</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>AbstractHandInfantry</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>HasBountyValue</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>warclub.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>30.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractWall">1.500000</damagebonus>
+      <damagebonus type="ypShrineJapanese">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>CoverBuildingAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>CoverHandAttack</name>
+      <damage>6.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">4.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">3.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>11.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">4.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">3.000000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>11.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">4.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">3.000000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6833" name="RomanianMuleArtillery">
+    <dbid>10833</dbid>
+    <displaynameid>606319</displaynameid>
+    <populationcount>3</populationcount>
+    <obstructionradiusx>0.9900</obstructionradiusx>
+    <obstructionradiusz>0.9900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>6.0000</maxvelocity>
+    <maxrunvelocity>8.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>3.0000</turnrate>
+    <animfile>units\artillery\mule_artillery\mule_artillery.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <icon>resources\art\units\muleartillery_icon.png</icon>
+    <portraiticon>resources\art\units\muleartillery_portrait.png</portraiticon>
+    <rollovertextid>606320</rollovertextid>
+    <shortrollovertextid>46618</shortrollovertextid>
+    <initialhitpoints>185.0000</initialhitpoints>
+    <maxhitpoints>185.0000</maxhitpoints>
+    <los>30.0000</los>
+    <projectileprotounit>Cannonball</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>40.0000</trainpoints>
+    <bounty>30.0000</bounty>
+    <buildbounty>30.0000</buildbounty>
+    <cost resourcetype="Wood">100.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <allowedage>2</allowedage>
+    <armor type="Ranged" value="0.6500">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>AbstractArtillery</unittype>
+    <unittype>Military</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Unit</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>HasBountyValue</unittype>
+    <flag>RotateInPlace</flag>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <command page="9" column="0">Tactic4</command>
+    <command page="9" column="1">Tactic3</command>
+    <tactics>horseartillery.tactics</tactics>
+    <protoaction>
+      <name>CannonAttack</name>
+      <damage>75.000000</damage>
+      <damagetype>Siege</damagetype>
+      <minrange>0.000000</minrange>
+      <maxrange>26.000000</maxrange>
+      <rof>4.000000</rof>
+      <damagecap>250.000000</damagecap>
+      <damagebonus type="AbstractInfantry">2.000000</damagebonus>
+      <damagearea>3.000000</damagearea>
+      <damageflags>GAIAEnemy</damageflags>
+      <damagebonus type="Building">2.000000</damagebonus>
+      <damagebonus type="Ship">3.000000</damagebonus>
+      <damagebonus type="xpArrowKnight">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>CaseShotAttack</name>
+      <damage>10.500000</damage>
+      <damagetype>Siege</damagetype>
+      <minrange>0.000000</minrange>
+      <maxrange>13.000000</maxrange>
+      <rof>4.000000</rof>
+      <damagecap>25.000000</damagecap>
+      <damagebonus type="AbstractInfantry">2.000000</damagebonus>
+      <damagearea>5.000000</damagearea>
+      <damageflags>GAIAEnemy</damageflags>
+      <damagebonus type="AbstractCavalry">0.500000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">0.500000</damagebonus>
+      <damagebonus type="xpArrowKnight">0.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>BombardAttack</name>
+      <damage>75.000000</damage>
+      <damagetype>Siege</damagetype>
+      <minrange>0.000000</minrange>
+      <maxrange>13.000000</maxrange>
+      <rof>4.000000</rof>
+      <damagecap>250.000000</damagecap>
+      <damagearea>3.000000</damagearea>
+      <damageflags>GAIAEnemy</damageflags>
+      <damagebonus type="Building">2.000000</damagebonus>
+      <damagebonus type="Ship">3.000000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6834" name="NatMercHutsulWarrior">
+    <dbid>10834</dbid>
+    <displaynameid>606321</displaynameid>
+    <editornameid>606322</editornameid>
+    <populationcount>0</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Ranged</formationcategory>
+    <maxvelocity>5.0000</maxvelocity>
+    <maxrunvelocity>7.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\natives\hutsul_axe_thrower\hutsul_axe_thrower.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\hutsulwarrior_icon.png</icon>
+    <portraiticon>resources\art\units\hutsulwarrior_portrait.png</portraiticon>
+    <rollovertextid>606323</rollovertextid>
+    <shortrollovertextid>44370</shortrollovertextid>
+    <initialhitpoints>170.0000</initialhitpoints>
+    <maxhitpoints>170.0000</maxhitpoints>
+    <los>12.0000</los>
+    <projectileprotounit>Arrow</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>20.0000</trainpoints>
+    <buildlimit>15</buildlimit>
+    <bounty>10.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Food">60.0000</cost>
+    <cost resourcetype="Wood">40.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Ranged" value="0.1000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>CannotConvertHill</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>Unit</unittype>
+    <unittype>AbstractHeavyInfantry</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractNativeWarrior</unittype>
+    <unittype>AbstractMusketeer</unittype>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>tomahawk.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>HandAttack</name>
+      <damage>8.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.600000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyAttack</name>
+      <damage>16.000000</damage>
+      <damagetype>Hand</damagetype>
+      <maxrange>10.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.600000</damagebonus>
+      <projectile>Tomahawk</projectile>
+    </protoaction>
+  </unit>
+  <unit id="6835" name="RomanianBoyar">
+    <dbid>10835</dbid>
+    <displaynameid>122094</displaynameid>
+    <populationcount>2</populationcount>
+    <obstructionradiusx>0.7900</obstructionradiusx>
+    <obstructionradiusz>0.7900</obstructionradiusz>
+    <formationcategory>Mobile</formationcategory>
+    <maxvelocity>6.7500</maxvelocity>
+    <maxrunvelocity>8.5000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\cavalry\boyar\boyar_horse.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>cav</physicsinfo>
+    <icon>resources\art\units\natives\europeans\boyar_icon.png</icon>
+    <portraiticon>resources\art\units\natives\europeans\boyar_portrait.png</portraiticon>
+    <rollovertextid>122373</rollovertextid>
+    <shortrollovertextid>25651</shortrollovertextid>
+    <unithelpoverride>deNatBoyar</unithelpoverride>
+    <initialhitpoints>340.0000</initialhitpoints>
+    <maxhitpoints>340.0000</maxhitpoints>
+    <los>12.0000</los>
+    <unitaitype>HandCombative</unitaitype>
+    <trainpoints>40.0000</trainpoints>
+    <bounty>22.0000</bounty>
+    <buildbounty>22.0000</buildbounty>
+    <cost resourcetype="Food">130.0000</cost>
+    <cost resourcetype="Gold">90.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Ranged" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>AbstractHeavyCavalry</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractHandCavalry</unittype>
+    <unittype>AbstractCavalry</unittype>
+    <unittype>AbstractNativeWarrior</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>MercType1</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>handCavalry.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>16.500000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>1.500000</rof>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>20.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.000000</rof>
+      <damagebonus type="AbstractArtillery">1.250000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>GuardianAttack</name>
+      <damage>20.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>20.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.000000</rof>
+      <damagebonus type="AbstractArtillery">1.250000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>TrampleHandAttack</name>
+      <damage>13.333333</damage>
+      <damagetype>Hand</damagetype>
+      <rof>2.000000</rof>
+      <damagecap>53.333333</damagecap>
+      <damagearea>3.000000</damagearea>
+      <damageflags>Enemy</damageflags>
+      <damagebonus type="AbstractArtillery">1.250000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6836" name="RomanianVoivodeIcon">
+    <dbid>10836</dbid>
+    <icon>resources\art\units\voivode_icon.png</icon>
+    <portraiticon>resources\art\units\voivode_portrait.png</portraiticon>
+  </unit>
+  <unit id="6837" name="CarpathianSheep">
+    <dbid>10837</dbid>
+    <displaynameid>606326</displaynameid>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <idletimeout>3.0000</idletimeout>
+    <maxvelocity>4.0000</maxvelocity>
+    <maxrunvelocity>6.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <wanderdistance>4</wanderdistance>
+    <animfile>units\animals\carpathian_sheep\carpathian_sheep.xml</animfile>
+    <impacttype>Animal</impacttype>
+    <icon>resources\art\units\carpathiansheep_icon.png</icon>
+    <portraiticon>resources\art\units\carpathiansheep_portrait.png</portraiticon>
+    <rollovertextid>606327</rollovertextid>
+    <shortrollovertextid>25709</shortrollovertextid>
+    <initialhitpoints>20.0000</initialhitpoints>
+    <maxhitpoints>20.0000</maxhitpoints>
+    <los>9.0000</los>
+    <unitaitype>HerdAnimal</unitaitype>
+    <trainpoints>10.0000</trainpoints>
+    <buildlimit>30</buildlimit>
+    <sharedbuildlimitunit>Sheep</sharedbuildlimitunit>
+    <sharedbuildlimitunittypes>
+      <unittype>AbstractCaprine</unittype>
+    </sharedbuildlimitunittypes>
+    <bounty>0.0000</bounty>
+    <cost resourcetype="Food">100.0000</cost>
+    <carrycapacity resourcetype="Food">300.0000</carrycapacity>
+    <initialresource resourcetype="Food">50.0000</initialresource>
+    <resourcedecay>0.7500</resourcedecay>
+    <resourcesubtype>meat</resourcesubtype>
+    <allowedage>0</allowedage>
+    <decay delay="0.0000" duration="0.0000">
+    </decay>
+    <minimapcolor red="1.0000" blue="1.0000" green="1.0000">
+    </minimapcolor>
+    <gathererlimit>8</gathererlimit>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeEasySelectAvoid</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Resource</unittype>
+    <unittype>HuntedResource</unittype>
+    <unittype>AnimalPrey</unittype>
+    <unittype>Herdable</unittype>
+    <unittype>NatureClass</unittype>
+    <unittype>Food</unittype>
+    <unittype>AbstractCaprine</unittype>
+    <flag>CivSpecificText</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>InvulnerableIfGaia</flag>
+    <flag>ColorTransformNonGaia</flag>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>CorpseDecays</flag>
+    <flag>DieAtZeroResources</flag>
+    <flag>DoNotDieAtZeroHitpoints</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>DoppleOnlyWhenDead</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>RMCanRotate</flag>
+    <flag>Wanders</flag>
+    <flag>Tracked</flag>
+    <flag>UseSharedBuildLimit</flag>
+    <flag>ApplyResourceReturnIfDeleted</flag>
+    <flag>InvulnerableToAreaDamage</flag>
+    <command page="0" column="0">deSellLivestockForWood</command>
+    <command page="0" column="1">deSellLivestockForCoin</command>
+    <command page="10" column="7">Delete</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="1">Stop</command>
+    <tactics>herd.tactics</tactics>
+    <protoaction>
+      <name>AutoGatherFood</name>
+      <rate type="Food">0.200000</rate>
+    </protoaction>
+    <protoaction>
+      <name>AutoGatherFood2</name>
+      <rate type="Food">0.200000</rate>
+    </protoaction>
+    <protoaction>
+      <name>AutoGatherXP</name>
+      <rate type="XP">0.080000</rate>
+    </protoaction>
+    <protoaction>
+      <name>AutoGatherInfluence</name>
+      <rate type="Influence">0.050000</rate>
+      <fullcapacitymultiplier>3.0</fullcapacitymultiplier>
+    </protoaction>
+    <protoaction>
+      <name>Gather</name>
+      <rate type="LivestockPen">1.000000</rate>
+      <rate type="AbstractLivestockBuilding">1.000000</rate>
+      <rate type="Farm">1.000000</rate>
+      <rate type="ypVillage">1.000000</rate>
+      <rate type="deFolwarkLivestock">1.000000</rate>
+      <rate type="YPLivestockPenAsian">1.000000</rate>
+      <rate type="deLivestockMarket">0.500000</rate>
+    </protoaction>
+    <protoaction>
+      <name>GatherHacienda</name>
+      <rate type="deHacienda" inventoryrate="1.000000">1.000000</rate>
+      <rate type="deHacienda" resource="Food">0.100000</rate>
+      <rate type="deHacienda" resource="Gold">0.068004</rate>
+      <rate type="deHacienda" resource="Wood">0.150000</rate>
+    </protoaction>
+    <protoaction>
+      <name>GatherXP</name>
+      <rate type="ypSacredField">0.140000</rate>
+    </protoaction>
+    <protoaction>
+      <name>ShrineGather</name>
+      <rate type="AbstractShrine">0.107500</rate>
+    </protoaction>
+  </unit>
+  <unit id="6838" name="RomanianFortareataWagon">
+    <dbid>10838</dbid>
+    <displaynameid>606328</displaynameid>
+    <editornameid>606329</editornameid>
+    <obstructionradiusx>0.9900</obstructionradiusx>
+    <obstructionradiusz>0.9900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.0000</maxvelocity>
+    <maxrunvelocity>6.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>5.0000</turnrate>
+    <animfile>units\trade\supply_cart\supply_cart_fort.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <icon>resources\art\units\trade\fort_wagon_icon_64x64.png</icon>
+    <portraiticon>resources\art\units\trade\fort_wagon_portrait.png</portraiticon>
+    <rollovertextid>606330</rollovertextid>
+    <shortrollovertextid>606330</shortrollovertextid>
+    <initialhitpoints>250.0000</initialhitpoints>
+    <maxhitpoints>250.0000</maxhitpoints>
+    <los>18.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>Civilian</unitaitype>
+    <trainpoints>60.0000</trainpoints>
+    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
+    <allowedage>0</allowedage>
+    <armor type="Siege" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>Economic</unittype>
+    <unittype>EconomicUnit</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>ValidIdleVillager</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractWagon</unittype>
+    <unittype>LogicalTypeEasySelectAvoid</unittype>
+    <unittype>CannotConvertHill</unittype>
+    <train row="0" page="6" column="0">RomanianFortareata</train>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>DeadReplacementWhenDestroyed</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>coveredwagon.tactics</tactics>
+    <protoaction>
+      <name>Build</name>
+      <rate type="RomanianFortareata">3.000000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6839" name="RomanianCarpathianPastureWagon">
+    <dbid>10839</dbid>
+    <displaynameid>606331</displaynameid>
+    <editornameid>606332</editornameid>
+    <obstructionradiusx>0.9900</obstructionradiusx>
+    <obstructionradiusz>0.9900</obstructionradiusz>
+    <formationcategory>Protected</formationcategory>
+    <maxvelocity>4.0000</maxvelocity>
+    <maxrunvelocity>6.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>5.0000</turnrate>
+    <animfile>units\trade\supply_cart\supply_cart_food.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <icon>resources\art\units\trade\factory_wagon_icon_64x64.png</icon>
+    <portraiticon>resources\art\units\trade\factory_wagon_portrait.png</portraiticon>
+    <rollovertextid>606333</rollovertextid>
+    <shortrollovertextid>606333</shortrollovertextid>
+    <initialhitpoints>250.0000</initialhitpoints>
+    <maxhitpoints>250.0000</maxhitpoints>
+    <los>18.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <unitaitype>Civilian</unitaitype>
+    <trainpoints>60.0000</trainpoints>
+    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
+    <allowedage>0</allowedage>
+    <armor type="Siege" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>Economic</unittype>
+    <unittype>EconomicUnit</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>CountsTowardEconomicScore</unittype>
+    <unittype>ValidIdleVillager</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractWagon</unittype>
+    <unittype>LogicalTypeEasySelectAvoid</unittype>
+    <unittype>CannotConvertHill</unittype>
+    <train row="0" page="6" column="0">RomanianCarpathianPasture</train>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>DeadReplacementWhenDestroyed</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>coveredwagon.tactics</tactics>
+    <protoaction>
+      <name>Build</name>
+      <rate type="RomanianCarpathianPasture">3.000000</rate>
+    </protoaction>
+  </unit>
+  <unit id="6840" name="NatHutsulWarrior">
+    <dbid>10840</dbid>
+    <displaynameid>606321</displaynameid>
+    <editornameid>606422</editornameid>
+    <populationcount>0</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Ranged</formationcategory>
+    <maxvelocity>5.0000</maxvelocity>
+    <maxrunvelocity>7.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\natives\hutsul_axe_thrower\hutsul_axe_thrower.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\hutsulwarrior_icon.png</icon>
+    <portraiticon>resources\art\units\hutsulwarrior_portrait.png</portraiticon>
+    <rollovertextid>606323</rollovertextid>
+    <shortrollovertextid>44370</shortrollovertextid>
+    <initialhitpoints>170.0000</initialhitpoints>
+    <maxhitpoints>170.0000</maxhitpoints>
+    <los>12.0000</los>
+    <projectileprotounit>Arrow</projectileprotounit>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>20.0000</trainpoints>
+    <buildlimit>15</buildlimit>
+    <bounty>10.0000</bounty>
+    <buildbounty>10.0000</buildbounty>
+    <cost resourcetype="Food">60.0000</cost>
+    <cost resourcetype="Wood">40.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Ranged" value="0.1000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>CannotConvertHill</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>Unit</unittype>
+    <unittype>AbstractHeavyInfantry</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractNativeWarrior</unittype>
+    <unittype>AbstractMusketeer</unittype>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <tactics>tomahawk.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>10.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>HandAttack</name>
+      <damage>8.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.600000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyAttack</name>
+      <damage>16.000000</damage>
+      <damagetype>Hand</damagetype>
+      <maxrange>10.000000</maxrange>
+      <rof>3.000000</rof>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.600000</damagebonus>
+      <projectile>Tomahawk</projectile>
     </protoaction>
   </unit>
 </protomods>

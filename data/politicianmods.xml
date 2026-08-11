@@ -965,7 +965,7 @@
   </politicianroyalistdanish>
   <politicianthebravescottish portraitfilename="ui\ingame\politicians\politician_brave_scottish" portraitfilenamewpf="resources/images/icons/politicians/politician_brave_scottish.png">
   </politicianthebravescottish>
-  <politicianmerccontractorscottish portraitfilename="ui\ingame\politicians\politician_gentlemen_pirate" nativeciv="Finnish" techslot="1" portraitfilenamewpf="resources/images/icons/politicians/politician_mercenary_contractor.png">
+  <politicianmerccontractorscottish portraitfilename="ui\ingame\politicians\politician_mercenary_contractor" portraitfilenamewpf="resources/images/icons/politicians/politician_mercenary_contractor.png">
   </politicianmerccontractorscottish>
   <politicianadventurerscottish portraitfilename="ui\ingame\politicians\politician_adventurer" portraitfilenamewpf="resources/images/icons/politicians/politician_adventurer.png">
   </politicianadventurerscottish>
@@ -979,4 +979,18 @@
   </politicianhighlandmarshallscottish>
   <politicianblackdukescottish portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/politician_black_duke.png">
   </politicianblackdukescottish>
+  <politicianmerccontractorromanian portraitfilename="ui\ingame\politicians\politician_mercenary_contractor" portraitfilenamewpf="resources/images/icons/politicians/politician_mercenary_contractor.png">
+  </politicianmerccontractorromanian>
+  <politicianstewardromanian portraitfilename="ui\ingame\politicians\politician_steward_romanian" portraitfilenamewpf="resources/images/icons/politicians/politician_steward_romanian.png">
+  </politicianstewardromanian>
+  <politicianhegumenromanian portraitfilename="ui\ingame\politicians\politician_hegumen_romanian" portraitfilenamewpf="resources/images/icons/politicians/politician_hegumen_romanian.png">
+  </politicianhegumenromanian>
+  <politicianfrontiercaptainromanian portraitfilename="ui\ingame\politicians\politician_frontiercaptain_romanian" portraitfilenamewpf="resources/images/icons/politicians/politician_frontiercaptain_romanian.png">
+  </politicianfrontiercaptainromanian>
+  <politicianimpalerromanian portraitfilename="ui\ingame\politicians\politician_impaler_romanian" portraitfilenamewpf="resources/images/icons/politicians/politician_impaler_romanian.png">
+  </politicianimpalerromanian>
+  <politicianmarksmanromanian portraitfilename="ui\ingame\politicians\politician_marksman" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman.png">
+  </politicianmarksmanromanian>
+  <politicianadventurerromanian portraitfilename="ui\ingame\politicians\politician_adventurer" portraitfilenamewpf="resources/images/icons/politicians/politician_adventurer.png">
+  </politicianadventurerromanian>
 </politicianmods>

@@ -345,5 +345,16 @@
     <modifytype>AutoGatherAbsolute</modifytype>
     <modifyamount>0.25</modifyamount>
   </action>
-  <tactic>Normal<speedmodifier>1.0</speedmodifier><action>RanchGather</action><action>Build</action><action>Gather</action><action>Discover</action><action>NoWork</action><action>CrateGather</action><action>Hunting</action><action>AutoGatherTrade</action><action>AutoGatherXP</action><action>AutoGatherWoodField</action><action>RapaNuiWarChantDamage</action><action>RapaNuiWarChantSpeed</action><action>Socialise</action><action>AutoGatherCoinHunt</action><action>NATAutoGatherCoinAnimal</action><action>NATAutoGatherCoinPlant</action><action priority="100">BuildingAttack</action><action priority="90">ChopAttack</action><action priority="50">SpearAttack</action><action priority="50">BolasAttack</action><action priority="50">BlowgunAttack</action><action priority="50">BlunderbussAttack</action><action priority="25">HandAttack</action><action priority="20">HandAttackCrate</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget></tactic>
+  <action>
+    <name stringid="103432">CarpathianSheepCoinReturn</name>
+    <type>AutoGather</type>
+    <active>1</active>
+    <donotautogatherunlessgatheringtypes>
+      <unittype>CarpathianSheep</unittype>
+    </donotautogatherunlessgatheringtypes>
+    <autogatherscalebygatherrate>1</autogatherscalebygatherrate>
+    <persistent>1</persistent>
+    <rate type="Gold">0.500000</rate>
+  </action>
+  <tactic>Normal<speedmodifier>1.0</speedmodifier><action>RanchGather</action><action>CarpathianSheepCoinReturn</action><action>Build</action><action>Gather</action><action>Discover</action><action>NoWork</action><action>CrateGather</action><action>Hunting</action><action>AutoGatherTrade</action><action>AutoGatherXP</action><action>AutoGatherWoodField</action><action>RapaNuiWarChantDamage</action><action>RapaNuiWarChantSpeed</action><action>Socialise</action><action>AutoGatherCoinHunt</action><action>NATAutoGatherCoinAnimal</action><action>NATAutoGatherCoinPlant</action><action priority="100">BuildingAttack</action><action priority="90">ChopAttack</action><action priority="50">SpearAttack</action><action priority="50">BolasAttack</action><action priority="50">BlowgunAttack</action><action priority="50">BlunderbussAttack</action><action priority="25">HandAttack</action><action priority="20">HandAttackCrate</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget></tactic>
 </tactics>

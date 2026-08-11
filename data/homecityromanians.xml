@@ -4,7 +4,7 @@
   <heroname>$$91503$$</heroname>
   <gatherpointunit>HomeCityGatherFlag</gatherpointunit>
   <visual>romanians\romanians_homecity.xml</visual>
-  <watervisual>romanians\romanians_homecity_water.xml</watervisual>
+  <watervisual>russian\russian_homecity_water.xml</watervisual>
   <backgroundvisual>romanians\romanians_background.xml</backgroundvisual>
   <pathdata>russian\pathable_area_object.gr2</pathdata>
   <camera>russian\russian_homecity_camera.cam</camera>
@@ -12,7 +12,7 @@
   <transportroundtriptime>1</transportroundtriptime>
   <transportactivationtime>0</transportactivationtime>
   <level>1</level>
-	<lightset>Lakota_sunrise</lightset>
+  <lightset>Lakota_sunrise</lightset>
   <watertype>Lisbon</watertype>
   <levelmodifier>0.45</levelmodifier>
   <numpropunlocksearned>0</numpropunlocksearned>
@@ -40,7 +40,7 @@
   </coffers>
   <cards>
     <card>
-      <name>HCCaucasiansShipPeasants1</name>
+      <name>HCShipSettlers1</name>
       <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -49,40 +49,54 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCaucasiansShipPeasants3</name>
+      <name>HCShipSettlers3</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipSettlers2</prereqtech>
       <age>0</age>
       <displayunitcount>3</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCaucasiansShipPeasants2</name>
+      <name>HCShipSettlers2</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipSettlers1</prereqtech>
       <age>1</age>
       <displayunitcount>4</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCaucasiansShipPeasants5</name>
+      <name>HCShipSettlers4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipSettlers3</prereqtech>
+      <age>1</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipSettlers5</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipSettlers4</prereqtech>
       <age>2</age>
       <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCaucasiansShipPeasants4</name>
+      <name>HCRomaniansEvilEye</name>
       <maxcount>1</maxcount>
-      <level>10</level>
+      <level>40</level>
       <prereqtech>-1</prereqtech>
-      <age>1</age>
-      <displayunitcount>5</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCRomaniansWarBears</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
     </card>
     <card>
       <name>HCShipFoodCrates1</name>
@@ -228,7 +242,7 @@
       <displayunitcount>1000</displayunitcount>
     </card>
     <card>
-      <name>HCShipSheep1</name>
+      <name>HCRomaniansShipCarpathianSheep1</name>
       <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -237,19 +251,19 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipSheep2</name>
+      <name>HCRomaniansShipCarpathianSheep2</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>HCShipSheep1</prereqtech>
+      <prereqtech>HCRomaniansShipCarpathianSheep1</prereqtech>
       <age>2</age>
       <displayunitcount>16</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipSheep3</name>
+      <name>HCRomaniansShipCarpathianSheep3</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>HCShipSheep2</prereqtech>
+      <prereqtech>HCRomaniansShipCarpathianSheep2</prereqtech>
       <age>2</age>
       <displayunitcount>20</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
@@ -258,7 +272,7 @@
       <name>HCShipCows</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>HCShipSheep1</prereqtech>
+      <prereqtech>HCRomaniansShipCarpathianSheep1</prereqtech>
       <age>1</age>
       <displayunitcount>7</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
@@ -271,6 +285,37 @@
       <age>2</age>
       <displayunitcount>1</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipSurgeons</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCXPShipSurgeons2</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipSurgeons</prereqtech>
+      <age>1</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCXPMasterSurgeons</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipSurgeons</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCExplorerRomanian</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
     </card>
     <card>
       <name>HCShipBalloons</name>
@@ -287,35 +332,7 @@
       <age>3</age>
     </card>
     <card>
-      <name>HCGeorgiansGenerosity</name>
-      <maxcount>1</maxcount>
-      <level>40</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCGeorgiansLeadTheCharge</name>
-      <maxcount>1</maxcount>
-      <level>40</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCCaucasiansRoyalFunding</name>
-      <maxcount>1</maxcount>
-      <level>40</level>
-      <prereqtech>-1</prereqtech>
-      <age>0</age>
-    </card>
-    <card>
-      <name>HCGeorgiansPartisanWars</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-    </card>
-    <card>
-      <name>HCGeorgiansShipKartlianSpearmen1</name>
+      <name>HCRomaniansShipLefegii1</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -324,7 +341,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipKartlianSpearmen2</name>
+      <name>HCRomaniansShipLefegii2</name>
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
@@ -333,7 +350,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipKartlianSpearmen3</name>
+      <name>HCRomaniansShipLefegii3</name>
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
@@ -342,7 +359,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipKartlianSpearmen4</name>
+      <name>HCRomaniansShipLefegii4</name>
       <maxcount>1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
@@ -351,7 +368,62 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipGeorgianJavelineers1</name>
+      <name>HCRomaniansViteji</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCShipCrossbowmen1</name>
+      <maxcount>1</maxcount>
+      <age>1</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCrossbowmen2</name>
+      <maxcount>-1</maxcount>
+      <age>2</age>
+      <displayunitcount>10</displayunitcount>
+    </card>
+    <card>
+      <name>HCShipCrossbowmen4</name>
+      <maxcount>1</maxcount>
+      <age>2</age>
+      <displayunitcount>12</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCrossbowmen5</name>
+      <maxcount>1</maxcount>
+      <age>3</age>
+      <displayunitcount>20</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCrossbowmen3</name>
+      <maxcount>1</maxcount>
+      <age>3</age>
+      <displayunitcount>24</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCImprovedCrossbows</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCRomaniansGambesons</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCRomaniansShipVanators1</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -360,41 +432,59 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipGeorgianJavelineers2</name>
+      <name>HCRomaniansShipVanators2</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCRomaniansShipVanators1</prereqtech>
       <age>2</age>
       <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipGeorgianJavelineers3</name>
+      <name>HCRomaniansShipVanators3</name>
       <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <level>10</level>
+      <prereqtech>HCRomaniansShipVanators2</prereqtech>
+      <age>3</age>
+      <displayunitcount>14</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCRomaniansShipVanatorsRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>10</level>
+      <prereqtech>HCRomaniansShipVanators3</prereqtech>
+      <age>3</age>
+      <displayunitcount>10</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCRomaniansShipVanators4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCRomaniansShipVanators3</prereqtech>
       <age>2</age>
       <displayunitcount>9</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipGeorgianJavelineers4</name>
+      <name>HCRomaniansShipVanators5</name>
       <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <level>25</level>
+      <prereqtech>HCRomaniansShipVanators4</prereqtech>
       <age>3</age>
       <displayunitcount>16</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansFortressGuards</name>
+      <name>HCRomaniansPeactimeHunters</name>
       <maxcount>1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
-      <age>2</age>
+      <age>1</age>
     </card>
     <card>
-      <name>HCGeorgiansShipTadzreuliSoldiers1</name>
+      <name>HCShipHalberdiers1</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -403,25 +493,25 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipTadzreuliSoldiers2</name>
+      <name>HCShipHalberdiers3</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipHalberdiers2</prereqtech>
       <age>2</age>
       <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipTadzreuliSoldiers3</name>
+      <name>HCShipHalberdiers2</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipHalberdiers1</prereqtech>
       <age>3</age>
       <displayunitcount>10</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipTadzreuliSoldiers4</name>
+      <name>HCShipHalberdiers4</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -430,114 +520,82 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipTadzreuliSoldiers5</name>
+      <name>HCShipHalberdiers5</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipHalberdiers4</prereqtech>
       <age>3</age>
       <displayunitcount>13</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansApostholicKnights</name>
+      <name>HCRomaniansFustasi</name>
       <maxcount>1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
-      <name>HCGeorgiansShipKhevsurs1</name>
+      <name>HCShipSkirmishers1</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>7</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipSkirmishers2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipSkirmishers1</prereqtech>
+      <age>3</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipSkirmishers3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipSkirmishers2</prereqtech>
       <age>2</age>
       <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipKhevsurs2</name>
+      <name>HCShipSkirmishers4</name>
       <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>9</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCGeorgiansShipKhevsurs3</name>
-      <maxcount>-1</maxcount>
       <level>10</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipSkirmishers3</prereqtech>
       <age>3</age>
-      <displayunitcount>10</displayunitcount>
+      <displayunitcount>12</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipKhevsurs4</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>16</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCGeorgiansDavitiuri</name>
+      <name>HCShipSkirmishers5</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>HCAotWInfantryDamage</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCAotWInfantryHitpoints</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCAotWInfantryCombat</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCAotWInfantryHitpoints</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>HCCaucasiansShipMountaineers1</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>6</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCCaucasiansShipMountaineers2</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipSkirmishers4</prereqtech>
       <age>3</age>
-      <displayunitcount>7</displayunitcount>
+      <displayunitcount>14</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
+	<card>
+	  <name>HCAotWRangedInfantryHitpoints</name>
+	  <maxcount>1</maxcount>
+	  <level>10</level>
+	  <prereqtech>-1</prereqtech>
+	  <age>1</age>
+	</card>
+	<card>
+	  <name>HCAotWRangedInfantryCombat</name>
+	  <maxcount>1</maxcount>
+	  <level>25</level>
+	  <prereqtech>-1</prereqtech>
+      <age>2</age>
+	</card>
     <card>
-      <name>HCCaucasiansShipMountaineers3</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>9</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCGeorgiansShipMonaspas1</name>
+      <name>HCRomaniansShipBoyars1</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -546,50 +604,85 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipMonaspas2</name>
+      <name>HCRomaniansShipBoyars2</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCRomaniansShipBoyars1</prereqtech>
       <age>2</age>
       <displayunitcount>4</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipMonaspas3</name>
+      <name>HCRomaniansShipBoyars3</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>5</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCGeorgiansShipMonaspas4</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCRomaniansShipBoyars2</prereqtech>
       <age>3</age>
       <displayunitcount>7</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipMonaspas5</name>
+      <name>HCRomaniansShipBoyars4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCRomaniansShipBoyars3</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCRomaniansShipBoyars5</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCRomaniansShipBoyars4</prereqtech>
       <age>3</age>
       <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansLessors</name>
+      <name>HCRomaniansYatagans</name>
       <maxcount>1</maxcount>
-      <level>25</level>
+      <level>0</level>
       <prereqtech>-1</prereqtech>
-      <age>3</age>
+      <age>2</age>
     </card>
     <card>
-      <name>HCGeorgiansShipAznauriCavalry1</name>
+      <name>HCXPShipCavArchersRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipCavArchers3</prereqtech>
+      <age>3</age>
+      <displayunitcount>7</displayunitcount>
+    </card>
+    <card>
+      <name>HCShipCavArchers1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCavArchers2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipCavArchers1</prereqtech>
+      <age>3</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipCavArchers3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipCavArchers2</prereqtech>
+      <age>3</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipDragoons1</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -598,31 +691,38 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipAznauriCavalry2</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>5</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCGeorgiansShipAznauriCavalry3</name>
+      <name>HCShipDragoons2</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipDragoons1</prereqtech>
       <age>3</age>
       <displayunitcount>6</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGeorgiansShipAznauriCavalry4</name>
+      <name>HCShipDragoons3</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCShipDragoons2</prereqtech>
+      <age>2</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipDragoons4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipDragoons3</prereqtech>
       <age>3</age>
       <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCRomaniansCalarasiHorsemen</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCXPCavalryHitpointsSioux</prereqtech>
+      <age>2</age>
     </card>
     <card>
       <name>HCXPCavalryDamageSioux</name>
@@ -632,11 +732,31 @@
       <age>1</age>
     </card>
     <card>
-      <name>HCXPCavalryCombatSioux</name>
+      <name>HCShipGrenadiers2</name>
       <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCXPCavalryHitpointsSioux</prereqtech>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>7</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipGrenadiers4</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCShipGrenadiers3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
       <age>2</age>
+      <displayunitcount>6</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>HCShipFalconets1</name>
@@ -684,31 +804,62 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCXPShipCulverins2</name>
+      <name>HCRomaniansSiegeOfSvishtov</name>
       <maxcount>1</maxcount>
       <level>40</level>
       <prereqtech>-1</prereqtech>
       <age>3</age>
       <displayunitcount>4</displayunitcount>
+    </card>
+    <card>
+      <name>HCAdvancedArtillery</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCRomaniansShipMuleArtillery1</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <age>3</age>
+      <displayunitcount>4</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCXPShipHorseArtillery2</name>
+      <name>HCRomaniansShipMuleArtillery2</name>
       <maxcount>1</maxcount>
-      <level>40</level>
+      <level>0</level>
+      <age>5</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCRomaniansBronzeCannonFoundry</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCShipMortars2</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCShipMortars1</prereqtech>
       <age>3</age>
       <displayunitcount>3</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCXPShipHorseArtillery1</name>
+      <name>HCShipMortars3</name>
       <maxcount>1</maxcount>
-      <level>0</level>
+      <level>10</level>
+      <prereqtech>HCShipMortars1</prereqtech>
       <age>3</age>
-      <displayunitcount>2</displayunitcount>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipTrebuchets1</name>
+      <name>HCShipMortars1</name>
       <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -717,28 +868,10 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipTrebuchets2</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>3</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCShipTrebuchets3</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>4</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCShipTrebuchetsTeam</name>
+      <name>HCXPShipMortarsTeam</name>
       <maxcount>1</maxcount>
       <level>40</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>DEHCShipPapalBombards</prereqtech>
       <age>3</age>
       <displayunitcount>2</displayunitcount>
     </card>
@@ -771,60 +904,32 @@
       <age>3</age>
     </card>
     <card>
-      <name>HCGeorgiansBagrationiLegacy</name>
+      <name>HCRoyalDecreeRomanians</name>
       <maxcount>1</maxcount>
-      <level>10</level>
+      <level>0</level>
       <prereqtech>-1</prereqtech>
-      <age>0</age>
+      <age>1</age>
     </card>
     <card>
-      <name>HCGeorgiansGoldenAge</name>
+      <name>HCRomaniansOastaeCaeMare</name>
       <maxcount>1</maxcount>
-      <level>10</level>
+      <level>0</level>
       <prereqtech>-1</prereqtech>
-      <age>3</age>
+      <age>2</age>
     </card>
     <card>
       <name>HCColonialMilitia</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCFrontierDefenses</prereqtech>
       <age>0</age>
     </card>
     <card>
       <name>HCPioneers</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>HCColonialMilitia</prereqtech>
+      <prereqtech>HCFrontierDefenses</prereqtech>
       <age>0</age>
-    </card>
-    <card>
-      <name>HCImprovedBuildings</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-    </card>
-    <card>
-      <name>HCGeorgiansCatholicos</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>HCGeorgiansSvetitskhoveliCathedral</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCCaucasusFrontlineGarrisons</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
     </card>
     <card>
       <name>HCFrontierDefenses</name>
@@ -843,10 +948,49 @@
       <displayunitcount>3</displayunitcount>
     </card>
     <card>
+      <name>HCImprovedBuildings</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCPioneers</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCRomaniansCarpathianAllies</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCRomaniansCarpathianMountainPasses</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCRomaniansBorderFortress</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>2</displayunitcount>
+    </card>
+    <card>
+      <name>HCRomaniansCastrametation</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
       <name>DEHCExtensiveFortificationsEuropean</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>HCUnlockFort</prereqtech>
+      <prereqtech>-2</prereqtech>
       <age>1</age>
     </card>
     <card>
@@ -862,26 +1006,11 @@
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
-      <bindtotech>HCRidingSchool</bindtotech>
     </card>
     <card>
       <name>HCEngineeringSchool</name>
       <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCRoyalDecreeGeorgians</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCGeorgiansReconquista</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
+      <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
     </card>
@@ -896,7 +1025,7 @@
       <name>HCAdvancedArsenal</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCColonialMilitia</prereqtech>
       <age>1</age>
     </card>
     <card>
@@ -947,13 +1076,6 @@
       <displayunitcount>1</displayunitcount>
     </card>
     <card>
-      <name>HCXPRanching</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>0</age>
-    </card>
-    <card>
       <name>HCXPShipSpies1</name>
       <maxcount>1</maxcount>
       <level>0</level>
@@ -976,7 +1098,28 @@
       <maxcount>1</maxcount>
       <level>40</level>
       <prereqtech>-1</prereqtech>
-      <age>2</age>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCRomaniansDrabardi</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
+      <name>HCRomaniansUrsari</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+	<card>
+      <name>HCXPWhaleOil</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
     </card>
     <card>
       <name>HCFishMarket</name>
@@ -1000,6 +1143,21 @@
       <age>0</age>
     </card>
     <card>
+      <name>HCXPCapitalism</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCTextileMills</prereqtech>
+      <age>0</age>
+      <bindtotech>HCXPCapitalism</bindtotech>
+    </card>
+    <card>
+      <name>HCXPDistributivism</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCExoticHardwoods</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
       <name>HCSawmills</name>
       <maxcount>1</maxcount>
       <level>10</level>
@@ -1014,13 +1172,6 @@
       <age>0</age>
     </card>
     <card>
-      <name>HCXPDistributivism</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCExoticHardwoods</prereqtech>
-      <age>0</age>
-    </card>
-    <card>
       <name>HCSilversmith</name>
       <maxcount>1</maxcount>
       <level>10</level>
@@ -1032,13 +1183,6 @@
       <maxcount>1</maxcount>
       <level>25</level>
       <prereqtech>HCSilversmith</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>HCGeorgiansSupra</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
@@ -1132,8 +1276,9 @@
       <prereqtech>HCStonemasons</prereqtech>
       <age>0</age>
     </card>
+
     <card>
-      <name>HCShipCaravels1</name>
+      <name>HCShipGalleys1</name>
       <maxcount>-1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -1142,29 +1287,54 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipCaravels2</name>
+      <name>HCShipGalleys2</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>HCShipCaravels1</prereqtech>
+      <prereqtech>HCShipGalleys1</prereqtech>
       <age>1</age>
       <displayunitcount>2</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipGalleons</name>
+      <name>HCShipGalleys3</name>
       <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>HCShipCaravels1</prereqtech>
-      <age>1</age>
-      <displayunitcount>1</displayunitcount>
+      <level>10</level>
+      <prereqtech>HCShipGalleys2</prereqtech>
+      <age>2</age>
+      <displayunitcount>3</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCCoastalDefensesTeam</name>
+      <name>HCRomaniansDanubianFlotilla</name>
+      <maxcount>-1</maxcount>
+      <level>40</level>
+      <prereqtech>HCShipGalleys3</prereqtech>
+      <age>3</age>
+      <displayunitcount>3</displayunitcount>
+    </card>
+    <card>
+      <name>HCRomaniansDanubianPrincipalities</name>
       <maxcount>1</maxcount>
-      <level>10</level>
+      <level>40</level>
       <prereqtech>-1</prereqtech>
-      <age>0</age>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCXPOffshoreSupport</name>
+      <maxcount>1</maxcount>
+      <level>40</level>
+      <prereqtech>HCShipOttomanAssaultFleet</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCShipGalleons</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCShipGalleys1</prereqtech>
+      <age>1</age>
+      <displayunitcount>1</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>HCShipFrigates</name>
@@ -1176,27 +1346,11 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCShipBalticFleet</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCShipFrigates</prereqtech>
-      <age>3</age>
-      <displayunitcount>2</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
       <name>HCNavalCombat</name>
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>HCShipFrigates</prereqtech>
       <age>1</age>
-    </card>
-    <card>
-      <name>HCNavalGunners</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCAdmirality</prereqtech>
-      <age>2</age>
     </card>
     <card>
       <name>HCShipMonitors</name>
@@ -1211,7 +1365,7 @@
       <name>HCXPShipMonitorsTeam</name>
       <maxcount>1</maxcount>
       <level>40</level>
-      <prereqtech>HCShipMonitors</prereqtech>
+      <prereqtech>HCNavalCombat</prereqtech>
       <age>3</age>
       <displayunitcount>1</displayunitcount>
     </card>
@@ -1223,47 +1377,36 @@
       <age>1</age>
     </card>
     <card>
-      <name>HCMercsHolyRoman</name>
-      <maxcount>-1</maxcount>
+      <name>HCCoastalDefensesTeam</name>
+      <maxcount>1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>16</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
+      <age>0</age>
     </card>
     <card>
-      <name>HCMercsHighland</name>
+      <name>HCMercsMediterranean</name>
       <maxcount>-1</maxcount>
       <level>25</level>
-      <prereqtech>HCMercsHighlanders</prereqtech>
+      <prereqtech>DEHCShipBerberAllies2Ottoman</prereqtech>
       <age>3</age>
-      <displayunitcount>18</displayunitcount>
+      <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCMercsHackapells</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>HCMercsHighlanders</prereqtech>
-      <age>2</age>
-      <displayunitcount>6</displayunitcount>
+      <name>DEHCMercsOttoman</name>
+      <maxcount>-1</maxcount>
+      <level>25</level>
+      <prereqtech>DEHCShipBerberAllies2Ottoman</prereqtech>
+      <age>3</age>
+      <displayunitcount>13</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCMercsHighlanders</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>9</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCMercsManchu</name>
+      <name>HCAotWMercsCossackDaredevils</name>
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
-      <age>2</age>
+      <age>3</age>
       <displayunitcount>9</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
@@ -1271,129 +1414,52 @@
       <name>DEHCMercsPandours</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>HCMercsManchu</prereqtech>
-      <age>2</age>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
       <displayunitcount>11</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCMercsGiantGrenadiers</name>
+      <name>HCAotWMercsHajduks</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>10</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCMercsStradiots</name>
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
-      <displayunitcount>8</displayunitcount>
+      <displayunitcount>6</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCXPMercsGreatCannon</name>
+      <name>DEHCMercsBosniaks</name>
       <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCMercenaryLoyalty</prereqtech>
-      <age>3</age>
-      <displayunitcount>3</displayunitcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>6</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCXPMercsCorsairsRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>40</level>
+      <prereqtech>DEHCShipBerberAllies2Ottoman</prereqtech>
+      <age>3</age>
+      <displayunitcount>15</displayunitcount>
     </card>
     <card>
       <name>HCMercenaryLoyalty</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>-1</prereqtech>
+      <prereqtech>HCMercsStradiots</prereqtech>
       <age>2</age>
-    </card>
-    <card>
-      <name>DEHCTheaters</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCAotWMercsCossackDaredevils</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>9</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWAlanAllies1</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-      <displayunitcount>8</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWAlanAllies2</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>18</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWAlanAlliesRepeat</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>13</displayunitcount>
-    </card>
-    <card>
-      <name>HCAotWKhazarAllies1</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-      <displayunitcount>8</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWKhazarAllies2</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>18</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWKhazarAlliesRepeat</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>13</displayunitcount>
-    </card>
-    <card>
-      <name>HCAotWTatarAllies1</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-      <displayunitcount>8</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWTatarAllies2</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>18</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCAotWTatarAlliesRepeat</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>13</displayunitcount>
     </card>
     <card>
       <name>HCPrivateers</name>
@@ -1414,12 +1480,20 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCPrivateersTeam</name>
+      <name>DEHCShipMercXebecOttoman</name>
       <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCPrivateers2</prereqtech>
+      <level>10</level>
+      <prereqtech>HCPrivateers</prereqtech>
       <age>3</age>
       <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>DEHCTheaters</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
     </card>
     <card>
       <name>DEHCShipBattleshipRepeat</name>
@@ -1430,254 +1504,30 @@
       <displayunitcount>1</displayunitcount>
     </card>
     <card>
-      <name>DEHCCronstedtReforms</name>
+      <name>HCHutsulAllies1</name>
       <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-    </card>
-    <card>
-      <name>DEHCSveaLifeguard</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-    </card>
-    <card>
-      <name>DEHCBarrage</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-    </card>
-    <card>
-      <name>DEHCShipFishCrate</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>0</age>
-      <displayunitcount>2</displayunitcount>
-    </card>
-    <card>
-      <name>DEHCHakkapelitMarch</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
+      <level>10</level>
+      <prereqtech>HCXPIroquoisTuscaroraSupport</prereqtech>
       <age>1</age>
+      <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCTrampleTactics</name>
+      <name>HCHutsulAllies2</name>
       <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>HCREVShipGatlingGuns</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>4</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>HCREVShipColonialMilitia</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>16</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>HCREVShipIronclads</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>2</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>HCREVShipFortWagon</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>1</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVCattleDelivery</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>1</age>
-      <displayunitcount>10</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVCowboys</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>1</age>
-      <displayunitcount>20</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVVolunteers</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>1</age>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVCitizenship</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>6</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVConscription</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>1</age>
-      <displayunitcount>16</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVNativeAllies</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>3</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVShipFoodCrates</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>1</age>
-      <displayunitcount>1600</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVShipCoinCrates</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>1</age>
-      <displayunitcount>1600</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVTreeSpawn</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
+      <level>25</level>
+      <prereqtech>HCHutsulAllies1</prereqtech>
       <age>3</age>
-      <revoltcard>
-      </revoltcard>
+      <displayunitcount>22</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCREVShipBlockhouses</name>
+      <name>HCHutsulAlliesRepeat</name>
       <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>5</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVShipElk</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
+      <level>40</level>
+      <prereqtech>HCHutsulAllies2</prereqtech>
       <age>3</age>
-      <displayunitcount>15</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVShipCopperMines</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>3</age>
-      <displayunitcount>4</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVBlackberries</name>
-      <maxcount>2</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <bindtotech>DEHCBlackberries</bindtotech>
-      <age>3</age>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVShipHakkapelits</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>8</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVShipBalticFleet</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>2</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVTurkuAcademy</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <displayunitcount>5</displayunitcount>
-      <revoltcard>
-      </revoltcard>
-    </card>
-    <card>
-      <name>DEHCREVNothernWilderness</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>XPRevolution</prereqtech>
-      <age>2</age>
-      <revoltcard>
-      </revoltcard>
+      <displayunitcount>13</displayunitcount>
     </card>
   </cards>
   <decks>
@@ -1782,19 +1632,19 @@
     </revoltdeck>
   </decks>
   <building>
-    <name>Mansion</name>
+    <name>Estate</name>
     <visual>
-	  <file>german\german_tradecenter.xml</file>
-	  <bone>bone_market</bone>
+      <file>russian\russian estate.xml</file>
+      <bone>bone_estate</bone>
     </visual>
     <uix>150</uix>
     <uiy>200</uiy>
-	<camera>russian\russian_homecity_market_camera.cam</camera>
-	<widescreencamera>russian\russian_homecity_market_widescreencamera.cam</widescreencamera>
+    <camera>russian\russian_homecity_estate_camera.cam</camera>
+    <widescreencamera>russian\russian_homecity_estate_camera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
-    <portrait>homecity\buildings_west\market_icon</portrait>
-    <displaynamestringid>28993</displaynamestringid>
-    <rolloverstringid>28994</rolloverstringid>
+    <portrait>homecity\buildings_west\estate_icon</portrait>
+    <displaynamestringid>24968</displaynamestringid>
+    <rolloverstringid>25537</rolloverstringid>
     <obtainabletechs>
     </obtainabletechs>
     <activetechs>
@@ -1814,18 +1664,18 @@
     </visual>
     <uix>250</uix>
     <uiy>375</uiy>
-    <camera>ethiopia\ethiopia_homecity_camera.cam</camera>
-    <widescreencamera>ethiopia\ethiopia_homecity_widescreencamera.cam</widescreencamera>
+    <camera>russian\russian_homecity_market_camera.cam</camera>
+    <widescreencamera>russian\russian_homecity_market_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\market_icon</portrait>
     <displaynamestringid>24970</displaynamestringid>
     <rolloverstringid>25536</rolloverstringid>
     <obtainabletechs>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants1</tech>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants2</tech>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants3</tech>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants4</tech>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants5</tech>
+      <tech x="0.5" y="2.0">HCShipSettlers1</tech>
+      <tech x="0.8" y="1.0">HCShipSettlers2</tech>
+      <tech x="0.8" y="1.0">HCShipSettlers3</tech>
+      <tech x="0.8" y="1.0">HCShipSettlers4</tech>
+      <tech x="0.8" y="1.0">HCShipSettlers5</tech>
       <tech x="1.0" y="1.0">HCShipFoodCrates1</tech>
       <tech x="1.7" y="1.0">HCShipWoodCrates1</tech>
       <tech x="2.4" y="1.0">HCShipCoinCrates1</tech>
@@ -1842,23 +1692,26 @@
       <tech x="1.7" y="5.0">HCShipWoodCrates5</tech>
       <tech x="2.4" y="5.0">HCShipCoinCrates5</tech>
       <tech x="1.7" y="5.0">DEHCREVMXShipWoodCrates4</tech>
-      <tech x="4.0" y="1.0">HCShipSheep1</tech>
-      <tech x="3.7" y="2.0">HCShipSheep2</tech>
-      <tech x="3.7" y="3.0">HCShipSheep3</tech>
+      <tech x="4.0" y="1.0">HCRomaniansShipCarpathianSheep1</tech>
+      <tech x="3.7" y="2.0">HCRomaniansShipCarpathianSheep2</tech>
+      <tech x="3.7" y="3.0">HCRomaniansShipCarpathianSheep3</tech>
       <tech x="4.4" y="2.0">HCShipCows</tech>
+      <tech x="7.0" y="7.0">HCRomaniansEvilEye</tech>
       <tech x="5.7" y="1.0">HCShipCoveredWagons</tech>
+      <tech x="5.6" y="3.0">HCShipSurgeons</tech>
+      <tech x="5.2" y="4.0">HCXPShipSurgeons2</tech>
+      <tech x="6.0" y="4.0">HCXPMasterSurgeons</tech>
+      <tech x="7.0" y="7.0">HCExplorerRomanian</tech>
+      <tech x="7.0" y="7.0">HCRomaniansWarBears</tech>
       <tech x="7.0" y="7.0">HCXPAdvancedBalloon</tech>
       <tech x="7.0" y="7.0">HCShipBalloons</tech>
-      <tech x="7.0" y="7.0">HCGeorgiansGenerosity</tech>
-      <tech x="7.0" y="7.0">HCGeorgiansLeadTheCharge</tech>
-      <tech x="7.0" y="7.0">HCCaucasiansRoyalFunding</tech>
     </obtainabletechs>
     <activetechs>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants1</tech>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants2</tech>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants3</tech>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants4</tech>
-      <tech x="1.0" y="1.0">HCCaucasiansShipPeasants5</tech>
+      <tech x="0.5" y="2.0">HCShipSettlers1</tech>
+      <tech x="0.8" y="1.0">HCShipSettlers2</tech>
+      <tech x="0.8" y="1.0">HCShipSettlers3</tech>
+      <tech x="0.8" y="1.0">HCShipSettlers4</tech>
+      <tech x="0.8" y="1.0">HCShipSettlers5</tech>
       <tech x="1.0" y="1.0">HCShipFoodCrates1</tech>
       <tech x="1.7" y="1.0">HCShipWoodCrates1</tech>
       <tech x="2.4" y="1.0">HCShipCoinCrates1</tech>
@@ -1875,16 +1728,19 @@
       <tech x="1.7" y="5.0">HCShipWoodCrates5</tech>
       <tech x="2.4" y="5.0">HCShipCoinCrates5</tech>
       <tech x="1.7" y="5.0">DEHCREVMXShipWoodCrates4</tech>
-      <tech x="4.0" y="1.0">HCShipSheep1</tech>
-      <tech x="3.7" y="2.0">HCShipSheep2</tech>
-      <tech x="3.7" y="3.0">HCShipSheep3</tech>
+      <tech x="4.0" y="1.0">HCRomaniansShipCarpathianSheep1</tech>
+      <tech x="3.7" y="2.0">HCRomaniansShipCarpathianSheep2</tech>
+      <tech x="3.7" y="3.0">HCRomaniansShipCarpathianSheep3</tech>
       <tech x="4.4" y="2.0">HCShipCows</tech>
+      <tech x="7.0" y="7.0">HCRomaniansEvilEye</tech>
       <tech x="5.7" y="1.0">HCShipCoveredWagons</tech>
+      <tech x="5.6" y="3.0">HCShipSurgeons</tech>
+      <tech x="5.2" y="4.0">HCXPShipSurgeons2</tech>
+      <tech x="6.0" y="4.0">HCXPMasterSurgeons</tech>
+      <tech x="7.0" y="7.0">HCExplorerRomanian</tech>
+      <tech x="7.0" y="7.0">HCRomaniansWarBears</tech>
       <tech x="7.0" y="7.0">HCXPAdvancedBalloon</tech>
       <tech x="7.0" y="7.0">HCShipBalloons</tech>
-      <tech x="7.0" y="7.0">HCGeorgiansGenerosity</tech>
-      <tech x="7.0" y="7.0">HCGeorgiansLeadTheCharge</tech>
-      <tech x="7.0" y="7.0">HCCaucasiansRoyalFunding</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -1907,110 +1763,138 @@
     <displaynamestringid>24965</displaynamestringid>
     <rolloverstringid>25533</rolloverstringid>
     <obtainabletechs>
-      <tech x="0.5" y="1.0">HCGeorgiansPartisanWars</tech>
-      <tech x="0.5" y="1.0">HCGeorgiansShipKartlianSpearmen1</tech>
-      <tech x="0.5" y="2.0">HCGeorgiansShipKartlianSpearmen2</tech>
-      <tech x="0.5" y="3.0">HCGeorgiansShipKartlianSpearmen3</tech>
-      <tech x="0.5" y="4.0">HCGeorgiansShipKartlianSpearmen4</tech>
-      <tech x="2.5" y="1.0">HCGeorgiansShipGeorgianJavelineers1</tech>
-      <tech x="2.5" y="2.0">HCGeorgiansShipGeorgianJavelineers2</tech>
-      <tech x="2.5" y="3.0">HCGeorgiansShipGeorgianJavelineers3</tech>
-      <tech x="2.5" y="4.0">HCGeorgiansShipGeorgianJavelineers4</tech>
-      <tech x="2.5" y="4.0">HCGeorgiansFortressGuards</tech>
-      <tech x="3.0" y="1.0">HCGeorgiansShipTadzreuliSoldiers1</tech>
-      <tech x="3.0" y="2.0">HCGeorgiansShipTadzreuliSoldiers2</tech>
-      <tech x="3.0" y="3.0">HCGeorgiansShipTadzreuliSoldiers3</tech>
-      <tech x="3.0" y="4.0">HCGeorgiansShipTadzreuliSoldiers4</tech>
-      <tech x="3.0" y="5.0">HCGeorgiansShipTadzreuliSoldiers5</tech>
-      <tech x="2.5" y="4.0">HCGeorgiansApostholicKnights</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansShipKhevsurs1</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansShipKhevsurs2</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansShipKhevsurs3</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansShipKhevsurs4</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansDavitiuri</tech>
-      <tech x="3.0" y="6.0">HCAotWInfantryDamage</tech>
-      <tech x="3.0" y="6.0">HCAotWInfantryHitpoints</tech>
-      <tech x="3.0" y="6.0">HCAotWInfantryCombat</tech>
-      <tech x="0.0" y="3.0">HCCaucasiansShipMountaineers1</tech>
-      <tech x="0.0" y="3.0">HCCaucasiansShipMountaineers2</tech>
-      <tech x="4.0" y="1.0">HCCaucasiansShipMountaineers3</tech>
-      <tech x="4.0" y="2.0">HCGeorgiansShipMonaspas1</tech>
-      <tech x="4.0" y="3.0">HCGeorgiansShipMonaspas2</tech>
-      <tech x="4.0" y="4.0">HCGeorgiansShipMonaspas3</tech>
-      <tech x="5.0" y="1.0">HCGeorgiansShipMonaspas4</tech>
-      <tech x="5.0" y="2.0">HCGeorgiansShipMonaspas5</tech>
-      <tech x="5.0" y="2.0">HCGeorgiansLessors</tech>
-      <tech x="5.0" y="3.0">HCGeorgiansShipAznauriCavalry1</tech>
-      <tech x="5.0" y="4.0">HCGeorgiansShipAznauriCavalry2</tech>
-      <tech x="6.7" y="1.0">HCGeorgiansShipAznauriCavalry3</tech>
-      <tech x="6.7" y="2.0">HCGeorgiansShipAznauriCavalry4</tech>
-      <tech x="6.7" y="3.0">HCXPCavalryDamageSioux</tech>
-      <tech x="6.7" y="4.0">HCXPCavalryCombatSioux</tech>
+      <tech x="0.5" y="1.0">HCRomaniansShipLefegii1</tech>
+      <tech x="0.5" y="1.0">HCRomaniansShipLefegii2</tech>
+      <tech x="0.5" y="2.0">HCRomaniansShipLefegii3</tech>
+      <tech x="0.5" y="3.0">HCRomaniansShipLefegii4</tech>
+      <tech x="7.4" y="6.0">HCRomaniansViteji</tech>
+      <tech x="2.5" y="1.0">HCShipCrossbowmen1</tech>
+      <tech x="2.5" y="2.0">HCShipCrossbowmen2</tech>
+      <tech x="2.5" y="3.0">HCShipCrossbowmen3</tech>
+      <tech x="2.5" y="4.0">HCShipCrossbowmen4</tech>
+      <tech x="2.5" y="5.0">HCShipCrossbowmen5</tech>
+      <tech x="7.4" y="6.0">DEHCImprovedCrossbows</tech>
+      <tech x="7.4" y="6.0">HCRomaniansGambesons</tech>
+      <tech x="2.5" y="4.0">HCRomaniansShipVanators1</tech>
+      <tech x="3.0" y="1.0">HCRomaniansShipVanators2</tech>
+      <tech x="3.0" y="2.0">HCRomaniansShipVanators3</tech>
+      <tech x="3.0" y="3.0">HCRomaniansShipVanators4</tech>
+      <tech x="3.0" y="4.0">HCRomaniansShipVanators5</tech>
+      <tech x="3.0" y="5.0">HCRomaniansShipVanatorsRepeat</tech>
+      <tech x="3.0" y="5.0">HCRomaniansPeactimeHunters</tech>
+      <tech x="3.0" y="1.0">HCShipHalberdiers1</tech>
+      <tech x="3.0" y="2.0">HCShipHalberdiers2</tech>
+      <tech x="3.0" y="3.0">HCShipHalberdiers3</tech>
+      <tech x="3.0" y="4.0">HCShipHalberdiers4</tech>
+      <tech x="3.0" y="5.0">HCShipHalberdiers5</tech>
+      <tech x="7.4" y="6.0">HCRomaniansFustasi</tech>
+      <tech x="3.0" y="6.0">HCShipSkirmishers1</tech>
+      <tech x="3.0" y="6.0">HCShipSkirmishers2</tech>
+      <tech x="3.0" y="6.0">HCShipSkirmishers3</tech>
+      <tech x="3.0" y="6.0">HCShipSkirmishers4</tech>
+      <tech x="0.0" y="3.0">HCShipSkirmishers5</tech>
+      <tech x="7.4" y="6.0">HCAotWRangedInfantryHitpoints</tech>
+      <tech x="7.4" y="6.0">HCAotWRangedInfantryCombat</tech>
+      <tech x="0.0" y="3.0">HCRomaniansShipBoyars1</tech>
+      <tech x="4.0" y="1.0">HCRomaniansShipBoyars2</tech>
+      <tech x="4.0" y="2.0">HCRomaniansShipBoyars3</tech>
+      <tech x="4.0" y="3.0">HCRomaniansShipBoyars4</tech>
+      <tech x="4.0" y="4.0">HCRomaniansShipBoyars5</tech>
+      <tech x="4.0" y="4.0">HCRomaniansYatagans</tech>
+      <tech x="4.0" y="4.0">HCXPShipCavArchersRepeat</tech>
+      <tech x="4.0" y="4.0">HCShipCavArchers1</tech>
+      <tech x="4.0" y="4.0">HCShipCavArchers2</tech>
+      <tech x="4.0" y="4.0">HCShipCavArchers3</tech>
+      <tech x="5.0" y="1.0">HCShipDragoons1</tech>
+      <tech x="5.0" y="2.0">HCShipDragoons2</tech>
+      <tech x="5.0" y="2.0">HCShipDragoons3</tech>
+      <tech x="5.0" y="3.0">HCShipDragoons4</tech>
+      <tech x="7.4" y="6.0">HCXPCavalryDamageSioux</tech>
+      <tech x="7.4" y="6.0">HCRomaniansCalarasiHorsemen</tech>
+      <tech x="6.7" y="2.0">HCShipGrenadiers2</tech>
+      <tech x="6.7" y="3.0">HCShipGrenadiers3</tech>
+      <tech x="6.7" y="4.0">HCShipGrenadiers4</tech>
       <tech x="6.7" y="5.0">HCShipFalconets1</tech>
       <tech x="7.4" y="1.0">HCShipFalconets2</tech>
       <tech x="7.4" y="2.0">HCShipFalconets4</tech>
       <tech x="7.4" y="3.0">HCShipFalconets5</tech>
       <tech x="7.4" y="4.0">HCDEShipCulverins</tech>
-      <tech x="7.4" y="5.0">HCXPShipCulverins2</tech>
-      <tech x="7.4" y="6.0">HCXPShipHorseArtillery2</tech>
-      <tech x="7.4" y="6.0">HCXPShipHorseArtillery1</tech>
-      <tech x="7.4" y="6.0">HCShipTrebuchets1</tech>
-      <tech x="7.4" y="6.0">HCShipTrebuchets2</tech>
-      <tech x="7.4" y="6.0">HCShipTrebuchets3</tech>
-      <tech x="7.4" y="6.0">HCShipTrebuchetsTeam</tech>
+      <tech x="7.4" y="5.0">HCRomaniansSiegeOfSvishtov</tech>
+      <tech x="7.4" y="5.0">HCAdvancedArtillery</tech>
+      <tech x="7.4" y="6.0">HCRomaniansShipMuleArtillery1</tech>
+      <tech x="7.4" y="6.0">HCRomaniansShipMuleArtillery2</tech>
+      <tech x="4.0" y="4.0">HCRomaniansBronzeCannonFoundry</tech>
+      <tech x="7.4" y="6.0">HCShipMortars1</tech>
+      <tech x="7.4" y="6.0">HCShipMortars2</tech>
+      <tech x="7.4" y="6.0">HCShipMortars3</tech>
+      <tech x="7.4" y="6.0">HCXPShipMortarsTeam</tech>
     </obtainabletechs>
     <activetechs>
-      <tech x="0.5" y="1.0">HCGeorgiansPartisanWars</tech>
-      <tech x="0.5" y="1.0">HCGeorgiansShipKartlianSpearmen1</tech>
-      <tech x="0.5" y="2.0">HCGeorgiansShipKartlianSpearmen2</tech>
-      <tech x="0.5" y="3.0">HCGeorgiansShipKartlianSpearmen3</tech>
-      <tech x="0.5" y="4.0">HCGeorgiansShipKartlianSpearmen4</tech>
-      <tech x="2.5" y="1.0">HCGeorgiansShipGeorgianJavelineers1</tech>
-      <tech x="2.5" y="2.0">HCGeorgiansShipGeorgianJavelineers2</tech>
-      <tech x="2.5" y="3.0">HCGeorgiansShipGeorgianJavelineers3</tech>
-      <tech x="2.5" y="4.0">HCGeorgiansShipGeorgianJavelineers4</tech>
-      <tech x="2.5" y="4.0">HCGeorgiansFortressGuards</tech>
-      <tech x="3.0" y="1.0">HCGeorgiansShipTadzreuliSoldiers1</tech>
-      <tech x="3.0" y="2.0">HCGeorgiansShipTadzreuliSoldiers2</tech>
-      <tech x="3.0" y="3.0">HCGeorgiansShipTadzreuliSoldiers3</tech>
-      <tech x="3.0" y="4.0">HCGeorgiansShipTadzreuliSoldiers4</tech>
-      <tech x="3.0" y="5.0">HCGeorgiansShipTadzreuliSoldiers5</tech>
-      <tech x="2.5" y="4.0">HCGeorgiansApostholicKnights</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansShipKhevsurs1</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansShipKhevsurs2</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansShipKhevsurs3</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansShipKhevsurs4</tech>
-      <tech x="3.0" y="6.0">HCGeorgiansDavitiuri</tech>
-      <tech x="3.0" y="6.0">HCAotWInfantryDamage</tech>
-      <tech x="3.0" y="6.0">HCAotWInfantryHitpoints</tech>
-      <tech x="3.0" y="6.0">HCAotWInfantryCombat</tech>
-      <tech x="0.0" y="3.0">HCCaucasiansShipMountaineers1</tech>
-      <tech x="0.0" y="3.0">HCCaucasiansShipMountaineers2</tech>
-      <tech x="4.0" y="1.0">HCCaucasiansShipMountaineers3</tech>
-      <tech x="4.0" y="2.0">HCGeorgiansShipMonaspas1</tech>
-      <tech x="4.0" y="3.0">HCGeorgiansShipMonaspas2</tech>
-      <tech x="4.0" y="4.0">HCGeorgiansShipMonaspas3</tech>
-      <tech x="5.0" y="1.0">HCGeorgiansShipMonaspas4</tech>
-      <tech x="5.0" y="2.0">HCGeorgiansShipMonaspas5</tech>
-      <tech x="5.0" y="2.0">HCGeorgiansLessors</tech>
-      <tech x="5.0" y="3.0">HCGeorgiansShipAznauriCavalry1</tech>
-      <tech x="5.0" y="4.0">HCGeorgiansShipAznauriCavalry2</tech>
-      <tech x="6.7" y="1.0">HCGeorgiansShipAznauriCavalry3</tech>
-      <tech x="6.7" y="2.0">HCGeorgiansShipAznauriCavalry4</tech>
-      <tech x="6.7" y="3.0">HCXPCavalryDamageSioux</tech>
-      <tech x="6.7" y="4.0">HCXPCavalryCombatSioux</tech>
+      <tech x="0.5" y="1.0">HCRomaniansShipLefegii1</tech>
+      <tech x="0.5" y="1.0">HCRomaniansShipLefegii2</tech>
+      <tech x="0.5" y="2.0">HCRomaniansShipLefegii3</tech>
+      <tech x="0.5" y="3.0">HCRomaniansShipLefegii4</tech>
+      <tech x="7.4" y="6.0">HCRomaniansViteji</tech>
+      <tech x="2.5" y="1.0">HCShipCrossbowmen1</tech>
+      <tech x="2.5" y="2.0">HCShipCrossbowmen2</tech>
+      <tech x="2.5" y="3.0">HCShipCrossbowmen3</tech>
+      <tech x="2.5" y="4.0">HCShipCrossbowmen4</tech>
+      <tech x="2.5" y="5.0">HCShipCrossbowmen5</tech>
+      <tech x="7.4" y="6.0">DEHCImprovedCrossbows</tech>
+      <tech x="7.4" y="6.0">HCRomaniansGambesons</tech>
+      <tech x="2.5" y="4.0">HCRomaniansShipVanators1</tech>
+      <tech x="3.0" y="1.0">HCRomaniansShipVanators2</tech>
+      <tech x="3.0" y="2.0">HCRomaniansShipVanators3</tech>
+      <tech x="3.0" y="3.0">HCRomaniansShipVanators4</tech>
+      <tech x="3.0" y="4.0">HCRomaniansShipVanators5</tech>
+      <tech x="3.0" y="5.0">HCRomaniansShipVanatorsRepeat</tech>
+      <tech x="3.0" y="5.0">HCRomaniansPeactimeHunters</tech>
+      <tech x="3.0" y="1.0">HCShipHalberdiers1</tech>
+      <tech x="3.0" y="2.0">HCShipHalberdiers2</tech>
+      <tech x="3.0" y="3.0">HCShipHalberdiers3</tech>
+      <tech x="3.0" y="4.0">HCShipHalberdiers4</tech>
+      <tech x="3.0" y="5.0">HCShipHalberdiers5</tech>
+      <tech x="7.4" y="6.0">HCRomaniansFustasi</tech>
+      <tech x="3.0" y="6.0">HCShipSkirmishers1</tech>
+      <tech x="3.0" y="6.0">HCShipSkirmishers2</tech>
+      <tech x="3.0" y="6.0">HCShipSkirmishers3</tech>
+      <tech x="3.0" y="6.0">HCShipSkirmishers4</tech>
+      <tech x="0.0" y="3.0">HCShipSkirmishers5</tech>
+      <tech x="7.4" y="6.0">HCAotWRangedInfantryHitpoints</tech>
+      <tech x="7.4" y="6.0">HCAotWRangedInfantryCombat</tech>
+      <tech x="0.0" y="3.0">HCRomaniansShipBoyars1</tech>
+      <tech x="4.0" y="1.0">HCRomaniansShipBoyars2</tech>
+      <tech x="4.0" y="2.0">HCRomaniansShipBoyars3</tech>
+      <tech x="4.0" y="3.0">HCRomaniansShipBoyars4</tech>
+      <tech x="4.0" y="4.0">HCRomaniansShipBoyars5</tech>
+      <tech x="4.0" y="4.0">HCRomaniansYatagans</tech>
+      <tech x="4.0" y="4.0">HCXPShipCavArchersRepeat</tech>
+      <tech x="4.0" y="4.0">HCShipCavArchers1</tech>
+      <tech x="4.0" y="4.0">HCShipCavArchers2</tech>
+      <tech x="4.0" y="4.0">HCShipCavArchers3</tech>
+      <tech x="5.0" y="1.0">HCShipDragoons1</tech>
+      <tech x="5.0" y="2.0">HCShipDragoons2</tech>
+      <tech x="5.0" y="2.0">HCShipDragoons3</tech>
+      <tech x="5.0" y="3.0">HCShipDragoons4</tech>
+      <tech x="7.4" y="6.0">HCXPCavalryDamageSioux</tech>
+      <tech x="7.4" y="6.0">HCRomaniansCalarasiHorsemen</tech>
+      <tech x="6.7" y="2.0">HCShipGrenadiers2</tech>
+      <tech x="6.7" y="3.0">HCShipGrenadiers3</tech>
+      <tech x="6.7" y="4.0">HCShipGrenadiers4</tech>
       <tech x="6.7" y="5.0">HCShipFalconets1</tech>
       <tech x="7.4" y="1.0">HCShipFalconets2</tech>
       <tech x="7.4" y="2.0">HCShipFalconets4</tech>
       <tech x="7.4" y="3.0">HCShipFalconets5</tech>
       <tech x="7.4" y="4.0">HCDEShipCulverins</tech>
-      <tech x="7.4" y="5.0">HCXPShipCulverins2</tech>
-      <tech x="7.4" y="6.0">HCXPShipHorseArtillery2</tech>
-      <tech x="7.4" y="6.0">HCXPShipHorseArtillery1</tech>
-      <tech x="7.4" y="6.0">HCShipTrebuchets1</tech>
-      <tech x="7.4" y="6.0">HCShipTrebuchets2</tech>
-      <tech x="7.4" y="6.0">HCShipTrebuchets3</tech>
-      <tech x="7.4" y="6.0">HCShipTrebuchetsTeam</tech>
+      <tech x="7.4" y="5.0">HCRomaniansSiegeOfSvishtov</tech>
+      <tech x="7.4" y="5.0">HCAdvancedArtillery</tech>
+      <tech x="7.4" y="6.0">HCRomaniansShipMuleArtillery1</tech>
+      <tech x="7.4" y="6.0">HCRomaniansShipMuleArtillery2</tech>
+      <tech x="4.0" y="4.0">HCRomaniansBronzeCannonFoundry</tech>
+      <tech x="7.4" y="6.0">HCShipMortars1</tech>
+      <tech x="7.4" y="6.0">HCShipMortars2</tech>
+      <tech x="7.4" y="6.0">HCShipMortars3</tech>
+      <tech x="7.4" y="6.0">HCXPShipMortarsTeam</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -2021,7 +1905,7 @@
   <building>
     <name>Cathedral</name>
 	<visual>
-		<file>brazil\brazil_church\brazil_church.xml</file>
+        <file>brazil\brazil_church\brazil_church.xml</file>
 		<bone>bone_cathedral</bone>
 	</visual>
 	<uix>80</uix>
@@ -2037,68 +1921,68 @@
       <tech x="0.0" y="2.0">HCNativeTreaties</tech>
       <tech x="0.0" y="3.0">HCNativeWarriors</tech>
       <tech x="0.0" y="6.0">HCXPBloodBrothers</tech>
-      <tech x="0.9" y="3.0">HCFencingSchool</tech>
-      <tech x="1.6" y="1.0">HCXPRanching</tech>
-      <tech x="1.6" y="3.0">HCRidingSchool</tech>
-      <tech x="2.3" y="1.0">HCColonialMilitia</tech>
-      <tech x="2.0" y="2.0">HCPioneers</tech>
+      <tech x="0.0" y="6.0">HCRomaniansCarpathianAllies</tech>
+      <tech x="0.9" y="3.0">HCRomaniansCarpathianMountainPasses</tech>
+      <tech x="1.6" y="1.0">HCRoyalDecreeRomanians</tech>
+      <tech x="1.6" y="3.0">HCColonialMilitia</tech>
+      <tech x="2.3" y="1.0">HCPioneers</tech>
+      <tech x="2.0" y="2.0">HCRomaniansOastaeCaeMare</tech>
       <tech x="2.7" y="2.0">HCFrontierDefenses</tech>
-      <tech x="3.0" y="3.0">HCImprovedBuildings</tech>
-      <tech x="2.3" y="3.0">HCCaucasusFrontlineGarrisons</tech>
       <tech x="2.3" y="4.0">HCFrontierDefenses2</tech>
-      <tech x="2.3" y="4.0">DEHCExtensiveFortificationsEuropean</tech>
-      <tech x="5.1" y="3.0">HCRoyalDecreeGeorgians</tech>
-      <tech x="0.0" y="5.0">HCAdvancedTradingPost</tech>
-      <tech x="2.3" y="3.0">HCAdvancedArsenal</tech>
-      <tech x="5.8" y="1.0">HCAdvancedMill</tech>
-      <tech x="6.5" y="1.0">HCAdvancedMarket</tech>
-      <tech x="5.8" y="3.0">HCAdvancedDock</tech>
-      <tech x="5.8" y="5.0">HCAdvancedPlantations</tech>
-      <tech x="5.8" y="7.0">HCXPAssassins</tech>
-      <tech x="6.5" y="2.0">HCXPShipSpies1</tech>
-      <tech x="6.5" y="3.0">HCXPShipSpies2</tech>
-      <tech x="7.2" y="1.0">HCUnlockFactory</tech>
+      <tech x="3.0" y="3.0">HCImprovedBuildings</tech>
+      <tech x="2.3" y="3.0">HCRomaniansBorderFortress</tech>
+      <tech x="2.3" y="4.0">HCRomaniansCastrametation</tech>
+      <tech x="5.1" y="3.0">DEHCExtensiveFortificationsEuropean</tech>
+      <tech x="0.0" y="5.0">HCFencingSchool</tech>
+      <tech x="2.3" y="3.0">HCRidingSchool</tech>
+      <tech x="5.8" y="1.0">HCEngineeringSchool</tech>
+      <tech x="6.5" y="1.0">HCRomaniansUrsari</tech>
+      <tech x="6.5" y="1.0">HCRomaniansDrabardi</tech>
+      <tech x="5.8" y="3.0">HCAdvancedTradingPost</tech>
+      <tech x="5.8" y="5.0">HCAdvancedArsenal</tech>
+      <tech x="5.8" y="7.0">HCAdvancedMill</tech>
+      <tech x="6.5" y="2.0">HCAdvancedMarket</tech>
+      <tech x="6.5" y="3.0">HCAdvancedPlantations</tech>
+      <tech x="7.2" y="1.0">HCAdvancedDock</tech>
+      <tech x="7.2" y="5.0">HCUnlockFactory</tech>
       <tech x="7.2" y="5.0">HCRobberBarons</tech>
-      <tech x="7.2" y="5.0">HCEngineeringSchool</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansBagrationiLegacy</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansGoldenAge</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansSvetitskhoveliCathedral</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansReconquista</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansCatholicos</tech>
+      <tech x="7.2" y="5.0">HCXPShipSpies1</tech>
+      <tech x="7.2" y="5.0">HCXPShipSpies2</tech>
+      <tech x="7.2" y="5.0">HCXPAssassins</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="0.0" y="1.0">HCNativeLore</tech>
       <tech x="0.0" y="2.0">HCNativeTreaties</tech>
       <tech x="0.0" y="3.0">HCNativeWarriors</tech>
       <tech x="0.0" y="6.0">HCXPBloodBrothers</tech>
-      <tech x="0.9" y="3.0">HCFencingSchool</tech>
-      <tech x="1.6" y="1.0">HCXPRanching</tech>
-      <tech x="1.6" y="3.0">HCRidingSchool</tech>
-      <tech x="2.3" y="1.0">HCColonialMilitia</tech>
-      <tech x="2.0" y="2.0">HCPioneers</tech>
+      <tech x="0.0" y="6.0">HCRomaniansCarpathianAllies</tech>
+      <tech x="0.9" y="3.0">HCRomaniansCarpathianMountainPasses</tech>
+      <tech x="1.6" y="1.0">HCRoyalDecreeRomanians</tech>
+      <tech x="1.6" y="3.0">HCColonialMilitia</tech>
+      <tech x="2.3" y="1.0">HCPioneers</tech>
+      <tech x="2.0" y="2.0">HCRomaniansOastaeCaeMare</tech>
       <tech x="2.7" y="2.0">HCFrontierDefenses</tech>
-      <tech x="3.0" y="3.0">HCImprovedBuildings</tech>
-      <tech x="2.3" y="3.0">HCCaucasusFrontlineGarrisons</tech>
       <tech x="2.3" y="4.0">HCFrontierDefenses2</tech>
-      <tech x="2.3" y="4.0">DEHCExtensiveFortificationsEuropean</tech>
-      <tech x="5.1" y="3.0">HCRoyalDecreeGeorgians</tech>
-      <tech x="0.0" y="5.0">HCAdvancedTradingPost</tech>
-      <tech x="2.3" y="3.0">HCAdvancedArsenal</tech>
-      <tech x="5.8" y="1.0">HCAdvancedMill</tech>
-      <tech x="6.5" y="1.0">HCAdvancedMarket</tech>
-      <tech x="5.8" y="3.0">HCAdvancedDock</tech>
-      <tech x="5.8" y="5.0">HCAdvancedPlantations</tech>
-      <tech x="5.8" y="7.0">HCXPAssassins</tech>
-      <tech x="6.5" y="2.0">HCXPShipSpies1</tech>
-      <tech x="6.5" y="3.0">HCXPShipSpies2</tech>
-      <tech x="7.2" y="1.0">HCUnlockFactory</tech>
+      <tech x="3.0" y="3.0">HCImprovedBuildings</tech>
+      <tech x="2.3" y="3.0">HCRomaniansBorderFortress</tech>
+      <tech x="2.3" y="4.0">HCRomaniansCastrametation</tech>
+      <tech x="5.1" y="3.0">DEHCExtensiveFortificationsEuropean</tech>
+      <tech x="0.0" y="5.0">HCFencingSchool</tech>
+      <tech x="2.3" y="3.0">HCRidingSchool</tech>
+      <tech x="5.8" y="1.0">HCEngineeringSchool</tech>
+      <tech x="6.5" y="1.0">HCRomaniansUrsari</tech>
+      <tech x="6.5" y="1.0">HCRomaniansDrabardi</tech>
+      <tech x="5.8" y="3.0">HCAdvancedTradingPost</tech>
+      <tech x="5.8" y="5.0">HCAdvancedArsenal</tech>
+      <tech x="5.8" y="7.0">HCAdvancedMill</tech>
+      <tech x="6.5" y="2.0">HCAdvancedMarket</tech>
+      <tech x="6.5" y="3.0">HCAdvancedPlantations</tech>
+      <tech x="7.2" y="1.0">HCAdvancedDock</tech>
+      <tech x="7.2" y="5.0">HCUnlockFactory</tech>
       <tech x="7.2" y="5.0">HCRobberBarons</tech>
-      <tech x="7.2" y="5.0">HCEngineeringSchool</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansBagrationiLegacy</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansGoldenAge</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansSvetitskhoveliCathedral</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansReconquista</tech>
-      <tech x="7.2" y="5.0">HCGeorgiansCatholicos</tech>
+      <tech x="7.2" y="5.0">HCXPShipSpies1</tech>
+      <tech x="7.2" y="5.0">HCXPShipSpies2</tech>
+      <tech x="7.2" y="5.0">HCXPAssassins</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -2121,18 +2005,16 @@
     <displaynamestringid>24972</displaynamestringid>
     <rolloverstringid>25535</rolloverstringid>
     <obtainabletechs>
-      <tech x="0.0" y="3.0">HCStonemasons</tech>
-      <tech x="0.0" y="7.0">HCXPEconomicTheory</tech>
-      <tech x="0.7" y="5.0">HCXPLandGrab</tech>
-      <tech x="1.3" y="1.0">HCFishMarket</tech>
-      <tech x="0.9" y="3.0">HCRenderingPlant</tech>
+      <tech x="0.0" y="7.0">HCXPWhaleOil</tech>
+      <tech x="0.7" y="5.0">HCFishMarket</tech>
+      <tech x="1.3" y="1.0">HCRenderingPlant</tech>
+      <tech x="1.6" y="3.0">HCXPCapitalism</tech>
+      <tech x="1.6" y="3.0">HCXPDistributivism</tech>
       <tech x="1.6" y="3.0">HCSchooners</tech>
-      <tech x="2.5" y="3.0">HCSawmills</tech>
-      <tech x="2.5" y="5.0">HCExoticHardwoods</tech>
-      <tech x="2.5" y="6.0">HCXPDistributivism</tech>
+      <tech x="2.5" y="5.0">HCSawmills</tech>
+      <tech x="2.5" y="6.0">HCExoticHardwoods</tech>
       <tech x="3.4" y="3.0">HCSilversmith</tech>
       <tech x="3.4" y="5.0">HCRoyalMint</tech>
-      <tech x="3.4" y="5.0">HCGeorgiansSupra</tech>
       <tech x="4.3" y="1.0">HCFoodSilos</tech>
       <tech x="4.3" y="3.0">HCSustainableAgriculture</tech>
       <tech x="4.3" y="5.0">HCRefrigeration</tech>
@@ -2143,20 +2025,21 @@
       <tech x="7.0" y="1.0">HCRumDistillery</tech>
       <tech x="7.0" y="2.0">HCCigarRoller</tech>
       <tech x="7.0" y="3.0">HCTextileMills</tech>
+      <tech x="7.0" y="3.0">HCStonemasons</tech>
+      <tech x="7.0" y="3.0">HCXPLandGrab</tech>
+      <tech x="7.0" y="3.0">HCXPEconomicTheory</tech>
     </obtainabletechs>
     <activetechs>
-      <tech x="0.0" y="3.0">HCStonemasons</tech>
-      <tech x="0.0" y="7.0">HCXPEconomicTheory</tech>
-      <tech x="0.7" y="5.0">HCXPLandGrab</tech>
-      <tech x="1.3" y="1.0">HCFishMarket</tech>
-      <tech x="0.9" y="3.0">HCRenderingPlant</tech>
+      <tech x="0.0" y="7.0">HCXPWhaleOil</tech>
+      <tech x="0.7" y="5.0">HCFishMarket</tech>
+      <tech x="1.3" y="1.0">HCRenderingPlant</tech>
+      <tech x="1.6" y="3.0">HCXPCapitalism</tech>
+      <tech x="1.6" y="3.0">HCXPDistributivism</tech>
       <tech x="1.6" y="3.0">HCSchooners</tech>
-      <tech x="2.5" y="3.0">HCSawmills</tech>
-      <tech x="2.5" y="5.0">HCExoticHardwoods</tech>
-      <tech x="2.5" y="6.0">HCXPDistributivism</tech>
+      <tech x="2.5" y="5.0">HCSawmills</tech>
+      <tech x="2.5" y="6.0">HCExoticHardwoods</tech>
       <tech x="3.4" y="3.0">HCSilversmith</tech>
       <tech x="3.4" y="5.0">HCRoyalMint</tech>
-      <tech x="3.4" y="5.0">HCGeorgiansSupra</tech>
       <tech x="4.3" y="1.0">HCFoodSilos</tech>
       <tech x="4.3" y="3.0">HCSustainableAgriculture</tech>
       <tech x="4.3" y="5.0">HCRefrigeration</tech>
@@ -2167,6 +2050,9 @@
       <tech x="7.0" y="1.0">HCRumDistillery</tech>
       <tech x="7.0" y="2.0">HCCigarRoller</tech>
       <tech x="7.0" y="3.0">HCTextileMills</tech>
+      <tech x="7.0" y="3.0">HCStonemasons</tech>
+      <tech x="7.0" y="3.0">HCXPLandGrab</tech>
+      <tech x="7.0" y="3.0">HCXPEconomicTheory</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -2187,78 +2073,68 @@
     <displaynamestringid>35745</displaynamestringid>
     <rolloverstringid>35746</rolloverstringid>
     <obtainabletechs>
-      <tech x="1.0" y="1.0">HCShipCaravels1</tech>
-      <tech x="1.0" y="1.0">HCShipCaravels2</tech>
-      <tech x="1.0" y="1.0">HCShipGalleons</tech>
-      <tech x="1.0" y="1.0">HCCoastalDefensesTeam</tech>
-      <tech x="1.0" y="1.0">HCShipFrigates</tech>
-      <tech x="1.0" y="1.0">DEHCShipBalticFleet</tech>
-      <tech x="1.7" y="1.0">HCNavalCombat</tech>
-      <tech x="2.4" y="1.0">HCNavalGunners</tech>
-      <tech x="1.0" y="2.0">HCShipMonitors</tech>
-      <tech x="1.7" y="2.0">HCXPShipMonitorsTeam</tech>
-      <tech x="2.4" y="2.0">HCAdmirality</tech>
-      <tech x="1.0" y="3.0">HCMercsHolyRoman</tech>
-      <tech x="1.7" y="3.0">HCMercsHighland</tech>
-      <tech x="2.4" y="3.0">HCMercsHackapells</tech>
-      <tech x="1.0" y="4.0">HCMercsHighlanders</tech>
-      <tech x="1.7" y="4.0">HCMercsManchu</tech>
-      <tech x="2.4" y="4.0">DEHCMercsPandours</tech>
-      <tech x="1.0" y="5.0">DEHCMercsGiantGrenadiers</tech>
-      <tech x="1.7" y="5.0">HCXPMercsGreatCannon</tech>
-      <tech x="2.4" y="5.0">HCMercenaryLoyalty</tech>
-      <tech x="1.7" y="5.0">DEHCTheaters</tech>
-      <tech x="4.0" y="1.0">HCAotWMercsCossackDaredevils</tech>
-      <tech x="3.7" y="2.0">HCAotWAlanAllies1</tech>
-      <tech x="3.7" y="3.0">HCAotWAlanAllies2</tech>
-      <tech x="4.4" y="2.0">HCAotWAlanAlliesRepeat</tech>
-      <tech x="5.7" y="1.0">HCAotWKhazarAllies1</tech>
-      <tech x="7.0" y="7.0">HCAotWKhazarAllies2</tech>
-      <tech x="7.0" y="7.0">HCAotWKhazarAlliesRepeat</tech>
-      <tech x="7.0" y="7.0">HCAotWTatarAllies1</tech>
-      <tech x="7.0" y="7.0">HCAotWTatarAllies2</tech>
-      <tech x="7.0" y="7.0">HCAotWTatarAlliesRepeat</tech>
-      <tech x="7.0" y="7.0">HCPrivateers</tech>
-      <tech x="7.0" y="7.0">HCPrivateers2</tech>
-      <tech x="7.0" y="7.0">HCPrivateersTeam</tech>
-      <tech x="7.0" y="7.0">DEHCShipBattleshipRepeat</tech>
+      <tech x="1.3" y="1.0">HCShipGalleys1</tech>
+      <tech x="1.0" y="2.0">HCShipGalleys2</tech>
+      <tech x="1.0" y="3.0">HCShipGalleys3</tech>
+      <tech x="0.5" y="5.0">HCRomaniansDanubianFlotilla</tech>
+      <tech x="0.5" y="5.0">HCRomaniansDanubianPrincipalities</tech>
+      <tech x="1.0" y="7.0">HCXPOffshoreSupport</tech>
+      <tech x="1.7" y="2.0">HCShipGalleons</tech>
+      <tech x="2.1" y="3.0">HCShipFrigates</tech>
+      <tech x="2.4" y="4.0">HCNavalCombat</tech>
+      <tech x="1.7" y="4.0">HCShipMonitors</tech>
+      <tech x="2.4" y="7.0">HCXPShipMonitorsTeam</tech>
+      <tech x="3.1" y="1.0">HCAdmirality</tech>
+      <tech x="2.6" y="1.0">HCCoastalDefensesTeam</tech>
+      <tech x="4.6" y="4.0">DEHCMercsBosniaks</tech>
+      <tech x="3.1" y="7.0">HCXPMercsCorsairsRepeat</tech>
+      <tech x="4.2" y="5.0">HCMercsMediterranean</tech>
+      <tech x="4.2" y="5.0">DEHCMercsOttoman</tech>
+      <tech x="4.6" y="1.0">DEHCTheaters</tech>
+      <tech x="5.4" y="3.0">DEHCMercsPandours</tech>
+      <tech x="5.4" y="5.0">HCAotWMercsCossackDaredevils</tech>
+      <tech x="5.4" y="5.0">HCAotWMercsHajduks</tech>
+      <tech x="6.1" y="3.0">HCMercsStradiots</tech>
+      <tech x="6.1" y="5.0">HCMercenaryLoyalty</tech>
+      <tech x="6.8" y="1.0">HCPrivateers</tech>
+      <tech x="6.8" y="3.0">HCPrivateers2</tech>
+      <tech x="6.8" y="3.0">DEHCShipMercXebecOttoman</tech>
+      <tech x="6.8" y="3.0">DEHCShipBattleshipRepeat</tech>
+      <tech x="6.3" y="1.0">HCHutsulAllies1</tech>
+      <tech x="7.0" y="1.0">HCHutsulAllies2</tech>
+      <tech x="7.0" y="3.0">HCHutsulAlliesRepeat</tech>
     </obtainabletechs>
     <activetechs>
-      <tech x="1.0" y="1.0">HCShipCaravels1</tech>
-      <tech x="1.0" y="1.0">HCShipCaravels2</tech>
-      <tech x="1.0" y="1.0">HCShipGalleons</tech>
-      <tech x="1.0" y="1.0">HCCoastalDefensesTeam</tech>
-      <tech x="1.0" y="1.0">HCShipFrigates</tech>
-      <tech x="1.0" y="1.0">DEHCShipBalticFleet</tech>
-      <tech x="1.7" y="1.0">HCNavalCombat</tech>
-      <tech x="2.4" y="1.0">HCNavalGunners</tech>
-      <tech x="1.0" y="2.0">HCShipMonitors</tech>
-      <tech x="1.7" y="2.0">HCXPShipMonitorsTeam</tech>
-      <tech x="2.4" y="2.0">HCAdmirality</tech>
-      <tech x="1.0" y="3.0">HCMercsHolyRoman</tech>
-      <tech x="1.7" y="3.0">HCMercsHighland</tech>
-      <tech x="2.4" y="3.0">HCMercsHackapells</tech>
-      <tech x="1.0" y="4.0">HCMercsHighlanders</tech>
-      <tech x="1.7" y="4.0">HCMercsManchu</tech>
-      <tech x="2.4" y="4.0">DEHCMercsPandours</tech>
-      <tech x="1.0" y="5.0">DEHCMercsGiantGrenadiers</tech>
-      <tech x="1.7" y="5.0">HCXPMercsGreatCannon</tech>
-      <tech x="2.4" y="5.0">HCMercenaryLoyalty</tech>
-      <tech x="1.7" y="5.0">DEHCTheaters</tech>
-      <tech x="4.0" y="1.0">HCAotWMercsCossackDaredevils</tech>
-      <tech x="3.7" y="2.0">HCAotWAlanAllies1</tech>
-      <tech x="3.7" y="3.0">HCAotWAlanAllies2</tech>
-      <tech x="4.4" y="2.0">HCAotWAlanAlliesRepeat</tech>
-      <tech x="5.7" y="1.0">HCAotWKhazarAllies1</tech>
-      <tech x="7.0" y="7.0">HCAotWKhazarAllies2</tech>
-      <tech x="7.0" y="7.0">HCAotWKhazarAlliesRepeat</tech>
-      <tech x="7.0" y="7.0">HCAotWTatarAllies1</tech>
-      <tech x="7.0" y="7.0">HCAotWTatarAllies2</tech>
-      <tech x="7.0" y="7.0">HCAotWTatarAlliesRepeat</tech>
-      <tech x="7.0" y="7.0">HCPrivateers</tech>
-      <tech x="7.0" y="7.0">HCPrivateers2</tech>
-      <tech x="7.0" y="7.0">HCPrivateersTeam</tech>
-      <tech x="7.0" y="7.0">DEHCShipBattleshipRepeat</tech>
+      <tech x="1.3" y="1.0">HCShipGalleys1</tech>
+      <tech x="1.0" y="2.0">HCShipGalleys2</tech>
+      <tech x="1.0" y="3.0">HCShipGalleys3</tech>
+      <tech x="0.5" y="5.0">HCRomaniansDanubianFlotilla</tech>
+      <tech x="0.5" y="5.0">HCRomaniansDanubianPrincipalities</tech>
+      <tech x="1.0" y="7.0">HCXPOffshoreSupport</tech>
+      <tech x="1.7" y="2.0">HCShipGalleons</tech>
+      <tech x="2.1" y="3.0">HCShipFrigates</tech>
+      <tech x="2.4" y="4.0">HCNavalCombat</tech>
+      <tech x="1.7" y="4.0">HCShipMonitors</tech>
+      <tech x="2.4" y="7.0">HCXPShipMonitorsTeam</tech>
+      <tech x="3.1" y="1.0">HCAdmirality</tech>
+      <tech x="2.6" y="1.0">HCCoastalDefensesTeam</tech>
+      <tech x="4.6" y="4.0">DEHCMercsBosniaks</tech>
+      <tech x="3.1" y="7.0">HCXPMercsCorsairsRepeat</tech>
+      <tech x="4.2" y="5.0">HCMercsMediterranean</tech>
+      <tech x="4.2" y="5.0">DEHCMercsOttoman</tech>
+      <tech x="4.6" y="1.0">DEHCTheaters</tech>
+      <tech x="5.4" y="3.0">DEHCMercsPandours</tech>
+      <tech x="5.4" y="5.0">HCAotWMercsCossackDaredevils</tech>
+      <tech x="5.4" y="5.0">HCAotWMercsHajduks</tech>
+      <tech x="6.1" y="3.0">HCMercsStradiots</tech>
+      <tech x="6.1" y="5.0">HCMercenaryLoyalty</tech>
+      <tech x="6.8" y="1.0">HCPrivateers</tech>
+      <tech x="6.8" y="3.0">HCPrivateers2</tech>
+      <tech x="6.8" y="3.0">DEHCShipMercXebecOttoman</tech>
+      <tech x="6.8" y="3.0">DEHCShipBattleshipRepeat</tech>
+      <tech x="6.3" y="1.0">HCHutsulAllies1</tech>
+      <tech x="7.0" y="1.0">HCHutsulAllies2</tech>
+      <tech x="7.0" y="3.0">HCHutsulAlliesRepeat</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -2268,55 +2144,130 @@
   </building>
   <waypoints>
     <waypoint>
-      <bone>bone_pathnode00</bone>
+      <bone>bone_pathnode_01</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_03</bone>
+      <exit>1</exit>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_04</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_05</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_06</bone>
+      <exit>1</exit>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_07</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_08</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_09</bone>
       <exit>1</exit>
       <vendorentry>1</vendorentry>
     </waypoint>
     <waypoint>
-      <bone>bone_pathnode01</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode02</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode03</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode04</bone>
-      <vendorarea>1</vendorarea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode05</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode06</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode07</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode08</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode09</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode10</bone>
-      <performancearea>1</performancearea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode11</bone>
-      <vendorarea>1</vendorarea>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode12</bone>
-    </waypoint>
-    <waypoint>
-      <bone>bone_pathnode13</bone>
+      <bone>bone_pathnode_10</bone>
       <exit>1</exit>
       <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_11</bone>
+      <dock>1</dock>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_12</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_13</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_14</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_15</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_16</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_17</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_18</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_19</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_20</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_21</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_22</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_23</bone>
+      <exit>1</exit>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_24</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_26</bone>
+      <exit>1</exit>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_27</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_28</bone>
+      <exit>1</exit>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_29</bone>
+      <performancearea>1</performancearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_30</bone>
+    </waypoint>
+    <waypoint>
+      <bone>bone_pathnode_31</bone>
+      <vendorentry>1</vendorentry>
+    </waypoint>
+    <waypoint>
+      <bone>bone_academy_doorway</bone>
+      <door>1</door>
+    </waypoint>
+    <waypoint>
+      <bone>bone_plant_doorway</bone>
+      <door>1</door>
+    </waypoint>
+    <waypoint>
+      <bone>bone_cathedral_doorway</bone>
+      <door>1</door>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dock_doorway</bone>
+      <door>1</door>
     </waypoint>
     <waypoint>
       <bone>bone_shipment_start</bone>
@@ -2325,6 +2276,82 @@
     <waypoint>
       <bone>bone_shipment_end</bone>
       <shipmentend>1</shipmentend>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs01</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs02</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs03</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs04</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_dregs06</bone>
+      <illreputearea>1</illreputearea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor01</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor02</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor03</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor04</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor05</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor06</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor07</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_vendor08</bone>
+      <vendorarea>1</vendorarea>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework01</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework02</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework03</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework04</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework05</bone>
+      <fireworks>1</fireworks>
+    </waypoint>
+    <waypoint>
+      <bone>bone_firework06</bone>
+      <fireworks>1</fireworks>
     </waypoint>
   </waypoints>
   <obtainableprops>
@@ -2341,81 +2368,49 @@
     <prop>UnitChats</prop>
     <prop>Geor_NWTCBunting</prop>
     <prop>Spanish_NWCTProp03</prop>
-    <prop active="1">StageCoachRoyal</prop>
-    <prop active="1">PeasantPainter</prop>
-    <prop active="1">PeasantFisherman</prop>
-    <prop active="1">UnitChats</prop>
-    <prop active="1">German_LightSet1</prop>
-    <prop active="1">German_LightSet2</prop>
-    <prop active="1">German_CathProp01</prop>
-    <prop active="1">German_Market_Prop01</prop>
-    <prop active="1">German_Market_Prop02</prop>
-    <prop active="1">German_Market_Prop03</prop>
-    <prop active="1">EE_Market_Prop01</prop>
-    <prop active="1">EE_Market_Prop02</prop>
-    <prop active="1">EE_Market_Prop03</prop>
-    <prop active="1">German_DockProp05</prop>
-    <prop active="1">German_DockProp01</prop>
-    <prop active="1">German_DockProp02</prop>
-    <prop active="1">German_DockProp03</prop>
-    <prop active="1">German_DockProp04</prop>
-    <prop active="1">Plant_RiderStatueProp</prop>
-    <prop active="1">German_Plant_Prop04</prop>
-    <prop active="1">German_Plant_Prop01</prop>
-    <prop active="1">German_Plant_Prop02</prop>
-    <prop active="1">German_Plant_Prop06</prop>
-    <prop active="1">German_Plant_Prop07</prop>
-    <prop active="1">German_Plant_Streetlamps</prop>
-    <prop active="1">German_Plant_Prop03</prop>
-    <prop active="1">German_Plant_Prop05</prop>
-    <prop active="1">German_AcadProp01</prop>
-    <prop active="1">German_AcadProp02</prop>
-    <prop active="1">German_AcadProp03</prop>
-    <prop active="1">Acad_KingStatueProp</prop>
-    <prop active="1">German_NWTCTexture0</prop>
-    <prop active="1">German_NWTCTexture1</prop>
-    <prop active="1">German_NWTCTexture2</prop>
-    <prop active="1">German_NWTCTexture3</prop>
-    <prop active="1">German_NWTCTexture4</prop>
-    <prop active="1">German_NWTCModel0</prop>
-    <prop active="1">German_NWTCModel1</prop>
-    <prop active="1">German_NWTCModel2</prop>
-    <prop active="1">German_NWTCModel3</prop>
-    <prop active="1">German_NWTCModel4</prop>
-    <prop active="1">German_AcademyTexture0</prop>
-    <prop active="1">German_AcademyTexture1</prop>
-    <prop active="1">German_AcademyTexture2</prop>
-    <prop active="1">German_AcademyTexture3</prop>
-    <prop active="1">German_AcademyTexture4</prop>
-    <prop active="1">German_AcademyModel0</prop>
-    <prop active="1">German_AcademyModel1</prop>
-    <prop active="1">German_AcademyModel2</prop>
-    <prop active="1">German_AcademyModel3</prop>
-    <prop active="1">German_AcademyModel4</prop>
-    <prop active="1">German_ManuPlantTexture0</prop>
-    <prop active="1">German_ManuPlantTexture1</prop>
-    <prop active="1">German_ManuPlantTexture2</prop>
-    <prop active="1">German_ManuPlantTexture3</prop>
-    <prop active="1">German_ManuPlantTexture4</prop>
-    <prop active="1">German_ManuPlantModel0</prop>
-    <prop active="1">German_ManuPlantModel1</prop>
-    <prop active="1">German_ManuPlantModel2</prop>
-    <prop active="1">German_ManuPlantModel3</prop>
-    <prop active="1">German_ManuPlantModel4</prop>
-    <prop active="1">German_CathedralTexture0</prop>
-    <prop active="1">German_CathedralTexture1</prop>
-    <prop active="1">German_CathedralTexture2</prop>
-    <prop active="1">German_CathedralTexture3</prop>
-    <prop active="1">German_CathedralTexture4</prop>
-    <prop active="1">German_DockTexture0</prop>
-    <prop active="1">German_DockTexture1</prop>
-    <prop active="1">German_DockTexture2</prop>
-    <prop active="1">German_DockTexture3</prop>
-    <prop active="1">German_DockTexture4</prop>
-    <prop active="1">German_DockModel0</prop>
-    <prop active="1">German_DockModel1</prop>
-    <prop active="1">German_DockModel2</prop>
-    <prop active="1">German_DockModel3</prop>
-    <prop active="1">German_DockModel4</prop>
+    <prop active="1">Med_NWTCTexture0</prop>
+    <prop>Med_NWTCTexture1</prop>
+    <prop>Med_NWTCTexture2</prop>
+    <prop>Med_NWTCTexture3</prop>
+    <prop>Med_NWTCTexture4</prop>
+    <prop>Med_NWTCTexture5</prop>
+    <prop>Med_NWTCTexture6</prop>
+    <prop>Med_NWTCTexture7</prop>
+    <prop>Geor_AcadBunting</prop>
+    <prop active="1">Med_AcademyTexture0</prop>
+    <prop>Med_AcademyTexture1</prop>
+    <prop>Med_AcademyTexture2</prop>
+    <prop>Med_AcademyTexture3</prop>
+    <prop>Med_AcademyTexture4</prop>
+    <prop>Med_AcademyTexture5</prop>
+    <prop>Med_AcademyTexture6</prop>
+    <prop>Med_AcademyTexture7</prop>
+    <prop>Geor_CathBunting</prop>
+    <prop active="1">Med_CathedralTexture0</prop>
+    <prop>Med_CathedralTexture1</prop>
+    <prop>Med_CathedralTexture2</prop>
+    <prop>Med_CathedralTexture3</prop>
+    <prop>Geor_PlantBunting</prop>
+    <prop>British_PlantProp07</prop>
+    <prop>British_PlantProp08</prop>
+    <prop active="1">West_ManuPlantTexture0</prop>
+    <prop>West_ManuPlantTexture1</prop>
+    <prop>West_ManuPlantTexture2</prop>
+    <prop>West_ManuPlantTexture3</prop>
+    <prop>West_ManuPlantTexture4</prop>
+    <prop>West_ManuPlantTexture5</prop>
+    <prop>West_ManuPlantTexture6</prop>
+    <prop>West_ManuPlantTexture7</prop>
+    <prop>Geor_DockBunting</prop>
+    <prop>Spn_DockProp04</prop>
+    <prop>Spn_DockProp05</prop>
+    <prop active="1">Med_DockTexture0</prop>
+    <prop>Med_DockTexture1</prop>
+    <prop>Med_DockTexture2</prop>
+    <prop>Med_DockTexture3</prop>
+    <prop>Med_DockTexture4</prop>
+    <prop>Med_DockTexture5</prop>
+    <prop>Med_DockTexture6</prop>
+    <prop>Med_DockTexture7</prop>
   </obtainableprops>
 </homecity>

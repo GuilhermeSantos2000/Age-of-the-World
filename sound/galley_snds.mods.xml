@@ -1,0 +1,48 @@
+<protounitsoundmods>
+  <protounit name="Galley">
+    <soundtype name="Select">
+      <techlogic>
+        <choice name="none">
+			<civlogic>
+				<choice name="Ottomans">
+				  <soundset name="OttomanGalleySelect">
+				  </soundset>
+				</choice>
+				<choice name="Romanians">
+				  <soundset name="RomanianMilitarySelect">
+				  </soundset>
+				</choice>
+			  </civlogic>
+        </choice>
+      </techlogic>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="ShipDeath">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="ShipBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <techlogic>
+        <choice name="none">
+			<civlogic>
+				<choice name="Ottomans">
+				  <soundset name="OttomanGalleyAcknowledge">
+				  </soundset>
+				</choice>
+				<choice name="Romanians">
+				  <soundset name="RomanianMilitaryAcknowledge">
+				  </soundset>
+				</choice>
+			  </civlogic>
+        </choice>
+      </techlogic>
+    </soundtype>
+    <soundtype name="Exists">
+      <soundset name="AmbienceShip">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsoundmods>

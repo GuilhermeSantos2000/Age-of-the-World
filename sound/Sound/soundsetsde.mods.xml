@@ -4137,4 +4137,200 @@
     <sound filename="ui\select_building_standing_council.wav" volume="1.0000">
     </sound>
   </soundset>
+  <soundset name="RomanianVillagerMaleAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVMAttack2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomanianVMAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerMaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVMSelect2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomanianVMSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerMaleAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVMOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVMOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerMaleBuild" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMBuild.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerMaleFarm" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMFarm.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerMaleMine" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMMine.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerMaleGatherFruit" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMFruit.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerMaleGatherMeat" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMHunt.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerMaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVMWood.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVFAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVFAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVFSelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVFSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFOrder1.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomanianVFOrder2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomanianVFOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleBuild" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFBuild.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleFarm" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFFarm.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleMine" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFMine.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleGatherFruit" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFFruit.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleGatherMeat" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFHunt.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVillagerFemaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVFWood.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomaPeasantMaleAttack2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomaPeasantMaleAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomaPeasantMaleSelect2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomaPeasantMaleSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomaPeasantMaleOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomaPeasantMaleOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleBuild" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleBuild.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleFarm" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleFarm.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleMine" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleMine.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleGatherFruit" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleFruit.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleGatherMeat" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleHunt.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantMaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantMaleWood.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomaPeasantFemaleAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomaPeasantFemaleAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomaPeasantFemaleSelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomaPeasantFemaleSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleOrder1.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomaPeasantFemaleOrder2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomaPeasantFemaleOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleBuild" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleBuild.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleFarm" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleFarm.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleMine" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleMine.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleGatherFruit" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleFruit.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleGatherMeat" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleHunt.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomaPeasantFemaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomaPeasantFemaleWood.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="UI_Select_Building_Circus" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\select_building_circus.wav" volume="1.0000">
+    </sound>
+  </soundset>
 </soundsetmods>

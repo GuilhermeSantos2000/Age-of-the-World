@@ -30,6 +30,10 @@
           <soundset name="ScottishHighlanderSelect">
           </soundset>
         </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianMilitarySelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Death">
@@ -68,6 +72,10 @@
         </choice>
         <choice name="Scots">
           <soundset name="ScottishHighlanderAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianMilitaryAcknowledge">
           </soundset>
         </choice>
       </civlogic>

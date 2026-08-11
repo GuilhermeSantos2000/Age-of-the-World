@@ -1,0 +1,20 @@
+<protounitsounddef>
+  <protounit name="RomanianCarpathianPasture">
+    <soundtype name="Select">
+      <soundset name="UI_Building_Economic">
+      </soundset>
+    </soundtype>
+    <soundtype name="SelectSecondary">
+      <soundset name="SheepSelect">
+      </soundset>
+    </soundtype>
+    <soundtype name="Death">
+      <soundset name="BuildingDestruction">
+      </soundset>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="SheepSelect">
+      </soundset>
+    </soundtype>
+  </protounit>
+</protounitsounddef>

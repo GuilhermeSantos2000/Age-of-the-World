@@ -40,6 +40,10 @@
               <soundset name="ScottishVillagerMaleSelect">
               </soundset>
             </choice>
+            <choice name="Romanians">
+              <soundset name="RomanianVillagerMaleSelect">
+              </soundset>
+            </choice>
           </civlogic>
         </choice>
         <choice name="1">
@@ -78,6 +82,10 @@
             </choice>
             <choice name="Scots">
               <soundset name="ScottishVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Romanians">
+              <soundset name="RomanianVillagerFemaleSelect">
               </soundset>
             </choice>
           </civlogic>
@@ -476,6 +484,46 @@
                 </choice>
               </targetlogic>
             </choice>
+            <choice name="Romanians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="RomanianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="RomanianVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="RomanianVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="RomanianVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="RomanianVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="RomanianVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="RomanianVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="RomanianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="RomanianVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
           </civlogic>
         </choice>
         <choice name="1">
@@ -836,6 +884,46 @@
                 </choice>
                 <choice name="AbstractFruit">
                   <soundset name="ScottishVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Romanians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="RomanianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="RomanianVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="RomanianVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="RomanianVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="RomanianVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="RomanianVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="RomanianVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="RomanianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="RomanianVillagerFemaleGatherFruit">
                   </soundset>
                 </choice>
               </targetlogic>

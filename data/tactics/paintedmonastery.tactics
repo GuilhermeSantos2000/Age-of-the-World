@@ -1,0 +1,31 @@
+<tactics>
+  <action>
+    <name stringid="68961">GatherRateBonus</name>
+    <type>AutoRangedModify</type>
+    <active>1</active>
+    <maxrange>17</maxrange>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <forbidabstracttype>AbstractRomaPeasant</forbidabstracttype>
+    <forbidabstracttype>AbstractAnimalVillager</forbidabstracttype>
+    <persistent>1</persistent>
+    <modifytype>GatherRate</modifytype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modelattachment>effects\ypack_auras\econpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="68961">GatherRateBonus2</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>17</maxrange>
+    <modifyabstracttype>AbstractVillager</modifyabstracttype>
+    <forbidabstracttype>AbstractRomaPeasant</forbidabstracttype>
+    <forbidabstracttype>AbstractAnimalVillager</forbidabstracttype>
+    <persistent>1</persistent>
+    <modifytype>GatherRate</modifytype>
+    <modifymultiplier>1.20</modifymultiplier>
+    <modelattachment>effects\ypack_auras\econpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Normal<action>GatherRateBonus</action><action>GatherRateBonus2</action></tactic>
+</tactics>

@@ -58,6 +58,10 @@
           <soundset name="DanishVillagerMaleSelect">
           </soundset>
         </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianVillagerMaleSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Death">
@@ -124,6 +128,10 @@
         </choice>
         <choice name="Danes">
           <soundset name="DanishVillagerMaleAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianVillagerMaleAcknowledge">
           </soundset>
         </choice>
       </civlogic>

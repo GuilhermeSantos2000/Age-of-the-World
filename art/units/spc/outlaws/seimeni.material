@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/spc/outlaws/textures/Seimeni_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/spc/outlaws/textures/Seimeni_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units/spc/outlaws/textures/Seimeni_mata_Masks">
+      </texture>
+      <texture name="Details" override="units/spc/outlaws/textures/Seimeni_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -10,6 +10,10 @@
           <soundset name="DanishMilitaryAotWSelect">
           </soundset>
         </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianMilitarySelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -46,6 +50,18 @@
             </choice>
             <choice name="enemy">
               <soundset name="DanishMilitaryAotWAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Romanians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="RomanianMilitaryAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="RomanianMilitaryAttack">
               </soundset>
             </choice>
           </targetlogic>

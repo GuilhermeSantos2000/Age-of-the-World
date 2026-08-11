@@ -1351,4 +1351,10 @@
   <scottishclansman>
     <ability>dePromotionHpDMG<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
   </scottishclansman>
+  <skirmisher>
+    <ability>dePromotionRangeSPD<tech>RGDorobants</tech><alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+  </skirmisher>
+  <romaniancircus>
+    <ability>CircusXPGenerationPassive<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+  </romaniancircus>
 </abilities>

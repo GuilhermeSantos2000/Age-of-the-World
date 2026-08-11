@@ -1,0 +1,10 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="effects\auras\southernbelle\aura_southernbelle">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

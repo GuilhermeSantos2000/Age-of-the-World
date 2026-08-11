@@ -3904,5 +3904,11 @@
     <icon>resources\images\icons\abilities\passive_pipes_death.png</icon>
     <allowduringnorush>1</allowduringnorush>
   </power>
+  <power name="CircusXPGenerationPassive" type="UnitAction">
+    <displaynameid>605203</displaynameid>
+    <rolloverid>606314</rolloverid>
+    <icon>resources\images\icons\fire_pit\CircusXP_on.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
   
 </powers>    

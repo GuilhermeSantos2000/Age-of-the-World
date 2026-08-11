@@ -1,25 +1,25 @@
 <material>
   <submaterial name="mata">
-    <materialdef name="default">
+    <materialdef name="default_doublesided">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      <texture name="BaseColor" override="buildings\romanian_circus\textures\Romanian_Circus_mata_BaseColor">
       </texture>
-      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      <texture name="Normals" override="buildings\romanian_circus\textures\Romanian_Circus_mata_Normals">
       </texture>
-      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      <texture name="Masks" override="buildings\romanian_circus\textures\Romanian_Circus_mata_Masks">
       </texture>
     </parameters>
   </submaterial>
   <submaterial name="matb">
-    <materialdef name="default">
+    <materialdef name="default_cutout">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="homecity\homecity_units\resource_haulers\wood_bundle\textures\wood_bundle_matA_BaseColor">
+      <texture name="BaseColor" override="units\trade\supply_cart\textures\supply_cart_mata_BaseColor">
       </texture>
-      <texture name="Normals" override="homecity\homecity_units\resource_haulers\wood_bundle\textures\wood_bundle_matA_Normals">
+      <texture name="Normals" override="units\trade\supply_cart\textures\supply_cart_mata_Normals">
       </texture>
-      <texture name="Masks" override="homecity\homecity_units\resource_haulers\wood_bundle\textures\wood_bundle_matA_Masks">
+      <texture name="Masks" override="units\trade\supply_cart\textures\supply_cart_mata_Masks">
       </texture>
     </parameters>
   </submaterial>
@@ -27,23 +27,47 @@
     <materialdef name="default">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="homecity\japan\gardensstuff\textures\gardensstuff_rocks_mata_x_BaseColor">
+      <texture name="BaseColor" override="units\villagers\romanians\vardo\textures\romanian_vardo_mata_BaseColor">
       </texture>
-      <texture name="Normals" override="homecity\japan\gardensstuff\textures\gardensstuff_rocks_mata_x_Normals">
+      <texture name="Normals" override="units\villagers\romanians\vardo\textures\romanian_vardo_mata_Normals">
       </texture>
-      <texture name="Masks" override="homecity\japan\gardensstuff\textures\gardensstuff_rocks_mata_x_Masks">
+      <texture name="Masks" override="units\villagers\romanians\vardo\textures\romanian_vardo_mata_Masks">
       </texture>
     </parameters>
   </submaterial>
   <submaterial name="matd">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\field_hospital\west_shelter_age2\textures\hospital_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\field_hospital\west_shelter_age2\textures\west_shelter_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\field_hospital\west_shelter_age2\textures\west_shelter_age2_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
     <materialdef name="default">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_BaseColor">
+      <texture name="BaseColor" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_BaseColor">
       </texture>
-      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Normals">
+      <texture name="Normals" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Normals">
       </texture>
-      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\Atlas\generic_props_Masks">
+      <texture name="Masks" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matf">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_basecolor">
+      </texture>
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_normals">
+      </texture>
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_masks">
       </texture>
     </parameters>
   </submaterial>

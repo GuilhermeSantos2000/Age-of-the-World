@@ -1,0 +1,37 @@
+<tactics>
+  <action>
+    <name stringid="42178">Gather</name>
+    <typedanim type="RomanianCircus">GatherCircus</typedanim>
+    <typedmaxrange type="RomanianCircus">0.01</typedmaxrange>
+    <type>Gather</type>
+    <maxrange>0.01</maxrange>
+    <rate type="RomanianCircus">1.0</rate>
+  </action>
+  <action>
+    <name stringid="38118">BuildingAttack</name>
+    <type>Attack</type>
+    <handlogic>1</handlogic>
+    <maxrange>0.5</maxrange>
+    <rate type="LogicalTypeShipsAndBuildings">1.0 </rate>
+    <attackaction>1</attackaction>
+    <speedboost>1</speedboost>
+    <anim>HandAttack</anim>
+    <idleanim>Idle</idleanim>
+    <impacteffect>effects\impacts\melee</impacteffect>
+  </action>
+  <action>
+    <name stringid="38134">HandAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <handlogic>1</handlogic>
+    <anim>HandAttack</anim>
+    <maxrange>2</maxrange>
+    <rate type="Military">1.0 </rate>
+    <rate type="Huntable">1.0 </rate>
+    <rate type="Economic">1.0 </rate>
+    <rate type="Guardian">1.0 </rate>
+    <rate type="Herdable">1.0 </rate>
+    <impacteffect>effects\impacts\melee</impacteffect>
+  </action>
+  <tactic>Normal<speedmodifier>1.0</speedmodifier><action>Gather</action><action priority="100">BuildingAttack</action><action priority="50">HandAttack</action><attacktype>LogicalTypeVillagersAttack</attacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget></tactic>
+</tactics>

@@ -3506,8 +3506,6 @@
       <effect type="TechStatus" status="obtainable">VeteranSkirmishersShadow</effect>
       <effect type="TechStatus" status="obtainable">ImperialManOWar</effect>
       <effect type="TechStatus" status="obtainable">ImperialMonitors</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionHungaryGerman</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionRomania</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpPetard</target>
       </effect>
@@ -4925,8 +4923,6 @@
       <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">deHanoverFactory</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionHungaryGerman</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionRomania</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpPetard</target>
       </effect>
@@ -5207,8 +5203,6 @@
       <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">deHanoverFactory</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionHungaryGerman</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionRomania</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpPetard</target>
       </effect>
@@ -6184,7 +6178,7 @@
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Hussar</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranHussar</effect>
+      <effect type="TechStatus" status="obtainable">VeteranHussars</effect>
       <effect type="TechStatus" status="obtainable">RGHobelars</effect>
       <effect type="TechStatus" status="obtainable">ImperialHobelars</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -6223,10 +6217,6 @@
 	  <effect type="TechStatus" status="obtainable">FieldGun</effect>
 	  <effect type="TechStatus" status="obtainable">ImperialFieldGun</effect>
       <effect type="TechStatus" status="obtainable">IncendiaryGrenades</effect>
-      <effect type="TechStatus" status="active">SaloonJaeger</effect>
-      <effect type="TechStatus" status="active">SaloonBlackRider</effect>
-      <effect type="TechStatus" status="active">SaloonLandsknecht</effect>
-      <effect type="TechStatus" status="active">SaloonSwissPikeman</effect>
 	  
       <effect type="TechStatus" status="obtainable">PoliticianGovernor</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianLogisticianColonialBritish</effect>
@@ -6505,12 +6495,28 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Explorer</target>
       </effect>
+      <effect type="CommandAdd" proto="RomanianFortareata" page="6" column="-1">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+	  <effect type="SetName" proto="Explorer" culture="none" newname="606324" newrollover="606325">
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="Explorer" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVoivodeIcon</target>
+      </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">PlantedForest</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ForestPlanter</target>
       </effect>
       <effect type="TechStatus" status="active">AAStandardStartingTechs</effect>
       <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
       <effect type="TechStatus" status="active">DEGrenadierEnable</effect>
+      <effect type="TechStatus" status="active">XPTrickle</effect>
+	  <effect type="SetOnShipmentSentTech" amount="1.00">RomaPeasantShipmentBuildLimitIncreaseShadow</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CarpathianSheep</target>
       </effect>
@@ -6527,25 +6533,37 @@
         <target type="ProtoUnit">Settler</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">RomaPeasant</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVardo</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Mill</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Estate</target>
+        <target type="ProtoUnit">Plantation</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CarpathianPasture</target>
+        <target type="ProtoUnit">RomanianCarpathianPasture</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Circus</target>
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianCircus</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Capitol</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Barracks</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Falconet</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Stable</target>
@@ -6568,18 +6586,22 @@
 	  <effect type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
         <target type="ProtoUnit">Outpost</target>
       </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">FortareataBastions</effect>
+      <effect type="TechStatus" status="obtainable">FortareataRefugeTowers</effect>
+      <effect type="Data" action="VillagerShieldAura" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Dock</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Market</target>
       </effect>
-      <effect type="TechStatus" status="active">XPTrickle</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Arsenal</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CWallGate</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">RomanianPaintedMonastery</target>
@@ -6588,7 +6610,7 @@
         <target type="ProtoUnit">FishingBoat</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Mortar</target>
+        <target type="ProtoUnit">CWallGate</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">WallStraight2</target>
@@ -6606,10 +6628,7 @@
         <target type="ProtoUnit">Galleon</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Culverin</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Caravel</target>
+        <target type="ProtoUnit">Galley</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Monitor</target>
@@ -6619,99 +6638,123 @@
       <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">Factory</target>
       </effect>
+      <effect type="CommandRemove" tech="FactoryPrintingPress">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect type="CommandRemove" command="FactoryProduceXP">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
       <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">deHanoverFactory</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">ImperialCannon</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFieldGun</effect>
-      <effect type="TechStatus" status="obtainable">FieldGun</effect>
-      <effect type="TechStatus" status="obtainable">VeteranDragoonsShadow</effect>
-      <effect type="TechStatus" status="obtainable">VeteranSkirmishersShadow</effect>
-      <effect type="TechStatus" status="obtainable">ImperialManOWar</effect>
-      <effect type="TechStatus" status="obtainable">ImperialMonitors</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionHungaryGerman</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionRomania</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpPetard</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">ImperialHorseArtillery</effect>
-      <effect type="TechStatus" status="obtainable">HeavyHorseArtillery</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">xpHorseArtillery</target>
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">VeteranMuleArtillery</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpSpy</target>
       </effect>
       <effect type="TechStatus" status="obtainable">ShipHowitzers</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">deFinnishRider</target>
+        <target type="ProtoUnit">RomanianBoyar</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranFinnishRider</effect>
-      <effect type="TechStatus" status="obtainable">GuardFinnishRider</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFinnishRider</effect>
-	  <effect type="SetName" proto="deFinnishRider" culture="none" newname="600800">
-      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranBoyar</effect>
+      <effect type="TechStatus" status="obtainable">GuardBoyar</effect>
+      <effect type="TechStatus" status="obtainable">ImperialBoyar</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">FinnishHakkapel</target>
+        <target type="ProtoUnit">CavalryArcher</target>
       </effect>
+      <effect type="Data" amount="0.75" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Food" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="-1.00" subtype="PopulationCount" relativity="Absolute">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranCavalryArchersShadow</effect>
+      <effect type="TechStatus" status="obtainable">RGWallachianArchers</effect>
+      <effect type="TechStatus" status="obtainable">ImperialWallachianArchers</effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranDragoonsShadow</effect>
+      <effect type="TechStatus" status="obtainable">RGRosiorDragoons</effect>
+      <effect type="TechStatus" status="obtainable">ImperialRosiorDragoons</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Pikeman</target>
+        <target type="ProtoUnit">RomanianLefegii</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranPikemen</effect>
-      <effect type="TechStatus" status="obtainable">GuardFinnishPikeman</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFinnishPikeman</effect>
-      <effect type="TechStatus" status="obtainable">VeteranFinnishHakkapel</effect>
-      <effect type="TechStatus" status="obtainable">GuardFinnishHakkapel</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFinnishHakkapel</effect>
+      <effect type="TechStatus" status="obtainable">VeteranLefegii</effect>
+      <effect type="TechStatus" status="obtainable">GuardLefegii</effect>
+      <effect type="TechStatus" status="obtainable">ImperialLefegii</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">KarelianJaeger</target>
+        <target type="ProtoUnit">Crossbowman</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranKarelianJaeger</effect>
-      <effect type="TechStatus" status="obtainable">GuardKarelianJaeger</effect>
-      <effect type="TechStatus" status="obtainable">ImperialKarelianJaeger</effect>
+      <effect type="TechStatus" status="obtainable">VeteranCrossbowmen</effect>
+      <effect type="TechStatus" status="obtainable">RGCiohodari</effect>
+      <effect type="TechStatus" status="obtainable">ImperialCiohodari</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">KarelianSpearman</target>
+        <target type="ProtoUnit">RomanianVanator</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranKarelianSpearman</effect>
-      <effect type="TechStatus" status="obtainable">GuardKarelianSpearman</effect>
-      <effect type="TechStatus" status="obtainable">ImperialKarelianSpearman</effect>
+      <effect type="TechStatus" status="obtainable">VeteranVanator</effect>
+      <effect type="TechStatus" status="obtainable">GuardVanator</effect>
+      <effect type="TechStatus" status="obtainable">ImperialVanator</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">FinnishWhiteGuard</target>
+        <target type="ProtoUnit">Halberdier</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranFinnishWhiteGuard</effect>
-      <effect type="TechStatus" status="obtainable">GuardFinnishWhiteGuard</effect>
-	  <effect type="TechStatus" status="obtainable">ImperialFinnishWhiteGuard</effect>
+      <effect type="TechStatus" status="obtainable">GuardHalberdiers</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHalberdiers</effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranSkirmishersShadow</effect>
+      <effect type="TechStatus" status="obtainable">RGDorobants</effect>
+	  <effect type="TechStatus" status="obtainable">ImperialDorobants</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Falconet</target>
       </effect>
-	  <effect type="TechStatus" status="obtainable">FieldGun</effect>
-	  <effect type="TechStatus" status="obtainable">ImperialFieldGun</effect>
-      <effect type="TechStatus" status="obtainable">IncendiaryGrenades</effect>
-      <effect type="TechStatus" status="active">SaloonJaeger</effect>
-      <effect type="TechStatus" status="active">SaloonBlackRider</effect>
-      <effect type="TechStatus" status="active">SaloonLandsknecht</effect>
-      <effect type="TechStatus" status="active">SaloonSwissPikeman</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Culverin</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Mortar</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ImperialCannon</effect>
+      <effect type="TechStatus" status="obtainable">ImperialFieldGun</effect>
+      <effect type="TechStatus" status="obtainable">FieldGun</effect>
+      <effect type="TechStatus" status="obtainable">ImperialManOWar</effect>
+      <effect type="TechStatus" status="obtainable">ImperialMonitors</effect>
 	  
-      <effect type="TechStatus" status="obtainable">DEPoliticianLogisticianSwedish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianBotanistFinnish</effect>
       <effect type="TechStatus" status="obtainable">PoliticianGovernor</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianStewardRomanian</effect>
       <effect type="TechStatus" status="obtainable">PoliticianPhilosopherPrince</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianNaturalist</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianInventorColonial</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianMercContractorFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianFarmlandLordFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianMarksmanFinnish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianAdmiralOttoman</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianPirate</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianMarksmanRomanian</effect>
       <effect type="TechStatus" status="obtainable">PoliticianBishopFortress</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianExiledPrince</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianKarelianEmbassadorFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianCavalierFinnish</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianLogistician</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianEngineer</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianSeaAdmiralFinnish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianWhiteGeneralFinnish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianMercContractorRomanian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianAdventurerRomanian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianTycoon</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianViceroyBritish</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianHegumenRomanian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianFrontierCaptainRomanian</effect>
       <effect type="TechStatus" status="obtainable">PoliticianPresidente</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianKnight</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianImpalerRomanian</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianMercContractor</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianInventor</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianKnight</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianRoyalistCaucasus</effect>
     </effects>
   </tech>
   <tech name="Age0Muisca" type="Normal">
@@ -18895,6 +18938,7 @@
 	  <effect type="TechStatus" status="obtainable">PigUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">ChickenUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">NguniCowUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">CarpathianSheepUnlockShadow</effect>
     </effects>
   </tech>
   <tech name="EliteTamoioFireStarter" type="Normal">
@@ -37969,6 +38013,7 @@
     <flag>CountsTowardMilitaryScore</flag>
     <flag>Shadow</flag>
     <prereqs>
+      <techstatus status="Active">VeteranHussars</techstatus>
       <techstatus status="Active">Industrialize</techstatus>
     </prereqs>
     <effects>
@@ -38234,15 +38279,15 @@
       <techstatus status="Active">Fortressize</techstatus>
     </prereqs>
     <effects>
-      <effect type="Data" amount="13.00" subtype="FreeHomeCityUnit" unittype="MercHighlander" relativity="Absolute">
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="deMercHarquebusier" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="MercHighlander" relativity="Absolute">
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="deMercHarquebusier" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="SetName" proto="MercHighlander" culture="none" newname="606302">
+      <effect type="SetName" proto="deMercHarquebusier" culture="none" newname="606302">
       </effect>
     </effects>
   </tech>
@@ -38288,6 +38333,927 @@
       </effect>
       <effect type="TechStatus" status="active">VeteranLowlander</effect>
       <effect type="TechStatus" status="active">RGHighlanders</effect>
+    </effects>
+  </tech>
+  <tech name="RomaPeasantShipmentBuildLimitIncreaseShadow" type="Normal">
+    <dbid>801466</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>YPInfiniteTech</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomaPeasant</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranLefegii" type="Normal">
+    <dbid>801467</dbid>
+    <displaynameid>606334</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_sword_infantry\veteran_sword_infantry.png</icon>
+    <rollovertextid>606337</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+      <effect type="SetName" proto="RomanianLefegii" culture="none" newname="606334">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="RomanianLefegii" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardLefegii" type="Normal">
+    <dbid>801468</dbid>
+    <displaynameid>606335</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_sword_infantry\guard_sword_infantry.png</icon>
+    <rollovertextid>606337</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranLefegii</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="RomanianLefegii" culture="none" newname="606335">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="RomanianLefegii" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialLefegii" type="Normal">
+    <dbid>801469</dbid>
+    <displaynameid>606336</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_sword_infantry\imperial_sword_infantry.png</icon>
+    <rollovertextid>606337</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardLefegii</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+      <effect type="SetName" proto="RomanianLefegii" culture="none" newname="606336">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGCiohodari" type="Normal">
+    <dbid>801470</dbid>
+    <displaynameid>606338</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_archer_infantry\guard_archer_infantry.png</icon>
+    <rollovertextid>606341</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranCrossbowmen</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Crossbowman" culture="none" newname="606338">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+	  <effect type="Data" protoaction="VoivodeHPBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+	  <effect type="Data" protoaction="VoivodeDamageBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Crossbowman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialCiohodari" type="Normal">
+    <dbid>801471</dbid>
+    <displaynameid>606339</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_archer_infantry\imperial_archer_infantry.png</icon>
+    <rollovertextid>606340</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGCiohodari</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="SetName" proto="Crossbowman" culture="none" newname="606339">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranVanator" type="Normal">
+    <dbid>801472</dbid>
+    <displaynameid>606342</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_infantry\veteran_infantry.png</icon>
+    <rollovertextid>606345</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="SetName" proto="RomanianVanator" culture="none" newname="606342">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardVanator" type="Normal">
+    <dbid>801473</dbid>
+    <displaynameid>606343</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
+    <rollovertextid>606345</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranVanator</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="RomanianVanator" culture="none" newname="606343">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialVanator" type="Normal">
+    <dbid>801474</dbid>
+    <displaynameid>606344</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
+    <rollovertextid>606345</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardVanator</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="SetName" proto="RomanianVanator" culture="none" newname="606344">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGDorobants" type="Normal">
+    <dbid>801475</dbid>
+    <displaynameid>606346</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
+    <rollovertextid>606351</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Skirmisher" culture="none" newname="606347">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyEnable" relativity="Absolute">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.05" subtype="VeterancyBonus" rank="0" modifytype="MaximumVelocity" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyBonus" rank="0" modifytype="RangeAbsolute" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="VeterancyBonus" rank="1" modifytype="MaximumVelocity" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyBonus" rank="2" modifytype="RangeAbsolute" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="VeterancyBonus" rank="2" modifytype="MaximumVelocity" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="VeterancyBonus" rank="2" modifytype="RangeAbsolute" relativity="Assign">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="CommandAdd" command="Abilities" page="11" column="0">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Skirmisher" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialDorobants" type="Normal">
+    <dbid>801476</dbid>
+    <displaynameid>606348</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
+    <rollovertextid>606350</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGDorobants</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="SetName" proto="Skirmisher" culture="none" newname="606349">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranBoyar" type="Normal">
+    <dbid>801477</dbid>
+    <displaynameid>124620</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_cavalry\veteran_cavalry.png</icon>
+    <rollovertextid>606352</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianBoyar</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianBoyar</target>
+      </effect>
+      <effect type="SetName" proto="RomanianBoyar" culture="none" newname="124620">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="RomanianBoyar" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardBoyar" type="Normal">
+    <dbid>801478</dbid>
+    <displaynameid>124621</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_cavalry\guard_cavalry.png</icon>
+    <rollovertextid>606352</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranBoyar</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="RomanianBoyar" culture="none" newname="124621">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianBoyar</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianBoyar</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="RomanianBoyar" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialBoyar" type="Normal">
+    <dbid>801479</dbid>
+    <displaynameid>124622</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
+    <rollovertextid>606352</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardBoyar</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianBoyar</target>
+      </effect>
+      <effect type="SetName" proto="RomanianBoyar" culture="none" newname="124622">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianBoyar</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGWallachianArchers" type="Normal">
+    <dbid>801480</dbid>
+    <displaynameid>606353</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_cavalry\guard_cavalry.png</icon>
+    <rollovertextid>606358</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="CavalryArcher" culture="none" newname="606354">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="MaximumVelocity" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CavalryArcher" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialWallachianArchers" type="Normal">
+    <dbid>801481</dbid>
+    <displaynameid>606355</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
+    <rollovertextid>606357</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGWallachianArchers</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="SetName" proto="CavalryArcher" culture="none" newname="606356">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGRosiorDragoons" type="Normal">
+    <dbid>801482</dbid>
+    <displaynameid>606359</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_cavalry\guard_cavalry.png</icon>
+    <rollovertextid>606364</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Dragoon" culture="none" newname="606360">
+      </effect>
+      <effect type="Data" amount="1.40" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+      <effect type="Data" amount="1.40" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Dragoon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialRosiorDragoons" type="Normal">
+    <dbid>801483</dbid>
+    <displaynameid>606361</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
+    <rollovertextid>606363</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGRosiorDragoons</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+      <effect type="SetName" proto="Dragoon" culture="none" newname="606362">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranMuleArtillery" type="Normal">
+    <dbid>801484</dbid>
+    <displaynameid>606365</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_artillery\veteran_artillery.png</icon>
+    <rollovertextid>606372</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+      <effect type="SetName" proto="RomanianMuleArtillery" culture="none" newname="606365">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="RomanianMuleArtillery" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGBronzeCannons" type="Normal">
+    <dbid>801485</dbid>
+    <displaynameid>606366</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_artillery\guard_artillery.png</icon>
+    <rollovertextid>606371</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranMuleArtillery</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="RomanianMuleArtillery" culture="none" newname="606367">
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+      <effect type="Data" amount="0.60" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="RomanianMuleArtillery" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialBronzeCannons" type="Normal">
+    <dbid>801486</dbid>
+    <displaynameid>606368</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_artillery\imperial_artillery.png</icon>
+    <rollovertextid>606370</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGBronzeCannons</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+      <effect type="SetName" proto="RomanianMuleArtillery" culture="none" newname="606369">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianMuleArtillery</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranHutsul" type="Normal">
+    <dbid>801487</dbid>
+    <displaynameid>606416</displaynameid>
+    <cost resourcetype="Wood">100.0000</cost>
+    <cost resourcetype="Gold">75.0000</cost>
+    <researchpoints>10.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_infantry\veteran_infantry.png</icon>
+    <rollovertextid>606418</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>YPNativeImprovement</flag>
+    <flag>DENativeUnitUpgrade</flag>
+    <flag>DENoTextMessageIfFree</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">NatHutsulWarrior</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">NatHutsulWarrior</target>
+      </effect>
+      <effect type="SetName" proto="NatHutsulWarrior" culture="none" newname="606419">
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">NatMercHutsulWarrior</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">NatMercHutsulWarrior</target>
+      </effect>
+      <effect type="SetName" proto="NatMercHutsulWarrior" culture="none" newname="606419">
+      </effect>
+      <effect type="SetName" proto="NatHutsulWarrior" culture="none" newname="606421" reqtech="ImpLegendaryNativesShadow">
+      </effect>
+      <effect type="SetName" proto="NatMercHutsulWarrior" culture="none" newname="606421" reqtech="ImpLegendaryNativesShadow">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardHutsul" type="Normal">
+    <dbid>801488</dbid>
+    <displaynameid>606417</displaynameid>
+    <cost resourcetype="Wood">400.0000</cost>
+    <cost resourcetype="Gold">400.0000</cost>
+    <researchpoints>10.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
+    <rollovertextid>606418</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>YPNativeImprovement</flag>
+    <flag>DENativeUnitUpgrade</flag>
+    <flag>DENoTextMessageIfFree</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+      <techstatus status="Active">VeteranHutsul</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">NatHutsulWarrior</target>
+      </effect>
+      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">NatHutsulWarrior</target>
+      </effect>
+      <effect type="SetName" proto="NatHutsulWarrior" culture="none" newname="606420">
+      </effect>
+      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">NatMercHutsulWarrior</target>
+      </effect>
+      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">NatMercHutsulWarrior</target>
+      </effect>
+      <effect type="SetName" proto="NatMercHutsulWarrior" culture="none" newname="606420">
+      </effect>
+      <effect type="SetName" proto="NatHutsulWarrior" culture="none" newname="606421" reqtech="ImpLegendaryNativesShadow">
+      </effect>
+      <effect type="SetName" proto="NatMercHutsulWarrior" culture="none" newname="606421" reqtech="ImpLegendaryNativesShadow">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HutsulAxes" type="Normal">
+    <dbid>801489</dbid>
+    <displaynameid>606423</displaynameid>
+    <cost resourcetype="Food">150.0000</cost>
+    <cost resourcetype="Gold">150.0000</cost>
+    <researchpoints>10.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\HutsulAxes.png</icon>
+    <rollovertextid>606424</rollovertextid>
+    <flag>CountsTowardEconomicScore</flag>
+    <flag>YPNativeImprovement</flag>
+    <prereqs>
+      <techstatus status="Active">Colonialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Tree" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="ypGroveBuilding" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="HandAttack" amount="1.10" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">NatHutsulWarrior</target>
+      </effect>
+      <effect type="Data" action="VolleyAttack" amount="1.10" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">NatHutsulWarrior</target>
+      </effect>
+      <effect type="Data" action="HandAttack" amount="1.10" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">NatMercHutsulWarrior</target>
+      </effect>
+      <effect type="Data" action="VolleyAttack" amount="1.10" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">NatMercHutsulWarrior</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="MukhaUprising" type="Normal">
+    <dbid>801490</dbid>
+    <displaynameid>606425</displaynameid>
+    <cost resourcetype="Food">200.0000</cost>
+    <cost resourcetype="Wood">200.0000</cost>
+    <researchpoints>10.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\pillage\pillage.png</icon>
+    <rollovertextid>606426</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>YPNativeImprovement</flag>
+    <prereqs>
+      <techstatus status="Active">Colonialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" action="BuildingAttack" amount="1.40" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Polonyna" type="Normal">
+    <dbid>801491</dbid>
+    <displaynameid>606427</displaynameid>
+    <cost resourcetype="Wood">125.0000</cost>
+    <cost resourcetype="Gold">125.0000</cost>
+    <researchpoints>10.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Polonyna.png</icon>
+    <rollovertextid>606428</rollovertextid>
+    <flag>CountsTowardEconomicScore</flag>
+    <flag>YPNativeImprovement</flag>
+    <prereqs>
+      <techstatus status="Active">Colonialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
+        <target type="ProtoUnit">Herdable</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Herdable" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchPrimores" type="Normal">
+    <dbid>801492</dbid>
+    <displaynameid>606429</displaynameid>
+    <cost resourcetype="Food">1500.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchPrimores.png</icon>
+    <rollovertextid>606430</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="deMercBosniak" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="deMercBosniak" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetName" proto="deMercBosniak" culture="none" newname="606436">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchTransylvanianFortresses" type="Normal">
+    <dbid>801493</dbid>
+    <displaynameid>606431</displaynameid>
+    <cost resourcetype="Food">500.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchTransylvanianFortresses.png</icon>
+    <rollovertextid>606432</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Colonialize</techstatus>
+    </prereqs>
+    <effects>
+     <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="RomanianFortareataWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">FortareataRefugeTowers</target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">FortareataRefugeTowers</target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Food" relativity="Percent">
+        <target type="Tech">FortareataBastions</target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">FortareataBastions</target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">FortareataBastions</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchSeimeniRoyalGuards" type="Normal">
+    <dbid>801494</dbid>
+    <displaynameid>606433</displaynameid>
+    <cost resourcetype="Gold">2000.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchSeimeniRoyalGuards.png</icon>
+    <rollovertextid>606434</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="deSaloonHajduk" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="deSaloonHajduk" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetName" proto="deSaloonHajduk" culture="none" newname="606435">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortareataRefugeTowers" type="Normal">
+    <dbid>801495</dbid>
+    <displaynameid>606437</displaynameid>
+    <cost resourcetype="Wood">500.0000</cost>
+    <cost resourcetype="Gold">500.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\FortareataRefugeTowers.png</icon>
+    <rollovertextid>606438</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" action="CannonAttack" amount="6.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+      <effect type="Data" action="BuildingAttack" amount="6.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+      <effect type="Data" amount="6.00" subtype="LOS" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="FortareataBastions" type="Normal">
+    <dbid>801496</dbid>
+    <displaynameid>606439</displaynameid>
+    <cost resourcetype="Food">300.0000</cost>
+    <cost resourcetype="Wood">300.0000</cost>
+    <cost resourcetype="Gold">300.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\FortareataBastions.png</icon>
+    <rollovertextid>606440</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
     </effects>
   </tech>
   <tech name="TribalInuitChief2" type="Normal">
@@ -49088,6 +50054,145 @@
       <effect type="TechStatus" status="active">DEVeteranStuart</effect>
       <effect type="TechStatus" status="active">DEGuardStuart</effect>
       <effect type="SetAge">Age4</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianStewardRomanian" type="Normal">
+    <dbid>300477</dbid>
+    <displaynameid>606461</displaynameid>
+    <cost resourcetype="Food">800.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_ii.png</icon>
+    <rollovertextid>606462</rollovertextid>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deHomesteadWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetAge">Age1</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianMercContractorRomanian" type="Normal">
+    <dbid>300478</dbid>
+    <displaynameid>91552</displaynameid>
+    <cost resourcetype="Food">1200.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>105.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <rollovertextid>606463</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="SetAge">Age2</effect>
+      <effect type="TechStatus" status="active">deSaloonHajduk</effect>
+      <effect type="TechStatus" status="active">deMercPandour</effect>
+      <effect type="TechStatus" status="active">deSaloonOutlawCossackRider</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianHegumenRomanian" type="Normal">
+    <dbid>300479</dbid>
+    <displaynameid>606464</displaynameid>
+    <cost resourcetype="Food">2000.0000</cost>
+    <cost resourcetype="Gold">1200.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <rollovertextid>606465</rollovertextid>
+    <flag>CountsTowardEconomicScore</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="Data" action="GatherRateBonus" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianPaintedMonastery</target>
+      </effect>
+      <effect type="Data" action="GatherRateBonus2" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianPaintedMonastery</target>
+      </effect>
+      <effect type="SetAge">Age3</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianFrontierCaptainRomanian" type="Normal">
+    <dbid>300480</dbid>
+    <displaynameid>606466</displaynameid>
+    <cost resourcetype="Food">2000.0000</cost>
+    <cost resourcetype="Gold">1200.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <rollovertextid>606467</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="SetAge">Age3</effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="RomanianFortareataWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianImpalerRomanian" type="Normal">
+    <dbid>300481</dbid>
+    <displaynameid>606468</displaynameid>
+    <cost resourcetype="Food">4000.0000</cost>
+    <cost resourcetype="Gold">4000.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_v.png</icon>
+    <rollovertextid>606469</rollovertextid>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Military</target>
+      </effect>
+      <effect type="SetAge">Age4</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianMarksmanRomanian" type="Normal">
+    <dbid>300482</dbid>
+    <displaynameid>35637</displaynameid>
+    <cost resourcetype="Food">1200.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>105.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <rollovertextid>606470</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="SetAge">Age2</effect>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianAdventurerRomanian" type="Normal">
+    <dbid>300483</dbid>
+    <displaynameid>35470</displaynameid>
+    <cost resourcetype="Food">1200.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>105.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <rollovertextid>606471</rollovertextid>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="SetAge">Age2</effect>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="RomanianLefegii" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="HCInuitShipFishingBoats2" type="Normal">
@@ -80161,6 +81266,25 @@
       <effect type="Data" amount="1.05" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">AbstractDefensiveBuilding</target>
       </effect>
+	  <effect type="CommandRemove" command="ClanMacGregor">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+	  <effect type="CommandRemove" command="ClanDouglas">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge1" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge1" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge1" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">LordLyonCourtAge2Shadow</effect>
+      <effect type="TechStatus" status="obtainable">LordLyonCourtAge3Shadow</effect>
+      <effect type="TechStatus" status="obtainable">LordLyonCourtAge4Shadow</effect>
+      <effect type="TechStatus" status="obtainable">LordLyonCourtAge5Shadow</effect>
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
@@ -80281,6 +81405,1066 @@
         </target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="LordLyonCourtAge2Shadow" type="Normal">
+    <dbid>105543</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Colonialize</techstatus>
+      <techstatus status="Active">HCScottishLordLyonCourt</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="CommandRemove" command="ClanCampbell">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+	  <effect type="CommandRemove" command="ClanMacDonald">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge2" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="LordLyonCourtAge3Shadow" type="Normal">
+    <dbid>105544</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+      <techstatus status="Active">HCScottishLordLyonCourt</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="CommandRemove" command="ClanElliot">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+	  <effect type="CommandRemove" command="ClanStewart">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge3" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="LordLyonCourtAge4Shadow" type="Normal">
+    <dbid>105545</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+      <techstatus status="Active">HCScottishLordLyonCourt</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryDamageIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryHitpointsIncreaseAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanStewartHealAge4" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="LordLyonCourtAge5Shadow" type="Normal">
+    <dbid>105546</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">HCScottishLordLyonCourt</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" action="ClanMacGregorBuildingWorkRateBonusAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingDamageIncreaseAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanCampbellAuraAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryDamageIncreaseAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanMacDonaldInfantryHitpointsIncreaseAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryDamageIncreaseAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanElliotCavalryHitpointsIncreaseAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" action="ClanStewartHealAge5" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipCarpathianSheep1" type="Normal">
+    <dbid>105547</dbid>
+    <displaynameid>606373</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_CarpathianSheep.png</icon>
+    <rollovertextid>79863</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="CarpathianSheep" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deHomesteadWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipCarpathianSheep2" type="Normal">
+    <dbid>105548</dbid>
+    <displaynameid>606374</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\carpathiansheep_icon.png</icon>
+    <rollovertextid>79863</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="CarpathianSheep" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deHomesteadWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipCarpathianSheep3" type="Normal">
+    <dbid>105549</dbid>
+    <displaynameid>606375</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\carpathiansheep_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="20.00" subtype="FreeHomeCityUnit" unittype="CarpathianSheep" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCExplorerRomanian" type="Normal">
+    <dbid>105550</dbid>
+    <displaynameid>606376</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_explorer_romanian.png</icon>
+    <rollovertextid>606377</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="ExplorerDog" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.60" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Hero</target>
+      </effect>
+      <effect type="Data" amount="1.60" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Hero</target>
+      </effect>
+      <effect mergeMode="add" type="Data" protoaction="FrightenDamage" amount="1.00" subtype="ProtoActionAdd" unittype="ypMonkJapanese" relativity="Assign">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" action="FrightenDamage" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansEvilEye" type="Normal">
+    <dbid>105551</dbid>
+    <displaynameid>606379</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansEvilEye.png</icon>
+    <rollovertextid>606380</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="RomaPeasantHinderAura" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomaPeasant</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansWarBears" type="Normal">
+    <dbid>105552</dbid>
+    <displaynameid>606381</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansWarBears.png</icon>
+    <rollovertextid>606382</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="Gather" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="SetUnitType" unittype="ValidIdleVillager" relativity="Assign">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="SetUnitType" unittype="AbstractVillager" relativity="Assign">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractPet" relativity="Assign">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="BasePercent">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipLefegii1" type="Normal">
+    <dbid>105553</dbid>
+    <displaynameid>606383</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\lefegii_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="RomanianLefegii" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipLefegii2" type="Normal">
+    <dbid>105554</dbid>
+    <displaynameid>606384</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\lefegii_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="RomanianLefegii" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipLefegii3" type="Normal">
+    <dbid>105555</dbid>
+    <displaynameid>606385</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\lefegii_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="RomanianLefegii" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipLefegii4" type="Normal">
+    <dbid>105556</dbid>
+    <displaynameid>606386</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\lefegii_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="24.00" subtype="FreeHomeCityUnit" unittype="RomanianLefegii" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipVanators1" type="Normal">
+    <dbid>105557</dbid>
+    <displaynameid>606387</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\vanator_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipVanators2" type="Normal">
+    <dbid>105558</dbid>
+    <displaynameid>606388</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\vanator_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipVanators3" type="Normal">
+    <dbid>105559</dbid>
+    <displaynameid>606389</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\vanator_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="14.00" subtype="FreeHomeCityUnit" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipVanators4" type="Normal">
+    <dbid>105560</dbid>
+    <displaynameid>606390</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\vanator_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipVanators5" type="Normal">
+    <dbid>105561</dbid>
+    <displaynameid>606391</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\vanator_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="16.00" subtype="FreeHomeCityUnit" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipVanatorsRepeat" type="Normal">
+    <dbid>105562</dbid>
+    <displaynameid>606392</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_Vanator.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="RomanianVanator" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipBoyars1" type="Normal">
+    <dbid>105563</dbid>
+    <displaynameid>606393</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_boyar_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="RomanianBoyar" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipBoyars2" type="Normal">
+    <dbid>105564</dbid>
+    <displaynameid>606394</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_boyar_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="RomanianBoyar" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipBoyars3" type="Normal">
+    <dbid>105565</dbid>
+    <displaynameid>606395</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_boyar_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="RomanianBoyar" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipBoyars4" type="Normal">
+    <dbid>105566</dbid>
+    <displaynameid>606396</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_boyar_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="RomanianBoyar" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipBoyars5" type="Normal">
+    <dbid>105567</dbid>
+    <displaynameid>606397</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_boyar_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="RomanianBoyar" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipMuleArtillery1" type="Normal">
+    <dbid>105568</dbid>
+    <displaynameid>606398</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\muleartillery_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="RomanianMuleArtillery" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansShipMuleArtillery2" type="Normal">
+    <dbid>105569</dbid>
+    <displaynameid>606399</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\muleartillery_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="RomanianMuleArtillery" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansGambesons" type="Normal">
+    <dbid>105570</dbid>
+    <displaynameid>606400</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansGambesons.png</icon>
+    <rollovertextid>606401</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.12" subtype="ArmorSpecific" newtype="Ranged" relativity="Absolute">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansViteji" type="Normal">
+    <dbid>105571</dbid>
+    <displaynameid>606402</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansViteji.png</icon>
+    <rollovertextid>606403</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+	  <effect type="Data" protoaction="VoivodeHPBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+	  <effect type="Data" protoaction="VoivodeDamageBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">RomanianLefegii</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansFustasi" type="Normal">
+    <dbid>105572</dbid>
+    <displaynameid>606404</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansFustasi.png</icon>
+    <rollovertextid>606405</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Halberdier</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Halberdier</target>
+      </effect>
+	  <effect type="Data" protoaction="VoivodeHPBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Halberdier</target>
+      </effect>
+	  <effect type="Data" protoaction="VoivodeDamageBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Halberdier</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansSiegeOfSvishtov" type="Normal">
+    <dbid>105573</dbid>
+    <displaynameid>606406</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansSiegeOfSvishtov.png</icon>
+    <rollovertextid>606407</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="Culverin" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="2.1" subtype="DamageBonus" unittype="Building" allactions="1" relativity="Absolute">
+        <target type="ProtoUnit">Culverin</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansCalarasiHorsemen" type="Normal">
+    <dbid>105574</dbid>
+    <displaynameid>606408</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansCalarasiHorsemen.png</icon>
+    <rollovertextid>606409</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianBoyar</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianBoyar</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CavalryArcher</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansPeactimeHunters" type="Normal">
+    <dbid>105575</dbid>
+    <displaynameid>606410</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansPeactimeHunters.png</icon>
+    <rollovertextid>606411</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="LOS" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="Data" protoaction="HealNearHuntables" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="Data" action="Hunting" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVanator</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansYatagans" type="Normal">
+    <dbid>105576</dbid>
+    <displaynameid>606412</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansYatagans.png</icon>
+    <rollovertextid>606413</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="CoverHandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" action="DefendHandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" action="HandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" action="CoverHandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandCavalry</target>
+      </effect>
+      <effect type="Data" action="DefendHandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandCavalry</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandCavalry</target>
+      </effect>
+      <effect type="Data" action="TrampleHandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandCavalry</target>
+      </effect>
+      <effect type="Data" action="HandAttack" amount="0.65" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandCavalry</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansBronzeCannonFoundry" type="Normal">
+    <dbid>105577</dbid>
+    <displaynameid>606414</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansBronzeCannonFoundry.png</icon>
+    <rollovertextid>606415</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TechStatus" status="obtainable">RGBronzeCannons</effect>
+      <effect type="TechStatus" status="obtainable">ImperialBronzeCannons</effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">RGBronzeCannons</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">RGBronzeCannons</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansCarpathianAllies" type="Normal">
+    <dbid>105578</dbid>
+    <displaynameid>606441</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansCarpathianAllies.png</icon>
+    <rollovertextid>606442</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="RomanianCarpathianPastureWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">NatHutsulWarrior</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranHutsul</effect>
+      <effect type="TechStatus" status="obtainable">GuardHutsul</effect>
+      <effect type="TechStatus" status="obtainable">HutsulAxes</effect>
+      <effect type="TechStatus" status="obtainable">MukhaUprising</effect>
+      <effect type="TechStatus" status="obtainable">Polonyna</effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansCarpathianMountainPasses" type="Normal">
+    <dbid>105579</dbid>
+    <displaynameid>606443</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansCarpathianMountainPasses.png</icon>
+    <rollovertextid>606444</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="RomanianCarpathianPastureWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" action="CannonAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianCarpathianPasture</target>
+      </effect>
+      <effect type="Data" action="AntiShipAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomanianCarpathianPasture</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRoyalDecreeRomanians" type="Normal">
+    <dbid>105580</dbid>
+    <displaynameid>606445</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_royal_decree\hc_royal_decree.png</icon>
+    <rollovertextid>606446</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TechStatus" status="obtainable">ChurchPrimores</effect>
+      <effect type="TechStatus" status="obtainable">ChurchTransylvanianFortresses</effect>
+      <effect type="TechStatus" status="obtainable">ChurchSeimeniRoyalGuards</effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansOastaeCaeMare" type="Normal">
+    <dbid>105581</dbid>
+    <displaynameid>606447</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>5.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansOastaeCaeMare.png</icon>
+    <rollovertextid>606448</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TransformUnit" toprotoid="RomanianLefegii" fromprotoid="Settler">
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansBorderFortress" type="Normal">
+    <dbid>105582</dbid>
+    <displaynameid>606449</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansBorderFortress.png</icon>
+    <rollovertextid>606450</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="RomanianFortareataWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="OutpostWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AllowedAge" relativity="Assign">
+        <target type="ProtoUnit">RomanianFortareataWagon</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansCastrametation" type="Normal">
+    <dbid>105583</dbid>
+    <displaynameid>46498</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\native\castramentation.png</icon>
+    <rollovertextid>606451</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="RomanianFortareataWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="BuildPoints" relativity="BasePercent">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansUrsari" type="Normal">
+    <dbid>105584</dbid>
+    <displaynameid>606453</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansUrsari.png</icon>
+    <rollovertextid>606454</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="UrsariBonus" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">RomaPeasant</target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansDrabardi" type="Normal">
+    <dbid>105585</dbid>
+    <displaynameid>606455</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>5.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\RomaniansDrabardi.png</icon>
+    <rollovertextid>104859</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.00" subtype="AgeUpCostAbsoluteRateCap" relativity="Assign">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="-80.00" subtype="NextAgeUpCostAbsoluteShipmentRate" relativity="Assign">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="-0.085" subtype="NextAgeUpTimeFactorShipmentRate" relativity="Assign">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect tech="ypFreeCoinCrate400" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="deCrateSpanishGold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutput">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCHutsulAllies1" type="Normal">
+    <dbid>105586</dbid>
+    <displaynameid>606456</displaynameid>
+    <cost resourcetype="Gold">500.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\hutsulwarrior_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
+    <flag>DEColonialMercShipment</flag>
+    <effects>
+      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="9.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="NatMercHutsulWarrior" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCHutsulAllies2" type="Normal">
+    <dbid>105587</dbid>
+    <displaynameid>606457</displaynameid>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\hutsulwarrior_icon.png</icon>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
+    <flag>HomeCity</flag>
+    <flag>DEIndustrialMercShipment</flag>
+    <effects>
+      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="22.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="NatMercHutsulWarrior" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">VeteranHutsul</effect>
+      <effect type="TechStatus" status="active">GuardHutsul</effect>
+    </effects>
+  </tech>
+  <tech name="HCHutsulAlliesRepeat" type="Normal">
+    <dbid>105588</dbid>
+    <displaynameid>606458</displaynameid>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_HutsulWarrior.png</icon>
+    <flag>HomeCity</flag>
+    <flag>YPInfiniteTech</flag>
+    <flag>DEIndustrialRepeatMercShipment</flag>
+    <effects>
+      <effect type="Data" amount="13.00" subtype="FreeHomeCityUnit" unittype="NatMercHutsulWarrior" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">VeteranHutsul</effect>
+      <effect type="TechStatus" status="active">GuardHutsul</effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansDanubianFlotilla" type="Normal">
+    <dbid>105589</dbid>
+    <displaynameid>80919</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\infinite_galley.png</icon>
+    <flag>HomeCity</flag>
+    <flag>YPInfiniteTech</flag>
+    <effects>
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="Galley" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCAotWMercsHajduks" type="Normal">
+    <dbid>105590</dbid>
+    <displaynameid>606459</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\revolution\hajduk_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>DEFortressMercShipment</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="deSaloonHajduk" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRomaniansDanubianPrincipalities" type="Normal">
+    <dbid>105591</dbid>
+    <displaynameid>126784</displaynameid>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\revolution\danubian_principalities.png</icon>
+    <rollovertextid>606460</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="SetName" proto="NativeEmbassy" culture="none" newname="124945">
+      </effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deEmbassyTravois" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetName" proto="deEmbassyTravois" culture="easterneurope" newname="80597" newrollover="103345" newshortrollover="103344">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="NativeEmbassy" relativity="Absolute">
+        <target type="ProtoUnit">deIconEuropeanEmbassy</target>
+      </effect>
+      <effect type="TechStatus" status="active">deMapIsEuropean</effect>
+      <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="deEmbassyTravois" relativity="Absolute">
+        <target type="ProtoUnit">deIconEuropeanEmbassyTravois</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercEvzone</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercEvzone</target>
+      </effect>
+      <effect type="CommandAdd" proto="deNatMercEvzone" page="0" column="1">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deNatMercEvzone" relativity="Absolute">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deNatMercEvzone" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+      <effect type="Data" amount="-1.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">deNatMercEvzone</target>
+      </effect>
+      <effect type="TechStatus" status="active">DEVeteranPhanar</effect>
+      <effect type="TechStatus" status="obtainable">DEGuardPhanar</effect>
+      <effect type="TechStatus" status="obtainable">DENatPhanarArmatoli</effect>
+      <effect type="TechStatus" status="obtainable">DENatPhanarMountAthos</effect>
+      <effect type="TechStatus" status="obtainable">DENatPhanarByzantineLegacy</effect>
+      <effect type="TechStatus" status="obtainable">DENatPhanarAegeanShipyards</effect>
+      <effect type="CommandAdd" tech="DEGuardPhanar" page="1" column="25">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="CommandAdd" tech="DENatPhanarArmatoli" page="1" column="25">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="CommandAdd" tech="DENatPhanarMountAthos" page="1" column="25">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="CommandAdd" tech="DENatPhanarByzantineLegacy" page="1" column="25">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
+      <effect type="CommandAdd" tech="DENatPhanarAegeanShipyards" page="1" column="25">
+        <target type="ProtoUnit">NativeEmbassy</target>
+      </effect>
     </effects>
   </tech>
   <tech name="ColonializePirates" type="Normal">
@@ -82381,6 +84565,15 @@
     <icon>resources\images\icons\post_game\time_line_age_2.png</icon>
     <effects>
       <effect type="TechStatus" status="active">Colonialize</effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianPaintedMonastery</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVardo</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
     </effects>
   </tech>
   <tech name="FortressizeRomanians" type="Normal">
@@ -82392,6 +84585,15 @@
 	  <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
       </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianPaintedMonastery</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVardo</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
     </effects>
   </tech>
   <tech name="IndustrializeRomanians" type="Normal">
@@ -82401,6 +84603,15 @@
     <flag>Shadow</flag>
     <effects>
       <effect type="TechStatus" status="active">Industrialize</effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianPaintedMonastery</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVardo</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
     </effects>
   </tech>
   <tech name="ImperializeRomanians" type="Normal">
@@ -82410,6 +84621,15 @@
     <flag>Shadow</flag>
     <effects>
       <effect type="TechStatus" status="active">Imperialize</effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianPaintedMonastery</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianVardo</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
     </effects>
   </tech>
   <tech name="ColonializeMuisca" type="Normal">
@@ -83231,6 +85451,22 @@
       </effect>
     </effects>
   </tech>
+  <tech name="CarpathianSheepUnlockShadow" type="Normal">
+    <dbid>901047</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="CarpathianSheep" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">CarpathianSheep</target>
+      </effect>
+    </effects>
+  </tech>
   
   <!--END OF TUPI GUARDIAN SHADOWTECHS TECHS-->
   
@@ -83696,6 +85932,9 @@
   </tech>
   <tech name="SelectiveBreeding">
     <effects>
+	  <effect mergeMode="add" type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
+        <target type="ProtoUnit">Herdable</target>
+      </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="ZuluHerbalistMarket" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
@@ -85060,6 +87299,10 @@
 	  <effect mergeMode="add" type="SetName" proto="NatNupeCavalry" culture="none" newname="605391">
       </effect>
 	  <effect mergeMode="add" type="SetName" proto="HuronCapturedMortar" culture="none" newname="602604">
+      </effect>
+	  <effect mergeMode="add" type="SetName" proto="NatHutsulWarrior" culture="none" newname="606421">
+      </effect>
+	  <effect mergeMode="add" type="SetName" proto="NatMercHutsulWarrior" culture="none" newname="606421">
       </effect>
     </effects>
   </tech>

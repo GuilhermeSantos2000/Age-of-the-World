@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\priests\spanish_priest_donkey\textures\spanish_priest_donkey_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\priests\spanish_priest_donkey\textures\spanish_priest_donkey_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\priests\spanish_priest_donkey\textures\spanish_priest_donkey_mata_masks">
+      </texture>
+      <texture name="Details" override="units\priests\spanish_priest_donkey\textures\spanish_priest_donkey_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

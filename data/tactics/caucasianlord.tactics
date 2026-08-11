@@ -100,8 +100,7 @@
     <modifytype>MaxHP</modifytype>
     <modifyabstracttype>LogicalTypeLandMilitary</modifyabstracttype>
     <forbidabstracttype>AbstractPeasant</forbidabstracttype>
-    <forbidabstracttype>ArmenianMilitia</forbidabstracttype>
-    <forbidabstracttype>ArmenianFedayi</forbidabstracttype>
+    <forbidabstracttype>AbstractMilitaryPeasant</forbidabstracttype>
     <modifymultiplier>1.10</modifymultiplier>
     <nostack>1</nostack>
     <nostackignorepuid>1</nostackignorepuid>
@@ -116,8 +115,7 @@
     <persistent>1</persistent>
     <modifyabstracttype>LogicalTypeLandMilitary</modifyabstracttype>
     <forbidabstracttype>AbstractPeasant</forbidabstracttype>
-    <forbidabstracttype>ArmenianMilitia</forbidabstracttype>
-    <forbidabstracttype>ArmenianFedayi</forbidabstracttype>
+    <forbidabstracttype>AbstractMilitaryPeasant</forbidabstracttype>
     <modifytype>Damage</modifytype>
     <modifymultiplier>1.10</modifymultiplier>
     <modelattachment>effects\auras\royal\royalaurapower.xml</modelattachment>
