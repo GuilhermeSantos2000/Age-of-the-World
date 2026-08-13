@@ -8,6 +8,124 @@
 //==============================================================================
 
 //==============================================================================
+// romanianBearGatherMonitor
+// Keeps Romanian trained bears assigned to Romanian Circuses.
+//==============================================================================
+rule romanianBearGatherMonitor
+inactive
+minInterval 5
+{
+   static int bearGatherPlanID = -1;
+
+   if (cMyCiv != cCivRomanians)
+      return;
+
+   if (kbBaseGetMainID(cMyID) < 0)
+      return;
+
+   int numberBears = kbUnitCount(cMyID, cUnitTypeRomaTrainedBear, cUnitStateAlive);
+   int numberCircuses = kbUnitCount(cMyID, cUnitTypeRomanianCircus, cUnitStateAlive);
+
+   if (numberBears <= 0 || numberCircuses <= 0)
+      return;
+
+   if (bearGatherPlanID < 0)
+   {
+      bearGatherPlanID = aiPlanCreate(
+         "Romanian Bear Circus Gather",
+         cPlanGather);
+
+      aiPlanSetBaseID(
+         bearGatherPlanID,
+         kbBaseGetMainID(cMyID));
+
+      // The Circus is a farm/plantation-style gathering site,
+      // but the resource produced is XP.
+      aiPlanSetVariableInt(
+         bearGatherPlanID,
+         cGatherPlanResourceUnitTypeFilter,
+         0,
+         cUnitTypeRomanianCircus);
+
+      aiPlanSetVariableInt(
+         bearGatherPlanID,
+         cGatherPlanResourceType,
+         0,
+         cResourceXP);
+
+      aiPlanSetVariableInt(
+         bearGatherPlanID,
+         cGatherPlanResourceSubType,
+         0,
+         cAIResourceSubTypeFarm);
+
+      // Only trained bears can use this plan.
+      aiPlanAddUnitType(
+         bearGatherPlanID,
+         cUnitTypeRomaTrainedBear,
+         numberBears,
+         numberBears,
+         numberBears);
+
+      aiPlanSetDesiredPriority(
+         bearGatherPlanID,
+         100);
+
+      aiPlanSetActive(bearGatherPlanID);
+   }
+   else
+   {
+      aiPlanAddUnitType(
+         bearGatherPlanID,
+         cUnitTypeRomaTrainedBear,
+         numberBears,
+         numberBears,
+         numberBears);
+   }
+
+   if (aiPlanGetState(bearGatherPlanID) == -1)
+   {
+      aiPlanDestroy(bearGatherPlanID);
+      bearGatherPlanID = -1;
+   }
+}
+
+//==============================================================================
+// romanianPeasantMonitor
+// Continuously trains Roma Peasants until their current build limit is reached.
+//==============================================================================
+rule romanianPeasantMonitor
+inactive
+minInterval 5
+{
+   if ((cMyCiv == cCivRomanians) == true)
+   {
+      int peasantBuildLimit = kbGetBuildLimit(cMyID, cUnitTypeRomaPeasant);
+
+      int planID = aiPlanGetIDByTypeAndVariableType(
+         cPlanBuild,
+         cBuildPlanBuildingTypeID,
+         cUnitTypeRomaPeasant);
+
+      if ((planID < 0) &&
+          (kbUnitCount(cMyID, cUnitTypeRomaPeasant, cUnitStateAlive) < peasantBuildLimit))
+      {
+         // Start a new Peasant.
+         planID = createSimpleBuildPlan(
+            cUnitTypeRomaPeasant,
+            1,
+            100,
+            true,
+            cEconomyEscrowID,
+            kbBaseGetMainID(cMyID),
+            1);
+
+         aiPlanSetDesiredResourcePriority(planID, 100);
+      }
+   }
+}
+
+//==============================================================================
 // getNumberPlanGatherers
 //==============================================================================
 int getNumberPlanGatherers(int resource = cResourceGold, int subType = cAIResourceSubTypeEasy)

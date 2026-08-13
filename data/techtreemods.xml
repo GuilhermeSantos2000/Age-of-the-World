@@ -6745,7 +6745,7 @@
       <effect type="TechStatus" status="obtainable">PoliticianMarksmanRomanian</effect>
       <effect type="TechStatus" status="obtainable">PoliticianBishopFortress</effect>
       <effect type="TechStatus" status="obtainable">PoliticianMercContractorRomanian</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianAdventurerRomanian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianWarMinisterRomanian</effect>
       <effect type="TechStatus" status="obtainable">PoliticianTycoon</effect>
       <effect type="TechStatus" status="obtainable">PoliticianViceroyBritish</effect>
       <effect type="TechStatus" status="obtainable">PoliticianHegumenRomanian</effect>
@@ -50090,7 +50090,7 @@
       <effect type="SetAge">Age2</effect>
       <effect type="TechStatus" status="active">deSaloonHajduk</effect>
       <effect type="TechStatus" status="active">deMercPandour</effect>
-      <effect type="TechStatus" status="active">deSaloonOutlawCossackRider</effect>
+      <effect type="TechStatus" status="active">DESaloonCossackFootman</effect>
     </effects>
   </tech>
   <tech name="PoliticianHegumenRomanian" type="Normal">
@@ -50176,23 +50176,24 @@
       </effect>
     </effects>
   </tech>
-  <tech name="PoliticianAdventurerRomanian" type="Normal">
+  <tech name="PoliticianWarMinisterRomanian" type="Normal">
     <dbid>300483</dbid>
-    <displaynameid>35470</displaynameid>
-    <cost resourcetype="Food">1200.0000</cost>
-    <cost resourcetype="Gold">1000.0000</cost>
-    <researchpoints>105.0000</researchpoints>
+    <displaynameid>35495</displaynameid>
+    <cost resourcetype="Food">2000.0000</cost>
+    <cost resourcetype="Gold">1200.0000</cost>
+    <researchpoints>90.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
     <rollovertextid>606471</rollovertextid>
+    <flag>Shadow</flag>
     <flag>AgeUpgrade</flag>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
-      <effect type="SetAge">Age2</effect>
-      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="RomanianLefegii" relativity="Absolute">
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="RomanianBoyar" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
+      <effect type="SetAge">Age3</effect>
     </effects>
   </tech>
   <tech name="HCInuitShipFishingBoats2" type="Normal">
@@ -81336,77 +81337,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCAotWBourbonAllies1" type="Normal">
-    <dbid>105540</dbid>
-    <displaynameid>124787</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <cost resourcetype="Gold">1000.0000</cost>
-    <researchpoints>60.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\natives\europeans\hc_royal_musketeer_icon.png</icon>
-    <flag>HomeCity</flag>
-    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
-    <flag>DEIndustrialMercShipment</flag>
-    <effects>
-      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="25.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-      <effect type="TechStatus" status="active">DEVeteranBourbon</effect>
-      <effect type="TechStatus" status="active">DEGuardBourbon</effect>
-      <effect type="TextOutputTechName">110130</effect>
-    </effects>
-  </tech>
-  <tech name="HCScottishAuldAlliance" type="Normal">
-    <dbid>105541</dbid>
-    <displaynameid>606264</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\ScottishAuldAlliance.png</icon>
-    <rollovertextid>606265</rollovertextid>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">deNatMercRoyalMusketeer</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
-        <target type="ProtoUnit">Barracks</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">deNatMercRoyalDragoon</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deNatMercRoyalDragoon" relativity="Absolute">
-        <target type="ProtoUnit">Stable</target>
-      </effect>
-      <effect type="TechStatus" status="active">DEVeteranBourbon</effect>
-      <effect type="TechStatus" status="active">DEGuardBourbon</effect>
-      <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">deNatMercRoyalMusketeer</target>
-      </effect>
-      <effect type="Data" amount="2.00" subtype="PopulationCount" relativity="Assign">
-        <target type="ProtoUnit">deNatMercRoyalDragoon</target>
-      </effect>
-      <effect type="TextOutputTechName">110130</effect>
-    </effects>
-  </tech>
-  <tech name="HCScottishScotchDistilleries" type="Normal">
-    <dbid>105542</dbid>
-    <displaynameid>606301</displaynameid>
-    <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>40.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\polish\wodka_distillery.png</icon>
-    <rollovertextid>47005</rollovertextid>
-    <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
-        <target type="Player">
-        </target>
-      </effect>
-      <effect type="TextOutputTechName">110130</effect>
-    </effects>
-  </tech>
   <tech name="LordLyonCourtAge2Shadow" type="Normal">
     <dbid>105543</dbid>
     <researchpoints>0.0000</researchpoints>
@@ -82465,6 +82395,77 @@
       <effect type="CommandAdd" tech="DENatPhanarAegeanShipyards" page="1" column="25">
         <target type="ProtoUnit">NativeEmbassy</target>
       </effect>
+    </effects>
+  </tech>
+  <tech name="HCAotWBourbonAllies1" type="Normal">
+    <dbid>105592</dbid>
+    <displaynameid>124787</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>60.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\hc_royal_musketeer_icon.png</icon>
+    <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
+    <flag>DEIndustrialMercShipment</flag>
+    <effects>
+      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="25.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">DEVeteranBourbon</effect>
+      <effect type="TechStatus" status="active">DEGuardBourbon</effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishAuldAlliance" type="Normal">
+    <dbid>105593</dbid>
+    <displaynameid>606264</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ScottishAuldAlliance.png</icon>
+    <rollovertextid>606265</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercRoyalMusketeer</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deNatMercRoyalDragoon</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="deNatMercRoyalDragoon" relativity="Absolute">
+        <target type="ProtoUnit">Stable</target>
+      </effect>
+      <effect type="TechStatus" status="active">DEVeteranBourbon</effect>
+      <effect type="TechStatus" status="active">DEGuardBourbon</effect>
+      <effect type="Data" amount="1.00" subtype="PopulationCount" relativity="Assign">
+        <target type="ProtoUnit">deNatMercRoyalMusketeer</target>
+      </effect>
+      <effect type="Data" amount="2.00" subtype="PopulationCount" relativity="Assign">
+        <target type="ProtoUnit">deNatMercRoyalDragoon</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCScottishScotchDistilleries" type="Normal">
+    <dbid>105594</dbid>
+    <displaynameid>606301</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\polish\wodka_distillery.png</icon>
+    <rollovertextid>47005</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   <tech name="ColonializePirates" type="Normal">

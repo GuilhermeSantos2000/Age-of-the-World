@@ -45,7 +45,7 @@ void initCivUnitTypes()
          gHouseUnit = cUnitTypeHouse;
       }
       
-      if ((cMyCiv == cCivGermans) || (cMyCiv == cCivRussians) || (cMyCiv == cCivBohemians))
+      if ((cMyCiv == cCivGermans) || (cMyCiv == cCivRussians) || (cMyCiv == cCivBohemians) || (cMyCiv == cCivRomanians))
       {
          gHouseUnit = cUnitTypeHouseEast;
       }
@@ -90,6 +90,19 @@ void initCivUnitTypes()
       {
          gHouseUnit = cUnitTypeHouseNorth;
 		 gCaravelUnit = cUnitTypeDanishGunboat;
+      }
+	  
+	  if (cMyCiv == cCivScots)
+      {
+         gHouseUnit = cUnitTypeScottishBurgh;
+      }
+	  
+      if (cMyCiv == cCivRomanians)
+      {
+         gCaravelUnit = cUnitTypeGalley;
+	  
+	  xsEnableRule("romanianBearGatherMonitor");
+	  xsEnableRule("romanianPeasantMonitor");
       }
 	    
 	  if (cMyCiv == cCivRapaNuy)
@@ -960,6 +973,15 @@ void initArrays(void)
       xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeArtilleryDepot);
       xsArraySetInt(gMilitaryBuildings, 3, cUnitTypedeTavern);
       xsArraySetInt(gMilitaryBuildings, 4, cUnitTypeDanishChurch);
+   }
+   else if (cMyCiv == cCivRomanians)
+   {
+      gMilitaryBuildings = xsArrayCreateInt(5, -1, "Military Buildings");
+      xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeBarracks);
+      xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeStable);
+      xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeArtilleryDepot);
+      xsArraySetInt(gMilitaryBuildings, 3, cUnitTypedeTavern);
+      xsArraySetInt(gMilitaryBuildings, 4, cUnitTypeRomanianPaintedMonastery);
    }
    else
    {

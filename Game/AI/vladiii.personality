@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>606489</nameID>
+   <tooltipID>606490</tooltipID>
+   <forcedciv>Romanians</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_romanians.png</icon>
+   <chatset>VladIII</chatset>
+   <playerNames>
+      <nameID>606489<civ>Romanians</civ></nameID> 
+	</playerNames>
+</AI>

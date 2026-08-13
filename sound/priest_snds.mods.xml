@@ -9,6 +9,14 @@
         <choice name="Danes">
           <soundset name="DanishPriestSelect">
           </soundset>
+        </choice
+        <choice name="Scots">
+          <soundset name="ScottishPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianPriestSelect">
+          </soundset>
         </choice>
       </civlogic>
     </soundtype>
@@ -32,6 +40,14 @@
         </choice>
         <choice name="Danes">
           <soundset name="DanishPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Scots">
+          <soundset name="ScottishPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianPriestAcknowledge">
           </soundset>
         </choice>
       </civlogic>

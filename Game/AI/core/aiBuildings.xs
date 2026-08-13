@@ -2225,6 +2225,26 @@ minInterval 10
             buildingType = cUnitTypeCherokeeCampfire;
             break;
          }
+		 case cUnitTypeScottishCouncilWagon:
+		 {
+			buildingType = cUnitTypeScottishCouncil;
+			break;
+		 }
+		 case cUnitTypeRomanianVardo:
+		 {
+			buildingType = cUnitTypeRomanianCircus;
+			break;
+		 }
+		 case cUnitTypeRomanianFortareataWagon:
+		 {
+			buildingType = cUnitTypeRomanianFortareata;
+			break;
+		 }
+		 case cUnitTypeRomanianCarpathianPastureWagon:
+		 {
+			buildingType = cUnitTypeRomanianCarpathianPasture;
+			break;
+		 }
          case cUnitTypeypTradingPostWagon:
          {
             if (cMyCiv == cCivDEAmericans)
@@ -2988,6 +3008,16 @@ minInterval 5
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
+   
+   if ((cMyCiv == cCivScots) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeScottishCouncil);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeScottishCouncil, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeScottishCouncil, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 70);
+      }
+   }
 
    // That's it for age 1.
    if (transitionAge < cAge2)
@@ -3438,6 +3468,16 @@ minInterval 5
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
+   
+   if ((cMyCiv == cCivRomanians) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeRomanianVardo);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeRomanianVardo, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeRomanianVardo, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 70);
+      }
+   }
 
    // That's it for age 2.
    if (transitionAge < cAge3)
@@ -3667,6 +3707,16 @@ minInterval 5
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaidAI, cUnitStateAlive) < 1))
       { // Start a new one
          planID = createSimpleBuildPlan(cUnitTypeCowboyRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 70);
+      }
+   }
+   
+   if ((cMyCiv == cCivRomanians) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeRomaTrainedBear);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeRomaTrainedBear, cUnitStateAlive) < 10))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeRomaTrainedBear, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }

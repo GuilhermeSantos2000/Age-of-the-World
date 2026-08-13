@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>606487</nameID>
+   <tooltipID>606488</tooltipID>
+   <forcedciv>Scots</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_scots.png</icon>
+   <chatset>MaryStuart</chatset>
+   <playerNames>
+      <nameID>606487<civ>Scots</civ></nameID> 
+	</playerNames>
+</AI>

@@ -22,6 +22,10 @@
           <soundset name="MorganBlackSelect">
           </soundset>
         </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianVoivodeSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -46,6 +50,10 @@
           <soundset name="MorganBlackGrunt">
           </soundset>
         </choice>
+        <choice name="Romanians">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Death">
@@ -68,6 +76,10 @@
         </choice>
         <choice name="Scots">
           <soundset name="MorganBlackDeath">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="GenericMaleDeath">
           </soundset>
         </choice>
       </civlogic>
@@ -134,6 +146,18 @@
             </choice>
             <choice name="enemy">
               <soundset name="MorganBlackAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Romanians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="RomanianVoivodeAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="RomanianVoivodeAttack">
               </soundset>
             </choice>
           </targetlogic>

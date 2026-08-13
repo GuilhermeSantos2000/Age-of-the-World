@@ -517,138 +517,6 @@
     <sound filename="ui\select_building_animal_pen.wav" volume="1.0000">
     </sound>
   </soundset>
-  <soundset name="KhmerVillagerMaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Select_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Select_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Select_3_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Select_4_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerMaleAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Task_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Task_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Task_3_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Task_4_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerMaleBuild" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Build_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerMaleFarm" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Farm_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerMaleGatherCoin" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Mine_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerMaleGatherFruit" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Forage_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerMaleGatherMeat" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Hunt_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerMaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Male_Chop_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerFemaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Select_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Select_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Select_3_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Select_4_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerFemaleAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Task_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Task_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Task_3_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Task_4_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerFemaleBuild" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Build_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerFemaleFarm" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Farm_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerFemaleGatherCoin" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Mine_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerFemaleGatherFruit" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Forage_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerFemaleGatherMeat" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Hunt_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerVillagerFemaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Villager_Female_Chop_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerMilitaryMaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Soldier_Select_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Soldier_Select_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Soldier_Select_3_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerMilitaryAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Soldier_Move_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Soldier_Move_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Soldier_Move_3_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerMilitaryMaleAttack" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Soldier_Attack_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Soldier_Attack_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Soldier_Attack_3_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerMonkMaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Monk_Select_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Monk_Select_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Monk_Select_3_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Monk_Select_4_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
-  <soundset name="KhmerMonkAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Khmer\Khmer_Monk_Move_1_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Monk_Move_2_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Monk_Move_3_AoE2.wav" volume="1.0000">
-    </sound>
-    <sound filename="ui\Khmer\Khmer_Monk_Move_4_AoE2.wav" volume="1.0000">
-    </sound>
-  </soundset>
   <soundset name="UI_Select_Building_Finnish_Ranch" volume="1.0000" distance="1.0000">
     <sound filename="ui\select_building_finnish_ranch.wav" volume="1.0000">
     </sound>
@@ -4129,6 +3997,22 @@
     <sound filename="ui\Scots\ScottishVFWood.wav" volume="1.0000">
     </sound>
   </soundset>
+  <soundset name="ScottishPriestSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Scottish\ScottishPriestSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Scottish\ScottishPriestSelect2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Scottish\ScottishPriestSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="ScottishPriestAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Scottish\ScottishPriestOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Scottish\ScottishPriestOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Scottish\ScottishPriestOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
   <soundset name="PowerCalps" volume="1.0000" maxnum="3" distance="1.0000">
     <sound filename="ui\powercalps.wav" volume="1.0000">
     </sound>
@@ -4327,6 +4211,46 @@
   </soundset>
   <soundset name="RomaPeasantFemaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
     <sound filename="ui\Romanians\RomaPeasantFemaleWood.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVoivodeSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVoivodeSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVoivodeSelect2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomanianVoivodeSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVoivodeAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVoivodeOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVoivodeOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVoivodeOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianVoivodeAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianVoivodeAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVoivodeAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianVoivodeAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianPriestSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianPriestSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianPriestSelect2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Romanians\RomanianPriestSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="RomanianPriestAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Romanians\RomanianPriestOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianPriestOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Romanians\RomanianPriestOrder3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="UI_Select_Building_Circus" volume="1.0000" maxnum="4" distance="1.0000">

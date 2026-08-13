@@ -42560,134 +42560,6 @@
 			</Sentence>
 		</Tag>
 	</Chatset>
-	<Chatset name="AngDuong">
-	   <Tag type="AiChat" name="ToEnemyMayIResign" priority="Emergency">
-			<Sentence>
-				<String>The Khmer empire has risen and fallen before; today it falls, but tomorrow it may rise... if you spare us today.</String>
-				<Sound>chats\AngDuongSurrender.mp3</Sound>
-				<StringID>601624</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyIntro" priority="Background">
-			<Sentence>
-				<String>Greetings. I look forward to meeting you in battle. I hope you can rise up to the ocasion!</String>
-				<Sound>chats\AngDuongIntro.mp3</Sound>
-				<StringID>602475</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetFood" priority="Background">
-			<Sentence>
-				<String>More food for our war elephants!</String>
-				<Sound>chats\AngDuongNuggetFood.mp3</Sound>
-				<StringID>602476</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetCoin" priority="Background">
-			<Sentence>
-				<String>More gold, more power!</String>
-				<Sound>chats\AngDuongNuggetCoin.mp3</Sound>
-				<StringID>602477</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetWood" priority="Background">
-			<Sentence>
-				<String>This will help in our expansion!</String>
-				<Sound>chats\AngDuongNuggetWood.mp3</Sound>
-				<StringID>602478</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyIDestroyedHisNativeSite" priority="Emergency">
-			<Sentence>
-				<String>I have freed these people from your tyranny!</String>
-				<Sound>chats\AngDuongNativeSite.mp3</Sound>
-				<StringID>602479</StringID>
-			</Sentence>
-		</Tag>	
-		<Tag type="AiChat" name="ToEnemyHeIsAge1Late" priority="Background">
-			<Sentence>
-				<String>The Khmer wait for no one. Make haste to the next age before you get trampled beneath our elephants.</String>
-				<Sound>chats\AngDuongLateAgeUp.mp3</Sound>
-				<StringID>602535</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyHeAdvancesAhead" priority="Background">
-			<Sentence>
-				<String>The wise wait for the right oportunity to advance. The fools rush forward without giving it a second thought. Which one are you?</String>
-				<Sound>chats\AngDuongEarlyAgeUp.mp3</Sound>
-				<StringID>602536</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyIDestroyedHisTradeSite" priority="Emergency">
-			<Sentence>
-				<String>Clearly you still have much to learn, given how easy it was to raise your trade post.</String>
-				<Sound>chats\AngDuongTradeSite.mp3</Sound>
-				<StringID>602956</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenHeGathersNugget" priority="Background">
-			<Sentence>
-				<String>Treasure? Maybe you should spend your time developing a strategy to stop our rampage of war elephants. I'll let you know beforehand that treasure will not help you.</String>
-				<Sound>chats\AngDuongEnemyNugget.mp3</Sound>
-				<StringID>602957</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenHeGathersNuggetHeIsAhead" priority="Background">
-			<Sentence>
-				<String>Treasure? Maybe you should spend your time developing a strategy to stop our rampage of war elephants. I'll let you know beforehand that treasure will not help you.</String>
-				<Sound>chats\AngDuongEnemyNugget.mp3</Sound>
-				<StringID>602957</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenIGatherNugget" priority="Background">
-			<Sentence>
-				<String>There is no better view then atop an elephant to find the best treasures!</String>
-				<Sound>chats\AngDuongSelfNugget.mp3</Sound>
-				<StringID>602958</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetIAmAhead" priority="Background">
-			<Sentence>
-				<String>Do you not have an Explorer? A War Chief? A scout of any type? Or are your treasure gathering skills that much lacking?</String>
-				<Sound>chats\AngDuongSelfNuggetAhead.mp3</Sound>
-				<StringID>602959</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstNative" priority="Background">
-			<Sentence>
-				<String>"Let us hope you are capable of maintaining that alliance. I fear you don't stand much of a chance without it."</String>
-				<Sound>chats\AngDuongFirstNative.mp3</Sound>
-				<StringID>603074</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstTrade" priority="Background">
-			<Sentence>
-				<String>"Keep your eyes on your Trading Post. Blink too slowly and when you open your eyes again it might not be there anymore."</String>
-				<Sound>chats\AngDuongFirstTrade.mp3</Sound>
-				<StringID>603075</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyHeDestroyedMyNative" priority="Background">
-			<Sentence>
-				<String>"Steel yourself, each blow you deliver will be returned to you in threefold!"</String>
-				<Sound>chats\AngDuongDestroyedSite.mp3</Sound>
-				<StringID>603076</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTrade" priority="Background">
-			<Sentence>
-				<String>"Steel yourself, each blow you deliver will be returned to you in threefold!"</String>
-				<Sound>chats\AngDuongDestroyedSite.mp3</Sound>
-				<StringID>603076</StringID>
-			</Sentence>
-		</Tag>
-		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTC" priority="Background">
-			<Sentence>
-				<String>"Destroy as you wish, the Khmers are experienced in rising from the ashes!"</String>
-				<Sound>chats\AngDuongDestroyedTC.mp3</Sound>
-				<StringID>603077</StringID>
-			</Sentence>
-		</Tag>
-	</Chatset>
 	<Chatset name="Yonaguska">
 	   <Tag type="AiChat" name="ToEnemyMayIResign" priority="Emergency">
 			<Sentence>
@@ -43965,6 +43837,390 @@
 				<String>There is no honor in burning another's Town Center. We will hunt you down, and your afterlife will not be pleasant.</String>
 				<Sound>chats\QuanahParkerDestroyedTC.mp3</Sound>
 				<StringID>605114</StringID>
+			</Sentence>
+		</Tag>
+	</Chatset>
+	<Chatset name="Tisquesusa">
+	   <Tag type="AiChat" name="ToEnemyMayIResign" priority="Emergency">
+			<Sentence>
+				<String>You have overcome us. I ask that you spare my people and accept our surrender.</String>
+				<Sound>chats\TisquesusaSurrender.mp3</Sound>
+				<StringID>606507</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyIntro" priority="Background">
+			<Sentence>
+				<String>I am Tisquesusa, Zipa of Bacatá. You stand before the people of the highlands, prepare to face the Muisca's might.</String>
+				<Sound>chats\TisquesusaIntro.mp3</Sound>
+				<StringID>606508</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetFood" priority="Background">
+			<Sentence>
+				<String>The earth provides. Our people shall be strengthened.</String>
+				<Sound>chats\TisquesusaNuggetFood.mp3</Sound>
+				<StringID>606509</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetCoin" priority="Background">
+			<Sentence>
+				<String>Gold has returned to our hands. Let it honor the gods.</String>
+				<Sound>chats\TisquesusaNuggetCoin.mp3</Sound>
+				<StringID>606510</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetWood" priority="Background">
+			<Sentence>
+				<String>The forest gives us what we need. We shall put it to good use.</String>
+				<Sound>chats\TisquesusaNuggetWood.mp3</Sound>
+				<StringID>606511</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNugget" priority="Background">
+			<Sentence>
+				<String>The spirits have favored us with this gift.</String>
+				<Sound>chats\TisquesusaSelfNugget.mp3</Sound>
+				<StringID>606512</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetIAmAhead" priority="Background">
+			<Sentence>
+				<String>You ignore the gifts of this land. We shall claim them instead.</String>
+				<Sound>chats\TisquesusaSelfNuggetAhead.mp3</Sound>
+				<StringID>606513</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenHeGathersNugget" priority="Background">
+			<Sentence>
+				<String>You have taken what has been offered. But remember, nothing is taken without consequence.</String>
+				<Sound>chats\TisquesusaEnemyNugget.mp3</Sound>
+				<StringID>606514</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenHeGathersNuggetHeIsAhead" priority="Background">
+			<Sentence>
+				<String>You have taken what has been offered. Remember that nothing is taken without consequence.</String>
+				<Sound>chats\TisquesusaEnemyNugget.mp3</Sound>
+				<StringID>606514</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyIDestroyedHisNativeSite" priority="Emergency">
+			<Sentence>
+				<String>Your alliance is broken. Those warriors shall no longer fight beneath your banner.</String>
+				<Sound>chats\TisquesusaNativeSite.mp3</Sound>
+				<StringID>606515</StringID>
+			</Sentence>
+		</Tag>	
+		<Tag type="AiChat" name="ToEnemyIDestroyedHisTradeSite" priority="Emergency">
+			<Sentence>
+				<String>Your road to wealth is closed. Your people shall receive nothing from it.</String>
+				<Sound>chats\TisquesusaTradeSite.mp3</Sound>
+				<StringID>606516</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstNative" priority="Background">
+			<Sentence>
+				<String>You have found friends among our neighbors. We shall find strength elsewhere.</String>
+				<Sound>chats\TisquesusaFirstNative.mp3</Sound>
+				<StringID>606517</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstTrade" priority="Background">
+			<Sentence>
+				<String>You have claimed the first road to wealth. But the highlands have many roads yet.</String>
+				<Sound>chats\TisquesusaFirstTrade.mp3</Sound>
+				<StringID>606518</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyNative" priority="Background">
+			<Sentence>
+				<String>You have destroyed our post. The guechas shall answer your trespass.</String>
+				<Sound>chats\TisquesusaDestroyedSite.mp3</Sound>
+				<StringID>606519</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTrade" priority="Background">
+			<Sentence>
+				<String>You have destroyed our post. The guechas shall answer your trespass.</String>
+				<Sound>chats\TisquesusaDestroyedSite.mp3</Sound>
+				<StringID>606519</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeIsAge1Late" priority="Background">
+			<Sentence>
+				<String>You remain behind while Bacatá moves forward.</String>
+				<Sound>chats\TisquesusaLateAgeUp.mp3</Sound>
+				<StringID>606520</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeAdvancesAhead" priority="Background">
+			<Sentence>
+				<String>You grow in strength quickly. We shall not allow you to surpass us.</String>
+				<Sound>chats\TisquesusaEarlyAgeUp.mp3</Sound>
+				<StringID>606521</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTC" priority="Background">
+			<Sentence>
+				<String>You have profaned the heart of our land. Our warriors will not forget this.</String>
+				<Sound>chats\TisquesusaDestroyedTC.mp3</Sound>
+				<StringID>606522</StringID>
+			</Sentence>
+		</Tag>
+	</Chatset>
+	<Chatset name="MaryStuart">
+	   <Tag type="AiChat" name="ToEnemyMayIResign" priority="Emergency">
+			<Sentence>
+				<String>I concede defeat. Grant Scotland the mercy of surrender.</String>
+				<Sound>chats\MaryStuartSurrender.mp3</Sound>
+				<StringID>601624</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyIntro" priority="Background">
+			<Sentence>
+				<String>Scotland's clans rally behind me. Let us see whose banner shall fly highest.</String>
+				<Sound>chats\MaryStuartIntro.mp3</Sound>
+				<StringID>602475</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetFood" priority="Background">
+			<Sentence>
+				<String>A welcome bounty. Our people shall feast tonight.</String>
+				<Sound>chats\MaryStuartNuggetFood.mp3</Sound>
+				<StringID>602476</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetCoin" priority="Background">
+			<Sentence>
+				<String>Gold is found. It shall strengthen the Crown.</String>
+				<Sound>chats\MaryStuartNuggetCoin.mp3</Sound>
+				<StringID>602477</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetWood" priority="Background">
+			<Sentence>
+				<String>Timber for Scotland. Let it be put to good use.</String>
+				<Sound>chats\MaryStuartNuggetWood.mp3</Sound>
+				<StringID>602478</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNugget" priority="Background">
+			<Sentence>
+				<String>Fortune smiles upon Scotland today.</String>
+				<Sound>chats\MaryStuartSelfNugget.mp3</Sound>
+				<StringID>602958</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetIAmAhead" priority="Background">
+			<Sentence>
+				<String>You neglect the riches around you. I shall gladly claim them.</String>
+				<Sound>chats\MaryStuartSelfNuggetAhead.mp3</Sound>
+				<StringID>602959</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenHeGathersNugget" priority="Background">
+			<Sentence>
+				<String>You may have claimed some treasure, but do not think it will decide our fate.</String>
+				<Sound>chats\MaryStuartEnemyNugget.mp3</Sound>
+				<StringID>602957</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenHeGathersNuggetHeIsAhead" priority="Background">
+			<Sentence>
+				<String>You may have claimed some treasure, but do not think it will decide our fate.</String>
+				<Sound>chats\MaryStuartEnemyNugget.mp3</Sound>
+				<StringID>602957</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyIDestroyedHisNativeSite" priority="Emergency">
+			<Sentence>
+				<String>Your alliance is broken. Those warriors now stand beyond your reach.</String>
+				<Sound>chats\MaryStuartNativeSite.mp3</Sound>
+				<StringID>602479</StringID>
+			</Sentence>
+		</Tag>	
+		<Tag type="AiChat" name="ToEnemyIDestroyedHisTradeSite" priority="Emergency">
+			<Sentence>
+				<String>Your commerce is severed. Scotland shall prosper while yours falters.</String>
+				<Sound>chats\MaryStuartTradeSite.mp3</Sound>
+				<StringID>602956</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstNative" priority="Background">
+			<Sentence>
+				<String>You have won their friendship for now. We shall find allies of our own.</String>
+				<Sound>chats\MaryStuartFirstNative.mp3</Sound>
+				<StringID>603074</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstTrade" priority="Background">
+			<Sentence>
+				<String>You have claimed the first road to fortune. Do not grow complacent.</String>
+				<Sound>chats\MaryStuartFirstTrade.mp3</Sound>
+				<StringID>603075</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyNative" priority="Background">
+			<Sentence>
+				<String>You dare strike at the Crown's holdings? You shall answer for this.</String>
+				<Sound>chats\MaryStuartDestroyedSite.mp3</Sound>
+				<StringID>603076</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTrade" priority="Background">
+			<Sentence>
+				<String>You dare strike at the Crown's holdings? You shall answer for this.</String>
+				<Sound>chats\MaryStuartDestroyedSite.mp3</Sound>
+				<StringID>603076</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeIsAge1Late" priority="Background">
+			<Sentence>
+				<String>You linger in the past while Scotland marches onward.</String>
+				<Sound>chats\MaryStuartLateAgeUp.mp3</Sound>
+				<StringID>602535</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeAdvancesAhead" priority="Background">
+			<Sentence>
+				<String>You have gained the lead in the march of ages. I shall not remain behind.</String>
+				<Sound>chats\MaryStuartEarlyAgeUp.mp3</Sound>
+				<StringID>602536</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTC" priority="Background">
+			<Sentence>
+				<String>You have struck at the heart of my realm. Scotland will answer!</String>
+				<Sound>chats\MaryStuartDestroyedTC.mp3</Sound>
+				<StringID>603077</StringID>
+			</Sentence>
+		</Tag>
+	</Chatset>
+	<Chatset name="VladIII">
+	   <Tag type="AiChat" name="ToEnemyMayIResign" priority="Emergency">
+			<Sentence>
+				<String>You have bested me. I ask that you accept my surrender, or finish what you started.</String>
+				<Sound>chats\VladIIISurrender.mp3</Sound>
+				<StringID>606491</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyIntro" priority="Background">
+			<Sentence>
+				<String>Consider our entry on the battlefield your one and only warning: Crossing me is an error not many survive.</String>
+				<Sound>chats\VladIIIIntro.mp3</Sound>
+				<StringID>606492</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetFood" priority="Background">
+			<Sentence>
+				<String>Good. My soldiers will need strength.</String>
+				<Sound>chats\VladIIINuggetFood.mp3</Sound>
+				<StringID>606493</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetCoin" priority="Background">
+			<Sentence>
+				<String>Gold. Enough to pay for steel and soldiers.</String>
+				<Sound>chats\VladIIINuggetCoin.mp3</Sound>
+				<StringID>606494</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetWood" priority="Background">
+			<Sentence>
+				<String>Wood for walls and stakes. Nothing shall be wasted.</String>
+				<Sound>chats\VladIIINuggetWood.mp3</Sound>
+				<StringID>606495</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNugget" priority="Background">
+			<Sentence>
+				<String>The land has yielded its bounty to me.</String>
+				<Sound>chats\VladIIISelfNugget.mp3</Sound>
+				<StringID>606496</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetIAmAhead" priority="Background">
+			<Sentence>
+				<String>You leave these riches unguarded. I shall take them.</String>
+				<Sound>chats\VladIIISelfNuggetAhead.mp3</Sound>
+				<StringID>606497</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenHeGathersNugget" priority="Background">
+			<Sentence>
+				<String>Enjoy your prize. You will pay dearly for it.</String>
+				<Sound>chats\VladIIIEnemyNugget.mp3</Sound>
+				<StringID>606498</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenHeGathersNuggetHeIsAhead" priority="Background">
+			<Sentence>
+				<String>Enjoy your prize. You will pay dearly for it.</String>
+				<Sound>chats\VladIIIEnemyNugget.mp3</Sound>
+				<StringID>606498</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyIDestroyedHisNativeSite" priority="Emergency">
+			<Sentence>
+				<String>Your allies have abandoned you. Their warriors shall serve no more.</String>
+				<Sound>chats\VladIIINativeSite.mp3</Sound>
+				<StringID>606499</StringID>
+			</Sentence>
+		</Tag>	
+		<Tag type="AiChat" name="ToEnemyIDestroyedHisTradeSite" priority="Emergency">
+			<Sentence>
+				<String>Your trade is ended. Let your merchants go home empty-handed.</String>
+				<Sound>chats\VladIIITradeSite.mp3</Sound>
+				<StringID>606500</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstNative" priority="Background">
+			<Sentence>
+				<String>You have found allies. I have faced armies with fewer men.</String>
+				<Sound>chats\VladIIIFirstNative.mp3</Sound>
+				<StringID>606501</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstTrade" priority="Background">
+			<Sentence>
+				<String>You have taken the road to wealth. I will take it from you.</String>
+				<Sound>chats\VladIIIFirstTrade.mp3</Sound>
+				<StringID>606502</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyNative" priority="Background">
+			<Sentence>
+				<String>You have destroyed my Trading Post. I shall remember this insult.</String>
+				<Sound>chats\VladIIIDestroyedSite.mp3</Sound>
+				<StringID>606503</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTrade" priority="Background">
+			<Sentence>
+				<String>You have destroyed my Trading Post. I shall remember this insult.</String>
+				<Sound>chats\VladIIIDestroyedSite.mp3</Sound>
+				<StringID>606503</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeIsAge1Late" priority="Background">
+			<Sentence>
+				<String>You are slow to strengthen yourself. This pleases me.</String>
+				<Sound>chats\VladIIILateAgeUp.mp3</Sound>
+				<StringID>606504</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeAdvancesAhead" priority="Background">
+			<Sentence>
+				<String>You advance quickly. Then I must sharpen my sword.</String>
+				<Sound>chats\VladIIIEarlyAgeUp.mp3</Sound>
+				<StringID>606505</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTC" priority="Background">
+			<Sentence>
+				<String>You have burned my seat of power. Now you shall learn what vengeance means.</String>
+				<Sound>chats\VladIIIDestroyedTC.mp3</Sound>
+				<StringID>606506</StringID>
 			</Sentence>
 		</Tag>
 	</Chatset>

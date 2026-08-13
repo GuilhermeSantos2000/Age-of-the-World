@@ -417,7 +417,7 @@
     <tech row="0" page="1" column="0">PoliticianFrontierCaptainRomanian</tech>
     <tech row="0" page="1" column="0">PoliticianImpalerRomanian</tech>
     <tech row="0" page="1" column="0">PoliticianMarksmanRomanian</tech>
-    <tech row="0" page="1" column="0">PoliticianAdventurerRomanian</tech>
+    <tech row="0" page="1" column="0">politicianwarministerromanian</tech>
 	<contain>ZuluMatriarch</contain>
     <protoaction>
       <name>RangedAttackStJohn</name>
@@ -1374,6 +1374,9 @@
       <name>GatherHerbalistMarket</name>
 	  <rate type="ZuluHerbalistMarket">0.500000</rate>
     </protoaction>
+</unit>
+<unit name="deHomesteadWagon">
+    <train row="0" page="6" column="1">RomanianCarpathianPasture</train>
 </unit>
 <unit name="OutpostWagon">
     <train row="0" page="6" column="0">PolynesianSentryTower</train>
@@ -68040,6 +68043,7 @@
     <flag>OrientUnitWithGround</flag>
     <flag>ForceFullTechUpdate</flag>
     <flag>Tracked</flag>
+    <flag>DontTrainInBatches</flag>
     <command page="10" column="0">Garrison</command>
     <command page="10" column="1">Stop</command>
     <command page="10" column="7">Delete</command>
@@ -68075,7 +68079,7 @@
     <projectileprotounit>InvisibleProjectile</projectileprotounit>
     <unitaitype>Civilian</unitaitype>
     <trainpoints>25.0000</trainpoints>
-    <buildlimit>4</buildlimit>
+    <buildlimit>2</buildlimit>
     <bounty>10.0000</bounty>
     <buildbounty>10.0000</buildbounty>
     <cost resourcetype="Food">100.0000</cost>

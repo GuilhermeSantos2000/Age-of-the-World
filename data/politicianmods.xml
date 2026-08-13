@@ -991,6 +991,6 @@
   </politicianimpalerromanian>
   <politicianmarksmanromanian portraitfilename="ui\ingame\politicians\politician_marksman" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman.png">
   </politicianmarksmanromanian>
-  <politicianadventurerromanian portraitfilename="ui\ingame\politicians\politician_adventurer" portraitfilenamewpf="resources/images/icons/politicians/politician_adventurer.png">
-  </politicianadventurerromanian>
+  <politicianwarministerromanian portraitfilename="ui\ingame\politicians\politician_war_minister" portraitfilenamewpf="resources/images/icons/politicians/politician_war_minister.png">
+  </politicianwarministerromanian>
 </politicianmods>
