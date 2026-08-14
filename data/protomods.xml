@@ -15,7 +15,7 @@
 	<train row="0" page="0" column="3">CaucasianPeasantRider</train>
     <train row="0" page="0" column="4">ForestPlanter</train>
     <train row="0" page="0" column="6">MoroccanSaltCamel</train>
-    <train row="0" page="0" column="6">ScholarTempleRickshaw</train>
+    <train row="0" page="255" column="1">ArmenianGrainCart</train>
     <tech row="0" page="0" column="5">PiratesRecoverPirateCaptain</tech>
     <tech row="0" page="0" column="5">CowboysRecoverPointRider</tech>
     <tech row="0" page="1" column="4">TradingCenter</tech>
@@ -60713,6 +60713,7 @@
     <carrycapacity resourcetype="XP">100.0000</carrycapacity>
     <initialresource resourcetype="XP">999.0000</initialresource>
     <resourcesubtype>XP</resourcesubtype>
+    <transformcommand>RomanianCircusTransformVardo</transformcommand>
     <buildingworkrate>1.0000</buildingworkrate>
     <allowedage>0</allowedage>
     <armor type="Siege" value="0.0000">
@@ -60760,6 +60761,7 @@
     <command page="10" column="7">Delete</command>
     <command page="10" column="8">CancelAllQueued</command>
     <command page="11" column="0">Abilities</command>
+    <command page="1" column="12">RomanianCircusTransformVardo</command>
   </unit>
   <unit id="6752" name="RomanianPaintedMonastery">
     <dbid>10752</dbid>
@@ -60807,10 +60809,10 @@
     <unittype>BuildingClass</unittype>
     <unittype>Economic</unittype>
     <unittype>Building</unittype>
+    <unittype>AbstractFarmBoosterBuilding</unittype>
     <unittype>HasBountyValue</unittype>
     <unittype>CountsTowardEconomicScore</unittype>
     <unittype>ConvertsHerds</unittype>
-	<unittype>AbstractBank</unittype>
     <train row="0" page="0" column="0">Priest</train>
     <train row="0" page="0" column="1">xpSpy</train>
     <tech row="0" page="1" column="0">Bastion</tech>

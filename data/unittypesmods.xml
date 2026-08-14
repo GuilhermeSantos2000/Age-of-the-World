@@ -3,7 +3,6 @@
   <unittype>AbstractMoai</unittype>
   <unittype>AbstractGranary</unittype>
   <unittype>AbstractOutlawAgeUp</unittype>
-  <unittype>HealedInCombat</unittype>
   <unittype>AbstractHuntablePen</unittype>
   <unittype>AbstractLivestockBuilding</unittype>
   <unittype>AbstractMission</unittype>
@@ -13,4 +12,5 @@
   <unittype>AbstractMilitaryPeasant</unittype>
   <unittype>AbstractRomaPeasant</unittype>
   <unittype>AbstractAnimalVillager</unittype>
+  <unittype>AbstractFarmBoosterBuilding</unittype>
 </unittypesmods>

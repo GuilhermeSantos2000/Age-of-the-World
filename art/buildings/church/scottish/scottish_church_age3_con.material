@@ -15,11 +15,11 @@
     <materialdef name="default_doublesided_cutout">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="textures\construction\dutch_church_age3_con\dutch_church_age2_con_basecolor">
+      <texture name="BaseColor" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_basecolor">
       </texture>
-      <texture name="Normals" override="textures\construction\dutch_church_age3_con\dutch_church_age2_con_normals">
+      <texture name="Normals" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_normals">
       </texture>
-      <texture name="Masks" override="textures\construction\dutch_church_age3_con\dutch_church_age2_con_masks">
+      <texture name="Masks" override="textures\construction\dutch_church_age2_con\dutch_church_age2_con_masks">
       </texture>
     </parameters>
   </submaterial>

@@ -126,6 +126,800 @@ minInterval 5
 }
 
 //==============================================================================
+// BUILDING BOOSTER SYSTEM
+//
+// Each qualifying building gets one booster.
+//
+// Armenian:
+//    cUnitTypeArmenianGrainCart
+//
+// Romanian:
+//    cUnitTypeRomanianVardo
+//
+// Each building has:
+//    Building ID
+//    Booster ID
+//    Build Plan ID
+//    Moved flag
+//
+// A booster is moved ONCE to its assigned building.
+//
+//==============================================================================
+
+
+//==============================================================================
+// CONFIGURATION
+//==============================================================================
+
+int gBoosterBuildingTypes = -1;
+
+int gBoosterBuildingTypeCount = 0;
+
+int gBoosterMaxBuildingSlots = 64;
+
+int gBoosterBuildPriority = 70;
+
+
+//==============================================================================
+// GET BOOSTER TYPE FOR CURRENT CIV
+//==============================================================================
+
+int getBuildingBoosterUnitType()
+{
+   int boosterType = -1;
+
+
+   if (cMyCiv == cCivArmenians)
+   {
+      boosterType = cUnitTypeArmenianGrainCart;
+   }
+   else if (cMyCiv == cCivRomanians)
+   {
+      boosterType = cUnitTypeRomanianVardo;
+   }
+
+
+   return(boosterType);
+}
+
+
+//==============================================================================
+// INITIALIZE BUILDING LIST
+//
+// EDIT THIS LIST.
+//
+//==============================================================================
+
+void initializeBuildingBoosterTypes()
+{
+   if (gBoosterBuildingTypes >= 0)
+      return;
+
+
+   gBoosterBuildingTypes = xsArrayCreateInt(
+      16,
+      -1,
+      "Booster Building Types");
+
+
+   //===========================================================================
+   // BUILDINGS TO BE OCCUPIED
+   //===========================================================================
+
+   xsArraySetInt(
+      gBoosterBuildingTypes,
+      0,
+      cUnitTypeMill);
+
+   xsArraySetInt(
+      gBoosterBuildingTypes,
+      1,
+      cUnitTypePlantation);
+	  
+   xsArraySetInt(
+      gBoosterBuildingTypes,
+      2,
+      cUnitTypeForestPlanter);
+
+
+   //===========================================================================
+   // NUMBER OF BUILDING TYPES ABOVE
+   //===========================================================================
+
+   gBoosterBuildingTypeCount = 3;
+}
+
+
+//==============================================================================
+// BUILDING BOOSTER MONITOR
+//==============================================================================
+
+rule buildingBoosterMonitor
+inactive
+minInterval 2
+{
+   //===========================================================================
+   // VARIABLES
+   //===========================================================================
+
+   int boosterType = -1;
+
+   int buildingQuery = -1;
+   int boosterQuery = -1;
+
+   int buildingType = -1;
+   int buildingTypeIndex = 0;
+   int buildingIndex = 0;
+
+   int buildingCount = 0;
+   int boosterCount = 0;
+
+   int buildingID = -1;
+   int boosterID = -1;
+
+   int slotIndex = 0;
+   int searchIndex = 0;
+
+   int freeSlot = -1;
+
+   int planID = -1;
+   int planState = -1;
+
+   bool foundBuilding = false;
+   bool foundBooster = false;
+   bool buildingStored = false;
+   bool boosterStored = false;
+
+
+   //===========================================================================
+   // DETERMINE BOOSTER TYPE
+   //===========================================================================
+
+   boosterType = getBuildingBoosterUnitType();
+
+
+   if (boosterType < 0)
+      return;
+
+
+   //===========================================================================
+   // INITIALIZE BUILDING LIST
+   //===========================================================================
+
+   initializeBuildingBoosterTypes();
+
+
+   if (gBoosterBuildingTypeCount <= 0)
+      return;
+
+
+   //===========================================================================
+   // PERSISTENT ARRAYS
+   //===========================================================================
+
+   static int storedBuildingIDs = -1;
+   static int storedBoosterIDs = -1;
+   static int storedPlanIDs = -1;
+   static int storedMovedFlags = -1;
+
+
+   if (storedBuildingIDs < 0)
+   {
+      storedBuildingIDs = xsArrayCreateInt(
+         gBoosterMaxBuildingSlots,
+         -1,
+         "Booster Buildings");
+
+
+      storedBoosterIDs = xsArrayCreateInt(
+         gBoosterMaxBuildingSlots,
+         -1,
+         "Booster Units");
+
+
+      storedPlanIDs = xsArrayCreateInt(
+         gBoosterMaxBuildingSlots,
+         -1,
+         "Booster Plans");
+
+
+      storedMovedFlags = xsArrayCreateInt(
+         gBoosterMaxBuildingSlots,
+         0,
+         "Booster Moved Flags");
+   }
+
+
+   //===========================================================================
+   // CREATE BOOSTER QUERY
+   //===========================================================================
+
+   boosterQuery = kbUnitQueryCreate(
+      "Booster Unit Query");
+
+   kbUnitQuerySetPlayerID(
+      boosterQuery,
+      cMyID);
+
+   kbUnitQuerySetUnitType(
+      boosterQuery,
+      boosterType);
+
+   kbUnitQuerySetState(
+      boosterQuery,
+      cUnitStateAlive);
+
+
+   //===========================================================================
+   // REGISTER EVERY QUALIFYING BUILDING
+   //===========================================================================
+
+   for (buildingTypeIndex = 0;
+        < gBoosterBuildingTypeCount)
+   {
+      buildingType = xsArrayGetInt(
+         gBoosterBuildingTypes,
+         buildingTypeIndex);
+
+
+      if (buildingType < 0)
+         continue;
+
+
+      buildingQuery = kbUnitQueryCreate(
+         "Booster Building Query");
+
+
+      kbUnitQuerySetPlayerID(
+         buildingQuery,
+         cMyID);
+
+
+      kbUnitQuerySetUnitType(
+         buildingQuery,
+         buildingType);
+
+
+      kbUnitQuerySetState(
+         buildingQuery,
+         cUnitStateAlive);
+
+
+      kbUnitQueryResetResults(
+         buildingQuery);
+
+
+      buildingCount = kbUnitQueryExecute(
+         buildingQuery);
+
+
+      for (buildingIndex = 0;
+           < buildingCount)
+      {
+         buildingID = kbUnitQueryGetResult(
+            buildingQuery,
+            buildingIndex);
+
+
+         if (buildingID < 0)
+            continue;
+
+
+         //====================================================================
+         // SEE IF BUILDING IS ALREADY REGISTERED
+         //====================================================================
+
+         buildingStored = false;
+
+
+         for (searchIndex = 0;
+              < gBoosterMaxBuildingSlots)
+         {
+            if (xsArrayGetInt(
+               storedBuildingIDs,
+               searchIndex) == buildingID)
+            {
+               buildingStored = true;
+               break;
+            }
+         }
+
+
+         if (buildingStored == true)
+            continue;
+
+
+         //====================================================================
+         // FIND EMPTY SLOT
+         //====================================================================
+
+         freeSlot = -1;
+
+
+         for (searchIndex = 0;
+              < gBoosterMaxBuildingSlots)
+         {
+            if (xsArrayGetInt(
+               storedBuildingIDs,
+               searchIndex) < 0)
+            {
+               freeSlot = searchIndex;
+               break;
+            }
+         }
+
+
+         if (freeSlot < 0)
+            continue;
+
+
+         //====================================================================
+         // REGISTER BUILDING
+         //====================================================================
+
+         xsArraySetInt(
+            storedBuildingIDs,
+            freeSlot,
+            buildingID);
+
+
+         xsArraySetInt(
+            storedBoosterIDs,
+            freeSlot,
+            -1);
+
+
+         xsArraySetInt(
+            storedPlanIDs,
+            freeSlot,
+            -1);
+
+
+         xsArraySetInt(
+            storedMovedFlags,
+            freeSlot,
+            0);
+      }
+   }
+
+
+   //===========================================================================
+   // REMOVE BUILDINGS THAT NO LONGER EXIST
+   //===========================================================================
+
+   for (slotIndex = 0;
+        < gBoosterMaxBuildingSlots)
+   {
+      buildingID = xsArrayGetInt(
+         storedBuildingIDs,
+         slotIndex);
+
+
+      if (buildingID < 0)
+         continue;
+
+
+      foundBuilding = false;
+
+
+      //=======================================================================
+      // CHECK EVERY CONFIGURED BUILDING TYPE
+      //=======================================================================
+
+      for (buildingTypeIndex = 0;
+           < gBoosterBuildingTypeCount)
+      {
+         buildingType = xsArrayGetInt(
+            gBoosterBuildingTypes,
+            buildingTypeIndex);
+
+
+         if (buildingType < 0)
+            continue;
+
+
+         buildingQuery = kbUnitQueryCreate(
+            "Booster Building Check Query");
+
+
+         kbUnitQuerySetPlayerID(
+            buildingQuery,
+            cMyID);
+
+
+         kbUnitQuerySetUnitType(
+            buildingQuery,
+            buildingType);
+
+
+         kbUnitQuerySetState(
+            buildingQuery,
+            cUnitStateAlive);
+
+
+         kbUnitQueryResetResults(
+            buildingQuery);
+
+
+         buildingCount = kbUnitQueryExecute(
+            buildingQuery);
+
+
+         for (buildingIndex = 0;
+              < buildingCount)
+         {
+            if (kbUnitQueryGetResult(
+               buildingQuery,
+               buildingIndex) == buildingID)
+            {
+               foundBuilding = true;
+               break;
+            }
+         }
+
+
+         if (foundBuilding == true)
+            break;
+      }
+
+
+      //=======================================================================
+      // BUILDING IS GONE
+      //=======================================================================
+
+      if (foundBuilding == false)
+      {
+         xsArraySetInt(
+            storedBuildingIDs,
+            slotIndex,
+            -1);
+
+
+         xsArraySetInt(
+            storedBoosterIDs,
+            slotIndex,
+            -1);
+
+
+         xsArraySetInt(
+            storedPlanIDs,
+            slotIndex,
+            -1);
+
+
+         xsArraySetInt(
+            storedMovedFlags,
+            slotIndex,
+            0);
+      }
+   }
+
+
+   //===========================================================================
+   // GET ALL CURRENT BOOSTERS
+   //===========================================================================
+
+   kbUnitQueryResetResults(
+      boosterQuery);
+
+   boosterCount = kbUnitQueryExecute(
+      boosterQuery);
+
+
+   //===========================================================================
+   // VALIDATE EXISTING BOOSTER ASSIGNMENTS
+   //===========================================================================
+
+   for (slotIndex = 0;
+        < gBoosterMaxBuildingSlots)
+   {
+      boosterID = xsArrayGetInt(
+         storedBoosterIDs,
+         slotIndex);
+
+
+      if (boosterID < 0)
+         continue;
+
+
+      foundBooster = false;
+
+
+      for (searchIndex = 0;
+           < boosterCount)
+      {
+         if (kbUnitQueryGetResult(
+            boosterQuery,
+            searchIndex) == boosterID)
+         {
+            foundBooster = true;
+            break;
+         }
+      }
+
+
+      //=======================================================================
+      // BOOSTER DIED
+      //=======================================================================
+
+      if (foundBooster == false)
+      {
+         xsArraySetInt(
+            storedBoosterIDs,
+            slotIndex,
+            -1);
+
+
+         xsArraySetInt(
+            storedMovedFlags,
+            slotIndex,
+            0);
+      }
+   }
+
+
+   //===========================================================================
+   // CREATE ONE BUILD PLAN FOR EVERY EMPTY BUILDING SLOT
+   //===========================================================================
+
+   for (slotIndex = 0;
+        < gBoosterMaxBuildingSlots)
+   {
+      buildingID = xsArrayGetInt(
+         storedBuildingIDs,
+         slotIndex);
+
+
+      if (buildingID < 0)
+         continue;
+
+
+      // Building already has a booster.
+      if (xsArrayGetInt(
+         storedBoosterIDs,
+         slotIndex) >= 0)
+      {
+         continue;
+      }
+
+
+      //=======================================================================
+      // CHECK EXISTING PLAN
+      //=======================================================================
+
+      planID = xsArrayGetInt(
+         storedPlanIDs,
+         slotIndex);
+
+
+      if (planID >= 0)
+      {
+         planState = aiPlanGetState(
+            planID);
+
+
+         // Still producing.
+         if (planState != cPlanStateDone &&
+             planState != cPlanStateFailed)
+         {
+            continue;
+         }
+
+
+         // Done or failed -- clear plan reference.
+         xsArraySetInt(
+            storedPlanIDs,
+            slotIndex,
+            -1);
+      }
+
+
+      //=======================================================================
+      // CREATE ONE BOOSTER
+      //=======================================================================
+
+      planID = createSimpleBuildPlan(
+         boosterType,
+         1,
+         gBoosterBuildPriority,
+         true,
+         cEconomyEscrowID,
+         kbBaseGetMainID(cMyID),
+         1);
+
+
+      if (planID >= 0)
+      {
+         aiPlanSetDesiredResourcePriority(
+            planID,
+            gBoosterBuildPriority);
+
+
+         xsArraySetInt(
+            storedPlanIDs,
+            slotIndex,
+            planID);
+      }
+   }
+
+
+   //===========================================================================
+   // RE-QUERY BOOSTERS
+   //===========================================================================
+
+   kbUnitQueryResetResults(
+      boosterQuery);
+
+   boosterCount = kbUnitQueryExecute(
+      boosterQuery);
+
+
+   //===========================================================================
+   // ASSIGN UNASSIGNED BOOSTERS
+   //===========================================================================
+
+   for (searchIndex = 0;
+        < boosterCount)
+   {
+      boosterID = kbUnitQueryGetResult(
+         boosterQuery,
+         searchIndex);
+
+
+      if (boosterID < 0)
+         continue;
+
+
+      //=======================================================================
+      // IS THIS BOOSTER ALREADY ASSIGNED?
+      //=======================================================================
+
+      boosterStored = false;
+
+
+      for (slotIndex = 0;
+           < gBoosterMaxBuildingSlots)
+      {
+         if (xsArrayGetInt(
+            storedBoosterIDs,
+            slotIndex) == boosterID)
+         {
+            boosterStored = true;
+            break;
+         }
+      }
+
+
+      if (boosterStored == true)
+         continue;
+
+
+      //=======================================================================
+      // FIND FIRST BUILDING WITHOUT A BOOSTER
+      //=======================================================================
+
+      freeSlot = -1;
+
+
+      for (slotIndex = 0;
+           < gBoosterMaxBuildingSlots)
+      {
+         if (xsArrayGetInt(
+            storedBuildingIDs,
+            slotIndex) >= 0 &&
+            xsArrayGetInt(
+               storedBoosterIDs,
+               slotIndex) < 0)
+         {
+            freeSlot = slotIndex;
+            break;
+         }
+      }
+
+
+      if (freeSlot < 0)
+         continue;
+
+
+      //=======================================================================
+      // ASSIGN BOOSTER TO BUILDING
+      //=======================================================================
+
+      xsArraySetInt(
+         storedBoosterIDs,
+         freeSlot,
+         boosterID);
+
+
+      xsArraySetInt(
+         storedMovedFlags,
+         freeSlot,
+         0);
+   }
+
+
+   //===========================================================================
+   // MOVE NEWLY ASSIGNED BOOSTERS
+   //
+   // THIS IS THE IMPORTANT PART.
+   //
+   // We use exactly the same movement mechanism that we already proved works
+   // with multiple Grain Carts.
+   //
+   // Each slot can execute this ONCE.
+   //===========================================================================
+
+   for (slotIndex = 0;
+        < gBoosterMaxBuildingSlots)
+   {
+      buildingID = xsArrayGetInt(
+         storedBuildingIDs,
+         slotIndex);
+
+
+      boosterID = xsArrayGetInt(
+         storedBoosterIDs,
+         slotIndex);
+
+
+      if (buildingID < 0)
+         continue;
+
+
+      if (boosterID < 0)
+         continue;
+
+
+      //=======================================================================
+      // ALREADY MOVED
+      //=======================================================================
+
+      if (xsArrayGetInt(
+         storedMovedFlags,
+         slotIndex) == 1)
+      {
+         continue;
+      }
+
+
+      //=======================================================================
+      // MOVE BOOSTER
+      //
+      // IMPORTANT:
+      //
+      // For this test we use the building position directly. AoE3 pathfinding
+      // should prevent the unit from actually occupying the building's
+      // collision footprint.
+      //
+      // Once this movement is confirmed working, we can add a precise offset
+      // around the building.
+      //=======================================================================
+
+		vector buildingPosition = kbUnitGetPosition(
+		   buildingID);
+
+		vector boosterDestination = xsVectorSet(
+		   xsVectorGetX(buildingPosition) + 3.5,
+		   xsVectorGetY(buildingPosition),
+		   xsVectorGetZ(buildingPosition) + 3.5);
+
+		aiTaskUnitMove(
+		   boosterID,
+		   boosterDestination);
+
+
+      //=======================================================================
+      // NEVER MOVE THIS BOOSTER AGAIN
+      //=======================================================================
+
+      xsArraySetInt(
+         storedMovedFlags,
+         slotIndex,
+         1);
+   }
+}
+
+//==============================================================================
 // getNumberPlanGatherers
 //==============================================================================
 int getNumberPlanGatherers(int resource = cResourceGold, int subType = cAIResourceSubTypeEasy)

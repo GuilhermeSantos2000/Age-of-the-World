@@ -101,8 +101,10 @@ void initCivUnitTypes()
       {
          gCaravelUnit = cUnitTypeGalley;
 	  
-	  xsEnableRule("romanianBearGatherMonitor");
-	  xsEnableRule("romanianPeasantMonitor");
+		 xsEnableRule("romanianBearGatherMonitor");
+		 xsEnableRule("romanianPeasantMonitor");		 
+	     xsEnableRule("buildingBoosterMonitor");
+	     xsEnableRule("farmingBoosterBuildingMonitor");
       }
 	    
 	  if (cMyCiv == cCivRapaNuy)
@@ -165,6 +167,8 @@ void initCivUnitTypes()
          gHouseUnit = cUnitTypeHouseCaucasus;
          gLivestockPenUnit = cUnitTypeArmenianGrainCart;
          gTowerUnit = cUnitTypeArmenianNakhTower;
+		 
+	     xsEnableRule("buildingBoosterMonitor");
       }
    }
    

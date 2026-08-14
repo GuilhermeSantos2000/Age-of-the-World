@@ -931,4 +931,20 @@
     <activerollovertextid>606285</activerollovertextid>
     <command>unitSetTactic("ClanStewartSupport")</command>
   </protounitcommand>
+  <protounitcommand>
+    <name>RomanianCircusTransformVardo</name>
+    <icon>resources\images\icons\command\command_pack.png</icon>
+    <command>uiTransformSelectedUnit("RomanianVardo", true, %d)</command>
+    <commandpassesunitid>
+    </commandpassesunitid>
+    <associatedtech>RomanianCircusVardoTransformTimer</associatedtech>
+    <rollovertextid>606523</rollovertextid>
+    <disabledrollovertextid>606523</disabledrollovertextid>
+    <donotallowifunitdamaged>
+    </donotallowifunitdamaged>
+    <canqueue>
+    </canqueue>
+    <transformselected>
+    </transformselected>
+  </protounitcommand>
 </protounitcommandmods>

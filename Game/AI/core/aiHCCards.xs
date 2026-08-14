@@ -847,6 +847,12 @@ highFrequency // Run every frame until it's disabled.
             {
                cardPriority -= 100;
             }
+			
+			if ((cMyCiv == cCivRomanians) &&
+                (tech == cTechHCRomaniansOastaeCaeMare))
+            {
+               cardPriority -= 100;
+            }
 
 
             // Decrease priority of specific cards we allow but don't want too often.

@@ -767,6 +767,547 @@ void selectMountainMonasteryBuildPlanPosition(int planID = -1, int baseID = -1)
 }
 
 //==============================================================================
+// FARMING BOOSTER BUILDING SYSTEM
+//
+// COMPLETELY INDEPENDENT FROM THE GRANARY SYSTEM.
+//
+// For each civilization:
+//
+//    1. Determine which concrete building this civ should construct.
+//    2. Use gEconUnit as the builder.
+//    3. Search every building in farmingboosterBuildings.
+//    4. If a Farming Booster exists within 40 units of a target, do nothing.
+//    5. Otherwise create a Farming Booster build plan near that target.
+//
+//==============================================================================
+
+
+//==============================================================================
+// FARMING BOOSTER TARGET BUILDINGS
+//
+// These are the buildings that should have a Farming Booster near them.
+//
+// This list is shared by all civilizations.
+//
+//==============================================================================
+
+int farmingboosterBuildings = -1;
+int farmingboosterBuildingCount = 0;
+
+
+//==============================================================================
+// INITIALIZE FARMING BOOSTER TARGET BUILDINGS
+//==============================================================================
+
+void initializeFarmingBoosterBuildings()
+{
+   if (farmingboosterBuildings >= 0)
+      return;
+
+
+   farmingboosterBuildings = xsArrayCreateInt(
+      16,
+      -1,
+      "Farming Booster Target Buildings");
+
+
+   //===========================================================================
+   // ADD TARGET BUILDING TYPES HERE
+   //
+   // Each individual building of these types becomes a possible target.
+   //===========================================================================
+
+   xsArraySetInt(
+      farmingboosterBuildings,
+      0,
+      cUnitTypeMill);
+
+   xsArraySetInt(
+      farmingboosterBuildings,
+      1,
+      cUnitTypePlantation);
+	  
+   xsArraySetInt(
+      farmingboosterBuildings,
+      2,
+      cUnitTypePlantedForest);
+
+
+   //===========================================================================
+   // NUMBER OF BUILDING TYPES IN THE ARRAY
+   //===========================================================================
+
+   farmingboosterBuildingCount = 3;
+}
+
+
+//==============================================================================
+// GET FARMING BOOSTER BUILDING FOR CURRENT CIV
+//
+// IMPORTANT:
+// These should be CONCRETE building unit types.
+//
+// Do NOT use an abstract unit type here.
+//
+// Return -1 for civilizations that don't use the system.
+//==============================================================================
+
+int getFarmingBoosterBuildingType()
+{
+   int buildingType = -1;
+
+
+   if (cMyCiv == cCivRomanians)
+   {
+      buildingType = cUnitTypeRomanianPaintedMonastery;
+   }
+
+
+   return(buildingType);
+}
+
+
+//==============================================================================
+// FARMING BOOSTER BUILD PLAN POSITION
+//
+// Completely independent of the Granary build-plan system.
+//
+// There is:
+//    - No Hunt logic
+//    - No first-building logic
+//    - No Granary logic
+//
+// The building is simply encouraged to be constructed around the target
+// building passed to this function.
+//==============================================================================
+
+void selectFarmingBoosterBuildPlanPosition(
+   int planID = -1,
+   int baseID = -1,
+   int targetBuildingID = -1)
+{
+   if (planID < 0)
+      return;
+
+
+   //===========================================================================
+   // USE MAIN BASE
+   //===========================================================================
+
+   aiPlanSetBaseID(
+      planID,
+      baseID);
+
+
+   //===========================================================================
+   // NO TARGET
+   //===========================================================================
+
+   if (targetBuildingID < 0)
+      return;
+
+
+   //===========================================================================
+   // GET TARGET POSITION
+   //===========================================================================
+
+   vector targetPosition = kbUnitGetPosition(
+      targetBuildingID);
+
+
+   //===========================================================================
+   // CENTER BUILD PLAN AROUND TARGET
+   //===========================================================================
+
+   aiPlanSetVariableVector(
+      planID,
+      cBuildPlanCenterPosition,
+      0,
+      targetPosition);
+
+
+   aiPlanSetVariableFloat(
+      planID,
+      cBuildPlanCenterPositionDistance,
+      0,
+      40.0);
+
+
+   //===========================================================================
+   // INFLUENCE BUILD LOCATION TOWARD TARGET
+   //===========================================================================
+
+   aiPlanSetVariableVector(
+      planID,
+      cBuildPlanInfluencePosition,
+      0,
+      targetPosition);
+
+
+   aiPlanSetVariableFloat(
+      planID,
+      cBuildPlanInfluencePositionDistance,
+      0,
+      30.0);
+
+
+   aiPlanSetVariableFloat(
+      planID,
+      cBuildPlanInfluencePositionValue,
+      0,
+      200.0);
+
+
+   aiPlanSetVariableInt(
+      planID,
+      cBuildPlanInfluencePositionFalloff,
+      0,
+      cBPIFalloffLinear);
+
+
+   //===========================================================================
+   // BUILDING SPACING
+   //===========================================================================
+
+   aiPlanSetVariableFloat(
+      planID,
+      cBuildPlanBuildingBufferSpace,
+      0,
+      10.0);
+}
+
+
+//==============================================================================
+// FARMING BOOSTER BUILDING MONITOR
+//
+// Checks every target building every 5 seconds.
+//
+// If no Farming Booster exists within 40 units:
+//
+//    Create one Farming Booster build plan.
+//
+// The builder is ALWAYS gEconUnit for the current civilization.
+//
+//==============================================================================
+
+rule farmingBoosterBuildingMonitor
+inactive
+minInterval 5
+{
+   //===========================================================================
+   // VARIABLES
+   //===========================================================================
+
+   int farmingBoosterType = -1;
+
+   int targetQuery = -1;
+   int boosterQuery = -1;
+
+   int targetTypeIndex = 0;
+   int targetIndex = 0;
+   int boosterIndex = 0;
+
+   int targetType = -1;
+   int targetBuildingID = -1;
+   int boosterID = -1;
+
+   int targetCount = 0;
+   int nearbyBoosterCount = 0;
+
+   int planID = -1;
+   int planState = -1;
+
+   int baseID = -1;
+
+   bool boosterFound = false;
+
+
+   //===========================================================================
+   // GET CIV-SPECIFIC FARMING BOOSTER BUILDING
+   //===========================================================================
+
+   farmingBoosterType = getFarmingBoosterBuildingType();
+
+
+   //===========================================================================
+   // THIS CIV DOES NOT USE FARMING BOOSTERS
+   //===========================================================================
+
+   if (farmingBoosterType < 0)
+      return;
+
+
+   //===========================================================================
+   // INITIALIZE TARGET BUILDING LIST
+   //===========================================================================
+
+   initializeFarmingBoosterBuildings();
+
+
+   if (farmingboosterBuildingCount <= 0)
+      return;
+
+
+   //===========================================================================
+   // CHECK FOR AN EXISTING FARMING BOOSTER BUILD PLAN
+   //
+   // IMPORTANT:
+   //
+   // We use the build-plan lookup only to determine whether the AI currently
+   // has a build plan for THIS building type.
+   //
+   // If the plan disappears, the rule will be able to create another one on
+   // a subsequent update.
+   //===========================================================================
+
+   planID = aiPlanGetIDByTypeAndVariableType(
+      cPlanBuild,
+      cBuildPlanBuildingTypeID,
+      farmingBoosterType);
+
+
+   if (planID >= 0)
+   {
+      planState = aiPlanGetState(
+         planID);
+
+
+      //=======================================================================
+      // IF THE PLAN IS STILL ACTIVE, DON'T CREATE ANOTHER ONE
+      //=======================================================================
+
+      if (planState != cPlanStateDone &&
+          planState != cPlanStateFailed)
+      {
+         return;
+      }
+   }
+
+
+   //===========================================================================
+   // FARMING BOOSTER QUERY
+   //===========================================================================
+
+   boosterQuery = kbUnitQueryCreate(
+      "Farming Booster Query");
+
+
+   kbUnitQuerySetPlayerID(
+      boosterQuery,
+      cMyID);
+
+
+   kbUnitQuerySetUnitType(
+      boosterQuery,
+      farmingBoosterType);
+
+
+   kbUnitQuerySetState(
+      boosterQuery,
+      cUnitStateAlive);
+
+
+   //===========================================================================
+   // SEARCH EVERY TARGET BUILDING TYPE
+   //===========================================================================
+
+   for (targetTypeIndex = 0;
+        < farmingboosterBuildingCount)
+   {
+      targetType = xsArrayGetInt(
+         farmingboosterBuildings,
+         targetTypeIndex);
+
+
+      if (targetType < 0)
+         continue;
+
+
+      //=======================================================================
+      // TARGET BUILDING QUERY
+      //=======================================================================
+
+      targetQuery = kbUnitQueryCreate(
+         "Farming Booster Target Query");
+
+
+      kbUnitQuerySetPlayerID(
+         targetQuery,
+         cMyID);
+
+
+      kbUnitQuerySetUnitType(
+         targetQuery,
+         targetType);
+
+
+      kbUnitQuerySetState(
+         targetQuery,
+         cUnitStateAlive);
+
+
+      kbUnitQueryResetResults(
+         targetQuery);
+
+
+      targetCount = kbUnitQueryExecute(
+         targetQuery);
+
+
+      //=======================================================================
+      // CHECK EVERY INDIVIDUAL TARGET BUILDING
+      //=======================================================================
+
+      for (targetIndex = 0;
+           < targetCount)
+      {
+         targetBuildingID = kbUnitQueryGetResult(
+            targetQuery,
+            targetIndex);
+
+
+         if (targetBuildingID < 0)
+            continue;
+
+
+         //====================================================================
+         // CHECK FOR FARMING BOOSTER WITHIN 40 UNITS
+         //====================================================================
+
+         kbUnitQuerySetPosition(
+            boosterQuery,
+            kbUnitGetPosition(
+               targetBuildingID));
+
+
+         kbUnitQuerySetMaximumDistance(
+            boosterQuery,
+            40.0);
+
+
+         kbUnitQueryResetResults(
+            boosterQuery);
+
+
+         nearbyBoosterCount = kbUnitQueryExecute(
+            boosterQuery);
+
+
+         boosterFound = false;
+
+
+         for (boosterIndex = 0;
+              < nearbyBoosterCount)
+         {
+            boosterID = kbUnitQueryGetResult(
+               boosterQuery,
+               boosterIndex);
+
+
+            if (boosterID >= 0)
+            {
+               boosterFound = true;
+               break;
+            }
+         }
+
+
+         //====================================================================
+         // TARGET ALREADY HAS A FARMING BOOSTER
+         //====================================================================
+
+         if (boosterFound == true)
+            continue;
+
+
+         //====================================================================
+         // CREATE FARMING BOOSTER BUILD PLAN
+         //====================================================================
+
+         planID = aiPlanCreate(
+            "Farming Booster Build",
+            cPlanBuild);
+
+
+         if (planID < 0)
+            return;
+
+
+         //====================================================================
+         // CONCRETE BUILDING TYPE
+         //====================================================================
+
+         aiPlanSetVariableInt(
+            planID,
+            cBuildPlanBuildingTypeID,
+            0,
+            farmingBoosterType);
+
+
+         //====================================================================
+         // BUILD PRIORITY
+         //====================================================================
+
+         aiPlanSetDesiredPriority(
+            planID,
+            70);
+
+
+         //====================================================================
+         // USE THE CURRENT CIV'S gEconUnit
+         //
+         // This is deliberately NOT civ-specific.
+         //
+         // Armenians -> their gEconUnit
+         // Romanians -> their gEconUnit
+         // Any future civ -> its gEconUnit
+         //====================================================================
+
+         aiPlanAddUnitType(
+            planID,
+            gEconUnit,
+            1,
+            1,
+            1);
+
+
+         //====================================================================
+         // MAIN BASE
+         //====================================================================
+
+         baseID = kbBaseGetMainID(
+            cMyID);
+
+
+         //====================================================================
+         // SET TARGETED BUILD LOCATION
+         //====================================================================
+
+         selectFarmingBoosterBuildPlanPosition(
+            planID,
+            baseID,
+            targetBuildingID);
+
+
+         //====================================================================
+         // ACTIVATE
+         //====================================================================
+
+         aiPlanSetActive(
+            planID,
+            true);
+
+
+         //====================================================================
+         // ONLY CREATE ONE PLAN PER UPDATE
+         //====================================================================
+
+         return;
+      }
+   }
+}
+
+//==============================================================================
 // selectGranaryBuildPlanPosition
 // Build the first Granary close to the starting Town Center and in the direction of the starting hunt.
 // Build subsequent Granaries or if we can't find Hunt anymore just in the base.
@@ -1112,14 +1653,14 @@ bool selectBuildPlanPosition(int planID = -1, int puid = -1, int baseID = -1)
          result = selectFieldBuildPlanPosition(planID, baseID);
          break;
       }
-	  case cUnitTypeYorubaField:
+	  case cUnitTypeZuluKraal:
       {
          // Returns false when we couldn't find a granary to build nearby, destroy the plan and wait for the granary
          // to be built.
          result = selectBoostableFarmBuildPlanPosition(planID, baseID);
          break;
       }
-	  case cUnitTypeZuluKraal:
+	  case cUnitTypeZuluHerbalistMarket:
       {
          // Returns false when we couldn't find a granary to build nearby, destroy the plan and wait for the granary
          // to be built.
@@ -2884,12 +3425,162 @@ minInterval 5
    // We always want Granaries, either for early hunting or later farming.
    if (civIsAfrican() == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeGranary);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeGranary, cUnitStateAlive) < 1))
-      {
-         planID = createSimpleBuildPlan(cUnitTypedeGranary, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
-         aiPlanSetDesiredResourcePriority(planID, 60);
-      }
+	  if (cMyCiv == cCivYorubaMain)
+	  {
+		if (kbGetAge() == cAge1)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeYorubaPlaza);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeYorubaPlaza, cUnitStateAlive) < 1))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeYorubaPlaza, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge2)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeYorubaPlaza);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeYorubaPlaza, cUnitStateAlive) < 3))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeYorubaPlaza, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge3)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeYorubaPlaza);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeYorubaPlaza, cUnitStateAlive) < 7))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeYorubaPlaza, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge4)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeYorubaPlaza);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeYorubaPlaza, cUnitStateAlive) < 10))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeYorubaPlaza, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+	  }
+	  else if (cMyCiv == cCivEgyptians)
+	  {
+		if (kbGetAge() == cAge1)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 1))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge2)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 3))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge3)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 7))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge4)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 10))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+	  }
+	  else if (cMyCiv == cCivZulu)
+	  {
+		if (kbGetAge() == cAge1)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 1))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge2)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 2))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge3)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 3))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge4)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 4))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+	  }
+	  else
+	  {
+		if (kbGetAge() == cAge1)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeGranary);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeGranary, cUnitStateAlive) < 1))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypedeGranary, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge2)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeGranary);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeGranary, cUnitStateAlive) < 2))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypedeGranary, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge3)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeGranary);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeGranary, cUnitStateAlive) < 3))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypedeGranary, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+		if (kbGetAge() == cAge4)
+		{
+		  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeGranary);
+		  if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeGranary, cUnitStateAlive) < 4))
+		  {
+			 planID = createSimpleBuildPlan(cUnitTypedeGranary, 1, 70, false, cEconomyEscrowID, mainBaseID, 1);
+			 aiPlanSetDesiredResourcePriority(planID, 60);
+		  }
+		}
+	  }
    }
 
    // Build a Basilica with the architect immediately.
@@ -2913,26 +3604,6 @@ minInterval 5
       }
    }
    
-   if ((cMyCiv == cCivYorubaMain) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeYorubaPlaza);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeYorubaPlaza, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeYorubaPlaza, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
-
-   if ((cMyCiv == cCivEgyptians) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 1, 95, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 95);
-      }
-   }
-   
    if ((cMyCiv == cCivMoroccans) == true)
    {
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeHouseAfrican);
@@ -2945,12 +3616,6 @@ minInterval 5
    
    if ((cMyCiv == cCivZulu) == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluHut);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluHut, cUnitStateAlive) < 2))
       { // Start a new one
@@ -3364,25 +4029,9 @@ minInterval 5
          aiPlanSetDesiredResourcePriority(planID, 60);
       }
    }
-   
-   if ((cMyCiv == cCivYorubaMain) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeYorubaPlaza);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeYorubaPlaza, cUnitStateAlive) < 4))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeYorubaPlaza, 4, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
 
    if ((cMyCiv == cCivEgyptians) == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 2))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 2, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianMonument);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianMonument, cUnitStateAlive) < 2))
       { // Start a new one
@@ -3393,12 +4042,6 @@ minInterval 5
  
    if ((cMyCiv == cCivZulu) == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 2))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 2, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluSangomaHut);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluSangomaHut, cUnitStateAlive) < 1))
       { // Start a new one
@@ -3601,25 +4244,9 @@ minInterval 5
          aiPlanSetDesiredResourcePriority(planID, 70);
       }
    }
-   
-   if ((cMyCiv == cCivYorubaMain) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeYorubaPlaza);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeYorubaPlaza, cUnitStateAlive) < 6))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeYorubaPlaza, 6, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
 
    if ((cMyCiv == cCivEgyptians) == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 4))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 4, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianMonument);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianMonument, cUnitStateAlive) < 3))
       { // Start a new one
@@ -3630,12 +4257,6 @@ minInterval 5
    
    if ((cMyCiv == cCivZulu) == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 4))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 4, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluHut);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluHut, cUnitStateAlive) < 10))
       { // Start a new one
@@ -3752,16 +4373,6 @@ minInterval 5
       }
    }
    
-   if ((cMyCiv == cCivYorubaMain) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeYorubaPlaza);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeYorubaPlaza, cUnitStateAlive) < 10))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeYorubaPlaza, 10, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
-   
       if ((cMyCiv == cCivMoroccans) == true)
    {
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeHouseAfrican);
@@ -3780,12 +4391,6 @@ minInterval 5
 
    if ((cMyCiv == cCivEgyptians) == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 5))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 5, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianMonument);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianMonument, cUnitStateAlive) < 4))
       { // Start a new one
@@ -3796,12 +4401,6 @@ minInterval 5
    
    if ((cMyCiv == cCivZulu) == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 5))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 5, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluHut);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluHut, cUnitStateAlive) < 15))
       { // Start a new one
@@ -3888,16 +4487,6 @@ minInterval 5
          aiPlanSetDesiredResourcePriority(planID, 50);
       }
    }
-
-   if ((cMyCiv == cCivEgyptians) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeEgyptianTemple);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeEgyptianTemple, cUnitStateAlive) < 6))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeEgyptianTemple, 6, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
    
       if ((cMyCiv == cCivMoroccans) == true)
    {
@@ -3917,12 +4506,6 @@ minInterval 5
    
    if ((cMyCiv == cCivZulu) == true)
    {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluGranaryKraal);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluGranaryKraal, cUnitStateAlive) < 6))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeZuluGranaryKraal, 6, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
 	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluHut);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluHut, cUnitStateAlive) < 19))
       { // Start a new one
@@ -3957,7 +4540,7 @@ minInterval 5
       { // Start a new one
          createSimpleBuildPlan(cUnitTypeGrandHospital, 1, 60, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
       }
-   }
+   }   
    
 }
 

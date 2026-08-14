@@ -321,7 +321,7 @@
     <type>AutoRangedModify</type>
     <active>0</active>
     <maxrange>10</maxrange>
-    <modifyabstracttype>RomaTrainedBear</modifyabstracttype>
+    <modifyabstracttype>AbstractAnimalVillager</modifyabstracttype>
     <persistent>1</persistent>
     <modifytype>GatherRate</modifytype>
     <modifymultiplier>1.15</modifymultiplier>

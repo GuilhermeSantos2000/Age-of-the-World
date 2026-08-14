@@ -134,4 +134,8 @@
     <from>GuechaWarrior</from>
     <to>GuechaSpearmanSpawner</to>
   </transform>
+  <transform>
+    <from>RomanianCircus</from>
+    <to>RomanianVardo</to>
+  </transform>
 </unittransforms>
