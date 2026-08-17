@@ -21,7 +21,7 @@
 	<string _locid="103223">Desbloquea mejoras únicas songhai en tu universidad o plantación de argán.</string>
 	<!--string _locid="103159">Desbloquea mejoras hausa únicas en tu universidad o plantación de argán.</string-->
 	<string _locid="103248">Desbloquea mejoras nativas sudanesas en tu monumento o monasterio de montaña.</string>
-	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y apiarios más rápido.</string>
+	<!--string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y apiarios más rápido.</string-->
 	<string _locid="35379">Los aldeanos recolectan monedas de fincas, arrozales y apiarios más rápido.</string>
     <string _locid="47222">Durante el resto del juego, un goteo constante de monedas te enriquece y tus fincas son más productivas.</string>
     <string _locid="47138">Las mejoras de granjas, fincas, manavai y pasturas disponibles antes de la Era imperial ahora son gratuitas.</string>
@@ -34,17 +34,17 @@
     <string _locid="23600">Guerrero iroqués que lanza hachas de guerra a la batalla.</string>
     <string _locid="23601">Tomahawk iroqués</string>
 	<string _locid="126589">Barracones avanzados</string>
-    <string _locid="126590">Los barracones con mayor límite de construcción. Además, aumenta velocidad de entrenamiento e investigación de los barracones.</string>
+    <string _locid="126590">Los barracones con mayor límite de construcción. Además, aumenta la velocidad de entrenamiento e investigación de los barracones.</string>
 	<string _locid="113168">Los salteadores y la infantería cruzo'ob se vuelven más fuertes al pelear cerca de recursos naturales (árboles, minas, animales de caza, etc.).</string>
 	<string _locid="43828">Cura a las unidades heridas y puede trabajar en los recintos ceremoniales.</string>
     <string _locid="43964">Asigna aldeanos al recinto ceremonial para realizar poderosas ceremonias.</string>
     <string _locid="43965">Recinto ceremonial</string>
     <string _locid="44502">Asigna aldeanos al recinto ceremonial.</string>
     <string _locid="44507">Asignar aldeanos al recinto ceremonial invocará poder en tu tribu y te dará acceso a poderosas habilidades nativas.</string>
-    <string _locid="44508">Para asignar aldeanos al recinto ceremonial selecciona el aldeano y haz click derecho en el recinto ceremonial. Añade más aldeanos para mejorar el efecto de la ceremonia.</string>
+    <string _locid="44508">Para asignar aldeanos al recinto ceremonial selecciona el aldeano y haz clic derecho en el recinto ceremonial. Añade más aldeanos para mejorar el efecto de la ceremonia.</string>
     <string _locid="44522" gamecharacter="Nathaniel" soundfilename="XNATH9015" portraitfilename="resources\art\units\spc\nate_black\nate_black_igc_icon.png">Tenemos que decidir cuántos aldeanos queremos en el recinto ceremonial y cuántos queremos que recolecten recursos y construyan edificios.</string>
-    <string _locid="44534" gamecharacter="Ká:nien" soundfilename="XKANY9030" portraitfilename="resources\art\units\spc\kanyenke\kanyenke_igc_icon.png">Cuántos más aldeanos estén en el recinto ceremonial, mejor.</string>
-    <string _locid="44542" gamecharacter="Oneida Warchief" soundfilename="XGENR9030" portraitfilename="resources\art\units\IRO_warchief_portrait.png">Nuestros aldeanos deben unirse la danza de guerra en el recinto ceremonial.</string>
+    <string _locid="44534" gamecharacter="Ká:nien" soundfilename="XKANY9030" portraitfilename="resources\art\units\spc\kanyenke\kanyenke_igc_icon.png">Cuantos más aldeanos estén en el recinto ceremonial, mejor.</string>
+    <string _locid="44542" gamecharacter="Oneida Warchief" soundfilename="XGENR9030" portraitfilename="resources\art\units\IRO_warchief_portrait.png">Nuestros aldeanos deben unirse a la danza de guerra en el recinto ceremonial.</string>
     <string _locid="45014">Unidades del corral con mejor ataque y puntos de resistencia. Requiere el recinto ceremonial.</string>
     <string _locid="45016">Arietes y asediadores con mejor ataque y puntos de resistencia. Requiere el recinto ceremonial. </string>
     <string _locid="45018">Unidades de barracón con mejor ataque y puntos de resistencia. Requiere el recinto ceremonial.</string>
@@ -80,7 +80,7 @@
     <string _locid="48980">Encuentra al fuerte o recinto ceremonial</string>
     <string _locid="48981">Construye un fuerte o recinto ceremonial</string>
     <string _locid="49029">EQUIPO Las iglesias, mezquitas, hospitales de campaña y recintos ceremoniales son más baratos.</string>
-    <string _locid="68715">EQUIPO Las iglesias, mezquitas, casas de reuniones y hospitales de campañas son mucho más baratos y sus mejoras no avanzadas son ligeramente más baratas. Los monasterios son ligeramente más baratos. Los recintos ceremoniales son gratuitos.</string>
+    <string _locid="68715">EQUIPO Las iglesias, mezquitas, casas de reuniones y hospitales de campaña son mucho más baratos y sus mejoras no avanzadas son ligeramente más baratas. Los monasterios son ligeramente más baratos. Los recintos ceremoniales son gratuitos.</string>
     <string _locid="72505">Recinto ceremonial</string>
     <string _locid="72506">Asigna aldeanos al recinto ceremonial para obtener poderosas ceremonias.</string>
     <string _locid="80560">Dobla la efectividad de las llamas en el recinto ceremonial.</string>
@@ -91,7 +91,7 @@
     <string _locid="90110">Encuentra iglesias, mezquitas, recintos ceremoniales, monasterios, universidades o monasterio de montaña</string>
     <string _locid="104576">Envía un sacerdote guerrero. Permite la ceremonia del calendario en el recinto ceremonial, que reduce el costo de tu siguiente avance de edad.</string>
     <string _locid="104902">Mejora la efectividad de los sanadores asignados al recinto ceremonial.</string>
-    <string _locid="104933">Envía varios sanadores. Permite a los sanadores asignarse al recinto ceremonial.</string>
+    <string _locid="104933">Envía varios sanadores. Permite que los sanadores se asignen al recinto ceremonial.</string>
     <string _locid="125430">Mejora a tu jefe guerrero en combate. Los sacerdotes guerrero son más efectivos en el recinto ceremonial.</string>
     <string _locid="125504">Se transforma en un recinto ceremonial.</string>
     <string _locid="125506">Travois de recinto ceremonial</string>
@@ -111,10 +111,10 @@
     <string _locid="44274">Aumenta el límite de construcción de los barracones de nobles.</string>
     <string _locid="110204">La inmigración irlandesa proporciona 2 pioneros y 2 pioneros adicionales por cada 5 minutos de juego transcurridos (hasta un máximo de 30 minutos).</string>
     <string _locid="110067">La inmigración procedente de las Islas Británicas permite que los pioneros se formen gradualmente en las casas.</string>
-    <string _locid="48933">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativo americano\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos sacerdotes guerreros pueden ocupar el recinto ceremonial para lograr un mayor efecto.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCaballeros flecha, corredor coyote, caballero corredor águila, merodeador jaguar, hondero otontin, lancero puma y caballero cráneo.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLos barracones de nobles proveen excelente defensa y entrenan las unidades de élite.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia de la curación y ceremonia de las guerras floridas\n\nUna poderosa nación centroamericana conocida por la conquista de sus vecinos. Su poder se concentraba en Tenochtitlán, la actual Ciudad de México.</string>
-    <string _locid="26060" symbol="cStringCivRolloverBritish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLas mansiones generan un colono al construirse. Las mejoras del arsenal se pueden investigar en los edificios de producción militar.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nMosquetero (casaca roja) y húsar (guardia del rey)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nYeoman, arbalestero de brigantina, arquero largo, arquero a caballo fyrd, ranger, cohete.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nMansión, campo de tiro con arco.n\nEn el Nuevo Mundo, fueron una de las potencias colonizadoras más poderosas, derrotando a varias potencias europeas. Finalmente, establecieron trece colonias, que posteriormente se rebelaron contra el Imperio Británico para formar los Estados Unidos de América.</string>
-    <string _locid="62430" symbol="cStringCivRolloverChinese">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; asiática\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nPuede alcanzar una población de 220. Entrena ejércitos de estandartes en la academia de guerra.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nArquebucero, espadachín changdao, chu ko nu, discípulo, junco de fuego, lanzallamas, cuervo volador, fuchuan, mortero de mano, mayal de hierro, keshik, martillo meteoro, piquero qiang, maestro shaolin, jinete estepario y junco de guerra.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nWar La academia es una combinación de barracones y establos. El pueblo alberga a 20 habitantes y también se dedica al engorde de ganado.\n&lt;color=1.0, 1.0, 0.0&gt;Maravillas:&lt;/color&gt;\nAcademia de Confucio, torre de porcelana, palacio de verano, templo del cielo y pagoda blanca.\n\nLa dinastía Qing fue conocida por ser el quinto imperio más grande de la historia mundial. Los chinos habían organizado "estandartes", unidades militares y sociales que incluían unidades manchúes, han y mongolas.</string>
-    <string _locid="26063" symbol="cStringCivRolloverDutch">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nEntrena mercaderes, aldeanos únicos que cuestan monedas en lugar de comida y tienen un límite menor, pero recolectan monedas un 15 % más rápido. Comienza con un enviado, una unidad de exploración.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nAlarbadero (stadswacht) y ruyter (carabinero)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMercader, enviado, ruyter y filibote.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLos bancos producen automáticamente monedas\n\nTras sustituir a los españoles como la nación más rica en el siglo XVIII, los holandeses fueron un actor clave en la gestión de los recursos y los beneficios obtenidos de las colonias de América del Norte y del Sur.</string>
+    <!--string _locid="48933">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativo americano\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos sacerdotes guerreros pueden ocupar el recinto ceremonial para lograr un mayor efecto.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCaballeros flecha, corredor coyote, caballero corredor águila, merodeador jaguar, hondero otontin, lancero puma y caballero cráneo.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLos barracones de nobles proveen excelente defensa y entrenan las unidades de élite.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia de la curación y ceremonia de las guerras floridas\n\nUna poderosa nación centroamericana conocida por la conquista de sus vecinos. Su poder se concentraba en Tenochtitlán, la actual Ciudad de México.</string-->
+    <string _locid="26060" symbol="cStringCivRolloverBritish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLas mansiones generan un colono al construirse. Las mejoras del arsenal se pueden investigar en los edificios de producción militar.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nMosquetero (casaca roja) y húsar (guardia del rey)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nYeoman, arbalestero de brigantina, arquero largo, arquero a caballo fyrd, ranger, cohete.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nMansión, campo de tiro con arco.\n\nEn el Nuevo Mundo, fueron una de las potencias colonizadoras más poderosas, derrotando a varias potencias europeas. Finalmente, establecieron trece colonias, que posteriormente se rebelaron contra el Imperio Británico para formar los Estados Unidos de América.</string>
+    <string _locid="62430" symbol="cStringCivRolloverChinese">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; asiática\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nPuede alcanzar una población de 220. Entrena ejércitos de estandartes en la academia de guerra.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nArquebucero, espadachín changdao, chu ko nu, discípulo, junco de fuego, lanzallamas, cuervo volador, fuchuan, mortero de mano, mayal de hierro, keshik, martillo meteoro, piquero qiang, maestro shaolin, jinete estepario y junco de guerra.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLa academia es una combinación de barracones y establos. El pueblo alberga a 20 habitantes y también se dedica al engorde de ganado.\n&lt;color=1.0, 1.0, 0.0&gt;Maravillas:&lt;/color&gt;\nAcademia de Confucio, torre de porcelana, palacio de verano, templo del cielo y pagoda blanca.\n\nLa dinastía Qing fue conocida por ser el quinto imperio más grande de la historia mundial. Los chinos habían organizado "estandartes", unidades militares y sociales que incluían unidades manchúes, han y mongolas.</string>
+    <string _locid="26063" symbol="cStringCivRolloverDutch">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nEntrena mercaderes, aldeanos únicos que cuestan monedas en lugar de comida y tienen un límite menor, pero recolectan monedas un 15 % más rápido. Comienza con un enviado, una unidad de exploración.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nAlabardero (stadswacht) y ruyter (carabinero)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMercader, enviado, ruyter y filibote.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLos bancos producen automáticamente monedas\n\nTras sustituir a los españoles como la nación más rica en el siglo XVIII, los holandeses fueron un actor clave en la gestión de los recursos y los beneficios obtenidos de las colonias de América del Norte y del Sur.</string>
     <string _locid="101001" symbol="cStringCivRolloverEthiopian">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; africana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nObtienes un constructor de monasterio de montaña gratuito con cada avance de edad, que se puede construir sobre las minas para acumular influencia y monedas.\n&lt;color=1.0, 1.0, 0.0&gt;Alianzas:&lt;/color&gt; (cada una otorga bonificaciones extra)\n • Dos tecnologías en el monasterio de montaña\n • Unidades en el palacio o centro urbano\n&lt;color=1.0, 1.0, 0.0&gt;Recurso único:&lt;/color&gt;\nLa influencia es un recurso poderoso que se gasta principalmente en el palacio en guerreros nativos y mercenarios. Todas las funciones desbloqueadas cuestan influencia. Se genera con monasterios de montaña, puestos comerciales y controlando grandes rebaños de ganado.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMortero de sebastopol, abún, gascenya, guerrero con shotel, neftenya y guerrero oromo\n\nSituada en el Techo de África, Etiopía pudo imponer su influencia sobre las tierras bajas circundantes, prosperando en la seguridad de sus montañas. Una posición elevada era crucial para resistir los intentos hostiles de derrocar el imperio. Etiopía y su rey de reyes desafiaron no solo a sus vecinos africanos, sino también los intentos de colonización europeos, convirtiéndose así en una de las pocas regiones africanas que escaparon a las garras del colonialismo imperial europeo.</string>
     <string _locid="26059" symbol="cStringCivRolloverFrench">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nComienza con un explorador nativo. Entrena a coureurs des bois en lugar de colonos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nEscaramuzador (voltigeurs), cuirassier (gendarmes)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCoureurs des Bois y cuirassier\n\nDescendientes de los francos que habitaron regiones de Francia. Controlaron extensos territorios en el Nuevo Mundo hasta finales del siglo XVIII. Son conocidos por su apoyo a la Revolución Americana tras la batalla de Saratoga en 1777.</string>
     <string _locid="26065" symbol="cStringCivRolloverGermans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nRecibe ulanos con cada envío. Comienza con tres carretones de colono.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nEscaramuzador (rifle de aguja prusiano) y ulano (ulano prusiano)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCarretón de colono, doppelsoldner, ulano y carreta de guerra\n\nEn el Nuevo Mundo, los alemanes gobernaron territorios en Sudamérica durante el siglo XVI, como Venezuela. Su dominio fue efímero, hasta que lograron colonizar con éxito a finales del siglo XIX.</string>
@@ -127,9 +127,9 @@
     <string _locid="48935">&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nComienza con una población de 200 habitantes y los animales de caza duran más tiempo, pero no se pueden construir murallas hasta la era industrial.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nJinete con hacha, arquero montado, arquero cetán, jinete con rifle, soldado tokala, merodeador tashunke, rifle wakina y guerrero con garrote.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nEl tipi proporciona una pequeña bonificación de puntos de resistencia a las unidades cercanas.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia del pueblo y ceremonia tokala\n\nLos lakota ocuparon grandes territorios en América del Norte y también absorbieron la cultura de las "Grandes Llanuras" de sus vecinos, convirtiéndose en hábiles cazadores de búfalos.</string>
     <string _locid="122011" symbol="cStringCivRolloverMaltese">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLas unidades maltesas obtienen puntos de resistencia adicionales con cada envío y se curan con el tiempo cuando están inactivas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nBallestero (arbalesteros) y culebrina (basiliscos)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nLancero de fuego, gran maestre, centinela y hospitalario\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nHospital, arma fija, depósito de armas, comandería\n\nMalta, uno de los ejemplos más representativos del crisol de culturas en el Mediterráneo, era importante desde el punto de vista estratégico y financiero, por lo que la mayoría de las potencias vecinas la codiciaban, convirtiéndose en un bastión de los Caballeros Hospitalarios.</string>
     <string _locid="112001" symbol="cStringCivRolloverMexicans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; latinoamericana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nEl ganado y los colonos pueden ser asignados a las haciendas para producir recursos o generar unidades. Pueden rebelarse en épocas tempranas y regresar a México posteriormente. Obtienen un héroe Padre adicional al principio.\n&lt;color=1.0, 1.0, 0.0&gt;Bono cultural:&lt;/color&gt;\nComienza con un general que puede plantar una bandera inspiradora y construir fuertes en lugar de centros urbanos. Avanza de Edad eligiendo un Estado Federal que desbloquea dos poderosas cartas únicas. Tiene acceso a salones, sloops, barcos de vapor y forajidos únicos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia nacional:&lt;/color&gt;\nChinaco (charro) y salteador (vigilante)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPadre, insurgente, salteador, soldado y Chinaco\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nSe pueden construir haciendas y una catedral que permite investigar mejoras únicas.\n\nNacida de una ferviente insurrección contra el dominio colonial español, la joven nación mexicana se afirmó frente a numerosas revoluciones e invasiones.</string>
-    <string _locid="26068" symbol="cStringCivRolloverOttomans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos centros urbanos no pueden entrenar colonos, pero producen yörüks con el tiempo; estos aldeanos no cuestan recursos. Tienen acceso a unidades más singulares en comparación con otras civilizaciones europeas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nDeli (rumeliota) y humbaraci (ulufeli)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nYörük, azap, jenízaro, imám, bashibozuk, sipahí, abús, humbaraci, gran bombarda y galera\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCuenta con una mezquita para entrenar sanadores, así como desarrollar tecnologías únicas.\n\nEl Imperio Otomano, situado en una posición estratégica entre Europa y Asia, fue escenario de grandes avances tecnológicos y militares. Ejerció una gran influencia en Europa del Este y controló la principal ruta comercial hacia Asia hasta el descubrimiento de la ruta que rodeaba África.</string>
+    <string _locid="200129" symbol="cStringCivRolloverOttomans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos centros urbanos no pueden crear colonos, pero sí producen yörüks (aldeanos que no cuestan recursos) poco a poco. La artillería tiene más estilo y un mayor rango de visión. Esta civilización tiene acceso a las unidades más exclusivas en comparación con las civilizaciones europeas\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nDeli (rumeliota) y humbaraci (ulufeli)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nYörük, azap, jenízaro, imám, bashibozuk, sipahí, abús, humbaraci, gran bombarda y galera\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCuenta con una mezquita para entrenar sanadores, así como desarrollar tecnologías únicas.\n\nEl Imperio Otomano, situado en una posición estratégica entre Europa y Asia, fue escenario de grandes avances tecnológicos y militares. Ejerció una gran influencia en Europa del Este y controló la principal ruta comercial hacia Asia hasta el descubrimiento de la ruta que rodeaba África.</string>
 	<string _locid="26062" symbol="cStringCivRolloverPortuguese">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nRecibe un vagón de centro urbano gratis con cada era y comienza con 7 colonos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nBallestero (besteiro), piquero (piquero ordenanza), mosquetero (legionario), dragón (dragón legionario)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCassador y cañón de salvas\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLagar, feitoria (metrópolis)\n\nEl Imperio portugués fue un imperio global originado por la nación europea de Portugal, que poseía numerosas colonias de ultramar. En el Nuevo Mundo, los portugueses controlaron una gran extensión de territorio en la parte oriental de Sudamérica hasta 1822, en lo que hoy se conoce como Brasil.</string>
-    <string _locid="26066" symbol="cStringCivRolloverRussians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nSLos colonos y la infantería se entrenan más rápido y en grupos, a costa de fuerza de combate. Tiene un límite de población de 210.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nArquero a caballo (dvoryane) y granadero (granadero de Pavlov)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nStrelet, rekrut, poruchik, cosaco y oprichnik\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLos blocaos son una combinación de barracones y puestos de avanzada.\n\nConocida por sus logros militares y su rápida expansión, Rusia era una nación con una fuerte vocación militar. Se expandió desde lo que hoy es Alaska hasta el norte de California, pero la colonización española en esas zonas obligó a los colonos, con escasos recursos, a regresar a Alaska.</string>
+    <string _locid="26066" symbol="cStringCivRolloverRussians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos colonos y la infantería se entrenan más rápido y en grupos, a costa de fuerza de combate. Tiene un límite de población de 210.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nArquero a caballo (dvoryane) y granadero (granadero de Pavlov)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nStrelet, rekrut, poruchik, cosaco y oprichnik\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLos blocaos son una combinación de barracones y puestos de avanzada.\n\nConocida por sus logros militares y su rápida expansión, Rusia era una nación con una fuerte vocación militar. Se expandió desde lo que hoy es Alaska hasta el norte de California, pero la colonización española en esas zonas obligó a los colonos, con escasos recursos, a regresar a Alaska.</string>
     <string _locid="26061" symbol="cStringCivRolloverSpanish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos envíos llegan más rápido.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nPiquero (tercios), rodelero (espadachines), lancero (garrochistas)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPerro de guerra, misionero, rodelero, lancero\n\nEspaña, una de las mayores potencias colonizadoras de América del Norte y del Sur, fue conocida por haber amasado grandes fortunas gracias a las colonias durante el siglo XVII. Si bien España se centró principalmente en Sudamérica, los acontecimientos en Europa a menudo la involucraron en los asuntos de otras naciones colonizadoras.</string>
     <string _locid="91501" symbol="cStringCivRolloverSwedish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos torps recolectan recursos cercanos. Los mercenarios jaeger y jinetes negros siempre pueden reclutarse en la taberna. Los envíos de mercenarios son más baratos y llegan más rápido. Hay mejoras avanzadas disponibles en el arsenal.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nPiquero (dalkarl) y hakkapelita (trabante)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCarolino, cañón de cuero, y hakkapelita\n\nEl Imperio sueco se convirtió en uno de los más grandes de Europa gracias a la innovación en tácticas militares y logística. Su artillería y sus cargas de caballería dominaron los campos de batalla, especialmente durante la Guerra de los Treinta Años. A pesar de tener una población relativamente pequeña, los suecos desplegaron algunos de los ejércitos más grandes de Europa, en parte gracias al reclutamiento de mercenarios.</string>
     <string _locid="110001" symbol="cStringCivRolloverAmericans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; angloparlante\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nSe pueden convocar repetidamente tropas desde los centros urbanos y los puestos de avanzada. Desbloquea dos cartas de fábrica en la Era Industrial.\n&lt;color=1.0, 1.0, 0.0&gt;Bono cultural:&lt;/color&gt;\nComienza con un general que puede plantar una bandera inspiradora y construir fuertes en lugar de centros urbanos. Avanza de Edad eligiendo un Estado Federal que desbloquea dos poderosas cartas únicas. Tiene acceso a salones, sloops, barcos de vapor y forajidos únicos.n&lt;color=1.0, 1.0, 0.0&gt;National guard units:&lt;/color&gt;\nState Militia (Volunteer)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPionero, caballería con carabina, milicia estatal, regular, sharpshooter y cañón gatling\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nSe puede construir una casa de reuniones y un capitolio estatal donde se puedan entrenar carros de construcción o investigar mejoras únicas.\n\nLa "tierra de las oportunidades" brindó un mundo nuevo a personas de muchas naciones, creando el famoso crisol de culturas. Desde milicias expertas en tácticas de escaramuza y puntería hasta un ejército profesional, los Estados Unidos de América aseguraron su independencia y su impresionante camino hacia la prosperidad.</string>
@@ -754,7 +754,7 @@
 	<string _locid="599971">Explorador</string>
 	<string _locid="599972">La bendita mujer que sirve de exploradora a los jesuitas.</string>
         <string _locid="599973" symbol="cStringCivNameJesuits">Jesuitas</string>
-        <string _locid="599974" symbol="cStringCivRolloverJesuits">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; orden religiosa\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nLos jesuitas no pueden recolectar oro directamente. En cambio, generan a partir de las colectas de diezmos en sus iglesias y de las plantaciones que están disponibles desde la época colonial. Reciben constructores de misiones al avanzar de edad para aliarse con tribus nativas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPatrullero de la ciudad, marine de Dios, conquistador, cañonero conquistador, cañón de salvas, sacerdote jesuita, piquete, bocafuego, honraent, asediador hurón, chichimécatl, jinete zacateca, tomahawk algonquino, corredor apaleador anishinabe.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLa plaza de la ciudad es donde los colonos y los sacerdotes asisten a los sermones para generar oro, la iglesia jesuita genera oro y capacita a los sacerdotes jesuitas, puede generar oro más rápido que los colonos en la plaza del pueblo, la sala de banquetes es el corral de ganado jesuita que entrena pavos.\n\nLos jesuitas, también conocidos como la Compañía de Jesús, son una orden religiosa de la iglesia católica. La sociedad está comprometida con la evangelización y el ministerio apostólico en 112 naciones. Los jesuitas trabajan en educación, investigación y actividades culturales. Los jesuitas también ofrecen retiros, ministran en hospitales y parroquias, patrocinan ministerios sociales directos y promueven el diálogo ecuménico.</string>
+        <string _locid="599974" symbol="cStringCivRolloverJesuits">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; orden religiosa\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nLos jesuitas no pueden recolectar oro directamente. En cambio, generan a partir de las colectas de diezmos en sus iglesias y de las fincas. Reciben constructores de misiones al avanzar de edad para aliarse con tribus nativas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPatrullero de la ciudad, marine de Dios, conquistador, cañonero conquistador, cañón de salvas, sacerdote jesuita, piquete, bocafuego, honraent, asediador hurón, chichimécatl, jinete zacateca, tomahawk algonquino, corredor apaleador anishinabe.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLa plaza de la ciudad es donde los colonos y los sacerdotes asisten a los sermones para generar oro, la iglesia jesuita genera oro y capacita a los sacerdotes jesuitas, puede generar oro más rápido que los colonos en la plaza del pueblo, la sala de banquetes es el corral de ganado jesuita que entrena pavos.\n\nLos jesuitas, también conocidos como la Compañía de Jesús, son una orden religiosa de la iglesia católica. La sociedad está comprometida con la evangelización y el ministerio apostólico en 112 naciones. Los jesuitas trabajan en educación, investigación y actividades culturales. Los jesuitas también ofrecen retiros, ministran en hospitales y parroquias, patrocinan ministerios sociales directos y promueven el diálogo ecuménico.</string>
         <string _locid="599975" symbol="cStringCulturePirates">Piratas</string>
         <string _locid="599976">Construye un sembradío de árboles.</string>
         <string _locid="599977">Construye un sembradío de árboles para que sirva como fuente infinita de madera.</string>
@@ -1006,7 +1006,7 @@
 		<string _locid="600268">Jeongjo</string>
 		<string _locid="600269">Nacido como Yi San, era hijo de Lady Hyegyeong y el príncipe heredero Sado, quien fue ejecutado por su propio padre, el rey Yeongjo. En 1775 el rey Jeongjo fue nombrado regente. Después de ascender al poder total, pasó gran parte de su reinado tratando de limpiar el nombre de su padre.</string>
 		<string _locid="600270">Cunhambebe</string>
-		<string _locid="600271">Cunhambebe fue un cacique indio aborigen de la tribu tupínambá. Cunhambebe también fue la fuerza principal y jefe electo de la Confederación Tamoyo, una alianza militar entre las tribus de la costa marítima contra los colonos portugueses. La Confederación Tamoyo libró la guerra contra los portugueses hasta la Paz de Iperoig en 1567. También lucharon contra las fuerzas portuguesas en alianza con los invasores franceses comandados por Nicolas Durand de Villegaignon, un almirante hugonote, en el episodio histórico que se conoció como la Francia Antártica. .</string>
+		<string _locid="600271">Cunhambebe fue un cacique indio aborigen de la tribu tupínambá. Cunhambebe también fue la fuerza principal y jefe electo de la Confederación Tamoyo, una alianza militar entre las tribus de la costa marítima contra los colonos portugueses. La Confederación Tamoyo libró la guerra contra los portugueses hasta la Paz de Iperoig en 1567. También lucharon contra las fuerzas portuguesas en alianza con los invasores franceses comandados por Nicolas Durand de Villegaignon, un almirante hugonote, en el episodio histórico que se conoció como la Francia Antártica.</string>
 		<string _locid="600272">Kusugak</string>
 		<string _locid="600273">José Kusugak era un querido líder inuit. Ayudó a negociar el acuerdo de 1993 entre el gobierno canadiense y los inuit que creó el territorio de Nunavut. Procedió a desempeñarse como presidente de la organización que administra el tratado, Nunavut Tunngavik. En 2010, cuando el entonces presidente Paul Kaludjak fue derrocado por presunto gasto indebido, Kusugak intervino nuevamente como presidente interino. También se desempeñó como presidente de la organización nacional inuit, Inuit tapiriit Kanatami.</string>
 		<string _locid="600274">Guerrero holcan</string>
@@ -1018,16 +1018,16 @@
 		<string _locid="600280">Amaros</string>
         <string _locid="600281">Héroe real yoruba con un aura de lealtad. Explora, lucha, construye centros urbanos y puestos comerciales. Eficaz contra la infantería.</string>
 		<string _locid="600282">Yoruba obá</string>
-		<string _locid="600283">Los tupí desean vivir un día más. Retirémonos al bosque y tal vez algún día podamos encontrarnos como aliados.</string>
+		<string _locid="600283">Los tupí desean vivir un día más. Permítenos retirar al bosque y tal vez algún día podamos encontrarnos como aliados.</string>
 		<string _locid="600284">Has demostrado ser un guerrero feroz. Si hoy nos muestras misericordia, organizaremos una gran fiesta y cantaremos muchas canciones en tu honor.</string>
-		<string _locid="600285">¡Mis bucaneros y yo nunca nos rendiremos!... pero tal vez podamos compartir nuestra recompensa con ustedes a cambio de nuestras vidas.</string>
-		<string _locid="600286">No rogaré por tu misericordia... pero la aceptaré si te sientes inclinado a ofrecérnosla. Pero no os equivoqueis... si nos volvemos a encontrar no os mostraré ninguna clemencia.</string>
+		<string _locid="600285">¡Mis bucaneros y yo nunca nos rendiremos! Pero, tal vez podamos compartir nuestra recompensa contigo a cambio de nuestras vidas.</string>
+		<string _locid="600286">No rogaré por tu misericordia... pero la aceptaré si la ofreces. Pero no te equivoques... si nos volvemos a encontrar no te mostraré ninguna clemencia.</string>
 		<string _locid="600287">¡Los zulúes nunca se rendirán! Pero hoy estamos dispuestos a dejarte ganar.</string>
-		<string _locid="600288">Nuestro pueblo es pacífico, nuestro lugar no está en el campo de batalla. Permítanos retirarnos y regresar a nuestra tundra.</string>
-		<string _locid="600289">Creo que todo este encuentro no fue más que un malentendido. Los jesuitas sólo intentan purgar el mundo de las tinieblas, aunque veo que vuestro corazón está cerrado a la luz. Pero hoy demostraste ser superior en el campo de batalla, así que permítenos irnos para que puedas reclamar al menos algo de redención ante los ojos de Dios.</string>
+		<string _locid="600288">Nuestro pueblo es pacífico, nuestro lugar no está en el campo de batalla. Permítenos retirarnos y regresar a nuestra tundra.</string>
+		<string _locid="600289">Creo que todo este encuentro no fue más que un malentendido. Los jesuitas sólo intentan purgar el mundo de las tinieblas, aunque veo que tu corazón está cerrado a la luz. Pero hoy demostraste ser superior en el campo de batalla, así que permítenos irnos para que puedas reclamar al menos algo de redención ante los ojos de Dios.</string>
 		<string _locid="600290">Mientras el sol se pone para los cherokee, aparece una luna nueva en el cielo... ¿tal vez podamos disfrutar juntos de su luz?</string>
 		<string _locid="600291">¡Basta! ¡¿Qué estás haciendo?! ¡Por favor, deja de destruir esta ciudad y llévate lo que quieras! Pero debes saber esto: ¡algún día tú también caerás bajo nuestra influencia!</string>
-		<string _locid="600292">¡Los yoruba están en todas partes! ¡Tu victoria hoy no significa nuestra derrota!.. Pero hoy, deseamos rendirnos...</string>
+		<string _locid="600292">¡Los yoruba están en todas partes! Tu victoria hoy no significa nuestra derrota, pero hoy, deseamos rendirnos...</string>
 		<string _locid="600293">Nuestra ciudad está en ruinas... ya no podemos luchar contra tu invasión... ¿Puedes encontrar en tu corazón la capacidad de permitir que el imperio maya vuelva a surgir algún día?</string>
 		<string _locid="600294">Taller de asedio</string>
 		<string _locid="600295">Distribuir la riqueza</string>
@@ -1300,9 +1300,9 @@
         <string _locid="600575">Tus misioneros asisten a un sermón y generan oro con el tiempo.\nBeneficio actual:\n{danceDescription}</string>
 		<string _locid="600576">Sacerdote jesuita</string>
         <string _locid="600577">Cura unidades heridas, convierte unidades enemigas y puede asistir a sermones en la plaza del pueblo.</string>
-		<string _locid="600578">Derribasteis los muros de Malta... ¡pero no nuestros espíritus! ¿Perdonarás a mi gente para que podamos luchar otro día?</string>
-		<string _locid="600579">Puede que hoy hayas derrotado a los egipcios, pero las arenas del Sahara aún te tragarán... pero hoy, debes permitirnos retirarnos...</string>
-		<string _locid="600580">Los aldeanos zulúes arden hoy... permítanos apagar los incendios y reconstruir nuestra nación para la seguridad de nuestro pueblo.</string>
+		<string _locid="600578">Derribaste los muros de Malta... ¡pero no nuestros espíritus! ¿Perdonarás a mi gente para que podamos luchar otro día?</string>
+		<string _locid="600579">Puede que hoy hayas derrotado a los egipcios, pero las arenas del Sahara aún te tragarán... pero hoy, debes permitirnos retirarnos.</string>
+		<string _locid="600580">Las aldeas zulúes arden hoy... permítenos apagar los incendios y reconstruir nuestra nación para la seguridad de nuestro pueblo.</string>
 		<string _locid="600581">Caravana de centro urbano</string>
 		<string _locid="600582">Se convierte en un centro urbano.</string>
 		<string _locid="600583">Caravana de tiendas de guerra</string>
@@ -1441,7 +1441,7 @@
 		<string _locid="600716" symbol="cStringWonderKhmerUnitHitpoints">Configura la puerta de la victoria para aumentar los puntos de resistencia de tus unidades militares terrestres.</string>
         <string _locid="600717" symbol="cStringWonderKhmerUnitHitpointsActive">La puerta de la victoria aumenta los puntos de resistencia de tus unidades militares terrestres.</string>
 		<string _locid="600718" symbol="cStringWonderUnitDamage">Configura la puerta de la victoria para aumentar el ataque de tus unidades militares terrestres.</string>
-        <string _locid="600719" symbol="cStringWonderUnitDamageActive">La puerta de la victoria están aumentando el ataque de tus unidades militares terrestres.</string>
+        <string _locid="600719" symbol="cStringWonderUnitDamageActive">La puerta de la victoria está aumentando el ataque de tus unidades militares terrestres.</string>
 		<string _locid="600720" symbol="cStringAbilityNameFortification">Fortificación</string>
         <string _locid="600721" symbol="cStringAbilityRolloverFortification">Aumenta enormemente el puntos de resistencia de todos tus edificios temporalmente.</string>
 		<string _locid="600722">Poder: Fortificación: aumenta temporalmente los puntos de resistencia de tus edificios.</string>
@@ -1642,8 +1642,8 @@
 		<string _locid="600917">Ikoyi eso campeón</string>
 		<string _locid="600918">Jinete eso legendario</string>
 		<string _locid="600919">Ikoyi eso legendario</string>
-		<string _locid="600920">Mejora el ataques y los puntos de resistencia del jinete de eso, lanzajabalinas montado y del ikoyi eso. Además, hace que se entrenen más rápido.</string>
-		<string _locid="600921">Mejora el ataques y los puntos de resistencia del jinete de eso, lanzajabalinas montado y del ikoyi eso.</string>
+		<string _locid="600920">Mejora el ataque y los puntos de resistencia del jinete de eso, lanzajabalinas montado y del ikoyi eso. Además, hace que se entrenen más rápido.</string>
+		<string _locid="600921">Mejora el ataque y los puntos de resistencia del jinete de eso, lanzajabalinas montado y del ikoyi eso.</string>
 		<string _locid="600922">Jagunjagun de élite</string>
 		<string _locid="600923">Legionario de oyo de élite</string>
 		<string _locid="600924">Onikoyi de élite</string>
@@ -1656,8 +1656,8 @@
 		<string _locid="600931">Legionario de oyo legendario</string>
 		<string _locid="600932">Onikoyi legendario</string>
 		<string _locid="600933">Eso ota ibon legendario</string>
-		<string _locid="600934">Mejora el ataques y los puntos de resistencia del jagunjagun, legionario de oyo, onikoyi y eso ota ibon. Además, hace que se entrenen más rápido.</string>
-		<string _locid="600935">Mejora el ataques y los puntos de resistencia del jagunjagun, legionario de oyo, onikoyi y eso ota ibon.</string>
+		<string _locid="600934">Mejora el ataque y los puntos de resistencia del jagunjagun, legionario de oyo, onikoyi y eso ota ibon. Además, hace que se entrenen más rápido.</string>
+		<string _locid="600935">Mejora el ataque y los puntos de resistencia del jagunjagun, legionario de oyo, onikoyi y eso ota ibon.</string>
 		<string _locid="600936">Cañonero yoruba de élite</string>
 		<string _locid="600937">Jinete de rinoceronte sudanés de élite</string>
 		<string _locid="600938">Mortero sebastopol de élite</string>
@@ -1711,8 +1711,8 @@
 		<string _locid="600986">Impi legendario</string>
 		<string _locid="600987">Guerrero con mosquete legendario</string>
 		<string _locid="600988">Ibutho legendario</string>
-		<string _locid="600989">Aumenta el ataque y los puntos de resistencia del assegai, impi, guerrero con mosquete y ibutho. Además, hace que se entrenen más rápido.</string>
-		<string _locid="600990">Aumenta el ataque y los puntos de resistencia del assegai, impi, guerrero con mosquete y ibutho.</string>
+		<string _locid="600989">Aumenta el ataque y los puntos de resistencia del assegai, impi, guerrero con mosquete y el ibutho. Además, hace que se entrenen más rápido.</string>
+		<string _locid="600990">Aumenta el ataque y los puntos de resistencia del assegai, impi, guerrero con mosquete y el ibutho.</string>
 		<string _locid="600991">Umpakati de élite</string>
 		<string _locid="600992">Carro de batalla de élite</string>
 		<string _locid="600993">Ariete nguni de élite</string>
@@ -1745,8 +1745,8 @@
 		<string _locid="601021">Lancero bereber legendario</string>
 		<string _locid="601022">Zuavo legendario</string>
 		<string _locid="601023">Rifeño amazig legendario</string>
-		<string _locid="601024">Aumenta el ataque y los puntos de resistencia del arquero bereber, el lancero bereber, el zuavo y la rifeño amazig. Además, hace que se entrenen más rápido.</string>
-		<string _locid="601025">Aumenta el ataque y los puntos de resistencia del arquero bereber, el lancero bereber, el zuavo y la rifeño amazig.</string>
+		<string _locid="601024">Aumenta el ataque y los puntos de resistencia del arquero bereber, el lancero bereber, el zuavo y el rifeño amazig. Además, hace que se entrenen más rápido.</string>
+		<string _locid="601025">Aumenta el ataque y los puntos de resistencia del arquero bereber, el lancero bereber, el zuavo y el rifeño amazig.</string>
 		<string _locid="601026">Pirómano yebalí de élite</string>
 		<string _locid="601027">Granadero a camello de élite</string>
 		<string _locid="601028">Mortero de mano africano de élite</string>
@@ -1825,7 +1825,7 @@
 		<string _locid="601107">Mejora el ataque y los puntos de resistencia del guerrero con hachas kalinago.</string>
 		<string _locid="601108">Fusilero klamath de élite</string>
 		<string _locid="601109">Fusilero klamath campeón</string>
-		<string _locid="601110">Fusilero klamath  legendario</string>
+		<string _locid="601110">Fusilero klamath legendario</string>
 		<string _locid="601111">Aumenta el ataque y los puntos de resistencia del fusilero klamath.</string>
 		<string _locid="601112">Corredor caribe de élite</string>
 		<string _locid="601113">Corredor caribe campeón</string>
@@ -1857,7 +1857,7 @@
 		<string _locid="601139">Soldado con garrote chickamauga de élite</string>
 		<string _locid="601140">Soldado con garrote chickamauga campeón</string>
 		<string _locid="601141">Soldado con garrote chickamauga legendario</string>
-		<string _locid="601142">Aumenta el ataque y los puntos de resistencia del Soldado con garrote chickamauga.</string>
+		<string _locid="601142">Aumenta el ataque y los puntos de resistencia del soldado con garrote chickamauga.</string>
 		<string _locid="601143">Fusilero cherokee campeón</string>
 		<string _locid="601144">Fusilero cherokee legendario</string>
 		<string _locid="601145">Aumenta el ataque y los puntos de resistencia del fusilero cherokee.</string>
@@ -1916,7 +1916,7 @@
 		<string _locid="601198">Aumenta el ataque y los puntos de resistencia del ikualaik.</string>
 		<string _locid="601199">Innak de élite</string>
 		<string _locid="601200">Innak campeón</string>
-		<string _locid="601201">Innak legendaria</string>
+		<string _locid="601201">innak legendario</string>
 		<string _locid="601202">Aumenta el ataque y los puntos de resistencia del innak.</string>		
 		<string _locid="601203">Jabalinero hul'che de élite</string>
 		<string _locid="601204">Jabalinero hul'che campeón</string>
@@ -1950,13 +1950,13 @@
 		<string _locid="601232">Iaguarabá de élite</string>
 		<string _locid="601233">Iaguarabá campeón</string>
 		<string _locid="601234">Iguarabá legendario</string>
-		<string _locid="601235">Aumenta el ataque y los puntos de resistencia del Iaguarabá.</string>
+		<string _locid="601235">Aumenta el ataque y los puntos de resistencia del iaguarabá.</string>
 		<string _locid="601236">Ka'amondosara campeón</string>
 		<string _locid="601237">Ka'amondosara legendario</string>
 		<string _locid="601238">Aumenta el ataque y los puntos de resistencia del ka'amondosara.</string>
 		<string _locid="601239">Pokababá campeón</string>
 		<string _locid="601240">Pokababá legendario</string>
-		<string _locid="601241">Aumenta el ataque y los puntos de resistencia del Pokababá.</string>
+		<string _locid="601241">Aumenta el ataque y los puntos de resistencia del pokababá.</string>
 		<string _locid="601242">Guaycurú de élite</string>
 		<string _locid="601243">Guaycurú campeón</string>
 		<string _locid="601244">Guaycurú legendario</string>
@@ -1964,7 +1964,7 @@
 		<string _locid="601246">Jinete lanzallamas de élite</string>
 		<string _locid="601247">Jinete lanzallamas campeón</string>
 		<string _locid="601248">Jinete lanzallamas legendario</string>
-		<string _locid="601249">Aumenta el ataque y los puntos de resistencia del jinete lanzallamas</string>
+		<string _locid="601249">Aumenta el ataque y los puntos de resistencia del jinete lanzallamas.</string>
 		<string _locid="601250">Incendiario tamoio de élite</string>
 		<string _locid="601251">Incendiario tamoio campeón</string>
 		<string _locid="601252">Incendiario tamoio legendario</string>
@@ -1998,17 +1998,17 @@
 		<string _locid="601292">Acaparamiento del tesoro</string>
 		<string _locid="601293">Envía un barco del tesoro y aumenta el límite de construcción de barcos del tesoro en 2.</string>
 		<string _locid="601294">Fortalezas flotantes</string>
-		<string _locid="601295">Permite a los catamarán pirata entrenar tripulantes, y los galeones y filibotes piratas infligen más daño al tener unidades guarecidas.</string>
+		<string _locid="601295">Permite a los catamaranes pirata entrenar tripulantes, y los galeones y filibotes piratas infligen más daño al tener unidades guarecidas.</string>
 		<string _locid="601296">Lealtad al mar</string>
 		<string _locid="601297">Contrata a 4 corsarios de Berbería</string>
 		<string _locid="601298">Contrata a 7 corsarios de Berbería</string>
 		<string _locid="601299">Contrata a 15 corsarios de Berbería</string>
 		<string _locid="601300">Contrata a 10 jaegers forajidos</string>
 		<string _locid="601301">Contrata a 15 highlanders forajidos</string>
-		<string _locid="601302">2 catamaranes Piratas</string>
+		<string _locid="601302">2 catamaranes piratas</string>
 		<string _locid="601303">5 catamaranes piratas</string>
 		<string _locid="601304">1 corsario</string>
-		<string _locid="601305">3 corsario</string>
+		<string _locid="601305">3 corsarios</string>
 		<string _locid="601306">1 barco del tesoro</string>
 		<string _locid="601307">2 galeones piratas</string>
 		<string _locid="601308">3 galeones piratas</string>
@@ -2158,7 +2158,7 @@
 		<string _locid="601460">3 elefantes arqueros</string>
 		<string _locid="601461">5 elefantes arqueros</string>
 		<string _locid="601462">9 elefantes arqueros</string>
-		<string _locid="601463">Pastos Naturales</string>
+		<string _locid="601463">Pastos naturales</string>
 		<string _locid="601464">Reduce el coste de alimentos de las unidades en elefante.</string>
 		<string _locid="601465">Cría de elefantes</string>
 		<string _locid="601466">Reduce el coste de madera y monedas de las unidades en elefante.</string>
@@ -2344,7 +2344,7 @@
 		<string _locid="601646">18 lobos aliados</string>
 		<string _locid="601647">21 lobos aliados</string>
 		<string _locid="601648">Cálida acogida</string>
-		<string _locid="601649">Todos las envíos de apoyo y de aliados cuestan menos y llegan más rápido.</string>
+		<string _locid="601649">Todos los envíos de apoyo y de aliados cuestan menos y llegan más rápido.</string>
 		<string _locid="601650">Los insuksuks consiguen un mejor ataque.</string>
 		<string _locid="601651">Insuksuk con mejor ataque y puntos de resistencia.</string>
 		<string _locid="601652">Moamoa</string>
@@ -2611,7 +2611,7 @@
 		<string _locid="601913">Desbloquea mejoras hachemitas únicas en tu monumento.</string>
         <string _locid="601914">Tecnologías hachemitas</string>
 		<string _locid="601915">Revuelta árabe: Los campamentos de guerra se construyen mucho más rápido y las unidades de camellos y mamelucos se entrenan mucho más rápido.</string>
-        <string _locid="601916">Sharifate de La Mecca: aumenta los puntos de resistencia, el ataque, la velocidad de movimiento y el tiempo de reaparición del sultán.</string>
+        <string _locid="601916">Sharifate de La Meca: aumenta los puntos de resistencia, el ataque, la velocidad de movimiento y el tiempo de reaparición del sultán.</string>
 		<string _locid="601917">Gran asedio de Malta</string>
 		<string _locid="601918">Se envían 3 vagones de armas fijos.</string>
 		<string _locid="601919">Orden de los caballeros hospitalarios</string>
@@ -2769,7 +2769,7 @@
 		<string _locid="602073">Soporte gotoca</string>
 		<string _locid="602074">Los gotoca envían 14 pokababás y aumentan sus puntos de resistencia en un 25%.</string>
 		<string _locid="602075">Apoyo guaianá</string>
-		<string _locid="602076">Los guaianás envían 7 jaguares y 7 otros animales al azar.</string>
+		<string _locid="602076">Los guaianás envían 7 jaguares y otros 7 animales al azar.</string>
 		<string _locid="602077">Soporte tamoio</string>
 		<string _locid="602078">Los tamoios envían 12 incendiarios tamoio y aumentan el daño de las unidades tipo arquero contra edificios en un 35%.</string>
 		<string _locid="602079">Soporte guaycurú</string>
@@ -2897,7 +2897,7 @@
         <string _locid="602201">Toldería</string>
         <string _locid="602202">Refugio Chárrua que sustenta a 10 personas y que puede empacarse y luego transformarse en un edificio charrúa por 100 madera menos.</string>
 		<string _locid="602203" symbol="cStringCivNameCharrua">Charrúas</string>
-        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nSus casas únicas, las tolderías, se pueden empacar en un viajero charrúa, que a su vez puede transformarse en cualquier edificio muy lentamente pero de forma gratuita. Tienen mejoras de caza adicionales en el mercado y en lugar de granjas tienen pasturas que generan ganado salvaje que pueden cazar. Las pasturas también contienen mejoras en el rendimiento de la caza que eventualmente pueden convertir al ganado en rubia gallega, que proporciona alimentos infinitos. Pueden entrenar caballería en grupos de 7 en su corral único.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nAphia, ña tinú, lai detí, malonero charrúa, jabalinero juai, trotón riflero, macanero , incendiario montado, falconete capturado.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nToldería, pastura, choza de tela, corral charrúa, campamento de asedio.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias Únicas:&lt;/color&gt;\nCeremonia de caza\n\nEl pueblo charrúa era cazador-recolector seminómada que vivía en todo Uruguay y el Noreste de Argentina, así como el Sur de Brasil. Los guerreros charrúas se volvieron muy hábiles en la batalla y por esta razón son héroes fundamentales en la cultura uruguaya moderna. Supuestamente, los charrúas mataron a los exploradores españoles en su primera llegada. Esto llevó a tres siglos de resistencia y rebelión. Los charrúas no sólo lucharon contra los españoles; también participaron en batallas en ocasiones contra las potencias británica, portuguesa y más tarde brasileña.</string>
+        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nSus casas únicas, las tolderías, se pueden empacar en un viajero charrúa, que a su vez puede transformarse en cualquier edificio muy lentamente pero de forma gratuita. Tienen mejoras de caza adicionales en el mercado y en lugar de granjas tienen pasturas que generan ganado salvaje que pueden cazar. Las pasturas también contienen mejoras en el rendimiento de la caza que eventualmente pueden convertir al ganado en rubia gallega, que proporciona alimentos infinitos. Pueden entrenar caballería en grupos de 7 en su corral único.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nAphia, ña tinú, lai detí, malonero charrúa, jabalinero juai, trotón riflero, macanero, incendiario montado, falconete capturado.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nToldería, pastura, choza de tela, corral charrúa, campamento de asedio.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias Únicas:&lt;/color&gt;\nCeremonia de caza\n\nEl pueblo charrúa era cazador-recolector seminómada que vivía en todo Uruguay y el Noreste de Argentina, así como el Sur de Brasil. Los guerreros charrúas se volvieron muy hábiles en la batalla y por esta razón son héroes fundamentales en la cultura uruguaya moderna. Supuestamente, los charrúas mataron a los exploradores españoles en su primera llegada. Esto llevó a tres siglos de resistencia y rebelión. Los charrúas no sólo lucharon contra los españoles; también participaron en batallas en ocasiones contra las potencias británica, portuguesa y más tarde brasileña.</string>
 	    <string _locid="602205" symbol="cStringCultureCharrua">Charrúa</string>
         <string _locid="602206">Río De La Plata</string>
         <string _locid="602207">Aldeano nativo de la selva tropical que no puede recolectar monedas, pero puede recolectar otros recursos.</string>
@@ -2964,7 +2964,7 @@
         <string _locid="602268">El siguiente ataque después de matar inflige daño de área.</string>
         <string _locid="602269">Macanero</string>
         <string _locid="602270">Falconete capturado</string>
-        <string _locid="602271">Mejora el ataque y los puntos de resistencia del falconete capturado .</string>
+        <string _locid="602271">Mejora el ataque y los puntos de resistencia del falconete capturado.</string>
         <string _locid="602272">Cañón de campo legendario</string>
         <string _locid="602273">Malonero charrúa de élite</string>
         <string _locid="602274">Malonero charrúa campeón</string>
@@ -3033,8 +3033,8 @@
         <string _locid="602337">6 macaneros</string>
         <string _locid="602338">9 macaneros</string>
         <string _locid="602339">8 macaneros</string>
-        <string _locid="602340">4 incendiarios Montados</string>
-        <string _locid="602341">6 incendiarios Montados</string>
+        <string _locid="602340">4 incendiarios montados</string>
+        <string _locid="602341">6 incendiarios montados</string>
         <string _locid="602342">2 falconetes capturados</string>
         <string _locid="602343">4 falconetes capturados</string>
         <string _locid="602344">Garra charrúa</string>
@@ -3116,7 +3116,7 @@
 		<string _locid="602422">Coleccionar tesoros es como adquirir oro sin pulir.</string>
 		<string _locid="602423">Tengo madera pero siempre es bueno tener más.</string>
 		<string _locid="602424">Ni siquiera los nativos se dejaron seducir por tus mercancías.</string>
-		<string _locid="602425">Mi pueblo se reúne para comenzar nuestras ceremonias. Interrumpirlos podría resultar fatal para tí.</string>
+		<string _locid="602425">Mi pueblo se reúne para comenzar nuestras ceremonias. Interrumpirlos podría resultar fatal para ti.</string>
 		<string _locid="602426">¡Ahora podemos comenzar nuestra ceremonia festiva!</string>
 		<string _locid="602427">Un merecido homenaje de la propia madre naturaleza.</string>
 		<string _locid="602428">Un poco de buena madera para construir más tiendas indias.</string>
@@ -3205,7 +3205,7 @@
 		<string _locid="602511">La misión chichimeca está generando pequeñas cajas de madera con el tiempo.</string>
 		<string _locid="602512">Configura la misión chichimeca para generar pequeñas cajas de experiencia con el tiempo.</string>
 		<string _locid="602513">La misión chichimeca está generando pequeñas cajas de experiencia con el tiempo.</string>
-		<string _locid="602514">Cactus ppuntia</string>
+		<string _locid="602514">Cactus opuntia</string>
 		<string _locid="602515">Caza del ciervo</string>
 		<string _locid="602516">Es temporada de caza de ciervo. Envía 15 ciervos y mejora la velocidad de recolección de los animales cazados.</string>
 		<string _locid="602517">Cataratas del Iguazú</string>
@@ -3236,7 +3236,7 @@
         <string _locid="602544">¿Avanzando tan pronto? ¿Qué estás tratando de lograr, además de agotar tus recursos?</string>
         <string _locid="602545">¿El frío de nuestra tundra te está frenando? ¿O simplemente no eres capaz de seguir el ritmo de las edades?</string>	 
         <string _locid="602546">No te sientas demasiado cómodo con tu liderazgo. Simplemente te estamos dando una ventaja.</string>
-        <string _locid="602547">Mientras nuestros monumentos crecen en esplendor, vosotros seguís jugando con palos y piedras. Tomaros tiempo no es lo mismo que ser negligente.</string>	 
+        <string _locid="602547">Mientras nuestros monumentos crecen en esplendor, ustedes siguen jugando con palos y piedras. Tomarte tiempo no es lo mismo que ser negligente.</string>	 
         <string _locid="602548">Si bien su ventaja inicial es impresionante, dudo que haya construido una economía sólida para mantener su liderazgo.</string>
         <string _locid="602549">Tal vez quieras intentar mantener el ritmo. No durarás mucho si te quedas en esa temprana edad.</string>	 
         <string _locid="602550">¿Se supone que debo estar impresionado?</string>
@@ -3300,8 +3300,8 @@
         <string _locid="602608">Aumenta el ataque y los puntos de resistencia del tomahawk algonquino y el corredor apaleador anishinabe.</string>
         <string _locid="602609">Tomahawk algonquino de élite</string>
         <string _locid="602610">Corredor apaleador anishinabe de élite</string>
-        <string _locid="602511">Tomahawk algonquino campeón</string>
-        <string _locid="602512">Corredor apaleador anishinabe campeón</string>
+        <string _locid="602611">Tomahawk algonquino campeón</string>
+        <string _locid="602612">Corredor apaleador anishinabe campeón</string>
         <string _locid="602613">Tomahawk algonquino legendario</string>
         <string _locid="602614">Corredor apaleador anishinabe legendario</string>		
 		<string _locid="602615">Unidades guaraníes de élite</string>
@@ -3622,7 +3622,7 @@
 		<string _locid="602930">Reduce el coste de las cartas de aliados y forajidos y las unidades de tipo forajido cuestan menos población.</string>
 		<string _locid="602931">10 caballería con carabina rebelde</string>
 		<string _locid="602932">10 milicias estatales rebeldes</string>
-		<string _locid="602933">22 milicias estatales rebelde</string>
+		<string _locid="602933">22 milicias estatales rebeldes</string>
 		<string _locid="602934">Tiro largo</string>
 		<string _locid="602935">Configura el ataque de la fortaleza cañón para disparar una ráfaga de 5 botellas de borbón en llamas que explotan y causan daño en un área.</string>
 		<string _locid="602936">El ataque a la fortaleza es actualmente un bombardeo borbónico.</string>
@@ -3641,7 +3641,7 @@
 		<string _locid="602949">Parece que este sitio comercial fue importante para tu estrategia. La próxima vez no lo dejes desprotegido.</string>
 		<string _locid="602950">Tus habilidades para buscar basura son impresionantes, pero asegúrate de que tu codicia no te supere.</string>
 		<string _locid="602951">Los espíritus de las llanuras siempre ayudan a los valientes.</string>
-		<string _locid="602952">Si tienes problemas para encontrar tesoros, tal vez deberías buscar el consejo de tus asesores. Es evidente no puedes adquirir pepitas por tí mismo.</string>		
+		<string _locid="602952">Si tienes problemas para encontrar tesoros, tal vez deberías buscar el consejo de tus asesores. Es evidente que no puedes adquirir pepitas por ti mismo.</string>		
 		<string _locid="602956">Tu comercio está interrumpido. Escocia prosperará mientras tu pueblo flaqueará.</string>
 		<string _locid="602957">Puede que hayas reclamado un par de tesoros, pero no creas que eso decidirá tu destino.</string>
 		<string _locid="602958">La fortuna está con Escocia hoy.</string>
@@ -3653,7 +3653,7 @@
 		<string _locid="602964">Pido disculpas por las duras medidas, pero seguramente sabrás que este sitio comercial está bajo la jurisdicción de los jesuitas.</string>
 		<string _locid="602965">Mientras ustedes buscan una ventaja en la búsqueda de cosas materiales, nosotros logramos obtener una ventaja a través de la búsqueda del conocimiento.</string>
 		<string _locid="602966">Los fieles siempre son recompensados.</string>
-		<string _locid="602967">Tal vez tu fracaso en la búsqueda de tesoros se deba a la falta de orientación. Someteos a la voluntad de Dios y vosotros también compartiréis nuestra luz.</string>								
+		<string _locid="602967">Tal vez tu fracaso en la búsqueda de tesoros se deba a la falta de orientación. Sométete a la voluntad de Dios y también te compartirá su luz.</string>								
 		<string _locid="602968">La madera se rompe tan fácilmente como los huesos, y los zulúes son excelentes para romper ambos. ¡Solo mira tu sitio comercial!</string>
 		<string _locid="602969">¡Reclama todas las riquezas que quieras para ti, colonizador, pero no tomarás nuestra tierra!</string>
 		<string _locid="602970">¡Esto ahora pertenece a los zulúes!</string>
@@ -3812,7 +3812,7 @@
 		<string _locid="603122">Palacios de El Cairo</string>
 		<string _locid="603123">Envía 2 constructores de palacios y los palacios son más baratos.</string>
 		<string _locid="603124">Llamada del sultán</string>
-		<string _locid="603125">¡Llega rápido! Un grupo de 5 bazingers y 5 mosquetero fellahins aparecen alrededor del sultán egipcio.</string>
+		<string _locid="603125">¡Llega rápido! Un grupo de 5 bazingers y 5 mosqueteros fellahin aparecen alrededor del sultán egipcio.</string>
 		<string _locid="603126">Asociación Aro</string>
 		<string _locid="603127">Owó-Níná</string>
         <string _locid="603128">Cuando llegue este envío, todo tu oro actual se cambiará por una cantidad igual de influencia.</string>
@@ -3849,13 +3849,13 @@
 		<string _locid="603159">Encantos de Eshu</string>
 		<string _locid="603160">Las unidades obtienen mayores puntos de resistencia cuando están cerca de los cobertizos.</string>
 		<string _locid="603161">Municipios de oba</string>
-		<string _locid="603162">El oba obtiene mejores puntos de resistencia y reaparece mucho más rápido.</string>
+		<string _locid="603162">El obá obtiene mejores puntos de resistencia y reaparece mucho más rápido.</string>
 		<string _locid="603163">Adivinación ifá-ifé</string>
 		<string _locid="603164">Todas las tecnologías se investigan considerablemente más rápido, incluso los avances de era.</string>
 		<string _locid="603165">Aboke 'badán</string>
 		<string _locid="603166">Cada oja genera un sanador africano.</string>
 		<string _locid="603167">Majele</string>
-		<string _locid="603168">Los legionarios de oyo, onikoyis, jinetes de eso y los ataques del oba ahora envenenan a sus objetivos.</string>
+		<string _locid="603168">Los legionarios de oyo, onikoyis, jinetes de eso y los ataques del obá ahora envenenan a sus objetivos.</string>
 		<string _locid="603169">Casa Latina</string>
 		<string _locid="603170">América Latina</string>
         <string _locid="603171">Entrena y mejora las unidades de infantería y caballería del círculo de osseus.</string>
@@ -3951,7 +3951,7 @@
         <string _locid="603261">10 arqueros largos</string>
         <string _locid="603262">3 cohetes</string>
         <string _locid="603263">8 rangers</string>
-        <string _locid="603263">8 rangers</string>
+        <!--string _locid="603263">8 rangers</string-->
         <string _locid="603264">8 cazadores</string>
         <string _locid="603265">5 cañones de salvas</string>
         <string _locid="603266">12 rodeleros</string>
@@ -4072,7 +4072,7 @@
         <string _locid="603382">EQUIPO Revela todos los tesoros, recursos, rutas comerciales y asentamientos nativos.</string>
         <string _locid="603383">Hombre Luna</string>
         <string _locid="603384">El Hombre Luna protege las almas de todas tus unidades, reduciendo en un 50% la recompensa de experiencia que obtienen tus enemigos al matarlos.</string>
-		<string _locid="603385">Permite que este asentamiento genere cultivos que los aldeanos puede recolectar para obtener alimentos.</string>
+		<string _locid="603385">Permite que este asentamiento genere cultivos que los aldeanos pueden recolectar para obtener alimentos.</string>
 		<string _locid="603386">En este asentamiento se cultivan cultivos y los aldeanos pueden recolectarlos para obtener alimentos.</string>
 		<string _locid="603387">Admite 15 de población y se puede actualizar a una fuente infinita de alimentos limitada a 5 recolectores.</string>
 		<string _locid="603388">Admite 15 de población y puede convertirse en una fuente infinita de alimentos.</string>
@@ -4226,7 +4226,7 @@
         <string _locid="603536">Cada barco del tesoro naufragado genera instantáneamente una gran caja de monedas.</string>
 		<string _locid="603537">Recolección de suministros</string>
         <string _locid="603538">Mejora la efectividad de los médicos piratas asignados al campamento del botín.</string>
-        <string _locid="603539">¡Incluso las criaturas del mar están junto a los piratas! Envía 5 gran tiburones blancos y permite entrenarlos en el muelle.</string>
+        <string _locid="603539">¡Incluso las criaturas del mar apoyan a los piratas! Envía 5 grandes tiburones blancos y permite entrenarlos en el muelle.</string>
         <string _locid="603540">Casaca roja forajida</string>
         <string _locid="603541">1 filibote pirata</string>
         <string _locid="603542">2 filibote pirata</string>
@@ -4262,7 +4262,7 @@
 		<string _locid="603572">Distribuye registros de contabilidad entre la tripulación para aumentar la tasa de recolección de tus tripulantes.</string>
         <string _locid="603573">Su equipo está distribuyendo registros de contabilidad entre el equipo para aumentar la tasa de recolección de sus compañeros de equipo.\nBeneficio actual:\n{danceDescription}</string>
         <string _locid="603574">Zumbido de ron</string>
-        <string _locid="603575">Aumenta considerablemente los puntos de resistencia del capitán pirata .</string>
+        <string _locid="603575">Aumenta considerablemente los puntos de resistencia del capitán pirata.</string>
         <string _locid="603576">Búsqueda de venganza</string>
         <string _locid="603577">Aumenta considerablemente los puntos de resistencia y el ataque del capitán pirata.</string>
         <string _locid="603578">Avaricia</string>
@@ -4449,7 +4449,7 @@
         <string _locid="603760">Guerreros de la canoa de arrastre</string>
         <string _locid="603761">Envía varios garrotes de guerra chickamauga de la tribu de la canoa de arrastre y aumenta su velocidad de movimiento.</string>
         <string _locid="603762">Alfas del clan lobo</string>
-        <string _locid="603763">Investiga la mejora élite para todas las unidades cherokee y envía una cantidad de lobos. Además permite entrenarlos en el centro urbano y por tu jefe guerrero.</string>
+        <string _locid="603763">Investiga la mejora élite para todas las unidades cherokee y envía una cantidad de lobos. Además, permite entrenarlos en el centro urbano y por tu jefe guerrero.</string>
         <string _locid="603764">Tropa de la marina vigía</string>
 		<string _locid="603765">Aumenta el ataque y los puntos de resistencia de la tropa de la marina.</string>
 		<string _locid="603766">5 estadounidenses renegados</string>
@@ -4484,7 +4484,7 @@
         <string _locid="603795">Casa monticular</string>
         <string _locid="603796">Estación de secado de pescado</string>		
         <string _locid="603797" symbol="cStringCivNameGeorgians">Georgianos</string>
-        <string _locid="603798" symbol="cStringCivRolloverGeorgians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nObtienen un campesino (aldeano) gratis por cada cinco entrenados o enviados. Los campamentos militares son baratos y pueden construirse sin restricciones, y los torreones otorgan defensas extra.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nLancero kartliano, metsikhovne, Soldado tadzreuli , tirador khevsur, monaspa, caballería aznauri.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCampamento militar, torreón.\n\nEl reinado de la reina Tamara representó el punto culminante del poderío de Georgia en toda la historia de la nación. Los ejércitos de Tamara aplastaron nuevas invasiones turcas desde el sudeste y el sur y lanzaron varias campañas exitosas en el sur de Armenia, controlado por los turcos.</string>
+        <string _locid="603798" symbol="cStringCivRolloverGeorgians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nObtienen un campesino (aldeano) gratis por cada cinco entrenados o enviados. Los campamentos militares son baratos y pueden construirse sin restricciones, y los torreones otorgan defensas extra.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nLancero kartliano, metsikhovne, soldado tadzreuli, tirador khevsur, monaspa, caballería aznauri.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCampamento militar, torreón.\n\nEl reinado de la reina Tamara representó el punto culminante del poderío de Georgia en toda la historia de la nación. Los ejércitos de Tamara aplastaron nuevas invasiones turcas desde el sudeste y el sur y lanzaron varias campañas exitosas en el sur de Armenia, controlado por los turcos.</string>
         <string _locid="603799">Tbilisi</string>
         <string _locid="603800" symbol="cStringCivNameArmenians">Armenios</string>
         <string _locid="603801" symbol="cStringCivRolloverArmenians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nObtienen un campesino (aldeano) gratis por cada cinco entrenados o enviados. Las torres nakh se mejoran automáticamente en la edad 3 y 4, y los carros de grano son corrales de ganado móviles que también aumentan las tasas de recolección de los aldeanos cercanos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMilicia armenia, fedayín, nakharar, arquero compuesto, caballería ayruzdi, aspet.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCarro de granos, torre nakh.\n\nBajo el liderazgo de León el Magnífico, Armenia pasó de principado a reino gracias a su apoyo al Sacro Imperio Romano Germánico. Rápidamente se convirtió en una potencia relevante en su región, apoyando también a los cruzados europeos y convirtiéndose en un bastión de la cristiandad.</string>
@@ -4652,7 +4652,7 @@
 		<string _locid="603963">Invocar ballenas</string>
 		<string _locid="603964">Genera ballenas en el punto de entrega acuático de tu metrópolis.</string>
 		<string _locid="603965">Canción de ballenas</string>
-		<string _locid="603966">Los chamán concha pueden invocar ballenas y permite entrenarlos en los tribunales del agua.</string>
+		<string _locid="603966">Los chamanes concha pueden invocar ballenas y permite entrenar chamanes concha en los tribunales del agua.</string>
 		<string _locid="603967">Chamán concha</string>
 		<string _locid="603968">Cura unidades heridas y puede asignarse al recinto ceremonial. Puede invocar peces periódicamente.</string>
 		<string _locid="603969">Lluvia sagrada</string>
@@ -4693,7 +4693,7 @@
         <string _locid="604004">Realiza una ceremonia de conchas para generar chamanes concha.</string>
         <string _locid="604005">Tus aldeanos están realizando una ceremonia de conchas para generar chamanes concha.\nBeneficio actual:\n{danceDescription}</string>
         <string _locid="604006">Realiza una ceremonia de protección del agua para reducir el tiempo de entrenamiento de los guardianes del agua y canoas noka, además de aumentar su ataque.</string>
-        <string _locid="604007">Tus aldeanos están realizando una ceremonia de protección del agua para reducir el tiempo de entrenamiento de los guardianes del agua y canoas noka, además de aumentar su ataque..\nBeneficio actual:\n{danceDescription}</string>
+        <string _locid="604007">Tus aldeanos están realizando una ceremonia de protección del agua para reducir el tiempo de entrenamiento de los guardianes del agua y canoas noka, además de aumentar su ataque.\nBeneficio actual:\n{danceDescription}</string>
 		<string _locid="604008">Lluvia sagrada</string>
 		<string _locid="604009">Permite que tu jefe guerrero, estación de secado de pescado, puesto de conchas, sembradíos de árboles y tus tribunales del agua obtengan bonos temporales.</string>
 		<string _locid="604010">Tus chamanes invocan una lluvia sagrada sobre tu jefe guerrero, estación de secado de pescado, puesto de conchas, sembradíos de árboles y tus tribunales del agua. Durante la lluvia, tus estaciones de secado, puestos de conchas y sembradíos de árboles son más productivos; tus tribunales del agua mejoran aún más la recolección de los pesqueros cercanos y las unidades aliadas cercanas al jefe guerrero se curan.</string>
@@ -4969,8 +4969,6 @@
 		<string _locid="604281">Mejora la resistencia de tus muros a los ataques de asedio.</string>
 		<string _locid="604282">Tres ciudades</string>
 		<string _locid="604283">Envía un vagón cubierto y dos vagones de puestos avanzados. Mejora en 1 el límite de construcción de comandos centrales.</string>
-		<string _locid="604282">Tres ciudades</string>
-		<string _locid="604283">Envía un vagón cubierto y dos vagones de puestos avanzados. Mejora en 1 el límite de construcción de comandos centrales.</string>
 		<string _locid="604284">Tuitio fidei et obsequium pauperum</string>
 		<string _locid="604285">Aumenta el límite de capillas en 2 y las capillas y aldeanos son más baratos.</string>
         <string _locid="604286">Los caballeros de San Juan llaman a una cruzada. recibes 10 lanzadiscos desde Malta, y los mejora en combate.</string>
@@ -5188,10 +5186,10 @@
 		<string _locid="604507">Montañero georgiano con mucho mejor ataque y puntos de resistencia.</string>
 		<string _locid="604508">Ataque con espada voladora</string>
 		<string _locid="604509">Habilidad cargada: lanza una espada que inflige daño cuerpo a cuerpo a distancia.</string>
-		<string _locid="604510">8 milicia armenia</string>
-		<string _locid="604511">10 milicia armenia</string>
-		<string _locid="604512">12 milicia armenia</string>
-		<string _locid="604513">24 milicia armenia</string>
+		<string _locid="604510">8 milicias armenias</string>
+		<string _locid="604511">10 milicias armenias</string>
+		<string _locid="604512">12 milicias armenias</string>
+		<string _locid="604513">24 milicias armenias</string>
 		<string _locid="604514">6 fedayines</string>
 		<string _locid="604515">8 fedayines</string>
 		<string _locid="604516">9 fedayines</string>
@@ -5224,11 +5222,11 @@
 		<string _locid="604543">8 metsikhovnes</string>
 		<string _locid="604544">9 metsikhovnes</string>
 		<string _locid="604545">16 metsikhovnes</string>
-		<string _locid="604546">7 Soldados tadzreuli</string>
-		<string _locid="604547">8 Soldados tadzreuli</string>
-		<string _locid="604548">10 Soldados tadzreuli</string>
-		<string _locid="604549">11 Soldados tadzreuli</string>
-		<string _locid="604550">13 Soldados tadzreuli</string>
+		<string _locid="604546">7 soldados tadzreuli</string>
+		<string _locid="604547">8 soldados tadzreuli</string>
+		<string _locid="604548">10 soldados tadzreuli</string>
+		<string _locid="604549">11 soldados tadzreuli</string>
+		<string _locid="604550">13 soldados tadzreuli</string>
 		<string _locid="604551">8 tiradores khevsur</string>
 		<string _locid="604552">9 tiradores khevsur</string>
 		<string _locid="604553">10 tiradores khevsur</string>
@@ -5338,11 +5336,11 @@
         <string _locid="604657">Generosidad</string>
         <string _locid="604658">El señor obtiene más puntos de resistencia y cura lentamente a las unidades inactivas a su alrededor.</string>
         <string _locid="604659">Lidera la carga</string>
-        <string _locid="604660">Tú señor obtiene más puntos de resistencia y obtiene un aura que mejora la velocidad de movimiento de las unidades cercanas.</string>
+        <string _locid="604660">Tu señor obtiene más puntos de resistencia y obtiene un aura que mejora la velocidad de movimiento de las unidades cercanas.</string>
         <string _locid="604661">Las unidades cercanas inactivas se curan lentamente.</string>
         <string _locid="604662">Las unidades cercanas obtienen más velocidad de movimiento.</string>
         <string _locid="604663">Inspirar</string>
-        <string _locid="604664">Tú señor obtiene más puntos de resistencia y mejora el daño y los puntos de resistencia de las unidades cercanas, especialmente de la milicia armenia y fedayines.</string>
+        <string _locid="604664">Tu señor obtiene más puntos de resistencia y mejora el daño y los puntos de resistencia de las unidades cercanas, especialmente de la milicia armenia y fedayines.</string>
         <string _locid="604665">Fortalecer la resolución</string>
         <string _locid="604666">Tu señor gana más puntos de resistencia y obtiene un aura que fortalece la resolución de las unidades cercanas, anulando parte del daño que reciben.</string>
         <string _locid="604667">Aumenta el daño y los puntos de resistencia de las unidades cercanas, especialmente la milicia armenia y los fedayines.</string>
@@ -5400,7 +5398,7 @@
 		<string _locid="604719">Dudo que sea necesario que reclames a los nativos tan pronto, pero si honras tu alianza, estoy seguro de que resultarán ser un gran activo.</string>
 		<string _locid="604720">El comercio no te permitirá ganar batallas. Tal vez deberías priorizar la preparación para el combate en lugar de adquirir baratijas sin valor.</string>
 		<string _locid="604721">El uso de tácticas deshonestas nos permite saber todo lo que necesitamos para evaluar tu estrategia. Estaremos preparados.</string>
-		<string _locid="604722">Haz destruido nuestro centro urbano, pero descubrirás que dispersar a los Caballeros de San Juan será una tarea más difícil que eso.</string>
+		<string _locid="604722">Has destruido nuestro centro urbano, pero descubrirás que dispersar a los Caballeros de San Juan será una tarea más difícil que eso.</string>
 		<string _locid="604723">Tu victoria no ha sido más que la culminación de circunstancias desafortunadas. Tuviste suerte... pero ganaste de todos modos, y por eso debo dimitir.</string>
 		<string _locid="604724">Espero que hayas venido preparado. Al principio todos tienen dudas, pero todos terminan arrodillándose ante la Reina.</string>
 		<string _locid="604725">¡Justo lo que faltaba en el banquete real!</string>
@@ -5577,7 +5575,7 @@
 		<string _locid="604896">La versión mejorada de color crema de la planta de fabricación.</string>
 		 <string _locid="604897">Praga</string>
         <string _locid="604898" symbol="cStringCivNameBohemians">Bohemios</string>
-        <string _locid="604899" symbol="cStringCivRolloverBohemians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos hospes son aldeanos únicos que recolectan más rápido de los molinos y arbustos de bayas. Algunos carros husitas y wagenburgos se benefician de mejoras sinérgicas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de guardia real:&lt;/color&gt;\nAlarbadero (earspooner), dragón (dragones de Montecuccoli) y motero (houfnice)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMangual husita, arcabucero, vagón husita, tarasnice.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nKunstkammer, wagenburg.\n\nBajo el liderazgo de León el Magnífico, Armenia ascendió de principado a reino gracias a su apoyo al Sacro Imperio Romano Germánico. Rápidamente se convirtió en una potencia relevante en su región, apoyando también a los cruzados europeos y convirtiéndose en un bastión de la cristiandad.</string>
+        <string _locid="604899" symbol="cStringCivRolloverBohemians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos hospes son aldeanos únicos que recolectan más rápido de los molinos y arbustos de bayas. Algunos carros husitas y wagenburgos se benefician de mejoras sinérgicas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de guardia real:&lt;/color&gt;\nAlarbardero (earspooner), dragón (dragones de Montecuccoli) y motero (houfnice)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMangual husita, arcabucero, vagón husita, tarasnice.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nKunstkammer, wagenburg.\n\nBajo el liderazgo de León el Magnífico, Armenia ascendió de principado a reino gracias a su apoyo al Sacro Imperio Romano Germánico. Rápidamente se convirtió en una potencia relevante en su región, apoyando también a los cruzados europeos y convirtiéndose en un bastión de la cristiandad.</string>
         <string _locid="604900">Hospe</string>
         <string _locid="604901">VIL Hospe</string>
         <string _locid="604902">Aldeano bohemio de origen bávaro que recoge frutos de molinos y arbustos de bayas más rápido que un colono normal.</string>
@@ -5677,7 +5675,7 @@
         <string _locid="604996">3 hospes</string>
         <string _locid="604997">5 hospes</string>
         <string _locid="604998">8 hospes</string>
-        <string _locid="604999">Idulgencias</string>
+        <string _locid="604999">Indulgencias</string>
         <string _locid="605000">Mejora la generación de experiencia de la iglesia y permite que genere monedas.</string>
         <string _locid="605001">Kunstkammer avanzado</string>
         <string _locid="605002">Aumenta la generación de experiencia de los kunstkammer y permite construir dos más.</string>
@@ -5789,7 +5787,7 @@
         <string _locid="605108">Qué buen ojo. ¿Ves venir tu derrota también?</string>
         <string _locid="605109">Doy gracias a los espíritus por esta bendición.</string>
         <string _locid="605110">Un consejo: recoge algunas pepitas. Necesitarás todas las oportunidades para salir adelante en la batalla que se avecina.</string>
-        <string _locid="605111">Respeto la decisión de esos nativos de aliarse con ustedes. Pero reconocerán ese error a su debido tiempo.</string>
+        <string _locid="605111">Respeto la decisión de esos nativos de aliarse contigo. Pero reconocerán ese error a su debido tiempo.</string>
         <string _locid="605112">Reclamar el primer puesto comercial no te otorgará ninguna ventaja. Nuestro lenguaje comercial es superior, y no ganarás solo con el intercambio.</string>
         <string _locid="605113">Una decisión totalmente imprudente. Enemistarse con los comanches es un error del que la mayoría no vive para arrepentirse.</string>
         <string _locid="605114">No hay honor en quemar el centro urbano de otro. Te perseguiremos y tu vida después de la muerte no será agradable.</string>
@@ -5874,7 +5872,7 @@
                 <string _locid="605193">Tus aldeanos están realizando una ceremonia angakkuit, que con el tiempo generará osos polares.\nBeneficio actual:\n{danceDescription}</string>
                 <string _locid="605194">Investiga mejoras agrícolas, engorda el ganado asignado y construye parcelas de cultivo gratuitas a su alrededor. También aumenta la tasa de recolección de los aldeanos que se recolectan junto a él (se incrementa con cada edad).</string>
                 <string _locid="605195" symbol="cStringCivNameDanes">Daneses</string>
-                <string _locid="605196" symbol="cStringCivRolloverDanes">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nCada avance de era inicia una nueva edad de oro, lo que aumenta la tasa de recolección de los aldeanos y les permite generar puntos de experiencia mientras recolectan. Las edades de oro mejoran con cada avance.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nAlarbadero (fodgarden), ingeniør (Ingeniør schleswig), húsar (húsar guardia)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nSnapphane, ingeniør, livgarde real, tutlander, bote con cañón, huskarle, thingman.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nIglesia de madera, fondeadero, carro de bueyes.\n\nLos daneses desempeñaron un papel importante en varias guerras del norte de Europa, luchando a menudo contra Suecia junto a Noruega. Participaron en las guerras napoleónicas del lado de Francia tras ser atacados por los británicos.</string>
+                <string _locid="605196" symbol="cStringCivRolloverDanes">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nCada avance de era inicia una nueva edad de oro, lo que aumenta la tasa de recolección de los aldeanos y les permite generar puntos de experiencia mientras recolectan. Las edades de oro mejoran con cada avance.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nAlabardero (fodgarden), ingeniør (Ingeniør schleswig), húsar (húsar guardia)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nSnapphane, ingeniør, livgarde real, tutlander, bote con cañón, huskarle, thingman.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nIglesia de madera, fondeadero, carro de bueyes.\n\nLos daneses desempeñaron un papel importante en varias guerras del norte de Europa, luchando a menudo contra Suecia junto a Noruega. Participaron en las guerras napoleónicas del lado de Francia tras ser atacados por los británicos.</string>
                 <string _locid="605197" symbol="cStringCivNameRomanians">Rumanos</string>
                 <string _locid="605198" symbol="cStringCivRolloverRomanians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nSe pueden entrenar campesinos romaníes, aldeanos que no cuestan población, desde vardos. El límite de construcción de campesinos romaníes aumenta con cada envío, y el límite de construcción de vardos, monasterio pintado y fortareata aumenta con cada era.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nBallestero (ciohodari), escaramuzador (dorobant), arquero a caballo (jinete arquero valaco), dragón (dragón rosior)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nVaivoda, campesino romaní, oso entrenado, vardo, lefegii, vanator, boyardo, artillería a mula.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nPastizal de los Cárpatos, monasterio pintado, circo ambulante, fortareata.\n\nSituado en la encrucijada de Oriente y Occidente, el Reino de Rumanía remonta su legado al principado de Valaquia, donde Vlad III "el Empalador" resistió con fiereza la expansión otomana. Protegiendo la frontera sureste de Europa, los gobernantes rumanos defendieron la cristiandad mediante una guerra implacable, la diplomacia y los pasos fortificados de los Cárpatos.</string>
                 <string _locid="605199">Copenhague</string>
@@ -5900,7 +5898,7 @@
                 <string _locid="605219">Arquero de Chesire imperial</string>
                 <string _locid="605220">Arquero de Chesire con mucho mejor ataque y puntos de resistencia.</string>
                 <string _locid="605221">Casaca roja forajido</string>
-                <string _locid="605222">¡Un casaca roja que se cansó de servir a la Reina por un salario miserable y se unió a los Piratas para compartir su botín!</string>
+                <string _locid="605222">¡Un casaca roja que se cansó de servir a la Reina por un salario miserable y se unió a los piratas para compartir su botín!</string>
                 <string _locid="605223">Casaca roja infame</string>
                 <string _locid="605224">Casaca roja épico</string>
         <string _locid="605225">Contratar 9 casacas rojas forajidos</string>
@@ -6094,9 +6092,9 @@
                 <string _locid="605413">Ilorin</string>
                 <string _locid="605414">Envía 9 eso ota ibon y 9 arqueros fulani.</string>
                 <string _locid="605415">Are-ona-kakanfo</string>
-                <string _locid="605416">Envía 1 oba adicional y permite que tus obas aumenten la velocidad de entrenamiento de los edificios militares cercanos.</string>
+                <string _locid="605416">Envía 1 obá adicional y permite que tus obás aumenten la velocidad de entrenamiento de los edificios militares cercanos.</string>
                 <string _locid="605417">Balogun</string>
-                <string _locid="605418">Envía 1 oba adicional, 1 constructor de embajadas nativas y permite que tus obas fortalezcan a los guerreros nativos cercanos.</string>
+                <string _locid="605418">Envía 1 obá adicional, 1 constructor de embajadas nativas y permite que tus obás fortalezcan a los guerreros nativos cercanos.</string>
                 <string _locid="605419">Combate con jabalinas</string>
                 <string _locid="605420">Unidades con jabalina yoruba con mejor ataque y puntos de resistencia.</string>
                 <string _locid="605421">Ataque con jabalinas</string>
@@ -6337,7 +6335,7 @@
 		<string _locid="605656">Casa / edificio de alimentos</string>
 		<string _locid="605657">Bacatá</string>
 		<string _locid="605658" symbol="cStringCivNameMuisca">Muisca</string>
-		<string _locid="605659" symbol="cStringCivRolloverMuisca">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nTasa de recolección de monedas un 10 % más rápida en las minas. Los bohíos generan guerreros guecha. Pueden volverse extremadamente eficientes en la recolección de monedas, pero también tienen costos de monedas más altos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nGuerrero guecha (corredor, lancero, arquero y hondero), guardia del templo, balsa dorada de Chyquy.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nBohío, asentamiento guecha, forja de oro, cercado.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia del sol, ceremonia de defensa del templo\n\nLos muiscas fueron una de las cuatro civilizaciones más avanzadas de América (junto con los aztecas, los mayas y los incas). Su sociedad era profundamente espiritual, técnicamente hábil y estaba organizada en una poderosa confederación..</string>
+		<string _locid="605659" symbol="cStringCivRolloverMuisca">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nTasa de recolección de monedas un 10 % más rápida en las minas. Los bohíos generan guerreros guecha. Pueden volverse extremadamente eficientes en la recolección de monedas, pero también tienen costos de monedas más altos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nGuerrero guecha (corredor, lancero, arquero y hondero), guardia del templo, balsa dorada de Chyquy.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nBohío, asentamiento guecha, forja de oro, cercado.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia del sol, ceremonia de defensa del templo\n\nLos muiscas fueron una de las cuatro civilizaciones más avanzadas de América (junto con los aztecas, los mayas y los incas). Su sociedad era profundamente espiritual, técnicamente hábil y estaba organizada en una poderosa confederación.</string>
 		<string _locid="605660">3 guerreros guecha</string>
 		<string _locid="605661">6 guerreros guecha</string>
 		<string _locid="605662">10 guerreros guecha</string>
@@ -6450,7 +6448,7 @@
         <string _locid="605769">Realiza una ceremonia sagrada para generar chyquys.</string>
         <string _locid="605770">Tus aldeanos están realizando una ceremonia sagrada para generar chyquys.\nBeneficio actual:\n{danceDescription}</string>
         <string _locid="605771">Realiza una ceremonia del sol para generar monedas con el tiempo.</string>
-        <string _locid="605772">Tus aldeanos están realizando una ceremonia del sol para generar un poco de monedas..\nBeneficio actual:\n{danceDescription}</string>
+        <string _locid="605772">Tus aldeanos están realizando una ceremonia del sol para generar algunas monedas.\nBeneficio actual:\n{danceDescription}</string>
         <string _locid="605773">Realiza una ceremonia de defensa del templo para generar guardias del templo, lanzadores de jabalinas de élite muisca.</string>
         <string _locid="605774">Tus aldeanos están realizando una ceremonia de defensa del templo para generar guardias del templo.\nBeneficio actual:\n{danceDescription}</string>
 		<string _locid="605775">Guerreros dorados</string>
@@ -6617,7 +6615,7 @@
 		<string _locid="605936">Fodgardens imperiales</string>
 		<string _locid="605937">Fodgarden imperial</string>
 		<string _locid="605938">Fodgarden con mejor ataque y puntos de resistencia.</string>
-		<string _locid="605939">Alarbadero con mejor ataque y puntos de resistencia y se vuelven más fuertes cerca de los arbustos de bayas y los edificios de producción de alimentos..</string>
+		<string _locid="605939">Alabardero con mejor ataque y puntos de resistencia y se vuelven más fuertes cerca de los arbustos de bayas y los edificios de producción de alimentos.</string>
 		<string _locid="605940">Carro de bueyes</string>
 		<string _locid="605941">Mejora la tasa de recolección de los aldeanos cercanos y puede transformarse en un corral para ganado. También puede albergar a algunos aldeanos en caso de emergencia y recibir envíos.</string>
 		<string _locid="605942">1 barco de cañón y arcones de 300 de madera</string>
@@ -6627,7 +6625,7 @@
 		<string _locid="605946">Expedicionarios</string>
 		<string _locid="605947">Mejora a tu explorador danés en combate, aumenta su velocidad de movimiento y le proporciona un poderoso compañero canino.</string>
 		<string _locid="605948">Granjas lecheras</string>
-		<string _locid="605949">Permite que las vacan recojan alimentos en los molinos.</string>
+		<string _locid="605949">Permite que las vacas recojan alimentos en los molinos.</string>
 		<string _locid="605950">Hygge</string>
 		<string _locid="605951">Las casas curan a las unidades cercanas.</string>
 		<string _locid="605952">Raza de vaca Holstein</string>
@@ -6655,7 +6653,7 @@
 		<string _locid="605974">Rifles de repetición</string>
 		<string _locid="605975">La infantería y la caballería danesas armadas con pólvora atacan más rápido.</string>
 		<string _locid="605976">Sergenter</string>
-		<string _locid="605977">¡Llega rápido! Todos tus piqueros se transforman en alarbaderos.</string>
+		<string _locid="605977">¡Llega rápido! Todos tus piqueros se transforman en alabarderos.</string>
 		<string _locid="605978">Regimiento de Scania</string>
 		<string _locid="605979">Los mercenarios son más fuertes y más baratos.</string>
 		<string _locid="605980">Cuerpo de livjæger</string>
@@ -6696,7 +6694,7 @@
         <string _locid="606015">El 25% de TODOS los recursos que has ganado hasta ahora te serán otorgados nuevamente.</string>
         <string _locid="606016">Guerra de barcos de cañón</string>
         <string _locid="606017">¡Llega rápido! Los barcos de cañón tienen un límite de construcción mayor, son más baratos y se entrenan más rápido.</string>
-        <string _locid="606018">1 barcos de cañón</string>
+        <string _locid="606018">1 barco de cañón</string>
         <string _locid="606019">2 barcos de cañón</string>
 		<string _locid="606020">Federico VI</string>
 		<string _locid="606021">El rey Federico VI gobernó como regente de facto durante gran parte del reinado de su padre, el rey Cristián VII, debido a su enfermedad mental, antes de convertirse en rey tras la muerte de este. Fue un monarca bastante liberal y tuvo que afrontar los desafíos que la era napoleónica traería a su reino.</string>
@@ -6760,7 +6758,7 @@
 		<string _locid="606079">El jefe de los maunga tea-tea envía 10 honderos de rocas calientes y les permite entrenarse más rápido.</string>
 		<string _locid="606080">Apoyo hanga roa</string>
 		<string _locid="606081">El jefe de los hanga roa envía 6 balsas de pesca y aumenta la velocidad de recolección de todos tus pesqueros.</string>
-		<string _locid="606082">Apoyo rano raraku Support</string>
+		<string _locid="606082">Apoyo rano raraku</string>
 		<string _locid="606083">El jefe de los rano raraku envía 15 matatoas.</string>
 		<string _locid="606084">Apoyo akahanga</string>
 		<string _locid="606085">El jefe de los akahanga envía 12 arqueros de obsidiana.</string>
@@ -7076,8 +7074,6 @@
         <string _locid="606395">7 boyardos</string>
         <string _locid="606396">5 boyardos</string>
         <string _locid="606397">8 boyardos</string>
-        <string _locid="606396">5 boyardos</string>
-        <string _locid="606397">8 boyardos</string>
         <string _locid="606398">4 artillerías a mula</string>
         <string _locid="606399">5 artillerías a mula</string>
         <string _locid="606400">Gambesones</string>
@@ -7188,7 +7184,7 @@
 		<string _locid="606505">Avanzas rápidamente. Entonces debo afilar mi espada.</string>
 		<string _locid="606506">Has incendiado mi trono. Ahora aprenderás lo que significa la venganza.</string>		
 		<string _locid="606507">Nos has vencido. Te pido que perdones a mi pueblo y aceptes nuestra rendición.</string>
-		<string _locid="606508">Soy Tisquesusa, Zipa de Bacatá. Te encuentras ante la gente de las tierras altas, prepárate para enfrentar el poder de los Muisca.</string>
+		<string _locid="606508">Soy Tisquesusa, Zipa de Bacatá. Te encuentras ante la gente de las tierras altas, prepárate para enfrentar el poder de los muiscas.</string>
 		<string _locid="606509">La tierra provee. Nuestro pueblo será fortalecido.</string>
 		<string _locid="606510">El oro ha vuelto a nuestras manos. Que honre a los dioses.</string>
 		<string _locid="606511">El bosque nos da lo que necesitamos. Debemos darle un buen uso.</string>
@@ -7262,8 +7258,6 @@
 		 <string _locid="124624">Arbalestero</string>
 		 <string _locid="124625">Arbalestero imperial</string>
 		 <string _locid="125522">Tráfico de armas</string>
-	     <string _locid="42215">Envía un ejército de mercenarios de montaña: highlanders, piqueros suizos y arcabucero a caballo. En lugar de ulanos, recibes más mercenarios.</string>
-	     <string _locid="80966">Envía 2 highlanders, 2 jaegers y 3 arcabuceros a caballo.</string>
 	     <string _locid="103232">Envía arcabuceros a caballo mercenarios y mejora el daño de ataque de toda la caballería pesada a distancia.</string>
          <string _locid="36719">Contratar arcabuceros a caballo británicos</string>
          <string _locid="42212">Contratar arcabuceros a caballo británicos</string>
@@ -7310,8 +7304,6 @@
          <string _locid="104605">Restaura tu baraja original y te hace avanzar a la Edad Imperial. \n\nGuarda cartas federales.</string>
          <string _locid="104606">Restaura tu baraja original y te hace avanzar a la Edad de las Fortalezas. \n\nGuarda cartas federales.</string>
 		<string _locid="104914">Envía dragones poderosos.</string>
-		<string _locid="126751">Dragones de contracarga con mejor ataque y más puntos de resistencia.</string>
-        <string _locid="126752">Dragones de contracarga imperiales</string>
 	    <string _locid="126775">Un ejército de dragones de contracarga rusos (dragones) y culebrinas.\n9 dragones de contracarga: caballería a distancia, eficaz contra caballería.\n3 culebrinas: artillería ligera, eficaz contra artillería.</string>
         <string _locid="126847">Permite que los dragones de contracarga rusos (dragones mejorados) y los jaegers de contracarga(infantería tipo schiavone) se creen en establos y cuarteles o blocaos, respectivamente.</string>
 	    <string _locid="126848">Dragón de contracarga</string>
@@ -7393,6 +7385,7 @@
 		<string _locid="126518">Poruchik vigía</string>
 	    <string _locid="126832">Fusileros nizam vigía</string>
 		<string _locid="200149">Mejora enormemente el tiempo de entrenamiento de ballesteros y piqueros. Investiga sus mejoras de vigía. Los ballesteros se convierten en fusileros de ordenanza que son más baratos y más fuertes contra la infantería pesada.</string>
+		<string _locid="101343">Jinete con jabalina campeón</string>
 		
 </Language>
 </StringTable>
