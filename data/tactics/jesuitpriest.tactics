@@ -17,17 +17,6 @@
     <anim>Heal</anim>
   </action>
   <action>
-    <name stringid="48958">ExtraDamage</name>
-    <type>AutoRangedModify</type>
-    <active>0</active>
-    <maxrange>24</maxrange>
-    <persistent>1</persistent>
-    <modifytype>Damage</modifytype>
-    <modifymultiplier>1.045</modifymultiplier>
-    <modelattachment>effects\chiefpower\chiefpower.xml</modelattachment>
-    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
-  </action>
-  <action>
     <name stringid="42178">Gather</name>
     <type>Gather</type>
     <active>0</active>
@@ -43,5 +32,41 @@
     <rof>1.000000</rof>
     <conversiondelay>6.000000</conversiondelay>
   </action>
-  <tactic>Normal<action priority="100">Gather</action><action>HandAttack</action><action>Heal</action><action>Convert</action><action>ExtraDamage</action><attacktype>LogicalTypeHandUnitsAttack</attacktype><runaway>1</runaway><autoretarget>1</autoretarget></tactic>
+  <action>
+    <name stringid="69147">Build</name>
+    <type>Build</type>
+    <anim>Build</anim>
+    <active>0</active>
+    <maxrange>0.2</maxrange>
+    <rate type="FieldHospital">1.0</rate>
+  </action>
+  <action>
+    <name stringid="48954">JesuitHitpointAura</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>MaxHP</modifytype>
+    <modifyabstracttype>AbstractJesuitUnit</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modelattachment>effects\ypack_auras\papal_guard_power.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="48958">JesuitDamageAura</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
+    <modifytype>Damage</modifytype>
+    <modifyabstracttype>AbstractJesuitUnit</modifyabstracttype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modelattachment>effects\ypack_auras\papal_guard_power.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Normal<action priority="100">Gather</action><action>Build</action><action>HandAttack</action><action>Heal</action><action>Convert</action><action>JesuitDamageAura</action><action>JesuitHitpointAura</action><attacktype>LogicalTypeHandUnitsAttack</attacktype><runaway>1</runaway><autoretarget>1</autoretarget></tactic>
 </tactics>

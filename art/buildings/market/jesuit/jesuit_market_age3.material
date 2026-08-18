@@ -1,0 +1,66 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\jesuit\textures\jesuit_market_age3_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\market\jesuit\textures\jesuit_market_age3_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\jesuit\textures\jesuit_market_age3_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\market\jesuit\textures\jesuit_market_age3_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\generic_props\textures\generic_props_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\generic_props\textures\generic_props_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\generic_props\textures\generic_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\textures\market_generic_matb_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\market\textures\market_generic_matb_normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\textures\market_generic_matb_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\india_props\atlas\india_props_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\india_props\atlas\india_props_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\india_props\atlas\india_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\jesuit\textures\jesuit_market_age3_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\market\jesuit\textures\jesuit_market_age3_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\jesuit\textures\jesuit_market_age3_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\market\jesuit\textures\jesuit_market_age3_mata_details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

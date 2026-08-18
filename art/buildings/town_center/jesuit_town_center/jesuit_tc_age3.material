@@ -1,0 +1,32 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\jesuit_town_center\textures\jesuit_tc_age3_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\jesuit_town_center\textures\jesuit_tc_age3_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\jesuit_town_center\textures\jesuit_tc_age3_mata_masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\jesuit_town_center\textures\jesuit_tc_age3_mata_details">
+      </texture>
+      <float name="Lift Metallic" override="0.4000">
+      </float>
+      <float name="Roughness Metallic Max" override="0.7330">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_basecolor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\props_additional\generic_props\atlas\generic_props_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

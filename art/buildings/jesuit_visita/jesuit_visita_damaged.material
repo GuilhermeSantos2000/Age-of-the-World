@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings/jesuit_visita/textures/jesuit_church_02_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_settlement/jesuit_church_02/textures/jesuit_church_02_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_settlement/jesuit_church_02/textures/jesuit_church_02_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings/jesuit_visita/textures/jesuit_church_02_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

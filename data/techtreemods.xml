@@ -338,11 +338,12 @@
 	  <effect type="TechStatus" status="active">Levy</effect>
       <effect type="TechStatus" status="active">XPTrickle</effect>
       <effect type="TechStatus" status="active">AAStandardStartingTechs</effect>
+	  <effect type="TechStatus" status="obtainable">VeteranCacadoresShadow</effect>
 	  <effect type="TechStatus" status="obtainable">ImpLegendaryNativesNatives</effect>
       <effect type="TechStatus" status="obtainable">SpiesNative</effect>
       <effect type="TechStatus" status="obtainable">HCBlockadeNative</effect>
       <effect type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="Explorer" relativity="Absolute">
-        <target type="ProtoUnit">JesuitExplorer</target>
+        <target type="ProtoUnit">deIconExplorerSPDelgado</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Explorer</target>
@@ -361,6 +362,9 @@
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">BanquetTable</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Arsenal</target>
@@ -599,11 +603,14 @@
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">JesuitHuronMission</target>
       </effect>
-	  <effect type="Data" amount="19.00" subtype="BuildLimit" relativity="Assign">
-        <target type="ProtoUnit">ypNatMercRattanShield</target>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractJesuitUnit" relativity="Assign">
+        <target type="ProtoUnit">OrganGun</target>
       </effect>
-	  <effect type="Data" amount="15.00" subtype="BuildLimit" relativity="Assign">
-        <target type="ProtoUnit">ypNatMercChakram</target>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractJesuitUnit" relativity="Assign">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractJesuitUnit" relativity="Assign">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
       </effect>
 	  <effect type="TechStatus" status="obtainable">BigAlgonquinMission</effect>
 	  <effect type="TechStatus" status="obtainable">BigChichimecaMission</effect>
@@ -6516,6 +6523,7 @@
       <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
       <effect type="TechStatus" status="active">DEGrenadierEnable</effect>
       <effect type="TechStatus" status="active">XPTrickle</effect>
+      <effect type="TechStatus" status="active">RomanianCircusVardoTransformTimer</effect>
 	  <effect type="SetOnShipmentSentTech" amount="1.00">RomaPeasantShipmentBuildLimitIncreaseShadow</effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CarpathianSheep</target>
@@ -19259,6 +19267,10 @@
       </effect>
       <effect type="SetName" proto="Conquistador" culture="none" newname="601262">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Conquistador" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="GuardConquistador" type="Normal">
@@ -19285,6 +19297,10 @@
       </effect>
       <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Conquistador" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -19337,6 +19353,10 @@
       </effect>
       <effect type="SetName" proto="JesuitSwordsman" culture="none" newname="601266">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="JesuitSwordsman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="GuardJesuitSwordsman" type="Normal">
@@ -19363,6 +19383,10 @@
       </effect>
       <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">JesuitSwordsman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="JesuitSwordsman" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -19415,6 +19439,10 @@
       </effect>
       <effect type="SetName" proto="JesuitMusketeer" culture="none" newname="601270">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="JesuitMusketeer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="GuardJesuitMusketeer" type="Normal">
@@ -19440,6 +19468,10 @@
       </effect>
       <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">JesuitMusketeer</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="JesuitMusketeer" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -19700,6 +19732,10 @@
       </effect>
       <effect type="SetName" proto="ConquistadorCannoneer" culture="none" newname="601282">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ConquistadorCannoneer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="GuardConquistadorCannoneer" type="Normal">
@@ -19726,6 +19762,10 @@
       </effect>
       <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">ConquistadorCannoneer</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="ConquistadorCannoneer" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -32373,6 +32413,10 @@
       </effect>
       <effect type="SetName" proto="OrganGun" culture="none" newname="604370">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="OrganGun" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="JesuitImperialOrganGun" type="Normal">
@@ -39253,6 +39297,119 @@
     <effects>
       <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">RomanianFortareata</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RomanianCircusVardoTransformTimer" type="Normal">
+    <dbid>801497</dbid>
+    <researchpoints>7.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+  </tech>
+  <tech name="JesuitZenAllies" type="Normal">
+    <dbid>801498</dbid>
+    <displaynameid>606536</displaynameid>
+    <researchpoints>5.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitZenAllies.png</icon>
+    <rollovertextid>606537</rollovertextid>
+    <effects>
+      <effect type="TechStatus" status="unobtainable">JesuitUdasiAllies</effect>
+      <effect type="TechStatus" status="unobtainable">JesuitShaolinAllies</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ypNatSohei</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ypNatDisciplinedZen</effect>
+      <effect type="TechStatus" status="obtainable">ypNatHonoredZen</effect>
+      <effect type="TechStatus" status="obtainable">YPNatZenMeritocracy</effect>
+      <effect type="TechStatus" status="obtainable">YPNatZenMeditation</effect>
+      <effect type="TechStatus" status="obtainable">YPNatZenMasterLessons</effect>
+      <effect type="CommandAdd" tech="YPNatZenMeritocracy" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect type="CommandAdd" tech="YPNatZenMeditation" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect type="CommandAdd" tech="YPNatZenMasterLessons" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect civ="Zen" type="Data" amount="1.00" subtype="UpgradeSubCivAlliance" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="CommandRemove" tech="JesuitZenAllies">
+        <target type="ProtoUnit">JesuitAsianMission</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="JesuitUdasiAllies" type="Normal">
+    <dbid>801499</dbid>
+    <displaynameid>606538</displaynameid>
+    <researchpoints>5.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\inca\JesuitUdasiAllies.png</icon>
+    <rollovertextid>606539</rollovertextid>
+    <effects>
+      <effect type="TechStatus" status="unobtainable">JesuitZenAllies</effect>
+      <effect type="TechStatus" status="unobtainable">JesuitShaolinAllies</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ypNatChakram</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ypNatDisciplinedUdasi</effect>
+      <effect type="TechStatus" status="obtainable">ypNatHonoredUdasi</effect>
+      <effect type="TechStatus" status="obtainable">YPNatUdasiArmyOfThePure</effect>
+      <effect type="TechStatus" status="obtainable">YPNatUdasiGurus</effect>
+      <effect type="TechStatus" status="obtainable">YPNatUdasiNewYear</effect>
+      <effect type="CommandAdd" tech="YPNatUdasiArmyOfThePure" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect type="CommandAdd" tech="YPNatUdasiGurus" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect type="CommandAdd" tech="YPNatUdasiNewYear" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect civ="Udasi" type="Data" amount="1.00" subtype="UpgradeSubCivAlliance" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="CommandRemove" tech="JesuitUdasiAllies">
+        <target type="ProtoUnit">JesuitAsianMission</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="JesuitShaolinAllies" type="Normal">
+    <dbid>801500</dbid>
+    <displaynameid>606540</displaynameid>
+    <researchpoints>5.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\inca\JesuitShaolinAllies.png</icon>
+    <rollovertextid>606541</rollovertextid>
+    <effects>
+      <effect type="TechStatus" status="unobtainable">JesuitZenAllies</effect>
+      <effect type="TechStatus" status="unobtainable">JesuitUdasiAllies</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ypNatRattanShield</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ypNatDisciplinedShaolin</effect>
+      <effect type="TechStatus" status="obtainable">ypNatHonoredShaolin</effect>
+      <effect type="TechStatus" status="obtainable">YPNatShaolinWoodClearing</effect>
+      <effect type="TechStatus" status="obtainable">YPNatShaolinDimMak</effect>
+      <effect type="TechStatus" status="obtainable">YPNatShaolinClenchedFist</effect>
+      <effect type="CommandAdd" tech="YPNatShaolinWoodClearing" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect type="CommandAdd" tech="YPNatShaolinDimMak" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect type="CommandAdd" tech="YPNatShaolinClenchedFist" page="1" column="1">
+        <target type="ProtoUnit">JesuitCollege</target>
+      </effect>
+      <effect civ="Shaolin" type="Data" amount="1.00" subtype="UpgradeSubCivAlliance" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="CommandRemove" tech="JesuitShaolinAllies">
+        <target type="ProtoUnit">JesuitAsianMission</target>
       </effect>
     </effects>
   </tech>
@@ -54632,44 +54789,35 @@
     <rollovertextid>601326</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitUdasiAllies1</target>
+      <effect type="Data" amount="0.90" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="techWithFlag">DEIndustrialRepeatMercShipment</target>
       </effect>
       <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitUdasiAlliesRepeat</target>
-      </effect>
-	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitShaolinAllies1</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitShaolinAllies2</target>
+        <target type="techWithFlag">DEIndustrialMercShipment</target>
       </effect>
       <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitShaolinAlliesRepeat</target>
-      </effect>
-	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitZenAllies1</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitZenAllies2</target>
+        <target type="techWithFlag">DEFortressMercShipment</target>
       </effect>
       <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitZenAlliesRepeat</target>
+        <target type="techWithFlag">DEColonialMercShipment</target>
       </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitsShipMercInquisitors1</target>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="techWithFlag">DECompanyMercShipment</target>
       </effect>
-	  <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitsShipMercInquisitors2</target>
-      </effect>	  
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCJesuitsShipMercInquisitors3</target>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="techWithFlag">DECompanyMercShipment</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Food" relativity="Percent">
+        <target type="techWithFlag">DECompanyMercShipment</target>
       </effect>
 	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">DEHCShipBattleshipRepeat</target>
-      </effect>	  
-	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCMercsMediterranean</target>
+        <target type="Tech">HCJesuitInquisitorAllies1</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCJesuitInquisitorAllies2</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCJesuitInquisitorAlliesRepeat</target>
       </effect>
 	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
         <target type="Tech">HCJesuitsShipMercPlagueDoctors1</target>
@@ -54682,23 +54830,23 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCJesuitsShipConsquistadorsRepeat" type="Normal">
+  <tech name="HCJesuitsShipConsquistadors1" type="Normal">
     <dbid>950300</dbid>
     <displaynameid>601329</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\infinite_conquistador.png</icon>
+    <icon>resources\art\units\asians\natives\conquistador\conquistador_icon_64.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="Consquistador" relativity="Absolute">
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="Consquistador" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitsShipConsquistadors1" type="Normal">
+  <tech name="HCJesuitsShipConsquistadors2" type="Normal">
     <dbid>950301</dbid>
     <displaynameid>601330</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -54707,14 +54855,14 @@
     <icon>resources\art\units\asians\natives\conquistador\conquistador_icon_64.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="Consquistador" relativity="Absolute">
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="Consquistador" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitsShipConsquistadors2" type="Normal">
+  <tech name="HCJesuitsShipConsquistadors3" type="Normal">
     <dbid>950302</dbid>
     <displaynameid>601331</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -54723,7 +54871,7 @@
     <icon>resources\art\units\asians\natives\conquistador\conquistador_icon_64.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="Consquistador" relativity="Absolute">
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="Consquistador" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -54869,52 +55017,47 @@
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitsShipMercInquisitors1" type="Normal">
+  <tech name="HCJesuitsShipConsquistadors4" type="Normal">
     <dbid>950319</dbid>
     <displaynameid>601348</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
 	<cost resourcetype="Gold">200.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\fusilier_icon.png</icon>
+    <icon>resources\art\units\asians\natives\conquistador\conquistador_icon_64.png</icon>
     <flag>HomeCity</flag>
-	<flag>DEFortressMercShipment</flag>
     <effects>
-      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="MercFusilier" relativity="Absolute">
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="Consquistador" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCJesuitsShipMercInquisitors2" type="Normal">
+  <tech name="HCJesuitsShipArtilheiros1" type="Normal">
     <dbid>950320</dbid>
     <displaynameid>601349</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
-	<cost resourcetype="Gold">450.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\Infinite_Fusiliers.png</icon>
+    <icon>resources\art\units\africans\mercenaries\cannoneer\cannoneer_icon.png</icon>
     <flag>HomeCity</flag>
-	<flag>DEFortressMercShipment</flag>
     <effects>
-      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="MercFusilier" relativity="Absolute">
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="ConquistadorCannoneer" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCJesuitsShipMercInquisitors3" type="Normal">
+  <tech name="HCJesuitsShipArtilheiros2" type="Normal">
     <dbid>950321</dbid>
     <displaynameid>601350</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
-	<cost resourcetype="Gold">800.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\fusilier_icon.png</icon>
+    <icon>resources\art\units\africans\mercenaries\cannoneer\cannoneer_icon.png</icon>
     <flag>HomeCity</flag>
-	<flag>DEIndustrialMercShipment</flag>
     <effects>
-      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="MercFusilier" relativity="Absolute">
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="ConquistadorCannoneer" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -54975,7 +55118,7 @@
       <effect type="TechStatus" status="active">PlagueDoctorAlliesUpgradeShadow</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitsShipConquistadorCannoneers1" type="Normal">
+  <tech name="HCJesuitsShipArtilheiros3" type="Normal">
     <dbid>950325</dbid>
     <displaynameid>601354</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -54984,13 +55127,13 @@
     <icon>resources\art\units\africans\mercenaries\cannoneer\cannoneer_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="ConquistadorCannoneer" relativity="Absolute">
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="ConquistadorCannoneer" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCJesuitsShipConquistadorCannoneers2" type="Normal">
+  <tech name="HCJesuitsShipArtilheiros4" type="Normal">
     <dbid>950326</dbid>
     <displaynameid>601355</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -54999,13 +55142,13 @@
     <icon>resources\art\units\africans\mercenaries\cannoneer\cannoneer_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="ConquistadorCannoneer" relativity="Absolute">
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="ConquistadorCannoneer" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-<tech name="HCMayansShipCruzobPeasants1" type="Normal">
+  <tech name="HCMayansShipCruzobPeasants1" type="Normal">
     <dbid>950327</dbid>
     <displaynameid>601370</displaynameid>
     <cost resourcetype="Ships">1.0000</cost>
@@ -60544,7 +60687,6 @@
     <dbid>950631</dbid>
     <researchpoints>7.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\command\charrua_pack.png</icon>
   </tech>
   <tech name="HCJesuitsColonialMissionSoldiers" type="Normal">
     <dbid>950632</dbid>
@@ -60673,153 +60815,157 @@
       </effect>
     </effects>
   </tech>
-  <tech name="HCJesuitShaolinAllies1" type="Normal">
+  <tech name="HCJesuitInquisitorAllies1" type="Normal">
     <dbid>950635</dbid>
     <displaynameid>602641</displaynameid>
     <cost resourcetype="Gold">500.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\asians\natives\rattan_shield\shield_rattan_icon.png</icon>
+    <icon>resources\art\units\natives\europeans\inquisitor_icon.png</icon>
     <flag>HomeCity</flag>
     <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects>
-	  <effect tech="deCardIgnoreBuildLimit" type="Data" amount="12.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypNatMercRattanShield" relativity="Absolute">
+	  <effect tech="deCardIgnoreBuildLimit" type="Data" amount="12.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="NatMercInquisitor" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCJesuitShaolinAlliesRepeat" type="Normal">
+  <tech name="HCJesuitInquisitorAlliesRepeat" type="Normal">
     <dbid>950636</dbid>
     <displaynameid>602642</displaynameid>
     <cost resourcetype="Gold">1000.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-	<icon>resources\images\icons\home_city\hc_infinite_rattanshield_icon_64.png</icon>
+    <icon>resources\images\icons\techs\Infinite_Inquisitors.png</icon>
     <flag>YPInfiniteTech</flag>
     <flag>HomeCity</flag>
     <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects>
-      <effect type="Data" amount="19.00" subtype="FreeHomeCityUnit" unittype="ypNatMercRattanShield" relativity="Absolute">
+      <effect type="Data" amount="19.00" subtype="FreeHomeCityUnit" unittype="NatMercInquisitor" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="TechStatus" status="active">ypNatDisciplinedShaolin</effect>
-	  <effect type="TechStatus" status="active">ypNatHonoredShaolin</effect>
+      <effect type="TechStatus" status="active">InquisitorAlliesUpgradeShadow</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitShaolinAllies2" type="Normal">
+  <tech name="HCJesuitInquisitorAllies2" type="Normal">
     <dbid>950637</dbid>
     <displaynameid>602643</displaynameid>
     <cost resourcetype="Gold">1200.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\asians\natives\rattan_shield\shield_rattan_icon.png</icon>
+    <icon>resources\art\units\natives\europeans\inquisitor_icon.png</icon>
     <flag>HomeCity</flag>
     <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects>
-	  <effect tech="deCardIgnoreBuildLimit" type="Data" amount="23.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypNatMercRattanShield" relativity="Absolute">
+	  <effect tech="deCardIgnoreBuildLimit" type="Data" amount="23.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="NatMercInquisitor" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="TechStatus" status="active">ypNatDisciplinedShaolin</effect>
-	  <effect type="TechStatus" status="active">ypNatHonoredShaolin</effect>
+      <effect type="TechStatus" status="active">InquisitorAlliesUpgradeShadow</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitZenAllies1" type="Normal">
+  <tech name="HCJesuitsShipArtilheiros5" type="Normal">
     <dbid>950638</dbid>
     <displaynameid>602644</displaynameid>
-    <cost resourcetype="Gold">500.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\asians\japanese\sohei\sohei_icon_64.png</icon>
+    <icon>resources\art\units\africans\mercenaries\cannoneer\cannoneer_icon.png</icon>
     <flag>HomeCity</flag>
-    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects>
-      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="12.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypNatMercSohei" relativity="Absolute">
+      <effect type="Data" amount="14.00" subtype="FreeHomeCityUnit" unittype="ConquistadorCannoneer" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
     </effects>
   </tech>
-  <tech name="HCJesuitZenAlliesRepeat" type="Normal">
+  <tech name="HCJesuitsHeavyCuirass" type="Normal">
     <dbid>950639</dbid>
     <displaynameid>602645</displaynameid>
-    <cost resourcetype="Gold">1000.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>60.0000</researchpoints>
+    <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-	<icon>resources\images\icons\techs\Infinite_Sohei.png</icon>
-    <flag>YPInfiniteTech</flag>
+    <icon>resources\images\icons\techs\JesuitsHeavyCuirass.png</icon>
+    <rollovertextid>606545</rollovertextid>
     <flag>HomeCity</flag>
-    <effects>
-      <effect type="Data" amount="19.00" subtype="FreeHomeCityUnit" unittype="ypNatMercSohei" relativity="Absolute">
-        <target type="Player">
-        </target>
+    <effects>  
+      <effect type="Data" amount="0.5" subtype="Armor" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractInfantry</target>
       </effect>
-      <effect type="TechStatus" status="active">ypNatDisciplinedZen</effect>
-	  <effect type="TechStatus" status="active">ypNatHonoredZen</effect>
+      <effect type="Data" amount="0.5" subtype="Armor" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="Data" amount="0.90" subtype="MaximumVelocity" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+      <effect type="Data" amount="0.90" subtype="MaximumVelocity" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitZenAllies2" type="Normal">
+  <tech name="HCJesuitsCaballerosDeCuera" type="Normal">
     <dbid>950640</dbid>
     <displaynameid>602646</displaynameid>
-    <cost resourcetype="Gold">1200.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>60.0000</researchpoints>
+    <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\asians\japanese\sohei\sohei_icon_64.png</icon>
+    <icon>resources\images\icons\techs\JesuitsCaballerosDeCuera.png</icon>
+    <rollovertextid>606546</rollovertextid>
     <flag>HomeCity</flag>
-    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects>
-	  <effect tech="deCardIgnoreBuildLimit" type="Data" amount="23.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypNatMercSohei" relativity="Absolute">
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="Lancer" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="TechStatus" status="active">ypNatDisciplinedZen</effect>
-	  <effect type="TechStatus" status="active">ypNatHonoredZen</effect>
+      <effect type="TextOutputName">110130</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitUdasiAlliesRepeat" type="Normal">
+  <tech name="HCJesuitsDonataryCaptains" type="Normal">
     <dbid>950641</dbid>
     <displaynameid>602647</displaynameid>
-    <cost resourcetype="Gold">1000.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>60.0000</researchpoints>
+    <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\asians\chuck\hc_infinite_chakrams.png</icon>
+    <icon>resources\images\icons\techs\JesuitsDonataryCaptains.png</icon>
+    <rollovertextid>606547</rollovertextid>
     <flag>HomeCity</flag>
-    <flag>YPInfiniteTech</flag>
-    <flag>DEIndustrialRepeatMercShipment</flag>
     <effects>
-      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="ypNatMercChakram" relativity="Absolute">
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="Cacadore" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="TechStatus" status="active">ypNatDisciplinedUdasi</effect>
-      <effect type="TechStatus" status="active">ypNatHonoredUdasi</effect>
+      <effect type="TextOutputName">110130</effect>
     </effects>
   </tech>
-  <tech name="HCJesuitUdasiAllies1" type="Normal">
+  <tech name="HCJesuitsGodsMarines" type="Normal">
     <dbid>950642</dbid>
     <displaynameid>602648</displaynameid>
-    <cost resourcetype="Gold">500.0000</cost>
     <cost resourcetype="Ships">1.0000</cost>
-    <researchpoints>60.0000</researchpoints>
+    <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\hc_2x_chakrams.png</icon>
+    <icon>resources\images\icons\techs\JesuitsGodsMarines.png</icon>
+    <rollovertextid>606548</rollovertextid>
     <flag>HomeCity</flag>
-    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects>
-      <effect tech="deCardIgnoreBuildLimit" type="Data" amount="14.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="ypNatMercChakram" relativity="Absolute">
-        <target type="Player">
-        </target>
+      <effect type="Data" action="JesuitHitpointAura" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">JesuitPriest</target>
       </effect>
-      <effect type="TechStatus" status="active">ypNatDisciplinedUdasi</effect>
+      <effect type="Data" action="JesuitDamageAura" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">JesuitPriest</target>
+      </effect>
+      <effect type="Data" action="JesuitHitpointAura" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">JesuitPriestHero</target>
+      </effect>
+      <effect type="Data" action="JesuitDamageAura" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">JesuitPriestHero</target>
+      </effect>
+      <effect type="TextOutputName">110130</effect>
     </effects>
   </tech>
   <tech name="HCGuaraniAllies1" type="Normal">
@@ -81282,6 +81428,27 @@
       <effect type="Data" action="ClanDouglasBuildingHitpointsIncreaseAge1" amount="0.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">ScottishCouncil</target>
       </effect>
+      <effect type="Data" amount="0.00" tactic="ClanMacGregorSupport" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="0.00" tactic="ClanDouglasSupport" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="0.00" tactic="ClanCampbellSupport" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="0.00" tactic="ClanMacDonaldSupport" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="0.00" tactic="ClanElliotSupport" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="0.00" tactic="ClanStewartSupport" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
+      <effect type="Data" amount="1.00" tactic="Normal" subtype="InitialTactic" forceapply="true" relativity="Assign">
+        <target type="ProtoUnit">ScottishCouncil</target>
+      </effect>
       <effect type="TechStatus" status="obtainable">LordLyonCourtAge2Shadow</effect>
       <effect type="TechStatus" status="obtainable">LordLyonCourtAge3Shadow</effect>
       <effect type="TechStatus" status="obtainable">LordLyonCourtAge4Shadow</effect>
@@ -81595,6 +81762,18 @@
         <target type="ProtoUnit">RomaTrainedBear</target>
       </effect>
       <effect type="Data" amount="0.00" subtype="SetUnitType" unittype="AbstractVillager" relativity="Assign">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="SetUnitType" unittype="AbstractAnimalVillager" relativity="Assign">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="SetUnitType" unittype="EconomicUnit" relativity="Assign">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="SetUnitType" unittype="Economic" relativity="Assign">
+        <target type="ProtoUnit">RomaTrainedBear</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="Military" relativity="Assign">
         <target type="ProtoUnit">RomaTrainedBear</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractPet" relativity="Assign">
@@ -82468,6 +82647,469 @@
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
+  <tech name="HCJesuitsShipTurkeys1" type="Normal">
+    <dbid>105595</dbid>
+    <displaynameid>606524</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_Turkey.png</icon>
+    <rollovertextid>79863</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="TurkeyHerdable" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deHomesteadWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsShipTurkeys2" type="Normal">
+    <dbid>105596</dbid>
+    <displaynameid>606525</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\turkey_icon.png</icon>
+    <rollovertextid>79863</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="TurkeyHerdable" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deHomesteadWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsShipTurkeys3" type="Normal">
+    <dbid>105597</dbid>
+    <displaynameid>606526</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\turkey_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="20.00" subtype="FreeHomeCityUnit" unittype="TurkeyHerdable" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsShipPriests1" type="Normal">
+    <dbid>105598</dbid>
+    <displaynameid>606527</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\TEAM_JesuitPriest.png</icon>
+    <flag>HomeCity</flag>
+    <flag>TeamTech</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="JesuitPriest" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutput">606529</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsShipPriests2" type="Normal">
+    <dbid>105599</dbid>
+    <displaynameid>606528</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\asians\natives\jesuit\unit_jesuit_icon_64.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="JesuitPriest" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsMedicalColleges" type="Normal">
+    <dbid>105600</dbid>
+    <displaynameid>606530</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\native\Master_Surgeons.png</icon>
+    <rollovertextid>606531</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="Heal" amount="1.50" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitPriest</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="FieldHospital" relativity="Absolute">
+        <target type="ProtoUnit">JesuitPriest</target>
+      </effect>
+      <effect type="Data" action="Build" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">JesuitPriest</target>
+      </effect>
+      <effect type="Data" action="Heal" amount="1.50" subtype="WorkRate" unittype="LogicalTypeHealed" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitPriestHero</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="FieldHospital" relativity="Absolute">
+        <target type="ProtoUnit">JesuitPriestHero</target>
+      </effect>
+      <effect type="Data" action="Build" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">JesuitPriestHero</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">FieldHospital</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsAsianMissions" type="Normal">
+    <dbid>105601</dbid>
+    <displaynameid>606532</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsAsianMissions.png</icon>
+    <rollovertextid>606533</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TechStatus" status="obtainable">JesuitZenAllies</effect>
+      <effect type="TechStatus" status="obtainable">JesuitUdasiAllies</effect>
+      <effect type="TechStatus" status="obtainable">JesuitShaolinAllies</effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="JesuitMissionTravois" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="JesuitAsianMission" relativity="Absolute">
+        <target type="ProtoUnit">JesuitMissionTravois</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">JesuitAsianMission</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="InquisitorAlliesUpgradeShadow" type="Normal">
+    <dbid>105602</dbid>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="Data" amount="1.60" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">NatMercInquisitor</target>
+      </effect>
+      <effect type="Data" amount="1.60" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">NatMercInquisitor</target>
+      </effect>
+      <effect type="SetName" proto="NatMercInquisitor" culture="none" newname="606543">
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsPortugueseUnitsCombat" type="Normal">
+    <dbid>105603</dbid>
+    <displaynameid>606549</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsPortugueseUnitsCombat.png</icon>
+    <rollovertextid>606550</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">OrganGun</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">OrganGun</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ConquistadorCannoneer</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ConquistadorCannoneer</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">Cacadore</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Cacadore</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsPortugueseUnitsDamage" type="Normal">
+    <dbid>105604</dbid>
+    <displaynameid>606551</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsPortugueseUnitsDamage.png</icon>
+    <rollovertextid>606552</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">OrganGun</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ConquistadorCannoneer</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">Cacadore</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsPortugueseUnitsHitpoints" type="Normal">
+    <dbid>105605</dbid>
+    <displaynameid>606553</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsPortugueseUnitsHitpoints.png</icon>
+    <rollovertextid>606554</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">OrganGun</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ConquistadorCannoneer</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Cacadore</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsSpanishUnitsCombat" type="Normal">
+    <dbid>105606</dbid>
+    <displaynameid>606555</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsSpanishUnitsCombat.png</icon>
+    <rollovertextid>606556</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitSwordsman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitSwordsman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitMusketeer</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitMusketeer</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">Lancer</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Lancer</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsSpanishUnitsDamage" type="Normal">
+    <dbid>105607</dbid>
+    <displaynameid>606557</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsSpanishUnitsDamage.png</icon>
+    <rollovertextid>606558</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitSwordsman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitMusketeer</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+        <target type="ProtoUnit">Lancer</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsSpanishUnitsHitpoints" type="Normal">
+    <dbid>105608</dbid>
+    <displaynameid>606559</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsSpanishUnitsHitpoints.png</icon>
+    <rollovertextid>606560</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitSwordsman</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">JesuitMusketeer</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Conquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.075" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Lancer</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsZealots" type="Normal">
+    <dbid>105609</dbid>
+    <displaynameid>606561</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsZealots.png</icon>
+    <rollovertextid>606562</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="deSaloonInquisitor" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttackHitpointRatio" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">deSaloonInquisitor</target>
+      </effect>
+      <effect type="Data" action="CoverHandAttackHitpointRatio" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">deSaloonInquisitor</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">deSaloonInquisitor</target>
+      </effect>
+      <effect type="Data" action="CoverHandAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">deSaloonInquisitor</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttackHitpointRatio" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">NatMercInquisitor</target>
+      </effect>
+      <effect type="Data" action="CoverHandAttackHitpointRatio" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">NatMercInquisitor</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">NatMercInquisitor</target>
+      </effect>
+      <effect type="Data" action="CoverHandAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">NatMercInquisitor</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deSaloonInquisitor</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCJesuitsBucklerShields" type="Normal">
+    <dbid>105610</dbid>
+    <displaynameid>606563</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\JesuitsBucklerShields.png</icon>
+    <rollovertextid>606564</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.05" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" amount="1.15" subtype="MaximumVelocity" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+	  <effect type="Data" action="DefendHandAttack" amount="0.85" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="0.85" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" action="HandAttack" amount="0.85" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" action="GuardianAttack" amount="0.85" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="Data" action="CoverHandAttack" amount="0.85" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
   <tech name="ColonializePirates" type="Normal">
     <dbid>4000000</dbid>
     <status>UNOBTAINABLE</status>
@@ -82638,6 +83280,8 @@
     <flag>Shadow</flag>
     <effects>
       <effect type="TechStatus" status="active">Industrialize</effect>
+      <effect type="TechStatus" status="active">GuardLancers</effect>
+      <effect type="TechStatus" status="active">GuardCacadores</effect>
     </effects>
   </tech>
   <tech name="ImperializeJesuits" type="Normal">
@@ -82647,6 +83291,8 @@
     <flag>Shadow</flag>
     <effects>
       <effect type="TechStatus" status="active">Imperialize</effect>
+      <effect type="TechStatus" status="active">ImperialGarrochistas</effect>
+      <effect type="TechStatus" status="active">ImperialCacadores</effect>
     </effects>
   </tech>
   <tech name="ColonializeCaribs" type="Normal">
@@ -85484,8 +86130,6 @@
     <effects>
 	  <effect mergeMode="add" type="SetName" proto="Plantation" civ="Portuguese" newname="600661">
       </effect>
-	  <effect mergeMode="add" type="SetName" proto="Plantation" civ="DEItalians" newname="600661">
-      </effect>
     </effects>
   </tech>
   <tech name="DEHCAmbuscade">
@@ -87304,6 +87948,8 @@
 	  <effect mergeMode="add" type="SetName" proto="NatHutsulWarrior" culture="none" newname="606421">
       </effect>
 	  <effect mergeMode="add" type="SetName" proto="NatMercHutsulWarrior" culture="none" newname="606421">
+      </effect>
+	  <effect mergeMode="add" type="SetName" proto="NatMercInquisitor" culture="none" newname="606544">
       </effect>
     </effects>
   </tech>

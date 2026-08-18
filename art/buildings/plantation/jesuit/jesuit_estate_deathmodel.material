@@ -1,0 +1,52 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\jesuit\textures\Jesuit_Estate_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\jesuit\textures\Jesuit_Estate_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\jesuit\textures\Jesuit_Estate_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\plantation\jesuit\textures\Jesuit_Estate_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\east\age2\textures\vines_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\east\age2\textures\vines_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\east\age2\textures\vines_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\home_city_props\Props_Additional\Generic_props\Atlas\generic_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

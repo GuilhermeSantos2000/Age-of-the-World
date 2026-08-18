@@ -1,6 +1,6 @@
 <material>
   <submaterial name="mata">
-    <materialdef name="default">
+    <materialdef name="default_doublesided">
     </materialdef>
     <parameters>
       <texture name="BaseColor" override="buildings/jesuit_visita/textures/jesuit_church_02_matA_BaseColor">

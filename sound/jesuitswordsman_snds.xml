@@ -1,7 +1,7 @@
 <protounitsounddef>
   <protounit name="JesuitSwordsman">
     <soundtype name="Select">
-      <soundset name="SpanishRedoleroSelect">
+      <soundset name="SpanishCrossbowmanSelect">
       </soundset>
     </soundtype>
     <soundtype name="Grunt">
@@ -19,11 +19,11 @@
     <soundtype name="Acknowledge">
       <targetlogic>
         <choice name="default">
-          <soundset name="SpanishRedoleroAcknowledge">
+          <soundset name="SpanishCrossbowmanAcknowledge">
           </soundset>
         </choice>
         <choice name="enemy">
-          <soundset name="SpanishRedoleroAttack">
+          <soundset name="SpanishCrossbowmanAttack">
           </soundset>
         </choice>
         <choice name="build">

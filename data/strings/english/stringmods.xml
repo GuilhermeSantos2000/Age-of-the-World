@@ -626,7 +626,7 @@
     <string _locid="599790">Fast moving Mayan soldier that throws hornet nests at enemies to deal damage over time. Good against light infantry, cavalry and buildings.</string>
     <string _locid="599791">Mayan fire propelled ballista that shoots flaming arrows. Better against infantry and artillery than buildings.</string>
     <string _locid="599792">Infinite source of Coin. Limited to 10 gatherers.</string>
-	<string _locid="599808">Armored cannoneer who fires a heavy musket inflicting siege damage.</string>
+	<string _locid="599808">Armored cannoneer skirmisher who fires a heavy musket inflicting area damage. Good against infantry and sieging buildings from range.</string>
 	<string _locid="599809">A cleric tasked with protecting the Jesuit monasteries that can be recruited to join the fray. Strong melee attack.</string>
 	<string _locid="599810">A Jesuit woman that has armed herself to defend her faith. Has a strong ranged attack.</string>
 	<string _locid="599811">Trains and upgrades all the Jesuit military units.</string>
@@ -675,7 +675,7 @@
     <string _locid="599887" symbol="cStringCivRolloverMoroccans">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; African\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nArgan Plantations can switch between Wood and Influence gathering.\n&lt;color=1.0, 1.0, 0.0&gt;Age-Up Alliances:&lt;/color&gt; (each grant extra bonuses)\n • Two new technologies at the Argan Plantation\n • Units/Builders at the Palace or Town Center\n&lt;color=1.0, 1.0, 0.0&gt;Unique Resource:&lt;/color&gt;\nInfluence is a powerful resource spent primarily on Native Warriors and Upgrades. All unlocked features cost Influence. Generate it by gathering it from Argan Plantations, building Trading Posts and by controlling large herds of Livestock.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nBerber Archer, Berber Spearman, Zouave, Riffian Amazigh, Tuareg Cameleer, Zenata Rider, Jebala Arsonist, Camel Grenadier.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Buildings:&lt;/color&gt;\nGharb Plains Farmstead, Argan Plantation, Salt Mine, Mosque.\n\nThe Kingdom of Morocco is the most westerly of the North African countries known as the Maghreb. The traditional domain of indigenous peoples now collectively known as Berbers, Morocco has been subject to extensive migration and has long been the location of urban communities that were originally settled by peoples from outside the region.</string>
     <string _locid="599888" symbol="cStringCultureMoroccan">Moroccan</string>
 	<string _locid="599889">Marrakech</string>
-	<string _locid="599890">Conquistador Cannoneer</string>
+	<string _locid="599890">Artilheiro</string>
 	<string _locid="599891">Mighty Sentry Post</string>
 	<string _locid="599892">Strong Sentry Post</string>
 	<string _locid="599893">Villagers gather Food from Crop Huts faster</string>
@@ -754,7 +754,7 @@
 	<string _locid="599971">Explorer</string>
 	<string _locid="599972">The blessed woman who serves as an Explorer for the Jesuits.</string>
         <string _locid="599973" symbol="cStringCivNameJesuits">Jesuits</string>
-        <string _locid="599974" symbol="cStringCivRolloverJesuits">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Religious-Military Order\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nJesuits can't gather Gold directly. Instead, they generate from tithe collections in their churches and by gathering from Estates that are available from the Colonial Age. They also receive a Mission Establisher with their Age Ups which allows them to ally with a tribe and gain access to their warriors and technologies.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nTown Patrolman, God's Marine, Conquistador, Consquistador Cannoneer, Organ Gun, Jesuit Priest, Piquete, Bocafuego, Honraent, Huron Mantlet, Captured Mortar, Chichimécatl, Zacateca Rider, Algonquin Tomahawk, Anishinabe Club Runner.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nVisita, Jesuit Church, College, Conquistador Cantonment, Chichimeca Mission, Guarani Mission, Huron Mission, Algonquin Mission.\n\nThe Jesuits, also know as the Society of Jesus, are a religious order of the Catholic Church. The society is engaged in evangelization and apostolic ministry in 112 nations. Jesuits work in education, research, and cultural pursuits. Jesuits also give retreats, minister in hospitals and parishes, sponsor direct social ministries, and promote ecumenical dialogue.</string>
+        <string _locid="599974" symbol="cStringCivRolloverJesuits">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Religious-Military Order\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nJesuits can't gather Gold directly. Instead, they generate from tithe collections in their churches and by gathering from Estates that are available from the Colonial Age. They also receive a Mission Establisher with their Age Ups which allows them to ally with a tribe and gain access to their warriors and technologies.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nHidalgo, Ballestero, Conquistador, Artilheiro, Organ Gun, Jesuit Priest, Piquete, Bocafuego, Honraent, Huron Mantlet, Captured Mortar, Chichimécatl, Zacateca Rider, Algonquin Tomahawk, Anishinabe Club Runner.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nVisita, Jesuit Church, College, Conquistador Cantonment, Chichimeca Mission, Guarani Mission, Huron Mission, Algonquin Mission.\n\nThe Jesuits, also know as the Society of Jesus, are a religious order of the Catholic Church. The society is engaged in evangelization and apostolic ministry in 112 nations. Jesuits work in education, research, and cultural pursuits. Jesuits also give retreats, minister in hospitals and parishes, sponsor direct social ministries, and promote ecumenical dialogue.</string>
         <string _locid="599975" symbol="cStringCulturePirates">Pirates</string>
         <string _locid="599976">Builds a Sown Grove.</string>
         <string _locid="599977">Builds a Sown Grove to serve as an infinite source of Wood.</string>
@@ -802,9 +802,9 @@
         <string _locid="600026">Settler</string>
 		<string _locid="600027">The Falcon Tamer sics his falcon on an enemy dealing damaga that ignores their armor and reveals them for a few seconds.</string>
         <string _locid="600035">Conquistador Cantonment</string>
-		<string _locid="600036">Town Patrolman</string>
-		<string _locid="600037">God's Marine</string>
-		<string _locid="600038">Heavy musketeer with a relatively short ranged attack but a lot of hitpoints.</string>
+		<string _locid="600036">Hidalgo</string>
+		<string _locid="600037">Ballestero</string>
+		<string _locid="600038">Heavy conquistador crossbowman. Weak at melee but good melee armor.</string>
 		<string _locid="600042">Horse Bombard</string>
 		<string _locid="600043">Increases the Gold generation of Jesuit Churches.</string>
 		<string _locid="600044">Public Sermons</string>
@@ -1977,18 +1977,18 @@
 		<string _locid="601263">Righteous Conquistador</string>
 		<string _locid="601264">Holy Conquistador</string>
 		<string _locid="601265">Conquistador attack and hitpoints increased.</string>
-		<string _locid="601266">Blessed Town Patrolman</string>
-		<string _locid="601267">Righteous Town Patrolman</string>
-		<string _locid="601268">Holy Town Patrolman</string>
-		<string _locid="601269">Town Patrolman attack and hitpoints increased.</string>
-		<string _locid="601270">Blessed God's Marine</string>
-		<string _locid="601271">Righteous God's Marine</string>
-		<string _locid="601272">Holy God's Marine</string>
-		<string _locid="601273">God's Marine attack and hitpoints increased.</string>
-		<string _locid="601282">Blessed Conquistador Cannoneer</string>
-		<string _locid="601283">Righteous Conquistador Cannoneer</string>
-		<string _locid="601284">Holy Conquistador Cannoneer</string>
-		<string _locid="601285">Conquistador Cannoneer attack and hitpoints increased.</string>
+		<string _locid="601266">Blessed Hidalgo</string>
+		<string _locid="601267">Righteous Hidalgo</string>
+		<string _locid="601268">Holy Hidalgo</string>
+		<string _locid="601269">Hidalgo attack and hitpoints increased.</string>
+		<string _locid="601270">Blessed Ballestero</string>
+		<string _locid="601271">Righteous Ballestero</string>
+		<string _locid="601272">Holy Ballestero</string>
+		<string _locid="601273">Ballestero attack and hitpoints increased.</string>
+		<string _locid="601282">Blessed Artilheiro</string>
+		<string _locid="601283">Righteous Artilheiro</string>
+		<string _locid="601284">Holy Artilheiro</string>
+		<string _locid="601285">Artilheiro attack and hitpoints increased.</string>
 		<string _locid="601286">Plumed Archer</string>
 		<string _locid="601287">Long-ranged Mayan elite infantry that fires flaming arrows. Good against artillery and buildings.</string>
 		<string _locid="601288">Loot The Dead</string>
@@ -2024,7 +2024,7 @@
 		<string _locid="601318">Ships a Jesuit hero priest that can't die and functions as a normal priest.</string>
 		<string _locid="601319">Jesuit Expansion</string>
 		<string _locid="601320">Allows the construction of one more Jesuit Church. This card can be sent TWICE.</string>
-		<string _locid="601321">Pacifism</string>
+		<string _locid="601321">Holy Land</string>
 		<string _locid="601322">Gives Jesuit Churches an aura that reduces nearby enemies' attack.</string>
 		<string _locid="601323">Divine Inspiration</string>
 		<string _locid="601324">Gives Jesuit Churches an aura that increases nearby villagers' gather rates.</string>
@@ -2032,25 +2032,25 @@
 		<string _locid="601326">Reduces the cost of Mercenary and Ally cards.</string>
 		<string _locid="601327">Reduces nearby enemies' attack.</string>
 		<string _locid="601328">Increases nearby villagers' gather rates.</string>
-		<string _locid="601329">2 Conquistadors</string>
-		<string _locid="601330">3 Conquistadors</string>
-		<string _locid="601331">6 Conquistadors</string>
-		<string _locid="601334">6 God's Marines</string>
-		<string _locid="601335">9 God's Marines</string>
-		<string _locid="601336">8 God's Marines</string>
-		<string _locid="601337">16 God's Marines</string>
-		<string _locid="601338">6 Town Patrolmen</string>
-		<string _locid="601339">9 Town Patrolmen</string>
-		<string _locid="601340">8 Town Patrolmen</string>
-		<string _locid="601341">15 Town Patrolmen</string>
-		<string _locid="601348">Hire 3 Fusiliers</string>
-		<string _locid="601349">Hire 5 Fusiliers</string>
-		<string _locid="601350">Hire 10 Fusiliers</string>
+		<string _locid="601329">4 Conquistadores</string>
+		<string _locid="601330">6 Conquistadores</string>
+		<string _locid="601331">5 Conquistadores</string>
+		<string _locid="601334">6 Ballesteros</string>
+		<string _locid="601335">9 Ballesteros</string>
+		<string _locid="601336">8 Ballesteros</string>
+		<string _locid="601337">16 Ballesteros</string>
+		<string _locid="601338">6 Hidalgos</string>
+		<string _locid="601339">9 Hidalgos</string>
+		<string _locid="601340">8 Hidalgos</string>
+		<string _locid="601341">15 Hidalgos</string>
+		<string _locid="601348">8 Conquistadores</string>
+		<string _locid="601349">7 Artilheiros</string>
+		<string _locid="601350">9 Artilheiros</string>
 		<string _locid="601351">Hire 9 Plague Doctors</string>
 		<string _locid="601352">Hire 13 Plague Doctors</string>
 		<string _locid="601353">Hire 22 Plague Doctors</string>
-		<string _locid="601354">5 Conquistador Cannoneer</string>
-		<string _locid="601355">7 Conquistador Cannoneer</string>
+		<string _locid="601354">8 Artilheiros</string>
+		<string _locid="601355">12 Artilheiros</string>
 		<string _locid="601356">The Holy Trinity Church</string>
 		<string _locid="601357">The Conquistador Headquarters</string>
 		<string _locid="601358">The College</string>
@@ -3330,15 +3330,15 @@
 		<string _locid="602638">Sends warriors depending on which Mission you built in the Fortress Age\n Huron: 5 Honraents and 5 Huron Mantlets\n Algonquin: 5 Algonquin Tomahawks and 5 Anishinabe Club Runners\n Chichimeca: 6 Chichimécatls and 4 Zacateca Riders\n Guarani: 5 Piquetes and 4 Bocafuegos</string>
         <string _locid="602639">Industrial Age Mission Warriors</string>
 		<string _locid="602640">Sends warriors depending on which Mission you built in the Industrial Age\n Huron: 5 Honraents, 5 Huron Mantlets and 2 Captured Mortars\n Algonquin: 9 Algonquin Tomahawks and 9 Anishinabe Club Runners\n Chichimeca: 9 Chichimécatls and 6 Zacateca Riders\n Guarani: 6 Piquetes and 6 Bocafuegos</string>
-		<string _locid="602641">12 Shaolin Mission Allies</string>
-		<string _locid="602642">19 Shaolin Mission Allies</string>
-		<string _locid="602643">23 Shaolin Mission Allies</string>
-		<string _locid="602644">12 Zen Mission Allies</string>
-		<string _locid="602645">19 Zen Mission Allies</string>
-		<string _locid="602646">23 Zen Mission Allies</string>
-		<string _locid="602647">15 Udasi Mission Allies</string>
-		<string _locid="602648">14 Udasi Mission Allies</string>
-		<string _locid="602649">A Jesuit man carrying a torch and a pitchfork that keeps watch on the Mission village at night. Good against Cavalry.</string>
+		<string _locid="602641">12 Inquisitor Allies</string>
+		<string _locid="602642">19 Inquisitor Allies</string>
+		<string _locid="602643">23 Inquisitor Allies</string>
+		<string _locid="602644">14 Artilheiros</string>
+		<string _locid="602645">Heavy Cuirass</string>
+		<string _locid="602646">Caballeros De Cuera</string>
+		<string _locid="602647">Donatary Captains</string>
+		<string _locid="602648">God's Marines</string>
+		<string _locid="602649">Heavy conquistador infantry equipped with an halberd. Good against Cavalry.</string>
 		<string _locid="602650">Hunt Attack</string>
         <string _locid="602651" symbol="cStringCultureCowboys">Cowboys</string>
 		<string _locid="602652" symbol="cStringCivNameCowboys">The Cowboys</string>
@@ -7203,6 +7203,48 @@
 		<string _locid="606520">You remain behind while Bacatá moves forward.</string>
 		<string _locid="606521">You grow in strength quickly. We shall not allow you to surpass us.</string>
 		<string _locid="606522">You have profaned the heart of our land. Our warriors will not forget this.</string>
+		<string _locid="606523">Pack up the Travelling Circus back to a Vardo.</string>
+		<string _locid="606524">7 Turkeys + 1 Homestead Wagon</string>
+		<string _locid="606525">15 Turkeys + 1 Homestead Wagon</string>
+		<string _locid="606526">20 Turkeys</string>
+		<string _locid="606527">TEAM 2 Jesuit Priests</string>
+		<string _locid="606528">4 Jesuit Priests</string>
+		<string _locid="606529">TEAM gets 2 free Surgeons.</string>
+		<string _locid="606530">Medical Colleges</string>
+		<string _locid="606531">Allows Jesuit Priests to build Field Hospitals. Increases the amount Jesuit Priests can heal.</string>
+		<string _locid="606532">Asian Missions</string>
+		<string _locid="606533">Ships 1 Mission Travois capable of building an Asian Mission that enables you to choose an Asian Ally. The chosen ally will allow you to recruit their units at the Asian Mission and research some of their unique upgrades at the College.\n • You may only pick ONE ally</string>
+        <string _locid="606534">Asian Mission</string>
+        <string _locid="606535">Allows you to select an asian ally. Their techs also become available at the College.</string>
+		<string _locid="606536">Zen Allies</string>
+		<string _locid="606537">Form an Alliance with the Zen\n • You may only pick ONE ally</string>
+		<string _locid="606538">Udasi Allies</string>
+		<string _locid="606539">Form an Alliance with the Udasi\n • You may only pick ONE ally</string>
+		<string _locid="606540">Shaolin Allies</string>
+		<string _locid="606541">Form an Alliance with the Shaolin\n • You may only pick ONE ally</string>
+		<string _locid="606542">NAT Merc Inquisitor</string>
+        <string _locid="606543">Righteous Inquisitor</string>
+        <string _locid="606544">Holy Inquisitor</string>
+        <string _locid="606545">Infantry and Cavalry gain armor at the expense of their movement speed.</string>
+        <string _locid="606546">Ships 8 Spanish Lancers that upgrade automatically.</string>
+        <string _locid="606547">Ships 12 Portuguese Caçadores that upgrade automatically.</string>
+        <string _locid="606548">Jesuit units deal more damage near Jesuit Priests.</string>
+        <string _locid="606549">Portuguese Units Combat</string>
+        <string _locid="606550">Portuguese units attack and hitpoints increased</string>
+        <string _locid="606551">Portuguese Units Damage</string>
+        <string _locid="606552">Portuguese units attack increased</string>
+        <string _locid="606553">Portuguese Units Hitpoints</string>
+        <string _locid="606554">Portuguese units hitpoints increased</string>
+        <string _locid="606555">Spanish Units Combat</string>
+        <string _locid="606556">Spanish units attack and hitpoints increased</string>
+        <string _locid="606557">Spanish Units Damage</string>
+        <string _locid="606558">Spanish units attack increased</string>
+        <string _locid="606559">Spanish Units Hitpoints</string>
+        <string _locid="606560">Spanish units hitpoints increased</string>
+        <string _locid="606561">Zealots</string>
+        <string _locid="606562">Ships a number of Inquisitors and allows their hand attacks to become faster as they lose hitpoints.</string>
+        <string _locid="606563">Buckler Shields</string>
+        <string _locid="606564">Hand infantry units receive a small boost to their hitpoints and larger boosts to their attack speed and movement speed.</string>
 	
     <string _locid="41865" symbol="cStringdeBagpiperFrighten">Pipes of Death</string>	
     <string _locid="130916">Claymore Chop</string>

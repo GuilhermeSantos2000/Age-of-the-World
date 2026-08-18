@@ -1,0 +1,74 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="math">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_damage_grape_02_export\bark_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_damage_grape_02_export\bark_normal">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mati">
+    <materialdef name="speedtree\nonspeedtree_subsurface">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\tree_damage_grape_02_export\tree_damage_grape_02_color">
+      </texture>
+      <texture name="Normals" override="terrain\trees\tree_damage_grape_02_export\tree_damage_grape_02_normal">
+      </texture>
+      <texture name="Masks" override="terrain\trees\tree_madrone_a_export\tree_madrone_a_masks">
+      </texture>
+      <texture name="SubSurface" override="terrain\trees\tree_damage_grape_02_export\tree_damage_grape_02_ss">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="maty">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

@@ -1,0 +1,4 @@
+<statemachine>
+  <startstate>Idle</startstate>
+  <state>Idle<anim weight="100">StoryTeller_StandingIdle</anim><event type="AnimLooped" count="1"></event></state>
+</statemachine>

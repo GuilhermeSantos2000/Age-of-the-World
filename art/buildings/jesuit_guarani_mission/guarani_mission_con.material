@@ -11,4 +11,16 @@
       </texture>
     </parameters>
   </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
 </material>

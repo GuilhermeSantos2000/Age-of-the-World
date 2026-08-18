@@ -1,6 +1,6 @@
 <material>
   <submaterial name="mata">
-    <materialdef name="default_doublesided_cutout">
+    <materialdef name="default_doublesided">
     </materialdef>
     <parameters>
       <texture name="BaseColor" override="buildings\jesuit_chichimeca_mission\textures\Jesuit_Chichimeca_Mission_matA_BaseColor">

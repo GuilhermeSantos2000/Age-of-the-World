@@ -13,4 +13,5 @@
   <unittype>AbstractRomaPeasant</unittype>
   <unittype>AbstractAnimalVillager</unittype>
   <unittype>AbstractFarmBoosterBuilding</unittype>
+  <unittype>AbstractJesuitUnit</unittype>
 </unittypesmods>

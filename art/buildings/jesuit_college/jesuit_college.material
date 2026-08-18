@@ -1,6 +1,6 @@
 <material>
   <submaterial name="mata">
-    <materialdef name="default">
+    <materialdef name="default_doublesided">
     </materialdef>
     <parameters>
       <texture name="BaseColor" override="buildings\jesuit_college\textures\jesuit_church_matA_BaseColor">
@@ -10,6 +10,32 @@
       <texture name="Masks" override="buildings\native_settlement\jesuit_church_01\textures\jesuit_church_matA_Masks">
       </texture>
       <texture name="Details" override="buildings\jesuit_college\textures\jesuit_church_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_masks">
+      </texture>
+      <texture name="Emissive" override="buildings\props_colony\lamp_b\textures\lamp_b_mata_emissive">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\native_settlement_accessories\textures\jesuit_acc_01_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\native_settlement_accessories\textures\jesuit_acc_01_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\native_settlement_accessories\textures\jesuit_acc_01_mata_Masks">
       </texture>
     </parameters>
   </submaterial>

@@ -1,0 +1,7 @@
+<statemachine>
+  <startstate>Mode1Idle</startstate>
+  <state>Mode1Idle<anim weight="100">PrayingAction</anim><event type="AnimLooped" count="1"><transition weight="75">Mode1Idle</transition><transition weight="25">Mode1To2</transition></event></state>
+  <state>Mode1To2<anim weight="100" loop="0">PrayingIdle</anim><event type="AnimLooped" count="1"><transition weight="100">Mode2Idle</transition></event></state>
+  <state>Mode2Idle<anim weight="100">PrayingLooking</anim><event type="AnimLooped" count="1"><transition weight="75">Mode2Idle</transition><transition weight="25">Mode2To1</transition></event></state>
+  <state>Mode2To1<anim weight="100" loop="0">PrayingIdle</anim><event type="AnimLooped" count="1"><transition weight="100">Mode1Idle</transition></event></state>
+</statemachine>

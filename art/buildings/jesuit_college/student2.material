@@ -1,9 +1,9 @@
 <material>
   <submaterial name="mata">
-    <materialdef name="default_doublesided_cutout">
+    <materialdef name="default_cutout">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="buildings\jesuit_estate\textures\Invisible_matA_BaseColor">
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
       </texture>
     </parameters>
   </submaterial>

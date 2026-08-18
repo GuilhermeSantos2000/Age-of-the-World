@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\mercenaries\cannoneer\textures\arquebus_matB_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\cannoneer\textures\arquebus_matB_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\cannoneer\textures\arquebus_matB_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\conquistador_cannoneer\textures\conquistador_cannoneer_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\cannoneer\textures\cannoneer_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\cannoneer\textures\cannoneer_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\conquistador_cannoneer\textures\conquistador_cannoneer_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

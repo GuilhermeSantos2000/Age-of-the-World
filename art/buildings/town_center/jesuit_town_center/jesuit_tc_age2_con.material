@@ -1,13 +1,25 @@
 <material>
   <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\jesuit_town_center\textures\jesuit_tc_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\jesuit_town_center\textures\jesuit_tc_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\jesuit_town_center\textures\jesuit_tc_age2_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
     <materialdef name="default_doublesided_cutout">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="buildings\jesuit_cantonment\textures\Jesuit_Cantonment_Con_matA_BaseColor">
+      <texture name="BaseColor" override="textures\construction\med_tc_age3_con\med_tc_age3_con_BaseColor">
       </texture>
-      <texture name="Normals" override="buildings\jesuit_cantonment\textures\Jesuit_Cantonment_Con_matA_Normals">
+      <texture name="Normals" override="textures\construction\med_tc_age3_con\med_tc_age3_con_Normals">
       </texture>
-      <texture name="Masks" override="buildings\jesuit_cantonment\textures\Jesuit_Cantonment_matA_Masks">
+      <texture name="Masks" override="textures\construction\med_tc_age3_con\med_tc_age3_con_Masks">
       </texture>
     </parameters>
   </submaterial>
