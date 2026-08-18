@@ -7,7 +7,7 @@
       </texture>
       <texture name="Normals" override="buildings/native_settlement/jesuit_church_03/textures/jesuit_church_03_matA_Normals">
       </texture>
-      <texture name="Masks" override="buildings/plantantion\jesuit/textures/Jesuit_Estate_matA_Masks">
+      <texture name="Masks" override="buildings/plantation\jesuit/textures/Jesuit_Estate_matA_Masks">
       </texture>
       <texture name="Details" override="buildings/jesuit_house/textures/jesuit_church_03_matA_Details">
       </texture>
