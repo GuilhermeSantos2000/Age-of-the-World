@@ -10574,7 +10574,7 @@
     <protoaction>
       <name>DefendRangedAttack</name>
       <damage>17.000000</damage>
-      <damagetype>Siege</damagetype>
+      <damagetype>Ranged</damagetype>
       <minrange>2.000000</minrange>
       <maxrange>18.000000</maxrange>
       <rof>3.000000</rof>
@@ -10610,7 +10610,7 @@
     <protoaction>
       <name>StaggerRangedAttack</name>
       <damage>17.000000</damage>
-      <damagetype>Siege</damagetype>
+      <damagetype>Ranged</damagetype>
       <minrange>2.000000</minrange>
       <maxrange>18.000000</maxrange>
       <rof>3.000000</rof>
@@ -10635,7 +10635,7 @@
     <protoaction>
       <name>VolleyRangedAttack</name>
       <damage>17.000000</damage>
-      <damagetype>Siege</damagetype>
+      <damagetype>Ranged</damagetype>
       <minrange>2.000000</minrange>
       <maxrange>18.000000</maxrange>
       <rof>3.000000</rof>
