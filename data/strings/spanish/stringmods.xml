@@ -626,7 +626,7 @@
     <string _locid="599790">Guerrero maya que se mueve rápidamente y arroja nidos de avispas a los enemigos que causan daño con el tiempo. Eficaz contra infantería ligera, caballería y edificios.</string>
     <string _locid="599791">Balista maya impulsada por fuego que dispara flechas llameantes. Mejor contra infantería y artillería que contra edificios.</string>
     <string _locid="599792">Fuente infinita de monedas. Limitado a 10 recolectores.</string>
-	<string _locid="599808">Artillero acorazado que dispara un mosquete pesado que inflige daño de asedio.</string>
+	<string _locid="599808">Escaramuzador artillero acorazado que dispara un mosquete pesado que inflige daño de área. Efectivo contra la infantería y los edificios.</string>
 	<string _locid="599809">Un clérigo encargado de proteger los monasterios jesuitas que puede ser reclutado para unirse a la refriega. Fuerte ataque cuerpo a cuerpo.</string>
 	<string _locid="599810">Una mujer jesuita que se ha armado para defender su fe. Tiene un fuerte ataque a distancia.</string>
 	<string _locid="599811">Entrena y mejora todas las unidades militares jesuitas.</string>
@@ -675,7 +675,7 @@
     <string _locid="599887" symbol="cStringCivRolloverMoroccans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; africana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos marroquíes obtienen influencia de la plantación de argán que puede cambiar entre recolectar madera o influencia. La granja de Gharb combina las funciones del mercado ganadero africano y una granja.\n&lt;color=1.0, 1.0, 0.0&gt;Alianzas:&lt;/color&gt; (cada una otorga bonificaciones adicionales)\n • Dos nuevas tecnologías en la plantación de argán\n • Unidades/Constructores en el palacio o centro urbano\n&lt;color=1.0, 1.0, 0.0&gt;Recurso único:&lt;/color&gt;\nLa influencia es un recurso poderoso que se gasta principalmente en guerreros nativos y mejoras. Todas las funciones desbloqueadas cuestan influencia. Generalo recogiéndolo de las plantaciones de argán, construyendo puestos comerciales y controlando grandes rebaños de ganado.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nArquero bereber, lancero bereber, zuavo, rifeño amazigh, jinete a camello tuareg, jinete de zenata, incendiario jebala, granadero a camello.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nGranja de las llanuras de Gharb, plantación de argán.\n\nEl Reino de Marruecos es el más occidental de los países del norte de África conocidos como Magreb. Marruecos, dominio tradicional de los pueblos indígenas ahora conocidos colectivamente como bereberes, ha estado sujeto a una extensa migración y durante mucho tiempo ha sido el lugar de comunidades urbanas que originalmente fueron asentadas por pueblos de fuera de la región.</string>
     <string _locid="599888" symbol="cStringCultureMoroccan">Marroquí</string>
 	<string _locid="599889">Marrakesh</string>
-	<string _locid="599890">Cañonero conquistador</string>
+	<string _locid="599890">Artilheiro</string>
 	<string _locid="599891">Puesto de centinela poderoso</string>
 	<string _locid="599892">Puesto de centinela fuerte</string>
 	<string _locid="599893">Los aldeanos recolectan alimentos de las chozas de cultivo más rápido</string>
@@ -754,7 +754,7 @@
 	<string _locid="599971">Explorador</string>
 	<string _locid="599972">La bendita mujer que sirve de exploradora a los jesuitas.</string>
         <string _locid="599973" symbol="cStringCivNameJesuits">Jesuitas</string>
-        <string _locid="599974" symbol="cStringCivRolloverJesuits">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; orden religiosa\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nLos jesuitas no pueden recolectar oro directamente. En cambio, generan a partir de las colectas de diezmos en sus iglesias y de las fincas. Reciben constructores de misiones al avanzar de edad para aliarse con tribus nativas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPatrullero de la ciudad, marine de Dios, conquistador, cañonero conquistador, cañón de salvas, sacerdote jesuita, piquete, bocafuego, honraent, asediador hurón, chichimécatl, jinete zacateca, tomahawk algonquino, corredor apaleador anishinabe.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLa plaza de la ciudad es donde los colonos y los sacerdotes asisten a los sermones para generar oro, la iglesia jesuita genera oro y capacita a los sacerdotes jesuitas, puede generar oro más rápido que los colonos en la plaza del pueblo, la sala de banquetes es el corral de ganado jesuita que entrena pavos.\n\nLos jesuitas, también conocidos como la Compañía de Jesús, son una orden religiosa de la iglesia católica. La sociedad está comprometida con la evangelización y el ministerio apostólico en 112 naciones. Los jesuitas trabajan en educación, investigación y actividades culturales. Los jesuitas también ofrecen retiros, ministran en hospitales y parroquias, patrocinan ministerios sociales directos y promueven el diálogo ecuménico.</string>
+        <string _locid="599974" symbol="cStringCivRolloverJesuits">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; orden religiosa\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nLos jesuitas no pueden recolectar oro directamente. En cambio, generan a partir de las colectas de diezmos en sus iglesias y de las fincas. Reciben constructores de misiones al avanzar de edad para aliarse con tribus nativas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nHidalgo, bestreiro, conquistador, artilheiro, cañón de salvas, sacerdote jesuita, piquete, bocafuego, honraent, asediador hurón, chichimécatl, jinete zacateca, tomahawk algonquino, corredor apaleador anishinabe.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLa plaza de la ciudad es donde los colonos y los sacerdotes asisten a los sermones para generar oro, la iglesia jesuita genera oro y capacita a los sacerdotes jesuitas, puede generar oro más rápido que los colonos en la plaza del pueblo, la sala de banquetes es el corral de ganado jesuita que entrena pavos.\n\nLos jesuitas, también conocidos como la Compañía de Jesús, son una orden religiosa de la iglesia católica. La sociedad está comprometida con la evangelización y el ministerio apostólico en 112 naciones. Los jesuitas trabajan en educación, investigación y actividades culturales. Los jesuitas también ofrecen retiros, ministran en hospitales y parroquias, patrocinan ministerios sociales directos y promueven el diálogo ecuménico.</string>
         <string _locid="599975" symbol="cStringCulturePirates">Piratas</string>
         <string _locid="599976">Construye un sembradío de árboles.</string>
         <string _locid="599977">Construye un sembradío de árboles para que sirva como fuente infinita de madera.</string>
@@ -802,9 +802,9 @@
         <string _locid="600026">Colono</string>
 		    <string _locid="600027">El domador de halcones lanza su halcón hacia un enemigo, le inflige un daño que ignora su armadura y lo revela durante unos segundos.</string>
         <string _locid="600035">Acantonamiento del conquistador</string>
-		<string _locid="600036">Patrullero de la ciudad</string>
-		<string _locid="600037">Marine de Dios</string>
-		<string _locid="600038">Mosquetero pesado con un ataque de alcance relativamente corto pero muchos puntos de resistencia.</string>
+		<string _locid="600036">Hidalgo</string>
+		<string _locid="600037">Bestreiro</string>
+		<string _locid="600038">Ballestero pesado conquistador con buena armadura cuerpo a cuerpo.</string>
 		<string _locid="600042">Bombarda a caballo</string>
 		<string _locid="600043">Incrementa la generación oro de las iglesias jesuitas.</string>
 		<string _locid="600044">Sermones públicos</string>
@@ -1977,18 +1977,18 @@
 		<string _locid="601263">Conquistador elegido</string>
 		<string _locid="601264">Conquistador sagrado</string>
 		<string _locid="601265">Aumenta el ataque y los puntos de resistencia del conquistador.</string>
-		<string _locid="601266">Patrullero de la ciudad bendecido</string>
-		<string _locid="601267">Patrullero de la ciudad elegido</string>
-		<string _locid="601268">Patrullero de la ciudad sagrado</string>
-		<string _locid="601269">Aumenta el ataque y los puntos de resistencia del patrullero de la ciudad.</string>
-		<string _locid="601270">Marine de Dios bendecido</string>
-		<string _locid="601271">Marine de Dios elegido</string>
-		<string _locid="601272">Marine de Dios sagrado</string>
-		<string _locid="601273">Aumenta el ataque y los puntos de resistencia de los marines de Dios.</string>
-		<string _locid="601282">Cañonero conquistador bendecido</string>
-		<string _locid="601283">Cañonero conquistador elegido</string>
-		<string _locid="601284">Cañonero conquistador sagrado</string>
-		<string _locid="601285">Aumenta el ataque y los puntos de resistencia del cañonero conquistador.</string>
+		<string _locid="601266">Hidalgo bendecido</string>
+		<string _locid="601267">Hidalgo elegido</string>
+		<string _locid="601268">Hidalgo sagrado</string>
+		<string _locid="601269">Aumenta el ataque y los puntos de resistencia del hidalgo.</string>
+		<string _locid="601270">Bestreiro bendecido</string>
+		<string _locid="601271">Bestreiro elegido</string>
+		<string _locid="601272">Bestreiro sagrado</string>
+		<string _locid="601273">Aumenta el ataque y los puntos de resistencia de los bestreiros.</string>
+		<string _locid="601282">Artilheiro bendecido</string>
+		<string _locid="601283">Artilheiro elegido</string>
+		<string _locid="601284">Artilheiro sagrado</string>
+		<string _locid="601285">Aumenta el ataque y los puntos de resistencia del artilheiro.</string>
 		<string _locid="601286">Arquero emplumado</string>
 		<string _locid="601287">Infantería de élite maya de largo alcance que dispara flechas llameantes. Eficaz contra artillería y edificios.</string>
 		<string _locid="601288">Saquear a los muertos</string>
@@ -2024,7 +2024,7 @@
 		<string _locid="601318">Envía un sacerdote héroe jesuita que no puede morir y funciona como un sacerdote normal.</string>
 		<string _locid="601319">Expansión jesuita</string>
 		<string _locid="601320">Permite la construcción de una iglesia jesuita más. Esta carta se puede enviar DOS VECES.</string>
-		<string _locid="601321">Pacifismo</string>
+		<string _locid="601321">Tierra sagrada</string>
 		<string _locid="601322">Otorga a las iglesias jesuitas un aura que reduce el ataque de los enemigos cercanos.</string>
 		<string _locid="601323">Inspiración divina</string>
 		<string _locid="601324">Da a las iglesias jesuitas un aura que aumenta las tasas de recolección de los aldeanos cercanos.</string>
@@ -2032,25 +2032,25 @@
 		<string _locid="601326">Reduce el coste de las cartas de mercenarios y aliados.</string>
 		<string _locid="601327">Reduce el ataque de los enemigos cercanos.</string>
 		<string _locid="601328">Aumenta las tasas de recolección de los aldeanos cercanos.</string>
-		<string _locid="601329">2 conquistadores</string>
-		<string _locid="601330">3 conquistadores</string>
-		<string _locid="601331">6 conquistadores</string>
-		<string _locid="601334">6 marines de Dios</string>
-		<string _locid="601335">9 marines de Dios</string>
-		<string _locid="601336">8 marines de Dios</string>
-		<string _locid="601337">16 marines de Dios</string>
-		<string _locid="601338">6 patrulleros de la ciudad</string>
-		<string _locid="601339">9 patrulleros de la ciudad</string>
-		<string _locid="601340">8 patrulleros de la ciudad</string>
-		<string _locid="601341">15 patrulleros de la ciudad</string>
-		<string _locid="601348">Contrata a 3 fusileros</string>
-		<string _locid="601349">Contrata a 5 fusileros</string>
-		<string _locid="601350">Contrata a 10 fusileros</string>
+		<string _locid="601329">4 conquistadores</string>
+		<string _locid="601330">6 conquistadores</string>
+		<string _locid="601331">5 conquistadores</string>
+		<string _locid="601334">6 bestreiros</string>
+		<string _locid="601335">9 bestreiros</string>
+		<string _locid="601336">8 bestreiros</string>
+		<string _locid="601337">16 bestreiros</string>
+		<string _locid="601338">6 hidalgos</string>
+		<string _locid="601339">9 hidalgos</string>
+		<string _locid="601340">8 hidalgos</string>
+		<string _locid="601341">15 hidalgos</string>
+		<string _locid="601348">8 conquistadores</string>
+		<string _locid="601349">7 artilheiros</string>
+		<string _locid="601350">9 artilheiros</string>
 		<string _locid="601351">Contrata a 9 médicos de la plaga</string>
 		<string _locid="601352">Contrata a 13 médicos de la plaga</string>
 		<string _locid="601353">Contrata a 22 médicos de la plaga</string>
-		<string _locid="601354">5 cañonero conquistador</string>
-		<string _locid="601355">7 cañonero conquistador</string>
+		<string _locid="601354">8 artilheiros</string>
+		<string _locid="601355">12 artilheiros</string>
 		<string _locid="601356">La iglesia de la Santísima Trinidad</string>
 		<string _locid="601357">El cuartel general del conquistador</string>
 		<string _locid="601358">La universidad</string>
@@ -3041,7 +3041,7 @@
         <string _locid="602345">Deporte del lanzamiento de bolas</string>
         <string _locid="602346">El tradicional deporte charrúa de lanzamiento de bolas aumenta el alcance y el daño de tu lai detis.</string>
         <string _locid="602347">Batalla de Salsipuedes</string>
-        <string _locid="602348">¡La Batalla de Salsipuedes está sobre nosotros! El coste de población de la infantería cuerpo a cuerpo charrúa aumenta a 2, ¡pero puedes tener 50 de población adicional!</string>
+        <string _locid="602348">¡La Batalla de Salsipuedes está sobre nosotros! El coste de población de la infantería cuerpo a cuerpo charrúa aumenta a 2, ¡pero puedes tener 30 de población adicional!</string>
         <string _locid="602349">Carreras charrúa a pie</string>
         <string _locid="602350">Las tradicionales carreras a pie charrúa entrenan a tu infantería para moverse un 25% más rápido.</string>
         <string _locid="602351">Deportes de lucha</string>
@@ -3330,15 +3330,15 @@
 		<string _locid="602638">Envía guerreros dependiendo de qué misión construiste en la edad de las fortalezas\n Hurón: 5 honraents y 5 asediadores\n Algonquino: 5 tomahawks algonquinos y 5 corredores apaleadores anishinabe\n Chichimeca: 6 chichimécatls y 4 jinetes zacateca\n Guaraní: 5 piquetes y 4 bocafuegos</string>
         <string _locid="602639">Guerreros de la misión de la era industrial</string>
 		<string _locid="602640">Envía guerreros dependiendo de la misión que construiste en la edad industrial\n Hurón: 5 honraents, 5 asediadores y 2 morteros capturados\n Algonquino: 9 tomahawks algonquinos y 9 corredores apaleadores anishinabe\n Chichimeca: 9 chichimécatls y 6 jinetes zacateca\n Guaraní: 6 piquetes y 6 bocafuegos</string>
-		<string _locid="602641">12 aliados de la misión shaolin</string>
-		<string _locid="602642">19 aliados de la misión shaolin</string>
-		<string _locid="602643">23 aliados de la misión shaolin</string>
-		<string _locid="602644">12 aliados de la misión zen</string>
-		<string _locid="602645">19 aliados de la misión zen</string>
-		<string _locid="602646">23 aliados de la misión zen</string>
-		<string _locid="602647">15 aliados de la misión udasi</string>
-		<string _locid="602648">14 aliados de la misión udasi</string>
-		<string _locid="602649">Un jesuita que lleva una antorcha y una horca que vigila la aldea de la misión por la noche. Eficaz contra la caballería.</string>
+		<string _locid="602641">12 aliados inquisidores</string>
+		<string _locid="602642">19 aliados inquisidores</string>
+		<string _locid="602643">23 aliados inquisidores</string>
+		<string _locid="602644">14 artilheiros</string>
+		<string _locid="602645">Coraza pesada</string>
+		<string _locid="602646">Caballeros de Cuera</string>
+		<string _locid="602647">Capitanes donatarios</string>
+		<string _locid="602648">Marines de Dios</string>
+		<string _locid="602649">Conquistador pesado armado con una alabarda. Eficaz contra la caballería.</string>
 		<string _locid="602650">Ataque de caza</string>
         <string _locid="602651" symbol="cStringCultureCowboys">Vaqueros</string>
 		<string _locid="602652" symbol="cStringCivNameCowboys">Vaqueros</string>
@@ -7199,6 +7199,48 @@
 		<string _locid="606520">Te quedas atrás mientras Bacatá avanza.</string>
 		<string _locid="606521">Creces en fuerza rápidamente. No permitiremos que nos superes.</string>
 		<string _locid="606522">Has profanado el corazón de nuestra tierra. Nuestros guerreros no lo olvidarán.</string>
+		<string _locid="606523">Levanta el circo ambulante y transfórmalo en un vardo.</string>
+		<string _locid="606524">7 pavos + 1 vagón de granja</string>
+		<string _locid="606525">15 pavos + 1 vagón de granja</string>
+		<string _locid="606526">20 pavos</string>
+		<string _locid="606527">EQ. 2 sacerdotes jesuitas</string>
+		<string _locid="606528">4 sacerdotes jesuitas</string>
+		<string _locid="606529">Todo el EQUIPO obtiene 2 cirujanos.</string>
+		<string _locid="606530">Colegios médicos</string>
+		<string _locid="606531">Permite que los sacerdotes jesuitas construyan hospitales de campaña. Aumenta la capacidad de curación de los sacerdotes jesuitas.</string>
+		<string _locid="606532">Misiones asiáticas</string>
+		<string _locid="606533">Envía 1 travois de misión asiática capaz de construir una misión asiática que te permite seleccionar un aliado asiático. El aliado elegido te permitirá reclutar sus unidades en la misión asiática e investigar sus tecnologías en el colegio.\n • Sólo puedes elegir UN aliado</string>
+        <string _locid="606534">Misión asiática</string>
+        <string _locid="606535">Te permite elegir un aliado asiático. Sus tecnologías estarán disponibles en el colegio.</string>
+		<string _locid="606536">Aliados zen</string>
+		<string _locid="606537">Forma una alianza con los zen\n • Sólo puedes elegir UN aliado</string>
+		<string _locid="606538">Aliados udasi</string>
+		<string _locid="606539">Forma una alianza con los udasi\n • Sólo puedes elegir UN aliado</string>
+		<string _locid="606540">Aliados shaolin</string>
+		<string _locid="606541">Forma una alianza con los shaolin\n • Sólo puedes elegir UN aliado</string>
+		<string _locid="606542">NAT MERC Inquisidor</string>
+        <string _locid="606543">Inquisidor elegido</string>
+        <string _locid="606544">Inquisidor sagrado</string>
+        <string _locid="606545">La infantería y la caballería obtienen más armadura a expensas de velocidad de movimiento.</string>
+        <string _locid="606546">Envía 8 lanceros españoles y los mejora automáticamente.</string>
+        <string _locid="606547">Envía 12 caçadores portugueses y los mejora automáticamente.</string>
+        <string _locid="606548">Las unidades jesuitas hacen más daño cerca de los sacerdotes jesuitas.</string>
+        <string _locid="606549">Combate de las unidades portuguesas</string>
+        <string _locid="606550">Unidades portuguesas con mejor ataque y puntos de resistencia.</string>
+        <string _locid="606551">Daño de las unidades portuguesas</string>
+        <string _locid="606552">Unidades portuguesas con mejor ataque.</string>
+        <string _locid="606553">Salud de las unidades portuguesas</string>
+        <string _locid="606554">Unidades portuguesas con más puntos de resistencia.</string>
+        <string _locid="606555">Combate de las unidades españolas</string>
+        <string _locid="606556">Unidades españolas con mejor ataque y puntos de resistencia.</string>
+        <string _locid="606557">Daño de las unidades españolas</string>
+        <string _locid="606558">Unidades españolas con mejor ataque.</string>
+        <string _locid="606559">Salud de las unidades portuguesas</string>
+        <string _locid="606560">Unidades españolas con mayores puntos de resistencia.</string>
+        <string _locid="606561">Fanáticos</string>
+        <string _locid="606562">Envía un número de inquisidores y les permite atacar más rápido cuerpo a cuerpo a medida que pierden puntos de resistencia.</string>
+        <string _locid="606563">Escudos Buckler</string>
+        <string _locid="606564">Las unidades de infantería cuerpo a cuerpo reciben una pequeña cantidad de puntos de resistencia y un gran bono a su velocidad y velocidad de ataque.</string>
 	
     <string _locid="41865" symbol="cStringdeBagpiperFrighten">Tubos de la muerte</string>	
     <string _locid="130916">Corte Claymore</string>
