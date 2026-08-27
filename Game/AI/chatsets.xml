@@ -41632,7 +41632,7 @@
 			<Sentence>
 				<String>Are you so desperate to win that you would enslave another people?</String>
 				<Sound>chats\KusugakFirstNative.mp3</Sound>
-				<StringID>603030</StringID>
+				<StringID>599930</StringID>
 			</Sentence>
 		</Tag>
 		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstTrade" priority="Background">
@@ -42940,7 +42940,7 @@
 			<Sentence>
 				<String>Do you think destroying my Town Center gives you any advantage? We can make camp anywhere!</String>
 				<Sound>chats\NewmanHaynesDestroyedTC.mp3</Sound>
-				<StringID>599930</StringID>
+				<StringID>603030</StringID>
 			</Sentence>
 		</Tag>
 	</Chatset>

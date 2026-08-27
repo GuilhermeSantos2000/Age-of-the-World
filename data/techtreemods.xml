@@ -354,6 +354,12 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">JesuitMissionary</target>
       </effect>
+      <effect type="Data" action="Gather" amount="0.00" subtype="WorkRate" unittype="AbstractMine" relativity="Override">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="NoWork" amount="1.00" subtype="WorkRate" unittype="AbstractMine" relativity="Assign">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">BanquetTable</target>
       </effect>
@@ -374,6 +380,12 @@
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">JesuitMissionTravois</target>
+      </effect>
+	  <effect type="Data" amount="-1.00" subtype="AllowedAge" relativity="Absolute">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+	  <effect type="Data" amount="400.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="ProtoUnit">Plantation</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Plantation</target>
@@ -599,6 +611,9 @@
       </effect>
       <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractJesuitUnit" relativity="Assign">
         <target type="ProtoUnit">ypNatMercConquistador</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractJesuitUnit" relativity="Assign">
+        <target type="ProtoUnit">Explorer</target>
       </effect>
 	  <effect type="TechStatus" status="obtainable">BigAlgonquinMission</effect>
 	  <effect type="TechStatus" status="obtainable">BigChichimecaMission</effect>
@@ -23546,6 +23561,10 @@
       </effect>
       <effect type="SetName" proto="CharruaLancer" culture="none" newname="602273">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaLancer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="ChampionCharruaLancer" type="Normal">
@@ -23571,6 +23590,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CharruaLancer</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaLancer" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -23602,15 +23625,9 @@
   </tech>
   <tech name="EliteCharruaJavelinRider" type="Normal">
     <dbid>800875</dbid>
-    <displaynameid>602277</displaynameid>
-    <cost resourcetype="Wood">200.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
-    <researchpoints>30.0000</researchpoints>
+    <researchpoints>0.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\native\elite_cavalry.png</icon>
-    <rollovertextid>602280</rollovertextid>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
     <prereqs>
       <techstatus status="Active">Fortressize</techstatus>
     </prereqs>
@@ -23649,6 +23666,10 @@
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CharruaJavelinRider</target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaJavelinRider" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="LegendaryCharruaJavelinRider" type="Normal">
@@ -23679,15 +23700,9 @@
   </tech>
   <tech name="EliteCharruaRifleRider" type="Normal">
     <dbid>800878</dbid>
-    <displaynameid>602281</displaynameid>
-    <cost resourcetype="Wood">200.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
-    <researchpoints>30.0000</researchpoints>
+    <researchpoints>0.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\native\elite_cavalry.png</icon>
-    <rollovertextid>602284</rollovertextid>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
     <prereqs>
       <techstatus status="Active">Fortressize</techstatus>
     </prereqs>
@@ -23715,7 +23730,6 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">EliteCharruaRifleRider</techstatus>
     </prereqs>
     <effects>
       <effect type="SetName" proto="CharruaRifleRider" culture="none" newname="602282">
@@ -23725,6 +23739,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CharruaRifleRider</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaRifleRider" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -23756,15 +23774,9 @@
   </tech>
   <tech name="EliteCharruaIncendiario" type="Normal">
     <dbid>800881</dbid>
-    <displaynameid>602285</displaynameid>
-    <cost resourcetype="Wood">200.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
-    <researchpoints>30.0000</researchpoints>
+    <researchpoints>0.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\native\elite_cavalry.png</icon>
-    <rollovertextid>602288</rollovertextid>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
     <prereqs>
       <techstatus status="Active">Fortressize</techstatus>
     </prereqs>
@@ -23792,7 +23804,6 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">EliteCharruaIncendiario</techstatus>
     </prereqs>
     <effects>
       <effect type="SetName" proto="CharruaIncendiario" culture="none" newname="602286">
@@ -23802,6 +23813,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CharruaIncendiario</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaIncendiario" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -23854,6 +23869,10 @@
       </effect>
       <effect type="SetName" proto="CharruaArcher" culture="none" newname="602289">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaArcher" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="ChampionCharruaArcher" type="Normal">
@@ -23879,6 +23898,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CharruaArcher</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaArcher" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -23931,6 +23954,10 @@
       </effect>
       <effect type="SetName" proto="CharruaSpearman" culture="none" newname="602293">
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaSpearman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="ChampionCharruaSpearman" type="Normal">
@@ -23956,6 +23983,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CharruaSpearman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaSpearman" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -24004,6 +24035,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">CharruaSlinger</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaSlinger" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CharruaSlinger</target>
@@ -24059,6 +24094,10 @@
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CharruaMaceman</target>
       </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CharruaMaceman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="LegendaryCharruaMaceman" type="Normal">
@@ -24089,7 +24128,7 @@
   </tech>
   <tech name="CharruaHuntingBolas" type="Normal">
     <dbid>800894</dbid>
-    <displaynameid>602304</displaynameid>
+    <displaynameid>606565</displaynameid>
     <cost resourcetype="Wood">50.0000</cost>
     <cost resourcetype="Gold">50.0000</cost>
     <researchpoints>20.0000</researchpoints>
@@ -32445,7 +32484,7 @@
     <flag>NativeDance</flag>
     <flag>CheckLandHCGatherPoint</flag>
     <effects>      
-      <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitByKBQuery" unittype="Bison" queryunittype="Building" querystate="Alive" relativity="Absolute">
+      <effect type="Data2" amount="1.00" subtype="FreeHomeCityUnitByKBQuery" unittype="Bison" queryunittype="LogicalTypeBuildingsNotWalls" querystate="Alive" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -39334,7 +39373,7 @@
     <displaynameid>606538</displaynameid>
     <researchpoints>5.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\inca\JesuitUdasiAllies.png</icon>
+    <icon>resources\images\icons\techs\JesuitUdasiAllies.png</icon>
     <rollovertextid>606539</rollovertextid>
     <effects>
       <effect type="TechStatus" status="unobtainable">JesuitZenAllies</effect>
@@ -39370,7 +39409,7 @@
     <displaynameid>606540</displaynameid>
     <researchpoints>5.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\inca\JesuitShaolinAllies.png</icon>
+    <icon>resources\images\icons\techs\JesuitShaolinAllies.png</icon>
     <rollovertextid>606541</rollovertextid>
     <effects>
       <effect type="TechStatus" status="unobtainable">JesuitZenAllies</effect>
@@ -60059,7 +60098,7 @@
     <icon>resources\art\units\charrualancer_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="CharruaLancer" relativity="Absolute">
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="CharruaLancer" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -60268,20 +60307,32 @@
     <rollovertextid>602346</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" action="DefendRangedAttack" amount="5.00" subtype="MaximumRange" relativity="Absolute">
+      <effect type="Data" action="DefendRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
         <target type="ProtoUnit">CharruaSlinger</target>
       </effect>
-      <effect type="Data" action="StaggerRangedAttack" amount="5.00" subtype="MaximumRange" relativity="Absolute">
+      <effect type="Data" action="StaggerRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
         <target type="ProtoUnit">CharruaSlinger</target>
       </effect>
-      <effect type="Data" action="VolleyRangedAttack" amount="5.00" subtype="MaximumRange" relativity="Absolute">
+      <effect type="Data" action="VolleyRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
         <target type="ProtoUnit">CharruaSlinger</target>
       </effect>
-      <effect type="Data" action="GuardianRangedAttack" amount="5.00" subtype="MaximumRange" relativity="Absolute">
+      <effect type="Data" action="GuardianRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
         <target type="ProtoUnit">CharruaSlinger</target>
       </effect>
-      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">CharruaSlinger</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">CharruaIncendiario</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">CharruaIncendiario</target>
+      </effect>
+      <effect type="Data" action="GuardianRangedAttack" amount="3.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">CharruaIncendiario</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CharruaIncendiario</target>
       </effect>
     </effects>
   </tech>
@@ -61172,15 +61223,6 @@
         <target type="Tech">DEHCSpanishAllies2</target>
       </effect>
       <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCGuaraniAllies1</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
-        <target type="Tech">HCGuaraniAllies2</target>
-      </effect>
-      <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="Percent">
-        <target type="Tech">HCGuaraniAlliesRepeat</target>
-      </effect>
-      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
         <target type="Tech">HCCharruaMinuanSupport</target>
       </effect>
 	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
@@ -61201,6 +61243,13 @@
 	  <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
         <target type="Tech">HCCharruaBororoSupport</target>
       </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCXPBuccaneers</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">HCXPBuccaneers2</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   <tech name="HCCowboysRumDistillery" type="Normal">
@@ -83096,6 +83145,242 @@
         <target type="ProtoUnit">AbstractHandInfantry</target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaQuillapi" type="Normal">
+    <dbid>105611</dbid>
+    <displaynameid>606566</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CharruaQuillapi.png</icon>
+    <rollovertextid>606567</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaHondas" type="Normal">
+    <dbid>105612</dbid>
+    <displaynameid>606568</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CharruaHondas.png</icon>
+    <rollovertextid>606569</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="BuildingAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">CharruaSlinger</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">CharruaSlinger</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">CharruaSlinger</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">CharruaSlinger</target>
+      </effect>
+      <effect type="Data" action="GuardianRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">CharruaSlinger</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaFirstGauchos" type="Normal">
+    <dbid>105613</dbid>
+    <displaynameid>606570</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CharruaFirstGauchos.png</icon>
+    <rollovertextid>606571</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">ChampionCharruaJavelinRider</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">ChampionCharruaJavelinRider</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">LegendaryCharruaJavelinRider</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">LegendaryCharruaJavelinRider</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">ChampionCharruaRifleRider</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">ChampionCharruaRifleRider</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">LegendaryCharruaRifleRider</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">LegendaryCharruaRifleRider</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">ChampionCharruaIncendiario</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">ChampionCharruaIncendiario</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">LegendaryCharruaIncendiario</target>
+      </effect>
+      <effect type="Data" amount="0.65" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">LegendaryCharruaIncendiario</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">CharruanMalonerosAutoUpgrade1Shadow</effect>
+      <effect type="TechStatus" status="obtainable">CharruanMalonerosAutoUpgrade2Shadow</effect>
+      <effect type="TechStatus" status="obtainable">CharruanMalonerosAutoUpgrade3Shadow</effect>
+      <effect type="CommandRemove" tech="EliteCharruaLancer">
+        <target type="ProtoUnit">CharruaCorral</target>
+      </effect>
+      <effect type="CommandRemove" tech="ChampionCharruaLancer">
+        <target type="ProtoUnit">CharruaCorral</target>
+      </effect>
+      <effect type="CommandRemove" tech="LegendaryCharruaLancer">
+        <target type="ProtoUnit">CharruaCorral</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="CharruanMalonerosAutoUpgrade1Shadow" type="Normal">
+    <dbid>105614</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="TechStatus" status="active">EliteCharruaLancer</effect>
+    </effects>
+  </tech>
+  <tech name="CharruanMalonerosAutoUpgrade2Shadow" type="Normal">
+    <dbid>105615</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="TechStatus" status="active">ChampionCharruaLancer</effect>
+    </effects>
+  </tech>
+  <tech name="CharruanMalonerosAutoUpgrade3Shadow" type="Normal">
+    <dbid>105616</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="TechStatus" status="active">LegendaryCharruaLancer</effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaGuayaboColoradoBows" type="Normal">
+    <dbid>105617</dbid>
+    <displaynameid>606572</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CharruaGuayaboColoradoBows.png</icon>
+    <rollovertextid>606573</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">CharruaArcher</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaHerbalIdentification" type="Normal">
+    <dbid>105618</dbid>
+    <displaynameid>606574</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\CharruaHerbalIdentification.png</icon>
+    <rollovertextid>606575</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.10" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractHandInfantry</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaShipCharruaLancers3" type="Normal">
+    <dbid>105619</dbid>
+    <displaynameid>606576</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\charrualancer_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="CharruaLancer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaShipCharruaLancers4" type="Normal">
+    <dbid>105620</dbid>
+    <displaynameid>606577</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\charrualancer_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="CharruaLancer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaShipCharruaLancers5" type="Normal">
+    <dbid>105621</dbid>
+    <displaynameid>606577</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\charrualancer_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="CharruaLancer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCharruaShipCharruaLancersRepeat" type="Normal">
+    <dbid>105622</dbid>
+    <displaynameid>606578</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_CharruaLancer.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="CharruaLancer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="ColonializePirates" type="Normal">

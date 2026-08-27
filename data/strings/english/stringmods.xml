@@ -3038,8 +3038,8 @@
         <string _locid="602342">2 Captured Falconets</string>
         <string _locid="602343">4 Captured Falconets</string>
         <string _locid="602344">Garra Charrúa</string>
-        <string _locid="602345">Bolas Throwing Sport</string>
-        <string _locid="602346">The traditional Charrúan bolas throwing sport increases your Lai Detís range and damage</string>
+        <string _locid="602345">Bola Perdida</string>
+        <string _locid="602346">Lai Detí and Incendiario Montado range and damage increased.</string>
         <string _locid="602347">Battle of Salsipuedes</string>
         <string _locid="602348">The Battle of Salsipuedes is upon us! The population cost of Charrúan melee infantry is increased to 2 but you can support 50 extra population!</string>
         <string _locid="602349">Charrúan Foot Races</string>
@@ -5056,7 +5056,7 @@
 		<string _locid="604375">Mountaineer</string>
 		<string _locid="604376">Grenadier with lower hitpoints but higher range. Good against infantry and buildings.</string>
 		<string _locid="604377">Animal Lures</string>
-		<string _locid="604378">Grants 1 Bison per building you currently have and allows all buildings to increase nearby villagers' gather rates from huntables.</string>
+		<string _locid="604378">Grants 1 Bison per building you currently have (excluding Walls) and allows all buildings to increase nearby villagers' gather rates from huntables.</string>
 		<string _locid="604379">Trees last significantly longer. Coin costs of Lai Detís, Juai Jabalineros and Trotón Rifleros are replaced by wood.</string>
 		<string _locid="604380">Advanced Weaponry Storehouse</string>
 		<string _locid="604381">A great white shark that loots and fights alongside the pirates.</string>
@@ -7245,6 +7245,20 @@
         <string _locid="606562">Ships a number of Inquisitors and allows their hand attacks to become faster as they lose hitpoints.</string>
         <string _locid="606563">Buckler Shields</string>
         <string _locid="606564">Hand infantry units receive a small boost to their hitpoints and larger boosts to their attack speed and movement speed.</string>
+        <string _locid="606565">Laiu Sam</string>
+        <string _locid="606566">Quillapí</string>
+        <string _locid="606567">Cavalry hitpoints increased.</string>
+        <string _locid="606568">Hondas</string>
+        <string _locid="606569">Lai Detís attack faster.</string>
+        <string _locid="606570">The First Gaúchos</string>
+        <string _locid="606571">Charruan Maloneros now auto-upgrade and upgrade costs for other Charruan cavalry becomes signficantly cheaper.</string>
+        <string _locid="606572">Guayabo Colorado Bows</string>
+        <string _locid="606573">Aphia attack increased.</string>
+        <string _locid="606574">Herbal Identification</string>
+        <string _locid="606575">Infantry hitpoints increased, especially hand infantry.</string>
+        <string _locid="606576">3 Charruan Maloneros</string>
+        <string _locid="606577">4 Charruan Maloneros</string>
+        <string _locid="606578">6 Charruan Maloneros</string>
 	
     <string _locid="41865" symbol="cStringdeBagpiperFrighten">Pipes of Death</string>	
     <string _locid="130916">Claymore Chop</string>

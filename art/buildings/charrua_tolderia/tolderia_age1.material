@@ -12,5 +12,45 @@
       <texture name="Details" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Details">
       </texture>
     </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_Age1_Damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_Age1_Damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_Age1_Damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_Age1_Damaged_4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Details">
+      </texture>
+    </parameters>
   </submaterial>
 </material>

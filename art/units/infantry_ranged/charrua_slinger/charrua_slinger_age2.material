@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\infantry_ranged\charrua_slinger\textures\charrua_slinger_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\infantry_ranged\charrua_slinger\textures\charrua_slinger_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\infantry_ranged\charrua_slinger\textures\charrua_slinger_age2_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\infantry_ranged\charrua_slinger\textures\charrua_slinger_age2_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\lakota\bow_warrior\textures\bow_warrior_1_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="units\natives\lakota\bow_warrior\textures\bow_warrior_1_mata_normals">
+      </texture>
+      <texture name="Masks" override="units\natives\lakota\bow_warrior\textures\bow_warrior_1_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

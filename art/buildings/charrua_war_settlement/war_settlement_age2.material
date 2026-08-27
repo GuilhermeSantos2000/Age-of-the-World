@@ -12,5 +12,241 @@
       <texture name="Details" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Details">
       </texture>
     </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_Age2_Damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_Age2_Damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_Age2_Damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_Age2_Damaged_4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_war_settlement\textures\Charrua_War_Settlement_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\constructions\textures\native_colony_props_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\constructions\textures\native_colony_props_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\constructions\textures\native_colony_props_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\war_hut\lak\textures\lak_war_hut_age2_matC_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony\textures\sioux_rugs_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mate">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\town_center\lak\textures\lak_tc_2_mata_Details">
+      </texture>
+    </parameters>
   </submaterial>
 </material>

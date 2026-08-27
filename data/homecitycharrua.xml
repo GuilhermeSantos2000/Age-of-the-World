@@ -615,6 +615,13 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
+      <name>HCCharruaGuayaboColoradoBows</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
       <name>HCCharruaShipCharruaSpearmen1</name>
       <maxcount>1</maxcount>
       <level>0</level>
@@ -640,6 +647,13 @@
       <age>3</age>
       <displayunitcount>11</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCCharruaHerbalIdentification</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
     </card>
     <card>
       <name>HCCharruaShipCharruaSlingers1</name>
@@ -676,25 +690,38 @@
       <age>2</age>
     </card>
     <card>
-      <name>HCAotWInfantryDamage</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCAotWInfantryHitpoints</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>HCAotWInfantryDamage</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>HCAotWInfantryCombat</name>
+      <name>HCCharruaHondas</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>HCAotWInfantryHitpoints</prereqtech>
+      <prereqtech>-1</prereqtech>
       <age>2</age>
+    </card>
+    <card>
+      <name>HCCharruaShipCharruaLancers3</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCCharruaShipCharruaLancers4</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCCharruaShipCharruaLancers5</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>HCCharruaShipCharruaLancers1</name>
@@ -706,13 +733,28 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
+      <name>HCCharruaShipCharruaLancersRepeat</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>6</displayunitcount>
+    </card>
+    <card>
       <name>HCCharruaShipCharruaLancers2</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>HCCharruaShipCharruaLancers1</prereqtech>
       <age>3</age>
-      <displayunitcount>6</displayunitcount>
+      <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCCharruaFirstGauchos</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
     </card>
     <card>
       <name>HCCharruaShipCharruaRifleRiders1</name>
@@ -749,6 +791,13 @@
       <age>3</age>
       <displayunitcount>7</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCCharruaQuillapi</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
     </card>
     <card>
       <name>HCXPCavalryDamageSioux</name>
@@ -972,32 +1021,6 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCGuaraniAllies1</name>
-      <maxcount>2</maxcount>
-      <level>10</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-      <displayunitcount>8</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCGuaraniAllies2</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>18</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCGuaraniAlliesRepeat</name>
-      <maxcount>-1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>13</displayunitcount>
-    </card>
-    <card>
       <name>HCCharruaRioDeLaPlataUnion</name>
       <maxcount>1</maxcount>
       <level>0</level>
@@ -1067,6 +1090,24 @@
       <displayunitcount>10</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
+	<card>
+		<name>HCXPBuccaneers</name>
+		<maxcount>1</maxcount>
+		<level>10</level>
+		<prereqtech>-1</prereqtech>
+		<age>1</age>
+		<displayunitcount>3</displayunitcount>
+		<infiniteinlastage>1</infiniteinlastage>
+	</card>
+	<card>
+		<name>HCXPBuccaneers2</name>
+		<maxcount>1</maxcount>
+		<level>25</level>
+		<prereqtech>HCXPBuccaneers</prereqtech>
+		<age>3</age>
+		<displayunitcount>4</displayunitcount>
+		<infiniteinlastage>1</infiniteinlastage>
+	</card>
   </cards>
   <decks>
     <deck>
@@ -1134,8 +1175,8 @@
     </visual>
     <uix>150</uix>
     <uiy>200</uiy>
-    <camera>iroquois\iroquois_homecity_estate_camera.cam</camera>
-    <widescreencamera>iroquois\iroquois_homecity_estate_camera.cam</widescreencamera>
+	<camera>sioux\sioux_homecity_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\estate_icon</portrait>
     <displaynamestringid>24968</displaynamestringid>
@@ -1160,8 +1201,8 @@
     </visual>
     <uix>250</uix>
     <uiy>375</uiy>
-    <camera>iroquois\iroquois_homecity_market_camera.cam</camera>
-    <widescreencamera>iroquois\iroquois_homecity_market_widescreencamera.cam</widescreencamera>
+	<camera>sioux\sioux_homecity_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\market_icon</portrait>
     <displaynamestringid>43798</displaynamestringid>
@@ -1239,8 +1280,8 @@
     </visual>
     <uix>460</uix>
     <uiy>125</uiy>
-    <camera>iroquois\iroquois_homecity_academy_camera.cam</camera>
-    <widescreencamera>iroquois\iroquois_homecity_academy_widescreencamera.cam</widescreencamera>
+	<camera>sioux\sioux_homecity_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\academy_icon</portrait>
     <displaynamestringid>43799</displaynamestringid>
@@ -1249,25 +1290,31 @@
       <tech x="0.0" y="2.0">HCCharruaShipCharruaSlingers1</tech>
       <tech x="0.0" y="3.0">HCCharruaShipCharruaSlingers2</tech>
       <tech x="0.0" y="5.0">HCCharruaShipCharruaSlingers3</tech>
+      <tech x="5.6" y="1.0">HCCharruaBolasSport</tech>
+      <tech x="7.4" y="3.0">HCCharruaHondas</tech>
       <tech x="0.8" y="3.0">HCCharruaShipCharruaMacemen1</tech>
       <tech x="0.8" y="4.0">HCCharruaShipCharruaMacemen2</tech>
       <tech x="0.8" y="5.0">HCCharruaShipCharruaMacemen3</tech>
       <tech x="1.6" y="1.0">HCCharruaShipCharruaArchers1</tech>
       <tech x="1.6" y="2.0">HCCharruaShipCharruaArchers2</tech>
       <tech x="1.6" y="3.0">HCCharruaShipCharruaArchers3</tech>
+      <tech x="7.4" y="3.0">HCCharruaGuayaboColoradoBows</tech>
       <tech x="5.6" y="1.0">HCCharruaShipCharruaSpearmen1</tech>
       <tech x="5.7" y="2.0">HCCharruaShipCharruaSpearmen2</tech>
       <tech x="5.8" y="3.0">HCCharruaShipCharruaSpearmen3</tech>
-      <tech x="5.6" y="1.0">HCCharruaBolasSport</tech>
-      <tech x="5.6" y="1.0">HCAotWInfantryDamage</tech>
-      <tech x="5.7" y="2.0">HCAotWInfantryHitpoints</tech>
-      <tech x="5.8" y="3.0">HCAotWInfantryCombat</tech>
+      <tech x="7.4" y="3.0">HCCharruaHerbalIdentification</tech>
       <tech x="1.6" y="4.0">HCCharruaShipCharruaLancers1</tech>
       <tech x="1.6" y="5.0">HCCharruaShipCharruaLancers2</tech>
+      <tech x="1.6" y="5.0">HCCharruaShipCharruaLancers3</tech>
+      <tech x="1.6" y="5.0">HCCharruaShipCharruaLancers4</tech>
+      <tech x="1.6" y="5.0">HCCharruaShipCharruaLancers5</tech>
+      <tech x="1.6" y="5.0">HCCharruaShipCharruaLancersRepeat</tech>
+      <tech x="7.4" y="3.0">HCCharruaFirstGauchos</tech>
       <tech x="2.4" y="3.0">HCCharruaShipCharruaRifleRiders1</tech>
       <tech x="7.6" y="4.0">HCCharruaShipCharruaRifleRiders2</tech>
       <tech x="7.6" y="5.0">HCCharruaShipCharruaJavelinRiders1</tech>
       <tech x="7.4" y="3.0">HCCharruaShipCharruaJavelinRiders2</tech>
+      <tech x="7.4" y="3.0">HCCharruaQuillapi</tech>
       <tech x="7.6" y="5.0">HCXPCavalryDamageSioux</tech>
       <tech x="7.4" y="3.0">HCXPCavalryCombatSioux</tech>
       <tech x="3.2" y="3.0">HCCharruaShipCharruaIncendiarios1</tech>
@@ -1279,25 +1326,31 @@
       <tech x="0.0" y="2.0">HCCharruaShipCharruaSlingers1</tech>
       <tech x="0.0" y="3.0">HCCharruaShipCharruaSlingers2</tech>
       <tech x="0.0" y="5.0">HCCharruaShipCharruaSlingers3</tech>
+      <tech x="5.6" y="1.0">HCCharruaBolasSport</tech>
+      <tech x="7.4" y="3.0">HCCharruaHondas</tech>
       <tech x="0.8" y="3.0">HCCharruaShipCharruaMacemen1</tech>
       <tech x="0.8" y="4.0">HCCharruaShipCharruaMacemen2</tech>
       <tech x="0.8" y="5.0">HCCharruaShipCharruaMacemen3</tech>
       <tech x="1.6" y="1.0">HCCharruaShipCharruaArchers1</tech>
       <tech x="1.6" y="2.0">HCCharruaShipCharruaArchers2</tech>
       <tech x="1.6" y="3.0">HCCharruaShipCharruaArchers3</tech>
+      <tech x="7.4" y="3.0">HCCharruaGuayaboColoradoBows</tech>
       <tech x="5.6" y="1.0">HCCharruaShipCharruaSpearmen1</tech>
       <tech x="5.7" y="2.0">HCCharruaShipCharruaSpearmen2</tech>
       <tech x="5.8" y="3.0">HCCharruaShipCharruaSpearmen3</tech>
-      <tech x="5.6" y="1.0">HCCharruaBolasSport</tech>
-      <tech x="5.6" y="1.0">HCAotWInfantryDamage</tech>
-      <tech x="5.7" y="2.0">HCAotWInfantryHitpoints</tech>
-      <tech x="5.8" y="3.0">HCAotWInfantryCombat</tech>
+      <tech x="7.4" y="3.0">HCCharruaHerbalIdentification</tech>
       <tech x="1.6" y="4.0">HCCharruaShipCharruaLancers1</tech>
       <tech x="1.6" y="5.0">HCCharruaShipCharruaLancers2</tech>
+      <tech x="1.6" y="5.0">HCCharruaShipCharruaLancers3</tech>
+      <tech x="1.6" y="5.0">HCCharruaShipCharruaLancers4</tech>
+      <tech x="1.6" y="5.0">HCCharruaShipCharruaLancers5</tech>
+      <tech x="1.6" y="5.0">HCCharruaShipCharruaLancersRepeat</tech>
+      <tech x="7.4" y="3.0">HCCharruaFirstGauchos</tech>
       <tech x="2.4" y="3.0">HCCharruaShipCharruaRifleRiders1</tech>
       <tech x="7.6" y="4.0">HCCharruaShipCharruaRifleRiders2</tech>
       <tech x="7.6" y="5.0">HCCharruaShipCharruaJavelinRiders1</tech>
       <tech x="7.4" y="3.0">HCCharruaShipCharruaJavelinRiders2</tech>
+      <tech x="7.4" y="3.0">HCCharruaQuillapi</tech>
       <tech x="7.6" y="5.0">HCXPCavalryDamageSioux</tech>
       <tech x="7.4" y="3.0">HCXPCavalryCombatSioux</tech>
       <tech x="3.2" y="3.0">HCCharruaShipCharruaIncendiarios1</tech>
@@ -1319,8 +1372,8 @@
     </visual>
     <uix>80</uix>
     <uiy>475</uiy>
-    <camera>iroquois\iroquois_homecity_cathedral_camera.cam</camera>
-    <widescreencamera>iroquois\iroquois_homecity_cathedral_widescreencamera.cam</widescreencamera>
+	<camera>sioux\sioux_homecity_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\cathedral_icon</portrait>
     <displaynamestringid>43801</displaynamestringid>
@@ -1388,8 +1441,8 @@
     </visual>
     <uix>450</uix>
     <uiy>275</uiy>
-    <camera>iroquois\iroquois_homecity_manufacturing_plant_camera.cam</camera>
-    <widescreencamera>iroquois\iroquois_homecity_plant_widescreencamera.cam</widescreencamera>
+	<camera>sioux\sioux_homecity_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\manufacturing_plant_icon</portrait>
     <displaynamestringid>43802</displaynamestringid>
@@ -1453,8 +1506,8 @@
     </visual>
     <uix>200</uix>
     <uiy>250</uiy>
-    <camera>iroquois\iroquois_homecity_dock_camera.cam</camera>
-    <widescreencamera>iroquois\iroquois_homecity_dock_widescreencamera.cam</widescreencamera>
+	<camera>sioux\sioux_homecity_camera.cam</camera>
+	<widescreencamera>sioux\sioux_homecity_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\dock_icon</portrait>
     <displaynamestringid>43800</displaynamestringid>
@@ -1477,9 +1530,6 @@
       <tech x="2.0" y="4.0">HCAotWJesuitAlliesRepeat</tech>
       <tech x="2.0" y="4.0">DEHCSpanishAllies1</tech>
       <tech x="2.0" y="4.0">DEHCSpanishAllies2</tech>
-      <tech x="2.0" y="4.0">HCGuaraniAllies1</tech>
-      <tech x="2.0" y="4.0">HCGuaraniAllies2</tech>
-      <tech x="2.0" y="4.0">HCGuaraniAlliesRepeat</tech>
       <tech x="2.0" y="4.0">HCCharruaRioDeLaPlataUnion</tech>
       <tech x="2.0" y="4.0">HCCharruaBororoSupport</tech>
       <tech x="2.0" y="4.0">HCCharruaMinuanSupport</tech>
@@ -1488,6 +1538,8 @@
       <tech x="2.0" y="4.0">HCCharruaBohaneSupport</tech>
       <tech x="2.0" y="4.0">HCCharruaQuerandiSupport</tech>
       <tech x="2.0" y="4.0">HCCharruaTerenoSupport</tech>
+	  <tech x="2.0" y="5.0">HCXPBuccaneers</tech>
+	  <tech x="2.0" y="5.0">HCXPBuccaneers2</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="1.0" y="1.0">HCXPShipFishingBoats</tech>
@@ -1507,9 +1559,6 @@
       <tech x="2.0" y="4.0">HCAotWJesuitAlliesRepeat</tech>
       <tech x="2.0" y="4.0">DEHCSpanishAllies1</tech>
       <tech x="2.0" y="4.0">DEHCSpanishAllies2</tech>
-      <tech x="2.0" y="4.0">HCGuaraniAllies1</tech>
-      <tech x="2.0" y="4.0">HCGuaraniAllies2</tech>
-      <tech x="2.0" y="4.0">HCGuaraniAlliesRepeat</tech>
       <tech x="2.0" y="4.0">HCCharruaRioDeLaPlataUnion</tech>
       <tech x="2.0" y="4.0">HCCharruaBororoSupport</tech>
       <tech x="2.0" y="4.0">HCCharruaMinuanSupport</tech>
@@ -1518,6 +1567,8 @@
       <tech x="2.0" y="4.0">HCCharruaBohaneSupport</tech>
       <tech x="2.0" y="4.0">HCCharruaQuerandiSupport</tech>
       <tech x="2.0" y="4.0">HCCharruaTerenoSupport</tech>
+	  <tech x="2.0" y="5.0">HCXPBuccaneers</tech>
+	  <tech x="2.0" y="5.0">HCXPBuccaneers2</tech>
     </activetechs>
     <validunits>
     </validunits>

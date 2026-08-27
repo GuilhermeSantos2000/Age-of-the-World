@@ -982,7 +982,6 @@
       <level>40</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
-      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>HCJesuitsFortressMissionSoldiers</name>
@@ -990,7 +989,6 @@
       <level>40</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
-      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>HCJesuitsIndustrialMissionSoldiers</name>
@@ -998,7 +996,6 @@
       <level>40</level>
       <prereqtech>-1</prereqtech>
       <age>3</age>
-      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
       <name>HCShipCaravels1</name>
