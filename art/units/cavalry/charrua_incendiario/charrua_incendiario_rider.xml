@@ -5,7 +5,7 @@
   <attachment>torch<include>effects\projectiles\torch_cavalry.xml</include></attachment>
   <attachment>bolas<include>units\natives\ally\mapuche_bolas_rider\mapuche_bolas_rider_bolas.xml</include></attachment>
   <attachment>lance<component>lance<assetreference type="GrannyModel"><file>units\natives\ally\mapuche_bolas_rider\mapuche_bolas_rider_lance</file></assetreference></component><anim>Idle<component>lance</component></anim></attachment>
-  <component>ModelComp<assetreference type="GrannyModel"><file>units\cavalry\charrua_incendiario\charrua_incendiario</file></assetreference></component>
+  <component>ModelComp<logic type="Tech"><none><assetreference type="GrannyModel"><file>units\cavalry\charrua_incendiario\charrua_incendiario_age2</file></assetreference></none><championcharruaincendiario><assetreference type="GrannyModel"><file>units\cavalry\charrua_incendiario\charrua_incendiario_age3</file></assetreference></championcharruaincendiario></logic></component>
   <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\cavalry\sword_canter</file></assetreference><component>ModelComp</component><attach a="bolas" frombone="Bip 01 master" tobone="Bip01 Prop1" syncanims="1"></attach></anim>
   <anim>Jog<assetreference type="GrannyAnim"><file>animation_library\cavalry\sword_jog</file></assetreference><component>ModelComp</component><attach a="bolas" frombone="Bip 01 master" tobone="Bip01 Prop1" syncanims="1"></attach></anim>
   <anim>Run<assetreference type="GrannyAnim"><file>animation_library\natives\apache_cavalry\gallop</file></assetreference><component>ModelComp</component><attach a="bolas" frombone="Bip 01 master" tobone="Bip01 Prop1" syncanims="1"></attach></anim>

@@ -323,6 +323,8 @@
     <maxrange>10</maxrange>
     <modifyabstracttype>AbstractAnimalVillager</modifyabstracttype>
     <persistent>1</persistent>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
     <modifytype>GatherRate</modifytype>
     <modifymultiplier>1.15</modifymultiplier>
     <modelattachment>effects\ypack_auras\econpower.xml</modelattachment>

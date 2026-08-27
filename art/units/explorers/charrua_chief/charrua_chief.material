@@ -1,41 +1,15 @@
 <material>
-  <submaterial name="matb">
-    <materialdef name="default_doublesided_cutout">
-    </materialdef>
-    <parameters>
-      <texture name="BaseColor" override="units\explorers\charrua_chief\textures\Charrua_Chief_matb_BaseColor">
-      </texture>
-      <texture name="Normals" override="units\natives\lakota\war_chief\textures\uncle_frank_matb_Normals">
-      </texture>
-      <texture name="Masks" override="units\natives\lakota\war_chief\textures\uncle_frank_matb_Masks">
-      </texture>
-      <texture name="Details" override="units\explorers\charrua_chief\textures\Charrua_Chief_matb_Details">
-      </texture>
-    </parameters>
-  </submaterial>
-  <submaterial name="matc">
-    <materialdef name="default_doublesided_cutout">
-    </materialdef>
-    <parameters>
-      <texture name="BaseColor" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_BaseColor">
-      </texture>
-      <texture name="Normals" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_Normals">
-      </texture>
-      <texture name="Masks" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_Masks">
-      </texture>
-      <texture name="Details" override="units\natives\lakota\war_chief\textures\uncle_frank_warbonnet_matc_Details">
-      </texture>
-    </parameters>
-  </submaterial>
   <submaterial name="mata">
-    <materialdef name="default">
+    <materialdef name="default_doublesided_cutout">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="units\natives\lakota\war_chief\textures\uncle_frank_mata_BaseColor">
+      <texture name="BaseColor" override="units\explorers\charrua_chief\textures\charrua_chief_mata_BaseColor">
       </texture>
-      <texture name="Normals" override="units\natives\lakota\war_chief\textures\uncle_frank_mata_Normals">
+      <texture name="Normals" override="units\explorers\charrua_chief\textures\charrua_chief_mata_Normals">
       </texture>
-      <texture name="Masks" override="units\natives\lakota\war_chief\textures\uncle_frank_mata_Masks">
+      <texture name="Masks" override="units\explorers\charrua_chief\textures\charrua_chief_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\explorers\charrua_chief\textures\charrua_chief_mata_Details">
       </texture>
     </parameters>
   </submaterial>

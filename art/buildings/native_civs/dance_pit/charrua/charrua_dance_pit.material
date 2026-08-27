@@ -1,9 +1,49 @@
 <material>
   <submaterial name="mata">
-    <materialdef name="default_doublesided">
+    <materialdef name="default_doublesided_cutout">
     </materialdef>
     <parameters>
       <texture name="BaseColor" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_Age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_Age2_Damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_Age2_Damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_Age2_Damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_Age2_Damaged_4_mata_BaseColor">
       </texture>
       <texture name="Normals" override="buildings\charrua_siege_camp\textures\Charrua_Siege_Camp_mata_Normals">
       </texture>
@@ -17,6 +57,46 @@
     <materialdef name="default">
     </materialdef>
     <parameters>
+      <texture name="BaseColor" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
       <texture name="BaseColor" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_BaseColor">
       </texture>
       <texture name="Normals" override="buildings/native_civs/dance_pit/textures/iro_rock_circle_matA_Normals">

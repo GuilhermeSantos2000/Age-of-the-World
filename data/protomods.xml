@@ -2732,7 +2732,7 @@
       <name>MeleeHandAttackHitpointRatio</name>
       <damage>15.000000</damage>
       <damagetype>Siege</damagetype>
-      <rof type="HitpointRatio" target="1.2">2.500000</rof>
+      <rof type="HitpointRatio" target="1.2">1.500000</rof>
       <damagebonus type="AbstractVillager">1.500000</damagebonus>
       <damagebonus type="Mercenary">10.000000</damagebonus>
       <damagebonus type="Hero">10.000000</damagebonus>
@@ -39676,10 +39676,8 @@
     <train row="0" page="0" column="0">CharruaMaceman</train>
     <train row="0" page="0" column="1">CharruaIncendiario</train>
     <train row="0" page="0" column="2">CharruaCapturedFalconet</train>
-    <tech row="0" page="1" column="0">EliteCharruaMaceman</tech>
     <tech row="0" page="1" column="0">ChampionCharruaMaceman</tech>
     <tech row="0" page="1" column="0">LegendaryCharruaMaceman</tech>
-    <tech row="0" page="1" column="1">EliteCharruaIncendiario</tech>
     <tech row="0" page="1" column="1">ChampionCharruaIncendiario</tech>
     <tech row="0" page="1" column="1">LegendaryCharruaIncendiario</tech>
     <tech row="0" page="1" column="2">CapturedFieldCannon</tech>
@@ -39706,8 +39704,10 @@
   <unit id="6517" name="CharruaFabricHut">
     <dbid>10517</dbid>
     <displaynameid>602213</displaynameid>
-    <obstructionradiusx>5.0000</obstructionradiusx>
-    <obstructionradiusz>5.0000</obstructionradiusz>
+    <obstructionradiusx>2.8000</obstructionradiusx>
+    <obstructionradiusx>2.8000</obstructionradiusx>
+    <placementobstructionradiusx>5.0000</placementobstructionradiusx>
+    <placementobstructionradiusz>5.0000</placementobstructionradiusz>
     <maxvelocity>0.0000</maxvelocity>
     <movementtype>land</movementtype>
     <animfile>buildings\charrua_fabric_hut\charrua_fabric_hut.xml</animfile>
@@ -39715,7 +39715,7 @@
     <deadreplacementlifespan>15</deadreplacementlifespan>
     <impacttype>Wood</impacttype>
     <physicsinfo>house</physicsinfo>
-    <placementfile>buildingsmall.xml</placementfile>
+    <placementfile>gatherbuilding.xml</placementfile>
     <icon>resources\art\buildings\charruafabrichut_icon.png</icon>
     <portraiticon>resources\art\buildings\charruafabrichut_portrait.png</portraiticon>
     <rollovertextid>26041</rollovertextid>
@@ -39842,10 +39842,8 @@
     <tech row="0" page="1" column="0">EliteCharruaLancer</tech>
     <tech row="0" page="1" column="0">ChampionCharruaLancer</tech>
     <tech row="0" page="1" column="0">LegendaryCharruaLancer</tech>
-    <tech row="0" page="1" column="1">EliteCharruaJavelinRider</tech>
     <tech row="0" page="1" column="1">ChampionCharruaJavelinRider</tech>
     <tech row="0" page="1" column="1">LegendaryCharruaJavelinRider</tech>
-    <tech row="0" page="1" column="2">EliteCharruaRifleRider</tech>
     <tech row="0" page="1" column="2">ChampionCharruaRifleRider</tech>
     <tech row="0" page="1" column="2">LegendaryCharruaRifleRider</tech>
 	<tech row="0" page="2" column="0">BigCorralCharrua</tech>
@@ -40621,7 +40619,7 @@
     <initialhitpoints>210.0000</initialhitpoints>
     <maxhitpoints>210.0000</maxhitpoints>
     <los>15.0000</los>
-    <projectileprotounit>plumed_spear</projectileprotounit>
+    <projectileprotounit>Javelin</projectileprotounit>
     <unitaitype>RangedCombative</unitaitype>
     <trainpoints>35.0000</trainpoints>
     <trainbatchsize>7</trainbatchsize>
@@ -40629,7 +40627,7 @@
     <buildbounty>12.0000</buildbounty>
     <cost resourcetype="Food">90.0000</cost>
     <cost resourcetype="Gold">65.0000</cost>
-    <allowedage>1</allowedage>
+    <allowedage>2</allowedage>
     <armor type="Ranged" value="0.1000">
     </armor>
     <unittype>LogicalTypeHealed</unittype>
@@ -40679,7 +40677,7 @@
       <minrange>2.000000</minrange>
       <rof>1.500000</rof>
       <damagebonus type="AbstractVillager">0.500000</damagebonus>
-      <projectile>plumed_spear</projectile>
+      <projectile>Javelin</projectile>
     </protoaction>
     <protoaction>
       <name>BuildingAttack</name>
@@ -68006,12 +68004,14 @@
     <flag>ConstrainOrientation</flag>
     <flag>OrientUnitWithGround</flag>
     <flag>ForceFullTechUpdate</flag>
+    <flag>HasGatherPoint</flag>
     <flag>Tracked</flag>
     <flag>DontTrainInBatches</flag>
     <flag>UnitTransformFree</flag>
     <command page="10" column="0">Garrison</command>
     <command page="10" column="1">Stop</command>
     <command page="10" column="7">Delete</command>
+    <command page="10" column="2">SetGatherPointEconomy</command>
     <tactics>vardo.tactics</tactics>
     <protoaction>
       <name>Build</name>
@@ -69326,7 +69326,7 @@
       <name>MeleeHandAttackHitpointRatio</name>
       <damage>15.000000</damage>
       <damagetype>Siege</damagetype>
-      <rof type="HitpointRatio" target="1.2">2.500000</rof>
+      <rof type="HitpointRatio" target="1.2">1.500000</rof>
       <damagebonus type="AbstractVillager">1.500000</damagebonus>
       <damagebonus type="Mercenary">10.000000</damagebonus>
       <damagebonus type="Hero">10.000000</damagebonus>

@@ -1,9 +1,45 @@
 <material>
-  <submaterial name="mata">
+  <submaterial name="matb">
     <materialdef name="default_doublesided_cutout">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_Age1_mata_BaseColor">
+      <texture name="BaseColor" override="buildings\market\textures\nat_market_generic_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\textures\nat_market_generic_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\textures\nat_market_generic_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\market\textures\nat_market_generic_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\market\textures\nat_market_generic_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\market\textures\nat_market_generic_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="textures\market\nat_market_generic_BaseColor">
+      </texture>
+      <texture name="Normals" override="textures\market\nat_market_generic_Normals">
+      </texture>
+      <texture name="Masks" override="textures\market\nat_market_generic_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matg">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_Age4_mata_BaseColor">
       </texture>
       <texture name="Normals" override="buildings\charrua_tolderia\textures\Charrua_Tolderia_mata_Normals">
       </texture>

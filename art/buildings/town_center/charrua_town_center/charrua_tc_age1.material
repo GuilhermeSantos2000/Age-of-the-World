@@ -12,5 +12,99 @@
       <texture name="Details" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Details">
       </texture>
     </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_Age1_Damaged_1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_Age1_Damaged_2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_Age1_Damaged_3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_Age1_Damaged_4_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\town_center\charrua_town_center\textures\Charrua_Town_Center_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Details">
+      </texture>
+    </parameters>
+    <parameters variant="4">
+      <texture name="BaseColor" override="buildings\native_civs\props_colony2\textures\native_colony_props2_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Masks">
+      </texture>
+      <texture name="Details" override="buildings\native_civs\props_colony2\textures\native_colony_props2_Details">
+      </texture>
+    </parameters>
   </submaterial>
 </material>

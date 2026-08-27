@@ -6,8 +6,7 @@
   <attachment>spear<component>spear<assetreference type="GrannyModel"><file>units\natives\lakota\war_chief\uncle_frank_spear</file></assetreference></component><anim>Idle<component>spear</component></anim></attachment>
   <attachment>torch<include>effects\projectiles\torch_cavalry.xml</include></attachment>
   <attachment>hammer<component>hammer<assetreference type="GrannyModel"><file>units\attachments\hammer_villager</file></assetreference></component><anim>Idle<component>hammer</component></anim></attachment>
-  <attachment>Chief_home_Lakota<anim>None<component>chief_home_lakota</component></anim></attachment>
-  <component>ModelComp<assetreference type="GrannyModel"><file>units\explorers\charrua_chief\charrua_chief</file></assetreference><attach a="Chief_home_Lakota" frombone="ATTACHPOINT" tobone="Bip01 Head" syncanims="0"></attach></component>
+  <component>ModelComp<assetreference type="GrannyModel"><file>units\explorers\charrua_chief\charrua_chief</file></assetreference></component>
   <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\cavalry\sword_canter</file></assetreference><component>ModelComp</component><attach a="spear" frombone="bone_gun" tobone="bip01 prop1" syncanims="0"></attach></anim>
   <anim>Jog<assetreference type="GrannyAnim"><file>animation_library\cavalry\sword_jog</file></assetreference><component>ModelComp</component><attach a="spear" frombone="bone_gun" tobone="bip01 prop1" syncanims="0"></attach></anim>
   <anim>Run<assetreference type="GrannyAnim"><file>animation_library\cavalry\sword_gallop</file></assetreference><component>ModelComp</component><attach a="spear" frombone="bone_gun" tobone="bip01 prop1" syncanims="0"></attach></anim>
