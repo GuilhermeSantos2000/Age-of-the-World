@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<animfile>
+	<definebone>Master</definebone>
+	<definebone>bone_main</definebone>
+	<definebone>bone_palace</definebone>
+	<definebone>bone_harbour</definebone>
+	<definebone>bone_temple</definebone>
+	<definebone>bone_market</definebone>
+	<definebone>french_market_v1</definebone>
+	<definebone>nwtc_market_v1</definebone>
+	<definebone>french_market_v1</definebone>
+	<definebone>bone_market</definebone>
+	<definebone>bone_tol</definebone>
+	<definebone>bone_cathedral</definebone>
+	<definebone>bone_plant</definebone>
+	<definebone>bone_dock</definebone>
+	<definebone>bone_royal_library</definebone>
+	<definebone>bone_shipment_start</definebone>
+	<definebone>bone_shipment_end</definebone>
+	<definebone>bone_pathnode01</definebone>
+	<definebone>bone_pathnode02</definebone>
+	<definebone>bone_pathnode03</definebone>
+	<definebone>bone_pathnode04</definebone>
+	<definebone>bone_pathnode05</definebone>
+	<definebone>bone_pathnode06</definebone>
+	<definebone>bone_pathnode07</definebone>
+	<definebone>bone_pathnode08</definebone>
+	<definebone>bone_pathnode09</definebone>
+	<definebone>bone_pathnode10</definebone>
+	<definebone>bone_pathnode11</definebone>
+	<definebone>bone_pathnode12</definebone>
+	<definebone>bone_pathnode13</definebone>
+	<definebone>bone_pathnode14</definebone>
+	<definebone>bone_pathnode15</definebone>
+	<definebone>bone_pathnode16</definebone>
+	<definebone>bone_pathnode17</definebone>
+	<definebone>bone_pathnode18</definebone>
+	<definebone>bone_pathnode19</definebone>
+	<definebone>bone_pathnode20</definebone>
+	<definebone>bone_pathnode21</definebone>
+	<definebone>bone_pathnode22</definebone>
+	<definebone>bone_fishing01_special</definebone>
+	<definebone>bone_fishing02_special</definebone>
+	<definebone>bone_dregs01_special</definebone>
+	<definebone>bone_dregs02_special</definebone>
+	<definebone>bone_vendor01_special</definebone>
+	<definebone>bone_vendor02_special</definebone>
+	<definebone>bone_vendor03_special</definebone>
+	<definebone>bone_vendor04_special</definebone>
+	<definebone>bone_GuardArea01_special</definebone>
+	<definebone>bone_GuardArea02_special</definebone>
+	<definebone>bone_GuardArea03_special</definebone>
+	<definebone>bone_explorer_special</definebone>
+	<attachment>
+		filler_houses
+		<component>
+			filler
+			<assetreference type="GrannyModel">
+				<file>homecity\scotish\Scots_HC_fillers_Model</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>filler</component>
+		</anim>
+	</attachment>
+	<attachment>
+		ethiopia_trees
+		<component>
+			ethiopia_trees
+			<assetreference type="CompositeModel">
+				<file>homecity\scotish\scotish_trees</file>
+			</assetreference>
+		</component>
+		<anim>
+			Idle
+			<component>ethiopia_trees</component>
+		</anim>
+	</attachment>
+	<component>
+		ground
+		<assetreference type="GrannyModel">
+			<file>homecity\scotish\Scots_HC</file>
+		</assetreference>
+		<attach a="filler_houses" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="ethiopia_trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="ethiopia_market_props" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+		<attach a="ethiopia_extra_lights" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
+	</component>
+	<anim>
+		Idle
+		<component>ground</component>
+	</anim>
+</animfile>

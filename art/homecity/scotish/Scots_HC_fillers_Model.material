@@ -1,0 +1,27 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_matb_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_normals"/>
+			<texture name="Masks" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_matb_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_normals"/>
+			<texture name="Masks" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="buildings\scottish_council\textures\scottish_council_age3_mata_BaseColor"/>
+			<texture name="Normals" override="buildings\scottish_council\textures\scottish_council_age2_mata_Normals"/>
+			<texture name="Masks" override="buildings\scottish_council\textures\scottish_council_age2_mata_Masks"/>
+			<texture name="Details" override="buildings\scottish_council\textures\scottish_council_age2_mata_Details"/>
+		</parameters>
+	</submaterial>
+</material>

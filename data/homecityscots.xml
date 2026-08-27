@@ -1678,14 +1678,15 @@
   </building>
   <building>
     <name>Market</name>
-    <visual>
-      <file>german\german_tradecenter.xml</file>
-      <bone>bone_market</bone>
-    </visual>
-    <uix>250</uix>
-    <uiy>375</uiy>
-    <camera>ethiopia\ethiopia_homecity_camera.cam</camera>
-    <widescreencamera>ethiopia\ethiopia_homecity_widescreencamera.cam</widescreencamera>
+		<visual>
+			<file>buildings_west\french_market.xml</file>
+			<bone>bone_plant</bone>
+		</visual>
+		<uix>250</uix>
+		<uiy>375</uiy>
+		<unlocklevel>0</unlocklevel>
+		<camera>ethiopia\ethiopia_homecity_plant_camera.cam</camera>
+		<widescreencamera>ethiopia\ethiopia_homecity_plant_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\market_icon</portrait>
     <displaynamestringid>24970</displaynamestringid>
@@ -1770,14 +1771,15 @@
   </building>
   <building>
     <name>Academy</name>
-    <visual>
-      <file>german\german_academy.xml</file>
-      <bone>bone_academy</bone>
-    </visual>
-    <uix>460</uix>
-    <uiy>125</uiy>
-    <camera>ethiopia\ethiopia_homecity_camera.cam</camera>
-    <widescreencamera>ethiopia\ethiopia_homecity_widescreencamera.cam</widescreencamera>
+		<visual>
+			<file>buildings_west\academy.xml</file>
+			<bone>bone_tol</bone>
+		</visual>
+		<uix>460</uix>
+		<uiy>125</uiy>
+		<unlocklevel>0</unlocklevel>
+		<camera>ethiopia\ethiopia_homecity_academy_camera.cam</camera>
+		<widescreencamera>ethiopia\ethiopia_homecity_academy_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\academy_icon</portrait>
     <displaynamestringid>24965</displaynamestringid>
@@ -1922,14 +1924,14 @@
   </building>
   <building>
     <name>Cathedral</name>
-    <visual>
-      <file>german\german_cathedral.xml</file>
-      <bone>bone_cathedral</bone>
-    </visual>
-    <uix>80</uix>
-    <uiy>475</uiy>
-    <camera>ethiopia\ethiopia_homecity_camera.cam</camera>
-    <widescreencamera>ethiopia\ethiopia_homecity_widescreencamera.cam</widescreencamera>
+		<visual>
+			<file>british\british_cathedral.xml</file>
+			<bone>bone_cathedral</bone>
+		</visual>
+		<uix>80</uix>
+		<uiy>475</uiy>
+		<camera>ethiopia\ethiopia_homecity_cathedral_camera.cam</camera>
+		<widescreencamera>ethiopia\ethiopia_homecity_cathedral_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>homecity\buildings_west\cathedral_icon</portrait>
     <displaynamestringid>24969</displaynamestringid>
@@ -2013,15 +2015,15 @@
     <trainbuilding>1</trainbuilding>
   </building>
   <building>
-    <name>ManufacturingPlant</name>
-    <visual>
-      <file>british\british_manufacturing_plant.xml</file>
-      <bone>bone_manufacturing_plant</bone>
-    </visual>
-    <uix>450</uix>
-    <uiy>275</uiy>
-    <camera>ethiopia\ethiopia_homecity_camera.cam</camera>
-    <widescreencamera>ethiopia\ethiopia_homecity_widescreencamera.cam</widescreencamera>
+		<name>ManufacturingPlant</name>
+		<visual>
+			<file>british\british_manufacturing_plant.xml</file>
+			<bone>bone_market</bone>
+		</visual>
+		<uix>450</uix>
+		<uiy>275</uiy>
+		<camera>ethiopia\ethiopia_homecity_dock_camera.cam</camera>
+		<widescreencamera>ethiopia\ethiopia_homecity_dock_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\manufacturing_plant_icon</portrait>
     <displaynamestringid>24972</displaynamestringid>
@@ -2083,13 +2085,13 @@
   <building>
     <name>Dock</name>
     <visual>
-      <file>german\german_dock.xml</file>
-      <bone>bone_dock</bone>
-    </visual>
-    <uix>200</uix>
-    <uiy>250</uiy>
-    <camera>ethiopia\ethiopia_homecity_camera.cam</camera>
-    <widescreencamera>ethiopia\ethiopia_homecity_widescreencamera.cam</widescreencamera>
+			<file>scotish\scottish_burgha.xml</file>
+			<bone>bone_dock</bone>
+		</visual>
+		<uix>200</uix>
+		<uiy>250</uiy>
+		<camera>ethiopia\ethiopia_homecity_market_camera.cam</camera>
+		<widescreencamera>ethiopia\ethiopia_homecity_market_widescreencamera.cam</widescreencamera>
     <unlocklevel>0</unlocklevel>
     <portrait>ui\home_city\harbor_icon</portrait>
     <displaynamestringid>35745</displaynamestringid>
