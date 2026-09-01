@@ -101,7 +101,7 @@
     <string _locid="113211">Reemplaza todos tus arqueros de tiro largo con rangers y reemplaza tus envíos de arqueros de tiro largo por envíos de rangers.</string>
     <string _locid="125204">Entrepostos</string>
     <string _locid="125205">Tus centros urbanos generan automáticamente todos los recursos + 1 vagón de feitoria.</string>
-    <string _locid="30632">Más cara que una casa normal. Genera un yeoman al construirla. Soporta 10 habitantes.</string>
+    <string _locid="30632">Más cara que una casa normal. Genera un yeoman al construirla. Admite 10 de población.</string>
 	<string _locid="104920">Ataque de los guerreros del asentamiento de guerra</string>
     <string _locid="104921">Puntos de resistencia de los guerreros del asentamiento de guerra</string>
     <string _locid="104922">Combate de los guerreros del asentamiento de guerra</string>
@@ -2247,7 +2247,7 @@
 		<string _locid="601549" symbol="cStringAbilityNameUokeRaze">Arrasar</string>
         <string _locid="601550" symbol="cStringAbilityRolloverUokeRaze">Aumenta temporalmente el daño de tus unidades contra edificios.</string>
 		<string _locid="601551" symbol="cStringAbilityNameEraNukuFertilization">Crecimiento repentino</string>
-        <string _locid="601552" symbol="cStringAbilityRolloverEraNukuFertilization">Aumenta temporalmente las tasas de recolección de tus aldeanos en los huertos de vegetales.</string>
+        <string _locid="601552" symbol="cStringAbilityRolloverEraNukuFertilization">Aumenta temporalmente las tasas de recolección de tus aldeanos en los manavais.</string>
 		<string _locid="601553" symbol="cStringAbilityNameHinaOioMarineScouts">Exploradores marinos</string>
         <string _locid="601554" symbol="cStringAbilityRolloverHinaOioMarineScouts">Revela temporalmente la ubicación de cada muelle, barco, pez y ballena en el mapa y aumenta las tasas de recolección de peces y ballenas de tus barcos.</string>
 		<string _locid="601555" symbol="cStringAbilityNameMakeMakeCreation">Bendición de la creación</string>
@@ -2282,7 +2282,7 @@
 		<string _locid="601584">Aumenta las tasas de recolección de los aldeanos en los manavai.</string>
 		<string _locid="601585">Agricultura de secano</string>
 		<string _locid="601586">Sistemas agroforestales de secano</string>
-		<string _locid="601587">Tragar</string>
+		<string _locid="601587">Golondrina</string>
 		<string _locid="601588">Unidad de vigilancia voladora con alta velocidad de movimiento.</string>
 		<string _locid="601589">Golondrina de Moto Nui</string>
 		<string _locid="601590">Envía una golondrina desde la isla Moto Nui que se mueve rápido y explora.</string>
@@ -2897,7 +2897,7 @@
         <string _locid="602201">Toldería</string>
         <string _locid="602202">Refugio Chárrua que sustenta a 10 personas y que puede empacarse y luego transformarse en un edificio charrúa por 100 madera menos.</string>
 		<string _locid="602203" symbol="cStringCivNameCharrua">Charrúas</string>
-        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nSus casas únicas, las tolderías, se pueden empacar en un viajero charrúa, que a su vez puede transformarse en cualquier edificio muy lentamente pero de forma gratuita. Tienen mejoras de caza adicionales en el mercado y en lugar de granjas tienen pasturas que generan ganado salvaje que pueden cazar. Las pasturas también contienen mejoras en el rendimiento de la caza que eventualmente pueden convertir al ganado en rubia gallega, que proporciona alimentos infinitos. Pueden entrenar caballería en grupos de 7 en su corral único.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nAphia, ña tinú, lai detí, malonero charrúa, jabalinero juai, trotón riflero, macanero, incendiario montado, falconete capturado.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nToldería, pastura, choza de tela, corral charrúa, campamento de asedio.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias Únicas:&lt;/color&gt;\nCeremonia de caza\n\nEl pueblo charrúa era cazador-recolector seminómada que vivía en todo Uruguay y el Noreste de Argentina, así como el Sur de Brasil. Los guerreros charrúas se volvieron muy hábiles en la batalla y por esta razón son héroes fundamentales en la cultura uruguaya moderna. Supuestamente, los charrúas mataron a los exploradores españoles en su primera llegada. Esto llevó a tres siglos de resistencia y rebelión. Los charrúas no sólo lucharon contra los españoles; también participaron en batallas en ocasiones contra las potencias británica, portuguesa y más tarde brasileña.</string>
+        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativa americana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación por civilización:&lt;/color&gt;\nSus casas únicas, las tolderías, se pueden empacar en un viajero charrúa, que a su vez puede transformarse en cualquier edificio muy lentamente pero de forma gratuita. Tienen mejoras de caza adicionales en el mercado y en lugar de granjas tienen pasturas que generan ganado salvaje que pueden cazar. Las pasturas también contienen mejoras en el rendimiento de la caza que eventualmente pueden convertir al ganado en rubia gallega, que proporciona alimentos infinitos. Pueden entrenar caballería en grupos de 7 en su corral único.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nAfia, ña tinú, lai detí, malonero charrúa, jabalinero juai, trotón riflero, macanero, incendiario montado, falconete capturado.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nToldería, pastura, choza de tela, corral charrúa, campamento de asedio.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias Únicas:&lt;/color&gt;\nCeremonia de caza\n\nEl pueblo charrúa era cazador-recolector seminómada que vivía en todo Uruguay y el Noreste de Argentina, así como el Sur de Brasil. Los guerreros charrúas se volvieron muy hábiles en la batalla y por esta razón son héroes fundamentales en la cultura uruguaya moderna. Supuestamente, los charrúas mataron a los exploradores españoles en su primera llegada. Esto llevó a tres siglos de resistencia y rebelión. Los charrúas no sólo lucharon contra los españoles; también participaron en batallas en ocasiones contra las potencias británica, portuguesa y más tarde brasileña.</string>
 	    <string _locid="602205" symbol="cStringCultureCharrua">Charrúa</string>
         <string _locid="602206">Río De La Plata</string>
         <string _locid="602207">Aldeano nativo de la selva tropical que no puede recolectar monedas, pero puede recolectar otros recursos.</string>
@@ -3038,8 +3038,8 @@
         <string _locid="602342">2 falconetes capturados</string>
         <string _locid="602343">4 falconetes capturados</string>
         <string _locid="602344">Garra charrúa</string>
-        <string _locid="602345">Deporte del lanzamiento de bolas</string>
-        <string _locid="602346">El tradicional deporte charrúa de lanzamiento de bolas aumenta el alcance y el daño de tu lai detis.</string>
+        <string _locid="602345">Bola perdida</string>
+        <string _locid="602346">Lai detis e incendiados montados con mejor rango y ataque.</string>
         <string _locid="602347">Batalla de Salsipuedes</string>
         <string _locid="602348">¡La Batalla de Salsipuedes está sobre nosotros! El coste de población de la infantería cuerpo a cuerpo charrúa aumenta a 2, ¡pero puedes tener 30 de población adicional!</string>
         <string _locid="602349">Carreras charrúa a pie</string>
@@ -5054,7 +5054,7 @@
 		<string _locid="604375">Montañero</string>
 		<string _locid="604376">Granadero con menos puntos de resistencia pero mayor alcance. Efectivo contra la infantería y edificios.</string>
 		<string _locid="604377">Cebo para animales</string>
-		<string _locid="604378">Otorga 1 bisonte por cada edificio que tengas actualmente y permite que todos los edificios aumenten las tasas de recolección de la caza de los aldeanos cercanos.</string>
+		<string _locid="604378">Otorga 1 bisonte por cada edificio que tengas actualmente (excluyendo muros) y permite que todos los edificios aumenten las tasas de recolección de la caza de los aldeanos cercanos.</string>
 		<string _locid="604379">Los árboles duran mucho más. Los costos de las monedas de lai detis, jabalineros juai y trotones Rifleros se reemplazan por madera.</string>
 		<string _locid="604380">Almacén de armas avanzado</string>
 		<string _locid="604381">Un gran tiburón blanco que saquea y lucha junto a los piratas.</string>
@@ -5575,7 +5575,7 @@
 		<string _locid="604896">La versión mejorada de color crema de la planta de fabricación.</string>
 		 <string _locid="604897">Praga</string>
         <string _locid="604898" symbol="cStringCivNameBohemians">Bohemios</string>
-        <string _locid="604899" symbol="cStringCivRolloverBohemians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos hospes son aldeanos únicos que recolectan más rápido de los molinos y arbustos de bayas. Algunos carros husitas y wagenburgos se benefician de mejoras sinérgicas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de guardia real:&lt;/color&gt;\nAlarbardero (earspooner), dragón (dragones de Montecuccoli) y motero (houfnice)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMangual husita, arcabucero, vagón husita, tarasnice.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nKunstkammer, wagenburg.\n\nBajo el liderazgo de León el Magnífico, Armenia ascendió de principado a reino gracias a su apoyo al Sacro Imperio Romano Germánico. Rápidamente se convirtió en una potencia relevante en su región, apoyando también a los cruzados europeos y convirtiéndose en un bastión de la cristiandad.</string>
+        <string _locid="604899" symbol="cStringCivRolloverBohemians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos hospes son aldeanos únicos que recolectan más rápido de los molinos y arbustos de bayas. Algunos carros husitas y wagenburgos se benefician de mejoras sinérgicas.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de guardia real:&lt;/color&gt;\nAlarbardero (earspooner), dragón (dragones de Montecuccoli) y mortero (houfnice)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMangual husita, arcabucero, vagón husita, tarasnice.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nKunstkammer, wagenburg.\n\nBajo el liderazgo de León el Magnífico, Armenia ascendió de principado a reino gracias a su apoyo al Sacro Imperio Romano Germánico. Rápidamente se convirtió en una potencia relevante en su región, apoyando también a los cruzados europeos y convirtiéndose en un bastión de la cristiandad.</string>
         <string _locid="604900">Hospe</string>
         <string _locid="604901">VIL Hospe</string>
         <string _locid="604902">Aldeano bohemio de origen bávaro que recoge frutos de molinos y arbustos de bayas más rápido que un colono normal.</string>
@@ -5797,7 +5797,7 @@
         <string _locid="605118">7 lanceros carelios</string>
         <string _locid="605119">13 lanceros carelios</string>
         <string _locid="605120">Kampung</string>
-        <string _locid="605121">Entrena guerreros nativos de las tribus aliadas. Soporta 10 de población.</string>
+        <string _locid="605121">Entrena guerreros nativos de las tribus aliadas. Admite 10 de población.</string>
         <string _locid="605122">Molino de agua</string>
         <string _locid="605123">Choza sangoma</string>
         <string _locid="605124">Entrena chamanes sangoma, otorga mejoras y genera experiencia. Las tecnologías recibidas de las alianzas se investigan aquí.</string>
@@ -6331,7 +6331,7 @@
 		<string _locid="605652">7 qamutiiks</string>
 		<string _locid="605653">Mejoras del rancho</string>
 		<string _locid="605654">Los ranchos pueden albergar 5 habitantes más después de investigar las sembradoras y 5 habitantes más después de investigar los fertilizantes artificiales.</string>
-		<string _locid="605655">Soporta 15 habitantes. Fuente de alimento lenta e infinita. Limitado a 5 recolectores. Las vacas asignadas a los ranchos generan oro lentamente.</string>
+		<string _locid="605655">Admite 15 de población. Fuente de alimento lenta e infinita. Limitado a 5 recolectores. Las vacas asignadas a los ranchos generan oro lentamente.</string>
 		<string _locid="605656">Casa / edificio de alimentos</string>
 		<string _locid="605657">Bacatá</string>
 		<string _locid="605658" symbol="cStringCivNameMuisca">Muisca</string>
@@ -6790,10 +6790,10 @@
 		<string _locid="606111">Genera caballos con el tiempo que pueden transformarse en unidades de caballería.</string>
 		<string _locid="606112">Edificio especial</string>
 		<string _locid="606113">Campamento de jinetes</string>
-		<string _locid="606114">Soporta 15 de población y entrena y mejora a la caballería.</string>
-		<string _locid="606115">Soporta 15 de población y entrena a la caballería.</string>
+		<string _locid="606114">Admite 15 de población y entrena y mejora a la caballería.</string>
+		<string _locid="606115">Admite 15 de población y entrena a la caballería.</string>
 		<string _locid="606116">Crannog</string>
-		<string _locid="606117">Soporta 10 de población, aumenta la velocidad de recolección de los pesqueros cercanos y les permite guarecerse para ganar un ataque a distancia.</string>
+		<string _locid="606117">Admite 10 de población, aumenta la velocidad de recolección de los pesqueros cercanos y les permite guarecerse para ganar un ataque a distancia.</string>
 		<string _locid="606118">Islote artificial</string>
 		<string _locid="606119">Dùn</string>
 		<string _locid="606120">Poderoso fuerte único con puede entrenar unidades.</string>
@@ -6802,7 +6802,7 @@
 		<string _locid="606123">Se transforma en un dún, un fuerte único.</string>
 		<string _locid="606124">Se transforma en un dún</string>
 		<string _locid="606125">Burgh</string>
-		<string _locid="606126">Soporta 15 de población, aumenta la velocidad de recolección de los aldeanos cercanos e investiga las mejoras tempranas del mercado.</string>
+		<string _locid="606126">Admite 15 de población, aumenta la velocidad de recolección de los aldeanos cercanos e investiga las mejoras tempranas del mercado.</string>
 		<string _locid="606127">Currach</string>
 		<string _locid="606128">BAR Currach</string>
 		<string _locid="606129">Pesquero eficiente que recolecta alimentos de los peces y monedas de las ballenas. Puede usar la habilidad cola de viento para navegar más rápido por unos segundos.</string>
@@ -7241,6 +7241,20 @@
         <string _locid="606562">Envía un número de inquisidores y les permite atacar más rápido cuerpo a cuerpo a medida que pierden puntos de resistencia.</string>
         <string _locid="606563">Escudos Buckler</string>
         <string _locid="606564">Las unidades de infantería cuerpo a cuerpo reciben una pequeña cantidad de puntos de resistencia y un gran bono a su velocidad y velocidad de ataque.</string>
+		<string _locid="606565">Laiu Sam</string>
+        <string _locid="606566">Quillapí</string>
+        <string _locid="606567">Caballería con mejores puntos de resistencia.</string>
+        <string _locid="606568">Hondas</string>
+        <string _locid="606569">Permite a los lai detís atacar más rápido.</string>
+        <string _locid="606570">Los primeros gauchos</string>
+        <string _locid="606571">Los maloneros charrúa ahora mejoran automáticamente. Además, las mejoras del resto de unidades de caballería son más baratas.</string>
+        <string _locid="606572">Arcos de guayabo colorado</string>
+        <string _locid="606573">Afia con mejor ataque.</string>
+        <string _locid="606574">Identificación de hierbas</string>
+        <string _locid="606575">Infantería, especialmente la infantería cuerpo a cuerpo, con mejores puntos de resistencia.</string>
+        <string _locid="606576">3 maloneros charrúa</string>
+        <string _locid="606577">4 maloneros charrúa</string>
+        <string _locid="606578">6 maloneros charrúa</string>
 	
     <string _locid="41865" symbol="cStringdeBagpiperFrighten">Tubos de la muerte</string>	
     <string _locid="130916">Corte Claymore</string>
