@@ -15,8 +15,21 @@ rule houseMonitor
 inactive
 minInterval 3
 {
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule houseMonitor ---");
    if (needMoreHouses() == false)
    {
+      debugBuildings("We don't need more Houses right now.");
+      return;
+   }
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
       return;
    }
    
@@ -24,18 +37,22 @@ minInterval 3
    
    if ((cMyCiv != cCivChinese) && (cMyCiv != cCivSPCChinese))
    {
-      if (kbGetBuildLimit(cMyID, gHouseUnit) <= kbUnitCount(cMyID, gHouseUnit, cUnitStateABQ) + 
-            aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gHouseUnit, true))
+      if (kbGetBuildLimit(cMyID, gHouseUnit) <= kbUnitCount(cMyID, gHouseUnit, cUnitStateABQ) +
+         aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gHouseUnit, true))
       {
+         debugBuildings("We're at our House BL.");
          return; // We're at our limit we can't build more.
       }
-   
+      
       buildPlanID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gHouseUnit);
-   
       if (buildPlanID < 0)
-      {                                                         
-         buildPlanID = createSimpleBuildPlan(gHouseUnit, 1, 95, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+      {
+         buildPlanID = createSimpleBuildPlan(gHouseUnit, 1, 95, true, cEconomyEscrowID, mainBaseID, 1);
          aiPlanSetDesiredResourcePriority(buildPlanID, 65);
+      }
+      else
+      {
+         debugBuildings("We're already building a House.");
       }
    }
    else // We're Chinese and we must get some population upgrades which become the best choice after we have 4 Villages.
@@ -43,33 +60,43 @@ minInterval 3
       int villageCount = kbUnitCount(cMyID, cUnitTypeypVillage, cUnitStateAlive);
       int upgradePlanID = -1;
       buildPlanID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gHouseUnit);
-   
+      
       if (villageCount < 4)
       {
          if (buildPlanID < 0)
-         {                                                         
-            buildPlanID = createSimpleBuildPlan(gHouseUnit, 1, 95, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         {
+            buildPlanID = createSimpleBuildPlan(gHouseUnit, 1, 95, true, cEconomyEscrowID, mainBaseID, 1);
             aiPlanSetDesiredResourcePriority(buildPlanID, 65);
+         }
+         else
+         {
+            debugBuildings("We're already building a House.");
          }
       }
       else if (((researchSimpleTech(cTechypVillagePopCapIncrease, cUnitTypeypVillage, -1, 65) == true) &&
-                (researchSimpleTech(cTechypVillagePopCapIncrease2, cUnitTypeypVillage, -1, 65) == true) &&
-                (researchSimpleTech(cTechypVillagePopCapIncrease3, cUnitTypeypVillage, -1, 65) == true) &&
-                (researchSimpleTech(cTechypVillagePopCapIncrease4, cUnitTypeypVillage, -1, 65) == true)) == false)
+         (researchSimpleTech(cTechypVillagePopCapIncrease2, cUnitTypeypVillage, -1, 65) == true) &&
+         (researchSimpleTech(cTechypVillagePopCapIncrease3, cUnitTypeypVillage, -1, 65) == true) &&
+         (researchSimpleTech(cTechypVillagePopCapIncrease4, cUnitTypeypVillage, -1, 65) == true)) == false)
       {
+         debugBuildings("We're researching Village pop cap increasing upgrades instead of building Villages.");
          return;
       }
       else // We have 4 or more Villages.
       {
-         if (kbGetBuildLimit(cMyID, gHouseUnit) <= kbUnitCount(cMyID, gHouseUnit, cUnitStateABQ) + 
+         if (kbGetBuildLimit(cMyID, gHouseUnit) <= kbUnitCount(cMyID, gHouseUnit, cUnitStateABQ) +
             aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gHouseUnit, true))
          {
+            debugBuildings("We're at our Villages BL.");
             return; // We're at our limit so we can't build more.
          }
          if (buildPlanID < 0)
-         {                                                         
-            buildPlanID = createSimpleBuildPlan(gHouseUnit, 1, 95, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         {
+            buildPlanID = createSimpleBuildPlan(gHouseUnit, 1, 95, true, cEconomyEscrowID, mainBaseID, 1);
             aiPlanSetDesiredResourcePriority(buildPlanID, 65);
+         }
+         else
+         {
+            debugBuildings("We're already building a Villages.");
          }
       }
    }
@@ -88,2013 +115,32 @@ minInterval 3
 {
    if ((agingUp() == true) || (kbGetAge() > cAge1))
    {
-      xsDisableSelf();
+      xsDisableRule("extraHouseMonitor");
       return;
    }
-   
-   int houseBuildPlanID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gHouseUnit);
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
 
+   debugBuildings("--- Running rule extraHouseMonitor ---");
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   int houseBuildPlanID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gHouseUnit);
+   
+   // We don't want to disturb our economy for these
+   // so only built them when we have enough resources.
    if ((houseBuildPlanID < 0) &&
-       (kbCanAffordUnit(gHouseUnit, cEconomyEscrowID) == true))// We don't want to disturb our economy for these
-   {                                                           // so only built them when we have enough resources.
-      houseBuildPlanID = createSimpleBuildPlan(gHouseUnit, 1, 95, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+      (kbCanAffordUnit(gHouseUnit, cEconomyEscrowID) == true))
+   {
+      debugBuildings("Creating another House build plan.");
+      houseBuildPlanID = createSimpleBuildPlan(gHouseUnit, 1, 95, true, cEconomyEscrowID, mainBaseID, 1);
       aiPlanSetDesiredResourcePriority(houseBuildPlanID, 65);
    }
-}
-
-//==============================================================================
-// buildingPlacementFailedHandler
-//==============================================================================
-void buildingPlacementFailedHandler(int baseID = -1, int puid = -1)
-{
-   if (puid == gDockUnit)
-   {
-      return;
-   }
-   if ((puid == cUnitTypedeTorp) && (cMyCiv == cCivDESwedish))
-   {
-      int last = xsArrayGetSize(gTorpPositionsToAvoid);
-      xsArrayResizeVector(gTorpPositionsToAvoid, last + 1);
-      xsArraySetVector(gTorpPositionsToAvoid, last - 1, gTorpPosition);
-      houseMonitor();
-      return;
-   }
-   if (puid == cUnitTypedeField)
-   {
-      int numberFullGranaries = xsArrayGetSize(gFullGranaries);
-      for (i = 0; < numberFullGranaries)
-      {
-         int granaryID = xsArrayGetInt(gFullGranaries, i);
-         if (granaryID == gFieldGranaryID)
-         {
-            break;
-         }
-         if (granaryID >= 0 && kbUnitGetPlayerID(granaryID) == cMyID)
-         {
-            continue;
-         }
-         xsArraySetInt(gFullGranaries, i, gFieldGranaryID);
-         break;
-      }
-   }
-   if (baseID < 0)
-   {
-      // Assuming main base.
-      baseID = kbBaseGetMainID(cMyID);
-   }
-
-   static int basesToAvoid = -1;
-   static int lastExpansionTime = 0;
-   bool expand = true;
-
-   if (basesToAvoid < 0)
-   {
-      basesToAvoid = xsArrayCreateInt(5, -1, "Bases to avoid expanding");
-   }
-
-   for (i = 0; < 5)
-   {
-      if (xsArrayGetInt(basesToAvoid, i) == baseID)
-      {
-         expand = false;
-         break;
-      }
-   }
-
-   float newDistance = 0.0;
-   if (expand == true)
-   {
-      vector baseLocation = kbBaseGetLocation(cMyID, baseID);
-      int baseAreaGroup = kbAreaGroupGetIDByPosition(baseLocation);
-      int numberAreas = kbAreaGetNumber();
-      newDistance = kbBaseGetDistance(cMyID, baseID) + 10.0;
-      // Make sure new areas we cover are in the same area group.
-      for (i = 0; < numberAreas)
-      {
-         vector location = kbAreaGetCenter(i);
-         if (distance(location, baseLocation) > newDistance)
-         {
-            continue;
-         }
-         if (kbAreaGroupGetIDByPosition(location) == baseAreaGroup)
-         {
-            continue;
-         }
-         for (j = 0; < 5)
-         {
-            if (xsArrayGetInt(basesToAvoid, j) == -1)
-            {
-               xsArraySetInt(basesToAvoid, baseID);
-               break;
-            }
-         }
-         expand = false;
-         break;
-      }
-   }
-
-   if (expand == false)
-   {
-      return;
-   }
-
-   int time = xsGetTime();
-   if ((time - lastExpansionTime) > 1 * 60 * 1000)
-   {
-      debugBuildings("Expanding base " + baseID + " to " + newDistance);
-      kbBaseSetPositionAndDistance(cMyID, baseID, baseLocation, newDistance);
-      lastExpansionTime = time;
-   }
-}
-
-//==============================================================================
-// selectClosestBuildPlanPosition
-// Find the closest location to the unit to build.
-//==============================================================================
-void selectClosestBuildPlanPosition(int planID = -1, int baseID = -1)
-{
-   aiPlanSetVariableBool(planID, cBuildPlanInfluenceAtBuilderPosition, 0, true);
-   aiPlanSetVariableFloat(planID, cBuildPlanInfluenceBuilderPositionValue, 0, 100.0);    // 100m range.
-   aiPlanSetVariableFloat(planID, cBuildPlanInfluenceBuilderPositionDistance, 0, 200.0); // 200 points max
-   aiPlanSetVariableInt(planID, cBuildPlanInfluenceBuilderPositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-   // Base ID.
-   aiPlanSetBaseID(planID, baseID);
-}
-
-//==============================================================================
-// selectShrineBuildPlanPosition
-//==============================================================================
-void selectShrineBuildPlanPosition(int planID = -1, int baseID = -1)
-{
-   if ((gDefenseReflexBaseID == kbBaseGetMainID(cMyID)) || // Don't try to be fancy with Shrines when we're under attack, we need pop.
-       (aiGetGameStartingResources() == cGameStartingResourcesInfinite)) 
-   {
-      selectClosestBuildPlanPosition(planID, baseID);
-      return;
-   }
-
-   static int huntableQuery = -1;
-   static int closeHuntableQuery = -1;
-   static int closeShrineQuery = -1;
-   static int townCenterQuery = -1;
-   static int closeTownCenterQuery = -1;
-
-   if (huntableQuery < 0) // First run.
-   {
-      huntableQuery = kbUnitQueryCreate("Huntable query for Shrine placement");
-      kbUnitQuerySetPlayerID(huntableQuery, 0);
-      kbUnitQuerySetUnitType(huntableQuery, cUnitTypeHuntable);
-      kbUnitQuerySetMaximumDistance(huntableQuery, 100.0);
-      kbUnitQuerySetAscendingSort(huntableQuery, true);
-      kbUnitQuerySetState(huntableQuery, cUnitStateAlive);
-      
-      closeHuntableQuery = kbUnitQueryCreate("Close huntable query for Shrine placement");
-      kbUnitQuerySetPlayerID(closeHuntableQuery, 0);
-      kbUnitQuerySetUnitType(closeHuntableQuery, cUnitTypeHuntable);
-      kbUnitQuerySetMaximumDistance(closeHuntableQuery, 15.0);
-      kbUnitQuerySetState(closeHuntableQuery, cUnitStateAlive);
-      
-      closeShrineQuery = kbUnitQueryCreate("Close Shrine query for Shrine placement");
-      kbUnitQuerySetPlayerRelation(closeShrineQuery, cPlayerRelationAny);
-      kbUnitQuerySetUnitType(closeShrineQuery, cUnitTypeAbstractShrine);
-      kbUnitQuerySetMaximumDistance(closeShrineQuery, 25.0);
-      kbUnitQuerySetState(closeShrineQuery, cUnitStateABQ);
-      
-      townCenterQuery = kbUnitQueryCreate("Town Center query for Shrine placement");
-      kbUnitQuerySetPlayerID(townCenterQuery, -1);
-      kbUnitQuerySetPlayerRelation(townCenterQuery, cPlayerRelationAllyExcludingSelf);
-      kbUnitQuerySetUnitType(townCenterQuery, cUnitTypeAgeUpBuilding);
-      kbUnitQuerySetState(townCenterQuery, cUnitStateABQ);
-      
-      closeTownCenterQuery = kbUnitQueryCreate("Close Town Center query for Shrine placement");
-      kbUnitQuerySetPlayerID(closeTownCenterQuery, -1);
-      kbUnitQuerySetPlayerRelation(closeTownCenterQuery, cPlayerRelationAllyExcludingSelf);
-      kbUnitQuerySetUnitType(closeTownCenterQuery, cUnitTypeAgeUpBuilding);
-      kbUnitQuerySetMaximumDistance(closeTownCenterQuery, 50.0);
-      kbUnitQuerySetState(closeTownCenterQuery, cUnitStateABQ);
-   }
-   
-   vector baseLocation = kbBaseGetLocation(cMyID, baseID);
-   kbUnitQuerySetPosition(huntableQuery, baseLocation);
-   kbUnitQueryResetResults(huntableQuery);
-   int huntableCount = kbUnitQueryExecute(huntableQuery);
-   debugBuildings("Shrine placement search found: " + huntableCount + " huntables");
-   
-   vector townCenterLocation = cInvalidVector;
-   kbUnitQueryResetResults(townCenterQuery);
-   int tcCount = kbUnitQueryExecute(townCenterQuery);
-   int closeTownCenterCount = -1;
-   debugBuildings("Shrine placement search found: " + tcCount + " Town Centers");
-   
-   vector huntLocation = cInvalidVector;
-   bool goodPlaceFound = false;
-   int closeHuntables = -1;
-   int closeShrines = -1;
-   bool closeTC = false;
-   for (int i = 0; i < huntableCount; i++)
-   {
-      closeTC = false;
-      kbUnitQueryResetResults(closeHuntableQuery);
-      kbUnitQueryResetResults(closeShrineQuery);
-      huntLocation = kbUnitGetPosition(kbUnitQueryGetResult(huntableQuery, i));
-
-      kbUnitQuerySetPosition(closeHuntableQuery, huntLocation);
-      kbUnitQuerySetPosition(closeShrineQuery, huntLocation);
-      
-      closeHuntables = kbUnitQueryExecuteOnQuery(closeHuntableQuery, huntableQuery);
-      debugBuildings("Close herdables: " + closeHuntables);
-      
-      closeShrines = kbUnitQueryExecute(closeShrineQuery);
-      debugBuildings("Close Shrines: " + closeShrines);
-      
-      if (closeHuntables > closeShrines * 4)
-   {
-         kbUnitQueryResetResults(closeTownCenterQuery);
-         kbUnitQuerySetPosition(closeTownCenterQuery, huntLocation);
-         closeTownCenterCount = kbUnitQueryExecuteOnQuery(closeTownCenterQuery, townCenterQuery);
-         debugBuildings("Close Town Centers: " + closeTownCenterCount);
-
-         for (int j = 0; j < closeTownCenterCount; j++)
-      {
-            // We've found all Town Centers that are within 50 meters of the hunt we found.
-            // If that Town Center is within 50 meters of our base we've spawned very close and 
-            // will build the Shrine anyway. If it's not we don't build the Shrine to prevent stealing hunt.
-            townCenterLocation = kbUnitGetPosition(kbUnitQueryGetResult(closeTownCenterQuery, j));
-            if (distance(baseLocation, townCenterLocation) < 50.0)
-            {
-               closeTC = true;
-               debugBuildings("Found a Town Center that's too close to the Shrine spot, won't build there");
-               break;
-            }
-         }
-         if (closeTC == false)
-         {
-            debugBuildings("Found a good place to build a shrine at: " + huntLocation);
-         goodPlaceFound = true;
-         break;
-      }
-   }
-   }
-
-   if (goodPlaceFound == true)
-   {
-      aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, huntLocation);
-      aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 30.0);
-      aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, huntLocation);          // Influence toward position
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 100.0);          // 100m range.
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 200.0);             // 200 points max
-      aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-   }
-   else
-   {
-      selectClosestBuildPlanPosition(planID, baseID);
-   }
-}
-
-//==============================================================================
-// selectTorpBuildPlanPosition
-//==============================================================================
-void selectTorpBuildPlanPosition(int planID = -1, int baseID = -1)
-{
-   if ((gDefenseReflexBaseID == kbBaseGetMainID(cMyID)) || // Don't try to be fancy with Torps when we're under attack, we need pop.
-       (aiGetGameStartingResources() == cGameStartingResourcesInfinite)) 
-   {
-      selectClosestBuildPlanPosition(planID, baseID);
-      return;
-   }
-   
-   static int resourceQuery = -1;
-   static int torpQuery = -1;
-
-   if (resourceQuery < 0)
-   {
-      resourceQuery = kbUnitQueryCreate("Resource query for torp placement");
-      kbUnitQuerySetPlayerID(resourceQuery, 0);
-      kbUnitQuerySetPosition(resourceQuery, kbBaseGetLocation(cMyID, baseID));
-      kbUnitQuerySetMaximumDistance(resourceQuery, kbBaseGetMaximumResourceDistance(cMyID, baseID));
-      kbUnitQuerySetAscendingSort(resourceQuery, true);
-
-      torpQuery = kbUnitQueryCreate("Torp query for torp placement");
-      kbUnitQuerySetPlayerRelation(torpQuery, cPlayerRelationAny);
-      kbUnitQuerySetUnitType(torpQuery, cUnitTypedeTorp);
-   }
-
-   int numberFound = 0;
-   int numberTorps = kbUnitQueryExecute(torpQuery);
-   vector position = cInvalidVector;
-   int numberPositionsToAvoid = xsArrayGetSize(gTorpPositionsToAvoid);
-   bool goodPlaceFound = false;
-   bool isMine = false;
-   int unitID = -1;
-   int amount = 0;
-   int resourceType = cResourceGold;
-   int torpID = -1;
-   vector positionToAvoid = cInvalidVector;
-
-   // Search for mines first.
-   kbUnitQuerySetUnitType(resourceQuery, cUnitTypeAbstractMine);
-   numberFound = kbUnitQueryExecute(resourceQuery);
-
-   for (i = 0; < numberFound)
-   {
-      unitID = kbUnitQueryGetResult(resourceQuery, i);
-      position = kbUnitGetPosition(unitID);
-      for (j = 0; < numberPositionsToAvoid - 1)
-      {
-         positionToAvoid = xsArrayGetVector(gTorpPositionsToAvoid, numberPositionsToAvoid - j - 1);
-         if (position == positionToAvoid)
-         {
-            position = cInvalidVector;
-            break;
-         }
-      }
-      if (position == cInvalidVector)
-      {
-         continue;
-      }
-      amount = kbUnitGetResourceAmount(unitID, cResourceGold);
-      for (j = 0; < numberTorps)
-      {
-         torpID = kbUnitQueryGetResult(torpQuery, j);
-         if (distance(kbUnitGetPosition(torpID), position) >= 24.0)
-         {
-            continue;
-         }
-         amount = amount - 500;
-      }
-      if (amount < 500)
-      {
-         continue;
-      }
-      debugBuildings("Found good location to build torp at: " + position + " , resource: " + kbGetResourceName(resourceType));
-      goodPlaceFound = true;
-      isMine = true;
-      break;
-   }
-
-   if (goodPlaceFound == false)
-   {
-      kbUnitQuerySetUnitType(resourceQuery, cUnitTypeResource);
-      numberFound = kbUnitQueryExecute(resourceQuery);
-
-      for (i = 0; < numberFound)
-      {
-         unitID = kbUnitQueryGetResult(resourceQuery, i);
-         // ignore movable resources
-         if (kbUnitIsType(unitID, cUnitTypeUnit) == true && kbUnitGetCurrentHitpoints(unitID) > 0.0)
-         {
-            continue;
-         }
-         if (kbUnitIsType(unitID, cUnitTypeAbstractMine) == true)
-         {
-            continue;
-         }
-         resourceType = cResourceFood;
-         if (kbUnitIsType(unitID, cUnitTypeTree) == true)
-         {
-            resourceType = cResourceWood;
-         }
-         position = kbUnitGetPosition(unitID);
-         for (j = 0; < numberPositionsToAvoid - 1)
-         {
-            positionToAvoid = xsArrayGetVector(gTorpPositionsToAvoid, numberPositionsToAvoid - j - 1);
-            if (position == positionToAvoid)
-            {
-               position = cInvalidVector;
-               break;
-            }
-         }
-         if (position == cInvalidVector)
-         {
-            continue;
-         }
-         amount = kbGetAmountValidResourcesByLocation(position, resourceType, cAIResourceSubTypeEasy, 6.0);
-         for (j = 0; < numberTorps)
-         {
-            torpID = kbUnitQueryGetResult(torpQuery, j);
-            if (distance(kbUnitGetPosition(torpID), position) >= 20.0)
-            {
-               continue;
-            }
-            amount = amount - 500;
-         }
-         if (amount < 500)
-         {
-            continue;
-         }
-         debugBuildings("Found good location to build torp at: " + position + " , resource: " + kbGetResourceName(resourceType));
-         goodPlaceFound = true;
-         break;
-      }
-   }
-
-   if (goodPlaceFound == true)
-   {
-      aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, position);
-      if (isMine == true)
-      {
-         aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 7.99);
-         aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionStep, 0, 0.25);
-      }
-      else
-      {
-         aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 5.99);
-      }
-      aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, position);              // Influence toward position
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 100.0);          // 100m range.
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 200.0);             // 200 points max
-      aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-      gTorpPosition = position;
-   }
-   else
-   {
-      selectClosestBuildPlanPosition(planID, baseID);
-   }
-}
-
-//==============================================================================
-// selectTribalMarketplaceBuildPlanPosition
-//==============================================================================
-bool selectTribalMarketplaceBuildPlanPosition(int planID = -1, int baseID = -1)
-{
-   static int mineQuery = -1;
-
-   if (mineQuery < 0)
-   {
-      mineQuery = kbUnitQueryCreate("Mine query for Tribal Marketplace placement");
-      kbUnitQuerySetPlayerID(mineQuery, 0);
-      kbUnitQuerySetUnitType(mineQuery, cUnitTypeAbstractMine);
-      kbUnitQuerySetMaximumDistance(mineQuery, 200.0);
-      kbUnitQuerySetAscendingSort(mineQuery, true);
-   }
-   kbUnitQuerySetPosition(mineQuery, kbBaseGetLocation(cMyID, baseID));
-   kbUnitQueryResetResults(mineQuery);
-   int mineCount = kbUnitQueryExecute(mineQuery);
-   int mineID = -1;
-   vector location = cInvalidVector;
-   bool goodPlaceFound = false;
-
-   debugBuildings("Starting Tribal Marketplace placement search, found: " + mineCount + " mines");
-   for (i = 0; < mineCount)
-   {
-      mineID = kbUnitQueryGetResult(mineQuery, i);
-      location = kbUnitGetPosition(mineID);
-      // Where should I build?
-      if (getUnitCountByLocation(cUnitTypedeFurTrade, cPlayerRelationAny, cUnitStateABQ, location, 15.0) > 0)
-      {
-         continue;
-      }
-      goodPlaceFound = true;
-      break;
-   }
-
-   if (goodPlaceFound == true)
-   {
-      aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, location);
-      aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 30.0);
-      aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, location);              // Influence toward position
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 100.0);          // 100m range.
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 200.0);             // 200 points max
-      aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-
-      aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitTypeID, 0, cUnitTypedeFurTrade);
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitDistance, 0, 10.0);
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitValue, 0, -20.0);
-      aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffLinear);
-      return (true);
-   }
-
-   return (false);
-}
-
-//==============================================================================
-// selectFieldBuildPlanPosition
-//==============================================================================
-bool selectFieldBuildPlanPosition(int planID = -1, int baseID = -1)
-{
-   static int granaryQuery = -1;
-
-   if (granaryQuery < 0)
-   {
-      granaryQuery = kbUnitQueryCreate("Granary query for field placement");
-      kbUnitQuerySetPlayerID(granaryQuery, cMyID);
-      kbUnitQuerySetUnitType(granaryQuery, cUnitTypeAbstractGranary);
-      kbUnitQuerySetMaximumDistance(granaryQuery, 200.0);
-      kbUnitQuerySetAscendingSort(granaryQuery, true);
-   }
-   kbUnitQuerySetPosition(granaryQuery, kbBaseGetLocation(cMyID, baseID));
-   kbUnitQueryResetResults(granaryQuery);
-   int granaryCount = kbUnitQueryExecute(granaryQuery);
-   int granaryID = -1;
-   vector location = cInvalidVector;
-   bool goodPlaceFound = false;
-   int size = xsArrayGetSize(gFullGranaries);
-   debugBuildings("Starting Field placement search, found: " + granaryCount + " granaries");
-   for (i = 0; < granaryCount)
-   {
-      granaryID = kbUnitQueryGetResult(granaryQuery, i);
-      location = kbUnitGetPosition(granaryID);
-      // Where should I build?
-      if (getUnitCountByLocation(cUnitTypedeField, cMyID, cUnitStateABQ, location, 10.0) >= 8)
-      {
-         continue;
-      }
-      bool full = false;
-      for (j = 0; < size)
-      {
-         if (granaryID == xsArrayGetInt(gFullGranaries, j))
-         {
-            full = true;
-            break;
-         }
-      }
-      if (full == true)
-      {
-         continue;
-      }
-      goodPlaceFound = true;
-      break;
-   }
-
-   if (goodPlaceFound == true)
-   {
-      aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, location);
-      aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 10.0);
-      aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionStep, 0, 0.25);
-
-      aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, location);              // Influence toward position
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 100.0);          // 100m range.
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 200.0);             // 200 points max
-      aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-      gFieldGranaryID = granaryID;
-   }
-   else
-   {
-      // Build another granary before building a field.
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeAbstractGranary);
-      if (planID < 0)
-      {
-         planID = createSimpleBuildPlan(cUnitTypeAbstractGranary, 1, 70, false, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 60);
-      }
-      return (false);
-   }
-   
-   return (true);
-}
-
-//==============================================================================
-// selectBoostableFarmBuildPlanPosition
-//==============================================================================
-bool selectBoostableFarmBuildPlanPosition(int planID = -1, int baseID = -1)
-{
-   static int granaryQuery = -1;
-
-   if (granaryQuery < 0)
-   {
-      granaryQuery = kbUnitQueryCreate("Granary query for field placement");
-      kbUnitQuerySetPlayerID(granaryQuery, cMyID);
-      kbUnitQuerySetUnitType(granaryQuery, cUnitTypeAbstractGranary);
-      kbUnitQuerySetMaximumDistance(granaryQuery, 200.0);
-      kbUnitQuerySetAscendingSort(granaryQuery, true);
-   }
-   kbUnitQuerySetPosition(granaryQuery, kbBaseGetLocation(cMyID, baseID));
-   kbUnitQueryResetResults(granaryQuery);
-   int granaryCount = kbUnitQueryExecute(granaryQuery);
-   int granaryID = -1;
-   vector location = cInvalidVector;
-   bool goodPlaceFound = false;
-   int size = xsArrayGetSize(gFullGranaries);
-   debugBuildings("Starting Field placement search, found: " + granaryCount + " granaries");
-   for (i = 0; < granaryCount)
-   {
-      granaryID = kbUnitQueryGetResult(granaryQuery, i);
-      location = kbUnitGetPosition(granaryID);
-      // Where should I build?
-      if (getUnitCountByLocation(cUnitTypeAbstractFarm, cMyID, cUnitStateABQ, location, 10.0) >= 8)
-      {
-         continue;
-      }
-      bool full = false;
-      for (j = 0; < size)
-      {
-         if (granaryID == xsArrayGetInt(gFullGranaries, j))
-         {
-            full = true;
-            break;
-         }
-      }
-      if (full == true)
-      {
-         continue;
-      }
-      goodPlaceFound = true;
-      break;
-   }
-
-   if (goodPlaceFound == true)
-   {
-      aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, location);
-      aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 10.0);
-      aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionStep, 0, 0.25);
-
-      aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, location);              // Influence toward position
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 100.0);          // 100m range.
-      aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 200.0);             // 200 points max
-      aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-      gFieldGranaryID = granaryID;
-   }
-   else
-   {
-      // Build another granary before building a field.
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeAbstractGranary);
-      if (planID < 0)
-      {
-         planID = createSimpleBuildPlan(cUnitTypeAbstractGranary, 1, 70, false, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 60);
-      }
-      return (false);
-   }
-   
-   return (true);
-}
-
-//==============================================================================
-// selectMountainMonasteryBuildPlanPosition
-//==============================================================================
-void selectMountainMonasteryBuildPlanPosition(int planID = -1, int baseID = -1)
-{
-   static int mineQuery = -1;
-   float maxDistance = kbBaseGetMaximumResourceDistance(cMyID, baseID);
-
-   if (mineQuery < 0)
-   {
-      mineQuery = kbUnitQueryCreate("Mine query for mountain monastery placement");
-      kbUnitQuerySetPlayerID(mineQuery, 0);
-      kbUnitQuerySetUnitType(mineQuery, cUnitTypeAbstractMine);
-      kbUnitQuerySetMaximumDistance(mineQuery, maxDistance);
-      kbUnitQuerySetAscendingSort(mineQuery, true);
-   }
-   kbUnitQuerySetPosition(mineQuery, kbBaseGetLocation(cMyID, baseID));
-   kbUnitQueryResetResults(mineQuery);
-   int mineCount = kbUnitQueryExecute(mineQuery);
-   int mineID = -1;
-   vector location = cInvalidVector;
-   bool goodPlaceFound = false;
-
-   debugBuildings("Starting mountain monastery placement search, found: " + mineCount + " mines");
-   for (i = 0; < mineCount)
-   {
-      mineID = kbUnitQueryGetResult(mineQuery, i);
-      location = kbUnitGetPosition(mineID);
-      // Where should I build?
-      if (getUnitCountByLocation(cUnitTypedeMountainMonastery, cPlayerRelationAny, cUnitStateABQ, location, 5.0) > 0)
-      {
-         continue;
-      }
-      goodPlaceFound = true;
-      break;
-   }
-
-   if (goodPlaceFound == true)
-   {
-      aiPlanSetVariableInt(planID, cBuildPlanSocketID, 0, mineID);
-   }
-   else
-   {
-      aiPlanSetBaseID(planID, baseID);
-   }
-}
-
-//==============================================================================
-// FARMING BOOSTER BUILDING SYSTEM
-//
-// COMPLETELY INDEPENDENT FROM THE GRANARY SYSTEM.
-//
-// For each civilization:
-//
-//    1. Determine which concrete building this civ should construct.
-//    2. Use gEconUnit as the builder.
-//    3. Search every building in farmingboosterBuildings.
-//    4. If a Farming Booster exists within 40 units of a target, do nothing.
-//    5. Otherwise create a Farming Booster build plan near that target.
-//
-//==============================================================================
-
-
-//==============================================================================
-// FARMING BOOSTER TARGET BUILDINGS
-//
-// These are the buildings that should have a Farming Booster near them.
-//
-// This list is shared by all civilizations.
-//
-//==============================================================================
-
-int farmingboosterBuildings = -1;
-int farmingboosterBuildingCount = 0;
-
-
-//==============================================================================
-// INITIALIZE FARMING BOOSTER TARGET BUILDINGS
-//==============================================================================
-
-void initializeFarmingBoosterBuildings()
-{
-   if (farmingboosterBuildings >= 0)
-      return;
-
-
-   farmingboosterBuildings = xsArrayCreateInt(
-      16,
-      -1,
-      "Farming Booster Target Buildings");
-
-
-   //===========================================================================
-   // ADD TARGET BUILDING TYPES HERE
-   //
-   // Each individual building of these types becomes a possible target.
-   //===========================================================================
-
-   xsArraySetInt(
-      farmingboosterBuildings,
-      0,
-      cUnitTypeMill);
-
-   xsArraySetInt(
-      farmingboosterBuildings,
-      1,
-      cUnitTypePlantation);
-	  
-   xsArraySetInt(
-      farmingboosterBuildings,
-      2,
-      cUnitTypePlantedForest);
-
-
-   //===========================================================================
-   // NUMBER OF BUILDING TYPES IN THE ARRAY
-   //===========================================================================
-
-   farmingboosterBuildingCount = 3;
-}
-
-
-//==============================================================================
-// GET FARMING BOOSTER BUILDING FOR CURRENT CIV
-//
-// IMPORTANT:
-// These should be CONCRETE building unit types.
-//
-// Do NOT use an abstract unit type here.
-//
-// Return -1 for civilizations that don't use the system.
-//==============================================================================
-
-int getFarmingBoosterBuildingType()
-{
-   int buildingType = -1;
-
-
-   if (cMyCiv == cCivRomanians)
-   {
-      buildingType = cUnitTypeRomanianPaintedMonastery;
-   }
-
-
-   return(buildingType);
-}
-
-
-//==============================================================================
-// FARMING BOOSTER BUILD PLAN POSITION
-//
-// Completely independent of the Granary build-plan system.
-//
-// There is:
-//    - No Hunt logic
-//    - No first-building logic
-//    - No Granary logic
-//
-// The building is simply encouraged to be constructed around the target
-// building passed to this function.
-//==============================================================================
-
-void selectFarmingBoosterBuildPlanPosition(
-   int planID = -1,
-   int baseID = -1,
-   int targetBuildingID = -1)
-{
-   if (planID < 0)
-      return;
-
-
-   //===========================================================================
-   // USE MAIN BASE
-   //===========================================================================
-
-   aiPlanSetBaseID(
-      planID,
-      baseID);
-
-
-   //===========================================================================
-   // NO TARGET
-   //===========================================================================
-
-   if (targetBuildingID < 0)
-      return;
-
-
-   //===========================================================================
-   // GET TARGET POSITION
-   //===========================================================================
-
-   vector targetPosition = kbUnitGetPosition(
-      targetBuildingID);
-
-
-   //===========================================================================
-   // CENTER BUILD PLAN AROUND TARGET
-   //===========================================================================
-
-   aiPlanSetVariableVector(
-      planID,
-      cBuildPlanCenterPosition,
-      0,
-      targetPosition);
-
-
-   aiPlanSetVariableFloat(
-      planID,
-      cBuildPlanCenterPositionDistance,
-      0,
-      40.0);
-
-
-   //===========================================================================
-   // INFLUENCE BUILD LOCATION TOWARD TARGET
-   //===========================================================================
-
-   aiPlanSetVariableVector(
-      planID,
-      cBuildPlanInfluencePosition,
-      0,
-      targetPosition);
-
-
-   aiPlanSetVariableFloat(
-      planID,
-      cBuildPlanInfluencePositionDistance,
-      0,
-      30.0);
-
-
-   aiPlanSetVariableFloat(
-      planID,
-      cBuildPlanInfluencePositionValue,
-      0,
-      200.0);
-
-
-   aiPlanSetVariableInt(
-      planID,
-      cBuildPlanInfluencePositionFalloff,
-      0,
-      cBPIFalloffLinear);
-
-
-   //===========================================================================
-   // BUILDING SPACING
-   //===========================================================================
-
-   aiPlanSetVariableFloat(
-      planID,
-      cBuildPlanBuildingBufferSpace,
-      0,
-      10.0);
-}
-
-
-//==============================================================================
-// FARMING BOOSTER BUILDING MONITOR
-//
-// Checks every target building every 5 seconds.
-//
-// If no Farming Booster exists within 40 units:
-//
-//    Create one Farming Booster build plan.
-//
-// The builder is ALWAYS gEconUnit for the current civilization.
-//
-//==============================================================================
-
-rule farmingBoosterBuildingMonitor
-inactive
-minInterval 5
-{
-   //===========================================================================
-   // VARIABLES
-   //===========================================================================
-
-   int farmingBoosterType = -1;
-
-   int targetQuery = -1;
-   int boosterQuery = -1;
-
-   int targetTypeIndex = 0;
-   int targetIndex = 0;
-   int boosterIndex = 0;
-
-   int targetType = -1;
-   int targetBuildingID = -1;
-   int boosterID = -1;
-
-   int targetCount = 0;
-   int nearbyBoosterCount = 0;
-
-   int planID = -1;
-   int planState = -1;
-
-   int baseID = -1;
-
-   bool boosterFound = false;
-
-
-   //===========================================================================
-   // GET CIV-SPECIFIC FARMING BOOSTER BUILDING
-   //===========================================================================
-
-   farmingBoosterType = getFarmingBoosterBuildingType();
-
-
-   //===========================================================================
-   // THIS CIV DOES NOT USE FARMING BOOSTERS
-   //===========================================================================
-
-   if (farmingBoosterType < 0)
-      return;
-
-
-   //===========================================================================
-   // INITIALIZE TARGET BUILDING LIST
-   //===========================================================================
-
-   initializeFarmingBoosterBuildings();
-
-
-   if (farmingboosterBuildingCount <= 0)
-      return;
-
-
-   //===========================================================================
-   // CHECK FOR AN EXISTING FARMING BOOSTER BUILD PLAN
-   //
-   // IMPORTANT:
-   //
-   // We use the build-plan lookup only to determine whether the AI currently
-   // has a build plan for THIS building type.
-   //
-   // If the plan disappears, the rule will be able to create another one on
-   // a subsequent update.
-   //===========================================================================
-
-   planID = aiPlanGetIDByTypeAndVariableType(
-      cPlanBuild,
-      cBuildPlanBuildingTypeID,
-      farmingBoosterType);
-
-
-   if (planID >= 0)
-   {
-      planState = aiPlanGetState(
-         planID);
-
-
-      //=======================================================================
-      // IF THE PLAN IS STILL ACTIVE, DON'T CREATE ANOTHER ONE
-      //=======================================================================
-
-      if (planState != cPlanStateDone &&
-          planState != cPlanStateFailed)
-      {
-         return;
-      }
-   }
-
-
-   //===========================================================================
-   // FARMING BOOSTER QUERY
-   //===========================================================================
-
-   boosterQuery = kbUnitQueryCreate(
-      "Farming Booster Query");
-
-
-   kbUnitQuerySetPlayerID(
-      boosterQuery,
-      cMyID);
-
-
-   kbUnitQuerySetUnitType(
-      boosterQuery,
-      farmingBoosterType);
-
-
-   kbUnitQuerySetState(
-      boosterQuery,
-      cUnitStateAlive);
-
-
-   //===========================================================================
-   // SEARCH EVERY TARGET BUILDING TYPE
-   //===========================================================================
-
-   for (targetTypeIndex = 0;
-        < farmingboosterBuildingCount)
-   {
-      targetType = xsArrayGetInt(
-         farmingboosterBuildings,
-         targetTypeIndex);
-
-
-      if (targetType < 0)
-         continue;
-
-
-      //=======================================================================
-      // TARGET BUILDING QUERY
-      //=======================================================================
-
-      targetQuery = kbUnitQueryCreate(
-         "Farming Booster Target Query");
-
-
-      kbUnitQuerySetPlayerID(
-         targetQuery,
-         cMyID);
-
-
-      kbUnitQuerySetUnitType(
-         targetQuery,
-         targetType);
-
-
-      kbUnitQuerySetState(
-         targetQuery,
-         cUnitStateAlive);
-
-
-      kbUnitQueryResetResults(
-         targetQuery);
-
-
-      targetCount = kbUnitQueryExecute(
-         targetQuery);
-
-
-      //=======================================================================
-      // CHECK EVERY INDIVIDUAL TARGET BUILDING
-      //=======================================================================
-
-      for (targetIndex = 0;
-           < targetCount)
-      {
-         targetBuildingID = kbUnitQueryGetResult(
-            targetQuery,
-            targetIndex);
-
-
-         if (targetBuildingID < 0)
-            continue;
-
-
-         //====================================================================
-         // CHECK FOR FARMING BOOSTER WITHIN 40 UNITS
-         //====================================================================
-
-         kbUnitQuerySetPosition(
-            boosterQuery,
-            kbUnitGetPosition(
-               targetBuildingID));
-
-
-         kbUnitQuerySetMaximumDistance(
-            boosterQuery,
-            40.0);
-
-
-         kbUnitQueryResetResults(
-            boosterQuery);
-
-
-         nearbyBoosterCount = kbUnitQueryExecute(
-            boosterQuery);
-
-
-         boosterFound = false;
-
-
-         for (boosterIndex = 0;
-              < nearbyBoosterCount)
-         {
-            boosterID = kbUnitQueryGetResult(
-               boosterQuery,
-               boosterIndex);
-
-
-            if (boosterID >= 0)
-            {
-               boosterFound = true;
-               break;
-            }
-         }
-
-
-         //====================================================================
-         // TARGET ALREADY HAS A FARMING BOOSTER
-         //====================================================================
-
-         if (boosterFound == true)
-            continue;
-
-
-         //====================================================================
-         // CREATE FARMING BOOSTER BUILD PLAN
-         //====================================================================
-
-         planID = aiPlanCreate(
-            "Farming Booster Build",
-            cPlanBuild);
-
-
-         if (planID < 0)
-            return;
-
-
-         //====================================================================
-         // CONCRETE BUILDING TYPE
-         //====================================================================
-
-         aiPlanSetVariableInt(
-            planID,
-            cBuildPlanBuildingTypeID,
-            0,
-            farmingBoosterType);
-
-
-         //====================================================================
-         // BUILD PRIORITY
-         //====================================================================
-
-         aiPlanSetDesiredPriority(
-            planID,
-            70);
-
-
-         //====================================================================
-         // USE THE CURRENT CIV'S gEconUnit
-         //
-         // This is deliberately NOT civ-specific.
-         //
-         // Armenians -> their gEconUnit
-         // Romanians -> their gEconUnit
-         // Any future civ -> its gEconUnit
-         //====================================================================
-
-         aiPlanAddUnitType(
-            planID,
-            gEconUnit,
-            1,
-            1,
-            1);
-
-
-         //====================================================================
-         // MAIN BASE
-         //====================================================================
-
-         baseID = kbBaseGetMainID(
-            cMyID);
-
-
-         //====================================================================
-         // SET TARGETED BUILD LOCATION
-         //====================================================================
-
-         selectFarmingBoosterBuildPlanPosition(
-            planID,
-            baseID,
-            targetBuildingID);
-
-
-         //====================================================================
-         // ACTIVATE
-         //====================================================================
-
-         aiPlanSetActive(
-            planID,
-            true);
-
-
-         //====================================================================
-         // ONLY CREATE ONE PLAN PER UPDATE
-         //====================================================================
-
-         return;
-      }
-   }
-}
-
-//==============================================================================
-// selectGranaryBuildPlanPosition
-// Build the first Granary close to the starting Town Center and in the direction of the starting hunt.
-// Build subsequent Granaries or if we can't find Hunt anymore just in the base.
-//==============================================================================
-void selectGranaryBuildPlanPosition(int planID = -1, int baseID = -1)
-{
-   // This is enough to place the Granary in the base if we already have a Granary or the Hunt check fails.
-   aiPlanSetBaseID(planID, baseID);
-
-   if (kbUnitCount(cMyID, cUnitTypeAbstractGranary, cUnitStateABQ) < 1) 
-   // Only use this logic for the first Granary (or if we lose all).
-   {
-      vector townCenterLocation = getStartingLocation();
-      int huntableUnitID = -1;
-      vector huntLocation = cInvalidVector;
-      vector placeGranaryHere = cInvalidVector;
-
-      huntableUnitID = getClosestUnitByLocation(cUnitTypeHuntable, cCivNature, cUnitStateAlive, townCenterLocation, 50.0);
-      if (huntableUnitID != -1) // If we find something within 50 range let's base our Granary position of that otherwise just
-                                // randomly in our base again.
-      {
-         huntLocation = kbUnitGetPosition(huntableUnitID);
-         placeGranaryHere = townCenterLocation + (xsVectorNormalize(huntLocation - townCenterLocation)) * 5.0;
-
-         aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, placeGranaryHere);
-         aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 30.0);
-         aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, placeGranaryHere);      // Influence toward position
-         aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 100.0);          // 100m range.
-         aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 200.0);             // 200 points max
-         aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-
-         aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitTypeID, 0, cUnitTypeAbstractGranary);
-         aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitDistance, 0, 30.0);
-         aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitValue, 0, -20.0);
-         aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffLinear);
-         debugBuildings("Granary build plan created by looking at Hunt positions, loc: " + placeGranaryHere);
-      }
-      else
-      {
-         debugBuildings("Granary build plan created but couldn't find Hunt");
-      }
-   }
-   else
-   {
-      debugBuildings("Granary build plan created for another Granary");
-   }
-
-   // If the Granary is meant for Hunt we want less spacing so it can be closer to the Hunt if it's a Granary for Fields we want
-   // more spacing to have room for the actual Fields.
-   aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, huntableUnitID >= 0 ? 5.0 : 15.0);
-}
-
-//==============================================================================
-// selectTCBuildPlanPosition
-//==============================================================================
-void selectTCBuildPlanPosition(int buildPlan = -1, int baseID = -1)
-{
-   // We need to figure out where to put the new TC.  Start with the current main base as an anchor.
-   // From that, check all gold mines within 100 meters and on the same area group.  For each, see if there
-   // is a TC nearby, if not, do it.
-   // If all gold mines fail, use the main base location and let it sort it out in the build plan, i.e. TCs repel, gold
-   // attracts, etc.
-   static int mineQuery = -1;
-   if (mineQuery < 0)
-   {
-      mineQuery = kbUnitQueryCreate("Mine query for TC placement");
-      kbUnitQuerySetPlayerID(mineQuery, 0);
-      kbUnitQuerySetUnitType(mineQuery, cUnitTypeMine);
-      kbUnitQuerySetMaximumDistance(mineQuery, 100.0);
-      kbUnitQuerySetAscendingSort(mineQuery, true); // Ascending distance from initial location
-   }
-   kbUnitQuerySetPosition(mineQuery, kbBaseGetLocation(cMyID, kbBaseGetMainID(cMyID)));
-   kbUnitQueryResetResults(mineQuery);
-   int mineCount = kbUnitQueryExecute(mineQuery);
-   int mineID = -1;
-   vector loc = cInvalidVector;
-   int mineAreaGroup = -1;
-   int mainAreaGroup = kbAreaGroupGetIDByPosition(kbBaseGetLocation(cMyID, kbBaseGetMainID(cMyID)));
-   bool found = false;
-   debugBuildings("Starting TC placement search, found: " + mineCount + " mines");
-   for (i = 0; < mineCount)
-   { // Check each mine for a nearby TC, i.e. w/in 30 meters.
-      mineID = kbUnitQueryGetResult(mineQuery, i);
-      loc = kbUnitGetPosition(mineID);
-      mineAreaGroup = kbAreaGroupGetIDByPosition(loc);
-      if ((getUnitByLocation(cUnitTypeAgeUpBuilding, cPlayerRelationAny, cUnitStateABQ, loc, 30.0) < 0) &&
-          // Not worth building a TC when there are too few tiles (ex. ceylon starting island).
-          (mineAreaGroup == mainAreaGroup && getAreaGroupNumberTiles(mineAreaGroup) >= 2000))
-      {
-         debugBuildings("Found good mine at: " + loc);
-         found = true;
-         break;
-      }
-      else
-      {
-         debugBuildings("Ignoring mine at: " + loc);
-      }
-   }
-
-   // If we found a mine without a nearby TC, use that mine's location.  If not, use the main base.
-   if (found == false)
-   {
-      loc = kbBaseGetLocation(cMyID, baseID);
-   }
-   // If we have no main base (usually nomad start), and cannot find a mine for placement, just build at the covered
-   // wagon position.
-   if (loc == cInvalidVector)
-   {
-      if (aiPlanGetNumberNeededUnits(buildPlan, cUnitTypeCoveredWagon) > 0)
-      {
-         loc = kbUnitGetPosition(getUnit(cUnitTypeCoveredWagon));
-      }
-      else // No covered wagon? Find the hero or villager.
-      {
-         int unitID = getUnit(cUnitTypeHero, cMyID, cUnitStateAlive);
-         if (unitID < 0)
-         {
-            unitID = getUnit(gEconUnit, cMyID, cUnitStateAlive);
-         }
-         loc = kbUnitGetPosition(unitID);
-      }
-   }
-
-   gTCSearchVector = loc;
-
-   // Instead of base ID or areas, use a center position and falloff.
-   aiPlanSetVariableVector(buildPlan, cBuildPlanCenterPosition, 0, loc);
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanCenterPositionDistance, 0, 50.00);
-
-   // Add position influences for trees, gold, TCs.
-   aiPlanSetNumberVariableValues(buildPlan, cBuildPlanInfluenceUnitTypeID, 4, true);
-   aiPlanSetNumberVariableValues(buildPlan, cBuildPlanInfluenceUnitDistance, 4, true);
-   aiPlanSetNumberVariableValues(buildPlan, cBuildPlanInfluenceUnitValue, 4, true);
-   aiPlanSetNumberVariableValues(buildPlan, cBuildPlanInfluenceUnitFalloff, 4, true);
-
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitTypeID, 0, cUnitTypeWood);
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitDistance, 0, 30.0);           // 30m range.
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitValue, 0, 10.0);              // 10 points per tree
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitTypeID, 1, cUnitTypeMine);
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitDistance, 1,
-                          40.0);                                                          // 40 meter range for gold
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitValue, 1, 300.0);             // 300 points each
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitFalloff, 1, cBPIFalloffLinear); // Linear slope falloff
-
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitTypeID, 2, cUnitTypeMine);
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitDistance, 2,
-                          10.0);                                               // 10 meter inhibition to keep some space
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitValue, 2, -300.0); // -300 points each
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitFalloff, 2, cBPIFalloffNone); // Cliff falloff
-
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitTypeID, 3, cUnitTypeAgeUpBuilding);
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitDistance, 3, 40.0);         // 40 meter inhibition around TCs.
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitValue, 3, -500.0);          // -500 points each
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitFalloff, 3, cBPIFalloffNone); // Cliff falloff
-
-   // Weight it to prefer the general starting neighborhood
-   aiPlanSetVariableVector(buildPlan, cBuildPlanInfluencePosition, 0, loc);          // Position influence for landing position
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluencePositionDistance, 0, 100.0); // 100m range.
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluencePositionValue, 0, 300.0);    // 300 points max
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-
-   aiPlanSetActive(buildPlan);
-   if (cvOkToTaunt == true)
-   {
-      aiPlanSetEventHandler(buildPlan, cPlanEventStateChange, "tcPlacedEventHandler");
-   }
-   gTCBuildPlanID = buildPlan; // Save in a global var so the rule can access it.
-}
-
-//==============================================================================
-/* selectTowerBuildPlanPosition
-   Placement algorithm is brain-dead simple.  Check a point that is mid-edge or a
-   corner of a square around the base center.  Look for a nearby tower.  If none,
-   do a tight build plan.  If there is one, try again.    If no luck, try a build
-   plan that just avoids other towers.
-*/
-//==============================================================================
-void selectTowerBuildPlanPosition(int buildPlan = -1, int baseID = -1)
-{
-   int towerBL = kbGetBuildLimit(cMyID, gTowerUnit);
-   int numAttempts = 3 * towerBL / 2;
-   vector testVec = cInvalidVector;
-   static vector baseVec = cInvalidVector;
-   static vector startingVec = cInvalidVector;
-   int numTestVecs = 5 * towerBL / 4;
-   float towerAngle = (2.0 * PI) / numTestVecs;
-   // Mid- and corner-spots on a square with 'radius' spacingDistance, i.e. each side is 2 * spacingDistance.
-   float spacingDistance = 24 * sin((PI - towerAngle) / 2.0) / sin(towerAngle); 
-   float exclusionRadius = spacingDistance / 2.0;
-
-   static int towerSearch = -1;
-   bool success = false;
-
-   if ((startingVec == cInvalidVector) || (baseVec != kbBaseGetLocation(cMyID, baseID))) // Base changed.
-   {
-      baseVec = kbBaseGetLocation(cMyID, baseID); // Start with base location
-      startingVec = baseVec;
-      startingVec = xsVectorSetX(startingVec, xsVectorGetX(startingVec) + spacingDistance);
-      startingVec = rotateByReferencePoint(baseVec, startingVec - baseVec, aiRandInt(360) / (180.0 / PI));
-   }
-
-   for (attempt = 0; < numAttempts)
-   {
-      testVec = rotateByReferencePoint(baseVec, startingVec - baseVec, towerAngle * aiRandInt(numTestVecs));
-      debugBuildings("Testing tower location at: " + testVec);
-      if (towerSearch < 0)
-      { // init
-         towerSearch = kbUnitQueryCreate("Tower placement search");
-         kbUnitQuerySetPlayerRelation(towerSearch, cPlayerRelationAny);
-         kbUnitQuerySetUnitType(towerSearch, gTowerUnit);
-         kbUnitQuerySetState(towerSearch, cUnitStateABQ);
-      }
-      kbUnitQuerySetPosition(towerSearch, testVec);
-      kbUnitQuerySetMaximumDistance(towerSearch, exclusionRadius);
-      kbUnitQueryResetResults(towerSearch);
-      if (kbUnitQueryExecute(towerSearch) < 1)
-      { // Site is clear, use it.
-         if (kbAreaGroupGetIDByPosition(testVec) == kbAreaGroupGetIDByPosition(kbBaseGetLocation(cMyID, baseID)))
-         { // Make sure it's in the same areagroup.
-            success = true;
-            break;
-         }
-      }
-   }
-
-   // We have found a location (success == true) or we need to just do a brute force placement around the TC.
-   if (success == false)
-   {
-      testVec = kbBaseGetLocation(cMyID, baseID);
-   }
-
-   // Instead of base ID or areas, use a center position and falloff.
-   aiPlanSetVariableVector(buildPlan, cBuildPlanCenterPosition, 0, testVec);
-   if (success == true)
-   {
-      aiPlanSetVariableFloat(buildPlan, cBuildPlanCenterPositionDistance, 0, exclusionRadius);
-   }
-   else
-   {
-      aiPlanSetVariableFloat(buildPlan, cBuildPlanCenterPositionDistance, 0, 50.0);
-   }
-
-   // Add position influence for nearby towers, this doesn't work when the allied tower is a different PUID.
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitTypeID, 0, gTowerUnit);
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitDistance, 0, spacingDistance);
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluenceUnitValue, 0, -20.0);             // -20 points per tower
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
-
-   // Weight it to stay very close to center point.
-   aiPlanSetVariableVector(buildPlan, cBuildPlanInfluencePosition, 0, testVec);// Position influence for landing position
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluencePositionDistance, 0, exclusionRadius); // 100m range.
-   aiPlanSetVariableFloat(buildPlan, cBuildPlanInfluencePositionValue, 0, 10.0);               // 10 points for center
-   aiPlanSetVariableInt(buildPlan, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear);  // Linear slope falloff
-
-   debugBuildings("Building a Tower at location: " + testVec);
-}
-
-//==============================================================================
-// selectBuildPlanPosition
-//==============================================================================
-bool selectBuildPlanPosition(int planID = -1, int puid = -1, int baseID = -1)
-{
-   bool result = true;
-
-   // Position.
-   switch (puid)
-   {
-      case cUnitTypeypShrineJapanese:
-      case cUnitTypeypWJToshoguShrine2:
-      case cUnitTypeypWJToshoguShrine3:
-      case cUnitTypeypWJToshoguShrine4:
-      case cUnitTypeypWJToshoguShrine5:
-      {
-         selectShrineBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypedeTorp:
-      {
-         selectTorpBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypedeHouseAfrican:
-      case cUnitTypeHouse:
-      case cUnitTypeypVillage:
-      case cUnitTypeypHouseIndian:
-      case cUnitTypeManor:
-      case cUnitTypeHouseEast:
-      case cUnitTypeHouseMed:
-      case cUnitTypeLonghouse:
-      case cUnitTypeHouseAztec:
-      case cUnitTypedeHouseInca:
-      {
-         selectClosestBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypeOutpost:
-      case cUnitTypeWarHut:
-      case cUnitTypeNoblesHut:
-      case cUnitTypedeIncaStronghold:
-      case cUnitTypedeTower:
-      case cUnitTypeBlockhouse:
-      case cUnitTypeypCastle:
-      case cUnitTypeYPOutpostAsian:
-      {
-         selectTowerBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypeDock:
-      case cUnitTypeYPDockAsian:
-      case cUnitTypedePort:
-      {
-         aiPlanSetVariableVector(planID, cBuildPlanDockPlacementPoint, 0,
-            kbBaseGetLocation(cMyID, kbBaseGetMainID(cMyID))); // One point at main base.
-         aiPlanSetVariableVector(planID, cBuildPlanDockPlacementPoint, 1, gNavyVec); // One point at spawn flag or closest fish.
-         break;
-      }
-      case cUnitTypeBank:
-      case cUnitTypeMarket:
-      case cUnitTypeypTradeMarketAsian:
-      case cUnitTypedeLivestockMarket:
-      {
-         // Usually we need to defend with Banks, thus placing Banks with high HP at front is a good choice.
-         aiPlanSetVariableInt(planID, cBuildPlanLocationPreference, 0, cBuildingPlacementPreferenceFront);
-         aiPlanSetBaseID(planID, baseID);
-         break;
-      }
-      case cUnitTypeTownCenter:
-      {
-         selectTCBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypedeFurTrade:
-      {
-         result = selectTribalMarketplaceBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypedeField:
-      {
-         // Returns false when we couldn't find a granary to build nearby, destroy the plan and wait for the granary
-         // to be built.
-         result = selectFieldBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeZuluKraal:
-      {
-         // Returns false when we couldn't find a granary to build nearby, destroy the plan and wait for the granary
-         // to be built.
-         result = selectBoostableFarmBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeZuluHerbalistMarket:
-      {
-         // Returns false when we couldn't find a granary to build nearby, destroy the plan and wait for the granary
-         // to be built.
-         result = selectBoostableFarmBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeRapaNuyVegetablePatch:
-      {
-         selectBoostableFarmBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeMoroccanMarket:
-      {
-         selectBoostableFarmBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeInuitIceFishingHole:
-      {
-         selectBoostableFarmBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypedeMountainMonastery:
-      {
-         selectMountainMonasteryBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypedeGranary:
-      {
-         selectGranaryBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeYorubaPlaza:
-      {
-         selectGranaryBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypeEgyptianTemple:
-      {
-         selectGranaryBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeZuluGranaryKraal:
-      {
-         selectGranaryBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeInspiringMoai:
-      {
-         selectGranaryBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeInuitFarm:
-      {
-         selectGranaryBuildPlanPosition(planID, baseID);
-         break;
-      }
-	  case cUnitTypeCherokeeCampfire:
-      {
-         selectGranaryBuildPlanPosition(planID, baseID);
-         break;
-      }
-      case cUnitTypeFactory:
-      case cUnitTypeypDojo:
-      {
-         aiPlanSetVariableInt(planID, cBuildPlanLocationPreference, 0, cBuildingPlacementPreferenceBack);
-         // Base ID.
-         aiPlanSetBaseID(planID, baseID);
-         break;
-      }
-      default:
-      {
-         int numMilitaryBuildings = xsArrayGetSize(gMilitaryBuildings);
-         for (i = 0; < numMilitaryBuildings)
-         {
-            if (puid != xsArrayGetInt(gMilitaryBuildings, i))
-            {
-               continue;
-            }
-            // This is a military building, randomize placement.
-            aiPlanSetVariableInt(planID, cBuildPlanLocationPreference, 0, aiRandInt(4));
-            break;
-         }
-         aiPlanSetBaseID(planID, baseID);
-         break;
-      }
-   }
-
-   return (result);
-}
-
-//==============================================================================
-// findWagonToBuild
-//==============================================================================
-int findWagonToBuild(int puid = -1)
-{
-   debugBuildings("Looking for a Wagon to build: " + kbGetProtoUnitName(puid));
-
-   // Safeguard against assigning Wagons to build plans for buildings in the next age because that will glitch out.
-   if (kbProtoUnitAvailable(puid) == false) 
-   {
-      debugBuildings(kbGetProtoUnitName(puid) + " isn't available in our age yet, don't assign a Wagon to it or it will bug out");
-      return (-1);
-   }
-
-   static int wagonQueryID = -1;
-   int numberFound = 0;
-
-   if (wagonQueryID < 0) // First run.
-   {
-      wagonQueryID = kbUnitQueryCreate("findWagonToBuild Unit Query");
-   }
-
-   // Define a query to get all matching units.
-   if (wagonQueryID != -1)
-   {
-      kbUnitQueryResetResults(wagonQueryID);
-      kbUnitQuerySetPlayerID(wagonQueryID, cMyID);
-      kbUnitQuerySetUnitType(wagonQueryID, cUnitTypeAbstractWagon);
-      kbUnitQuerySetState(wagonQueryID, cUnitStateAlive);
-   }
-   else
-   {
-      return (-1);
-   }
-
-   numberFound = kbUnitQueryExecute(wagonQueryID);
-   debugBuildings("We've found " + numberFound + " Wagons alive");
-
-   for (i = 0; < numberFound)
-   {
-      int wagonID = kbUnitQueryGetResult(wagonQueryID, i);
-      if (kbUnitGetPlanID(wagonID) >= 0)
-      {
-         continue; // Wagon already has a plan so don't mess with it.
-      }
-      int wagonUnitType = kbUnitGetProtoUnitID(wagonID);
-      if ((wagonUnitType == cUnitTypedeHomesteadWagon) && (puid == gHouseUnit))
-      {
-         continue; // We don't want this wagon to be wasted on houses.
-      }
-      if (kbProtoUnitCanTrain(wagonUnitType, puid) == true)
-      {
-         debugBuildings("findWagonToBuild has found " + kbGetProtoUnitName(wagonUnitType) +
-            " with ID: " + wagonID + " to build: " + kbGetProtoUnitName(puid));
-         return (wagonUnitType);
-      }
-   }
-
-   debugBuildings("We couldn't find a Wagon to build: " + kbGetProtoUnitName(puid));
-   return (-1);
-}
-
-//==============================================================================
-// addBuilderToPlan
-//==============================================================================
-bool addBuilderToPlan(int planID = -1, int puid = -1, int numberBuilders = 1)
-{
-   if ((gRevolutionType & cRevolutionMilitary) == cRevolutionMilitary && (gRevolutionType & cRevolutionFinland) == 0)
-   {
-      return (false);
-   }
-
-   int numberFound = -1;
-   int builderType = findWagonToBuild(puid);
-   if (builderType >= 0)
-   {
-      aiPlanAddUnitType(planID, builderType, 1, 1, 1);
-      return (true);
-   }
-
-   if (puid == cUnitTypedeIncaStronghold)
-   {
-      int warChiefQueryID = createSimpleUnitQuery(cUnitTypedeIncaWarChief, cMyID, cUnitStateAlive);
-      numberFound = kbUnitQueryExecute(warChiefQueryID);
-      if (numberFound > 0)
-      {
-         aiPlanAddUnitType(planID, cUnitTypedeIncaWarChief, 1, 1, 1);
-         aiPlanAddUnit(planID, kbUnitQueryGetResult(warChiefQueryID, 0));
-         return (true);
-      }
-      return (false);
-   }
-   
-   if (puid == cUnitTypeMuiscaCercado)
-   {
-      int mwarChiefQueryID = createSimpleUnitQuery(cUnitTypeMuiscaWarChief, cMyID, cUnitStateAlive);
-      numberFound = kbUnitQueryExecute(mwarChiefQueryID);
-      if (numberFound > 0)
-      {
-         aiPlanAddUnitType(planID, cUnitTypeMuiscaWarChief, 1, 1, 1);
-         aiPlanAddUnit(planID, kbUnitQueryGetResult(mwarChiefQueryID, 0));
-         return (true);
-      }
-      return (false);
-   }
-   
-	if (puid == cUnitTypeMoroccanSaltMine)
-    {
-        aiPlanAddUnitType(planID, cUnitTypeMoroccanSaltCamel, 1, 1, 1);
-        return(true); // Everything below this will be ignored
-    }
-	
-	if (cMyCiv == cCivFinnish)
-    {
-	   if (puid == cUnitTypeSamiReindeerFarm)
-		{
-			aiPlanAddUnitType(planID, cUnitTypeSamiVillager, 1, 1, 1);
-			return(true); // Everything below this will be ignored
-		}
-		
-		if (puid == cUnitTypeCommunityPlaza)
-		{
-			aiPlanAddUnitType(planID, cUnitTypeSamiVillager, 1, 1, 1);
-			return(true); // Everything below this will be ignored
-		}
-    }
-
-   if (puid == cUnitTypeTownCenter)
-   {
-      int heroQuery = createSimpleUnitQuery(cUnitTypeHero, cMyID, cUnitStateAlive);
-      numberFound = 0;
-
-      // US hero cannot build town centers.
-      if (cMyCiv != cCivDEAmericans)
-      {
-         numberFound = kbUnitQueryExecute(heroQuery);
-      }
-
-      if (numberBuilders > 1)
-      {
-         if (numberFound > 0)
-         {
-            numberFound = numberFound < numberBuilders ? numberFound : numberBuilders;
-            aiPlanAddUnitType(planID, cUnitTypeHero, numberFound, numberFound, numberFound);
-            numberBuilders -= numberFound;
-         }
-
-         if (numberBuilders > 0)
-         {
-            aiPlanAddUnitType(planID, gEconUnit, numberBuilders, numberBuilders, numberBuilders);
-         }
-      }
-      else
-      {
-         numberBuilders = round(kbProtoUnitGetBuildPoints(puid) / 30.0);
-
-         if (numberFound > 0)
-         {
-            aiPlanAddUnitType(planID, cUnitTypeHero, 1, 1, 1);
-            numberBuilders = numberBuilders - 1;
-         }
-
-         if (numberBuilders > 0)
-            aiPlanAddUnitType(planID, gEconUnit, 1, numberBuilders, numberBuilders);
-      }
-   }
-   else
-   {
-      int architectID = -1;
-
-      if ((cMyCiv == cCivGermans) && (kbUnitCount(cMyID, cUnitTypeSettlerWagon, cUnitStateAlive) > 0))
-      {
-         builderType = cUnitTypeSettlerWagon;
-         numberBuilders = (numberBuilders + 1) / 2;
-      }
-      // Use architects to build expensive stuffs which we don't usually need straight away.
-      else if ((cMyCiv == cCivDEItalians) && (kbUnitCostPerResource(puid, cResourceWood) + kbUnitCostPerResource(puid, cResourceGold) >= 400.0))
-      {
-         int architectQuery = createSimpleUnitQuery(cUnitTypedeArchitect, cMyID, cUnitStateAlive);
-         int numArchitects = kbUnitQueryExecute(architectQuery);
-         for (i = 0; i < numArchitects; i++)
-         {
-            architectID = kbUnitQueryGetResult(architectQuery, i);
-            if (kbUnitGetPlanID(architectID) >= 0)
-            {
-               architectID = -1;
-               continue;
-            }
-            break;
-         }
-
-         // If we have no architects, fallback to villagers.
-         builderType = gEconUnit;
-      }
-      else
-      {
-         builderType = gEconUnit;
-      }
-
-      // When we are building a farm with villagers, build when gather plans start working on it.
-      // AssertiveWall: Some civs like cowboys have combo buildings that still need to build
-      if (puid != gHouseUnit && puid != gMarketUnit)
-      {
-         if ((puid == gFarmUnit || puid == gPlantationUnit || puid == cUnitTypedeFurTrade) && (architectID < 0))
-         {
-            if (puid != cUnitTypeFinnishRanch)
-            {
-               aiPlanSetVariableBool(planID, cBuildPlanDoneWhenFoundationPlaced, 0, true);
-            }
-         }
-      }
-
-      if (architectID >= 0)
-      {
-         aiPlanAddUnitType(planID, cUnitTypedeArchitect, 1, 1, 1);
-         aiPlanAddUnit(planID, architectID);
-      }
-      else if (numberBuilders > 1)
-      {
-         aiPlanAddUnitType(planID, builderType, numberBuilders, numberBuilders, numberBuilders);
-      }
-      else
-      {
-         numberBuilders = round(kbProtoUnitGetBuildPoints(puid) / 30.0);
-         aiPlanAddUnitType(planID, builderType, 1, numberBuilders, numberBuilders);
-      }
-   }
-
-   return (true);
-}
-
-//==============================================================================
-// selectForwardBaseLocation
-//==============================================================================
-vector selectForwardBaseLocation(void)
-{
-   vector retVal = cInvalidVector;
-   vector mainBaseVec = kbBaseGetLocation(cMyID, kbBaseGetMainID(cMyID));
-   vector v = cInvalidVector; // Scratch variable for intermediate calcs.
-
-   debugBuildings("Selecting forward base location");
-   // Will be used to determine how far out we should put the fort on the line from our base to enemy TC.
-   float distanceMultiplier = 0.5; 
-   float dist = 0.0;
-   int enemyPlayer = aiGetMostHatedPlayerID();
-
-   int enemyTC = getUnitByLocation(cUnitTypeAgeUpBuilding, enemyPlayer, cUnitStateABQ, mainBaseVec, 500.0);
-   float radius = 0.0;
-   vector vec = cInvalidVector;
-   vector bestLoc = cInvalidVector;
-   float bestDist = 0.0;
-   int enemyBuildingQuery = createSimpleUnitQuery(cUnitTypeBuilding, cPlayerRelationEnemyNotGaia, cUnitStateABQ);
-   int numberFound = kbUnitQueryExecute(enemyBuildingQuery);
-
-   if (enemyTC < 0)
-   {
-      v = guessEnemyLocation(enemyPlayer);
-      radius = 100.0;
-      if (getUnitCountByLocation(cUnitTypeLogicalTypeBuildingsNotWalls, enemyPlayer, cUnitStateAlive, v, radius) == 0)
-      {
-         return (cInvalidVector);
-      }
-   }
-   else // Enemy TC found.
-   {
-      v = kbUnitGetPosition(enemyTC); // Vector from main base to enemy TC.
-      radius = 50.0 + kbBaseGetDistance(enemyPlayer, kbUnitGetBaseID(enemyTC));
-   }
-
-   // Find the best location within 90 degrees.
-   vec = xsVectorNormalize(mainBaseVec - v) * radius;
-   for (i = 0; < 4)
-   {
-      vector tempLoc = rotateByReferencePoint(v, vec, aiRandFloat(0.0 - PI * 0.25, PI * 0.25));
-      float maxDist = 1000.0;
-      int areaID = kbAreaGetIDByPosition(tempLoc);
-      // Ensure we are inside the map.
-      if (areaID < 0)
-      {
-         continue;
-      }
-      if (kbAreaGetNumberTiles(areaID) == kbAreaGetNumberBlackTiles(areaID))
-      {
-         continue;
-      }
-      for (j = 0; < numberFound)
-      {
-         int buildingID = kbUnitQueryGetResult(enemyBuildingQuery, j);
-         dist = distance(kbUnitGetPosition(buildingID), tempLoc);
-         if (maxDist > dist)
-         {
-            maxDist = dist;
-         }
-      }
-      if (bestDist < maxDist)
-      {
-         bestLoc = tempLoc;
-         bestDist = maxDist;
-      }
-   }
-
-   if (bestLoc != cInvalidVector)
-   {
-      retVal = bestLoc;
-      // Now, make sure it's on the same areagroup, back up if it isn't.
-      dist = distance(mainBaseVec, retVal);
-      int mainAreaGroup = kbAreaGroupGetIDByPosition(mainBaseVec);
-      vector delta = mainBaseVec - retVal;
-      int step = 0;
-      bool siteFound = false;
-
-      delta *= 30.0 / xsVectorLength(delta);
-
-      if (dist > 0.0)
-      {
-         for (step = 0; < 9)
-         {
-            debugBuildings("    " + retVal + " is in area group " + kbAreaGroupGetIDByPosition(retVal));
-            siteFound = true;
-            // Don't build too close to any enemy building.
-            if (getUnitByLocation(cUnitTypeBuilding, cPlayerRelationEnemyNotGaia, cUnitStateABQ, retVal, 60.0) >= 0)
-            {
-               siteFound = false;
-            }
-            else if (mainAreaGroup != kbAreaGroupGetIDByPosition(retVal))
-            {
-               siteFound = false;
-            }
-            else
-            { // DONE!
-               debugBuildings("Good location found");
-               break;
-            }
-            retVal = retVal + delta; // Move 1/10 of way back to main base, try again.
-         }
-      }
-   }
-
-   if (siteFound == false)
-   {
-      retVal = cInvalidVector;
-   }
-   debugBuildings("    New forward base location will be " + retVal);
-   return (retVal);
 }
 
 //==============================================================================
@@ -2112,8 +158,16 @@ rule forwardBaseManager
 inactive
 minInterval 30
 {
-   if (aiTreatyActive() == true)
+   if (cvOkToForwardBase == false || cvOkToBuild == false)
    {
+     return;
+   }
+
+   debugBuildings("--- Running rule forwardBaseManager ---");
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
       return;
    }
 
@@ -2123,14 +177,18 @@ minInterval 30
    int numberMilitaryBuildings = 0;
    int buildingID = -1;
    int availableFortWagon = findWagonToBuild(cUnitTypeFortFrontier);
-
+   
    // We have a Fort Wagon but also already have a forward base, default the Fort position.
-   if ((availableFortWagon >= 0) && (gForwardBaseState != cForwardBaseStateNone))
+   // If we're in treaty just build the Fort in our base and be done with it.
+   // Don't start building Forts forward if we have a King, because we may end up placing our King next to it.
+   // If we're Chinese we just run this rule once, place it instantly.
+   if ((availableFortWagon >= 0) && (gForwardBaseState != cForwardBaseStateNone || aiTreatyActive() == true ||
+       gWeHaveAKingToProtect == true || cMyCiv == cCivChinese))
    {
-      createSimpleBuildPlan(cUnitTypeFortFrontier, 1, 87, true, cMilitaryEscrowID, kbBaseGetMainID(cMyID), 1);
+      createSimpleBuildPlan(cUnitTypeFortFrontier, 1, 87, true, cMilitaryEscrowID, mainBaseID, 1);
       return;
    }
-
+   
    switch (gForwardBaseState)
    {
       case cForwardBaseStateNone:
@@ -2140,55 +198,55 @@ minInterval 30
          {
             // Get the Fort Wagon, start a build plan, if we go forward we try to defend it.
             vector location = cInvalidVector;
-   
+            
             if ((btOffenseDefense >= 0.0) && (cDifficultyCurrent >= cDifficultyModerate))
             {
                location = selectForwardBaseLocation();
             }
-   
+            
             if (location == cInvalidVector)
             {
-               createSimpleBuildPlan(cUnitTypeFortFrontier, 1, 87, true, cMilitaryEscrowID, kbBaseGetMainID(cMyID), 1);
+               createSimpleBuildPlan(cUnitTypeFortFrontier, 1, 87, true, cMilitaryEscrowID, mainBaseID, 1);
                return;
             }
-   
+            
             gForwardBaseLocation = location;
             gForwardBaseBuildPlan = aiPlanCreate("Fort build plan ", cPlanBuild);
             aiPlanSetVariableInt(gForwardBaseBuildPlan, cBuildPlanBuildingTypeID, 0, cUnitTypeFortFrontier);
             aiPlanSetDesiredPriority(gForwardBaseBuildPlan, 87);
             aiPlanAddUnitType(gForwardBaseBuildPlan, cUnitTypeFortWagon, 1, 1, 1);
-   
+            
             // Instead of base ID or areas, use a center position.
             aiPlanSetVariableVector(gForwardBaseBuildPlan, cBuildPlanCenterPosition, 0, location);
             aiPlanSetVariableFloat(gForwardBaseBuildPlan, cBuildPlanCenterPositionDistance, 0, 50.0);
-   
+            
             // Weigh it to stay very close to center point.
             aiPlanSetVariableVector(gForwardBaseBuildPlan, cBuildPlanInfluencePosition, 0, location);
             aiPlanSetVariableFloat(gForwardBaseBuildPlan, cBuildPlanInfluencePositionDistance, 0, 50.0); // 100m range.
             // 100 Points for center.
             aiPlanSetVariableFloat(gForwardBaseBuildPlan, cBuildPlanInfluencePositionValue, 0, 100.0); 
             // Linear slope falloff.
-            aiPlanSetVariableInt(gForwardBaseBuildPlan, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); 
-   
+            aiPlanSetVariableInt(gForwardBaseBuildPlan, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear);
+            
             // Add position influence for nearby Forts.
-            aiPlanSetVariableInt(gForwardBaseBuildPlan, cBuildPlanInfluenceUnitTypeID, 0, cUnitTypeFortFrontier); 
+            aiPlanSetVariableInt(gForwardBaseBuildPlan, cBuildPlanInfluenceUnitTypeID, 0, cUnitTypeFortFrontier);
             aiPlanSetVariableFloat(gForwardBaseBuildPlan, cBuildPlanInfluenceUnitDistance, 0, 50.0);
             aiPlanSetVariableFloat(gForwardBaseBuildPlan, cBuildPlanInfluenceUnitValue, 0, -200.0); // -200 points per fort
-            // Cliff falloff.
-            aiPlanSetVariableInt(gForwardBaseBuildPlan, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffNone); 
-   
+                                                                                                    // Cliff falloff.
+            aiPlanSetVariableInt(gForwardBaseBuildPlan, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffNone);
+            
             aiPlanSetActive(gForwardBaseBuildPlan);
-   
+            
             // Chat to my allies.
             sendStatement(cPlayerRelationAllyExcludingSelf, cAICommPromptToAllyIWillBuildMilitaryBase, gForwardBaseLocation);
-   
+            
             gForwardBaseState = cForwardBaseStateBuilding;
-   
+            
             debugBuildings("");
             debugBuildings("BUILDING FORWARD BASE, MOVING DEFEND PLANS TO COVER");
             debugBuildings("PLANNED LOCATION IS " + gForwardBaseLocation);
             debugBuildings("");
-   
+            
             if (gDefenseReflex == false)
             {
                endDefenseReflex(); // Causes it to move to the new location.
@@ -2231,7 +289,7 @@ minInterval 30
                gForwardBaseLocation = kbUnitGetPosition(fortUnitID);
                gForwardBaseUpTime = xsGetTime();
                gForwardBaseShouldDefend = kbUnitIsType(fortUnitID, cUnitTypeFortFrontier);
-               debugBuildings("Forward base location is " + gForwardBaseLocation + ", Base ID is " + 
+               debugBuildings("Forward base location is " + gForwardBaseLocation + ", Base ID is " +
                   gForwardBaseID + ", Unit ID is " + fortUnitID);
                debugBuildings("");
                debugBuildings("FORWARD BASE COMPLETED, GOING TO STATE ACTIVE");
@@ -2290,13 +348,13 @@ minInterval 30
          {
             // Fort is missing, is base still OK?
             if (((gDefenseReflexBaseID == gForwardBaseID) && (gDefenseReflexPaused == true)) ||
-               (kbBaseGetNumberUnits(cMyID, gForwardBaseID, cPlayerRelationSelf, cUnitTypeBuilding) < 1)) 
+               (kbBaseGetNumberUnits(cMyID, gForwardBaseID, cPlayerRelationSelf, cUnitTypeBuilding) < 1))
             {  // No, not OK. Get outa Dodge.
                gForwardBaseState = cForwardBaseStateNone;
                gForwardBaseID = -1;
                gForwardBaseLocation = cInvalidVector;
                gForwardBaseShouldDefend = false;
-
+               
                endDefenseReflex();
                debugBuildings("");
                debugBuildings("ABANDONING FORWARD BASE, RETREATING TO MAIN BASE");
@@ -2315,11 +373,33 @@ rule wagonMonitor
 inactive
 minInterval 10
 {
-   int wagonQueryID = createSimpleUnitQuery(cUnitTypeAbstractWagon, cMyID, cUnitStateAlive);
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule wagonMonitor ---");
+
+   int wagonQueryID = -1;
+   if (wagonQueryID == -1)
+   {
+      wagonQueryID = kbUnitQueryCreate("wagonMonitor");
+      kbUnitQuerySetPlayerID(wagonQueryID, cMyID);
+      kbUnitQuerySetUnitType(wagonQueryID, cUnitTypeAbstractWagon);
+      kbUnitQuerySetState(wagonQueryID, cUnitStateAlive);
+      kbUnitQuerySetIgnoreFakified(wagonQueryID, true);
+   }
+   kbUnitQueryResetResults(wagonQueryID);
    int numberFound = kbUnitQueryExecute(wagonQueryID);
    if (numberFound == 0)
    {
       debugBuildings("We didn't find any idle Wagons without a Build Plan");
+      return;
+   }
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
       return;
    }
    
@@ -2328,58 +408,9 @@ minInterval 10
    int wagonType = -1;
    int wagon = -1;
    int age = kbGetAge();
-   int mainBaseID = kbBaseGetMainID(cMyID);
    int buildLimit = -1;
    int buildingCount = -1;
    int buildingType = -1;
-
-   // First check existing Build Plans and find if we have Wagons to build.
-   for (i = 0; < numPlans)
-   {
-      planID = aiPlanGetIDByActiveIndex(i);
-      if (aiPlanGetType(planID) != cPlanBuild)
-      {
-         continue;
-      }
-      if (aiPlanGetState(planID) == cPlanStateBuild)
-      {
-         continue;
-      }
-
-      buildingType = aiPlanGetVariableInt(planID, cBuildPlanBuildingTypeID, 0);
-      wagonType = findWagonToBuild(buildingType);
-      if (wagonType >= 0)
-      {
-         for (j = 0; < numberFound)
-         {
-            wagon = kbUnitQueryGetResult(wagonQueryID, j);
-            if (kbUnitGetPlanID(wagon) >= 0)
-            {
-               continue;
-            }
-            if (kbUnitIsType(wagon, wagonType) == false)
-            {
-               continue;
-            }
-            // Remove Villagers from the plan if there are some.
-            if (aiPlanGetNumberUnits(planID, gEconUnit) > 0)
-            {
-               // All villagers must go away immediately to avoid being idle alongside the wagon.
-               aiPlanAddUnitType(planID, gEconUnit, 0, 0, 0, true, true);
-            }
-
-            // If this is a farm, the plan should be done when building is fully built.
-            if (buildingType == gFarmUnit || buildingType == gPlantationUnit || buildingType == cUnitTypedeFurTrade)
-               aiPlanSetVariableBool(planID, cBuildPlanDoneWhenFoundationPlaced, 0, false);
-
-            aiPlanAddUnitType(planID, wagonType, 1, 1, 1);
-            aiPlanAddUnit(planID, wagon);
-            debugBuildings("Added an idle " + kbGetProtoUnitName(kbUnitGetProtoUnitID(wagon)) + " with ID: " 
-               + wagon + " to the existing Build Plan ID: " + planID);
-            break;
-         }
-      }
-   }
 
    // Pick up idle Wagons and let them train something on their own without existing Build Plans.
    for (i = 0; < numberFound)
@@ -2391,60 +422,60 @@ minInterval 10
       }
       wagonType = kbUnitGetProtoUnitID(wagon);
       buildingType = -1;
-
+      
       debugBuildings("Idle Wagon's name is: " + kbGetProtoUnitName(wagonType) + " with ID: " + wagon);
-
+      
       if ((aiGetGameMode() == cGameModeEmpireWars) && (wagonType == cUnitTypedeImperialWagon))
       {
          if (cMyCiv == cCivXPAztec)
          {
             if ((age >= cAge3) &&
-                ((kbUnitCount(cMyID, cUnitTypeNoblesHut, cUnitStateAlive) +
-                  aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeNoblesHut, true)) <
-                 kbGetBuildLimit(cMyID, cUnitTypeNoblesHut)))
+               ((kbUnitCount(cMyID, cUnitTypeNoblesHut, cUnitStateAlive) +
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeNoblesHut, true)) <
+               kbGetBuildLimit(cMyID, cUnitTypeNoblesHut)))
             {
                buildingType = cUnitTypeNoblesHut;
             }
             else if ((kbUnitCount(cMyID, cUnitTypeWarHut, cUnitStateAlive) +
-                 aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeWarHut, true)) <
-                kbGetBuildLimit(cMyID, cUnitTypeWarHut))
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeWarHut, true)) <
+               kbGetBuildLimit(cMyID, cUnitTypeWarHut))
             {
                buildingType = cUnitTypeWarHut;
             }
          }
          else if ((civIsAfrican() == true) &&
-             ((kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive) +
-               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedePalace, true)) <
-              kbGetBuildLimit(cMyID, cUnitTypedePalace)))
+            ((kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive) +
+            aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedePalace, true)) <
+            kbGetBuildLimit(cMyID, cUnitTypedePalace)))
          {
             buildingType = cUnitTypedePalace;
          }
          else if ((cMyCiv != cCivXPSioux) &&
-             ((kbUnitCount(cMyID, gTowerUnit, cUnitStateABQ) +
-               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gTowerUnit, true)) <
-              kbGetBuildLimit(cMyID, gTowerUnit)))
+            ((kbUnitCount(cMyID, gTowerUnit, cUnitStateABQ) +
+            aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gTowerUnit, true)) <
+            kbGetBuildLimit(cMyID, gTowerUnit)))
          {
             buildingType = gTowerUnit;
          }
          else if ((cMyCiv == cCivXPSioux) &&
-             ((kbUnitCount(cMyID, cUnitTypeWarHut, cUnitStateABQ) +
-               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeWarHut, true)) <
-              kbGetBuildLimit(cMyID, cUnitTypeWarHut)))
+            ((kbUnitCount(cMyID, cUnitTypeWarHut, cUnitStateABQ) +
+            aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeWarHut, true)) <
+            kbGetBuildLimit(cMyID, cUnitTypeWarHut)))
          {
             buildingType = cUnitTypeWarHut;
          }
-
+         
          if (buildingType == -1) // All of the buildings above are probably at their build limit so do something else.
          {
             int arraySize = xsArrayGetSize(gMilitaryBuildings);
             int lowestCount = 1000;
             int buildingPUID = -1;
-
+            
             for (j = 0; < arraySize)
             {
                buildingPUID = xsArrayGetInt(gMilitaryBuildings, j);
                buildingCount = kbUnitCount(cMyID, buildingPUID, cUnitStateABQ) +
-                               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, buildingPUID, true);
+                  aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, buildingPUID, true);
                if (buildingCount < lowestCount)
                {
                   buildLimit = kbGetBuildLimit(cMyID, buildingPUID);
@@ -2456,22 +487,22 @@ minInterval 10
                }
             }
          }
-
+         
          if (buildingType != -1)
          {
             // Make the actual Build Plan and go to next iteration.
             planID = createSimpleBuildPlan(buildingType, 1, 75, true, cEconomyEscrowID, mainBaseID, 0);
+            aiPlanSetReadyForUnits(planID, true);
             aiPlanAddUnitType(planID, wagonType, 1, 1, 1);
             aiPlanAddUnit(planID, wagon);
-            debugBuildings("FAILSAFE: Added an idle " + kbGetProtoUnitName(cUnitTypedeImperialWagon) + 
-               " with ID: " + wagon + " to a new Build Plan ID: " + planID);
+            debugBuildings("FAILSAFE: Added an idle Imperial Wagon with ID: " + wagon + " to a new Build Plan ID: " + planID + ".");
             continue;
          }
       }
-
+      
       switch (wagonType)
       {
-      // Vanilla.
+         // Vanilla.
          case cUnitTypeBankWagon:
          {
             if (cMyCiv == cCivDutch)
@@ -2514,7 +545,7 @@ minInterval 10
             }
             break;
          }
-   
+         
          // The War Chiefs.
          case cUnitTypeWarHutTravois:
          {
@@ -2532,9 +563,9 @@ minInterval 10
             break;
          }
          // xpBuilder is handled by xpBuilderMonitor.
-   
+         
          // The Asian Dynasties.
-         // TradingPostTravois is handled by tradingPostMonitor.
+         // TradingPostTravois is handled by tradingPostConstructionMonitor.
          case cUnitTypeYPVillageWagon:
          {
             buildingType = cUnitTypeypVillage;
@@ -2793,21 +824,21 @@ minInterval 10
                if (kbTechGetStatus(cTechDEHCArkansasPost) == cTechStatusActive)
                {
                   if (kbUnitCount(cMyID, cUnitTypeMarket, cUnitStateABQ) +
-                        aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeMarket) <
+                     aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeMarket) <
                      1)
                   {
                      buildingType = cUnitTypeMarket;
                   }
                   else if (
                      kbUnitCount(cMyID, cUnitTypeChurch, cUnitStateABQ) +
-                        aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeChurch) <
+                     aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeChurch) <
                      1)
                   {
                      buildingType = cUnitTypeChurch;
                   }
                   else if (
                      kbUnitCount(cMyID, cUnitTypeSaloon, cUnitStateABQ) +
-                        aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeSaloon) <
+                     aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeSaloon) <
                      1)
                   {
                      buildingType = cUnitTypeSaloon;
@@ -2878,7 +909,7 @@ minInterval 10
             buildingType = cUnitTypeBlockhouse;
             break;
          }
-   
+         
          // Definitive Edition.
          case cUnitTypedeIncaStrongholdTravois:
          {
@@ -2889,14 +920,14 @@ minInterval 10
          {
             if ((age >= cAge3) &&
                (kbUnitCount(cMyID, cUnitTypedeKallanka, cUnitStateABQ) +
-                     aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeKallanka) <
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeKallanka) <
                kbGetBuildLimit(cMyID, cUnitTypedeKallanka)))
             {
                buildingType = cUnitTypedeKallanka;
             }
             else if (
                kbUnitCount(cMyID, cUnitTypeWarHut, cUnitStateABQ) +
-                  aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeWarHut) <
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeWarHut) <
                kbGetBuildLimit(cMyID, cUnitTypeWarHut))
             {
                buildingType = cUnitTypeWarHut;
@@ -3007,15 +1038,14 @@ minInterval 10
                if (kbTechGetStatus(cTechDEHCArkansasPost) == cTechStatusActive)
                {
                   if (kbUnitCount(cMyID, cUnitTypeMarket, cUnitStateABQ) +
-                        aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeMarket) <
-                     1)
+                     aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeMarket) < 1)
                   {
                      buildingType = cUnitTypeMarket;
                   }
-                  else if (
+                  else if
+                  (
                      kbUnitCount(cMyID, cUnitTypeChurch, cUnitStateABQ) +
-                        aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeChurch) <
-                     1)
+                     aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeChurch) < 1)
                   {
                      buildingType = cUnitTypeChurch;
                   }
@@ -3066,7 +1096,7 @@ minInterval 10
          case cUnitTypedeBuilderAfrican:
          {
             if (kbUnitCount(cMyID, cUnitTypedeLivestockMarket, cUnitStateABQ) +
-                  aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeLivestockMarket) <
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeLivestockMarket) <
                1)
             {
                buildingType = cUnitTypedeLivestockMarket;
@@ -3095,14 +1125,14 @@ minInterval 10
          case cUnitTypedeBuilderHausa:
          {
             if (kbUnitCount(cMyID, cUnitTypedeLivestockMarket, cUnitStateABQ) +
-                  aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeLivestockMarket) <
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeLivestockMarket) <
                1)
             {
                buildingType = cUnitTypedeLivestockMarket;
             }
             else if (
                kbUnitCount(cMyID, cUnitTypedeWarCamp, cUnitStateABQ) +
-                  aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeWarCamp) <
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeWarCamp) <
                3)
             {
                buildingType = cUnitTypedeWarCamp;
@@ -3110,28 +1140,35 @@ minInterval 10
             else if (
                (kbTechGetStatus(cTechDEAllegianceHausaArewa) == cTechStatusActive) &&
                (kbUnitCount(cMyID, cUnitTypedeTower, cUnitStateABQ) +
-                     aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeTower) <
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeTower) <
                kbGetBuildLimit(cMyID, cUnitTypedeTower)))
             {
                buildingType = cUnitTypedeTower;
             }
-            else
+            else if (
+               kbUnitCount(cMyID, cUnitTypedeHouseAfrican, cUnitStateABQ) +
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeHouseAfrican) <
+               kbGetBuildLimit(cMyID, cUnitTypedeHouseAfrican))
             {
                buildingType = cUnitTypedeHouseAfrican;
+            }
+            else
+            {
+               buildingType = cUnitTypedeWarCamp;
             }
             break;
          }
          case cUnitTypedeBuilderKingdom:
          {
             if (kbUnitCount(cMyID, cUnitTypeTownCenter, cUnitStateABQ) +
-                  aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeTownCenter) <
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeTownCenter) <
                1)
             {
                buildingType = cUnitTypeTownCenter;
             }
             else if (
                kbUnitCount(cMyID, cUnitTypedeUniversity, cUnitStateABQ) +
-                  aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeUniversity) <
+               aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeUniversity) <
                1)
             {
                buildingType = cUnitTypedeUniversity;
@@ -3229,30 +1266,78 @@ minInterval 10
             }
             break;
          }
+         case cUnitTypedeAthosMonasteryWagon:
+         {
+            buildingType = cUnitTypedeAthosMonastery;
+            break;
+         }
+         case cUnitTypedeDockTravois:
+         {
+            buildingType = cUnitTypeDock;
+            break;
+         }
+         case cUnitTypedePlantationTravois:
+         {
+            buildingType = cUnitTypePlantation;
+            break;
+         }
+         case cUnitTypedeNatMayaTravois:
+         {
+            buildingType = cUnitTypedeMayaCastle;
+            break;
+         }
+         case cUnitTypedeTrainDepotWagon:
+         {
+            buildingType = cUnitTypedeDepot;
+            break;
+         }
+         case cUnitTypedeProspectorWagonSalt:
+         {
+            buildingType = cUnitTypedeMineSaltBuildable;
+            break;
+         }
+         case cUnitTypedeCustomsHouseWagon:
+         {
+            buildingType = cUnitTypedeCustomsHouse;
+            break;
+         }
       }
-
+      
       if (buildingType < 0) // Didn't find a building so go to the next iteration.
       {
+         // These are all handled externally, or we wait for dedicated systems to use them passively.
+         if (wagonType != cUnitTypeFortWagon &&
+             wagonType != cUnitTypexpBuilder &&
+             wagonType != cUnitTypeTradingPostTravois &&
+             wagonType != cUnitTypexpBuilderStart &&
+             wagonType != cUnitTypedeHomesteadWagon &&
+             wagonType != cUnitTypedeImperialWagon && 
+             wagonType != cUnitTypedeTradingPostBuilder &&
+             wagonType != cUnitTypedeTradingPostWagon &&
+             wagonType != cUnitTypedeCommandWagon)
+         {    
+            aiEchoWarning("This wagon is not handled in wagonMonitor!!!");
+         }
          continue;
       }
-
+      
       // Are we on build limit?
       buildLimit = kbGetBuildLimit(cMyID, buildingType);
       if (buildLimit >= 1)
       {
          buildingCount = kbUnitCount(cMyID, buildingType, cUnitStateABQ) +
-                         aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, buildingType, true);
+            aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, buildingType, true);
          if (buildingCount >= buildLimit)
          {
             continue; // We can't make this building anymore so go to the next iteration.
          }
       }
-
+      
       planID = createSimpleBuildPlan(buildingType, 1, 75, true, cEconomyEscrowID, mainBaseID, 0);
       aiPlanAddUnitType(planID, wagonType, 1, 1, 1);
       aiPlanAddUnit(planID, wagon);
-
-      debugBuildings("FAILSAFE: Added an idle " + kbGetProtoUnitName(kbUnitGetProtoUnitID(wagon)) + 
+      
+      debugBuildings("FAILSAFE: Added an idle " + kbGetProtoUnitName(kbUnitGetProtoUnitID(wagon)) +
          " with ID: " + wagon + " to a new Build Plan ID: " + planID);
    }
 }
@@ -3263,163 +1348,39 @@ minInterval 10
    for each required building type.
 */
 //==============================================================================
-rule buildingMonitor
+rule AotWbuildingMonitor
 inactive
 minInterval 5
 {
-   int planID = -1;
-   int numberBuildings = 0;
-   int numberMilitaryBuildings = 0;
-   int numberBuildingsWanted = 0;
-   int numberTotalBuildingsWanted = 0;
-   int numberFound = 0;
-   int buildingQuery = -1;
-   int buildingID = -1;
-   int puid = -1;
-   int buildingPUID = -1;
-   int buildLimit = 0;
-   int maintainPlanID = -1;
-   vector location = cInvalidVector;
-   bool buildForward = false;
-   static int lastForwardBaseCheckTime = 0;
-   int baseID = -1;
-   float maxDistance = 0.0;
-   int existingPlanID = -1;
-   float handicap = 1.0;
-   int mainBaseID = kbBaseGetMainID(cMyID);
-   static int saloonRandomizer = -1;
-
-   if (gDefenseReflexBaseID >= 0 && gDefenseReflexBaseID == mainBaseID)
+   if (cvOkToBuild == false)
    {
       return;
    }
-   
+   debugBuildings("--- Running rule militaryBuildingMonitor ---");
+
+   // Build enough military buildings for military production.
+   static int lastForwardBaseCheckTime = 0;
+   int numberMilitaryBuildings = xsArrayGetSize(gMilitaryBuildings);
    int age = kbGetAge();
-   int transitionAge = age;
    int time = xsGetTime();
-
-   if (agingUp() == true)
+   float numberTotalBuildingsWanted = 0.0;
+   float numberBuildingsWanted = 0.0;
+   int puid = -1;
+   int maintainPlanID = -1;
+   int planID = -1;
+   int buildLimit = 0;
+   int buildingQuery = -1;
+   int numberFound = 0;
+   int numberBuildings = 0;
+   int buildingID = -1;
+   int buildingPUID = -1;
+   bool buildForward = false;
+   vector location = cInvalidVector;
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
    {
-      transitionAge += 1;
-   }
-
-   // Go through building queue.
-   numberFound = xsArrayGetSize(gQueuedBuildPlans);
-   for (i = 0; < numberFound)
-   {
-      planID = xsArrayGetInt(gQueuedBuildPlans, i);
-      if (planID < 0)
-      {
-         continue;
-      }
-      puid = aiPlanGetVariableInt(planID, cBuildPlanBuildingTypeID, 0);
-      existingPlanID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, puid);
-      if (existingPlanID >= 0 && aiPlanGetState(existingPlanID) != cPlanStateBuild)
-         continue;
-      // No active build plans with the same puid left, activate this plan.
-      baseID = aiPlanGetBaseID(planID);
-      aiPlanSetBaseID(planID, -1);
-      // If we fail to select a location, queue it again.
-      if (selectBuildPlanPosition(planID, puid, baseID) == false)
-      {
-         aiPlanSetBaseID(planID, baseID);
-         continue;
-      }
-      aiPlanSetActive(planID);
-      xsArraySetInt(gQueuedBuildPlans, i, -1);
-   }
-
-   // If Dutch, add banks to the build limit.
-   if (cMyCiv == cCivDutch)
-   {
-      int bankCount = kbUnitCount(cMyID, cUnitTypeBank, cUnitStateAlive);
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeBank);
-      if ((planID < 0) && (bankCount < kbGetBuildLimit(cMyID, cUnitTypeBank))) 
-      {  
-         numberBuildingsWanted = (age * 3);
-         if (((btRushBoom <= 0.0) || (age >= cAge3)) &&
-             ((transitionAge >= cAge2) || (kbUnitCount(cMyID, gEconUnit, cUnitStateAlive) >= 24) ||
-              (time >= 8 * 60 * 1000)))
-         {
-            numberBuildingsWanted = numberBuildingsWanted + 1;
-         }
-         if (bankCount < numberBuildingsWanted) // If I'm not building one and I could be, do it.
-         { 
-            planID = createSimpleBuildPlan(cUnitTypeBank, 1, 93, true, cEconomyEscrowID, mainBaseID, 1); 
-            if (numberBuildingsWanted <= 1)
-            {
-               aiPlanSetDesiredResourcePriority(planID, 65);
-            }
-            else
-            {
-               aiPlanSetDesiredResourcePriority(planID, 55);
-            }
-         }
-      }
-   }
-
-   // At least one market.
-   planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gMarketUnit);
-   if ((planID < 0) && (kbUnitCount(cMyID, gMarketUnit, cUnitStateAlive) < 1) &&
-       ((gRevolutionType & cRevolutionFinland) == 0) &&
-       (((needMoreHouses() == false) || (kbResourceGet(cResourceWood) >= 500)) &&
-            ((btRushBoom < 0.0 && (transitionAge >= cAge2)) ||
-             ((transitionAge >= cAge3) || (kbUnitCount(cMyID, gEconUnit, cUnitStateAlive) >= 18))) ||
-        civIsAfrican() == true || (gDepletedResources != 0 && kbResourceGet(cResourceWood) >= kbUnitCostPerResource(gMarketUnit, cResourceWood))))
-   {
-      planID = createSimpleBuildPlan(gMarketUnit, 1, 96, true, cEconomyEscrowID, mainBaseID, 1); 
-      if (gDepletedResources == 0)
-	   {
-         aiPlanSetDesiredResourcePriority(planID, 45);
-		}
-      else // extremely high as we cannot gather something anymore.
-      {
-         aiPlanSetDesiredResourcePriority(planID, 99);
-      }
-   }
-
-   // If native and have potential dancers, one community plaza.
-   if (civIsNative() == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCommunityPlaza);
-      if ((planID < 0) &&
-          ((kbResourceGet(cResourceWood) >= 900) || (kbUnitCount(cMyID, cUnitTypexpMedicineManAztec, cUnitStateAlive) >= 2) ||
-           (kbUnitCount(cMyID, cUnitTypedePriestess, cUnitStateAlive) >= 1) ||
-           (kbUnitCount(cMyID, gEconUnit, cUnitStateAlive) >= 18)))
-      {
-         if ((kbUnitCount(cMyID, cUnitTypeCommunityPlaza, cUnitStateAlive) < 1) &&
-             (kbUnitCount(cMyID, gHouseUnit, cUnitStateAlive) >= 1))
-         {
-            planID = createSimpleBuildPlan(cUnitTypeCommunityPlaza, 1, 92, true, cEconomyEscrowID, mainBaseID, 1);
-            aiPlanSetDesiredResourcePriority(planID, 40);
-         }
-         else if (cMyCiv == cCivXPSioux && kbUnitCount(cMyID, cUnitTypeCommunityPlaza, cUnitStateAlive) < 1)
-         {
-            planID = createSimpleBuildPlan(cUnitTypeCommunityPlaza, 1, 92, true, cEconomyEscrowID, mainBaseID, 1);
-            aiPlanSetDesiredResourcePriority(planID, 40);
-         }
-      }
-   }
-
-   // At least a Town Center.
-   planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeTownCenter);
-   if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeAgeUpBuilding, cUnitStateAlive) < 1) &&
-       ((gRevolutionType & cRevolutionFinland) == 0))
-   {
-      planID = createSimpleBuildPlan(cUnitTypeTownCenter, 1, 99, false, cEconomyEscrowID, mainBaseID, 1);
-      aiPlanSetDesiredResourcePriority(planID, 99);
-   }
-
-   int dockCount = kbUnitCount(cMyID, gDockUnit, cUnitStateAlive);
-   if ((((gTimeToFish == true) || (age >= cAge3)) && (dockCount < 1)) ||
-      ((cDifficultyCurrent >= cDifficultyHard) && (age >= cAge4) && (dockCount < 2)))
-   {
-      if ((aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gDockUnit) < 0) &&
-          ((gRevolutionType & cRevolutionFinland) == 0))
-      { 
-         planID = createSimpleBuildPlan(gDockUnit, 1, 70, true, cMilitaryEscrowID, mainBaseID, 1);
-         aiPlanSetDesiredResourcePriority(planID, 60);
-      }
+      debugBuildings("We have no main base, can't build.");
+      return;
    }
 
    // We always want Granaries, either for early hunting or later farming.
@@ -3582,17 +1543,6 @@ minInterval 5
 		}
 	  }
    }
-
-   // Build a Basilica with the architect immediately.
-   if ((cMyCiv == cCivDEItalians) &&
-       (kbUnitCount(cMyID, cUnitTypedeBasilica, cUnitStateAlive) < 1))
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeBasilica);
-      if (planID < 0)
-      {
-         planID = createSimpleBuildPlan(cUnitTypedeBasilica, 1, 50, true, cEconomyEscrowID, mainBaseID, 1);
-      }
-   }
    
    if ((cMyCiv == cCivCaribsMain) == true)
    {
@@ -3685,313 +1635,11 @@ minInterval 5
    }
 
    // That's it for age 1.
-   if (transitionAge < cAge2)
+   if (age < cAge2)
    {
       return;
    }
    // ***************************************************
-
-   // Build enough military buildings for military production.
-   numberMilitaryBuildings = xsArrayGetSize(gMilitaryBuildings);
-
-   for (i = 0; < numberMilitaryBuildings)
-   {
-      buildingPUID = xsArrayGetInt(gMilitaryBuildings, i);
-      numberTotalBuildingsWanted = 0;
-
-      for (j = 0; < gNumArmyUnitTypes)
-      {
-         if (buildingPUID != xsArrayGetInt(gArmyUnitBuildings, j))
-         {
-            continue;
-         }
-
-         maintainPlanID = xsArrayGetInt(gArmyUnitMaintainPlans, j);
-
-         // How many buildings do we want?
-         puid = kbUnitPickGetResult(gLandUnitPicker, j);
-
-         if (kbUnitIsType(puid, cUnitTypeAbstractBannerArmy) == false)
-         {
-            numberBuildingsWanted = 10 * kbGetProtoUnitPopCount(puid);
-         }
-         else // Need more buildings for banner army because only 1 can be queued at a time.
-         {
-            numberBuildingsWanted = 5 * kbGetProtoUnitPopCount(puid);
-         }
-         numberBuildingsWanted = aiPlanGetVariableInt(maintainPlanID, cTrainPlanNumberToMaintain, 0) / numberBuildingsWanted;
-         if ((numberBuildingsWanted < 1) &&
-             ((aiTreatyGetEnd() <= time + 10 * 60 * 1000) || ((gExcessResources == true) && (age >= cvMaxAge))))
-         {
-            numberBuildingsWanted = 1;
-         }
-         numberTotalBuildingsWanted = numberTotalBuildingsWanted + numberBuildingsWanted;
-      }
-
-      buildLimit = kbGetBuildLimit(cMyID, buildingPUID);
-      if (buildLimit >= 0 && numberTotalBuildingsWanted > buildLimit)
-      {
-         numberTotalBuildingsWanted = buildLimit;
-      }
-      // Don't build too many if we can't train units simultaneously at each building.
-      buildLimit = kbGetPlayerHandicap(cMyID);
-      handicap = kbGetPlayerHandicap(cMyID);
-      if (handicap >= 1.0)
-      {
-         handicap = 1.0;
-      }
-      buildLimit = round((handicap * kbUnitCount(cMyID, cUnitTypeAbstractVillager, cUnitStateAlive)) / 20.0);
-      if (buildLimit > 0 && numberTotalBuildingsWanted > buildLimit)
-      {
-         numberTotalBuildingsWanted = buildLimit;
-      }
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, buildingPUID);
-      if (numberTotalBuildingsWanted > 0)
-      {
-         if (planID >= 0)
-         {
-            continue;
-         }
-      }
-      else
-      {
-         // Avoid destroying plans which can be created elsewhere.
-         if (planID >= 0 && aiPlanGetState(planID) != cPlanStateBuild && aiPlanGetOrphan(planID) == false)
-		   {
-            aiPlanDestroy(planID);
-         }
-         continue;
-      }
-      for (j = 0; < gNumArmyUnitTypes)
-      {
-         if (buildingPUID != xsArrayGetInt(gArmyUnitBuildings, j))
-         {
-            continue;
-         }
-
-         maintainPlanID = xsArrayGetInt(gArmyUnitMaintainPlans, j);
-         puid = kbUnitPickGetResult(gLandUnitPicker, j);
-
-         buildingQuery = createSimpleUnitQuery(cUnitTypeMilitaryBuilding, cMyID, cUnitStateAlive);
-         numberFound = kbUnitQueryExecute(buildingQuery);
-         numberBuildings = 0;
-         for (k = 0; < numberFound)
-         {
-            buildingID = kbUnitQueryGetResult(buildingQuery, k);
-            if (kbProtoUnitCanTrain(kbUnitGetProtoUnitID(buildingID), puid) == true)
-            {
-               numberBuildings = numberBuildings + 1;
-            }
-         }
-
-         buildForward = (gForwardBaseID >= 0 && getUnitCountByLocation(cUnitTypeLogicalTypeLandMilitary,
-                        cPlayerRelationEnemyNotGaia, cUnitStateAlive, gForwardBaseLocation, 50.0) <= 2) ||
-                        (time - lastForwardBaseCheckTime >= 30000 && cDifficultyCurrent >= gDifficultyExpert &&
-                         aiTreatyActive() == false && gForwardBaseState == cForwardBaseStateNone &&
-                        (time - gForwardBaseUpTime) >= 600000) &&
-                        (time >= 1200000);
-
-         // We need at least a building to research upgrades.
-         if (numberBuildings >= numberTotalBuildingsWanted &&
-             (kbUnitCount(cMyID, buildingPUID, cUnitStateABQ) >= 1 ||
-              aiPlanGetIDByTypeAndVariableType(cPlanResearch, cResearchPlanBuildingTypeID, buildingPUID) < 0))
-         {
-            // If we have a forward base, ensure that we have at least 1 building there for the army unit.
-            if (buildForward == true)
-            {
-               if (gForwardBaseID >= 0)
-               {
-                  buildingQuery = createSimpleUnitQuery(cUnitTypeMilitaryBuilding, cMyID, cUnitStateAlive,
-                     kbBaseGetLocation(cMyID, gForwardBaseID), kbBaseGetDistance(cMyID, gForwardBaseID));
-                  numberFound = kbUnitQueryExecute(buildingQuery);
-                  numberBuildings = 0;
-                  for (k = 0; < numberFound)
-                  {
-                     buildingID = kbUnitQueryGetResult(buildingQuery, k);
-                     if (kbProtoUnitCanTrain(kbUnitGetProtoUnitID(buildingID), puid) == true)
-                     {
-                        numberBuildings = numberBuildings + 1;
-                        break;
-                     }
-                  }
-                  if (numberBuildings > 0)
-                  {
-                     continue;
-                  }
-               }
-            }
-            else
-            {
-               continue;
-            }
-         }
-
-         // Build a new forward base?
-         if (buildForward == true && gForwardBaseID < 0)
-         {
-            location = selectForwardBaseLocation();
-            if (location != cInvalidVector)
-            {
-               planID = aiPlanCreate("Forward " + kbGetUnitTypeName(buildingPUID) + " build plan ", cPlanBuild);
-               aiPlanSetVariableInt(planID, cBuildPlanBuildingTypeID, 0, buildingPUID);
-               aiPlanSetDesiredPriority(planID, 87);
-               if (addBuilderToPlan(planID, buildingPUID, 1) == true)
-               {
-                  // Instead of base ID or areas, use a center position.
-                  aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, location);
-                  aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 50.0);
-
-                  // Weight it to stay very close to center point.
-                  aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, location);    // Position influence for center.
-                  aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 50.0); // 100m range.
-                  aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 100.0);   // 100 points for center.
-                  aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff.
-
-                  // Add position influence for nearby Towers.
-                  // Don't build anywhere near another Fort.
-                  aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitTypeID, 0, cUnitTypeFortFrontier); 
-                  aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitDistance, 0, 50.0);
-                  aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitValue, 0, -200.0);          // -20 points per fort.
-                  aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffNone); // Cliff falloff.
-
-                  aiPlanSetActive(planID);
-
-                  gForwardBaseLocation = location;
-                  gForwardBaseBuildPlan = planID;
-
-                  // Chat to my allies.
-                  sendStatement(cPlayerRelationAllyExcludingSelf, cAICommPromptToAllyIWillBuildMilitaryBase, gForwardBaseLocation);
-
-                  gForwardBaseState = cForwardBaseStateBuilding;
-
-                  debugBuildings(" ");
-                  debugBuildings("BUILDING FORWARD BASE, MOVING DEFEND PLANS TO COVER");
-                  debugBuildings("    PLANNED LOCATION IS " + gForwardBaseLocation);
-                  debugBuildings(" ");
-               }
-               else
-               {
-                  aiPlanDestroy(planID);
-                  planID = -1;
-                  buildForward = false;
-               }
-            }
-            else
-            {
-               buildForward = false;
-            }
-            lastForwardBaseCheckTime = xsGetTime();
-         }
-
-         if (planID < 0)
-         {
-            if (buildForward == true && gForwardBaseID >= 0)
-            { // If we have forward base, build there.
-               planID = createSimpleBuildPlan(buildingPUID, 1, 70, false, cMilitaryEscrowID, gForwardBaseID, 1);
-            }
-            else
-            {
-               planID = createSimpleBuildPlan(buildingPUID, 1, 70, false, cMilitaryEscrowID, mainBaseID, 1);
-            }
-         }
-
-         // If we don't have any, set priority to slightly above default.
-         if (numberBuildings < 1)
-         {
-            aiPlanSetDesiredResourcePriority(planID, 60);
-         }
-         else
-         {
-            aiPlanSetDesiredResourcePriority(planID, 41 - numberBuildings);
-         }
-         break;
-      }
-   }
-
-   // If we are Ottoman build a Mosque, higher prio if we're close to our Settler Build Limit.
-   if ((cMyCiv == cCivOttomans) &&
-       (kbUnitCount(cMyID, cUnitTypeChurch, cUnitStateAlive) < 1))
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeChurch);
-      if (planID < 0)
-      {
-         planID = createSimpleBuildPlan(cUnitTypeChurch, 1, 50, true, cEconomyEscrowID, mainBaseID, 1);
-         // Set this plan to orphan so we won't be destroyed in the military building logic above.
-         aiPlanSetOrphan(planID, true);
-         // If we're close to our build limit bump up the priority so we can potentially research the BL increasing techs.
-         if (kbGetBuildLimit(cMyID, cUnitTypeSettler) - kbUnitCount(cMyID, cUnitTypeSettler, cUnitStateABQ) <= 5)
-         {
-            aiPlanSetDesiredResourcePriority(planID, 70);
-         }
-      }
-   }
-
-   // Build a Native Embassy if we allied with natives.
-   if (xsArrayGetSize(kbVPSiteQuery(cVPNative, cMyID, cVPStateCompleted)) > 0 && ((gRevolutionType & cRevolutionFinland) == 0))
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeNativeEmbassy);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeNativeEmbassy, cUnitStateAlive) < 1))
-      {
-         planID = createSimpleBuildPlan(cUnitTypeNativeEmbassy, 1, 60, true, cMilitaryEscrowID, mainBaseID, 1);
-         aiPlanSetDesiredResourcePriority(planID, 40);
-      }
-   }
-
-   // At least one Mountain Monastery.
-   if (cMyCiv == cCivDEEthiopians && age >= cAge2)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeMountainMonastery);
-      location = kbBaseGetLocation(cMyID, mainBaseID);
-      maxDistance = kbBaseGetDistance(cMyID, mainBaseID) + 10.0;
-      numberBuildingsWanted = getUnitCountByLocation(cUnitTypeAbstractMine, 0, cUnitStateAlive, location, maxDistance);
-      buildLimit = kbGetBuildLimit(cMyID, cUnitTypedeMountainMonastery);
-      if (numberBuildingsWanted > buildLimit)
-      {
-         numberBuildingsWanted = buildLimit;
-      }
-      if (numberBuildingsWanted < 1)
-      {
-         numberBuildingsWanted = 1;
-      }
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeMountainMonastery, cUnitStateABQ) < numberBuildingsWanted) &&
-          (cDifficultyCurrent >= cDifficultyHard))
-      {
-         planID = createSimpleBuildPlan(cUnitTypedeMountainMonastery, 1, 60, true, cEconomyEscrowID, mainBaseID, 1);
-      }
-   }
-
-   // We build 1 University in our main base, we want this University to be close to our starting Town Center and the in base
-   // Palace for the influence bonus. This University will only be built if we sent the 1 Palace Builder card in
-   // Exploration/Commerce (otherwise we won't have a Palace in this age, it will be built in Fortress).
-   if (cMyCiv == cCivDEHausa)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeUniversity);
-      if (planID >= 0 && (kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateABQ) == 0 ||
-                          kbUnitCount(cMyID, cUnitTypeAgeUpBuilding, cUnitStateABQ) == 0))
-      {
-         aiPlanDestroy(planID); // We have either no TC or no Palace or neither, so we destroy the University build plan.
-      }
-      else if ( planID < 0 && kbUnitCount(cMyID, cUnitTypedeUniversity, cUnitStateABQ) < 1 &&
-         kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateABQ) >= 1 &&
-         kbUnitCount(cMyID, cUnitTypeAgeUpBuilding, cUnitStateABQ) >= 1)
-      { // We have a Palace and a Town Center so we can calculate the position for the University.
-         vector townCenterLocation = getStartingLocation();
-         vector palaceLocation = kbUnitGetPosition(getUnit(cUnitTypedePalace, cMyID, cUnitStateABQ));
-         vector placeUniversityHere = townCenterLocation + (palaceLocation - townCenterLocation) * 0.5;
-         planID = createLocationBuildPlan(cUnitTypedeUniversity, 1, 50, true, cEconomyEscrowID, placeUniversityHere, 1);
-      }
-   }
-
-   // Build a Consulate 5 minutes after we reached the Commerce Age or if we're already in Fortress+.
-   if ((civIsAsian() == true) && (cvOkToBuildConsulate == true) &&
-       ((age >= cAge3) || (time > (gAgeUpTime + 5 * 60 * 1000))))
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeypConsulate);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeypConsulate, cUnitStateAlive) < 1))
-      {
-         createSimpleBuildPlan(cUnitTypeypConsulate, 1, 60, true, cEconomyEscrowID, mainBaseID, 1);
-      }
-   }
    
    if ((cMyCiv == cCivMoroccans) == true)
    {
@@ -4123,101 +1771,11 @@ minInterval 5
    }
 
    // That's it for age 2.
-   if (transitionAge < cAge3)
+   if (age < cAge3)
    {
       return;
    }
    // **********************************************************
-
-   if (cDifficultyCurrent >= cDifficultyHard)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeTownCenter);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeAgeUpBuilding, cUnitStateAlive) < 2))
-      {
-         // One more Town Center for Ottomans and treaty games longer than 10 minutes to go.
-         if (((cMyCiv == cCivOttomans) || (aiTreatyGetEnd() > xsGetTime() + 10 * 60 * 1000)) &&
-            ((gRevolutionType & cRevolutionFinland) == 0))
-         {
-            planID = createSimpleBuildPlan(cUnitTypeTownCenter, 1, 99, false, cEconomyEscrowID, mainBaseID, 1);
-            aiPlanSetDesiredResourcePriority(planID, 60);
-         }
-         // If we're missing too many Villagers we create another Town Center after at least 15 minutes in game.
-         else if ((xsArrayGetInt(gTargetSettlerCounts, transitionAge) - aiGetCurrentEconomyPop() > 90 * (age <= cAge3 ? 0.6 : 0.4)) &&
-                  (time > 15 * 60 * 1000))
-         {
-            planID = createSimpleBuildPlan(cUnitTypeTownCenter, 1, 99, false, cEconomyEscrowID, mainBaseID, 1);
-            aiPlanSetDesiredResourcePriority(planID, 60);
-         }
-      }
-   }
-
-   // Random chance to build a Saloon, this will also be built via the military buildings code.
-   if (((civIsEuropean() == true) && ((gRevolutionType & cRevolutionFinland) == 0)) || (civIsAsian() == true))
-   {
-      int saloonUnitType = cUnitTypeSaloon;
-
-      if ((cMyCiv != cCivDEAmericans) && (cMyCiv != cCivDEMexicans))
-      {
-         saloonUnitType = cUnitTypedeTavern;
-      }
-      else if (civIsAsian() == true)
-      {
-         saloonUnitType = cUnitTypeypMonastery;
-      }
-
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, saloonUnitType);
-      if (saloonRandomizer < 0)
-      {
-         saloonRandomizer = aiRandInt(10);
-      }
-      if ((saloonRandomizer < 2 || xsArrayGetFloat(gResourceNeeds, cResourceWood) < -1000.0) && planID < 0 &&
-          kbUnitCount(cMyID, saloonUnitType, cUnitStateAlive) < 1)
-      {
-         planID = createSimpleBuildPlan(saloonUnitType, 1, 50, false, cMilitaryEscrowID, mainBaseID, 1);
-         // Set this plan to orphan so we won't be destroyed in the military building logic above.
-         aiPlanSetOrphan(planID, true);
-      }
-   }
-
-   // At least one Palace for Africans.
-   // We don't need a Palace early for Ethiopians in treaty but we do need one for Hausa for the influence combination with
-   // Universities.
-   if (cMyCiv == cCivDEEthiopians && (aiTreatyGetEnd() <= xsGetTime() + 10 * 60 * 1000))
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedePalace);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive) < 1))
-      {
-         planID = createSimpleBuildPlan(cUnitTypedePalace, 1, 60, true, cMilitaryEscrowID, mainBaseID, 1);
-         aiPlanSetDesiredResourcePriority(planID, 60);
-      }
-   }
-
-   if (cMyCiv == cCivDEHausa)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedePalace);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive) < 1) &&
-          (kbUnitCount(cMyID, cUnitTypedeUniversity, cUnitStateAlive) < 1))
-      {
-         planID = createSimpleBuildPlan(cUnitTypedePalace, 1, 60, true, cMilitaryEscrowID, mainBaseID, 1);
-         aiPlanSetDesiredResourcePriority(planID, 60);
-      }
-      else if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive) < 1) &&
-          (kbUnitCount(cMyID, cUnitTypedeUniversity, cUnitStateAlive) >= 1))
-      { // We have a University so we try to build the Palace next to it for the bonus.
-         vector universityLocation = kbUnitGetPosition(getUnit(cUnitTypedeUniversity, cMyID, cUnitStateABQ));
-         planID = createLocationBuildPlan(cUnitTypedePalace, 1, 60, true, cEconomyEscrowID, universityLocation, 1);
-      }
-   }
-
-   // If Mexicans, at least one Cathedral.
-   if (cMyCiv == cCivDEMexicans)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeCathedral);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeCathedral, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypedeCathedral, 1, 50, true, cEconomyEscrowID, mainBaseID, 1);
-      }
-   }
    
    if ((cMyCiv == cCivCaribsMain) == true)
    {
@@ -4343,25 +1901,11 @@ minInterval 5
    }
 
    // That's it for age 3.
-   if (transitionAge < cAge4)
+   if (age < cAge4)
    {
       return;
    }
    // **********************************************************
-
-   // At least one church if we don't have one yet
-   if ((civIsEuropean() == true) && (cMyCiv != cCivDEMexicans) && ((gRevolutionType & cRevolutionFinland) == 0))
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeChurch);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeChurch, cUnitStateAlive) < 1) &&
-          (cDifficultyCurrent >= cDifficultyHard))
-      {
-         planID = createSimpleBuildPlan(cUnitTypeChurch, 1, 60, true, cEconomyEscrowID, mainBaseID, 1);
-         aiPlanSetDesiredResourcePriority(planID, 35);
-         // Set this plan to orphan so we won't be destroyed in the military building logic above.
-         aiPlanSetOrphan(planID, true);
-      }
-   }
 
    if ((cMyCiv == cCivCaribsMain) == true)
    {
@@ -4545,6 +2089,330 @@ minInterval 5
 }
 
 //==============================================================================
+/* militaryBuildingMonitor
+   Make sure we have the right number of buildings, or at least a build plan,
+   for each required military building type.
+*/
+//==============================================================================
+rule militaryBuildingMonitor
+inactive
+minInterval 10
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   debugBuildings("--- Running rule militaryBuildingMonitor ---");
+
+   // Build enough military buildings for military production.
+   static int lastForwardBaseCheckTime = 0;
+   int numberMilitaryBuildings = xsArrayGetSize(gMilitaryBuildings);
+   int age = kbGetAge();
+   int time = xsGetTime();
+   float numberTotalBuildingsWanted = 0.0;
+   float numberBuildingsWanted = 0.0;
+   int puid = -1;
+   int maintainPlanID = -1;
+   int planID = -1;
+   int buildLimit = 0;
+   int buildingQuery = -1;
+   int numberFound = 0;
+   int numberBuildings = 0;
+   int buildingID = -1;
+   int buildingPUID = -1;
+   bool buildForward = false;
+   vector location = cInvalidVector;
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no main base, can't build.");
+      return;
+   }
+
+   // We don't want to spam buildings too much too quickly, see how the game's looking.
+   int situationalLimit = aiGetGameStartingResources() == cGameStartingResourcesInfinite ? -1 : 4;
+   if (age < cAge5 && situationalLimit != -1)
+   {
+      if (age <= cAge2)
+      {
+         situationalLimit = 2;
+      }
+      else if (age == cAge3)
+      {
+         situationalLimit = 3;
+      }
+      // Industrial default 4.
+      float neededWood = xsArrayGetFloat(gResourceNeeds, cResourceWood);
+      if (neededWood < 0 && kbResourceGet(cResourceWood) > 200)
+      {
+         debugBuildings("Increasing our situational limit by 1 because of excess wood.");
+         situationalLimit++;
+      }
+   }
+
+   int artilleryLimit = 2;
+   if (age == cAge2)
+   {
+      // Commerce Age Artillery Depots aren't really worth it much.
+      artilleryLimit = 1;
+   }
+
+   for (i = 0; < numberMilitaryBuildings)
+   {
+      buildingPUID = xsArrayGetInt(gMilitaryBuildings, i);
+      debugBuildings("Analyzing if we need to build: " + kbGetProtoUnitName(buildingPUID) + ".");
+      numberTotalBuildingsWanted = 0;
+
+      for (j = 0; < xsArrayGetSize(gArmyUnitMaintainPlans))
+      {
+         if (buildingPUID != xsArrayGetInt(gArmyUnitBuildings, j))
+         {
+            continue;
+         }
+         
+         // How many buildings do we want?
+         maintainPlanID = xsArrayGetInt(gArmyUnitMaintainPlans, j);
+         puid = kbUnitPickGetResult(gLandUnitPicker, j);
+
+         numberBuildingsWanted = 10 * kbGetProtoUnitPopCount(puid);
+         if (cMyCiv == cCivChinese || cMyCiv == cCivSPCChinese)
+         {
+            // Account for banner armies not being stackable, treat them as if they were a 10 block chain.
+            numberBuildingsWanted = xsIntToFloat(aiPlanGetVariableInt(maintainPlanID, cTrainPlanNumberToMaintain, 0) * 10) / numberBuildingsWanted;
+         }
+         else
+         {
+            numberBuildingsWanted = xsIntToFloat(aiPlanGetVariableInt(maintainPlanID, cTrainPlanNumberToMaintain, 0)) / numberBuildingsWanted;
+         }
+         debugBuildings("   We want to maintain " + aiPlanGetVariableInt(maintainPlanID, cTrainPlanNumberToMaintain, 0) +
+            " " + kbGetProtoUnitName(puid) + ".");
+         numberTotalBuildingsWanted += numberBuildingsWanted;
+         debugBuildings("   " + aiPlanGetName(maintainPlanID) + " adds " + numberBuildingsWanted + " to our total.");
+      }
+
+      for (j = 0; < xsArrayGetSize(gArtilleryMaintainPlans))
+      {
+         if (buildingPUID != xsArrayGetInt(gArtilleryBuildings, j))
+         {
+            continue;
+         }
+         
+         // How many buildings do we want?
+         maintainPlanID = xsArrayGetInt(gArtilleryMaintainPlans, j);
+         puid = kbUnitPickGetResult(gArtilleryUnitPicker, j);
+         
+         numberBuildingsWanted = 10 * kbGetProtoUnitPopCount(puid);
+         numberBuildingsWanted = xsIntToFloat(aiPlanGetVariableInt(maintainPlanID, cTrainPlanNumberToMaintain, 0)) / numberBuildingsWanted;
+         debugBuildings("   We want to maintain " + aiPlanGetVariableInt(maintainPlanID, cTrainPlanNumberToMaintain, 0) +
+            " " + kbGetProtoUnitName(puid) + ".");
+         numberTotalBuildingsWanted += numberBuildingsWanted;
+         debugBuildings("   " + aiPlanGetName(maintainPlanID) + " adds " + numberBuildingsWanted + " to our total.");
+      }
+      numberTotalBuildingsWanted = ceil(numberTotalBuildingsWanted);
+      debugBuildings("   Maintain plans want a total of: " + numberTotalBuildingsWanted + ".");
+      
+      buildLimit = kbGetBuildLimit(cMyID, buildingPUID);
+      if (buildLimit >= 0 && numberTotalBuildingsWanted > buildLimit)
+      {
+         debugBuildings("   Need to cap our total because of build limit, new total: " + buildLimit + ".");
+         numberTotalBuildingsWanted = buildLimit;
+      }
+      // Don't spam these in early ages.
+      if (numberTotalBuildingsWanted > artilleryLimit &&
+          age < cAge4 && (buildingPUID == cUnitTypeArtilleryDepot || buildingPUID == cUnitTypeypCastle))
+      {
+         debugBuildings("   This is a building that produces artillery, it has a max of: " + artilleryLimit + ".");
+         numberTotalBuildingsWanted = artilleryLimit;
+      }
+
+      // In Imperial we just spam.
+      if (age < cAge5 && situationalLimit != -1 && numberTotalBuildingsWanted > situationalLimit)
+      {
+         debugBuildings("   We want more of this building than our situational limit allows: " + situationalLimit + ".");
+         numberTotalBuildingsWanted = situationalLimit;
+      }
+
+      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, buildingPUID);
+      if (numberTotalBuildingsWanted > 0 && planID >= 0)
+      {
+         // Don't stack plans.
+         debugBuildings("   We already have a build plan going, don't stack them.");
+         continue;
+      }
+      
+      buildingQuery = createSimpleUnitQuery(buildingPUID, cMyID, cUnitStateAlive);
+      numberBuildings = kbUnitQueryExecute(buildingQuery);
+      debugBuildings("   We already have " + numberBuildings + ".");
+      
+      // If we have enough, bail.
+      if (numberBuildings >= numberTotalBuildingsWanted)
+      {
+         debugBuildings("   We already have enough.");
+         continue;
+      }
+
+      if (cvOkToForwardBase == true)
+      {
+         buildForward = (gForwardBaseID >= 0 && getUnitCountByLocation(cUnitTypeLogicalTypeLandMilitary,
+            cPlayerRelationEnemyNotGaia, cUnitStateAlive, gForwardBaseLocation, 50.0) <= 2) ||
+            (time - lastForwardBaseCheckTime >= 30000 && cDifficultyCurrent >= gDifficultyExpert &&
+            aiTreatyActive() == false && gForwardBaseState == cForwardBaseStateNone &&
+            (time - gForwardBaseUpTime) >= 600000) &&
+            (time >= 1200000);
+      }
+      
+      // Build a new forward base?
+      if (buildForward == true && gForwardBaseID < 0)
+      {
+         location = selectForwardBaseLocation();
+         if (location != cInvalidVector)
+         {
+            planID = aiPlanCreate("Forward " + kbGetProtoUnitName(buildingPUID) + " build plan ", cPlanBuild);
+            aiPlanSetVariableInt(planID, cBuildPlanBuildingTypeID, 0, buildingPUID);
+            aiPlanSetDesiredPriority(planID, 87);
+            if (addBuilderToPlan(planID, buildingPUID, 1) == true)
+            {
+               // Instead of base ID or areas, use a center position.
+               aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, location);
+               aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 50.0);
+               
+               // Weight it to stay very close to center point.
+               aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, location);    // Position influence for center.
+               aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 50.0); // 100m range.
+               aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 100.0);   // 100 points for center.
+               aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff.
+               // Add position influence for nearby Towers.
+               // Don't build anywhere near another Fort.
+               aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitTypeID, 0, cUnitTypeFortFrontier);
+               aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitDistance, 0, 50.0);
+               aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitValue, 0, -200.0);          // -20 points per fort.
+               aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffNone); // Cliff falloff.
+               aiPlanSetActive(planID);
+               
+               gForwardBaseLocation = location;
+               gForwardBaseBuildPlan = planID;
+               
+               // Chat to my allies.
+               sendStatement(cPlayerRelationAllyExcludingSelf, cAICommPromptToAllyIWillBuildMilitaryBase, gForwardBaseLocation);
+               
+               gForwardBaseState = cForwardBaseStateBuilding;
+               
+               debugBuildings(" ");
+               debugBuildings("    BUILDING FORWARD BASE, MOVING DEFEND PLANS TO COVER");
+               debugBuildings("    PLANNED LOCATION IS " + gForwardBaseLocation);
+               debugBuildings(" ");
+            }
+            else
+            {
+               aiPlanDestroy(planID);
+               planID = -1;
+               buildForward = false;
+            }
+         }
+         else
+         {
+            buildForward = false;
+         }
+         lastForwardBaseCheckTime = xsGetTime();
+      }
+      
+      if (planID < 0)
+      {
+         if (buildForward == true && gForwardBaseID >= 0)
+         {
+            // If we have forward base, build there.
+            planID = createSimpleBuildPlan(buildingPUID, 1, 70, false, cMilitaryEscrowID, gForwardBaseID, 1);
+         }
+         else
+         {
+            planID = createSimpleBuildPlan(buildingPUID, 1, 70, false, cMilitaryEscrowID, mainBaseID, 1);
+         }
+      }
+      
+      // If we don't have any, set priority to above default.
+      if (numberBuildings < 1)
+      {
+         aiPlanSetDesiredResourcePriority(planID, 60);
+      }
+      else
+      {
+         aiPlanSetDesiredResourcePriority(planID, 50);
+      }
+   }
+}
+
+//==============================================================================
+// createRepairPlan
+//==============================================================================
+int createRepairPlan(int pri = 50)
+{
+   // Check if we're under attack.
+   if (gDefenseReflexBaseID == kbBaseGetMainID(cMyID))
+   {
+      return -1;
+   }
+   
+   int buildingQueryID = createSimpleUnitQuery(cUnitTypeBuilding, cMyID, cUnitStateAlive);
+   int buildingID = -1;
+   int buildingToRepair = -1;
+   int buildingTypeID = -1;
+   int planID = -1;
+   
+   int numberFound = kbUnitQueryExecute(buildingQueryID);
+   for (i = 0; < numberFound)
+   {
+      // search for important buildings, this list seems to be wildly incomplete.
+      buildingID = kbUnitQueryGetResult(buildingQueryID, i);
+      buildingTypeID = kbUnitGetProtoUnitID(buildingID);
+      if ((buildingTypeID == cUnitTypeFortFrontier) || (buildingTypeID == cUnitTypeFactory) || (buildingTypeID == cUnitTypeypDojo) ||
+         (buildingTypeID == cUnitTypeTownCenter) || (buildingTypeID == cUnitTypedeSPCCommandPost) || (buildingTypeID == cUnitTypeTradingPost))
+      {
+         if (kbUnitGetHealth(buildingID) < 0.75)
+         {
+            buildingToRepair = buildingID;
+            break;
+         }
+      }
+   }
+   
+   if (buildingToRepair == -1)
+   {
+      for (i = 0; < numberFound)
+      {
+         buildingID = kbUnitQueryGetResult(buildingQueryID, i);
+         if (kbUnitGetHealth(buildingID) < 0.5)
+         {
+            buildingToRepair = buildingID;
+            break;
+         }
+      }
+   }
+   
+   if (buildingToRepair == -1)
+   {
+      return -1;
+   }
+   
+   debugBuildings("Creating repair plan for building ID " + buildingToRepair);
+   planID = aiPlanCreate(kbGetProtoUnitName(kbUnitGetProtoUnitID(buildingToRepair)) +
+      " Repair " + buildingToRepair, cPlanRepair);
+   
+   if (planID < 0)
+   {
+      debugBuildings("Failed to create simple repair plan for " + buildingID);
+      return -1;
+   }
+   else
+   {
+      aiPlanSetVariableInt(planID, cRepairPlanTargetID, 0, buildingToRepair);
+      aiPlanSetVariableBool(planID, cRepairPlanPersistent, 0, false);
+      aiPlanSetDesiredResourcePriority(planID, pri);
+      aiPlanSetActive(planID);
+   }
+   return planID;
+}
+
+//==============================================================================
 // repairManager
 //==============================================================================
 rule repairManager
@@ -4558,6 +2426,1169 @@ minInterval 20
 }
 
 //==============================================================================
+// townCenterConstructionMonitor
+// Let's keep these alive right.
+//==============================================================================
+rule townCenterConstructionMonitor
+inactive
+minInterval 15
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   debugBuildings("--- Running rule townCenterConstructionMonitor ---");
+
+   // Check if we are already building one.
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeTownCenter) >= 0)
+   {
+      debugBuildings("We already have a Town Center build plan active, don't stack them.");
+      return;
+   }
+
+   int numTownCenters = kbUnitCount(cMyID, cUnitTypeAgeUpBuilding, cUnitStateAlive);
+   int numWantedTownCenters = 1;
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   int planID = -1;
+   int age = kbGetAge();
+   if (age == cAge3)
+   {
+      numWantedTownCenters = selectByDifficulty(1, 1, 1, 2, 2, 2);
+   }
+   else if (age >= cAge4)
+   {
+      numWantedTownCenters = selectByDifficulty(1, 1, 1, 2, 3, 3);
+   }
+   if (cvNumMaxTownCenters >= 0 && numWantedTownCenters > cvNumMaxTownCenters)
+   {
+      numWantedTownCenters = cvNumMaxTownCenters;
+   }
+   int buildLimit = kbGetBuildLimit(cMyID, cUnitTypeTownCenter);
+   if (numWantedTownCenters > buildLimit)
+   {
+      numWantedTownCenters = buildLimit;
+   }
+   debugBuildings("We have " + numTownCenters + " Town Centers and want a total of: " + numWantedTownCenters + ".");
+   if (numTownCenters >= numWantedTownCenters)
+   {
+      debugBuildings("We have enough Town Centers, quiting.");
+      return;
+   }
+
+   if (numTownCenters == 0)
+   {
+      debugBuildings("We have no Town Centers! Build one in all haste.");
+      if (mainBaseID == -1)
+      {
+         // Now we're in real trouble, no more base to rebuild from.
+         int builderID = getUnit(gEconUnit);
+         if (builderID == -1)
+         {
+            builderID = getUnit(cUnitTypeUnit);
+         }
+         if (builderID == -1)
+         {
+            debugBuildings("We have no base/units to use for Town Center orientation, we're doomed.");
+            return;
+         }
+         planID = createLocationBuildPlan(cUnitTypeTownCenter, 1, 99, false, cEconomyEscrowID, kbUnitGetPosition(builderID), 5);
+         aiPlanSetDesiredResourcePriority(planID, 99);
+         return;
+      }
+      planID = createSimpleBuildPlan(cUnitTypeTownCenter, 1, 99, false, cEconomyEscrowID, mainBaseID, 5);
+      aiPlanSetDesiredResourcePriority(planID, 99);
+      return;
+   }
+
+   // Now we're building additional Town Centers, they get some more conditions.
+   bool shouldBuild = false;
+   bool forceDontBuild = false;
+   if (gDefensivelyOverrun == false)
+   {
+      if (cMyCiv == cCivOttomans)
+      {
+         debugBuildings("We're Ottomans, build one more Town Center for our automatic spawning to really kick off.");
+         shouldBuild = true;
+      }
+      if (shouldBuild == false && (aiTreatyGetEnd() > xsGetTime() + 10 * 60 * 1000))
+      {
+         debugBuildings("We're still in treaty for a while, get some more Town Centers going.");
+         shouldBuild = true;
+      }
+
+      // START taking force into account.
+      if (age == cAge3 && btRushBoom >= 0.0)
+      {
+         forceDontBuild = true;
+      }
+
+      if (shouldBuild == false && forceDontBuild == false)
+      {
+         if (shouldBuild == false)
+         {
+            float maxEcoPop = aiGetEconomyPop();
+            if (maxEcoPop > 0.0)
+            {
+               float currentEcoPop = aiGetCurrentEconomyPop();
+               // If we have enough eco to gather a bit but not at all where we want to be, we get another one.
+               if ((currentEcoPop / maxEcoPop > 0.2) && (currentEcoPop / maxEcoPop < 0.6))
+               {
+                  debugBuildings("We have too few economic pop, need more Town Centers to solve that.");
+                  shouldBuild = true;
+               }
+            }
+         }
+         if (shouldBuild == false && kbResourceGet(cResourceWood) > 1500)
+         {
+            debugBuildings("We have a lot of wood lying around, get a Town Center with it.");
+            shouldBuild = true;
+         }
+      }
+   }
+
+   if (shouldBuild == true)
+   {
+      planID = createSimpleBuildPlan(cUnitTypeTownCenter, 1, 50, false, cEconomyEscrowID, mainBaseID, 5);
+      aiPlanSetDesiredResourcePriority(planID, 60);
+   }
+   else
+   {
+      debugBuildings("We don't meet the requirements for building another Town Center.");
+   }
+}
+
+//==============================================================================
+// dockConstructionMonitor
+// See if we need a Dock.
+//==============================================================================
+rule dockConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   debugBuildings("--- Running rule dockConstructionMonitor ---");
+
+   if (gMapHasWater == false)
+   {
+      debugBuildings("This map has no water, disabling.");
+      xsDisableRule("dockConstructionMonitor");
+      return;
+   }
+   if (gGoodFishingMap == false && gIslandMap == false)
+   {
+      debugBuildings("This map has no fish and has no islands, disabling.");
+      xsDisableRule("dockConstructionMonitor");
+      return;
+   }
+   if (cvOkToFish == false && cvOkToTrainNavy == false)
+   {
+      debugBuildings("Our current CVs don't allow fishing nor training navy, no need for a Dock.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new " + kbGetProtoUnitName(gDockUnit) + " build plan.");
+      return;
+   }
+
+   // Check if we are already building one.
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gDockUnit) >= 0)
+   {
+      debugBuildings("We already have a Dock build plan active, don't stack them.");
+      return;
+   }
+
+   int dockCount = kbUnitCount(cMyID, gDockUnit, cUnitStateABQ);
+   int wantedDockCount = 0;
+   if (kbGetAge() <= cAge2)
+   {
+      // We only build a Dock in Commerce if we have need for it for other systems.
+      if (gTimeToFish == true || gStartOnDifferentIslands == true)
+      {
+         wantedDockCount = selectByDifficulty(1, 1, 1, 2, 2, 2);
+      }
+      // else, remain on 0 wanted in Commerce.
+   }
+   else
+   {
+      wantedDockCount = selectByDifficulty(1, 1, 2, 2, 3, 3);
+   }
+   debugBuildings("We want " + wantedDockCount + " " + kbGetProtoUnitName(gDockUnit) + ", and currently have: " + dockCount + ".");
+   if (wantedDockCount <= dockCount)
+   {
+      return;
+   }
+
+   int planID = createSimpleBuildPlan(gDockUnit, 1);
+   if (dockCount == 0)
+   {
+      aiPlanSetDesiredResourcePriority(planID, 60);
+   }
+}
+
+//==============================================================================
+// marketConstructionMonitor
+// Always keep 1 Market alive.
+//==============================================================================
+rule marketConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   debugBuildings("--- Running rule marketConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   static bool didExplorationAgeCheck = false;
+   static bool buildMarketInExploration = false;
+   int age = kbGetAge();
+   if (didExplorationAgeCheck == false)
+   {
+      didExplorationAgeCheck = true;
+      // 50% chance to build one in Exploration.
+      buildMarketInExploration = aiRandInt(2) == 1;
+      if (cMyCiv == cCivDEItalians)
+      {
+         buildMarketInExploration = true; // Have something for the Architect to do.
+      }
+      if (isHouseBoomingCiv() == true)
+      {
+         // Need the wood for the early Houses.
+         buildMarketInExploration = false;
+      }
+      if (age == cAge1)
+      {
+         debugBuildings("We want to build a " + kbGetProtoUnitName(gMarketUnit) + ": " + buildMarketInExploration + ".");
+      }
+   }
+   if (kbUnitCount(cMyID, gMarketUnit, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We already have a " + kbGetProtoUnitName(gMarketUnit) + " alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gMarketUnit) >= 0)
+   {
+      debugBuildings("We already have a " + kbGetProtoUnitName(gMarketUnit) + " build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new " + kbGetProtoUnitName(gMarketUnit) + " build plan.");
+      return;
+   }
+
+   if (age == cAge1 && buildMarketInExploration == false)
+   {
+      return;
+   }
+   
+   createSimpleBuildPlan(gMarketUnit, 1, 50, false, cEconomyEscrowID, mainBaseID);
+   buildMarketInExploration = false; // Don't potentially rebuild it after it died.
+}
+
+//==============================================================================
+// livestockMarketConstructionMonitor
+// Build markets to keep up with available cattle.
+//==============================================================================
+rule livestockMarketConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   debugBuildings("--- Running rule livestockMarketConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeLivestockMarket) >= 0)
+   {
+      debugBuildings("We already have a Livestock Market build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Livestock Market build plan.");
+      return;
+   }
+
+   float numHerdables = kbUnitCount(cMyID, cUnitTypeHerdable, cUnitStateAlive);
+   numHerdables += 2.0; // Always forecast us getting more herdables, and this also forces us to always have at least 1 Livestock Market.
+   int numMarkets = kbUnitCount(cMyID, cUnitTypedeLivestockMarket, cUnitStateAlive);
+   int numWantedMarkets = ceil(numHerdables / 10.0);
+   debugBuildings("numHerdables: " + numHerdables + ", numMarkets: " + numMarkets + ", numWantedMarkets: " + numWantedMarkets + ".");
+   if (numMarkets >= numWantedMarkets)
+   {
+      debugBuildings("We already have enough Livestock Markets alive.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypedeLivestockMarket, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// sacredFieldConstructionMonitor
+// Build Sacred Fields to keep up with available herdables.
+//==============================================================================
+rule sacredFieldConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   debugBuildings("--- Running rule sacredFieldConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeypSacredField) >= 0)
+   {
+      debugBuildings("We already have a Sacred Field build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Sacred Field build plan.");
+      return;
+   }
+
+   float numHerdables = kbUnitCount(cMyID, cUnitTypeHerdable, cUnitStateAlive);
+   int numSacredFields = kbUnitCount(cMyID, cUnitTypeypSacredField, cUnitStateAlive);
+   int numWantedSacredFields = ceil(numHerdables / 10.0);
+   debugBuildings("numHerdables: " + numHerdables + ", numSacredFields: " + numSacredFields + ", numWantedSacredFields: " +
+      numWantedSacredFields + ".");
+   int buildLimit = kbGetBuildLimit(cMyID, cUnitTypeypSacredField);
+   if (numWantedSacredFields > buildLimit)
+   {
+      debugBuildings("We want to have more Sacred Fields than our BL allows, capping at " + buildLimit + ".");
+      numWantedSacredFields = buildLimit;
+   }
+   if (numSacredFields >= numWantedSacredFields)
+   {
+      debugBuildings("We already have enough Sacred Fields alive.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypeypSacredField, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// saloonConstructionMonitor
+// Always keep 1 Saloon alive.
+//==============================================================================
+rule saloonConstructionMonitor
+inactive
+minInterval 60
+{
+   int saloonPUID = -1;
+   if (cMyCiv == cCivDEItalians)
+   {
+      saloonPUID = cUnitTypedeLombard;
+   }
+   else if (civIsEuropean() == true)
+   {
+      saloonPUID = cUnitTypedeTavern;
+   }
+   else if ((cMyCiv == cCivDEAmericans) || (cMyCiv == cCivDEMexicans))
+   {
+      saloonPUID = cUnitTypeSaloon;
+   }
+   else if (civIsAsian() == true)
+   {
+      saloonPUID = cUnitTypeypMonastery;
+   }
+   else
+   {
+      debugBuildings("We have no Saloon like building as this civ, disabling saloonConstructionMonitor.");
+      xsDisableRule("saloonConstructionMonitor");
+      return;
+   }
+
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule saloonConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, saloonPUID, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We already have a " + kbGetProtoUnitName(saloonPUID) + " alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, saloonPUID) >= 0)
+   {
+      debugBuildings("We already have a " + kbGetProtoUnitName(saloonPUID) + " build plan going, BL of 1.");
+      return;
+   }
+   if (aiTreatyGetEnd() > xsGetTime() + 5 * 60 * 1000)
+   {
+      debugBuildings("Treaty isn't close to ending, don't build this yet.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new " + kbGetProtoUnitName(saloonPUID) + " build plan.");
+      return;
+   }
+
+   createSimpleBuildPlan(saloonPUID, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// churchConstructionMonitor
+// Always keep 1 Church alive.
+//==============================================================================
+rule churchConstructionMonitor
+inactive
+minInterval 60
+{
+   int churchPUID = -1;
+   if (cMyCiv == cCivDEItalians)
+   {
+      churchPUID = cUnitTypedeBasilica;
+   }
+   else if (cMyCiv == cCivDEMexicans)
+   {
+      churchPUID = cUnitTypedeCathedral;
+   }
+   else if (cMyCiv == cCivDEPolish)
+   {
+      churchPUID = cUnitTypedeChurchPolish;
+   }
+   else if (cMyCiv == cCivDEDanish)
+   {
+      churchPUID = cUnitTypeDanishChurch;
+   }
+   else if (cMyCiv == cCivGeorgians || cMyCiv == cCivArmenians)
+   {
+      churchPUID = cUnitTypeFortifiedChurch;
+   }
+   else if (cMyCiv == cCivEgyptians || cMyCiv == cCivMoroccans)
+   {
+      churchPUID = cUnitTypeAfricanMosque;
+   }
+   else if (civIsEuropean() == true)
+   {
+      churchPUID = cUnitTypeChurch;
+   }
+   else
+   {
+      debugBuildings("We have no Church like building as this civ, disabling churchConstructionMonitor.");
+      xsDisableRule("churchConstructionMonitor");
+      return;
+   }
+
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule churchConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, churchPUID, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We already have a " + kbGetProtoUnitName(churchPUID) + " alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, churchPUID) >= 0)
+   {
+      debugBuildings("We already have a " + kbGetProtoUnitName(churchPUID) + " build plan going, BL of 1.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new " + kbGetProtoUnitName(churchPUID) + " build plan.");
+      return;
+   }
+
+   int planID = createSimpleBuildPlan(churchPUID, 1, 50, false, cEconomyEscrowID, mainBaseID);
+   if (cMyCiv == cCivOttomans &&
+      (kbGetBuildLimit(cMyID, cUnitTypeSettler) - kbUnitCount(cMyID, cUnitTypeSettler, cUnitStateABQ) <= 5))
+   {
+      aiPlanSetDesiredResourcePriority(planID, 70);
+   }
+}
+
+//==============================================================================
+// bankConstructionMonitor
+// Build Banks as our BL/difficulty allows.
+//==============================================================================
+rule bankConstructionMonitor
+inactive
+minInterval 15
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule bankConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeBank) >= 0)
+   {
+      debugBuildings("We already have a Bank build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Bank build plan.");
+      return;
+   }
+   if (aiPlanGetIsIDValid(gAgeUpResearchPlan) == true && aiPlanGetActualResourcePriority(gAgeUpResearchPlan) > 50)
+   {
+      debugBuildings("We want to age up with high prio, don't spend so much gold on Banks.");
+      return;
+   }
+
+   int age = kbGetAge();
+   int numBanksWanted = selectByDifficulty(1, 1, 1, 2, 2, 2);
+   if (age == cAge3)
+   {
+      numBanksWanted = selectByDifficulty(1, 1, 2, 3, 3, 3);
+   }
+   else if (age == cAge4)
+   {
+      numBanksWanted = selectByDifficulty(1, 1, 3, 4, 5, 5);
+   }
+   else if (age == cAge5)
+   {
+      numBanksWanted = selectByDifficulty(1, 2, 3, 5, 7, 7);
+   }
+   if (btRushBoom < 0.0)
+   {
+      numBanksWanted++;
+   }
+   int buildLimit = kbGetBuildLimit(cMyID, cUnitTypeBank);
+   if (numBanksWanted > buildLimit)
+   {
+      numBanksWanted = buildLimit;
+   }
+   
+   int currentBankCount = kbUnitCount(cMyID, cUnitTypeBank, cUnitStateAlive);
+   debugBuildings("We want " + numBanksWanted + " Banks and already have: " + currentBankCount + ".");
+   if (currentBankCount >= numBanksWanted)
+   {
+      debugBuildings("We already have enough Banks alive.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypeBank, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// consulateConstructionMonitor
+// Always keep 1 Consulate alive.
+//==============================================================================
+rule consulateConstructionMonitor
+inactive
+minInterval 60
+{
+   if (cvOkToBuildConsulate == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule consulateConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, cUnitTypeypConsulate, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We already have a Consulate alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeypConsulate) >= 0)
+   {
+      debugBuildings("We already have a Consulate build plan going, BL of 1.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Consulate build plan.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypeypConsulate, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// fixedGunConstructionMonitor
+// This is just for fun right.
+//==============================================================================
+rule fixedGunConstructionMonitor
+inactive
+minInterval 60
+{
+   if (cvOkToFortify == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule fixedGunConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   int numFixedGunsAlive = kbUnitCount(cMyID, cUnitTypedeMalteseGun, cUnitStateAlive);
+   int numWantedFixedGuns = selectByDifficulty(0, 0, 0, 1, 1, 2);
+   if (numFixedGunsAlive >= numWantedFixedGuns)
+   {
+      debugBuildings("We already have enough Fixed Guns alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeMalteseGun) >= 0)
+   {
+      debugBuildings("We already have a Fixed Gun build plan going.");
+      return;
+   }
+   if (aiGetFallenExplorerID() >= 0)
+   {
+      debugBuildings("Our Explorer is dead, can't build a Fixed Gun now.");
+      return;
+   }
+   if (aiTreatyGetEnd() > xsGetTime() + 5 * 60 * 1000)
+   {
+      debugBuildings("Treaty isn't close to ending, don't build this yet.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Fixed Gun build plan.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypedeMalteseGun, 1, 90, false, cMilitaryEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// arsenalConstructionMonitor
+// Keep 1 Arsenal alive if we still need to get upgrades.
+//==============================================================================
+rule arsenalConstructionMonitor
+inactive
+minInterval 60
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule arsenalConstructionMonitor ---");
+   
+   if (xsIsRuleEnabled("arsenalUpgradeMonitor") == false &&
+       xsIsRuleEnabled("advancedArsenalUpgradeMonitor") == false)
+   {
+      debugBuildings("The Arsenal upgrade rules aren't active anymore, take that as we don't need an Arsenal anymore.");
+      xsDisableRule("arsenalConstructionMonitor");
+      return;
+   }
+
+   static int africanWagonMaintainPlan = -1;
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, cUnitTypeArsenal, cUnitStateAlive) >= 1)
+   {
+      if (aiPlanGetIsIDValid(africanWagonMaintainPlan) == true)
+      {
+         aiPlanDestroy(africanWagonMaintainPlan);
+      }
+      debugBuildings("We already have an Arsenal alive.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Arsenal build plan.");
+      return;
+   }
+   // We only want an Arsenal when we're 10 minutes away from Treaty ending.
+   if (aiTreatyGetEnd() > xsGetTime() + 10 * 60 * 1000)
+   {
+      debugBuildings("Treaty isn't close to ending, don't get an Arsenal yet.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeArsenal) >= 0 ||
+       aiPlanGetIDByTypeAndVariableType(cPlanTrain, cTrainPlanUnitType, cUnitTypedeTrainArsenalWagon) >= 0)
+   {
+      debugBuildings("We already have an Arsenal build plan going, don't need multiple.");
+      return;
+   }
+
+   if (civIsEuropean() == true)
+   {
+      createSimpleBuildPlan(cUnitTypeArsenal, 1, 50, false, cEconomyEscrowID, mainBaseID);
+   }
+   else
+   {
+      africanWagonMaintainPlan = createSimpleMaintainPlan(cUnitTypedeTrainArsenalWagon, 1, true, mainBaseID, 1);
+      debugBuildings("Started a maintain plan for the wagon that can build our Arsenal.");
+   }
+}
+
+//==============================================================================
+// communityPlazaConstructionMonitor
+// Always keep 1 Community Plaza alive.
+//==============================================================================
+rule communityPlazaConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule communityPlazaConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, cUnitTypeCommunityPlaza, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We already have a Community Plaza alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCommunityPlaza) >= 0)
+   {
+      debugBuildings("We already have a Community Plaza build plan going, BL of 1.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Community Plaza build plan.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypeCommunityPlaza, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// mountainMonasteryConstructionMonitor
+// We need these for our Influence.
+//==============================================================================
+rule mountainMonasteryConstructionMonitor
+inactive
+minInterval 15
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule mountainMonasteryConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeMountainMonastery) >= 0)
+   {
+      debugBuildings("We already have a Mountain Monastery build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Mountain Monastery build plan.");
+      return;
+   }
+
+   int buildLimit = kbGetBuildLimit(cMyID, cUnitTypedeMountainMonastery);
+   // This num wanted doesn't end up being our total, it just means the max amount of "useful" ones we can have at a time.
+   int numWantedMonasteries = selectByDifficulty(1, 1, 2, 2, 3, 3);
+   if (numWantedMonasteries > buildLimit)
+   {
+      numWantedMonasteries = buildLimit;
+   }
+   int queryID = createSimpleUnitQuery(cUnitTypedeMountainMonastery, cMyID, cUnitStateABQ);
+   int numMMQuery = kbUnitQueryExecute(queryID);
+   int currentMMAmount = kbUnitCount(cMyID, cUnitTypedeMountainMonastery, cUnitStateABQ);
+   int monasteryToDelete = -1;
+   int usefulMMAmount = 0;
+   for (int i = 0; i < numMMQuery; i++)
+   {
+      int mmID = kbUnitQueryGetResult(queryID, i);
+      if (getUnitByLocation(cUnitTypeAbstractMine, 0, cUnitStateAlive, kbUnitGetPosition(mmID), 5.0) > 0)
+      {
+         debugBuildings("Mountain Monastery " + mmID + " has a mine beneath it, it's good.");
+         usefulMMAmount++;
+      }
+      else
+      {
+         debugBuildings("Mountain Monastery " + mmID + " has no mine beneath it, can potentially delete.");
+         monasteryToDelete = mmID;
+      }
+   }
+
+   debugBuildings("We want " + numWantedMonasteries + " Mountain Monasteries and currently have " + usefulMMAmount + " useful ones.");
+   if (usefulMMAmount >= numWantedMonasteries)
+   {
+      debugBuildings("We already have enough Mountain Monasteries.");
+      return;
+   }
+
+   // Search for a mine we're gathering from that has enough gold left, unless if we have 0 MM currently.
+   int numGoldPlans = aiPlanGetNumberByTypeAndVariableType(cPlanGather, cGatherPlanResourceType, cResourceGold, true);
+   for (i = 0; i < numGoldPlans; i++)
+   {
+      int planID = aiPlanGetIDByTypeAndVariableType(cPlanGather, cGatherPlanResourceType, cResourceGold, true, i);
+      int kbResourceID = aiPlanGetVariableInt(planID, cGatherPlanKBResourceID, 0);
+      if (kbResourceID == -1 || kbResourceGetNumberUnits(kbResourceID) == 0)
+      {
+         continue;
+      }
+      int goldMineID = kbResourceGetUnit(kbResourceID, 0);
+      vector minePosition = kbUnitGetPosition(goldMineID);
+      if (getUnitCountByLocation(cUnitTypedeMountainMonastery, cMyID, cUnitStateAlive, minePosition, 10.0) == 0)
+      {
+         float goldLeft = kbUnitGetResourceAmount(goldMineID, cResourceGold);
+         // If we have 0 MM we just build it anyway, get some value.
+         if (goldLeft < 500.0 && currentMMAmount == 0)
+         {
+            debugBuildings("The mine associated with " + aiPlanGetName(planID) + " doesn't have enough gold left.");
+            continue;
+         }
+
+         if (currentMMAmount >= buildLimit)
+         {
+            if (monasteryToDelete == -1)
+            {
+               aiEchoWarning("Flaw in the logic.");
+               return;
+            }
+            else
+            {
+               debugBuildings("Deleting Mountain Monastery " + monasteryToDelete + " because we need the BL back for another mine.");
+               aiTaskUnitDelete(monasteryToDelete);
+            }
+         }
+
+         int buildPlanID = aiPlanCreate("Build Plan for 1 Mountain Monastery", cPlanBuild, -1);
+         debugBuildings("Creating a Mountain Monastery build plan for " + aiPlanGetName(planID) + ", named: " +
+            aiPlanGetName(buildPlanID) + ".");
+         aiPlanSetVariableInt(buildPlanID, cBuildPlanBuildingTypeID, 0, cUnitTypedeMountainMonastery);
+         aiPlanSetDesiredPriority(buildPlanID, 60);
+         aiPlanSetVariableInt(buildPlanID, cBuildPlanSocketID, 0, goldMineID);
+         addBuilderToPlan(buildPlanID, cUnitTypedeMountainMonastery, 1);
+         aiPlanSetActive(buildPlanID, true);
+         return;
+      }
+      else
+      {
+         debugBuildings("We already have a Mountain Monastery for " + aiPlanGetName(planID) + ".");
+      }
+   }
+
+   if (currentMMAmount == 0)
+   {
+      debugBuildings("We didn't find a valid mine to place a Mountain Monastery on, but we currently have 0 of them and " +
+         "need at least one for upgrades.");
+      createSimpleBuildPlan(cUnitTypedeMountainMonastery, 1, 60, true, cEconomyEscrowID, mainBaseID, 1);
+   }
+}
+
+//==============================================================================
+// granaryConstructionMonitor
+// Granaries are free, place them near our hunting.
+//==============================================================================
+rule granaryConstructionMonitor
+inactive
+minInterval 15
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule granaryConstructionMonitor ---");
+
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeGranary) >= 0)
+   {
+      debugBuildings("We already have a Granary build plan going, don't stack them.");
+      return;
+   }
+
+   int numHuntPlans = aiPlanGetNumberByTypeAndVariableType(cPlanGather, cGatherPlanResourceSubType, cAIResourceSubTypeHunt, true);
+   for (int i = 0; i < numHuntPlans; i++)
+   {
+      int planID = aiPlanGetIDByTypeAndVariableType(cPlanGather, cGatherPlanResourceSubType, cAIResourceSubTypeHunt, true, i);
+      int kbResourceID = aiPlanGetVariableInt(planID, cGatherPlanKBResourceID, 0);
+      if (kbResourceID == -1 || kbResourceGetNumberUnits(kbResourceID) == 0)
+      {
+         continue;
+      }
+      vector huntPosition = kbUnitGetPosition(kbResourceGetUnit(kbResourceID, 0));
+      if (getUnitCountByLocation(cUnitTypedeGranary, cMyID, cUnitStateAlive, huntPosition, 25.0) == 0)
+      {
+         // Try to not build over the dead hunt...
+         vector buildPosition = xsVectorSet(xsVectorGetX(huntPosition) + 5.0, 0.0, xsVectorGetZ(huntPosition) + 5.0);
+         createLocationBuildPlan(cUnitTypedeGranary, 1, 100, true, -1, buildPosition, 1);
+         return;
+      }
+      else
+      {
+         debugBuildings("We already have a Granary for " + aiPlanGetName(planID) + ".");
+      }
+   }
+
+   // At some point we want to disable Granary building for hunt since there just won't be any hunt left.
+   // It should be after we've started farming and haven't seen a hunt plan pop up in quite some time.
+   static int noHuntCounter = 0;
+   if (gTimeToFarm == true && numHuntPlans == 0)
+   {
+      noHuntCounter++;
+      // 5 Minutes no hunt.
+      if (noHuntCounter == 20)
+      {
+         debugBuildings("We've started to farm, our farm construction logic will make new Granaries for us instead.");
+         xsDisableRule("granaryConstructionMonitor");
+      }
+   }
+   else
+   {
+      noHuntCounter = 0;
+   }
+}
+
+//==============================================================================
+// palaceConstructionMonitor
+// Build Palaces for defence and military training.
+// For Hausa we really need these for influence as well.
+//==============================================================================
+rule palaceConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule palaceConstructionMonitor ---");
+   if (cMyCiv == cCivDEEthiopians && aiTreatyGetEnd() > xsGetTime() + 10 * 60 * 1000)
+   {
+      debugBuildings("We're early in treaty and are Ethiopians, don't need a Palace yet.");
+      return;
+   }
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedePalace) >= 0)
+   {
+      debugBuildings("We already have a Palace build plan going, don't stack them.");
+      return;
+   }
+   if (aiTreatyGetEnd() > xsGetTime() + 10 * 60 * 1000)
+   {
+      debugBuildings("Treaty isn't close to ending, don't build this yet.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Palace build plan.");
+      return;
+   }
+
+   int age = kbGetAge();
+   int buildLimit = kbGetBuildLimit(cMyID, cUnitTypedePalace);
+   int numWantedPalaces = 1;
+   if (age == cAge3)
+   {
+      numWantedPalaces = selectByDifficulty(1, 1, 2, 2, 2, 2);
+   }
+   else if (age >= cAge4)
+   {
+      numWantedPalaces = selectByDifficulty(1, 1, 2, 3, 3, 3);
+   }
+   if (cMyCiv == cCivDEHausa && cDifficultyCurrent >= gDifficultyExpert)
+   {
+      numWantedPalaces++;
+   }
+   
+   if (numWantedPalaces > buildLimit)
+   {
+      numWantedPalaces = buildLimit;
+   }
+   int currentPalaceAmount = kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive);
+   debugBuildings("We want " + numWantedPalaces + " Palaces and currently have " + currentPalaceAmount + ".");
+   if (currentPalaceAmount >= numWantedPalaces)
+   {
+      debugBuildings("We already have enough Palaces.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypedePalace, 1, 50, false, -1, mainBaseID, 2);
+}
+
+//==============================================================================
+// universityConstructionMonitor
+// Build Universities next to Palaces
+//==============================================================================
+rule universityConstructionMonitor
+inactive
+minInterval 40
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule universityConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeUniversity) >= 0)
+   {
+      debugBuildings("We already have a University build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new University build plan.");
+      return;
+   }
+
+   int buildLimit = kbGetBuildLimit(cMyID, cUnitTypedeUniversity);
+   int numWantedUniversities = kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive);
+   if (numWantedUniversities > buildLimit)
+   {
+      numWantedUniversities = buildLimit;
+   }
+   int currentUniversityAmount = kbUnitCount(cMyID, cUnitTypedeUniversity, cUnitStateAlive);
+   debugBuildings("We want " + numWantedUniversities + " Universities and currently have " + currentUniversityAmount + ".");
+   if (currentUniversityAmount >= numWantedUniversities)
+   {
+      debugBuildings("We already have enough Universities.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypedeUniversity, 1, 50, false, -1, mainBaseID, 2);
+}
+
+//==============================================================================
+// nativeEmbassyConstructionMonitor
+// Decide if we should have a Native Embassy alive.
+//==============================================================================
+rule nativeEmbassyConstructionMonitor
+inactive
+minInterval 60
+{
+   if (cvOkToBuild == false || cvOkToBuildNativeEmbasse == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule nativeEmbassyConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, cUnitTypeNativeEmbassy, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We already have a Native Embassy alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeNativeEmbassy) >= 0)
+   {
+      debugBuildings("We already have a Native Embassy build plan going, don't stack them.");
+      return;
+   }
+   if (aiTreatyGetEnd() > xsGetTime() + 10 * 60 * 1000)
+   {
+      debugBuildings("Treaty isn't close to ending, don't build this yet.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Native Embassy build plan.");
+      return;
+   }
+
+   int age = kbGetAge();
+   bool build = false;
+   if (xsArrayGetSize(kbVPSiteQuery(cVPNative, cMyID, cVPStateCompleted)) > 0)
+   {
+      build = true;
+   }
+   else if (civIsNative() == true && age >= cAge3) // Artillery and Outlaws/Mercs.
+   {
+      build = true;
+   }
+   if (build == false)
+   {
+      debugBuildings("We don't want to build a Native Embassy at this point.");
+      return;
+   }
+
+   createSimpleBuildPlan(cUnitTypeNativeEmbassy, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
 // towerManager
 // Tries to maintain as many gTowerUnit as gNumTowers / gCommandNumTowers / cvMaxTowers says.
 // updateWantedTowers() takes care of setting gNumTowers.
@@ -4566,23 +3597,46 @@ rule towerManager
 inactive
 minInterval 40
 {
-   // We only start buildings Towers when we're 5 minutes away from Treaty ending.
-   if (aiTreatyGetEnd() > xsGetTime() + 5 * 60 * 1000)
+   if (cvOkToFortify == false)
    {
       return;
    }
 
+   debugBuildings("--- Running rule towerManager ---");
+
+   // We only start buildings Towers when we're 5 minutes away from Treaty ending.
+   if (aiTreatyGetEnd() > xsGetTime() + 5 * 60 * 1000)
+   {
+      debugBuildings("We're not close enough to treaty ending for us to consider building " + kbGetProtoUnitName(gTowerUnit) + "s.");
+      return;
+   }
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   
    int towersWanted = 0;
    if (cvMaxTowers >= 0) // The control variable takes precendence over everything.
    {
       towersWanted = cvMaxTowers;
+      debugBuildings("We have a cvMaxTowers of: " + cvMaxTowers + ".");
    }
    else
    {
       // Has a command been set by the commHandler? Use that amount then.
-      towersWanted = gTowerCommandActive == true ? gCommandNumTowers : gNumTowers;
+      if (gTowerCommandActive == true)
+      {
+         towersWanted = gCommandNumTowers;
+         debugBuildings("We have a command active from the player for Towers, amount: " + gCommandNumTowers + ".");
+      }
+      else
+      {
+         towersWanted = gNumTowers;
+      }
    }
-
+   
    int buildLimit = kbGetBuildLimit(cMyID, gTowerUnit);
    // Safety check, this should never fire basically.
    if (towersWanted > buildLimit)
@@ -4590,18 +3644,21 @@ minInterval 40
       towersWanted = buildLimit;
    }
    debugBuildings("We want " + towersWanted + " " + kbGetProtoUnitName(gTowerUnit) + "s");
-
+   
    // Don't make any more Tower build plans if we're already at our calculated limit.
    if (kbUnitCount(cMyID, gTowerUnit, cUnitStateABQ) >= towersWanted)
    {
+      debugBuildings("We already have enough " + kbGetProtoUnitName(gTowerUnit) + "s.");
       return;
    }
-
+   
    // We're still missing 1 or more Towers and we don't have a build plan active so create one.
-   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gTowerUnit) < 0)
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gTowerUnit) >= 0)
    {
-      createSimpleBuildPlan(gTowerUnit, 1, 50, false, cMilitaryEscrowID, kbBaseGetMainID(cMyID));
+      debugBuildings("We already have a build plan active for " + kbGetProtoUnitName(gTowerUnit) + "s, don't stack them.");
+      return;
    }
+   createSimpleBuildPlan(gTowerUnit, 1, 50, false, cMilitaryEscrowID, mainBaseID);
 }
 
 //==============================================================================
@@ -4616,7 +3673,7 @@ void updateWantedTowers()
 {
    int age = kbGetAge();
    int buildLimit = kbGetBuildLimit(cMyID, gTowerUnit);
-
+   
    if (age == cvMaxAge)
    {
       gNumTowers = buildLimit; // Just max out on Towers in Imperial/max allowed age.
@@ -4641,7 +3698,7 @@ void updateWantedTowers()
    {
       gNumTowers += civIsAsian() == true ? 1 : 2; // Add 1/2 Towers to our previous value.
    }
-
+   
    // Impose some limits based on difficulty, Hardest and Extreme just go full out.
    if (cDifficultyCurrent <= cDifficultyEasy) // Easy / Standard.
    {
@@ -4657,7 +3714,11 @@ void updateWantedTowers()
          gNumTowers = 4;
       }
    }
-
+   if (kbTechGetStatus(cTechDEHCExtensiveFortificationsEuropean) == cTechStatusActive)
+   {
+      gNumTowers += selectByDifficulty(1, 1, 2, 3, 4, 5);
+   }
+   
    // Safety check.
    if (gNumTowers > buildLimit)
    {
@@ -4666,38 +3727,64 @@ void updateWantedTowers()
 }
 
 //==============================================================================
-/* tradingPostMonitor
+/* tradingPostConstructionMonitor
    Decide if we need to build a Trading Post. The minInterval instantly gets 
    set to a higher value, we just want to run this once ASAP.
 */
 //==============================================================================
-rule tradingPostMonitor
+rule tradingPostConstructionMonitor
 inactive
-minInterval 1
-   {
-   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeTradingPost) >= 0)
+minInterval 60
+{
+   if (cvOkToAllyNatives == false && cvOkToClaimTrade == false)
    {
       return;
    }
- 
-   int numberEnemiesFound = -1;
+
+   debugBuildings("--- Running rule tradingPostConstructionMonitor ---");
+
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeTradingPost) >= 0)
+   {
+      debugBuildings("We already have a Trading Post build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're defensively overrun, don't start a new Trading Post build plan.");
+      return;
+   }
+   
+   int numberBuildingsFound = -1;
    int unitID = -1;
-   int puid = -1;
    int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
    vector mainBaseLocation = kbBaseGetLocation(cMyID, mainBaseID);
    int mainAreaGroup = kbAreaGroupGetIDByPosition(mainBaseLocation);
    int socketAreaGroup = -1;
    int socketID = -1;
    int time = xsGetTime();
    vector socketPosition = cInvalidVector;
-   float militaryPower = 0.0;
    float distancePenalty = 0.0;
    int bestTradeSocketID = -1;
    int bestTradeDistancePenalty = 99.99;
    int bestNativeSocketID = -1;
    int bestNativeDistancePenalty = 99.99;
    bool earlyTrade = false;
-
+   
+   static int enemyQuery = -1;
+   if (enemyQuery < 0)
+   {
+      enemyQuery = kbUnitQueryCreate("tradingPostEnemyQuery");
+      kbUnitQuerySetPlayerRelation(enemyQuery, cPlayerRelationEnemyNotGaia);
+      kbUnitQuerySetState(enemyQuery, cUnitStateABQ);
+      kbUnitQuerySetMaximumDistance(enemyQuery, 30.0);
+      kbUnitQuerySetUnitType(enemyQuery, cUnitTypeLogicalTypeBuildingsHasRangedAttack);
+   }
+   
    int wagonPUID = findWagonToBuild(cUnitTypeTradingPost);
    int wagonID = -1;
    // We found that we have an idle wagon with this PUID, but we still need to get the Wagon's ID.
@@ -4716,84 +3803,91 @@ minInterval 1
       }
    }
 
-   static int enemyQuery = -1;
-   
-   if (enemyQuery < 0)
+   if ((kbGetAge() == cAge1) && (agingUp() == false))
    {
-      enemyQuery = kbUnitQueryCreate("tradingPostEnemyQuery");
-      kbUnitQuerySetIgnoreKnockedOutUnits(enemyQuery, true);
-      kbUnitQuerySetPlayerRelation(enemyQuery, cPlayerRelationEnemyNotGaia);
-      kbUnitQuerySetState(enemyQuery, cUnitStateABQ);
-      kbUnitQuerySetMaximumDistance(enemyQuery, 50.0);
-      kbUnitQuerySetUnitType(enemyQuery, cUnitTypeHasBountyValue);
-      // Run before house monitor to claim a trading post at the start of the game and then slow it down.
-      xsSetRuleMinIntervalSelf(60);
+      // Build an early TP if we have enough wood at start.
+      // Exclude Indians because we need wood to continue Villager production.
+      // Exclude hous booming civs too since we need that wood.
+      // Exclude Chinese because we need early Villages for extra Villagers shipment.
+      if (cMyCiv != cCivIndians && cMyCiv != cCivSPCIndians && isHouseBoomingCiv() == false &&
+          cMyCiv != cCivChinese && cMyCiv != cCivSPCChinese &&
+          isProtoUnitAffordable(cUnitTypeTradingPost) == true ||
+          wagonID >= 0)
+      {
+         earlyTrade = true;
+      }
+      else
+      {
+         debugBuildings("We can't claim an early TP, quiting.");
+         return;
+      }
    }
 
-   int socketQuery = createSimpleUnitQuery(cUnitTypeSocket, 0, cUnitStateAny);
-   int numberSocketsFound = kbUnitQueryExecute(socketQuery);
+   bool canClaimNatives = ((time - gLastClaimNativeMissionTime >= (1.0 - btBiasNative) * gClaimNativeMissionInterval) || (wagonID >= 0));
+   if (cvOkToAllyNatives == false)
+   {
+      debugBuildings("CV determined we can't claim native sites.");
+      canClaimNatives = false;
+   }
+   else if (canClaimNatives == false)
+   {
+      debugBuildings("We can build a native site from: " +
+         turnNumberIntoTimeDisplay(gLastClaimNativeMissionTime + ((1.0 - btBiasNative) * gClaimNativeMissionInterval)) + ".");
+   }
+   else
+   {
+      debugBuildings("We're eligible to claim a native site.");
+   }
+   
+   bool canClaimTrade = ((time - gLastClaimTradeMissionTime >= (1.0 - btBiasTrade) * gClaimTradeMissionInterval) || (wagonID >= 0));
+   if (cvOkToClaimTrade == false)
+   {
+      debugBuildings("CV determined we can't claim trade sites.");
+      canClaimTrade = false;
+   }
+   else if (canClaimTrade == false)
+   {
+      debugBuildings("We can build a native site from: " +
+         turnNumberIntoTimeDisplay(gLastClaimTradeMissionTime + ((1.0 - btBiasTrade) * gClaimTradeMissionInterval)) + ".");
+   }
+   else
+   {
+      debugBuildings("We're eligible to claim a trade site.");
+   }
 
+   debugBuildings("Can claim natives: " + canClaimNatives + ", can claim trade: " + canClaimTrade + ".");
+   if (canClaimNatives == false && canClaimTrade == false)
+   {
+      return;
+   }
+
+   int socketQuery = createSimpleUnitQuery(cUnitTypeSocket, cPlayerRelationAny, cUnitStateAny);
+   int numberSocketsFound = kbUnitQueryExecute(socketQuery);
+   
    for (i = 0; < numberSocketsFound)
    {
       socketID = kbUnitQueryGetResult(socketQuery, i);
       socketPosition = kbUnitGetPosition(socketID);
+      debugBuildings("Analyzing Socket: " + socketID + ".");
 
       // Already claimed, skipping.
       if (getUnitByLocation(cUnitTypeTradingPost, cPlayerRelationAny, cUnitStateABQ, socketPosition, 10.0) >= 0)
       {
+         debugBuildings("   It has already been claimed, skipping.");
          continue;
       }
-
+      
       kbUnitQuerySetPosition(enemyQuery, socketPosition);
       kbUnitQueryResetResults(enemyQuery);
-      numberEnemiesFound = kbUnitQueryExecute(enemyQuery);
-
-      for (j = 0; < numberEnemiesFound)
-      {
-         unitID = kbUnitQueryGetResult(enemyQuery, j);
-         puid = kbUnitGetProtoUnitID(unitID);
-
-         switch (puid)
-         {
-            case cUnitTypeFortFrontier:
-            {
-               militaryPower += 10.0;
-               break;
-            }
-            case cUnitTypeTownCenter:
-            case cUnitTypeNoblesHut:
-            case cUnitTypeWarHut:
-            case cUnitTypeypWIAgraFort2:
-            case cUnitTypeypWIAgraFort3:
-            case cUnitTypeypWIAgraFort4:
-            case cUnitTypeypWIAgraFort5:
-            case cUnitTypeOutpost:
-            case cUnitTypedeTower:
-            case cUnitTypeypCastle:
-            case cUnitTypeBlockhouse:
-            case cUnitTypeYPOutpostAsian:
-            case cUnitTypedeIncaStronghold:
-            case cUnitTypeMuiscaCercado:
-            case cUnitTypedeUniqueTower:
-            case cUnitTypedePalace:
-            {
-               militaryPower += 4.0;
-               break;
-            }
-         }
-
-         if (kbProtoUnitIsType(cMyID, puid, cUnitTypeLogicalTypeLandMilitary) == true)
-         {
-            militaryPower += getMilitaryUnitStrength(puid);
-         }
-      }
-
+      numberBuildingsFound = kbUnitQueryExecute(enemyQuery);
+      
       // Skip when there are too many military units around.
-      if (militaryPower >= 5.0)
+      if (numberBuildingsFound >= 1)
       {
+         debugBuildings("   Too many enemy buildings that can attack are close, skipping.");
          continue;
       }
-
+      
       // Adjust for distance. If < 100m, leave as is. Over 100m to 400m, penalize 10% per 100m.
       distancePenalty = distance(mainBaseLocation, socketPosition) / 1000.0;
       if (distancePenalty > 0.4)
@@ -4806,13 +3900,13 @@ minInterval 1
       {
          distancePenalty += 0.4;
       }
-
+      
       if (kbUnitIsType(socketID, cUnitTypeNativeSocket) == true)
       {
          // No city states here, handled in italianWarsCityStateMonitor.
-         if (cvOkToAllyNatives == false || kbUnitGetProtoUnitID(socketID) == cUnitTypedeSPCSocketCityState)
+         if (canClaimNatives == false || kbUnitGetProtoUnitID(socketID) == cUnitTypedeSPCSocketCityState)
          {
-            return;
+            continue;
          }
          else if (distancePenalty < bestNativeDistancePenalty)
          {
@@ -4822,9 +3916,9 @@ minInterval 1
       }
       else // Trade Route.
       {
-         if (cvOkToClaimTrade == false)
+         if (canClaimTrade == false)
          {
-            return;
+            continue;
          }
          else if (distancePenalty < bestTradeDistancePenalty)
          {
@@ -4833,182 +3927,105 @@ minInterval 1
          }
       }
    }
-
-   if ((bestNativeSocketID >= 0) || (bestTradeSocketID >= 0))
+   
+   if (bestNativeSocketID == -1 && bestTradeSocketID == -1)
    {
-      socketID = -1;
+      debugBuildings("We found no suitable socket to claim.");
+      return;
+   }
 
-      if (bestNativeSocketID >= 0)
-      {
-         if ((time - gLastClaimNativeMissionTime >= (1.0 - btBiasNative) * gClaimNativeMissionInterval) ||
-             (wagonID >= 0))
-         {
-            socketID = bestNativeSocketID;
-         }
-      }
+   debugBuildings("bestNativeSocketID: " + bestNativeSocketID + ", bestTradeSocketID: " + bestTradeSocketID + ".");
 
-      if (bestTradeSocketID >= 0)
-      {
-         if ((kbGetAge() == cAge1) && (agingUp() == false))
-         {
-            // Build an early TP if we have enough wood at start.
-            // Exclude Indians because we need wood to continue Villager production.
-            // Exclude hous booming civs too since we need that wood.
-            if (((cMyCiv != cCivIndians) && (cMyCiv != cCivSPCIndians) && 
-                (cMyCiv != cCivBritish) && (cMyCiv != cCivChinese) && (cMyCiv != cCivSPCChinese) &&
-                (cMyCiv != cCivDESwedish) && (cMyCiv != cCivDEInca) &&
-                 (isProtoUnitAffordable(cUnitTypeTradingPost) == true)) ||
-               (wagonID >= 0))
-            {
-               earlyTrade = true;
-            }
-            else
-            {
-               return;
-            }
-         }
-         
-         if ((time - gLastClaimTradeMissionTime >= (1.0 - btBiasTrade) * gClaimTradeMissionInterval) ||
-             (wagonID >= 0))
-         {
-            socketID = bestTradeSocketID;
-         }
-      }
-
-      if (socketID < 0)
-      {
-         return;
-      }
-      
-      int planID = aiPlanCreate("Trading Post Build Plan", cPlanBuild);
-      aiPlanSetVariableInt(planID, cBuildPlanBuildingTypeID, 0, cUnitTypeTradingPost);
-      aiPlanSetVariableInt(planID, cBuildPlanSocketID, 0, socketID);
-      
+   // Trade takes priority over natives.
+   if (bestTradeSocketID >= 0)
+   {
+      socketID = bestTradeSocketID;
+   }
+   else if (bestNativeSocketID >= 0)
+   {
+      socketID = bestNativeSocketID;
+   }
+   
+   int planID = aiPlanCreate("Trading Post Build Plan", cPlanBuild);
+   aiPlanSetVariableInt(planID, cBuildPlanBuildingTypeID, 0, cUnitTypeTradingPost);
+   aiPlanSetVariableInt(planID, cBuildPlanSocketID, 0, socketID);
+   debugBuildings("Created: " + aiPlanGetName(planID) + ".");
+   
+   if (wagonID >= 0) // We found a Wagon that can construct this Trading Post.
+   {
+      debugBuildings("Adding " + kbGetProtoUnitName(wagonPUID) + " with ID: " + wagonID +
+         " to our plan.");
+      aiPlanAddUnitType(planID, wagonPUID, 1, 1, 1);
+      aiPlanAddUnit(planID, wagonID);
+   }
+   else // Check for Heroes if we didn't manage to find a Wagon.
+   {
+      int heroQuery = createSimpleUnitQuery(cUnitTypeHero, cMyID, cUnitStateAlive);
+      int numberHeroesFound = kbUnitQueryExecute(heroQuery);
+      int heroPlanID = -1;
       int heroID = -1;
       
-      if (wagonID >= 0) // We found a Wagon that can construct this Trading Post.
+      for (int n = 0; n < numberHeroesFound; n++)
       {
-         debugBuildings("Adding 1 " + kbGetProtoUnitName(wagonPUID) + " with ID: " + wagonID + 
-            " to our Trading Post build plan");
-         aiPlanAddUnitType(planID, wagonPUID, 1, 1, 1);
-         aiPlanAddUnit(planID, wagonID);
-      }
-      else // Check for Heroes if we didn't manage to find a Wagon.
-      {
-         int heroQuery = createSimpleUnitQuery(cUnitTypeHero, cMyID, cUnitStateAlive);
-         int numberHeroesFound = kbUnitQueryExecute(heroQuery);
-         int heroPlanID = -1;
-         
-         for (int n = 0; n < numberHeroesFound; n++)
+         unitID = kbUnitQueryGetResult(heroQuery, n);
+         if (unitID < 0)
          {
-            unitID = kbUnitQueryGetResult(heroQuery, n);
-            if (unitID < 0)
-            {
-               continue;
-            }
-            if (kbProtoUnitCanTrain(kbUnitGetProtoUnitID(unitID), cUnitTypeTradingPost) == false)
-            {
-               continue;
-            }
-            heroPlanID = kbUnitGetPlanID(heroID);
-            if ((heroPlanID < 0) || (aiPlanGetType(heroPlanID) == cPlanDefend) || (aiPlanGetType(heroPlanID) == cPlanExplore))
-            {
-               heroID = unitID;
-               break;
-            }
+            continue;
          }
-         
-         if (heroID != -1) // We'v found a suitable Hero so add him to the plan.
+         if (kbProtoUnitCanTrain(kbUnitGetProtoUnitID(unitID), cUnitTypeTradingPost) == false)
          {
-            debugBuildings("Adding 1 " + kbGetProtoUnitName(kbUnitGetProtoUnitID(heroID)) + " with ID: " +
-               heroID + " to our Trading Post build plan");
-            aiPlanAddUnitType(planID, cUnitTypeHero, 1, 1, 1);
-            aiPlanAddUnit(planID, heroID);
+            continue;
+         }
+         heroPlanID = kbUnitGetPlanID(heroID);
+         if ((heroPlanID < 0) || (aiPlanGetType(heroPlanID) == cPlanDefend) || (aiPlanGetType(heroPlanID) == cPlanExplore))
+         {
+            heroID = unitID;
+            break;
          }
       }
       
-      if ((wagonID < 0) && (heroID < 0)) // We didn't find either so we must add a Villager. 
+      if (heroID != -1) // We'v found a suitable Hero so add him to the plan.
       {
-         if (((gRevolutionType & cRevolutionMilitary) == 0) || ((gRevolutionType & cRevolutionFinland) == cRevolutionFinland))
-         {
-            debugBuildings("Adding 1 gEconUnit to our Trading Post build plan");
-            aiPlanAddUnitType(planID, gEconUnit, 1, 1, 1);
-         }
-         else // We didn't manage to add a Wagon or a Hero to our plan and can't use Villagers either, destroy.
-         {
-            aiPlanDestroy(planID);
-            return;
-         }   
+         debugBuildings("Adding " + kbGetProtoUnitName(kbUnitGetProtoUnitID(heroID)) + " with ID: " +
+            heroID + " to our plan.");
+         aiPlanAddUnitType(planID, cUnitTypeHero, 1, 1, 1);
+         aiPlanAddUnit(planID, heroID);
       }
-
-      // Priority.
-      aiPlanSetDesiredPriority(planID, 97);
-      // Very high priority so we claim a trading post right after start up.
-      if (earlyTrade == true)
+      else if (gRevoltedAndCantBuild == false)
       {
-         aiPlanSetDesiredResourcePriority(planID, 70);
+         debugBuildings("Adding 1 " + kbGetProtoUnitName(gEconUnit) + " to our build plan.");
+         aiPlanAddUnitType(planID, gEconUnit, 1, 1, 1);
       }
-      else
+      else // We didn't manage to add a Wagon or a Hero to our plan and can't use Villagers either, destroy.
       {
-         aiPlanSetDesiredResourcePriority(planID, 55);
-      }
-
-      // Go.
-      aiPlanSetActive(planID);
-
-      if (socketID == bestNativeSocketID)
-      {
-         gLastClaimNativeMissionTime = time;
-      }
-      else
-      {
-         gLastClaimTradeMissionTime = time;
+         debugBuildings("We couldn't find any suitable builders, destroying plan again.");
+         aiPlanDestroy(planID);
+         return;
       }
    }
-}
 
-void tcPlacedEventHandler(int planID = -1)
-{
-   int state = aiPlanGetState(planID);
-
-   switch(state)
+   // Priority.
+   aiPlanSetDesiredPriority(planID, 97);
+   // Very high priority so we claim a trading post right after start up.
+   if (earlyTrade == true)
    {
-   case cPlanStateBuild:
-   {
-      if (cvOkToTaunt == true)
-      {
-         sendStatement(cPlayerRelationAllyExcludingSelf, cAICommPromptToAllyIWillBuildTC,
-            kbBuildingPlacementGetResultPosition(aiPlanGetVariableInt(planID, cBuildPlanBuildingPlacementID, 0)));
-      }
-      
-      // Enable exploring once we have a TC placement.
-      if (gStartMode == cStartModeLandResources && cvOkToExplore == true && xsIsRuleEnabled("exploreMonitor") == false)
-      {
-         xsEnableRule("exploreMonitor");
-      }
-      gTCBuildPlanID = -1;
-      break;
+      aiPlanSetDesiredResourcePriority(planID, 70);
    }
-   case -1: // Failed
+   else
    {
-      if (getUnit(cUnitTypeTownCenter, cMyID, cUnitStateAlive) < 0)
-      {
-         // Kill the explore plan and rule.
-         if (gStartMode == cStartModeLandResources && cvOkToExplore == true && xsIsRuleEnabled("exploreMonitor") == true)
-         {
-            xsDisableRule("exploreMonitor");
-            aiPlanDestroy(gLandExplorePlan);
-            gLandExplorePlan = -1;
-         }
-         // Build plan failed for some reason, let buildingMonitor handle the rest.
-         if (cvOkToBuild == true && xsIsRuleEnabled("buildingMonitor") == false)
-         {
-            xsEnableRule("buildingMonitor");
-         }
-         gTCBuildPlanID = -1;
-      }
-      break;
+      aiPlanSetDesiredResourcePriority(planID, 55);
    }
+   
+   // Go.
+   aiPlanSetActive(planID);
+   
+   if (socketID == bestNativeSocketID)
+   {
+      gLastClaimNativeMissionTime = time;
+   }
+   else
+   {
+      gLastClaimTradeMissionTime = time;
    }
 }
 
@@ -5020,22 +4037,35 @@ rule xpBuilderMonitor
 inactive
 minInterval 20
 {
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule xpBuilderMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
    static int activePlan = -1;
    int age = kbGetAge();
-
-   if (activePlan != -1) // We already have something active?
+   
+   if (aiPlanGetIsIDValid(activePlan) == true) // We already have something active?
    {
-      if ((aiPlanGetState(activePlan) < 0) || (aiPlanGetState(activePlan) == cPlanStateNone))
+      if (aiPlanGetState(activePlan) == cPlanStateNone)
       {
          aiPlanDestroy(activePlan);
-         activePlan = -1; // Plan is bad, but didn't die.  It's dead now, so continue below.
+         activePlan = -1; // Plan is bad.
       }
       else
       {
          return; // Something is active, let it run.
       }
    }
-
+   
    // If we get this far, there is no active plan.  See if we have a xpBuilder to use.
    int xpBuilderID = -1;
    int buildingToMake = -1;
@@ -5049,14 +4079,14 @@ minInterval 20
    else
    {
       xpBuilderID = getUnit(cUnitTypexpBuilder);
-      buildingToMake = cUnitTypeWarHut; // If all else fails, make a war hut.
+      buildingToMake = cUnitTypeCorral; // If all else fails, make a Corral (has no BL).
       buildertype = cUnitTypexpBuilder;
    }
    if (xpBuilderID < 0)
    {
       return;
    }
-
+   
    // We have a xpBuilder, and no plan to use it.  Find something to do with it.
    // Simple logic.  Farm if less than 3.  War hut if less than 2.  Corral if < 2.  House if below pop limit.
    // One override....avoid farms in age 1, they're too slow.
@@ -5076,32 +4106,9 @@ minInterval 20
    {
       buildingToMake = gHouseUnit;
    }
-
-   activePlan = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, buildingToMake);
-   if ((buildingToMake >= 0) && (activePlan < 0))
-   {
-      activePlan = aiPlanCreate("xpBuilder building: " + kbGetUnitTypeName(buildingToMake), cPlanBuild);
-      // What to build.
-      aiPlanSetVariableInt(activePlan, cBuildPlanBuildingTypeID, 0, buildingToMake);
-
-      // 3 Meter separation.
-      aiPlanSetVariableFloat(activePlan, cBuildPlanBuildingBufferSpace, 0, 3.0);
-      if (buildingToMake == gFarmUnit)
-      {
-         aiPlanSetVariableFloat(activePlan, cBuildPlanBuildingBufferSpace, 0, 8.0);
-      }
-
-      // Priority.
-      aiPlanSetDesiredPriority(activePlan, 95);
-
-      aiPlanAddUnitType(activePlan, buildertype, 1, 1, 1);
-      aiPlanSetBaseID(activePlan, kbBaseGetMainID(cMyID));
-      aiPlanSetActive(activePlan);
-   }
-   else
-   {
-      aiPlanAddUnitType(activePlan, buildertype, 1, 1, 1);
-   }
+   
+   activePlan = createSimpleBuildPlan(buildingToMake, 1, 100, true, -1, mainBaseID, 0);
+   aiPlanAddUnitType(activePlan, buildertype, 1, 1, 1);
 }
 
 //==============================================================================
@@ -5111,23 +4118,43 @@ rule forwardShrineManager
 inactive
 minInterval 3
 {
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule forwardShrineManager ---");
+
    static int monkQuery = -1;
    static int huntQuery = -1;
    static int shrineQuery = -1;
    static int tcQuery = -1;
    static int shrinePlanID = -1;
    int planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeypShrineJapanese);
-
-   if (gLandExplorePlan < 0 || kbCanAffordUnit(cUnitTypeypShrineJapanese, cEconomyEscrowID) == false || planID >= 0)
+   
+   if (aiPlanGetIsIDValid(gHeroControlPlanID) == true)
    {
-      if (gExplorerControlPlan >= 0)
+      if (aiPlanGetIsIDValid(shrinePlanID) == true)
       {
-         if (aiPlanGetState(shrinePlanID) >= 0)
-         {
-            aiPlanDestroy(shrinePlanID);
-         }
-         xsDisableSelf();
+         aiPlanDestroy(shrinePlanID);
       }
+      debugBuildings("We're recalling our Monks to the base, stop any forward Shrine building.");
+      xsDisableRule("forwardShrineManager");
+      return;
+   }
+   if (gHeroExplorePlanID < 0)
+   {
+      debugBuildings("Our Monks aren't in the Hero explore plan, quiting.");
+      return;
+   }
+   if (kbCanAffordUnit(cUnitTypeypShrineJapanese, cEconomyEscrowID) == false)
+   {
+      debugBuildings("We can't afford a new Shrine, quit.");
+      return;
+   }
+   if (planID >= 0)
+   {
+      debugBuildings("We already have a Shrine build plan active, don't stack them.");
       return;
    }
 
@@ -5137,37 +4164,38 @@ minInterval 3
       kbUnitQuerySetPlayerID(monkQuery, cMyID);
       kbUnitQuerySetUnitType(monkQuery, cUnitTypeAbstractJapaneseMonk);
       kbUnitQuerySetIgnoreKnockedOutUnits(monkQuery, true);
-
+      
       huntQuery = kbUnitQueryCreate("Huntable query for shrine placement");
       kbUnitQuerySetPlayerID(huntQuery, 0);
       kbUnitQuerySetUnitType(huntQuery, cUnitTypeHuntable);
       kbUnitQuerySetMaximumDistance(huntQuery, 30.0);
-
+      
       shrineQuery = kbUnitQueryCreate("Shrine query for shrine placement");
       kbUnitQuerySetPlayerID(shrineQuery, -1);
       kbUnitQuerySetPlayerRelation(shrineQuery, cPlayerRelationAny);
       kbUnitQuerySetUnitType(shrineQuery, cUnitTypeypShrineJapanese);
       kbUnitQuerySetMaximumDistance(shrineQuery, 30.0);
-
+      
       tcQuery = kbUnitQueryCreate("TC query for shrine placement");
       kbUnitQuerySetPlayerID(tcQuery, -1);
       kbUnitQuerySetPlayerRelation(tcQuery, cPlayerRelationAny);
       kbUnitQuerySetUnitType(tcQuery, cUnitTypeAgeUpBuilding);
       kbUnitQuerySetMaximumDistance(tcQuery, 50.0);
    }
-
+   
    kbUnitQueryResetResults(monkQuery);
    int numberMonks = kbUnitQueryExecute(monkQuery);
    int numberHunts = 0;
    int numberShrines = 0;
    vector position = cInvalidVector;
    int builderID = -1;
-
+   
    if (numberMonks == 0)
    {
+      debugBuildings("We have no alive Monks, can't build Shrines.");
       return;
    }
-
+   
    // search for huntables nearby monks
    for (i = 0; < numberMonks)
    {
@@ -5205,24 +4233,24 @@ minInterval 3
       }
       // What to build
       aiPlanSetVariableInt(planID, cBuildPlanBuildingTypeID, 0, cUnitTypeypShrineJapanese);
-
+      
       aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, position);
       aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 30.0);
-
+      
       // 3 meter separation
       aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 3.0);
-
+      
       // Priority.
       aiPlanSetDesiredPriority(planID, 90);
       aiPlanSetDesiredResourcePriority(planID, 90);
-
+      
       // Builders.
       aiPlanAddUnitType(planID, cUnitTypeAbstractJapaneseMonk, numberMonks, numberMonks, numberMonks);
       for (j = 0; < numberMonks)
       {
          aiPlanAddUnit(planID, kbUnitQueryGetResult(monkQuery, j));
       }
-
+      
       aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, position);              // Influence toward position
       aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 50.0);           // 50m range.
       aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 200.0);             // 200 points max
@@ -5232,13 +4260,14 @@ minInterval 3
       aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitDistance, 0, 10.0);
       aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitValue, 0, -20.0);
       aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffLinear);
-
+      
       // Go.
       aiPlanSetActive(planID);
-      debugBuildings("Building a forward shrine at: " + position);
+      debugBuildings("Building a forward shrine at: " + position + ".");
       shrinePlanID = planID;
-      break;
+      return;
    }
+   debugBuildings("Found no suitable spots for a forward Shrine.");
 }
 
 //==============================================================================
@@ -5248,43 +4277,60 @@ rule strongholdConstructionMonitor
 inactive
 minInterval 75
 {
-   // We have no builder so making a plan is useless.
-   // OR
-   // We only have 1 War Chief who can build these Strongholds, so if we already have a plan it's senseless to create another.
-   if ((aiGetFallenExplorerID() >= 0) ||
-       (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeIncaStronghold, true) >= 0))
+   // The Stronghold can be considered as both a Tower and a Fort, if we're allowed to make one we do it.
+   if (cvOkToBuildForts == false && cvOkToFortify == false)
    {
       return;
    }
 
-   // The total amount may get higher when we get a Stronghold Travois after already having the max built.
-   int amountToBeBuilt = -1;
-   // Only 1 on Moderate since it's a pretty strong building.
-   if (cDifficultyCurrent <= cDifficultyModerate)
-   {
-      amountToBeBuilt = 1;
-   }
-   else // Hard / Hardest / Extreme.
-   {
-      if (kbGetAge() == cAge3)
-      {
-         amountToBeBuilt = 2;
-      }
-      else // Industrial / Imperial.
-      {
-         amountToBeBuilt = 3;
-      }
-   }
+   debugBuildings("--- Running rule strongholdConstructionMonitor ---");
 
-   if (kbUnitCount(cMyID, cUnitTypedeIncaStronghold, cUnitStateABQ) +
-           aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeIncaStronghold, true) <
-       amountToBeBuilt)
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
    {
-      createSimpleBuildPlan(cUnitTypedeIncaStronghold, 1, 50, false, -1, kbBaseGetMainID(cMyID));
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   // We have no builder so making a plan is useless.
+   // OR
+   // We only have 1 War Chief who can build these Strongholds, so if we already have a plan it's senseless to create another.
+   if (aiGetFallenExplorerID() >= 0)
+   {
+      debugBuildings("Our War Chief is currently downed, have no available builder.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeIncaStronghold) >= 0)
+   {
+      debugBuildings("We already have a Stronghold build plan active, don't stack them.");
+      return;
+   }
+   if (aiTreatyGetEnd() > xsGetTime() + 10 * 60 * 1000)
+   {
+      debugBuildings("Treaty isn't close to ending, don't build this yet.");
+      return;
+   }
+   
+   // The total amount may get higher when we get a Stronghold Travois after already having the max built.
+   int amountToBeBuilt = 1;
+   if (kbGetAge() == cAge4)
+   {
+      amountToBeBuilt = selectByDifficulty(1, 1, 1, 2, 2, 2);
+   }
+   else if (kbGetAge() == cAge5)
+   {
+      amountToBeBuilt = selectByDifficulty(1, 1, 2, 2, 3, 3);
+   }
+   
+   int numAliveStrongholds = kbUnitCount(cMyID, cUnitTypedeIncaStronghold, cUnitStateAlive);
+   debugBuildings("We want " + amountToBeBuilt + " Strongholds and already have: " + numAliveStrongholds + ".");
+
+   if (numAliveStrongholds >= amountToBeBuilt)
+   {
+      debugBuildings("We already have enought Strongholds, don't create another plan.");
    }
    else
    {
-      debugBuildings("We already have the amount of Strongholds we want, don't create another plan");
+      createSimpleBuildPlan(cUnitTypedeIncaStronghold, 1, 50, false, -1, mainBaseID);
    }
 }
 
@@ -5329,10 +4375,6 @@ minInterval 75
    {
       createSimpleBuildPlan(cUnitTypeMuiscaCercado, 1, 50, false, -1, kbBaseGetMainID(cMyID));
    }
-   else
-   {
-      debugBuildings("We already have the amount of Strongholds we want, don't create another plan");
-   }
 }
 
 //==============================================================================
@@ -5342,6 +4384,19 @@ rule capitolConstructionMonitor
 inactive
 minInterval 60
 {
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   
+   debugBuildings("--- Running rule capitolConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
    int capitolPUID = cUnitTypeCapitol; // Europeans and Mexico.
    if (cMyCiv == cCivDEAmericans)
    {
@@ -5355,8 +4410,9 @@ minInterval 60
    if (cMyCiv == cCivDEAmericans)
    {
       if ((kbTechGetStatus(cTechImpLargeScaleAgricultureAmericans) == cTechStatusActive) &&
-          (kbTechGetStatus(cTechDECapitolGoldRush) == cTechStatusActive) &&
-          ((kbTechGetStatus(cTechImpDeforestationAmericans) == cTechStatusActive) || ((gDepletedResources & (1 << cResourceWood)) != 0)))
+         (kbTechGetStatus(cTechDECapitolGoldRush) == cTechStatusActive) &&
+         (kbTechGetStatus(cTechImpLegendaryNatives) == cTechStatusActive) &&
+         ((kbTechGetStatus(cTechImpDeforestationAmericans) == cTechStatusActive) || ((gDepletedResources & (1 << cResourceWood)) != 0)))
       {
          canDisableSelf = true;
       }
@@ -5364,8 +4420,9 @@ minInterval 60
    else
    {
       if ((kbTechGetStatus(cTechImpLargeScaleAgriculture) == cTechStatusActive) &&
-          (kbTechGetStatus(cTechImpExcessiveTaxation) == cTechStatusActive) &&
-          ((kbTechGetStatus(cTechImpDeforestation) == cTechStatusActive) || ((gDepletedResources & (1 << cResourceWood)) != 0)))
+         (kbTechGetStatus(cTechImpExcessiveTaxation) == cTechStatusActive) &&
+         (kbTechGetStatus(cTechImpLegendaryNatives) == cTechStatusActive) &&
+         ((kbTechGetStatus(cTechImpDeforestation) == cTechStatusActive) || ((gDepletedResources & (1 << cResourceWood)) != 0)))
       {
          canDisableSelf = true;
       }
@@ -5378,39 +4435,450 @@ minInterval 60
       {
          aiPlanDestroy(planID);
       }
-      xsDisableSelf();
+      xsDisableRule("capitolConstructionMonitor");
       return;
    }
    
    // We don't have all the economic upgrades we can get yet, build a Capitol.
    planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, capitolPUID);
-   if ((planID < 0) && (kbUnitCount(cMyID, capitolPUID, cUnitStateAlive) < 1))
+   if (planID >= 0)
    {
-      createSimpleBuildPlan(capitolPUID, 1, 50, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+      debugBuildings("We already have a Capitol build plan active, don't stack them.");
+      return;
    }
+   if (kbUnitCount(cMyID, capitolPUID, cUnitStateAlive) != 0)
+   {
+      debugBuildings("We already have a Capitol alive, BL of 1.");
+      return;
+   }
+   createSimpleBuildPlan(capitolPUID, 1, 50, true, cEconomyEscrowID, mainBaseID, 1);
 }
+
+//==============================================================================
+// roundChurchConstructionMonitor
+//==============================================================================
+rule roundChurchConstructionMonitor
+inactive
+minInterval 60
+{
+   if (cvOkToFortify == false)
+   {
+      return;
+   }
+   
+   debugBuildings("--- Running rule roundChurchConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeChurchDanish) >= 0)
+   {
+      debugBuildings("We already have a Round Church build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Round Church build plan.");
+      return;
+   }
+   
+   int churchesWanted = 1;
+   // Start building more off them starting in Fortress, don't want to overburden the economy early on.
+   if (kbGetAge() >= cAge3)
+   {
+      churchesWanted = selectByDifficulty(1, 1, 2, 2, 3, 3);
+   }
+   
+   int buildLimit = kbGetBuildLimit(cMyID, cUnitTypedeChurchDanish);
+   if (churchesWanted > buildLimit)
+   {
+      churchesWanted = buildLimit;
+      aiEchoWarning("Round Church BL is out of sync with our selectByDifficulty.");
+   }
+   debugBuildings("We want " + churchesWanted + " Round Churches.");
+   
+   // Don't make any more Tower build plans if we're already at our calculated limit.
+   if (kbUnitCount(cMyID, cUnitTypedeChurchDanish, cUnitStateABQ) >= churchesWanted)
+   {
+      debugBuildings("We already have our wanted number of Round Churches.");
+      return;
+   }
+   
+   createSimpleBuildPlan(cUnitTypedeChurchDanish, 1, 50, false, cMilitaryEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// customsHouseConstructionMonitor
+// Always keep 1 Customs House alive.
+//==============================================================================
+rule customsHouseConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   
+   debugBuildings("--- Running rule rule customsHouseConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, cUnitTypedeCustomsHouse, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We already have a Customs House alive.");
+      return;
+   }
+   if (aiGetFallenExplorerID() >= 0)
+   {
+      debugBuildings("Our Explorer is dead and we have no Customs House, start force ransoming him.");
+      gForceRansomExplorer = true;
+      return;
+   }
+   gForceRansomExplorer = false;
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeCustomsHouse) >= 0)
+   {
+      debugBuildings("We already have a Customs House build plan going, BL of 1.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Customs House build plan.");
+      return;
+   }
+   
+   createSimpleBuildPlan(cUnitTypedeCustomsHouse, 1, 100, false, cMilitaryEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// folwarkConstructionMonitor
+// We always want 1 Folwark alive, then our farming logic could upgrade it to be a proper 10 slot Mill.
+//==============================================================================
+rule folwarkConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   
+   debugBuildings("--- Running rule folwarkConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, cUnitTypedeFolwark, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We currently have a Folwark alive, don't need to add more.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeFolwark) >= 0)
+   {
+      debugBuildings("We already have a Folwark build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Folwark build plan.");
+      return;
+   }
+   
+   createSimpleBuildPlan(cUnitTypedeFolwark, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
+// sejmConstructionMonitor
+// Always keep 1 Sejm alive.
+//==============================================================================
+rule sejmConstructionMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   
+   debugBuildings("--- Running rule sejmConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, cUnitTypedeSejm, cUnitStateAlive) >= 1)
+   {
+      debugBuildings("We already have a Sejm alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeSejm) >= 0)
+   {
+      debugBuildings("We already have a Sejm build plan going, BL of 1.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Sejm build plan.");
+      return;
+   }
+   
+   createSimpleBuildPlan(cUnitTypedeSejm, 1, 50, false, cEconomyEscrowID, mainBaseID);
+}
+
+//==============================================================================
+/* 
+   teePeeConstructionMonitor
+   Simple monitor that places some teepees randomly throughout an AI's base. 
+   Logic for teepee number is based on a ratio of villagers, 1 teepee per 10 villagers
+
+   Attempts to weight placement near the builder. Statistically if we just build
+   teepees where the villagers are, they'll be where the villagers are
+*/
+//==============================================================================
+rule teePeeConstructionMonitor
+inactive
+minInterval 20
+{
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+
+   debugBuildings("--- Running rule teePeeConstructionMonitor ---");
+
+   // Check if we're already building a teepee
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeTeepee) >= 0)
+   {
+      debugBuildings("We're already building a Teepee, don't stack plans.");
+      return;
+   }
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+
+   int teePeeCount = kbUnitCount(cMyID, cUnitTypeTeepee, cUnitStateABQ);
+   int villagerCount = kbUnitCount(cMyID, gEconUnit, cUnitStateABQ);
+   bool build = false;
+   if (teePeeCount == 0)
+   {
+      debugBuildings("We currently have no Teepees, build one.");
+      build = true;
+   }
+   else if (teePeeCount < (villagerCount + 9) / 10)
+   {
+      debugBuildings("We have too few Teepees compared to Villager count, build one.");
+      build = true;
+   }
+   if (build == false)
+   {
+      debugBuildings("We're not eligible for building another Teepee.");
+      return;
+   }
+
+   int planID = createSimpleBuildPlan(cUnitTypeTeepee, 1, 100, true, -1, mainBaseID);
+   // Don't build close to other Teepees, that makes no sense.
+   aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitTypeID, 0, cUnitTypeTeepee);
+   aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitDistance, 0, 30.0);
+   aiPlanSetVariableFloat(planID, cBuildPlanInfluenceUnitValue, 0, -100.0);
+   aiPlanSetVariableInt(planID, cBuildPlanInfluenceUnitFalloff, 0, cBPIFalloffNone);
+}
+
+//==============================================================================
+// factoryConstructionMonitor
+// We can build Factories while in Independence mode.
+//==============================================================================
+rule factoryConstructionMonitor
+inactive
+minInterval 30
+{
+   if (aiGetGameMode() != cGameModeIndependence)
+   {
+      xsDisableRule("factoryConstructionMonitor");
+      return;
+   }
+   if (cvOkToBuild == false)
+   {
+      return;
+   }
+   
+   debugBuildings("--- Running rule factoryConstructionMonitor ---");
+
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We have no mainbase, can't build.");
+      return;
+   }
+   if (kbUnitCount(cMyID, cUnitTypeFactory, cUnitStateAlive) >= kbGetBuildLimit(cMyID, cUnitTypeFactory))
+   {
+      debugBuildings("We already have the maximum amount of Factories alive.");
+      return;
+   }
+   if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeFactory) >= 0)
+   {
+      debugBuildings("We already have a Factory build plan going, don't stack them.");
+      return;
+   }
+   if (gDefensivelyOverrun == true)
+   {
+      debugBuildings("We're currently defensively overrun, don't start a new Factory build plan.");
+      return;
+   }
+
+   // Not all heroes can construct Factories, find an alive one that can.
+   int queryID = createSimpleUnitQuery(cUnitTypeHero, cMyID, cUnitStateAlive);
+   int numHeroes = kbUnitQueryExecute(queryID);
+   int validPUID = -1;
+   for (int i = 0; i < numHeroes; i++)
+   {
+      int heroID = kbUnitQueryGetResult(queryID, i);
+      int puid = kbUnitGetProtoUnitID(heroID);
+      if (kbProtoUnitCanTrain(puid, cUnitTypeFactory) == true)
+      {
+         validPUID = puid;
+         break;
+      }
+   }
+
+   if (validPUID == -1)
+   {
+      debugBuildings("Found no valid Hero to construct our Factory.");
+      return;
+   }
+   int planID = createSimpleBuildPlan(cUnitTypeFactory, 1, 50, false, cEconomyEscrowID, mainBaseID, 0);
+   aiPlanAddUnitType(planID, validPUID, 1, 1, 1);
+}
+
+//==============================================================================
+/* 
+   manageMainBase
+   We want to have a proper base as our main base.
+*/
+//==============================================================================
+rule manageMainBase
+inactive
+minInterval 10
+{
+   debugBuildings("--- Running rule manageMainBase ---");
+   
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   bool haveMainBase = true;
+   if (mainBaseID == -1)
+   {
+      debugBuildings("We currently don't have a main base at all.");
+      haveMainBase = false;
+   }
+   else if (kbBaseGetSettlement(cMyID, mainBaseID) == true)
+   {
+      debugBuildings("Our mainbase has a TC in it, do nothing.");
+      return;
+   }
+   else if (kbUnitCount(cMyID, cUnitTypeAgeUpBuilding, cUnitStateAlive) == 0)
+   {
+      debugBuildings("We have a main base without a TC, but we don't own a TC, do nothing now.");
+      return;
+   }
+
+   int bestBaseID = -1;
+   int mostBuildings = 0;
+   bool foundTC = false;
+   int numBases = kbBaseGetNumber(cMyID);
+   for (int i = 0; i < numBases; i++)
+   {
+      int baseID = kbBaseGetIDByIndex(cMyID, i);
+      bool thisBaseIsTC = kbBaseGetSettlement(cMyID, baseID);
+      debugBuildings("Analzying base: " + baseID + ", which is TC: " + xsBoolToString(thisBaseIsTC) + ".");
+      if (thisBaseIsTC == false && foundTC == true)
+      {
+         debugBuildings("   This base has no TC and we already found a TC base, skipping.");
+         continue;
+      }
+      int numBuildingsInBase = kbBaseGetNumberUnitsOfType(cMyID, baseID, cUnitTypeBuilding);
+      if (numBuildingsInBase > mostBuildings || (foundTC == false && thisBaseIsTC == true))
+      {
+         foundTC = thisBaseIsTC;
+         bestBaseID = baseID;
+         mostBuildings = numBuildingsInBase;
+      }
+   }
+   if (bestBaseID == -1)
+   {
+      debugBuildings("Found no base to make our main, panic!");
+      return;
+   }
+   debugBuildings("Switching main base to: " + bestBaseID + ".");
+   aiSwitchMainBase(bestBaseID);
+}
+
+//////////////////////////////////////
+// HISTORICAL MAPS SUPPORT.
+//////////////////////////////////////
 
 //==============================================================================
 // buildHistoricalMapSocket
 //==============================================================================
-bool buildHistoricalMapSocket(int socketID = -1, int socketBuildingPUID = -1, int protoUnitCommandID = -1, int resourcePri = 50)
+bool buildHistoricalMapSocket(int socketID = -1, int socketBuildingPUID = -1)
 {
-   // One plan at a time.
-   if (aiPlanGetIDByTypeAndVariableType(cPlanResearch, cResearchPlanProtoUnitCommandID, protoUnitCommandID) >= 0)
-   {
-      return(false);
-   }
-
    // Already built, skipping.
    if (getUnitByLocation(socketBuildingPUID, cPlayerRelationAny, cUnitStateABQ, kbUnitGetPosition(socketID), 10.0) >= 0)
    {
-      return(false);
+      return false;
+   }
+   aiBuildHMSocket(socketID);
+   debugBuildings("Building a " + kbGetProtoUnitName(socketBuildingPUID) + " on socket " + socketID + ".");
+   return true;
+}
+
+//==============================================================================
+// delugeTowerMonitor
+//==============================================================================
+rule delugeTowerMonitor
+inactive
+minInterval 30
+{
+   debugBuildings("--- Running rule delugeTowerMonitor ---");
+   if (kbResourceGet(cResourceWood) < 250)
+   {
+      debugBuildings("We don't have enough wood for a Tower.");
+      return;
    }
 
-   debugBuildings("Creating "+kbGetUnitTypeName(socketBuildingPUID)+" build plan on socket "+kbGetUnitTypeName(kbUnitGetProtoUnitID(socketID))+".");
-   createProtoUnitCommandResearchPlan(protoUnitCommandID, socketID, cEconomyEscrowID, 50, resourcePri);
+   int socketQueryID = createSimpleUnitQuery(cUnitTypedeSPCWoodenTowerSocket, cMyID, cUnitStateAny);
+   int numSockets = kbUnitQueryExecute(socketQueryID);
+   for (int i = 0; i < numSockets; i++)
+   {
+      if (buildHistoricalMapSocket(kbUnitQueryGetResult(socketQueryID, i), cUnitTypedeSPCWoodenTower) == true)
+      {
+         return;
+      }
+   }
+   debugBuildings("Found no socket to build a Wooden Tower on.");
 
-   return(true);
+   socketQueryID = createSimpleUnitQuery(cUnitTypedeSPCBatteryTowerSocket, cMyID, cUnitStateAny);
+   numSockets = kbUnitQueryExecute(socketQueryID);
+   for (i = 0; i < numSockets; i++)
+   {
+      if (buildHistoricalMapSocket(kbUnitQueryGetResult(socketQueryID, i), cUnitTypedeSPCEuroTower) == true)
+      {
+         return;
+      }
+   }
+   debugBuildings("Found no socket to build a Battery Tower on.");
 }
 
 //==============================================================================
@@ -5419,17 +4887,17 @@ bool buildHistoricalMapSocket(int socketID = -1, int socketBuildingPUID = -1, in
 // Build TPs on district sockets whenever possible.
 //==============================================================================
 rule turkishWarDistrictMonitor
-active
+inactive
 minInterval 30
 {
-   if (cRandomMapName != "eugreatturkishwar")
+   debugBuildings("--- Running rule delugeTowerMonitor ---");
+   if (kbResourceGet(cResourceWood) < 250)
    {
-      xsDisableSelf();
+      debugBuildings("We don't have enough wood for a TP.");
       return;
    }
 
    static int socketPUIDs = -1;
-
    if (socketPUIDs < 0)
    {
       socketPUIDs = xsArrayCreateInt(4, -1, "Turkish War Sockets");
@@ -5438,27 +4906,31 @@ minInterval 30
       xsArraySetInt(socketPUIDs, 2, cUnitTypedeSPCSocketArtilleryDistrict);
       xsArraySetInt(socketPUIDs, 3, cUnitTypedeSPCSocketReligiousDistrict);
    }
-
-   // If we are at trading post limit, return.
-   if (kbUnitCount(cMyID, cUnitTypeTradingPost, cUnitStateABQ) >= kbGetBuildLimit(cMyID, cUnitTypeTradingPost))
+   randomShuffleIntArray(socketPUIDs, 4);
+   
+   // If we are at trading post limit, return. This BL is team wide.
+   if (getUnitCountByLocation(cUnitTypeTradingPost, cPlayerRelationAlly, cUnitStateABQ, kbGetMapCenter(), 1000) >=
+       kbGetBuildLimit(cMyID, cUnitTypeTradingPost))
    {
+      debugBuildings("We're at our TP build limit.");
       return;
    }
-
+   
    for (i = 0; i < 4; i++)
    {
       int socketID = getUnit(xsArrayGetInt(socketPUIDs, i), cMyID, cUnitStateAny);
-
+      
       if (socketID < 0)
       {
          continue;
       }
-
-      if (buildHistoricalMapSocket(socketID, cUnitTypeTradingPost, cProtoUnitCommanddeSocketBuildDistrict, 55) == true)
+      
+      if (buildHistoricalMapSocket(socketID, cUnitTypeTradingPost) == true)
       {
-         break;
+         return;
       }
    }
+   debugBuildings("Didn't find a socket to claim.");
 }
 
 //==============================================================================
@@ -5467,145 +4939,40 @@ minInterval 30
 // Build TPs and towers in city states whenever possible.
 //==============================================================================
 rule cityStateMonitor
-active
+inactive
 minInterval 30
 {
-   if (cRandomMapName != "euitalianwars")
-   {
-      xsDisableSelf();
-      return;
-   }
-
+   debugBuildings("--- Running rule cityStateMonitor ---");
    int cityStateQuery = createSimpleUnitQuery(cUnitTypedeSPCSocketCityState, cMyID, cUnitStateAny);
    int numCityStates = kbUnitQueryExecute(cityStateQuery);
-
+   
    // Build city state TPs.
    for (i = 0; i < numCityStates; i++)
    {
       int cityStateSocketID = kbUnitQueryGetResult(cityStateQuery, i);
-      if (buildHistoricalMapSocket(cityStateSocketID, cUnitTypeTradingPost, cProtoUnitCommanddeSocketBuild, 55) == true)
+      if (buildHistoricalMapSocket(cityStateSocketID, cUnitTypeTradingPost) == true)
       {
          return;
       }
    }
-
+   debugBuildings("Found no city state to claim.");
+   if (kbResourceGet(cResourceWood) < 250)
+   {
+      debugBuildings("We don't have enough wood for a Tower.");
+      return;
+   }
+   
    // Build city state towers.
-   if (numCityStates > 0)
+   int cityTowerQuery = createSimpleUnitQuery(cUnitTypedeSPCSocketCityTower, cMyID, cUnitStateAny);
+   int numCityTowers = kbUnitQueryExecute(cityTowerQuery);
+   
+   for (i = 0; i < numCityTowers; i++)
    {
-      int cityTowerQuery = createSimpleUnitQuery(cUnitTypedeSPCSocketCityTower, cMyID, cUnitStateAny);
-      int numCityTowers = kbUnitQueryExecute(cityTowerQuery);
-
-      for (i = 0; i < numCityTowers; i++)
+      int cityTowerSocketID = kbUnitQueryGetResult(cityTowerQuery, i);
+      if (buildHistoricalMapSocket(cityTowerSocketID, cUnitTypedeSPCCityTower) == true)
       {
-         int cityTowerSocketID = kbUnitQueryGetResult(cityTowerQuery, i);
-         if (buildHistoricalMapSocket(cityTowerSocketID, cUnitTypedeSPCCityTower, cProtoUnitCommanddeSocketBuildCityTower, 50) == true)
-         {
-            return;
-         }         
+         return;
       }
    }
+   debugBuildings("Found no city tower to build.");
 }
-
-/*
-rule findNewBase
-inactive
-minInterval 10
-{
-   int numberBases = kbBaseGetNumber(cMyID);
-   int mainBaseID = kbBaseGetMainID(cMyID);
-   int baseID = -1;
-   vector location = cInvalidVector;
-   int newBaseID = -1;
-   int numberPlans = 0;
-   int planID = -1;
-
-   // first go through existing bases.
-   for (i = 0; < numberBases)
-   {
-      baseID = kbBaseGetIDByIndex(cMyID, i);
-      location = kbBaseGetLocation(cMyID, baseID);
-      if ((baseID == mainBaseID) || (kbBaseGetSettlement(cMyID, baseID) == false) ||
-          (getAreaGroupNumberTiles(kbAreaGroupGetIDByPosition(location)) < 2000))
-         continue;
-      newBaseID = baseID;
-      break;
-   }
-
-   if (newBaseID >= 0)
-   {
-      aiSwitchMainBase(newBaseID);
-      // kill all existing build plans.
-      numberPlans = aiPlanGetActiveCount();
-      for (i = 0; < numberPlans)
-      {
-         planID = aiPlanGetIDByActiveIndex(i);
-         if (aiPlanGetType(planID) == cPlanBuild && aiPlanGetState(planID) != cPlanStateBuild)
-         {
-            aiPlanDestroy(planID);
-         }
-      }
-      xsDisableSelf();
-   }
-}
-
-rule delayWalls
-inactive
-minInterval 10
-{
-   if ((kbGetPopCap() - kbGetPop()) < 20)
-      return; // Don't start walls until we have pop room
-   int wallPlanID = aiPlanCreate("WallInBase", cPlanBuildWall);
-   if (wallPlanID != -1)
-   {
-      aiPlanSetVariableInt(wallPlanID, cBuildWallPlanWallType, 0, cBuildWallPlanWallTypeRing);
-      aiPlanAddUnitType(wallPlanID, gEconUnit, 0, 1, 1);
-      aiPlanSetVariableVector(
-          wallPlanID, cBuildWallPlanWallRingCenterPoint, 0, kbBaseGetLocation(cMyID, kbBaseGetMainID(cMyID)));
-      aiPlanSetVariableFloat(wallPlanID, cBuildWallPlanWallRingRadius, 0, 30.0);
-      aiPlanSetVariableInt(wallPlanID, cBuildWallPlanNumberOfGates, 0, 2);
-      aiPlanSetBaseID(wallPlanID, kbBaseGetMainID(cMyID));
-      aiPlanSetEscrowID(wallPlanID, cEconomyEscrowID);
-      aiPlanSetDesiredPriority(wallPlanID, 80);
-      aiPlanSetActive(wallPlanID, true);
-      sendStatement(cPlayerRelationAllyExcludingSelf, cAICommPromptToAllyWhenIWallIn);
-      // Enable our wall gap rule, too.
-      xsEnableRule("fillInWallGaps");
-      debugBuildings("Enabling Wall Plan for Base ID: " + kbBaseGetMainID(cMyID));
-   }
-   xsDisableSelf();
-}
-
-//==============================================================================
-// RULE fillInWallGaps
-//==============================================================================
-rule fillInWallGaps
-minInterval 31
-inactive
-{
-   // If we're not building walls, go away.
-   if (gBuildWalls == false)
-   {
-      xsDisableSelf();
-      return;
-   }
-
-   // If we already have a build wall plan, don't make another one.
-   if (aiPlanGetIDByTypeAndVariableType(cPlanBuildWall, cBuildWallPlanWallType, cBuildWallPlanWallTypeRing, true) >= 0)
-      return;
-
-   int wallPlanID = aiPlanCreate("FillInWallGaps", cPlanBuildWall);
-   if (wallPlanID != -1)
-   {
-      aiPlanSetVariableInt(wallPlanID, cBuildWallPlanWallType, 0, cBuildWallPlanWallTypeRing);
-      aiPlanAddUnitType(wallPlanID, cUnitTypeSettler, 1, 1, 1);
-      aiPlanSetVariableVector(
-          wallPlanID, cBuildWallPlanWallRingCenterPoint, 0, kbBaseGetLocation(cMyID, kbBaseGetMainID(cMyID)));
-      aiPlanSetVariableFloat(wallPlanID, cBuildWallPlanWallRingRadius, 0, 30.0);
-      aiPlanSetVariableInt(wallPlanID, cBuildWallPlanNumberOfGates, 0, 2);
-      aiPlanSetBaseID(wallPlanID, kbBaseGetMainID(cMyID));
-      aiPlanSetEscrowID(wallPlanID, cEconomyEscrowID);
-      aiPlanSetDesiredPriority(wallPlanID, 80);
-      aiPlanSetActive(wallPlanID, true);
-   }
-}
-*/

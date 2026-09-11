@@ -6,23 +6,49 @@
 */
 //==============================================================================
 
+// Add cards here you want the AI to always pick + send quickly.
+bool isImportantUpgradeCard(int tech = -1)
+{
+   if ((tech == cTechHCMusketeerGrenadierDamageBritish) || (tech == cTechHCMusketeerGrenadierCombatBritish) ||
+       (tech == cTechHCInfantryDamageDutch) || (tech == cTechHCInfantryCombatDutch) ||
+       (tech == cTechHCBetterBanks) || (tech == cTechDEHCInfantryCombatDanish) ||
+       (tech == cTechHCRangedInfantryHitpointsFrench) || (tech == cTechHCHandCavalryHitpointsFrench) ||
+       (tech == cTechHCCavalryCombatFrench) || (tech == cTechHCCavalryHitpointsGerman) ||
+       (tech == cTechHCCavalryCombatGerman) || (tech == cTechHCUhlanCombatGerman) ||
+       (tech == cTechHCJanissaryCombatOttoman) || (tech == cTechHCArtilleryCombatOttoman) ||
+       (tech == cTechDEHCHeavyInfHitpointsOttoman) || (tech == cTechHCRangedInfantryDamagePortuguese) ||
+       (tech == cTechDEHCHandCombatPortuguese) || (tech == cTechHCRangedInfantryCombatPortuguese) ||
+       (tech == cTechDEHCInfantryCombatRussian) || (tech == cTechDEHCKoncerz) ||
+       (tech == cTechDEHCSzlachta) || (tech == cTechDEHCPiechota) ||
+       (tech == cTechHCXPKnightCombat) || (tech == cTechHCXPInfantryCombatIroquois) ||
+       (tech == cTechHCXPInfantryCombatIroquois) || (tech == cTechHCXPCavalryDamageSioux) ||
+       (tech == cTechHCXPCavalryCombatSioux) || (tech == cTechDEHCRangedInfDamageInca) ||
+       (tech == cTechDEHCRangedInfHitpointsInca) || (tech == cTechDEHCMeleeInfCombatInca) ||
+       (tech == cTechDEHCPlatoonFire) || (tech == cTechDEHCContinentalRangers) ||
+       (tech == cTechDEHCJesuitInfluence) || (tech == cTechDEHCPorfiriato))
+   {
+      return true;
+   }
+   return false;
+}
+
 float getUnitCardNetValue(int deck = -1, int index = -1, int tech = -1)
 {
-   return (aiHCDeckGetCardValuePerResource(deck, index, cResourceWood) + 
-           aiHCDeckGetCardValuePerResource(deck, index, cResourceFood) +
-           aiHCDeckGetCardValuePerResource(deck, index, cResourceGold) +
-           aiHCDeckGetCardValuePerResource(deck, index, cResourceInfluence) -
-           kbTechCostPerResource(tech, cResourceWood) -
-           kbTechCostPerResource(tech, cResourceFood) -
-           kbTechCostPerResource(tech, cResourceGold) -
-           kbTechCostPerResource(tech, cResourceInfluence));
+   return (aiHCDeckGetCardValuePerResource(deck, index, cResourceWood) +
+      aiHCDeckGetCardValuePerResource(deck, index, cResourceFood) +
+      aiHCDeckGetCardValuePerResource(deck, index, cResourceGold) +
+      aiHCDeckGetCardValuePerResource(deck, index, cResourceInfluence) -
+      kbTechCostPerResource(tech, cResourceWood) -
+      kbTechCostPerResource(tech, cResourceFood) -
+      kbTechCostPerResource(tech, cResourceGold) -
+      kbTechCostPerResource(tech, cResourceInfluence));
 }
 
 int findBestHCGatherUnit(int baseID = -1)
 {
    vector loc = kbBaseGetLocation(cMyID, baseID);
    float dist = kbBaseGetDistance(cMyID, baseID);
-   int unitID = getUnitByLocation(cUnitTypeAbstractTownCenter, cMyID, cUnitStateAlive, loc, dist);
+   int unitID = getUnitByLocation(cUnitTypeAgeUpBuilding, cMyID, cUnitStateAlive, loc, dist);
    if (unitID < 0)
    {
       unitID = getUnitByLocation(cUnitTypeHCGatherPointPri1, cMyID, cUnitStateAlive, loc, dist);
@@ -35,7 +61,7 @@ int findBestHCGatherUnit(int baseID = -1)
    {
       unitID = getUnitByLocation(cUnitTypeHCGatherPointPri3, cMyID, cUnitStateAlive, loc, dist);
    }
-   return (unitID);
+   return unitID;
 }
 
 bool addCardToDeck(int deckIndex = -1, int cardIndex = -1)
@@ -43,10 +69,10 @@ bool addCardToDeck(int deckIndex = -1, int cardIndex = -1)
    if (aiHCDeckAddCardToDeck(deckIndex, cardIndex) == true)
    {
       debugHCCards("Adding card to deck: " + kbGetTechName(aiHCCardsGetCardTechID(cardIndex)));
-      return (true);
+      return true;
    }
-   debugHCCards("WARNING failed adding card to deck: " + kbGetTechName(aiHCCardsGetCardTechID(cardIndex)));
-   return (false);
+   aiEchoWarning("WARNING failed adding card to deck: " + kbGetTechName(aiHCCardsGetCardTechID(cardIndex)));
+   return false;
 }
 
 //==============================================================================
@@ -58,20 +84,18 @@ inactive
 highFrequency // Run every frame until it's disabled.
 {
    static int pass = 0; // Pass 0: init arrays. Pass 2+: create deck.
-
+   
    static int cardStates = -1;          // Array used for storing the "state" of a card.
    const int cCardStateUnavailable = 0; // Never evaluate these.
    const int cCardStateAvailable = 1;   // Give these a priority, only useful for crates + upgrades.
    const int cCardStateInDeck = 2;      // Skip these when building a deck since they're already in the deck.
    static int cardPriorities = -1;      // Array used for storing priorities to determine which crate/upgrade cards to put into the deck.
-   static int premadeDeckTechIDs = -1;  // Array used for storing tech IDs from a premade deck.
    static int unitCardValue = -1;       // Array used for storing the value of unit shipment cards.
    static int unitCardCost = -1;        // Array used for storing the cost of unit shipment cards.
    static int unitCardShippedUnit = -1; // Array used for storing the shipped unit the unit shipment cards.
    static int cardFlags = -1;           // Array used for storing the flags of each card.
    int totalCardCount = aiHCCardsGetTotal();
    static int numCardsProcessed = 0;
-   static int numCardsPremadeDeck = 0;
    int startingResources = aiGetGameStartingResources();
    float totalValueCurrent = 0.0;
    float totalCostCurrent = 0.0;
@@ -83,42 +107,12 @@ highFrequency // Run every frame until it's disabled.
       {
          if (numCardsProcessed == 0) // First run.
          {
-            int premadeDeckID = -1;
-            int premadeCardTechID = -1;
-
             cardStates = xsArrayCreateInt(totalCardCount, 0, "Card states");
             cardPriorities = xsArrayCreateInt(totalCardCount, 0, "Card priorities");
             unitCardValue = xsArrayCreateInt(totalCardCount, -9999, "Unit card values");
             unitCardCost = xsArrayCreateInt(totalCardCount, -9999, "Unit card costs");
             unitCardShippedUnit = xsArrayCreateInt(totalCardCount, -1, "Unit shipped by card");
             cardFlags = xsArrayCreateInt(totalCardCount, 0, "Card flags");
-            
-            // Let's see if we have a premade deck.
-            int numPremadeDecks = aiHCPreMadeDeckGetNumber();
-            if (numPremadeDecks >= 1)
-            {
-               if (gHaveWaterSpawnFlag == true)
-               {
-                  premadeDeckID = aiHCPreMadeDeckGetIndex("Naval");
-               }
-               else 
-               {
-                  premadeDeckID = aiHCPreMadeDeckGetIndex("Land");
-               }
-               // If we found a premade deck we fill the array with the IDs of the cards.
-               // Later on we give extra priority to cards that are also in the premade decks to bump cards that are presumably good.
-               if (premadeDeckID >= 0)
-               {
-                  debugHCCards("We've found a premade deck to take into account");
-                  numCardsPremadeDeck = aiHCPreMadeDeckGetNumberCards(premadeDeckID);
-                  premadeDeckTechIDs = xsArrayCreateInt(numCardsPremadeDeck, -1, "Premade deck tech IDs");
-                  for (premadeCardID = 0; < numCardsPremadeDeck)
-                  {
-                     premadeCardTechID = aiHCPreMadeDeckGetCardTechID(premadeDeckID, premadeCardID);
-                     xsArraySetInt(premadeDeckTechIDs, premadeCardID, premadeCardTechID);
-                  }
-               }
-            }
          }
          
          int startingCardIndex = numCardsProcessed; // We do several passes so fetch where we left off last time.
@@ -144,14 +138,16 @@ highFrequency // Run every frame until it's disabled.
             {
                // This will fire for all revolution cards that must be defined inside of the main HC and thus we pick them up here.
                // It will also pick up on cards that are defined in the HC but not actually enabled (bugged data basically).
-               debugHCCards("This card is defined but can't be selected for our deck: " + kbGetTechName(tech));
+               debugHCCards("This card is defined but can't be selected for our deck: " + kbGetTechName(tech) + ".");
                xsArraySetInt(cardStates, i, cCardStateUnavailable); // We will ignore this card from now on.
                numCardsProcessed++;
                continue;
             }
             
-            unit = aiHCCardsGetCardUnitType(i); // WARNING, this only picks up the first unit listed inside the techtreey.xml tech,
-                                                // so shipments with 2+ units aren't handled properly by this since we only fetch the first one.
+            // WARNING, this only picks up the first unit listed inside the techtreey.xml tech,
+            // so shipments with 2+ units aren't handled properly by this since we only fetch the first one.
+            unit = aiHCCardsGetCardUnitType(i);
+            // Remove units added to all cards sometimes.
             if ((unit == cUnitTypedeCrateSpanishGold) || (unit == cUnitTypeypSettlerIndian))
             {
                unit = -1;
@@ -162,377 +158,448 @@ highFrequency // Run every frame until it's disabled.
             
             //=============
             // There are a lot of cards we just don't want to send (or can't for some reason), exclude them here.
+            // We for example don't want to upgrade our Explorer since we often don't actively use him.
             //=============
-
-
             switch (cMyCiv)
-            {               
+            {
                case cCivBritish:
                {
-                  exclude = ((tech == cTechHCXPFlorenceNightingale) || (tech == cTechHCStockyards) ||
-                     (tech == cTechHCFullingMills) || (tech == cTechHCXPSouthSeaBubble) ||
-                     (tech == cTechHCExplorerBritish) || (tech == cTechDEHCTheaters) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechHCExplorerBritish) || (tech == cTechDEHCTheaters) ||
                      (tech == cTechHCNativeTreaties) || (tech == cTechHCRoyalDecreeBritish) ||
                      (tech == cTechHCXPAgents) || (tech == cTechHCAdmirality) ||
-                     (tech == cTechHCHouseEstates) || (tech == cTechHCShipSettlers2) ||
-                     (tech == cTechHCXPImprovedGrenades) || (tech == cTechHCNativeWarriors) ||
-                     (tech == cTechDEHCExtensiveFortificationsEuropean) || (tech == cTechHCHeavyFortifications) ||
-                     (tech == cTechHCXPRanching) || (tech == cTechHCMercenaryLoyalty));
+                     (tech == cTechDEHCHireWhalingCrew1) ||
+                     // Age3.
+                     (tech == cTechHCXPImprovedGrenades) || (tech == cTechHCMercenaryLoyalty) ||
+                     (tech == cTechHCShipSettlers5) || (tech == cTechDEHCHireWhalingCrew2) ||
+                     // Age4.
+                     (tech == cTechHCHouseEstates) || (tech == cTechHCHeavyFortifications));
                   break;
                }
                case cCivDutch:
                {
-                  exclude = ((tech == cTechHCXPMasterSurgeons) || (tech == cTechHCExplorerDutch) ||
-                     (tech == cTechHCShipBalloons) || (tech == cTechHCXPMilitaryReforms) ||
-                     (tech == cTechHCNativeTreaties) || (tech == cTechHCAdmirality) ||
+                  exclude =
+                     // Age2.
+                     ((tech == cTechHCNativeTreaties) || (tech == cTechHCAdmirality) ||
                      (tech == cTechHCRoyalDecreeDutch) || (tech == cTechHCXPAgents) ||
-                     (tech == cTechDEHCFlemishRevolution) ||
-                     (tech == cTechDEHCTheaters) || (tech == cTechDEHCExtensiveFortificationsEuropean) ||
-                     (tech == cTechHCHeavyFortifications) || (tech == cTechHCFrontierDefenses2) ||
-                     (tech == cTechHCAdvancedPlantations) || (tech == cTechHCShipCulverins1) || 
-					 (tech == cTechDEHCMercenaryArmyDutch) || (tech == cTechHCMercenaryLoyalty));
+                     (tech == cTechDEHCTheaters) || (tech == cTechDEHCHireWhalingCrew1) ||
+                     // Age3.
+                     (tech == cTechDEHCFlemishRevolution) || (tech == cTechDEHCHandMortar) ||
+                     (tech == cTechHCMercenaryLoyalty) || (tech == cTechDEHCMercenaryArmyDutch) ||
+                     (tech == cTechHCFrontierDefenses2) || (tech == cTechDEHCHireWhalingCrew2) ||
+                     (tech == cTechHCTextileMills) || // Exclude this gold upgrade since we already have Banks.
+                     // Age4.
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechHCHeavyFortifications) ||
+                     (tech == cTechDEHCBelgianRevolution) || (tech == cTechDEHCSeventeenProvinces));
                   break;
                }
                case cCivFrench:
                {
-                  exclude = ((tech == cTechHCXPMasterSurgeons) || (tech == cTechHCNorthwestPassage) ||
-                     (tech == cTechHCShipBalloons) || (tech == cTechHCXPRanching) ||
-                     (tech == cTechHCXPFurTrade) || (tech == cTechHCExplorerFrench) ||
-                     (tech == cTechHCNativeTreaties) || (tech == cTechHCRoyalDecreeFrench) ||
-                     (tech == cTechDEHCTheaters) || (tech == cTechHCAdmirality) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechHCExplorerFrench) || (tech == cTechHCRoyalDecreeFrench) ||
+                     (tech == cTechHCNativeTreaties) || (tech == cTechHCAdmirality) ||
+                     (tech == cTechDEHCTheaters) || (tech == cTechDEHCHireWhalingCrew1) ||
+                     // Age3.
                      (tech == cTechHCXPTirailleurs) || (tech == cTechHCXPAssassins) ||
-                     (tech == cTechDEHCExtensiveFortificationsEuropean) || (tech == cTechHCHeavyFortifications) ||
+                     (tech == cTechHCMercenaryLoyalty) ||
+                     // Age4.
                      (tech == cTechDEHCShipBalloonsFrench) || (tech == cTechHCShipPikemen3) ||
-                     (tech == cTechHCShipCrossbowmen3) || (tech == cTechHCNativeWarriors) ||
-                     (tech == cTechHCNativeCombat) || (tech == cTechHCMercenaryLoyalty));
+                     (tech == cTechHCHeavyFortifications) || (tech == cTechHCShipCrossbowmen3));
                   break;
                }
                case cCivGermans:
                {
-                  exclude = ((tech == cTechHCXPMasterSurgeons) || (tech == cTechHCExplorerGerman) ||
-                     (tech == cTechHCShipBalloons) || (tech == cTechHCXPRanching) ||
-                     (tech == cTechHCStockyards) || (tech == cTechHCNativeTreatiesGerman) ||
-                     (tech == cTechHCRoyalDecreeGerman) || (tech == cTechHCXPAgents) ||
-                     (tech == cTechDEHCTheaters) || (tech == cTechHCAdmiralityGerman) ||
-                     (tech == cTechHCCigarRollerGerman) || (tech == cTechHCNativeWarriorsGerman) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechHCShipSettlerWagons2) || (tech == cTechDEHCNurembergGunsmiths) ||
+                     (tech == cTechHCPalatineSettlements) || (tech == cTechHCRoyalDecreeGerman) ||
+                     (tech == cTechHCXPAgents) || (tech == cTechHCAdmiralityGerman) ||
+                     (tech == cTechDEHCWitchHunt) || (tech == cTechHCNativeTreatiesGerman) ||
+                     (tech == cTechDEHCHireWhalingCrew1) ||
+                     // Have to exclude these crates manually...
                      (tech == cTechHCShipFoodCrates2German) || (tech == cTechHCShipWoodCrates2German) ||
-                     (tech == cTechHCShipCoinCrates2German) || (tech == cTechHCShipSettlerWagons2) ||
-                     (tech == cTechHCSpiceTradeGerman) || (tech == cTechHCTextileMillsGerman) ||
-                     (tech == cTechHCXPBloodBrothersGerman) || (tech == cTechHCFencingSchoolGerman) ||
-                     (tech == cTechHCCheapStablesTeam) || (tech == cTechHCRidingSchoolGerman) ||
-                     (tech == cTechHCRidingSchoolGerman2) || (tech == cTechHCShipCrossbowmen5German) ||
-                     (tech == cTechHCShipCrossbowmen4German) || (tech == cTechHCImprovedBuildingsGerman) ||
-                     (tech == cTechHCXPBloodBrothersGerman) || (tech == cTechHCSustainableAgricultureGerman) || 
-                     (tech == cTechHCHandInfantryDamageGerman) || (tech == cTechHCMedicineGerman) ||
-                     (tech == cTechDEHCHandMortarGerman) || (tech == cTechHCMercenaryLoyalty));
+                     (tech == cTechHCShipCoinCrates2German) ||
+                     // Age3.
+                     (tech == cTechDEHCGermanChevaulegers) || (tech == cTechHCGermantownFarmers) ||
+                     (tech == cTechHCMercenaryLoyalty) || (tech == cTechHCMercenaryCombatGerman) ||
+                     (tech == cTechDEHCMercenaryCampsGerman) || (tech == cTechDEHCHandMortarGerman) ||
+                     // Age4.
+                     (tech == cTechHCShipCrossbowmen4German) || (tech == cTechHCShipCrossbowmen5German) ||
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechDEHCDeathRide));
                   break;
                }
                case cCivOttomans:
                {
-                  exclude = ((tech == cTechHCXPMasterSurgeons) || (tech == cTechHCExplorerOttoman) ||
-                     (tech == cTechHCShipBalloons) || (tech == cTechHCXPRanching) ||
-                     (tech == cTechHCXPSublimePorte) || (tech == cTechHCStockyards) ||
-                     (tech == cTechHCNativeTreaties) || (tech == cTechHCBattlefieldConstruction) ||
+                  exclude =
+                     // Age2.
+                     ((tech == cTechHCBattlefieldConstruction) || (tech == cTechHCRoyalDecreeOttoman) ||
                      (tech == cTechHCAdmirality) || (tech == cTechDEHCTheaters) ||
-                     (tech == cTechHCSpiceTrade) || (tech == cTechHCSilversmith) ||
-                     (tech == cTechHCXPAssassins) ||
-                     (tech == cTechDEHCExtensiveFortificationsEuropean) || (tech == cTechHCFrontierDefenses2) ||
-                     (tech == cTechHCBastionsTeam) || (tech == cTechHCMercenaryLoyalty) ||
-                     (tech == cTechDEHCFencingSchoolOttoman) || (tech == cTechHCTeamCoinCrates1));
+                     // Age3.
+                     (tech == cTechHCMosqueConstruction) || (tech == cTechDEHCYildizAgents) ||
+                     (tech == cTechHCMercenaryLoyalty) || (tech == cTechDEHCHandMortarOttoman) ||
+                     // Age4.
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechHCNativeTreaties));
                   break;
                }
                case cCivPortuguese:
                {
-                  exclude = ((tech == cTechHCXPMasterSurgeons) || (tech == cTechHCExplorerPortuguese) ||
-                     (tech == cTechHCShipBalloons) || (tech == cTechHCXPRanchingLlama) ||
-                     (tech == cTechHCRidingSchool) || (tech == cTechHCFencingSchool) ||
-                     (tech == cTechHCSustainableAgriculture) ||
-                     (tech == cTechHCMedicine) || (tech == cTechHCArtilleryHitpointsPortugueseTeam) ||
-                     (tech == cTechHCShipPikemen2) ||  (tech == cTechHCShipPikemen3) ||
-                     (tech == cTechHCShipBandeirantes) || (tech == cTechHCNativeTreaties) ||
-                     (tech == cTechHCImprovedWallsTeam) || (tech == cTechHCRoyalDecreePortuguese) ||
-                     (tech == cTechHCXPAgents) || (tech == cTechHCAdmirality) ||
-                     (tech == cTechHCEngineeringSchool) || (tech == cTechHCTextileMills) ||
-                     (tech == cTechDEHCTheaters) || (tech == cTechHCDonatarios) ||
-                     (tech == cTechHCSpawnFishingBoats) || (tech == cTechHCHeavyFortifications) ||
-                     (tech == cTechHCAdvancedArtillery) || (tech == cTechHCCigarRoller) || 
-                     (tech == cTechHCCigarRoller) || (tech == cTechHCXPShipHorseArtillery2) ||
-                     (tech == cTechDEHCNavalInfantry) || (tech == cTechHCMercenaryLoyalty));
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechHCShipBandeirantes) || (tech == cTechHCNativeTreaties) ||
+                     (tech == cTechHCRoyalDecreePortuguese) ||(tech == cTechHCXPAgents) ||
+                     (tech == cTechHCAdmirality) || (tech == cTechDEHCTheaters) ||
+                     (tech == cTechDEHCHireWhalingCrew1) ||
+                     // Age3.
+                     (tech == cTechHCDonatarios) || (tech == cTechHCSpawnFishingBoats) ||
+                     (tech == cTechHCImprovedWallsTeam) || (tech == cTechHCMercenaryLoyalty) ||
+                     (tech == cTechDEHCHandMortar) ||
+                     // Age4.
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechHCShipPikemen3) ||
+                     (tech == cTechHCXPRangefinding) || (tech == cTechHCHeavyFortifications));
                   break;
                }
                case cCivRussians:
                {
-                  exclude = ((tech == cTechHCXPMasterSurgeons) || (tech == cTechHCExplorerRussian) ||
-                     (tech == cTechHCShipBalloons) || (tech == cTechHCXPRanching) ||
-                     (tech == cTechHCStockyards) || (tech == cTechHCNativeTreaties) ||
-                     (tech == cTechHCRoyalDecreeRussian) || (tech == cTechHCXPSuvorovReforms) ||
-                     (tech == cTechHCXPAssassins) || (tech == cTechHCAdmirality) ||
-                     (tech == cTechDEHCTheaters) || (tech == cTechHCBlockhouseCannon) ||
-                     (tech == cTechHCShipSettlers2) || (tech == cTechHCFrontierDefenses2) ||
-                     (tech == cTechHCFencingSchool) ||(tech == cTechHCEngineeringSchool) || 
-					 (tech == cTechHCDuelingSchoolTeam) || (tech == cTechHCRidingSchool) || 
-					 (tech == cTechHCUnicorne) || (tech == cTechHCMercenaryLoyalty));
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechHCNativeTreaties) || (tech == cTechHCCheapHealersTeam) ||
+                     (tech == cTechHCXPSevastopol) || (tech == cTechHCRoyalDecreeRussian) ||
+                     (tech == cTechHCAdmirality) || (tech == cTechDEHCTheaters) ||
+                     (tech == cTechDEHCHireWhalingCrew1) ||
+                     // Age3.
+                     (tech == cTechHCXPSuvorovReforms) || (tech == cTechHCRansack) ||
+                     (tech == cTechHCBlockhouseCannon) || (tech == cTechHCXPAssassins) ||
+                     (tech == cTechHCMercenaryLoyalty) || (tech == cTechDEHCBashkirRebellion) ||
+                     (tech == cTechDEHCHandMortar) || (tech == cTechDEHCSovnya) ||
+                     // Age4.
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechDEHCMilyutinReforms) ||
+                     (tech == cTechHCHeavyFortifications) || (tech == cTechHCShipStrelets3) ||
+                     (tech == cTechHCShipStrelets4));
                   break;
                }
                case cCivSpanish:
                {
-                  exclude = ((tech == cTechHCExplorerSpanish) || (tech == cTechHCExplorerCombatTeam) ||
-                     (tech == cTechHCShipBalloons) || (tech == cTechHCXPRanchingLlama) ||
-                     (tech == cTechHCStockyards) || (tech == cTechHCNativeTreaties) ||
-                     (tech == cTechHCXPUnction) || (tech == cTechHCXPTercioTactics) ||
-                     (tech == cTechHCRoyalDecreeSpanish) || (tech == cTechHCAdmirality) ||
-                     (tech == cTechDEHCTheaters) || (tech == cTechHCXPAssassins) ||
-                     (tech == cTechDEHCExtensiveFortificationsEuropean) || (tech == cTechHCHeavyFortifications) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechHCXPTercioTactics) || (tech == cTechHCNativeTreaties) ||
+                     (tech == cTechHCRoyalDecreeSpanish) || (tech == cTechDEHCHouseOfTrastamara) ||
+                     (tech == cTechHCAdmirality) || (tech == cTechDEHCTheaters) ||
+                     // Age3.
+                     (tech == cTechDEHCMarvelousYear) || (tech == cTechDEHCNewSpainViceroyalty) ||
+                     (tech == cTechHCColonialEstancias) || (tech == cTechHCXPAssassins) ||
+                     (tech == cTechHCMercenaryLoyalty) || (tech == cTechDEHCHandMortar) ||
                      (tech == cTechHCShipSettlers2) ||
-                     (tech == cTechHCMercenaryLoyalty) || (tech == cTechHCColonialEstancias));
+                     // Age4.
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechHCHeavyFortifications) ||
+                     (tech == cTechHCShipPikemen5) || (tech == cTechHCShipCrossbowmen3));
                   break;
                }
                // The War Chiefs.
                case cCivXPAztec:
                {
-                  exclude = ((unit == cUnitTypePetJaguar) || (tech == cTechHCNativeTreaties) ||
-                     (tech == cTechHCXPWarChiefAztec1) || (tech == cTechHCXPShipJaguars3) ||
-                     (tech == cTechHCXPRanching) || (tech == cTechHCXPAdvancedScouts) ||
-                     (tech == cTechHCXPSilentStrike) || (tech == cTechHCXPWarChiefAztec2) ||
-                     (tech == cTechHCXPKinshipTies) || (tech == cTechHCXPPioneers2) || 
-                     (tech == cTechDEHCChichimecaRebellion) ||
-                     (tech == cTechHCXPTownDance) || (tech == cTechHCXPWaterDance) ||
-                     (tech == cTechHCXPGreatTempleTezcatlipoca) || (tech == cTechHCXPCheapWarHuts) || 
-                     (tech == cTechHCXPAgrarianWays) || (tech == cTechYPHCNativeIncorporation) ||
-                     (tech == cTechHCGrainMarket) || (tech == cTechHCXPWarHutTraining) ||
-                     (tech == cTechHCXPScorchedEarth) || (tech == cTechHCXPRuthlessness) ||
-                     (tech == cTechHCXPChinampa1) ||                     
-                     (tech == cTechHCXPCoinCratesAztec4) || (tech == cTechDEHCTeamCoinCratesAztec) ||
-                     (tech == cTechHCXPExtensiveFortificationsAztec) || (tech == cTechHCHeavyFortifications));
+                  exclude =
+                     // Age2.
+                     ((tech == cTechHCXPAdvancedScouts) || (tech == cTechHCXPSilentStrike) ||
+                     (tech == cTechHCNativeTreaties) || (tech == cTechHCXPCheapWarHuts) ||
+                     // Age3.
+                     (tech == cTechHCXPWarChiefAztec2) || (tech == cTechDEHCRitualGladiators) ||
+                     (tech == cTechHCXPAgrarianWays) || (tech == cTechHCXPAztecMining) ||
+                     // Age4.
+                     (tech == cTechHCXPKinshipTies) || (tech == cTechHCXPPioneers2) ||
+                     (tech == cTechHCHeavyFortifications) || (tech == cTechDEHCSkullWall) ||
+                     (tech == cTechDEHCChichimecaRebellion) || (tech == cTechHCXPOldWaysAztec));
                   break;
                }
                case cCivXPIroquois:
                {
-                  exclude = ((tech == cTechDEHCShipNativeScout) || (tech == cTechHCXPWarChiefIroquois1) ||
-                     (tech == cTechHCXPTownDance) || (tech == cTechHCXPRanching) ||
-                     (tech == cTechHCXPOldWaysIroquois) ||
-                     (tech == cTechHCStockyards) || (tech == cTechHCFullingMills) ||
-                     (tech == cTechHCXPFurTrade) || (tech == cTechHCXPWaterDance) ||
-                     (tech == cTechHCXPWarChiefIroquois2) || (tech == cTechHCXPBattlefieldConstructionIroquois) ||
-                     (tech == cTechHCXPKinshipTies) || (tech == cTechHCXPPioneers2) ||
-                     (tech == cTechHCXPShipVillagers2) || (tech == cTechHCXPExtensiveFortifications2)  ||
-                     (tech == cTechDEHCExtensiveFortificationsWarchief) || (tech == cTechHCHeavyFortifications) ||
-                     (tech == cTechHCXPAdvancedScouts));
+                  exclude =
+                     // Age2.
+                     ((tech == cTechHCXPAdvancedScouts) || (tech == cTechHCXPWarChiefIroquois2) ||
+                     (tech == cTechHCNativeTreaties) || (tech == cTechHCXPWarHouses) ||
+                     (tech == cTechHCXPBattlefieldConstructionIroquois) ||
+                     // Age3.
+                     (tech == cTechHCXPAgrarianWays) || (tech == cTechHCXPIroquoisWoodworking) ||
+                     (tech == cTechHCXPNationalUnity) ||
+                     // Age4.
+                     (tech == cTechDEHCExtensiveFortificationsWarchief) ||
+                     (tech == cTechHCXPKinshipTies) || (tech == cTechHCXPOldWaysIroquois));
                   break;
                }
                case cCivXPSioux:
                {
-                  exclude = ((tech == cTechHCXPWarChiefSioux1) || (tech == cTechDEHCShipNativeScout) ||
-                     (tech == cTechHCXPTownDance) || (tech == cTechHCXPNomadicExpansion) ||
-                     (tech == cTechHCXPRanching) || (tech == cTechHCXPEveningStar) ||
-                     (tech == cTechHCXPAdvancedScouts) || (tech == cTechHCNativeTreaties) ||
-                     (tech == cTechHCXPFriendlyTerritory) || (tech == cTechHCXPWarChiefSioux2) ||
-                     (tech == cTechHCXPWarChiefSioux3) || (tech == cTechHCXPCommandSkill) ||
-                     (tech == cTechHCXPPioneers2) || (tech == cTechHCXPKinshipTies) ||
-                     (tech == cTechHCXPTeamFoodCrates1) ||(tech == cTechDEHCCampMovements) ||
-                     (tech == cTechDEHCExtensiveFortificationsWarchief) || (tech == cTechHCXPCheyenneAllies2) ||
-                     (tech == cTechHCHeavyFortifications) || (tech == cTechHCXPAggressivePolicy));
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechHCXPAdvancedScouts) || (tech == cTechHCXPEveningStar) ||
+                     (tech == cTechHCNativeTreaties) || (tech == cTechHCXPAggressivePolicy) ||
+                     (tech == cTechDEHCCampMovements) ||
+                     // Age3.
+                     (tech == cTechHCXPWarChiefSioux2) || (tech == cTechHCXPNomadicExpansion) ||
+                     // Age4.
+                     (tech == cTechHCXPWarChiefSioux3) || (tech == cTechHCXPMarauders) ||
+                     (tech == cTechHCXPPioneers2) || (tech == cTechDEHCExtensiveFortificationsWarchief) ||
+                     (tech == cTechHCXPKinshipTies) || (tech == cTechHCXPOldWaysSioux) ||
+                     (tech == cTechHCXPCommandSkill));
                   break;
                }
                // The Asian Dynasties.
                case cCivChinese:
                {
-                  exclude = ((tech == cTechYPHCShipDisciple1) || (tech == cTechYPHCRanchingWaterBuffalo) ||
-                     (tech == cTechYPHCEmpressDowager) || (tech == cTechYPHCChineseMonkMakeDisciple) ||
-                     (tech == cTechYPHCVillageShooty) || (tech == cTechHCAdmirality) ||
-                     (tech == cTechYPHCShipCastleWagons1) || (tech == cTechYPHCNativeLearning) ||
-                     (tech == cTechYPHCAtonementChinese) || (tech == cTechYPHCSpawnLivestock2) ||
-                     (tech == cTechYPHCGreatWall) || (tech == cTechYPHCShipShaolinMaster) ||
-                     (tech == cTechYPHCWokouChinese1) || (tech == cTechYPHCWokouChinese2) ||
-                     (tech == cTechYPHCWokouChinese3) || (tech == cTechYPHCSmoothRelations) ||
-                     (tech == cTechYPHCExtensiveFortifications) || (tech == cTechYPHCBannerReforms) ||
-                     (tech == cTechYPHCCommoditiesMarket) || (tech == cTechYPHCAdvancedMonastery) ||
-                     (tech == cTechYPHCSpawnRefugees2) || (tech == cTechYPHCBannerSchool) ||
-                     (tech == cTechYPHCMongolianScourge) || (tech == cTechYPHCVillagemasons) || 
-                     (tech == cTechYPHCArtilleryHitpointsChinese) || (tech == cTechYPHCArtilleryDamageChinese) ||  
-                     (tech == cTechYPHCConfusciousGift) || (tech == cTechYPHCAccupuncture) ||  
-                     (tech == cTechYPHCSpawnMigrants1) || (tech == cTechYPHCArtilleryCombatChinese) ||  
-                     (tech == cTechYPHCShipVillageWagon2) || (tech == cTechHCImprovedBuildings) ||
-                     (tech == cTechHCMercenaryLoyalty));
+                  exclude =
+                     // Age2.
+                     ((tech == cTechYPHCShipVillageWagon2) || (tech == cTechYPHCChineseMonkMakeDisciple) ||
+                     (tech == cTechYPHCBannerReforms) || (tech == cTechYPHCVillageShooty) ||
+                     (tech == cTechHCAdmirality) || (tech == cTechDEHCHireWhalingCrew1) ||
+                     (tech == cTechYPHCWokouChinese1) ||
+                     // Age3.
+                     (tech == cTechYPHCSpawnLivestock2) || (tech == cTechYPHCNativeTradeTax) ||
+                     (tech == cTechYPHCGreatWall) || (tech == cTechypHCConsulateRelations) ||
+                     (tech == cTechYPHCSpawnSaigaHerd) ||(tech == cTechHCMercenaryLoyalty) ||
+                     // Age4.
+                     (tech == cTechYPHCSpawnMigrants1) || (tech == cTechYPHCShipShaolinMaster) ||
+                     (tech == cTechYPHCWokouChinese2) || (tech == cTechYPHCWokouChinese3));
                   break;
                }
                case cCivIndians:
                {
-                  exclude = ((tech == cTechYPHCSacredFieldHealing) || (tech == cTechYPHCShipTigers1) ||
-                     (tech == cTechYPHCShipLions1) || (tech == cTechYPHCIndianMonkCombat) ||
-                     (tech == cTechYPHCFurTradeIndians) || (tech == cTechYPHCGrazing) ||
-                     (tech == cTechYPHCTheRaj) || (tech == cTechYPHCCalltoArms1) ||
-                     (tech == cTechYPHCBattlefieldConstruction) || (tech == cTechYPHCArmedFishermenIndians) ||
-                     (tech == cTechYPHCAdmiralityIndians) || (tech == cTechYPHCIndianMonkFrighten) ||
-                     (tech == cTechYPHCSepoyRebellion) || (tech == cTechYPHCWokouIndians1) ||
-                     (tech == cTechYPHCWokouIndians2) || (tech == cTechYPHCWokouIndians3Double) ||
-                     (tech == cTechYPHCShipFoodCrates2Indians) || (tech == cTechYPHCSmoothRelationsIndians) ||
-                     (tech == cTechYPHCConscriptSepoys) || (tech == cTechYPHCExtensiveFortifications) ||
-                     (tech == cTechYPHCBazaar) || (tech == cTechYPHCAdvancedMonasteryIndians) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechYPHCTheRaj) || (tech == cTechYPHCCalltoArms1) ||
+                     (tech == cTechYPHCBattlefieldConstruction) || (tech == cTechYPHCGrazing) ||
+                     (tech == cTechYPHCArmedFishermenIndians) || (tech == cTechYPHCAdmiralityIndians) ||
+                     (tech == cTechYPHCWokouIndians1) || (tech == cTechYPHCWokouIndians2) ||
+                     // Age3.
+                     (tech == cTechYPHCIndianMonkFrighten) || (tech == cTechYPHCNativeTradeTaxIndians) ||
+                     (tech == cTechypHCConsulateRelationsIndians) || (tech == cTechDEHCExportTradeIndians) ||
+                     (tech == cTechYPHCMercenaryLoyaltyIndians) || (tech == cTechYPHCWokouIndians3Double) ||
                      (tech == cTechYPHCShipWoodCrates3Indians) || (tech == cTechYPHCShipCoinCrates3Indians) ||
-                     (tech == cTechYPHCShipWoodCratesInf2Indians) || (tech == cTechYPHCFencingSchoolIndians) || 
-                     (tech == cTechYPHCRidingSchoolIndians) || (tech == cTechYPHCShipGroveWagonIndians2) || 
-                     (tech == cTechYPHCMercenaryLoyaltyIndians) || (tech == cTechYPHCExtensiveFortificationsIndians) ||
-					 (tech == cTechDEHCExportTradeIndians));
+                     // Age4.
+                     (tech == cTechYPHCSepoyRebellion)
+                     );
                   break;
                }
                case cCivJapanese:
                {
-                  exclude = ((tech == cTechYPHCJapaneseMonkCombat) || (tech == cTechYPHCShipMonitorLizard1) ||
-                     (tech == cTechYPHCShrineLearning) || (tech == cTechYPHCZenDiet) ||
-                     (tech == cTechYPHCArmedFishermenJapanese) || (tech == cTechHCAdmirality) ||
-                     (tech == cTechYPHCJapaneseMonkRangeAura) || (tech == cTechYPHCDojoRenpeikan) ||
-                     (tech == cTechYPHCDojoGenbukan) || (tech == cTechYPHCRedSealShip) ||
-                     (tech == cTechYPHCWokouJapanese1) || (tech == cTechYPHCWokouJapanese2) ||
-                     (tech == cTechYPHCWokouJapanese3) || (tech == cTechYPHCSmoothRelations) ||
-                     (tech == cTechYPHCExtensiveFortifications) || (tech == cTechYPHCExpandedMarket) ||
-                     (tech == cTechypHCShipFoodCrates2) || (tech == cTechypHCShipFoodCrates4) ||
-                     (tech == cTechYPHCAdvancedMonastery) || (tech == cTechHCMercenaryLoyalty));
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechYPHCZenDiet) || (tech == cTechYPHCArmedFishermenJapanese) ||
+                     (tech == cTechHCAdmirality) || (tech == cTechYPHCAtonementJapanese) ||
+                     (tech == cTechDEHCHireWhalingCrewJapanese) || (tech == cTechYPHCWokouJapanese1) ||
+                     // Age3.
+                     (tech == cTechYPHCJapaneseMonkRangeAura) || (tech == cTechYPHCSamuraiSpeed) ||
+                     (tech == cTechYPHCNativeTradeTax) || (tech == cTechypHCConsulateRelations) ||
+                     (tech == cTechYPHCPeacetimeFishing) || (tech == cTechHCMercenaryLoyalty) ||
+                     // Age4.
+                     (tech == cTechYPHCWokouJapanese2) || (tech == cTechYPHCWokouJapanese3) ||
+                     (tech == cTechYPHCRedSealShip) || (tech == cTechDEHCFortySevenRonin));
                   break;
                }
                // Definitive Edition.
                case cCivDEInca:
                {
-                  exclude = ((tech == cTechDEHCChiribayaDogs) || (tech == cTechDEHCShipIncaDogs1) ||
-                     (tech == cTechDEHCLlamaLifestyle) || (tech == cTechDEHCWarChiefInca1) ||
-                     (tech == cTechDEHCWarChiefInca2) || (tech == cTechDEHCQuipuKamayuks) ||
-                     (tech == cTechDEHCAmericanAlliesInca) || (tech == cTechHCXPWaterDance) ||
-                     (tech == cTechDEHCIncaWallsTeam) || (tech == cTechDEHCFloatingIslands) ||
-                     (tech == cTechDEHCCamayos) || (tech == cTechDEHCArmedFishermenInca) ||
-                     (tech == cTechDEHCTempleOfMamaKilla) || (tech == cTechDEHCCloudFortresses) ||
-                     (tech == cTechDEHCCloudWarriors) || (tech == cTechHCXPKinshipTies) ||
-                     (tech == cTechDEHCTupacRebellion) || (tech == cTechHCNativeTreaties) ||
-                     (tech == cTechDEHCExtensiveFortificationsInca) || (tech == cTechDEHCHeavyFortificationsInca) ||
-                     (tech == cTechDEHCChasquisMessengers) || (tech == cTechDEHCAutarky));
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechHCNativeTreaties) || (tech == cTechDEHCArmedFishermenInca) ||
+                     (tech == cTechDEHCChinchillas) ||
+                     // Age3.
+                     (tech == cTechDEHCTempleOfMamaKilla) || (tech == cTechDEHCCloudWarriors) ||
+                     (tech == cTechHCXPAgrarianWays) || (tech == cTechDEHCImperialUnity) ||
+                     (tech == cTechDEHCCloudFortresses) || (tech == cTechDEHCAutarky) ||
+                     // Age4.
+                     (tech == cTechDEHCChiribayaDogs) ||(tech == cTechDEHCWarChiefInca2) ||
+                     (tech == cTechHCXPKinshipTies) || (tech == cTechDEHCTupacRebellion) ||
+                     (tech == cTechDEHCHeavyFortificationsInca));
                   break;
                }
                case cCivDESwedish:
                {
-                  exclude = ((tech == cTechHCXPMasterSurgeons) || (tech == cTechDEHCExplorerSwedish) ||
-                     (tech == cTechHCShipBalloons) || (tech == cTechHCXPRanching) ||
-                     (tech == cTechDEHCOxenstiernaReforms) || (tech == cTechDEHCRoyalDecreeSwedish) ||
-                     (tech == cTechHCXPAssassins) || (tech == cTechHCAdmirality) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechDEHCEngelsbergIronworks) || (tech == cTechHCNativeTreaties) ||
+                     (tech == cTechDEHCRoyalDecreeSwedish) || (tech == cTechHCXPAssassins) || 
+                     (tech == cTechHCAdmirality) || (tech == cTechDEHCHireWhalingCrew1) ||
                      (tech == cTechDEHCTheaters) || (tech == cTechDEHCHakkapelitMarch) ||
-                     (tech == cTechDEHCDalecarlianRebellion) ||
-                     (tech == cTechHCUnlockFort) || (tech == cTechHCXPUnlockFort2) || // Exclude these Forts so we always get Kalmar.
-                     (tech == cTechDEHCExtensiveFortificationsEuropean) || (tech == cTechHCHeavyFortifications) ||
-                     (tech == cTechHCFrontierDefenses2) || (tech == cTechHCMercenaryLoyalty));
+                     // Age3.
+                     (tech == cTechDEHCDalecarlianRebellion) || (tech == cTechHCShipGrenadiers1) ||
+                     (tech == cTechHCUnlockFort) || (tech == cTechHCMercenaryLoyalty) || // Exclude these Forts so we always get Kalmar.
+                     (tech == cTechDEHCHandMortar) || (tech == cTechDEHCSamiAllies1) ||
+                     (tech == cTechDEHCCaseShot) ||
+                     // Age4.
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechHCShipPikemen5) ||
+                     (tech == cTechHCHeavyFortifications) || (tech == cTechHCXPUnlockFort2) || 
+                     (tech == cTechDEHCGermanMercenaryContracts) || (tech == cTechDEHCArchipelagoFleet) ||
+                     (tech == cTechDEHCSoldierTorps) || (tech == cTechDEHCNorthernForests));
                   break;
                }
                case cCivDEAmericans:
                {
-                  exclude = ((tech == cTechDEHCImmigrantsFrench) || (tech == cTechDEHCImmigrantsGerman) ||
-                     (tech == cTechDEHCAdvancedSaloon) || (tech == cTechHCXPRanching) ||
-                     (tech == cTechHCStockyards) || (tech == cTechDEHCGeneralAmericans) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechDEHCImmigrantsScottish) || (tech == cTechDEHCGeneralAmericans) ||
                      (tech == cTechHCNativeTreaties) || (tech == cTechHCXPAgents) ||
-                     (tech == cTechDEHCFedGeneralAssembly) || (tech == cTechHCAdmirality) ||
-                     (tech == cTechDEHCImmigrantsBritish) || (tech == cTechDEHCKosciuszkoFortifications) ||
-                     (tech == cTechHCXPDanceHall) || (tech == cTechHCHeavyFortificationsUS) ||
-                     (tech == cTechHCFrontierDefenses2) || (tech == cTechDEHCPoker) ||
-                     (tech == cTechHCSilversmith) || (tech == cTechHCShipMortars2) ||
-                     (tech == cTechHCShipMortars1) || (tech == cTechHCAdvancedArtillery) ||
-                     (tech == cTechDEHCShipHomesteadWagons1));
+                     (tech == cTechHCAdmirality) || (tech == cTechDEHCHireWhalingCrew1) ||
+                     // Age3.
+                     (tech == cTechDEHCUSMarines) || (tech == cTechDEHCHireWhalingCrew2) ||
+                     // Age4.
+                     (tech == cTechDEHCImmigrantsBritish) || (tech == cTechDEHCMissouriRiverExpeditions) ||
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechDEHCShipQuakerGunsTeam) ||
+                     (tech == cTechDEHCIndianFriendship) || (tech == cTechHCHeavyFortificationsUS) ||
+                     (tech == cTechDEHCKosciuszkoFortifications) || (tech == cTechDEHCMinutemenCompanies) ||
+                     (tech == cTechDEHCPoker) || (tech == cTechDEHCLegionWashington));
                   break;
                }
                case cCivDEHausa:
                {
-                  exclude = ((tech == cTechDEHCKilishiJerky) || (tech == cTechDEHCEmirKatsina) ||
-                     (tech == cTechDEHCKingslayer) || (tech == cTechDEHCMoroccanLeather) ||
-                     (tech == cTechDEHCCharity) || (tech == cTechDEHCDraftOxen) ||
-                     (tech == cTechDEHCTsetseSabotage) || (tech == cTechDEHCKatsinaFortifications) ||
+                  exclude = 
+                     // Age1.
+                     ((tech == cTechDEHCShipVillagers1Repeat) ||
+                     // Age2.
+                     (tech == cTechDEHCZazzauCavalry) || (tech == cTechDEHCTsetseSabotage) ||
+                     (tech == cTechDEHCTimbuktu) || (tech == cTechDEHCKatsinaFortifications) ||
+                     (tech == cTechDEHCMassLeviesAfrican) || (tech == cTechDEHCShipGriots1) ||
+                     // Age3.
+                     (tech == cTechDEHCBerberNomads) ||(tech == cTechDEHCShipVillagersGriots) ||
                      (tech == cTechDEHCMassinaMadrasahs) || (tech == cTechDEHCGatekeepers) ||
-                     (tech == cTechDEHCMaguzawa) || (tech == cTechDEHCHabbanaya) ||
+                     (tech == cTechDEHCMaguzawa) || (tech == cTechDEHCOutlawsHausa) ||
+                     // Age4.
+                     (tech == cTechDEHCHabbanaya) || (tech == cTechDEHCFulaniInvasion) ||
+                     (tech == cTechDEHCSokotoChronicle) || (tech == cTechDEHCKororofaConfederacy) ||
                      (tech == cTechDEHCDodoCult) || (tech == cTechHCNativeTreaties) ||
-                     (tech == cTechDEHCShipGriots2) || (tech == cTechDEHCAncientKanoWalls) ||
-                     (tech == cTechDEHCBerberNomads) || (tech == cTechDEHCOromoMigrations) ||
-                     (tech == cTechDEHCExtensiveFortificationsHausa) || 
-                     (tech == cTechDEHCShipVillagers1Repeat) ||(tech == cTechDEHCKororofaConfederacy));
+                     (tech == cTechDEHCShipGriots2) || (tech == cTechDEHCHeavyFortificationsAfrican) ||
+                     (tech == cTechDEHCAncientKanoWalls));
                   break;
                }
                case cCivDEEthiopians:
                {
-                  exclude = ((tech == cTechDEHCDejazmach) || (tech == cTechDEHCCoffeeBerries) ||
-                     (tech == cTechDEHCBushburning) || (tech == cTechDEHCCharity) ||
-                     (tech == cTechDEHCShipAbuns1) || (tech == cTechDEHCShipAbuns2) ||
-                     (tech == cTechDEHCDraftOxen) || (tech == cTechDEHCBalambaras) ||
-                     (tech == cTechDEHCTigrayMekonnen) || (tech == cTechDEHCLandSea) ||
-                     (tech == cTechDEHCEraChaos) || (tech == cTechDEHCEraPrinces) ||
-                     (tech == cTechDEHCBeekeepers)|| (tech == cTechDEHCMassLeviesAfrican) ||
-                     (tech == cTechDEHCFasterTrainingUnitsAfrican) || 
-                     (tech == cTechDEHCExtensiveFortificationsEthiopian) || (tech == cTechHCNativeTreaties));
+                  exclude =
+                     // Age2. 
+                     ((tech == cTechDEHCMassLeviesAfrican) ||
+                     // Age3.
+                     (tech == cTechDEHCBalambaras) || (tech == cTechDEHCLandSea) ||
+                     // Age4.
+                     (tech == cTechDEHCEraChaos) || (tech == cTechDEHCGeez) ||
+                     (tech == cTechHCNativeTreaties) || (tech == cTechDEHCHeavyFortificationsAfrican));
                   break;
                }
                case cCivDEMexicans:
                {
-                  exclude = ((tech == cTechHCShipBalloons) || (tech == cTechDEHCGeneralMexicans) ||
-                     (tech == cTechDEHCBanderasMonumentales) || (tech == cTechDEHCRancheros) ||
-                     (tech == cTechDEHCIndependenceMovements) || (tech == cTechDEHCChipotles) ||
-                     (tech == cTechDEHCAmbuscade) || (tech == cTechDEHCPlanTacubaya) ||
-                     (tech == cTechHCNativeTreaties) || (tech == cTechDEHCPresidios) ||
-                     (tech == cTechDEHCRoyalDecreeMexican) || (tech == cTechDEHCSevenLaws) ||
-                     (tech == cTechHCAdmirality) || (tech == cTechDEHCLeatherSoldiers) ||
-                     (tech == cTechDEHCPlanCasaMata) || (tech == cTechDEHCPlanTuxtepec) ||
-                     (tech == cTechHCXPAssassins) || (tech == cTechDEHCNinosHeroes) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechDEHCChipotles) || (tech == cTechDEHCObservers) ||
+                     (tech == cTechDEHCPlanTacubaya) || (tech == cTechHCNativeTreaties) ||
+                     (tech == cTechDEHCPresidios) || (tech == cTechDEHCRoyalDecreeMexican) ||
+                     (tech == cTechHCAdmirality) ||
+                     // Age3.
+                     (tech == cTechDEHCLeatherSoldiers) || (tech == cTechDEHCPlanCasaMata) ||
+                     (tech == cTechDEHCPlanTuxtepec) ||(tech == cTechHCXPAssassins) ||
+                     (tech == cTechDEHCNinosHeroes) || (tech == cTechDEHCMexicanStandoff) ||
+                     // Age4.
+                     (tech == cTechDEHCSanMarcosFair) || (tech == cTechHCXPAdvancedBalloon) ||
                      (tech == cTechDEHCRefurbishedFirearms) || (tech == cTechDEHCManOfDestiny) ||
                      (tech == cTechDEHCPlanVeracruz) || (tech == cTechDEHCPlanAyutla) ||
                      (tech == cTechDEHCPlanMiramare) || (tech == cTechDEHCCharreada) ||
-                     (tech == cTechDEHCHidalgoLand) || (tech == cTechDEHCCampecheFortifications) ||
-                     (tech == cTechDEHCCantinas) || (tech == cTechDEHCBarbacoa) ||
-                     (tech == cTechHCAdvancedArtillery) ||
-                     (tech == cTechHCShipSettlers2) || (tech == cTechHCHeavyFortificationsUS) ||
-                     (tech == cTechHCFrontierDefenses2) || (tech == cTechHCColonialEstancias));
+                     (tech == cTechDEHCIndianFriendshipMexican) || (tech == cTechDEHCHidalgoLand) ||
+                     (tech == cTechHCHeavyFortificationsUS) || (tech == cTechDEHCCampecheFortifications) ||
+                     (tech == cTechDEHCHabaneroPeppers));
                   break;
                }
                case cCivDEMaltese:
                {
-                  exclude = ((tech == cTechDEHCExplorerMaltese) || (tech == cTechHCShipBalloons) ||
-                     (tech == cTechHCXPSublimePorte) || (tech == cTechDEHCAuberges) ||
-                     (tech == cTechHCStockyards) || (tech == cTechDEHCChipotles) ||
-                     (tech == cTechDEHCAmbuscade) || (tech == cTechDEHCWignacourtConstructions) ||
-                     (tech == cTechDEHCTripToJerusalem) || (tech == cTechDEHCDepotWagons) ||
-                     (tech == cTechDEHCEarlyFort) || (tech == cTechDEHCPapalDecreeDissolveTemplars) ||
-                     (tech == cTechDEHCWallGuns) || (tech == cTechDEHCGreekFire) ||
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechDEHCTripToJerusalem) || (tech == cTechDEHCKnightsBodrum) ||
+                     (tech == cTechDEHCPapalDecreeDissolveTemplars) || (tech == cTechDEHCHospitality) ||
+                     (tech == cTechDEHCEarlyFort) || (tech == cTechDEHCDepotWagons) ||
                      (tech == cTechHCAdmirality) || (tech == cTechDEHCTheaters) ||
-                     (tech == cTechHCAdvancedArtillery) || (tech == cTechHCXPAssassins) ||
-                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechHCHeavyFortifications) ||
-                     (tech == cTechDEHCExtensiveFortificationsEuropean) || (tech == cTechDEHCKnightsMalta));
+                     // Age3.
+                     (tech == cTechDEHCKnightsRhodes) || (tech == cTechHCXPShipPetards1) ||
+                     (tech == cTechHCXPAssassins) || (tech == cTechHCMercenaryLoyalty) ||
+                     (tech == cTechDEHCWallGuns) || (tech == cTechDEHCFireTowers) ||
+                     // Age4.
+                     (tech == cTechHCShipPikemen3Spanish) || (tech == cTechHCShipPikemen5) ||
+                     (tech == cTechHCShipCrossbowmen5) || (tech == cTechHCShipCrossbowmen3) ||
+                     (tech == cTechDEHCFlintlockRockets) || (tech == cTechHCHeavyFortifications) ||
+                     (tech == cTechDEHCKnightsMalta) || (tech == cTechHCXPAdvancedBalloon));
                   break;
                }
                case cCivDEItalians:
                {
-                  exclude = ((tech == cTechDEHCExplorerItalian) || (tech == cTechHCShipBalloons) ||
-                     (tech == cTechHCXPRanching) || (tech == cTechHCStockyards) ||
-                     (tech == cTechHCNativeTreaties) || (tech == cTechDEHCExtensiveFortificationsEuropean) ||
-                     (tech == cTechDEHCRoyalDecreeItalians) || (tech == cTechHCAdmirality) ||
-                     (tech == cTechDEHCTheaters) || (tech == cTechHCAdvancedArtillery) ||
-                     (tech == cTechDEHCVenetianArsenal) || (tech == cTechHCXPAssassins) ||
+                  exclude =
+                     // Age2. 
+                     ((tech == cTechDEHCUffizi) || (tech == cTechHCNativeTreaties) ||
+                     (tech == cTechDEHCRoyalDecreeItalians) || (tech == cTechDEHCImprovedGalleassAbilities) ||
+                     (tech == cTechHCAdmirality) || (tech == cTechDEHCTheaters) ||
+                     (tech == cTechDEHCVenetianArsenal) ||
+                     // Age3.
+                     (tech == cTechDEHCGondolas) || (tech == cTechDEHCHandMortar) ||
+                     (tech == cTechHCXPAssassins) || (tech == cTechHCMercenaryLoyalty) ||
+                     (tech == cTechDEHCPapalArsenal) || (tech == cTechDEHCRoundelAttack) ||
+                     (tech == cTechDEHCAdvancedLombard) || (tech == cTechDEHCFreemasonry) ||
+                     (tech == cTechHCShipGrenadiers1) || 
+                     // Age4.
+                     (tech == cTechHCHeavyFortifications) || (tech == cTechDEHCUsury) ||
+                     (tech == cTechHCXPAdvancedBalloon));
+                  break;
+               }
+               case cCivDEDanish:
+               {
+                  exclude =
+                     // Age2.
+                     ((tech == cTechDEHCTychosObservatory) || (tech == cTechHCShipSettlers2) ||
+                     (tech == cTechDEHCLockbows) || (tech == cTechHCXPAgents) ||
+                     (tech == cTechDEHCTheaters) || (tech == cTechHCAdmirality) ||
+                     (tech == cTechDEHCHireWhalingCrew1) || (tech == cTechHCNativeTreaties) ||
+                     (tech == cTechDEHCRoyalDecreeDanish) ||
+                     // Age3.
+                     (tech == cTechDEHCBornholmMarines) || (tech == cTechDEHCHandMortar) ||
+                     (tech == cTechHCMercenaryLoyalty) || (tech == cTechDEHCHireWhalingCrew2) ||
+                     // Age4.
+                     (tech == cTechHCXPAdvancedBalloon) || (tech == cTechDEHCSchumacherRockets) ||
+                     (tech == cTechDEHCRoyalGuardsDanish) || (tech == cTechHCHeavyFortifications) ||
+                     (tech == cTechHCShipPikemen3Spanish) || (tech == cTechHCShipCrossbowmen5));
+                  break;
+               }
+               case cCivDEPolish:
+               {
+                  exclude = 
+                     // Age2.
+                     ((tech == cTechDEHCRidersApocalypse) || (tech == cTechDEHCRoyalDecreePolish) ||
+                     (tech == cTechHCAdmirality) ||
+                     // Age3.
+                     (tech == cTechHCXPAssassins) || (tech == cTechHCMercenaryLoyalty) ||
+                     // Age4.
                      (tech == cTechHCXPAdvancedBalloon) || (tech == cTechHCHeavyFortifications) ||
-                     (tech == cTechDEHCPapalArsenal) || (tech == cTechDEHCUsury) ||
-                     (tech == cTechDEHCUffizi));
+                     (tech == cTechDEHCAdvancedSejm) || (tech == cTechDEHCScaleSettlers2) ||
+                     (tech == cTechDEHCShipSaltMineWagonPolish));
                   break;
                }
                default: // Fallback, just in case we don't have anything specific to exclude.
                {
+                  aiEchoWarning("Running deck building logic but the civ isn't specifically handled.");
                   exclude = false;
                   break;
                }
             }
+
+            if (exclude == true)
+            {
+               debugHCCards("Excluded " + kbGetTechName(tech) + " manually.");
+            }
             
             if (exclude == false)
             {
-               // We don't want herdables (even African cattle) nor healers (allow Warrior Priests) nor Spies 
-               // nor Trading Post Wagons (when not an upgrade) nor Covered Wagons nor Petards, nor Dojos.
-               if ((kbProtoUnitIsType(cMyID, unit, cUnitTypeHerdable) == true) ||
-                   ((kbProtoUnitIsType(cMyID, unit, cUnitTypeAbstractHealer) == true) &&
-                     ((cMyCiv != cCivXPAztec) || (unit != cUnitTypexpMedicineManAztec))) ||
-                   (unit == cUnitTypexpSpy) || (unit == cUnitTypeTradingPostTravois) ||
-                   (((currentCardFlags & cHCCardFlagUnitUpgrade) == 0) &&
-                     ((unit == cUnitTypeypTradingPostWagon) || (unit == cUnitTypedeTradingPostWagon))) ||
-                   ((unit == cUnitTypeCoveredWagon) && (((currentCardFlags & cHCCardFlagTeam) == 0))) ||
-                   (unit == cUnitTypexpPetard) || (unit == cUnitTypexpPetardNitro) ||
-                   (unit == cUnitTypeYPDojoWagon))
+               // We don't want herdables nor healers (allow Warrior Priests) nor Spies
+               // nor Trading Post Wagons (when not an upgrade) nor nor Petards, nor Dojos.
+               if ((kbProtoUnitIsType(cMyID, unit, cUnitTypeHerdable) == true && civIsAfrican() == false) ||
+                  (kbProtoUnitIsType(cMyID, unit, cUnitTypeAbstractHealer) == true && unit != cUnitTypexpMedicineManAztec) ||
+                  (unit == cUnitTypexpSpy) || (unit == cUnitTypedeSpyOttoman) ||
+                  (((currentCardFlags & cHCCardFlagUnitUpgrade) == 0) && (unit == cUnitTypeypTradingPostWagon ||
+                  unit == cUnitTypedeTradingPostWagon) || (unit == cUnitTypeTradingPostTravois)) ||
+                  (unit == cUnitTypexpPetard) || (unit == cUnitTypexpPetardNitro) || (unit == cUnitTypeYPDojoWagon))
                {
                   exclude = true;
+                  debugHCCards("Excluded " + kbGetTechName(tech) + " because it sends a unit we don't want.");
                }
             }
             
@@ -542,49 +609,53 @@ highFrequency // Run every frame until it's disabled.
                if ((gHaveWaterSpawnFlag == false) && (unit >= 0) && ((currentCardFlags & cHCCardFlagWater) == cHCCardFlagWater))
                {
                   exclude = true;
+                  debugHCCards("Excluded " + kbGetTechName(tech) + " because it's naval and we have no naval spawn flag.");
                }
             }
             
             if (exclude == false)
             {
-               // It makes no sense to send Villagers / resource crates / trickles / Factories / Banks / gathering upgrades
+               // It makes no sense to send Villagers / resource crates / trickles / Banks / gathering upgrades
                // when we're starting with such high resources.
                if (((startingResources == cGameStartingResourcesInfinite) || (startingResources == cGameStartingResourcesUltra)) &&
-                   (((currentCardFlags & cHCCardFlagVillager) == cHCCardFlagVillager) ||
-                   ((currentCardFlags & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) ||
-                   ((currentCardFlags & cHCCardFlagTrickleGold) == cHCCardFlagTrickleGold) ||
-                   ((currentCardFlags & cHCCardFlagTrickleWood) == cHCCardFlagTrickleWood) ||
-                   ((currentCardFlags & cHCCardFlagTrickleFood) == cHCCardFlagTrickleFood) ||
-                   ((currentCardFlags & cHCCardFlagGatherRate) == cHCCardFlagGatherRate) ||
-                   (kbTechAffectsUnit(tech, cUnitTypeAbstractVillager) == true) ||
-                   (unit == cUnitTypeFactoryWagon) ||
-                   (unit == cUnitTypeBankWagon)))
+                  (((currentCardFlags & cHCCardFlagVillager) == cHCCardFlagVillager) ||
+                  ((currentCardFlags & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) ||
+                  ((currentCardFlags & cHCCardFlagTrickleGold) == cHCCardFlagTrickleGold) ||
+                  ((currentCardFlags & cHCCardFlagTrickleWood) == cHCCardFlagTrickleWood) ||
+                  ((currentCardFlags & cHCCardFlagTrickleFood) == cHCCardFlagTrickleFood) ||
+                  ((currentCardFlags & cHCCardFlagGatherRate) == cHCCardFlagGatherRate) ||
+                  (kbTechAffectsUnit(tech, cUnitTypeAbstractVillager) == true) ||
+                  (kbTechAffectsUnit(tech, cUnitTypeAbstractFishingBoat) == true) ||
+                  (unit == cUnitTypeBankWagon)))
                {
                   exclude = true;
+                  debugHCCards("Excluded " + kbGetTechName(tech) + " because we're on high starting resources and this is eco.");
                }
             }
             
             if ((cMyCiv != cCivJapanese) && (cMyCiv != cCivXPIroquois) && (exclude == false))
             {
                if (((currentCardFlags & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) &&
-                   ((currentCardFlags & cHCCardFlagTeam) == 0) &&
-                   // Some resource crate cards are special and deliver fewer resources, don't exclude those.
-                   (tech != cTechDEHCPalaceAmina) &&
-                   (tech != cTechDEHCFasilidesCastle) &&
-                   (tech != cTechDEHCSeasonalLaborTeam) &&
-                   (tech != cTechDEHCMexicanMint) &&
-                   (tech != cTechHCXPSpanishGold) &&
-                   (tech != cTechDEHCUSExpedition) && (tech != cTechDEHCLumberMills))
+                  ((currentCardFlags & cHCCardFlagTeam) == 0) &&
+                  // Some resource crate cards are special and deliver fewer resources, don't exclude those.
+                  (tech != cTechDEHCPalaceAmina) &&
+                  (tech != cTechDEHCFasilidesCastle) &&
+                  (tech != cTechDEHCSeasonalLaborTeam) &&
+                  (tech != cTechDEHCMexicanMint) &&
+                  (tech != cTechHCXPSpanishGold) &&
+                  (tech != cTechDEHCUSExpedition) &&
+                  (tech != cTechDEHCLumberMills))
                {
-                  // Don't bother with the weaker (600) Commerce Age resource crate cards. 
+                  // Don't bother with the weaker (600) Commerce Age resource crate cards.
                   // This also excludes Exploration crates but we didn't want those anyway.
                   crateResourceValue = aiHCCardsGetCardValuePerResource(i, cResourceWood) +
-                                       aiHCCardsGetCardValuePerResource(i, cResourceFood) +
-                                       aiHCCardsGetCardValuePerResource(i, cResourceGold) +
-                                       aiHCCardsGetCardValuePerResource(i, cResourceInfluence);
-                  if (crateResourceValue < 700)
+                     aiHCCardsGetCardValuePerResource(i, cResourceFood) +
+                     aiHCCardsGetCardValuePerResource(i, cResourceGold) +
+                     aiHCCardsGetCardValuePerResource(i, cResourceInfluence);
+                  if (crateResourceValue < (cMyCiv == cCivIndians ? 800 : 700)) // Account for the free Villager bumping the value.
                   {
                      exclude = true;
+                     debugHCCards("Excluded " + kbGetTechName(tech) + " because it's a crate that sends too little.");
                   }
                }
             }
@@ -595,6 +666,13 @@ highFrequency // Run every frame until it's disabled.
                if ((unit == cUnitTypeFortWagon) && (cvOkToBuildForts == false))
                {
                   exclude = true;
+                  debugHCCards("Excluded " + kbGetTechName(tech) + " because it sends a Fort and we're not allowed those via cv.");
+               }
+               if ((btOffenseDefense >= 0.0) &&
+                  (tech == cTechDEHCExtensiveFortificationsEuropean))
+               {
+                  exclude = true;
+                  debugHCCards("Excluded " + kbGetTechName(tech) + " because our btOffenseDefense is offense orientated.");
                }
             }
             
@@ -602,15 +680,32 @@ highFrequency // Run every frame until it's disabled.
             {
                // Infinite cards in age 1 are just very bad to have.
                if ((cardAgePreReq == cAge1) && (cardSendCount < 0) && (tech != cTechDEHCShipVillagersAbunRepeat) &&
-                   (tech != cTechDEHCShipVillagers1Repeat)) // Hausa and Ethiopians have age 1 Villager cards on infinite.
+                  (tech != cTechDEHCShipVillagers1Repeat)) // Hausa and Ethiopians have age 1 Villager cards on infinite.
                {
                   exclude = true;
+                  debugHCCards("Excluded " + kbGetTechName(tech) + " because it's an infinite card in Exploration.");
                }
+            }
+
+            if (exclude == false)
+            {
+               // Yes this also buffs native sites, but we don't care so much about those.
+               if (gNumberTradeRoutes == 0 && ((tech == cTechDEHCIndianTradeEthiopia) || (tech == cTechHCAdvancedTradingPost) ||
+                  (tech == cTechDEHCAdvancedTambos)))
+               {
+                  exclude = true;
+                  debugHCCards("Excluded " + kbGetTechName(tech) + " because it buffs trade routes of which this map has none.");
+               }
+            }
+
+            if (exclude == false && unit == cUnitTypeCoveredWagon && cardAgePreReq == cAge4)
+            {
+               exclude = true;
+               debugHCCards("Excluded " + kbGetTechName(tech) + " because it ships Covered Wagons in Industrial which we don't like.");
             }
             
             if (exclude == true) // Clearly this card is very bad!
             {
-               debugHCCards("We're excluding this card from our deck: " + kbGetTechName(tech));
                xsArraySetInt(cardStates, i, cCardStateUnavailable);
                numCardsProcessed++;
                continue;
@@ -619,48 +714,24 @@ highFrequency // Run every frame until it's disabled.
             //=============
             // We actually want this card!
             // We only need to calculate a priority for upgrades and crates, units are prioritized based on value calculations.
-            // All upgrades/crates start out on priority 3 and can be increased by either being in the premade decks or through RNG.
+            // All upgrades/crates start out on priority 3 and can be increased by RNG.
             //=============
             
-            cardPriority = 0;
-            
-            // If currentCardFlags == 0 it must be an effect we don't recognize -> assume it's an upgrade.
-            // Some upgrades are still not recognized by this, hardcode these.
-            if ((((currentCardFlags & cHCCardFlagUnitUpgrade) == cHCCardFlagUnitUpgrade) || (currentCardFlags == 0)) ||
-                ((currentCardFlags & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) ||
-                 (tech == cTechHCAdvancedArsenalGerman) || (tech == cTechDEHCSpringfieldArmory))
-            {
-               cardPriority = 3;
-            }
-            
-            // Raise priority of cards inside the premade decks.
-            if (premadeDeckID >= 0)
-            { 
-               for (premadeCardID = 0; < numCardsPremadeDeck)
-               {
-                  if (xsArrayGetInt(premadeDeckTechIDs, premadeCardID) == tech)
-                  {
-                     cardPriority++; // +1 Boost for cards inside premade decks.
-                  }
-               }
-            }
-            
             // Randomly give a boost between 0 and 3!!!!!!!!!!!!!!!!!!!!!
-            cardPriority += aiRandInt(4); 
+            cardPriority = 0 + aiRandInt(4);
             
             // Now based on btBiasNative we adjust the prio of some cards. Only bump cards that aren't in the Exploration Age.
             if ((tech == cTechHCXPBloodBrothers) || (tech == cTechHCXPBloodBrothersGerman) ||
-                (tech == cTechHCNativeWarriors) || (tech == cTechHCNativeWarriorsGerman) ||
-                (tech == cTechHCWildernessWarfare) || (tech == cTechHCNativeCombat) ||
-                (tech == cTechYPHCNativeTradeTax) || (tech == cTechYPHCNativeTradeTaxIndians) ||
-                (tech == cTechYPHCNativeLearning) || (tech == cTechYPHCNativeLearningIndians) ||
-                (tech == cTechYPHCNativeDamage) || (tech == cTechYPHCNativeDamageIndians) ||
-                (tech == cTechYPHCNativeHitpoints) || (tech == cTechYPHCNativeHitpointsIndians) ||
-                (tech == cTechYPHCNativeIncorporation) || (tech == cTechYPHCNativeIncorporationIndians) ||
-                (tech == cTechHCXPBlackArrow) || (tech == cTechHCNativeChampionsDutchTeam) ||
-                (tech == cTechYPHCNativeIncorporation) || (tech == cTechYPHCNativeIncorporationIndians) ||
-                (tech == cTechDEHCIndianFriendshipMexican) || (tech == cTechDEHCShotgunMessengers) ||
-                (tech == cTechDEHCSahelianKingdoms))
+               (tech == cTechHCNativeWarriors) || (tech == cTechHCNativeWarriorsGerman) ||
+               (tech == cTechHCWildernessWarfare) || (tech == cTechHCNativeCombat) ||
+               (tech == cTechYPHCNativeTradeTax) || (tech == cTechYPHCNativeTradeTaxIndians) ||
+               (tech == cTechYPHCNativeLearning) || (tech == cTechYPHCNativeLearningIndians) ||
+               (tech == cTechYPHCNativeDamage) || (tech == cTechYPHCNativeDamageIndians) ||
+               (tech == cTechYPHCNativeHitpoints) || (tech == cTechYPHCNativeHitpointsIndians) ||
+               (tech == cTechYPHCNativeIncorporation) || (tech == cTechYPHCNativeIncorporationIndians) ||
+               (tech == cTechHCXPBlackArrow) || (tech == cTechHCNativeChampionsDutchTeam) ||
+               (tech == cTechDEHCShotgunMessengers) || (tech == cTechDEHCSahelianKingdoms) ||
+               (tech == cTechHCXPWarHutTrainingIroquois) || (tech == cTechDEHCLoyalWarriors))
             {
                // Raise priority of native related cards when we have a native bias otherwise reduce it.
                if (btBiasNative >= 0.5)
@@ -679,7 +750,7 @@ highFrequency // Run every frame until it's disabled.
             
             // Now based on btBiasTrade we adjust the prio of some cards. We can bump specific Exploration Age cards here.
             if ((tech == cTechDEHCIndianTradeEthiopia) || (tech == cTechHCAdvancedTradingPost) ||
-                (tech == cTechDEHCAdvancedTambos))
+               (tech == cTechDEHCAdvancedTambos))
             {
                // Raise priority of trade related cards when we have a trade bias otherwise reduce it.
                if (btBiasTrade >= 0.5)
@@ -690,128 +761,32 @@ highFrequency // Run every frame until it's disabled.
                {
                   cardPriority--;
                }
-               if (gNumberTradeRoutes == 0) // Don't ever pick it.
+            }
+
+            if (tech == cTechDEHCExtensiveFortificationsEuropean)
+            {
+               if (btOffenseDefense <= 0.5)
                {
-                  cardPriority = 0;
+                  cardPriority += aiRandInt(3);
                }
             }
-          
-            // Make sure you pick those cards
-            if ((cDifficultyCurrent >= cDifficultyHard) &&
-            ((tech == cTechHCMusketeerGrenadierDamageBritish) || (tech == cTechHCCavalryDamageBritish) ||
-            (tech == cTechHCHandInfantryHitpointsSpanish) || (tech == cTechYPHCHanAntiCavalryBonus) ||
-            (tech == cTechDEHCHeavyInfHitpointsOttoman) || (tech == cTechHCLightArtilleryHitpointsOttoman) ||            
-            (tech == cTechHCJanissaryCombatOttoman) || (tech == cTechHCXPGreatHunter) || 
-            (tech == cTechHCXPCavalryCombatSioux) || (tech == cTechDEHCAkicita) ||
-            (tech == cTechYPHCWesternReforms) || (tech == cTechHCInfantryCombatDutch) ||
-            (tech == cTechHCCavalryCombatDutch) || (tech == cTechDEHCChewaWarriors) ||
-            (tech == cTechYPHCShipBerryWagon2) || (tech == cTechYPHCForeignLogging) || 
-            (tech == cTechYPHCCamelDamageIndians) || (tech == cTechYPHCEastIndiaCompany) ||
-            (tech == cTechHCXPKnightCombat) || (tech == cTechHCXPCoyoteCombat) ||
-            (tech == cTechDEHCCurare) || (tech == cTechDEHCRoadBuilding) ||            
-            (tech == cTechHCXPTempleXolotl) || (tech == cTechHCCavalryCombatFrench) ||
-            (tech == cTechDEHCLongRifles) || (tech == cTechDEHCRollingArtillery)))
             
+            // We really like these upgrades, but don't force get them.
+            if ((cDifficultyCurrent >= cDifficultyHard) &&
+               ((tech == cTechHCAdvancedArsenal) || (tech == cTechHCAdvancedArsenalGerman) ||
+               (tech == cTechDEHCMilaneseArsenal) || (tech == cTechDEHCSpringfieldArmory) ||
+               (tech == cTechHCXPNewWaysIroquois) || (tech == cTechHCXPNewWaysSioux)))
+            {
+               cardPriority += aiRandInt(4);
+            }
+
+            // We REALLY like these upgrades, force get them.
+            if (cDifficultyCurrent >= cDifficultyHard && isImportantUpgradeCard(tech) == true)
             {
                cardPriority += 100;
             }
-
-            // Raise priority of very important cards.
-            if ((cDifficultyCurrent >= cDifficultyModerate) &&
-               ((tech == cTechHCXPKnightHitpoints) || (tech == cTechHCXPKnightDamage) ||
-               (tech == cTechDEHCFodioTactics) || (tech == cTechDEHCEarlyLifidi) || 
-               (tech == cTechDEHCShipDesertWarriors) ||(tech == cTechDEHCShipInfluence2) || 
-               (tech == cTechDEHCShipInfluence3) ||  (tech == cTechDEHCHuankaSupport) || 
-               (tech == cTechDEHCChichaBrewing) || (tech == cTechDEHCMeleeInfCombatInca) || 
-               (tech == cTechDEHCRangedInfHitpointsInca) || (tech == cTechHCXPShipWarHutTravois1) || 
-               (tech == cTechDEHCChiribayaDogs) ||          
-               (tech == cTechHCXPGreatTempleHuitzilopochtli) || (tech == cTechHCMusketeerGrenadierHitpointsBritishTeam) || 
-               (tech == cTechHCCavalryHitpointsBritish) || (tech == cTechDEHCRangers) ||
-               (tech == cTechHCXPInfantryDamageIroquois) || (tech == cTechHCXPConservativeTactics) ||
-               (tech == cTechHCXPCavalryHitpointsIroquois) || (tech == cTechHCXPCavalryDamageIroquois) ||
-               (tech == cTechHCXPInfantryCombatIroquois) || (tech == cTechDEHCSiegeConstruction) ||
-               (tech == cTechYPHCStandardArmyHitpoints) || (tech == cTechYPHCForbiddenArmyArmor) ||
-               (tech == cTechDEHCHandCavalryHitpointsHausa) || (tech == cTechDEHCSahelianKingdoms) ||
-               (tech == cTechDEHCFulaniArcherCombat) || (tech == cTechDEHCCounterCavalry) || 
-               (tech == cTechypHCConsulateRelations) || (tech == cTechYPHCTerritorialArmyCombat) ||
-               (tech == cTechYPHCSpawnSaigaHerd) || (tech == cTechHCMercsManchu) ||
-               (tech == cTechHCInfantryHitpointsDutchTeam) ||  (tech == cTechHCInfantryDamageDutch) ||              
-               (tech == cTechYPHCManchuCombat) || (tech == cTechHCXPCoyoteCombat) ||
-               (tech == cTechDEHCZebenyas) || (tech == cTechDEHCTigrayMekonnen) ||
-               (tech == cTechDEHCJesuitInfluence) || (tech == cTechHCWildernessWarfare) ||
-               (tech == cTechHCRangedInfantryHitpointsFrench) || (tech == cTechHCRangedInfantryDamageFrenchTeam) ||
-               (tech == cTechHCHandCavalryHitpointsFrench) || (tech == cTechHCCavalryCombatRussian) ||
-               (tech == cTechHCUniqueCombatRussian) ||(tech == cTechHCShipCannons2) ||
-               (tech == cTechDEHCMacehualtinCombat) ||(tech == cTechHCXPKnightCombat) ||  
-               (tech == cTechDEHCFedGeneralAssembly) || (tech == cTechDEHCContinentalRangers) ||
-               (tech == cTechDEHCRegularCombat) || (tech == cTechDEHCKosciuszkoFortifications) || 
-               (tech == cTechDEHCMinneapolisMills) || (tech == cTechDEHCPeninsularGuerrillas) ||
-               (tech == cTechHCHandCavalryHitpointsSpanish) || (tech == cTechHCHandInfantryCombatSpanish) ||
-               (tech == cTechHCHandCavalryCombatSpanish) || (tech == cTechHCHandCavalryDamageSpanish) ||
-               (tech == cTechHCXPCavalryDamageSioux) || (tech == cTechHCXPBuffalo4) || 
-               (tech == cTechHCXPSiouxTwoKettleSupport) || (tech == cTechHCXPSiouxSanteeSupport) ||
-               (tech == cTechHCXPCommandSkill) || (tech == cTechYPHCAshigaruDamage) || 
-               (tech == cTechYPHCYumiDamage) || (tech == cTechYPHCYumiRange) || 
-               (tech == cTechYPHCNaginataHitpoints) || (tech == cTechYPHCAshigaruAntiCavalryDamage) ||                
-               (tech == cTechHCDragoonCombatPortuguese) ||(tech == cTechYPHCElephantCombatIndians) || 
-               (tech == cTechYPHCMeleeDamageIndians) || (tech == cTechYPHCCamelFrightening) || 
-               (tech == cTechYPHCSpiceTradeIndian) ||  (tech == cTechDEHCCheapSepoys) ||                                    
-               (tech == cTechHCStreletsCombatRussian)))
-            {
-               cardPriority += 2+aiRandInt(4);
-            }        
-
-
-            // Raise priority of specific important cards.
-            if ((cDifficultyCurrent >= cDifficultyModerate) &&
-                ((tech == cTechHCXPAztecMining) || (tech == cTechDEHCChichimecaRebellion) || 
-                 (tech == cTechHCXPChinampa2) || (tech == cTechHCXPShipWarHutTravois1) ||
-                 (tech == cTechHCAdvancedArsenal) || (tech == cTechHCAdvancedArsenalGerman) ||
-                 (tech == cTechYPHCGurkhaAid) || (tech == cTechypHCConsulateRelationsIndians) ||
-                 (tech == cTechYPHCElephantTrampling) || (tech == cTechYPHCElephantLimit) ||
-                 (tech == cTechDEShipRocketeersIndians) || (tech == cTechYPHCInfantrySpeedHitpointsTeam) ||
-                 (tech == cTechHCXPNewWaysIroquois) || (tech == cTechDEHCSpringfieldArmory) ||
-                 (tech == cTechHCXPNewWaysSioux) || (tech == cTechYPHCSpawnRefugees2) ||
-                 (tech == cTechHCInfantryDamageDutch) ||(tech == cTechHCUnlockFort) || 
-                 (tech == cTechDEHCLoyalWarriors) || (tech == cTechDEHCShipCoveredWagons2Inca) || 
-                 (tech == cTechDEHCMachuPicchu) || (tech == cTechDEHCTerraceFarming) ||
-                 (tech == cTechHCRoyalDecreeDutch) || (tech == cTechHCXPMercsGreatCannon) || 
-                 (tech == cTechDEHCMercsBosniaks) || (tech == cTechDEHCMercsIrishBrigadiers) ||
-                 (tech == cTechHCNavalCombat) || (tech == cTechHCNavalCombatGerman) ||
-                 (tech == cTechHCMercsSwissPikemen) || (tech == cTechDEHCShipSudaneseAllies1) ||
-                 (tech == cTechDEHCShipSudaneseAllies2) || (tech == cTechHCRefrigeration) ||
-                 (tech == cTechDEHCImmigrantsRussian) || (tech == cTechHCAdvancedArtillery) || 
-                 (tech == cTechDEHCCoffeeMillGun) || (tech == cTechHCUnlockFort) ||                 
-                 (tech == cTechDEHCKnoxArtilleryTrain) || (tech == cTechDEHCLumberMills) ||                  
-                 (tech == cTechDEHCMercsArmoredPistoleers) || (tech == cTechHCXPMercsGreatCannon) ||
-                 (tech == cTechHCXPWarChiefAztec1) || (tech == cTechDEHCReconquista) ||                 
-                 (tech == cTechHCSpiceTrade) || (tech == cTechHCCaballeros) ||
-                 (tech == cTechHCRoyalMint) || (tech == cTechHCRefrigeration) ||
-                 (tech == cTechHCXPSpanishGold) || (tech == cTechHCUnlockFort) ||
-                 (tech == cTechDEHCNewSpainViceroyalty) || (tech == cTechDEHCMarvelousYear) ||
-                 (tech == cTechDEHCMercsIrishBrigadiersGerman) || (tech == cTechDEHCShipGascenya4) ||                 
-                 (tech == cTechHCArtilleryCombatOttoman) || (tech == cTechHCCavalryCombatOttoman) ||
-                 (tech == cTechHCUnlockFort) || (tech == cTechDEHCFlightArchery) ||
-                 (tech == cTechHCJanissaryCost) || (tech == cTechDEHCBuffaloSoldiers) ||
-                 (tech == cTechHCXPOnikare) || (tech == cTechHCXPNewWaysSioux) ||
-                 (tech == cTechHCXPEarthBounty) || (tech == cTechDEHCLakotaImprovedSiege) ||
-                 (tech == cTechHCXPMustangs) || (tech == cTechHCShipAdvancedCapturedMortars) ||
-                 (tech == cTechHCXPSiouxYanktonSupport) || (tech == cTechYPHCSamuraiDamage) || 
-                 (tech == cTechYPHCSmoothRelations) || (tech == cTechypHCConsulateRelations) || 
-                 (tech == cTechYPHCArtilleryHitpointsJapanese) || (tech == cTechYPHCYabusameAntiArtilleryDamage) ||                  
-                 (tech == cTechYPHCNobleCombat) || (tech == cTechYPHCArtilleryCostJapanese) ||
-                 (tech == cTechDEHCHandCombatPortuguese) || (tech == cTechDEHCShrineHitpoints) ||
-                 (tech == cTechHCRoyalDecreeOttoman) || (tech == cTechYPHCNaginataAntiInfantryDamage) || 
-                 (tech == cTechYPHCMorutaruRangeJapanese) || (tech == cTechDEHCLandwehr) ||
-				 (tech == cTechDEHCElephantArmors) || (tech == cTechDEHCHandMortarOttoman) ||
-				 (tech == cTechDEHCVasaAllies1) || (tech == cTechDEHCShipBattleshipRepeat) ||
-				 (tech == cTechYPHCNavalCombatIndians)))
-            {
-               cardPriority += 1+aiRandInt(4);
-            }
-
-       
-			// Raise priority of civ specific important cards.
+			
+			// AotW Raise priority of civ specific important cards.
 			if ((cMyCiv == cCivCherokeeMain) &&
                 ((tech == cTechHCCherokeeBisonSpirit) || (tech == cTechHCCherokeeHuntingCampfires)))
             {
@@ -854,40 +829,18 @@ highFrequency // Run every frame until it's disabled.
                cardPriority -= 100;
             }
 
-
-            // Decrease priority of specific cards we allow but don't want too often.
-            if ((cDifficultyCurrent >= cDifficultyModerate) &&
-                ((tech == cTechHCXPBloodBrothers) || (tech == cTechHCXPImprovedGrenades) ||
-                (tech == cTechHCTextileMills) || (tech == cTechDEHCHandMortar) || 
-                (tech == cTechDEHCSiegeArchery) || 
-                (tech == cTechDEHCBelgianRevolution) || (tech == cTechDEHCHamiltonianEconomics) || 
-                (tech == cTechHCXPSiouxOglalaSupport) || (tech == cTechHCXPSiouxSansArcSupport) || 
-				(tech == cTechDEHCCentSuisses) || (tech == cTechDEHCPrinceElectors) ||
-				(tech == cTechDEHCBuckriders) || (tech == cTechHCXPHuronAllies1) || 
-				(tech == cTechHCGuildArtisans)))
+            bool highUnitValue = false;
+            // We REALLY like these unit shipments, force get them.
+            if ((cDifficultyCurrent >= cDifficultyHard) &&
+               (tech == cTechHCXPShipMedicineMen2Aztec) || (tech == cTechHCShipFalconets2) ||
+               (tech == cTechHCShipFalconets3) || (tech == cTechHCShipFalconets2German) ||
+               (tech == cTechHCShipGreatBombards2) || (tech == cTechYPHCShipBerryWagon2) ||
+               (tech == cTechYPHCShipGroveWagonIndians2) || (tech == cTechHCXPBankWagon) ||
+               (tech == cTechHCShipOrganGuns1))
             {
-               cardPriority -= 2;
+               cardPriority += 100;
+               highUnitValue = true;
             }
-
-            // Exclude cards we don't want in higher difficulties.
-            if ((cDifficultyCurrent >= cDifficultyModerate) &&
-             
-                  ((tech == cTechHCImprovedBuildings) || (tech == cTechHCRidingSchool) || 
-                  (tech == cTechHCFencingSchool) || (tech == cTechHCSustainableAgriculture) ||
-                  (tech == cTechHCEngineeringSchool) || (tech == cTechHCHeavyFortifications) ||
-                  (tech == cTechHCAdvancedArtillery) || (tech == cTechHCCigarRoller) ||
-                  (tech == cTechHCXPShipHorseArtillery2) || (tech == cTechHCMedicine) ||
-                  (tech == cTechHCXPBloodBrothers) || (tech == cTechHCShipCrossbowmen3) ||
-                  (tech == cTechHCShipPikemen3) || (tech == cTechHCTextileMills) ||
-				  (tech == cTechDEHCSeventeenProvinces) || (tech == cTechHCRansack) || 
-				  (tech == cTechDEHCMercenaryCampsGerman) || (tech == cTechDEHCImmigrantsScottish) ||
-				  (tech == cTechDEHCAncienRegime) || (tech == cTechDEHCCircleArmy) ||
-                  (tech == cTechDEHCFencingSchoolFrench) || (tech == cTechDEHCFrenchRoyalArmy) ||
-				  (tech == cTechDEHCFortySevenRonin) || (tech == cTechDEHCMarchRevolution)))
-
-                  {
-                     cardPriority = 0;
-                  }             
 
             if (cardPriority < 0) // Can't ever happen I guess.
             {
@@ -897,8 +850,8 @@ highFrequency // Run every frame until it's disabled.
             {
                cardPriority = 10;
             }
-
-            debugHCCards("We gave card: " + kbGetTechName(tech) + " a priority of: " + cardPriority);
+            
+            debugHCCards("We gave card: " + kbGetTechName(tech) + " a priority of: " + cardPriority + ".");
             
             // Save the flag of each card.
             xsArraySetInt(cardFlags, i, currentCardFlags);
@@ -908,24 +861,33 @@ highFrequency // Run every frame until it's disabled.
             {
                xsArraySetInt(unitCardShippedUnit, i, unit);
             }
-                   
+            
             // If we're dealing with a unit card that is not TEAM we save a value + cost.
             if (((currentCardFlags & cHCCardFlagMilitary) == cHCCardFlagMilitary) &&
-                ((currentCardFlags & cHCCardFlagUnit) == cHCCardFlagUnit) &&
-                ((currentCardFlags & cHCCardFlagTeam) == 0))
+               ((currentCardFlags & cHCCardFlagUnit) == cHCCardFlagUnit) &&
+               ((currentCardFlags & cHCCardFlagTeam) == 0) ||
+               (tech == cTechHCXPBankWagon)) // Otherwise this card is not picked up as a unit card.
             {
-               totalValueCurrent = aiHCCardsGetCardValuePerResource(i, cResourceWood) +
-                                   aiHCCardsGetCardValuePerResource(i, cResourceFood) +
-                                   aiHCCardsGetCardValuePerResource(i, cResourceGold) +
-                                   aiHCCardsGetCardValuePerResource(i, cResourceInfluence);
+               totalValueCurrent = 0;
+               if (highUnitValue == true)
+               {
+                  totalValueCurrent = 9999.0;
+               }
+               else
+               {
+                  totalValueCurrent = aiHCCardsGetCardValuePerResource(i, cResourceWood) +
+                  aiHCCardsGetCardValuePerResource(i, cResourceFood) +
+                  aiHCCardsGetCardValuePerResource(i, cResourceGold) +
+                  aiHCCardsGetCardValuePerResource(i, cResourceInfluence);
+               }
                xsArraySetInt(unitCardValue, i, totalValueCurrent);
-               debugHCCards("We gave card: " + kbGetTechName(tech) + " a unit card value of: " + totalValueCurrent);
+               debugHCCards("We gave card: " + kbGetTechName(tech) + " a unit card value of: " + totalValueCurrent + ".");
                totalCostCurrent = kbTechCostPerResource(tech, cResourceWood) +
-                                  kbTechCostPerResource(tech, cResourceFood) +
-                                  kbTechCostPerResource(tech, cResourceGold) +
-                                  kbTechCostPerResource(tech, cResourceInfluence);
+                  kbTechCostPerResource(tech, cResourceFood) +
+                  kbTechCostPerResource(tech, cResourceGold) +
+                  kbTechCostPerResource(tech, cResourceInfluence);
                xsArraySetInt(unitCardCost, i, totalCostCurrent);
-               debugHCCards("We gave card: " + kbGetTechName(tech) + " a unit card cost of: " + totalCostCurrent);
+               debugHCCards("We gave card: " + kbGetTechName(tech) + " a unit card cost of: " + totalCostCurrent + ".");
             }
             
             xsArraySetInt(cardPriorities, i, cardPriority);
@@ -939,6 +901,7 @@ highFrequency // Run every frame until it's disabled.
          
          if (numCardsProcessed >= totalCardCount)
          {
+            debugHCCards("We've given a priority to each card, next time we will start making a deck!");
             pass = 1; // Make a deck next time.
          }
          break;
@@ -963,13 +926,15 @@ highFrequency // Run every frame until it's disabled.
             debugHCCards("Starting the deck building process");
             initializedDeck = true;
          }
-   
+         
          static int cardsRemaining = 25; // Standard deck size.
          if ((cardsRemaining == 25) && ((cMyCiv == cCivDEAmericans) || (cMyCiv == cCivDEMexicans)))
          {
             cardsRemaining = 21; // Reduced deck size for USA / MX.
          }
-         static int cardsInAge1Or2 = 0; // Keep track of how many cards we have in these ages.
+         // Keep track of how many cards we have in these ages.
+         static int cardsInAge1 = 0;
+         static int cardsInAge1Or2 = 0;
          static int cardsInAge3 = 0;
          int maxCardsInAge1Or2 = 10; // Set a max for these ages so we can manage our divide.
          int maxCardsInAge3 = 9;
@@ -994,7 +959,7 @@ highFrequency // Run every frame until it's disabled.
          int age = kbGetAge();
          bool unitHasACost = false;
          int totalValueDifference = 0;
-   
+         
          switch (pass)
          {
             //=============
@@ -1011,15 +976,15 @@ highFrequency // Run every frame until it's disabled.
                   }
                   else if ((cMyCiv == cCivPortuguese) && (startingResources != cGameStartingResourcesInfinite))
                   {
-                     toPick = 2; // Feitorias.                     
+                     toPick = 2; // Feitorias + economic theory, no Settlers.
                   }
-                   else if ((cMyCiv == cCivIncas) && (startingResources != cGameStartingResourcesInfinite))
+                  else if ((cMyCiv == cCivIncas) && (startingResources != cGameStartingResourcesInfinite))
                   {
-                     toPick = 2; // American Allies.                     
+                     toPick = 2; // American Allies.
                   }
                   else if ((cMyCiv == cCivFrench) && (startingResources != cGameStartingResourcesInfinite))
                   {
-                     toPick = 2; // Economic Theory                     
+                     toPick = 2; // Economic Theory.
                   }
                   else if ((cMyCiv == cCivDESwedish) && (startingResources != cGameStartingResourcesInfinite))
                   {
@@ -1028,18 +993,19 @@ highFrequency // Run every frame until it's disabled.
                   else if ((cMyCiv == cCivDutch) && (startingResources != cGameStartingResourcesInfinite))
                   {
                      toPick = 3; // Bank limit increases.
-                     
                   }
-                  
                   else
                   {
-                     toPick = 1;
+                     toPick = 1; // Just the Settler or replacement card for it.
                   }
-                  if ((age != cAge1) ||
-                      (startingResources == cGameStartingResourcesInfinite) ||
-                      (startingResources == cGameStartingResourcesUltra)) 
+                  if ((startingResources == cGameStartingResourcesInfinite) ||
+                     (startingResources == cGameStartingResourcesUltra))
                   {
-                     toPick--; // Don't add these starting Villagers when starting on a later age / have enough starting resources.
+                     toPick = 0; // We just don't want any of these cards when our eco is insane already.
+                  }
+                  else if (age != cAge1)
+                  {
+                     toPick--; // Don't add these starting Villagers when starting on a later age.
                   }
                   debugHCCards("***Exploration cards: " + toPick);
                }
@@ -1054,46 +1020,45 @@ highFrequency // Run every frame until it's disabled.
                      }
                      currentCardFlags = xsArrayGetInt(cardFlags, card);
                      tech = aiHCCardsGetCardTechID(card);
-
+                     
                      // Add the special starting cards.
                      if (((cMyCiv == cCivIndians) && (tech == cTechYPHCAgrarianism)) || // Indian starting wood trickle.
-                         ((cMyCiv == cCivRussians) && (tech == cTechHCXPDistributivism)) ||
-                         ((cMyCiv == cCivPortuguese) && ((tech == cTechDEHCFeitorias) || (tech == cTechHCXPEconomicTheory))) ||  
-                         ((cMyCiv == cCivIncas) && (tech == cTechDEHCAmericanAlliesInca)) ||
-                         ((cMyCiv == cCivDutch) && ((tech == cTechHCBanks1) || (tech == cTechHCBanks2))) ||
-                         ((cMyCiv == cCivDEHausa) && (tech == cTechDEHCHausaKingdom)) || // Hausa Kingdom.
-                         ((cMyCiv == cCivDESwedish) && (tech == cTechDEHCBlueberries)) ||
-                         ((cMyCiv == cCivChinese) && (tech == cTechYPHCSpawnRefugees1)) || // This card isn't recognized as Villager, add here.
-                         ((cMyCiv == cCivDEAmericans) && (tech == cTechHCXPCapitalism)) ||
-                         ((cMyCiv == cCivDEItalians) && (tech == cTechHCXPCapitalism)))
-                          
-                         
+                        ((cMyCiv == cCivRussians) && (tech == cTechHCXPDistributivism)) ||
+                        ((cMyCiv == cCivPortuguese) && ((tech == cTechDEHCFeitorias) || (tech == cTechHCXPEconomicTheory))) ||
+                        ((cMyCiv == cCivIncas) && (tech == cTechDEHCAmericanAlliesInca)) ||
+                        ((cMyCiv == cCivDutch) && ((tech == cTechHCBanks1) || (tech == cTechHCBanks2))) ||
+                        ((cMyCiv == cCivDEHausa) && ((tech == cTechDEHCHausaKingdom) || (tech == cTechDEHCShipVillagers1Repeat))) ||
+                        ((cMyCiv == cCivDESwedish) && (tech == cTechDEHCBlueberries)) ||
+                        ((cMyCiv == cCivChinese) && (tech == cTechYPHCSpawnRefugees1)) || // This card isn't recognized as Villager, add here.
+                        ((cMyCiv == cCivDEAmericans) && (tech == cTechHCXPCapitalism)) ||
+                        ((cMyCiv == cCivDEItalians) && (tech == cTechHCXPCapitalism)) ||
+                        ((cMyCiv == cCivDEPolish) && (tech == cTechHCXPDistributivism)) ||
+                        ((cMyCiv == cCivFrench) && (tech == cTechHCXPEconomicTheory)) ||
+                        ((cMyCiv == cCivDEEthiopians) && (tech == cTechDEHCShipVillagersAbunRepeat)))
                      {
                         if (addCardToDeck(gDefaultDeck, card) == true)
                         {
                            xsArraySetInt(cardStates, card, cCardStateInDeck);
                            cardsRemaining--;
                            cardsPicked++;
+                           cardsInAge1++;
                            cardsInAge1Or2++;
                            break;
                         }
                      }
                      
                      // Add the initial Villager card.
-                     if ((startingResources != cGameStartingResourcesInfinite) &&
-                         (startingResources != cGameStartingResourcesUltra) &&
-                         (age == cAge1) &&
-                         (aiHCCardsGetCardAgePrereq(card) == cAge1) &&
-                         ((currentCardFlags & cHCCardFlagVillager) == cHCCardFlagVillager) &&
-                         ((currentCardFlags & cHCCardFlagWater) == 0) && // Exclude Fishing Ships.
-                         ((aiHCCardsGetCardCount(card) > 0) || ((tech == cTechDEHCShipVillagersAbunRepeat) ||
-                         (tech == cTechDEHCShipVillagers1Repeat)))) // Hausa and Ethiopians have age 1 Villager cards on infinite.
+                     if ((aiHCCardsGetCardAgePrereq(card) == cAge1) &&
+                        ((currentCardFlags & cHCCardFlagVillager) == cHCCardFlagVillager) &&
+                        ((currentCardFlags & cHCCardFlagWater) == 0) && // Exclude Fishing Ships.
+                        (aiHCCardsGetCardCount(card) > 0))
                      {
                         if (addCardToDeck(gDefaultDeck, card) == true)
                         {
                            xsArraySetInt(cardStates, card, cCardStateInDeck);
                            cardsRemaining--;
                            cardsPicked++;
+                           cardsInAge1++;
                            cardsInAge1Or2++;
                            break;
                         }
@@ -1118,7 +1083,8 @@ highFrequency // Run every frame until it's disabled.
                if (toPick < 0)
                {
                   if ((startingResources == cGameStartingResourcesInfinite) ||
-                      (startingResources == cGameStartingResourcesUltra))
+                     (startingResources == cGameStartingResourcesUltra) ||
+                     (cMyCiv == cCivDEDanish))
                   {
                      toPick = 0; // No need for crates.
                   }
@@ -1126,27 +1092,21 @@ highFrequency // Run every frame until it's disabled.
                   {
                      toPick = 2; // 2 Resource crates in the Commerce Age.
                   }
-                  if (btRushBoom > 0.0)
-                  {
-                     toPick++; // We stay longer in Commerce so get some resources and fewer upgrades.
-                  }
-                  if (cMyCiv == cCivXPSioux)
-                  {
-                     toPick = 2;
-                  }
                   debugHCCards("***Commerce crates: " + toPick);
                }
-
+               
                if (toPick > 0)
                {
                   bestCard = -1;
                   bestCardPriority = -1;
-      
+                  
                   for (card = 0; < totalCardCount)
                   {
                      if ((xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
-                         ((xsArrayGetInt(cardFlags, card) & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) &&
-                         (aiHCCardsGetCardAgePrereq(card) == cAge2))
+                        ((xsArrayGetInt(cardFlags, card) & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) &&
+                        (xsArrayGetInt(unitCardValue, card) < 0) && // Don't want unit shipments that also give crates.
+                        ((xsArrayGetInt(cardFlags, card) & cHCCardFlagTeam) == 0) &&
+                        (aiHCCardsGetCardAgePrereq(card) == cAge2))
                      {
                         if (xsArrayGetInt(cardPriorities, card) > bestCardPriority)
                         {
@@ -1184,58 +1144,37 @@ highFrequency // Run every frame until it's disabled.
             {
                if (toPick < 0) // How many Commerce Age upgrades are we picking.
                {
-                  if (aiTreatyGetEnd() > 21 * 60 * 1000) // Long treaty game, we don't add military in Commerce so fill here.
+                  if (aiTreatyGetEnd() > 20 * 60 * 1000) // Long treaty game, we don't add military in Commerce so fill here.
                   {
                      toPick = maxCardsInAge1Or2 - cardsInAge1Or2; // Reach our limit.
-                     if ((cMyCiv != cCivIndians) && (cMyCiv != cCivPortuguese) && (cMyCiv != cCivRussians) &&
-                         (cMyCiv != cCivChinese) && (cMyCiv != cCivDESwedish) && (cMyCiv != cCivDEAmericans) &&
-                         (startingResources != cGameStartingResourcesInfinite) &&
-                         (startingResources != cGameStartingResourcesUltra) &&
-                         (age < cAge4))
-                     {
-                        toPick--; // Save one spot for a Villager card if we can send Villagers.
-                     }
                   }
                   else
                   {
-                     if ((cMyCiv == cCivDEHausa) || (cMyCiv == cCivDESwedish) || (cMyCiv == cCivDutch) ||
-                        (cMyCiv == cCivDEMexicans))
+                     toPick = 3; // Default.
+                     if (cardsInAge1 > 1)
                      {
-                        toPick = 2;
-                     }                 
-                     else
-                     {
-                        toPick = 3;
+                        // If we took more than 1 card in Exploration, we reduce our commerce upgrades by 1.
+                        toPick--;
                      }
-                     if (cMyCiv == cCivXPSioux)
+                     else if (cardsInAge1 == 0)
                      {
-                        toPick = 4;
-                     }
-                     if (btRushBoom > 0.0)
-                     {
-                        toPick--; // Account for the extra crate.
-                     }
-                     if ((startingResources == cGameStartingResourcesInfinite) ||
-                         (startingResources == cGameStartingResourcesUltra)) // Add crate/starting Villager cards onto this.
-                     {
-                        if (((cMyCiv == cCivDutch) || (cMyCiv == cCivDESwedish)) && (startingResources == cGameStartingResourcesInfinite))
-                        {
-                           toPick += cMyCiv == cCivDutch? 2 : 1; // Add the Bank/Blueberries card replacements here.
-                        }
-                        toPick += 3;
-                        if (btRushBoom > 0.0)
-                        {
-                           toPick++; // Account for the extra crate.
-                        }
-                     }
-                     if ((age != cAge1) &&
-                        (startingResources != cGameStartingResourcesInfinite) &&
-                        (startingResources != cGameStartingResourcesUltra)) // Add the starting Villager card to this, care to not double add.
-                     {
+                        // If we took nothing in exploration due to whatever reason, we add to commerce upgrades.
                         toPick++;
                      }
+
+                     if ((startingResources == cGameStartingResourcesInfinite) ||
+                        (startingResources == cGameStartingResourcesUltra))
+                     {
+                        // Add our crates to upgrades.
+                        toPick += 2;
+                     }
+                     else if (cMyCiv == cCivDEDanish)
+                     {
+                        toPick += 2; // Add the crates we can't get, don't double add these, hence the else.
+                     }
                   }
-                  if ((isTeamGame == true) && (toPick > 1)) // Some civs that are rushing will have 1 less Commerce unit because of this.
+
+                  if ((isTeamGame == true) && (toPick > 1))
                   {
                      toPick--; // Reserve for later addition of 3 TEAM cards.
                   }
@@ -1264,13 +1203,15 @@ highFrequency // Run every frame until it's disabled.
                      cardAgePreReq = aiHCCardsGetCardAgePrereq(card);
                      
                      if ((xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
-                         ((((currentCardFlags & cHCCardFlagUnitUpgrade) == cHCCardFlagUnitUpgrade) || (currentCardFlags == 0)) &&
-                          ((currentCardFlags & cHCCardFlagTeam) == 0) &&
-                          ((currentCardFlags & cHCCardFlagWater) == compareFlag) &&
-                          ((cardAgePreReq == cAge2) || 
-                          ((cardAgePreReq == cAge1) && ((tech == cTechHCXPEconomicTheory)))) ||
-                           (tech == cTechDEHCIndianTradeEthiopia) || (tech == cTechHCAdvancedTradingPost) ||
-                           (tech == cTechHCAdvancedArsenalGerman) || (tech == cTechDEHCSpringfieldArmory)))
+                        ((((currentCardFlags & cHCCardFlagUnitUpgrade) == cHCCardFlagUnitUpgrade) || (currentCardFlags == 0)) &&
+                        ((currentCardFlags & cHCCardFlagTeam) == 0) &&
+                        ((currentCardFlags & cHCCardFlagWater) == compareFlag) &&
+                        (cardAgePreReq == cAge2) ||
+                        (tech == cTechDEHCSpringfieldArmory) || // This card is otherwise not picked up as an upgrade.
+                        // We can also allow some specific exploration upgrades here.
+                        ((cardAgePreReq == cAge1) && toPickNaval == 0 && ((tech == cTechHCXPEconomicTheory) ||
+                        (tech == cTechDEHCIndianTradeEthiopia) || (tech == cTechHCAdvancedTradingPost) ||
+                        (tech == cTechDEHCAdvancedTambos)))))
                      {
                         if (xsArrayGetInt(cardPriorities, card) > bestCardPriority)
                         {
@@ -1294,7 +1235,7 @@ highFrequency // Run every frame until it's disabled.
                   if ((toPickNaval > 0) && (bestCard < 0))
                   {
                      toPick++; // Basically if we didn't find a naval upgrade make sure we do pick a land upgrade.
-                     debugHCCards("We failed to pick a Commerce Naval Upgrade, try again for a land one");
+                     debugHCCards("We failed to pick a Commerce Naval Upgrade, try again for a land one.");
                   }
                   
                   toPickNaval--;
@@ -1318,31 +1259,17 @@ highFrequency // Run every frame until it's disabled.
                static bool addedVillager = false;
                if (toPick < 0)
                {
-                  if (aiTreatyGetEnd() > 21 * 60 * 1000) // Long treaty game, don't add military in Commerce.
+                  if (aiTreatyGetEnd() > 20 * 60 * 1000) // Long treaty game, don't add military/villagers in Commerce.
                   {
-                     if ((startingResources == cGameStartingResourcesInfinite) ||
-                         (startingResources == cGameStartingResourcesUltra) ||
-                         (age >= cAge4) ||
-                         (cMyCiv == cCivIndians) || (cMyCiv == cCivPortuguese) || (cMyCiv == cCivRussians) || 
-                         (cMyCiv == cCivChinese) || (cMyCiv == cCivDESwedish) || (cMyCiv == cCivDEAmericans))
-                     {
-                        toPick = 0;
-                     }
-                     else
-                     {
-                        toPick = 1; // Still add the Villager though.
-                     }
-                     
+                     toPick = 0;
                   }
                   else
                   {
                      toPick = maxCardsInAge1Or2 - cardsInAge1Or2; // Reach our limit.
-                  }
-                  if ((isTeamGame == true) && ((toPick > 1) || // Keep our Villager always.
-                      ((cMyCiv == cCivIndians) || (cMyCiv == cCivPortuguese) || (cMyCiv == cCivRussians) ||
-                      (cMyCiv == cCivChinese) || (cMyCiv == cCivDESwedish) || (cMyCiv == cCivDEAmericans))))
-                  {
-                     toPick--; // This is to compensate for the upgrade we didn't pick before, it messes up the calc above.
+                     if (isTeamGame == true)
+                     {
+                        toPick--; // Reserve for later addition of 3 TEAM cards.
+                     }
                   }
                   if ((gHaveWaterSpawnFlag == true) && (toPick > (cMyCiv == cCivDutch ? 2 : 1))) // Need Villagers + Bank as Dutch for sure.
                   {
@@ -1373,63 +1300,42 @@ highFrequency // Run every frame until it's disabled.
                      {
                         continue;
                      }
+                     cardAgePreReq = aiHCCardsGetCardAgePrereq(card);
+                     if (cardAgePreReq != cAge2)
+                     {
+                        continue;
+                     }
                      currentCardFlags = xsArrayGetInt(cardFlags, card);
                      tech = aiHCCardsGetCardTechID(card);
-                     cardAgePreReq = aiHCCardsGetCardAgePrereq(card);
                      
-                     if ((cMyCiv == cCivDutch) && // Make sure the Dutch get the Bank shipment.
-                         (tech == cTechHCXPBankWagon))
+                     // We must do this manually since the hard isn't recognized as military.
+                     if (cMyCiv == cCivXPAztec && tech == cTechHCXPShipMedicineMen2Aztec)
                      {
                         toPickNaval++;
                         bestCard = card;
                         break;
                      }
 
-                     if ((cMyCiv == cCivJapanese) && // Make sure the Japanese gets at least 1 Daimyo
-                         (tech == cTechYPHCShipDaimyoAizu)) // || (tech == cTechYPHCShipShogunate) || (tech == cTechYPHCShipDaimyoSatsuma))
-                     {
-                        toPick++;
-                        bestCard = card;
-                        break;
-                     }  
-                     
-                     else if ((cMyCiv == cCivIndians) || (cMyCiv == cCivJapanese))
-                     {
-                        if ((tech == cTechYPHCShipBerryWagon2) || (tech == cTechYPHCShipGroveWagonIndians2))
-                        {
-                           toPickNaval++;
-                           bestCard = card;
-                           break;
-                        }
-                     }
-                     
                      // Add the second Villager card.
-                     if (((cMyCiv != cCivIndians) && (cMyCiv != cCivPortuguese) && (cMyCiv != cCivRussians) &&
-                         (cMyCiv != cCivChinese) && (cMyCiv != cCivDESwedish) && (cMyCiv != cCivDEAmericans)) &&
-                         (addedVillager == false) &&
-                         (startingResources != cGameStartingResourcesInfinite) &&
-                         (startingResources != cGameStartingResourcesUltra) &&
-                         (age < cAge4) &&
-                         (cardAgePreReq == cAge2) &&
-                         ((currentCardFlags & cHCCardFlagTeam) == 0) &&
-                         ((currentCardFlags & cHCCardFlagVillager) == cHCCardFlagVillager) &&
-                         ((currentCardFlags & cHCCardFlagWater) != cHCCardFlagWater) && // Exclude Fishing Ships.
-                         (aiHCCardsGetCardCount(card) > 0))
+                     if ((toPickNaval == 0) && // Wait for our land run.
+                        (addedVillager == false) &&
+                        (startingResources != cGameStartingResourcesInfinite) &&
+                        (startingResources != cGameStartingResourcesUltra) &&
+                        (age < cAge4) &&
+                        ((currentCardFlags & cHCCardFlagTeam) == 0) &&
+                        ((currentCardFlags & cHCCardFlagVillager) == cHCCardFlagVillager) &&
+                        ((currentCardFlags & cHCCardFlagWater) != cHCCardFlagWater) && // Exclude Fishing Ships.
+                        (aiHCCardsGetCardCount(card) > 0))
                      {
                         bestCard = card;
                         addedVillager = true;
-                        if (toPickNaval > 0)
-                        {
-                           toPickNaval++; // We will always reduce this when we add this Villager card.
-                        }                 // So bump it here to offset it.
                         break;
                      }
                      
                      totalValueCurrent = xsArrayGetInt(unitCardValue, card);
                      if ((totalValueCurrent != -9999) &&
-                         ((currentCardFlags & cHCCardFlagWater) == compareFlag) && // Either naval or not.
-                         (cardAgePreReq == cAge2) &&
-                         (aiHCCardsGetCardCount(card) > 0))
+                        ((currentCardFlags & cHCCardFlagWater) == compareFlag) && // Either naval or not.
+                        (aiHCCardsGetCardCount(card) > 0))
                      {
                         totalCostCurrent = xsArrayGetInt(unitCardCost, card);
                         totalValueCurrent -= totalCostCurrent;
@@ -1438,7 +1344,7 @@ highFrequency // Run every frame until it's disabled.
                            totalValueCurrent = 1.0;
                         }
                         totalValueDifference = totalValueBest - totalValueCurrent; // Cards that are close together in value get some RNG.
-                        if ((totalValueDifference < 100.0) && (aiRandInt(2) == 0))
+                           if ((totalValueDifference < 100.0) && (aiRandInt(2) == 0))
                         {
                            if (totalValueDifference >= 0.0)
                            {
@@ -1469,9 +1375,9 @@ highFrequency // Run every frame until it's disabled.
                         cardsRemaining--;
                         cardsPicked++;
                         cardsInAge1Or2++;
-                     }                     
+                     }
                   }
-     
+                  
                   if ((toPickNaval > 0) && (bestCard < 0))
                   {
                      toPick++; // Basically if we didn't find a naval unit make sure we do pick a land unit.
@@ -1498,9 +1404,14 @@ highFrequency // Run every frame until it's disabled.
                if (toPick < 0)
                {
                   if ((startingResources == cGameStartingResourcesInfinite) ||
-                      (startingResources == cGameStartingResourcesUltra))
+                     (startingResources == cGameStartingResourcesUltra) ||
+                     (cMyCiv == cCivDEDanish))
                   {
                      toPick = 0; // No need for crates.
+                  }
+                  else if (cMyCiv == cCivXPAztec)
+                  {
+                     toPick = 1; // Only have one.
                   }
                   else
                   {
@@ -1508,17 +1419,19 @@ highFrequency // Run every frame until it's disabled.
                   }
                   debugHCCards("***Fortress crates: " + toPick);
                }
-
+               
                if (toPick > 0)
                {
                   bestCard = -1;
                   bestCardPriority = -1;
-      
+                  
                   for (card = 0; < totalCardCount)
                   {
                      if ((xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
-                         ((xsArrayGetInt(cardFlags, card) & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) &&
-                         (aiHCCardsGetCardAgePrereq(card) == cAge3))
+                        ((xsArrayGetInt(cardFlags, card) & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) &&
+                        (xsArrayGetInt(unitCardValue, card) < 0) && // Don't want unit shipments that also give crates.
+                        ((xsArrayGetInt(cardFlags, card) & cHCCardFlagTeam) == 0) &&
+                        (aiHCCardsGetCardAgePrereq(card) == cAge3))
                      {
                         if (xsArrayGetInt(cardPriorities, card) > bestCardPriority)
                         {
@@ -1556,7 +1469,7 @@ highFrequency // Run every frame until it's disabled.
             {
                if (toPick < 0) // How many Fortress Age upgrades are we picking.
                {
-                  if ((cMyCiv == cCivDEMexicans) || (cMyCiv == cCivDEAmericans) || (cMyCiv == cCivPortuguese))
+                  if ((cMyCiv == cCivDEMexicans) || (cMyCiv == cCivDEAmericans))
                   {
                      toPick = 2;
                   }
@@ -1565,9 +1478,14 @@ highFrequency // Run every frame until it's disabled.
                      toPick = 3;
                   }
                   if ((startingResources == cGameStartingResourcesInfinite) ||
-                      (startingResources == cGameStartingResourcesUltra)) // Add crates onto this.
+                     (startingResources == cGameStartingResourcesUltra) ||
+                     (cMyCiv == cCivDEDanish)) // Add crates onto this.
                   {
                      toPick += 2;
+                  }
+                  else if (cMyCiv == cCivXPAztec)
+                  {
+                     toPick += 1; // Account for the crate we skipped earlier.
                   }
                   if (isTeamGame == true)
                   {
@@ -1601,10 +1519,10 @@ highFrequency // Run every frame until it's disabled.
                      currentCardFlags = xsArrayGetInt(cardFlags, card);
                      
                      if ((xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
-                         (((currentCardFlags & cHCCardFlagUnitUpgrade) == cHCCardFlagUnitUpgrade) || (currentCardFlags == 0)) &&
-                         ((currentCardFlags & cHCCardFlagTeam) == 0) &&
-                         ((currentCardFlags & cHCCardFlagWater) == compareFlag) &&
-                         (aiHCCardsGetCardAgePrereq(card) == cAge3))
+                        (((currentCardFlags & cHCCardFlagUnitUpgrade) == cHCCardFlagUnitUpgrade) || (currentCardFlags == 0)) &&
+                        ((currentCardFlags & cHCCardFlagTeam) == 0) &&
+                        ((currentCardFlags & cHCCardFlagWater) == compareFlag) &&
+                        (aiHCCardsGetCardAgePrereq(card) == cAge3))
                      {
                         if (xsArrayGetInt(cardPriorities, card) > bestCardPriority)
                         {
@@ -1649,18 +1567,26 @@ highFrequency // Run every frame until it's disabled.
             case 7:
             {
                static bool pickedFortressCostUnit = false; // Prevent multiple units with a cost being added (we don't reserve resources for this).
+               if (cMyCiv == cCivOttomans)
+               {
+                  pickedFortressCostUnit = true; // We already get 1 less unit shipment here, just want to be able to send it.
+               }
                static bool pickedFortress = true;
                if (toPick < 0)
                {
-                  if ((civIsEuropean() == true) && (btOffenseDefense <= 0) &&
-                      (aiRandInt(5) == 0)) // 20% chance for "defenders" to pick a Fortress.
+                  if ((civIsEuropean() == true) && (btOffenseDefense <= 0.0) &&
+                     (aiRandInt(5) == 0)) // 20% chance for "defenders" to pick a Fortress.
                   {
                      pickedFortress = false;
                   }
                   toPick = maxCardsInAge3 - cardsInAge3; // Reach our limit.
                   if (isTeamGame == true)
                   {
-                     toPick--; // This is to compensate for the upgrade we didn't pick before, it messes up the calc above.
+                     toPick--; // This is to compensate for the upgrade we didn't pick before, don't now fill that spot anyway.
+                  }
+                  if (cMyCiv == cCivOttomans)
+                  {
+                     toPick--; // We want 1 extra unit shipment in Industrial so we can get Great Bombards + Factories.
                   }
                   if ((gHaveWaterSpawnFlag == true) && (toPick > 1))
                   {
@@ -1684,7 +1610,7 @@ highFrequency // Run every frame until it's disabled.
                   for (card = 0; < totalCardCount)
                   {
                      if ((xsArrayGetInt(cardStates, card) != cCardStateAvailable) ||
-                         (aiHCCardsGetCardAgePrereq(card) != cAge3))
+                        (aiHCCardsGetCardAgePrereq(card) != cAge3))
                      {
                         continue;
                      }
@@ -1701,8 +1627,8 @@ highFrequency // Run every frame until it's disabled.
                      
                      totalValueCurrent = xsArrayGetInt(unitCardValue, card);
                      if ((totalValueCurrent != -9999) &&
-                         ((currentCardFlags & cHCCardFlagWater) == compareFlag) && // Either naval or not.
-                         (aiHCCardsGetCardCount(card) > 0))
+                        ((currentCardFlags & cHCCardFlagWater) == compareFlag) && // Either naval or not.
+                        (aiHCCardsGetCardCount(card) > 0))
                      {
                         totalCostCurrent = xsArrayGetInt(unitCardCost, card);
                         totalValueCurrent -= totalCostCurrent;
@@ -1710,15 +1636,10 @@ highFrequency // Run every frame until it's disabled.
                         {
                            totalValueCurrent = 1.0;
                         }
-                        if (unit == cUnitTypeFalconet) // Get the 2 Falconet shipments always.
-                        {
-                           totalValueCurrent = 10000.0;
-                        }                      
                         if (unit == cUnitTypeOrganGun) // Get the 3 Organ Gun shipments always.
                         {
                            totalValueCurrent = 10000.0;
-                        } 
-
+                        }
                         
                         totalValueDifference = totalValueBest - totalValueCurrent; // Cards that are close together in value get some RNG.
                         if ((totalValueDifference < 100.0) && (aiRandInt(2) == 0))
@@ -1781,27 +1702,31 @@ highFrequency // Run every frame until it's disabled.
                if (toPick < 0)
                {
                   if ((startingResources == cGameStartingResourcesInfinite) ||
-                      (startingResources == cGameStartingResourcesUltra))
+                     (startingResources == cGameStartingResourcesUltra) ||
+                     (cMyCiv == cCivDEDanish) || (cMyCiv == cCivJapanese) || (cMyCiv == cCivBritish) || (cMyCiv == cCivGermans))
                   {
                      toPick = 0; // No need for crates.
                   }
                   else
                   {
-                     toPick = 0; // 0 Resource crate in the Industrial Age.
+                     toPick = 1; // 1 Resource crate in the Industrial Age.
                   }
                   debugHCCards("***Industrial crates: " + toPick);
                }
-
+               
                if (toPick > 0)
                {
                   bestCard = -1;
                   bestCardPriority = -1;
-      
+                  
                   for (card = 0; < totalCardCount)
                   {
                      if ((xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
-                         ((xsArrayGetInt(cardFlags, card) & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) &&
-                         (aiHCCardsGetCardAgePrereq(card) == cAge4))
+                        ((xsArrayGetInt(cardFlags, card) & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate) &&
+                        (xsArrayGetInt(unitCardValue, card) < 0) && // Don't want unit shipments that also give crates.
+                        ((xsArrayGetInt(cardFlags, card) & cHCCardFlagTeam) == 0) &&
+                        (aiHCCardsGetCardAgePrereq(card) == cAge4) ||
+                        (cMyCiv == cCivOttomans && aiHCCardsGetCardTechID(card) == cTechHCTeamCoinCrates2))
                      {
                         if (xsArrayGetInt(cardPriorities, card) > bestCardPriority)
                         {
@@ -1838,9 +1763,11 @@ highFrequency // Run every frame until it's disabled.
             {
                if (toPick < 0) // How many Industrial Age upgrades are we picking.
                {
-                  toPick = 1;
+                  toPick = 2;
+                  // Add crate we didn't pick earlier onto this.
                   if ((startingResources == cGameStartingResourcesInfinite) ||
-                      (startingResources == cGameStartingResourcesUltra)) // Add crate onto this.
+                     (startingResources == cGameStartingResourcesUltra) ||
+                     (cMyCiv == cCivDEDanish) || (cMyCiv == cCivJapanese) || (cMyCiv == cCivBritish) || (cMyCiv == cCivGermans))
                   {
                      toPick++;
                   }
@@ -1863,10 +1790,10 @@ highFrequency // Run every frame until it's disabled.
                      currentCardFlags = xsArrayGetInt(cardFlags, card);
                      
                      if ((xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
-                         (((currentCardFlags & cHCCardFlagUnitUpgrade) == cHCCardFlagUnitUpgrade) || (currentCardFlags == 0)) &&
-                         ((currentCardFlags & cHCCardFlagTeam) == 0) &&
-                         ((currentCardFlags & cHCCardFlagWater) == 0) &&
-                         (aiHCCardsGetCardAgePrereq(card) == cAge4))
+                        (((currentCardFlags & cHCCardFlagUnitUpgrade) == cHCCardFlagUnitUpgrade) || (currentCardFlags == 0)) &&
+                        ((currentCardFlags & cHCCardFlagTeam) == 0) &&
+                        ((currentCardFlags & cHCCardFlagWater) == 0) &&
+                        (aiHCCardsGetCardAgePrereq(card) == cAge4))
                      {
                         if (xsArrayGetInt(cardPriorities, card) > bestCardPriority)
                         {
@@ -1904,7 +1831,7 @@ highFrequency // Run every frame until it's disabled.
                if (toPick < 0)
                {
                   toPick = 1; // Always 1 infinite land unit for Industrial.
-                  debugHCCards("***Land Industrial Infinite Units: 1");
+                  debugHCCards("***Land Industrial Infinite Units: " +  toPick);
                }
                
                if (toPick > 0)
@@ -1920,10 +1847,10 @@ highFrequency // Run every frame until it's disabled.
                      
                      totalValueCurrent = xsArrayGetInt(unitCardValue, card);
                      if ((totalValueCurrent != -9999) &&
-                         (xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
-                         ((currentCardFlags & cHCCardFlagWater) == 0) &&
-                         (aiHCCardsGetCardAgePrereq(card) == cAge4) &&
-                         (aiHCCardsGetCardCount(card) < 0))
+                        (xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
+                        ((currentCardFlags & cHCCardFlagWater) == 0) &&
+                        (aiHCCardsGetCardAgePrereq(card) == cAge4) &&
+                        (aiHCCardsGetCardCount(card) < 0))
                      {
                         totalCostCurrent = xsArrayGetInt(unitCardCost, card);
                         totalValueCurrent -= totalCostCurrent;
@@ -1939,7 +1866,7 @@ highFrequency // Run every frame until it's disabled.
                               totalValueCurrent += (totalValueDifference + 1.0);
                            }
                         }
-
+                        
                         if (totalValueCurrent > totalValueBest)
                         {
                            bestCard = card;
@@ -1957,7 +1884,7 @@ highFrequency // Run every frame until it's disabled.
                         cardsPicked++;
                      }
                   }
- 
+                  
                   toPick--;
                }
                
@@ -1981,9 +1908,17 @@ highFrequency // Run every frame until it's disabled.
                   if (isTeamGame == true)
                   {
                      toPick -= 3; // Keep the space for TEAM cards intact.
-                     if ((civIsEuropean() == true) && (toPick < 2))
+                     if (civIsEuropean() == true && cMyCiv != cCivDEAmericans)
                      {
-                        toPick = 2; // Always get the Factories.
+                        // Always get the Factories.
+                        if (cMyCiv == cCivDEPolish && (toPick < 1))
+                        {
+                           toPick = 1;
+                        }
+                        else if (cMyCiv != cCivDEPolish && (toPick < 2))
+                        {
+                           toPick = 2;
+                        }
                      }
                   }
                   debugHCCards("***Land Industrial Units: " + toPick);
@@ -2003,7 +1938,7 @@ highFrequency // Run every frame until it's disabled.
                   for (card = 0; < totalCardCount)
                   {
                      if ((xsArrayGetInt(cardStates, card) != cCardStateAvailable) ||
-                         (aiHCCardsGetCardAgePrereq(card) != cAge4))
+                        (aiHCCardsGetCardAgePrereq(card) != cAge4))
                      {
                         continue;
                      }
@@ -2015,12 +1950,12 @@ highFrequency // Run every frame until it's disabled.
                         bestCard = card; // Put as many factories as you can in the deck.
                         toPickNaval++;
                         break;
-                     }          
-
+                     }
+                     
                      totalValueCurrent = xsArrayGetInt(unitCardValue, card);
                      if ((totalValueCurrent != -9999) &&
-                         ((currentCardFlags & cHCCardFlagWater) == compareFlag) && // Either naval or not.
-                         (aiHCCardsGetCardCount(card) > 0))
+                        ((currentCardFlags & cHCCardFlagWater) == compareFlag) && // Either naval or not.
+                        (aiHCCardsGetCardCount(card) > 0))
                      {
                         totalCostCurrent = xsArrayGetInt(unitCardCost, card);
                         totalValueCurrent -= totalCostCurrent;
@@ -2054,7 +1989,7 @@ highFrequency // Run every frame until it's disabled.
                      {
                         if (unitHasACost == true)
                         {
-                           pickedIndutrialCostUnit = true; 
+                           pickedIndutrialCostUnit = true;
                         }
                         xsArraySetInt(cardStates, bestCard, cCardStateInDeck);
                         cardsRemaining--;
@@ -2119,13 +2054,13 @@ highFrequency // Run every frame until it's disabled.
                      tech = aiHCCardsGetCardTechID(card);
                      
                      if ((gNavyMap == false) && (((currentCardFlags & cHCCardFlagWater) == cHCCardFlagWater) ||
-                         (tech == cTechHCCoastalDefensesTeam)))
+                        (tech == cTechHCCoastalDefensesTeam)))
                      {
                         continue;
                      }
                      
                      if ((xsArrayGetInt(cardStates, card) == cCardStateAvailable) &&
-                         ((currentCardFlags & cHCCardFlagTeam) == cHCCardFlagTeam))
+                        ((currentCardFlags & cHCCardFlagTeam) == cHCCardFlagTeam))
                      {
                         if (xsArrayGetInt(cardPriorities, card) > bestCardPriority)
                         {
@@ -2147,7 +2082,7 @@ highFrequency // Run every frame until it's disabled.
                      {
                         // Maybe the age of the card is already full which can happen here.
                         // So we must guard against selecting the same unavailable card forever.
-                        xsArraySetInt(cardStates, bestCard, cCardStateUnavailable); 
+                        xsArraySetInt(cardStates, bestCard, cCardStateUnavailable);
                      }
                   }
                   else // We didn't find a suitable card and won't ever either, opt out.
@@ -2161,28 +2096,21 @@ highFrequency // Run every frame until it's disabled.
                {
                   pass = 13; // Yeey we're done!
                }
-               else if ((cardsRemaining > 0) && (tryCounter == 10))
+               else if (tryCounter >= 10 || hasOptedOut == true)
                {
-                  debugHCCards("We failed to fill up the deck with TEAM cards, try again with Industrial Age units, " +
-                     "we're missing this many cards: " + cardsRemaining);
-                  pass = 11; // Try again to fill up with Industrial land units, if that also fails we're just rekt.
-                  toPick = cardsRemaining;
-               }
-               else if (tryCounter >= 11) // We were also not able to fill with industrial units in our last ditch effort.
-               {
-                  debugHCCards("We tried everything we could but couldn't fill our deck :(");
-                  pass = 13; // We haven't been able to fill our deck :(
+                  aiEchoWarning("We tried everything we could but couldn't fill our deck :(");
+                  pass = 13;
                }
                break;
             }
          }
-
+         
          if (pass >= 13)
          {
             debugHCCards("Activating deck");
             aiHCDeckActivate(gDefaultDeck);
-   
-            xsDisableSelf();
+            
+            xsDisableRule("buyCards");
             break;
          }
       }
@@ -2208,19 +2136,14 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
    debugHCCards("Shipment Available, analyzing which card to send");
    
    int mainBaseID = kbBaseGetMainID(cMyID);
-   bool homeBaseUnderAttack = false;
-   if (gDefenseReflexBaseID == mainBaseID)
-   {
-      homeBaseUnderAttack = true; // So don't send crates or Villagers.
-   }
-
+   
    // Adjust for rush or boominess.
    float econBias = 0.0; // How much to boost econ units or penalize military units.
-   // Flip rushboom sign so boomer is +1 and rusher is -1.
+                         // Flip rushboom sign so boomer is +1 and rusher is -1.
    econBias = (btRushBoom * -1.0);
    // Set econBias as a percentage boost or penalty for crates and Settlers.
    econBias = (econBias / 4.0) + 1.0; // +/- Up to 25%.
-
+   
    // USA and MX Federal State cards are in the extended deck, save if the best card is in the extended deck or not.
    bool bestCardIsExtended = false;
    int bestCard = -1;
@@ -2237,7 +2160,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
    float influenceValue = -1.0;
    bool isMilitaryUnit = false;
    float bankedTotalResources = kbResourceGet(cResourceFood) + kbResourceGet(cResourceWood) +
-                                kbResourceGet(cResourceGold) + kbResourceGet(cResourceInfluence);
+      kbResourceGet(cResourceGold) + kbResourceGet(cResourceInfluence);
    int landUnitPickPrimary = kbUnitPickGetResult(gLandUnitPicker, 0);
    int landUnitPickSecondary = kbUnitPickGetResult(gLandUnitPicker, 1);
    int planID = -1;
@@ -2247,12 +2170,21 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
    int numberTCs = 0;
    int age = kbGetAge();
 
+   // Only get these upgrades if we have a healthy economy.
+   float maxMilitaryPop = aiGetMilitaryPop();
+   float currentMilitaryPop = maxMilitaryPop - aiGetAvailableMilitaryPop();
+   float currentMilitaryPercentage = 0.0;
+   if (maxMilitaryPop > 0.0)
+   {
+      currentMilitaryPercentage = currentMilitaryPop / maxMilitaryPop;
+   }
+   
    // USA and MX Federal State cards are in the extended deck so also loop over that deck.
    for (deckIndex = 0; < 2)
    {
       deck = -1;
       extended = false;
-
+      
       if (deckIndex == 0) // First iteration, standard decks are in here.
       {
          deck = gDefaultDeck;
@@ -2267,14 +2199,14 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
          }
          else // We don't have an extended deck.
          {
-            continue; 
+            continue;
          }
       }
-
+      
       if (deck < 0)
       {
          debugHCCards("WARNING shipGrantedHandler couldn't find a valid deck this iteration: " + deck);
-         continue;  
+         continue;
       }
       
       totalCards = aiHCDeckGetNumberCards(deck);
@@ -2292,12 +2224,12 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
          cardAgePreReq = aiHCDeckGetCardAgePrereq(deck, i);
          tech = aiHCDeckGetCardTechID(deck, i);
          totalValue = 0.0;
-
+         
          // The value determining process is split into two parts.
          // Part 1: we switch on the unitType associated with the card. We handle some specific unit types, but that's a minority.
          // If we couldn't find a handled unit type on the card it goes to the default statement. There we assign a value to the card
-         // based on its hard value (value of units it ships) / cost. At this point any card that for example increases infantry hitpoints 
-         // by 10% will still have no value since it has no hard value and no cost. 
+         // based on its hard value (value of units it ships) / cost. At this point any card that for example increases infantry hitpoints
+         // by 10% will still have no value since it has no hard value and no cost.
          // In the default case we then assign a value to cards we specifically want to give a custom value (overwrite the hard value calculation).
          // If by the end of the default case the card still has no value we give it a default value based on the age it belongs to.
          // Part 2: now after the switch we modify the found (or defaulted) value based on very general conditions.
@@ -2310,8 +2242,8 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             case gGalleonUnit:
             {
                if ((gGalleonMaintain >= 0) &&
-                   (aiPlanGetVariableInt(gGalleonMaintain, cTrainPlanNumberToMaintain, 0) >
-                    kbUnitCount(cMyID, gGalleonUnit, cUnitStateABQ)))
+                  (aiPlanGetVariableInt(gGalleonMaintain, cTrainPlanNumberToMaintain, 0) >
+                  kbUnitCount(cMyID, gGalleonUnit, cUnitStateABQ)))
                {
                   totalValue = getUnitCardNetValue(deck, i , tech);
                }
@@ -2320,18 +2252,34 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             case gCaravelUnit:
             {
                if ((gCaravelMaintain >= 0) &&
-                   (aiPlanGetVariableInt(gCaravelMaintain, cTrainPlanNumberToMaintain, 0) >
-                    kbUnitCount(cMyID, gCaravelUnit, cUnitStateABQ)))
+                  (aiPlanGetVariableInt(gCaravelMaintain, cTrainPlanNumberToMaintain, 0) >
+                  kbUnitCount(cMyID, gCaravelUnit, cUnitStateABQ)))
                {
                   totalValue = getUnitCardNetValue(deck, i , tech);
                }
+
+               // ADDED: Oct 30, 2025. Increase caravel value on island map so we always send first if we're an aggresive civ
+               if (gStartOnDifferentIslands == true && 
+                     cardAgePreReq == cAge2 &&
+                    (btOffenseDefense >= 0.5 || btRushBoom >= 0.5) &&
+                    cDifficultyCurrent >= cDifficultyHard &&
+                    age == cAge2)
+               {
+                  // NOTE: a check on gNetNavyValue can override this below, but not in practice for age 2
+                  totalValue = 5000.0; // Very big. Effectively force this shipment under these conditions
+               }
+               else if (gStartOnDifferentIslands == true)
+               {
+                  totalValue = 600.0; // have to manually set this value otherwise it's so cost efficient it always gets sent
+               }
+               // END ADDED
                break;
             }
             case gFrigateUnit:
             {
                if ((gFrigateMaintain >= 0) &&
-                   (aiPlanGetVariableInt(gFrigateMaintain, cTrainPlanNumberToMaintain, 0) >
-                    kbUnitCount(cMyID, gFrigateUnit, cUnitStateABQ)))
+                  (aiPlanGetVariableInt(gFrigateMaintain, cTrainPlanNumberToMaintain, 0) >
+                  kbUnitCount(cMyID, gFrigateUnit, cUnitStateABQ)))
                {
                   totalValue = getUnitCardNetValue(deck, i , tech);
                }
@@ -2340,8 +2288,8 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             case gMonitorUnit:
             {
                if ((gMonitorMaintain >= 0) &&
-                   (aiPlanGetVariableInt(gMonitorMaintain, cTrainPlanNumberToMaintain, 0) >
-                    kbUnitCount(cMyID, gMonitorUnit, cUnitStateABQ)))
+                  (aiPlanGetVariableInt(gMonitorMaintain, cTrainPlanNumberToMaintain, 0) >
+                  kbUnitCount(cMyID, gMonitorUnit, cUnitStateABQ)))
                {
                   totalValue = getUnitCardNetValue(deck, i , tech);
                }
@@ -2393,12 +2341,12 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   {
                      unitCount = 1;
                   }
-                  if ((numberTCs < tcTarget) && (homeBaseUnderAttack == false))
+                  if ((numberTCs < tcTarget) && (gDefensivelyOverrun == false))
                   {
                      totalValue = 1600.0 * unitCount;
                   }
                   else if ((numberTCs < kbGetBuildLimit(cMyID, cUnitTypeAgeUpBuilding)) &&
-                     (homeBaseUnderAttack == false))
+                     (gDefensivelyOverrun == false))
                   {
                      totalValue = 400.0 * unitCount;
                   }
@@ -2408,11 +2356,11 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             case cUnitTypeOutpostWagon:
             {
                if ((kbUnitCount(cMyID, cUnitTypeOutpostWagon, cUnitStateABQ) +
-                   kbUnitCount(cMyID, cUnitTypeOutpost, cUnitStateAlive)) < gNumTowers)
+                  kbUnitCount(cMyID, cUnitTypeOutpost, cUnitStateAlive)) < gNumTowers)
                {
                   totalValue = 600.0 * unitCount;
                }
-               if (homeBaseUnderAttack == true)
+               if (gDefensivelyOverrun == true)
                {
                   totalValue = 0.0;
                }
@@ -2421,11 +2369,11 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             case cUnitTypeYPCastleWagon:
             {
                if ((kbUnitCount(cMyID, cUnitTypeYPCastleWagon, cUnitStateABQ) +
-                   kbUnitCount(cMyID, cUnitTypeypCastle, cUnitStateAlive)) < gNumTowers)
+                  kbUnitCount(cMyID, cUnitTypeypCastle, cUnitStateAlive)) < gNumTowers)
                {
                   totalValue = 900.0 * unitCount;
                }
-               if (homeBaseUnderAttack == true)
+               if (gDefensivelyOverrun == true)
                {
                   totalValue = 0.0;
                }
@@ -2433,9 +2381,9 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             }
             case cUnitTypeFortWagon:
             {
-               if ((homeBaseUnderAttack == false) &&
-                   (kbUnitCount(cMyID, cUnitTypeFortFrontier, cUnitStateABQ) +
-                    kbUnitCount(cMyID, cUnitTypeFortWagon, cUnitStateAlive) < 1))
+               if ((gDefensivelyOverrun == false) &&
+                  (kbUnitCount(cMyID, cUnitTypeFortFrontier, cUnitStateABQ) +
+                  kbUnitCount(cMyID, cUnitTypeFortWagon, cUnitStateAlive) < 1))
                {
                   totalValue = 5000.0; // Big, but smaller than TC wagon.
                }
@@ -2443,7 +2391,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             }
             case cUnitTypeFactoryWagon:
             {
-               if (homeBaseUnderAttack == false)
+               if (gDefensivelyOverrun == false)
                {
                   totalValue = 2000.0 * unitCount; // Big, but smaller than TC/Fort wagon.
                }
@@ -2451,28 +2399,28 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             }
             case cUnitTypexpMedicineManAztec:
             {
-               // 3 Warrior Priests card should be lower than crates and Villagers.
-               totalValue = 200.0 * unitCount;
-               if (homeBaseUnderAttack == true)
+               // 3 Warrior Priests card is high value.
+               totalValue = 300.0 * unitCount;
+               if (gDefensivelyOverrun == true)
                {
                   totalValue = 1.0;
                }
                break;
             }
-            default: 
+            default:
             {
                // This totalValue may be instantly overwritten again if it's a card we specifically handle below.
                // But if it's not overwritten than this will be the final value inside this default case.
                woodValue = aiHCDeckGetCardValuePerResource(deck, i, cResourceWood) -
-                           kbTechCostPerResource(tech, cResourceWood);
+                  kbTechCostPerResource(tech, cResourceWood);
                foodValue = aiHCDeckGetCardValuePerResource(deck, i, cResourceFood) -
-                           kbTechCostPerResource(tech, cResourceFood);
+                  kbTechCostPerResource(tech, cResourceFood);
                goldValue = aiHCDeckGetCardValuePerResource(deck, i, cResourceGold) -
-                           kbTechCostPerResource(tech, cResourceGold);
+                  kbTechCostPerResource(tech, cResourceGold);
                influenceValue = aiHCDeckGetCardValuePerResource(deck, i, cResourceInfluence) -
-                                kbTechCostPerResource(tech, cResourceInfluence);
+                  kbTechCostPerResource(tech, cResourceInfluence);
                totalValue = woodValue + foodValue + goldValue + influenceValue;
-
+               
                // Handle 'Northern Refugees' (Chinese).
                if ((tech == cTechYPHCSpawnRefugees1) || (tech == cTechYPHCSpawnRefugees2) || (tech == cTechYPHCSpawnMigrants1))
                {
@@ -2481,7 +2429,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   {
                      totalValue = 5000.0; // Send this card first.
                   }
-                  else if ((homeBaseUnderAttack == false) && ((numberTCs >= 1) || (numberTCs >= 1)))
+                  else if ((gDefensivelyOverrun == false) && ((numberTCs >= 1) || (numberTCs >= 1)))
                   {
                      unitCount = numberTCs + kbUnitCount(cMyID, cUnitTypeypVillage, cUnitStateAlive);
                      if (unitCount >= 2)
@@ -2503,8 +2451,8 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   }
                }
                else if (((unitType == cUnitTypeypSettlerIndian) || (unitType == cUnitTypedeChasqui)) &&
-                        (unitCount == 1) &&
-                        (totalValue < 200.0))
+                  (unitCount == 1) &&
+                  (totalValue < 200.0))
                {
                   totalValue = 0.0; // Avoid rating upgrades too low because it'd base the value on the free unit instead of buffing later.
                }
@@ -2512,7 +2460,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                else if ((cardFlags & cHCCardFlagVillager) == cHCCardFlagVillager)
                {
                   totalValue = totalValue * 1.65; // Make sure we send Villagers early to get the most value out of them.
-                  if ((age >= cAge2) || (econBias > 1.0))
+                     if ((age >= cAge2) || (econBias > 1.0))
                   {
                      totalValue = totalValue * econBias; // Boomers prefer this, rushers rather skip (except in age 1).
                   }
@@ -2520,31 +2468,37 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   {
                      totalValue = 190.0;
                   }
-                  if (homeBaseUnderAttack == true)
+                  if (gDefensivelyOverrun == true)
                   {
                      totalValue = 1.0;
                   }
                   if ((age == cAge1) && (cardAgePreReq == cAge1))
                   {
-                     totalValue = 5000.0; // Send these cards first. 
+                     totalValue = 5000.0; // Send these cards first.
                   }
+               }
+
+               // Prio Falconet/Organ Gun shipments in age3.
+               if ((unitType == cUnitTypeFalconet || unitType == cUnitTypeOrganGun) && age == cAge3)
+               {
+                  totalValue *= 2;
                }
                
                // Handle resource crates.
                if ((cardFlags & cHCCardFlagResourceCrate) == cHCCardFlagResourceCrate)
-               { 
+               {
                   if (bankedTotalResources >= 10000) // If we have a lot of resources already reduce the value.
                   {
                      totalValue = totalValue / 2.0;
                   }
-                  else if (homeBaseUnderAttack == true)
+                  else if (gDefensivelyOverrun == true)
                   {
                      totalValue = 1.0;
                   }
                   else if (influenceValue > 0.0)
                   {
                      if (kbUnitCount(cMyID, cUnitTypeNativeEmbassy, cUnitStateAlive) +
-                         kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive) > 0)
+                        kbUnitCount(cMyID, cUnitTypedePalace, cUnitStateAlive) > 0)
                      {
                         totalValue -= 0.2; // Put it lower than other crates that deliver the same amount.
                      }
@@ -2575,7 +2529,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                            totalValue -= 0.1;
                         }
                      }
-   
+                     
                      if (gRevolutionType != 0)
                      {
                         if (xsArrayGetFloat(gResourceNeeds, mostResource) > 0.0)
@@ -2588,9 +2542,9 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                
                // Handle 'Advanced Trading Post' and 'Advanced Tambos'.
                if ((tech == cTechHCAdvancedTradingPost) ||
-                   (tech == cTechDEHCAdvancedTambos))
-               {  
-                  if ((homeBaseUnderAttack == false) && (kbUnitCount(cMyID, cUnitTypeTradingPost, cUnitStateAlive) >= 1))
+                  (tech == cTechDEHCAdvancedTambos))
+               {
+                  if ((gDefensivelyOverrun == false) && (kbUnitCount(cMyID, cUnitTypeTradingPost, cUnitStateAlive) >= 1))
                   {
                      totalValue = 1000.0;
                   }
@@ -2610,21 +2564,20 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   (tech == cTechYPHCNativeHitpoints) || (tech == cTechYPHCNativeHitpointsIndians) ||
                   (tech == cTechYPHCNativeIncorporation) || (tech == cTechYPHCNativeIncorporationIndians) ||
                   (tech == cTechHCXPBlackArrow) || (tech == cTechHCNativeChampionsDutchTeam) ||
-                  (tech == cTechYPHCNativeIncorporation) || (tech == cTechYPHCNativeIncorporationIndians) ||
-                  (tech == cTechDEHCIndianFriendshipMexican) || (tech == cTechDEHCShotgunMessengers)) &&
+                  (tech == cTechDEHCShotgunMessengers)) &&
                   (xsArrayGetSize(kbVPSiteQuery(cVPNative, cMyID, cVPStateCompleted)) < 1))
                {
                   totalValue = 1.0; // Makes no sense to send these when we have no alive Native Trading Posts.
                }                    // Otherwise default the value based on age because the cards aren't really good.
-                  
+               
                if ((tech == cTechDEHCCequeSystem) && (kbUnitCount(cMyID, cUnitTypeTradingPost, cUnitStateAlive) < 1))
                {
                   totalValue = 1.0;
                }
-   
+               
                if ((tech == cTechHCAdvancedArsenal) || (tech == cTechHCAdvancedArsenalGerman))
                {
-                  if ((homeBaseUnderAttack == true) || (kbUnitCount(cMyID, cUnitTypeArsenal, cUnitStateAlive) < 1))
+                  if ((gDefensivelyOverrun == true) || (kbUnitCount(cMyID, cUnitTypeArsenal, cUnitStateAlive) < 1))
                   {
                      totalValue = 1.0;
                   }
@@ -2638,21 +2591,21 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   }
                }
                
-               if (tech == cTechHCXPNewWaysIroquois)
-               { 
-                  if ((homeBaseUnderAttack == true) || (kbUnitCount(cMyID, cUnitTypeLonghouse, cUnitStateAlive) < 1))
+               if ((tech == cTechDEHCSpringfieldArmory) || (tech == cTechDEHCMilaneseArsenal))
+               {
+                  if (gDefensivelyOverrun == true)
                   {
                      totalValue = 1.0;
                   }
-                  else if (age >= cAge3)
+                  else
                   {
-                     totalValue = 1300.0; // High priority in age3, default otherwise.
+                     totalValue = 1305.0; // High prio cards, because we get a free Arsenal too.
                   }
                }
-
-               if (tech == cTechHCXPNewWaysSioux)
-               { 
-                  if ((homeBaseUnderAttack == true) || (kbUnitCount(cMyID, cUnitTypeTeepee, cUnitStateAlive) < 1))
+               
+               if (tech == cTechHCXPNewWaysIroquois)
+               {
+                  if ((gDefensivelyOverrun == true) || (kbUnitCount(cMyID, cUnitTypeLonghouse, cUnitStateAlive) < 1))
                   {
                      totalValue = 1.0;
                   }
@@ -2662,17 +2615,29 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   }
                }
                
-               if ((tech == cTechDEHCMachuPicchu) && (homeBaseUnderAttack == false))
+               if (tech == cTechHCXPNewWaysSioux)
+               {
+                  if ((gDefensivelyOverrun == true) || (kbUnitCount(cMyID, cUnitTypeTeepee, cUnitStateAlive) < 1))
+                  {
+                     totalValue = 1.0;
+                  }
+                  else if (age >= cAge3)
+                  {
+                     totalValue = 1300.0; // High priority in age3, default otherwise.
+                  }
+               }
+               
+               if ((tech == cTechDEHCMachuPicchu) && (gDefensivelyOverrun == false))
                {
                   totalValue = 2500.0; // Big, but smaller than Fort Wagon.
                }
-
+               
                // This is not perfect for lower difficulties but it's something.
                if ((cMyCiv == cCivOttomans) && (tech == cTechHCMosqueConstruction))
                {
                   if ((kbUnitCount(cMyID, cUnitTypeChurch, cUnitStateABQ) >= 1) &&
-                      (kbTechGetStatus(cTechChurchAbbassidMarket) != cTechStatusActive) &&
-                      (kbTechGetStatus(cTechChurchTanzimat) != cTechStatusActive))
+                     (kbTechGetStatus(cTechChurchAbbassidMarket) != cTechStatusActive) &&
+                     (kbTechGetStatus(cTechChurchTanzimat) != cTechStatusActive))
                   {
                      totalValue = 5.0; // Medium priority
                   }
@@ -2681,12 +2646,12 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                      totalValue = 1.0;
                   }
                }
-
+               
                if ((tech == cTechHCBanks1) || (tech == cTechHCBanks2))
                {
                   // We need to increase BL of either.
-                  if ((kbUnitCount(cMyID, cUnitTypeBank, cUnitStateAlive) >= kbGetBuildLimit(cMyID, cUnitTypeBank)) || 
-                      (kbUnitCount(cMyID, cUnitTypeSettler, cUnitStateAlive) >= kbGetBuildLimit(cMyID, cUnitTypeSettler))) 
+                  if ((kbUnitCount(cMyID, cUnitTypeBank, cUnitStateAlive) >= kbGetBuildLimit(cMyID, cUnitTypeBank)) ||
+                     (kbUnitCount(cMyID, cUnitTypeSettler, cUnitStateAlive) >= kbGetBuildLimit(cMyID, cUnitTypeSettler)))
                   {
                      totalValue = 1510.0;
                   }
@@ -2695,7 +2660,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                      totalValue = 1.0;
                   }
                }
-   
+               
                if ((tech == cTechHCGermantownFarmers) && (gTimeToFarm == false))
                {
                   totalValue = 1.0;
@@ -2716,10 +2681,10 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   }
                   totalValue = 90.0 * numberTorpsOnMine;
                }
-   
+               
                if (tech == cTechDEHCFedCulpeperMinutemen)
                {
-                  if (homeBaseUnderAttack == true)
+                  if (gDefensivelyOverrun == true)
                   {
                      totalValue = 80.0 * 1.5 * kbUnitCount(cMyID, cUnitTypeTownCenter, cUnitStateAlive);
                   }
@@ -2728,10 +2693,10 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                      totalValue = 1.0;
                   }
                }
-   
+               
                if (tech == cTechDEHCGidanSarkin)
                {
-                  if (homeBaseUnderAttack == true)
+                  if (gDefensivelyOverrun == true)
                   {
                      totalValue = 1.0;
                   }
@@ -2744,44 +2709,22 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                      totalValue = 650.0;
                   }
                }
-   
+               
                if (tech == cTechDEHCFedBostonTeaParty)
                {
                   totalValue = 1.0;
                }
-   
+               
                // Revolution cards.
                if (gRevolutionType != 0)
                {
                   if ((gRevolutionType & cRevolutionMilitary) == cRevolutionMilitary)
                   {
-                     if ((tech == cTechDEHCREVDhimma) || (tech == cTechDEHCREVCitizenship) || (tech == cTechDEHCREVCitizenshipOutpost) ||
+                     if ((tech == cTechDEHCREVCitizenshipHaiti) || (tech == cTechDEHCREVDhimma) || (tech == cTechDEHCREVCitizenship) ||
+                         (tech == cTechDEHCREVCitizenshipOutpost) || (tech == cTechDEHCREVMXEmpresarioContracts) || (tech == cTechDEHCREVCitizenshipChile) ||
                          (tech == cTechDEHCREVAcehExports) || (tech == cTechDEHCREVMinasGerais) || (tech == cTechDEHCREVSalitrera))
                      {
-                        // We are running out of resources, send the citizenship shipment to restore our economy.
-                        if ((xsArrayGetFloat(gResourceNeeds, cResourceFood) > -1000.0) ||
-                            (xsArrayGetFloat(gResourceNeeds, cResourceWood) > -1000.0) ||
-                            (xsArrayGetFloat(gResourceNeeds, cResourceGold) > -1000.0))
-                        {
-                           totalValue = 3000.0;
-                        }
-                        else
-                        {
-                           totalValue = 1.0;
-                        }
-                     }
-                  }
-                  if (tech == cTechDEHCREVNothernWilderness)
-                  {
-                     // We are running out of resources, send the "citizenship" shipment to restore our economy.
-                     if ((xsArrayGetFloat(gResourceNeeds, cResourceFood) > -1000.0) ||
-                         (xsArrayGetFloat(gResourceNeeds, cResourceGold) > -1000.0))
-                     {
-                        totalValue = 3000.0;
-                     }
-                     else
-                     {
-                        totalValue = 1.0;
+                        totalValue = 99999999.0; // Get it, we need to be able to build again...
                      }
                   }
                   if (tech == cTechDEHCREVTurkuAcademy)
@@ -2803,8 +2746,8 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                   if (tech == cTechDEHCREVShipHomesteadWagons)
                   {
                      if (((aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gFarmUnit) >= 0) ||
-                          (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gPlantationUnit) >= 0)) &&
-                         (xsArrayGetFloat(gResourceNeeds, cResourceWood) >= 600.0))
+                        (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gPlantationUnit) >= 0)) &&
+                        (xsArrayGetFloat(gResourceNeeds, cResourceWood) >= 600.0))
                      {
                         totalValue = 2000.0;
                      }
@@ -2813,8 +2756,42 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                
                // Set a minimum value based on age prerequisite if the card hasn't been processed above.
                if (totalValue < 1.0)
-               { 
-                  if (gRevolutionType == 0)
+               {
+                  // If we have an important upgrade card, and we're not in danger/have a healthy army we give it good prio.
+                  if (cDifficultyCurrent >= cDifficultyHard && isImportantUpgradeCard(tech) == true &&
+                      gDefensivelyOverrun == false && currentMilitaryPercentage > 0.5)
+                  {
+                     switch (age)
+                     {
+                        case cAge1:
+                        {
+                           totalValue = 400.0;
+                           break;
+                        }
+                        case cAge2:
+                        {
+                           totalValue = 700.0;
+                           break;
+                        }
+                        case cAge3:
+                        {
+                           totalValue = 1000.0;
+                           break;
+                        }
+                        case cAge4:
+                        {
+                           totalValue = 1400.0;
+                           break;
+                        }
+                        case cAge5:
+                        {
+                           totalValue = 1600.0;
+                           break;
+                        }
+                     }
+                     totalValue += aiRandInt(50);
+                  }
+                  else if (gRevolutionType == 0)
                   {
                      switch (cardAgePreReq)
                      {
@@ -2858,23 +2835,29 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
          {
             totalValue = totalValue * 1.1;
          }
-
-         float maxDistance = kbBaseGetMaximumResourceDistance(cMyID, mainBaseID);
+         
+         float maxDistance = aiGetMaxGatherRangeOverride();
+         vector searchPosition = aiGetGatherCenterPositionOverride();
+         if (maxDistance == -1.0)
+         {
+            maxDistance = kbBaseGetMaximumResourceDistance(cMyID, mainBaseID);
+            searchPosition = kbBaseGetLocation(cMyID, mainBaseID);
+         }
          
          // Handle cards which ship the food resource (not crates) to delay our time to start farming.
          if ((gTimeToFarm == false) &&
-             ((kbProtoUnitIsType(cMyID, unitType, cUnitTypeHuntable) == true) || (unitType == cUnitTypeYPBerryWagon1)))
+            ((kbProtoUnitIsType(cMyID, unitType, cUnitTypeHuntable) == true) || (unitType == cUnitTypeYPBerryWagon1)))
          {
             int foodAmount = 0;
             if ((cMyCiv == cCivJapanese) || (cMyCiv == cCivSPCJapanese) || (cMyCiv == cCivSPCJapaneseEnemy))
             {
-               foodAmount = kbGetAmountValidResources(mainBaseID, cResourceFood, cAIResourceSubTypeEasy, maxDistance);
+               foodAmount = kbGetAmountValidResourcesByLocation(searchPosition, cResourceFood, cAIResourceSubTypeEasy, maxDistance);
                foodAmount = foodAmount + (kbUnitCount(cMyID, cUnitTypeYPBerryWagon1, cUnitStateAlive) +
-                                          kbUnitCount(cMyID, cUnitTypeypBerryBuilding, cUnitStateBuilding)) * 5000.0;
+                  kbUnitCount(cMyID, cUnitTypeypBerryBuilding, cUnitStateBuilding)) * 5000.0;
             }
             else
             {
-               foodAmount = kbGetAmountValidResources(mainBaseID, cResourceFood, cAIResourceSubTypeHunt, maxDistance);
+               foodAmount = kbGetAmountValidResourcesByLocation(searchPosition, cResourceFood, cAIResourceSubTypeHunt, maxDistance);
             }
             
             float percentOnFood = xsArrayGetFloat(gRawResourcePercentages, cResourceFood);
@@ -2892,20 +2875,20 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
          
          // Handle cards which ship the gold resource (not crates) to delay our time to start plantations.
          if ((gTimeForPlantations == false) &&
-             ((unitType == cUnitTypedeProspectorWagon) || (unitType == cUnitTypedeProspectorWagonGold) ||
-              (unitType == cUnitTypedeProspectorWagonSilver) || (unitType == cUnitTypedeProspectorWagonCoal) ||
-              (unitType == cUnitTypedeREVProspectorWagon)))
+            ((unitType == cUnitTypedeProspectorWagon) || (unitType == cUnitTypedeProspectorWagonGold) ||
+            (unitType == cUnitTypedeProspectorWagonSilver) || (unitType == cUnitTypedeProspectorWagonCoal) ||
+            (unitType == cUnitTypedeREVProspectorWagon)))
          {
-            int goldAmount = kbGetAmountValidResources(mainBaseID, cResourceGold, cAIResourceSubTypeEasy, maxDistance);
+            int goldAmount = kbGetAmountValidResourcesByLocation(searchPosition, cResourceGold, cAIResourceSubTypeEasy, maxDistance);
             float percentOnGold = xsArrayGetFloat(gRawResourcePercentages, cResourceGold);
             int numGoldGatherers = percentOnGold * kbUnitCount(cMyID, gEconUnit, cUnitStateAlive);
-
+            
             goldAmount = goldAmount + (kbUnitCount(cMyID, cUnitTypedeProspectorWagon, cUnitStateAlive) +
-                                       kbUnitCount(cMyID, cUnitTypedeProspectorWagonGold, cUnitStateAlive) +
-                                       kbUnitCount(cMyID, cUnitTypedeProspectorWagonSilver, cUnitStateAlive) +
-                                       kbUnitCount(cMyID, cUnitTypedeProspectorWagonCoal, cUnitStateAlive)) * 2000.0;
+               kbUnitCount(cMyID, cUnitTypedeProspectorWagonGold, cUnitStateAlive) +
+               kbUnitCount(cMyID, cUnitTypedeProspectorWagonSilver, cUnitStateAlive) +
+               kbUnitCount(cMyID, cUnitTypedeProspectorWagonCoal, cUnitStateAlive)) * 2000.0;
             goldAmount = goldAmount + kbUnitCount(cMyID, cUnitTypedeREVProspectorWagon, cUnitStateAlive) * 100000.0;
-
+            
             if (numGoldGatherers < 1)
             {
                numGoldGatherers = 1;
@@ -2920,14 +2903,14 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
          // Handle cards which ship the wood resource (not crates) to delay our time to start buying wood.
          if ((unitType == cUnitTypeYPGroveWagon) ||
             ((tech == cTechDEHCREVTreeSpawn) &&
-             (kbUnitCount(cMyID, cUnitTypeHouseEast, cUnitStateAlive) + kbUnitCount(cMyID, gHouseUnit, cUnitStateAlive) +
-              kbUnitCount(cMyID, cUnitTypeBlockhouse, cUnitStateAlive) > 15)))
+            (kbUnitCount(cMyID, cUnitTypeHouseEast, cUnitStateAlive) + kbUnitCount(cMyID, gHouseUnit, cUnitStateAlive) +
+            kbUnitCount(cMyID, cUnitTypeBlockhouse, cUnitStateAlive) > 15)))
          {
-            int woodAmount = kbGetAmountValidResources(mainBaseID, cResourceWood, cAIResourceSubTypeEasy, maxDistance);
+            int woodAmount = kbGetAmountValidResourcesByLocation(searchPosition, cResourceWood, cAIResourceSubTypeEasy, maxDistance);
             float percentOnWood = xsArrayGetFloat(gRawResourcePercentages, cResourceWood);
             int numWoodGatherers = percentOnWood * kbUnitCount(cMyID, gEconUnit, cUnitStateAlive);
             woodAmount = woodAmount + (kbUnitCount(cMyID, cUnitTypeYPGroveWagon, cUnitStateAlive) +
-                                       kbUnitCount(cMyID, cUnitTypeypGroveBuilding, cUnitStateBuilding)) * 5000.0;
+               kbUnitCount(cMyID, cUnitTypeypGroveBuilding, cUnitStateBuilding)) * 5000.0;
             if (numWoodGatherers < 1)
             {
                numWoodGatherers = 1;
@@ -2938,12 +2921,12 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                totalValue = totalValue * 1.2;
             }
          }
-
-         isMilitaryUnit = (((cardFlags & cHCCardFlagMilitary) == cHCCardFlagMilitary) &&
-                           ((cardFlags & cHCCardFlagUnit) == cHCCardFlagUnit) && ((cardFlags & cHCCardFlagWater) == 0)) ||
-                           (kbProtoUnitIsType(cMyID, unitType, cUnitTypeLogicalTypeLandMilitary));
          
-         if ((age < cAge3) && (isMilitaryUnit == true) && (homeBaseUnderAttack == false))
+         isMilitaryUnit = (((cardFlags & cHCCardFlagMilitary) == cHCCardFlagMilitary) &&
+            ((cardFlags & cHCCardFlagUnit) == cHCCardFlagUnit) && ((cardFlags & cHCCardFlagWater) == 0)) ||
+            (kbProtoUnitIsType(cMyID, unitType, cUnitTypeLogicalTypeLandMilitary));
+         
+         if ((age < cAge3) && (isMilitaryUnit == true) && (gDefensivelyOverrun == false))
          {
             totalValue = totalValue / econBias; // Decrease value of military unit for boomer.
          }
@@ -2955,15 +2938,15 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
          
          bool(int, int, int, int) isAffectingUnitPick = [](int unitPickIndex = -1, int unitType = -1, int cardFlags = 0, int tech = -1) -> bool
          {
-            return ((unitPickIndex >= 0) && 
-                    (((unitType >= 0) && (unitType == unitPickIndex)) ||
-                      (((cardFlags & cHCCardFlagTrainPoints) == 0) &&
-                      (kbTechAffectsUnit(tech, unitPickIndex) == true) &&
-                      ((kbUnitCount(cMyID, unitPickIndex, cUnitStateABQ) *
-                      (kbUnitCostPerResource(unitPickIndex, cResourceGold) +
-                       kbUnitCostPerResource(unitPickIndex, cResourceWood) +
-                       kbUnitCostPerResource(unitPickIndex, cResourceFood) +
-                       kbUnitCostPerResource(unitPickIndex, cResourceInfluence))) > 1000.0))));
+            return ((unitPickIndex >= 0) &&
+               (((unitType >= 0) && (unitType == unitPickIndex)) ||
+               (((cardFlags & cHCCardFlagTrainPoints) == 0) &&
+               (kbTechAffectsUnit(tech, unitPickIndex) == true) &&
+               ((kbUnitCount(cMyID, unitPickIndex, cUnitStateABQ) *
+               (kbUnitCostPerResource(unitPickIndex, cResourceGold) +
+               kbUnitCostPerResource(unitPickIndex, cResourceWood) +
+               kbUnitCostPerResource(unitPickIndex, cResourceFood) +
+               kbUnitCostPerResource(unitPickIndex, cResourceInfluence))) > 1000.0))));
          };
          
          if (isAffectingUnitPick(landUnitPickPrimary, unitType, cardFlags, tech) == true)
@@ -2977,22 +2960,22 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
          
          // Handle cards which should be sent early, for their respective age, for best value.
          if (((cardFlags & cHCCardFlagTrickleGold) == cHCCardFlagTrickleGold) ||
-             ((cardFlags & cHCCardFlagTrickleWood) == cHCCardFlagTrickleWood) ||
-             ((cardFlags & cHCCardFlagTrickleFood) == cHCCardFlagTrickleFood) ||
-             ((cardFlags & cHCCardFlagTrickleXP) == cHCCardFlagTrickleXP) ||
-             ((cardFlags & cHCCardFlagTrickleTrade) == cHCCardFlagTrickleTrade) ||
-             (tech == cTechDEHCChichaBrewing) || (tech == cTechHCXPBankWagon) ||
-             (tech == cTechHCBetterBanks) || (tech == cTechHCXPAdoption) ||
-             (tech == cTechHCXPSpanishGold) || (tech == cTechHCXPOldWaysIroquois) ||
-             (tech == cTechHCXPOldWaysSioux) || (tech == cTechHCXPOldWaysAztec) ||
-             (tech == cTechDEHCOldWaysInca))
+            ((cardFlags & cHCCardFlagTrickleWood) == cHCCardFlagTrickleWood) ||
+            ((cardFlags & cHCCardFlagTrickleFood) == cHCCardFlagTrickleFood) ||
+            ((cardFlags & cHCCardFlagTrickleXP) == cHCCardFlagTrickleXP) ||
+            ((cardFlags & cHCCardFlagTrickleTrade) == cHCCardFlagTrickleTrade) ||
+            (tech == cTechDEHCChichaBrewing) || (tech == cTechHCXPBankWagon) ||
+            (tech == cTechHCBetterBanks) || (tech == cTechHCXPAdoption) ||
+            (tech == cTechHCXPSpanishGold) || (tech == cTechHCXPOldWaysIroquois) ||
+            (tech == cTechHCXPOldWaysSioux) || (tech == cTechHCXPOldWaysAztec) ||
+            (tech == cTechDEHCOldWaysInca) || (tech == cTechDEHCJesuitInfluence))
          {
             totalValue = totalValue * 2.3;
          }
          
          // Handle cards which changes gather rate.
          if (((cardFlags & cHCCardFlagGatherRate) == cHCCardFlagGatherRate) &&
-             (kbTechAffectsUnit(tech, cUnitTypeAbstractVillager) == true))
+            (kbTechAffectsUnit(tech, cUnitTypeAbstractVillager) == true))
          {
             static int resourceTypes = -1;
             static int resourceSubTypes = -1;
@@ -3000,7 +2983,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
             {
                resourceTypes = xsArrayCreateInt(9, 0, "Resource Types");
                resourceSubTypes = xsArrayCreateInt(9, 0, "Resource Sub Types");
-
+               
                xsArraySetInt(resourceTypes, 0, cResourceFood);
                xsArraySetInt(resourceSubTypes, 0, cAIResourceSubTypeEasy);
                xsArraySetInt(resourceTypes, 1, cResourceFood);
@@ -3020,7 +3003,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                xsArraySetInt(resourceTypes, 8, cResourceGold);
                xsArraySetInt(resourceSubTypes, 8, cAIResourceSubTypeFish);
             }
-
+            
             int resourceType = -1;
             int resourceSubType = -1;
             float numResourceGatherers = 0;
@@ -3044,12 +3027,17 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                }
             }
          }
-
+         
          // Don't send boat cards when we're ahead on the water.
          if (((cardFlags & cHCCardFlagMilitary) == cHCCardFlagMilitary) && ((cardFlags & cHCCardFlagWater) == cHCCardFlagWater) &&
-             (gNetNavyValue < 0.0))
+            (gNetNavyValue < 0.0))
          {
-            totalValue = 0.1;
+            // ADDED: Oct 30, 2025: We still want to send on island maps when net = -1 (meaning no one has ships yet)
+            if (gStartOnDifferentIslands != true || gNetNavyValue < -100.0)
+            {
+               totalValue = 0.1;
+            }
+            // END ADDED
          }
          
          // Slight prefererence for team cards when we have at least one ally (10% per ally).
@@ -3057,14 +3045,14 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
          {
             totalValue = totalValue * (1.0 + 0.1 * getAllyCount());
          }
-
-         if ((homeBaseUnderAttack == true) && (isMilitaryUnit == true))
+         
+         if ((gDefensivelyOverrun == true) && (isMilitaryUnit == true))
          {
             totalValue = totalValue * 1.5; // Prioritize military units when under attack.
          }
-
+         
          debugHCCards("We gave card " + kbGetTechName(tech) + " a total value of: " + totalValue);
-
+         
          if (totalValue > bestCardValue)
          {
             bestCardValue = totalValue;
@@ -3075,12 +3063,12 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
    }
    
    // We're aging up, are not under attack and are not missing any important shipment. Save this shipment for next age.
-   if ((agingUp() == true) && (homeBaseUnderAttack == false) && (bestCardValue <= 450.0))
+   if ((agingUp() == true) && (gDefensivelyOverrun == false) && (bestCardValue <= 450.0))
    {
       debugHCCards("We're aging up, delaying this shipment until then");
       return;
    }
-
+   
    // Don't send more than 1 card in Exploration Age on hard+.
    if (cDifficultyCurrent >= cDifficultyHard)
    {
@@ -3105,7 +3093,7 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
    {
       deck = aiHCGetExtendedDeck();
    }
-
+   
    if (bestCard >= 0)
    {
       // Where to drop shipment.
@@ -3113,11 +3101,11 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
       {
          int gatherUnitID = -1;
          cardFlags = aiHCDeckGetCardFlags(deck, bestCard);
-
+         
          isMilitaryUnit = (((cardFlags & cHCCardFlagMilitary) == cHCCardFlagMilitary) &&
-                           ((cardFlags & cHCCardFlagUnit) == cHCCardFlagUnit) && ((cardFlags & cHCCardFlagWater) == 0)) ||
-                           (kbProtoUnitIsType(cMyID, unitType, cUnitTypeLogicalTypeLandMilitary));
-
+            ((cardFlags & cHCCardFlagUnit) == cHCCardFlagUnit) && ((cardFlags & cHCCardFlagWater) == 0)) ||
+            (kbProtoUnitIsType(cMyID, unitType, cUnitTypeLogicalTypeLandMilitary));
+         
          if (isMilitaryUnit == true)
          {
             planID = aiPlanGetIDByTypeAndVariableType(cPlanCombat, cCombatPlanCombatType, cCombatPlanCombatTypeAttack);
@@ -3143,12 +3131,13 @@ void shipGrantedHandler(int parm = -1) // parm is unused.
                }
             }
          }
-
+         
          if (gatherUnitID < 0)
          {
             gatherUnitID = findBestHCGatherUnit(kbBaseGetMainID(cMyID));
          }
          aiSetHCGatherUnit(gatherUnitID);
+         debugHCCards("Setting HC gather point to unit: " + gatherUnitID + ".");
       }
       debugHCCards("Choosing card: " + kbGetTechName(aiHCDeckGetCardTechID(deck, bestCard)));
       aiHCDeckPlayCard(bestCard, bestCardIsExtended);
@@ -3167,5 +3156,163 @@ minInterval 20
    if (kbResourceGet(cResourceShips) > 0)
    {
       shipGrantedHandler(); // Spend the surplus.
+   }
+}
+
+//==============================================================================
+// transportShipmentArrive()
+// This is an event handler that gets called each time a HC shipment arrives.
+//==============================================================================
+void transportShipmentArrive(int techID = -1)
+{
+   debugHCCards("We've received a shipment with the name: " + kbGetTechName(techID));
+   switch (techID)
+   {
+      case cTechDEHCREVCitizenshipHaiti:
+      case cTechDEHCREVCitizenship:
+      case cTechDEHCREVMinasGerais:
+      case cTechDEHCREVAcehExports:
+      case cTechDEHCREVDhimma:
+      case cTechDEHCREVMXEmpresarioContracts:
+      case cTechDEHCREVCitizenshipOutpost:
+      case cTechDEHCREVCitizenshipChile:
+      {
+         // Intended core echo.
+         debugCore("We've sent the card to enable our economy again!");
+         cvOkToGatherFood = true;
+         cvOkToGatherWood = true;
+         cvOkToGatherGold = true;
+         gRevolutionType = cRevolutionEconomic;
+         gEconUnit = cUnitTypeSettler;
+         gRevoltedAndCantBuild = false;
+         if (gFishingBoatMaintainPlan > 0)
+         {
+            xsEnableRule("fishManager");
+         }
+         // Restore our Settler maintain nstuff.
+         for (i = cAge1; <= cvMaxAge)
+         {
+            xsArraySetInt(gTargetSettlerCounts, i, xsArrayGetInt(gTargetSettlerCountsDefault, i));
+         }
+         // We have restored our array back to our default values but if our newly obtained gEconUnit has a lower bl than we saved
+         // in our default array we need to adapt. For example the Dutch have >50 in their default array in cAge5 while their now
+         // obtained Settler will have a 50 BL again.
+         int buildLimit = kbGetBuildLimit(cMyID, gEconUnit);
+         for (i = cAge1; <= cvMaxAge)
+         {
+            if (xsArrayGetInt(gTargetSettlerCounts, i) > buildLimit)
+            {
+               xsArraySetInt(gTargetSettlerCounts, i, buildLimit);
+            }
+         }
+         updateSettlerCounts();
+         popManager(false, true);
+         break;
+      }
+      // These cards increases our Settler build limit by 5.
+      case cTechHCBanks1:
+      case cTechHCBanks2:
+      {
+         for (i = cAge1; <= cvMaxAge)
+         {
+            xsArraySetInt(gTargetSettlerCounts, i, xsArrayGetInt(gTargetSettlerCounts, i) + 5);
+         }
+         updateSettlersAndPopManager();
+         break;
+      }
+      case cTechDEHCFedGoldRush: // USA Federal card that turns their Settler spawning into the Ottoman mechanic.
+      {
+         updateSettlersAndPopManager();
+         // It only makes sense to enable this spawning tracker if we're not allowed to reach the build limit of our gEconUnit.
+         int comparisonDifficulty = gSPC == true ? cDifficultyExpert : cDifficultyHard;
+         if ((cDifficultyCurrent < comparisonDifficulty) || (cvMaxCivPop > -1))
+         {
+            debugHCCards("Turning on Rule 'toggleAutomaticSettlerSpawning' because we sent the Gold Rush card" +
+               " and still have build limits to take into account");
+            xsEnableRule("toggleAutomaticSettlerSpawning");
+         }
+         break;
+      }
+      case cTechHCGermantownFarmers:
+      {
+         createSimpleMaintainPlan(cUnitTypeSettlerWagon, kbGetBuildLimit(cMyID, cUnitTypeSettlerWagon), true,
+            kbBaseGetMainID(cMyID), 1);
+         break;
+      }
+      case cTechDEHCExtensiveFortificationsEuropean:
+      {
+         updateWantedTowers();
+         break;
+      }
+      case cTechHCXPNewWaysSioux:    // Lakota New Ways card.
+      case cTechHCXPNewWaysIroquois: // Haudenosaunee New Ways card.
+      {
+         xsEnableRule("arsenalUpgradeMonitor");
+         break;
+      }
+      case cTechHCAdvancedArsenalGerman:
+      case cTechHCAdvancedArsenal:
+      case cTechDEHCSpringfieldArmory:
+      case cTechDEHCMilaneseArsenal:
+      {
+         xsEnableRule("advancedArsenalUpgradeMonitor");
+         // In case we get this card in Age2 we need to enable this rule now since otherwise
+         // it won't be enabled until Age 3.
+         xsEnableRule("arsenalUpgradeMonitor");
+         xsEnableRule("arsenalConstructionMonitor");
+         break;                                 
+      }
+      case cTechHCUnlockFactory:
+      case cTechHCRobberBarons:
+      case cTechHCUnlockFactoryGerman:
+      case cTechHCRobberBaronsGerman:
+      case cTechHCXPIndustrialRevolution:
+      case cTechHCXPIndustrialRevolutionGerman:
+      case cTechDEHCREVUnlockFactory:
+      case cTechDEHCREVIndustrialRevolution:
+      case cTechDEHCREVRobberBarons:
+      case cTechDEHCFedNewHampshireManufacturing:
+      case cTechDEHCPorfiriato:
+      case cTechDEHCREVMXRobberBarons2:
+      case cTechDEHCREVMXUnlockFactory:
+      case cTechDEHCREVMXCaliforniaRobberBarons:
+      case cTechDEHCREVFactoryPolish:
+      case cTechDEHCREVFactoryPrussia:
+      {
+         if (cDifficultyCurrent >= cDifficultyHard)
+         {
+            if (xsIsRuleEnabled("factoryUpgradeMonitor") == false)
+            {
+               xsEnableRule("factoryUpgradeMonitor");
+            }
+         }
+         if (xsIsRuleEnabled("factoryTacticMonitor") == false)
+         {
+            xsEnableRule("factoryTacticMonitor");
+         }
+         break;
+      }
+      case cTechHCUnlockFort:
+      case cTechHCUnlockFortGerman:
+      case cTechHCUnlockFortVauban:
+      case cTechHCREVShipFortWagon:
+      case cTechHCXPUnlockFort2:
+      case cTechHCXPUnlockFort2German:
+      case cTechDEHCREVShipFortWagonOutpost:
+      case cTechDEHCKalmarCastle:
+      case cTechDEHCImmigrantsRussian:
+      case cTechDEHCFedPutnamEngineering:
+      case cTechDEHCFedMXTriasFortifications:
+      case cTechDEHCChapultepecCastle:
+      case cTechDEHCREVMXShipFortWagon2:
+      case cTechDEHCUnlockFort3:
+      case cTechDEHCREVQuebec:
+      case cTechDEHCVilniusFortifications:
+      case cTechDEHCREVZaporozhianSich:
+      case cTechDEHCREVTeutonCastle:
+      {
+         forwardBaseManager(); // Make sure our Fort Wagons are handled instantly.
+         break;
+      }
    }
 }

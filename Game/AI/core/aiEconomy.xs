@@ -926,7 +926,7 @@ int getNumberPlanGatherers(int resource = cResourceGold, int subType = cAIResour
 {
    int numPlans = aiPlanGetActiveCount();
    int count = 0;
-
+   
    for (i = 0; < numPlans)
    {
       int planID = aiPlanGetIDByActiveIndex(i);
@@ -935,14 +935,14 @@ int getNumberPlanGatherers(int resource = cResourceGold, int subType = cAIResour
          continue;
       }
       if ((aiPlanGetVariableInt(planID, cGatherPlanResourceType, 0) != resource) ||
-          (aiPlanGetVariableInt(planID, cGatherPlanResourceSubType, 0) != subType))
+         (aiPlanGetVariableInt(planID, cGatherPlanResourceSubType, 0) != subType))
       {
          continue;
       }
       count  += aiPlanGetNumberWantedUnits(planID);
    }
-
-   return (count);
+   
+   return count;
 }
 
 //==============================================================================
@@ -953,29 +953,35 @@ inactive
 group tcComplete
 minInterval 5
 {
+   if (cvOkToGatherCrates == false)
+   {
+      return;
+   }
    static int cratePlanID = -1;
    int totalNumCrates = -1;
    int closeNumCrates = -1;
    int gatherersWanted = -1;
    int planPriority = 89;
    vector mainBaseVec = cInvalidVector;
-
+   
    // If we have a main base, count the number of crates in it.
    if (kbBaseGetMainID(cMyID) < 0)
    {
       return;
    }
-
+   
    // Count available crates.
    totalNumCrates = kbUnitCount(cMyID, cUnitTypeAbstractResourceCrate, cUnitStateAlive) +
-                    kbUnitCount(0, cUnitTypeAbstractResourceCrate, cUnitStateAlive);
-
+      kbUnitCount(0, cUnitTypeAbstractResourceCrate, cUnitStateAlive);
+   
    mainBaseVec = kbBaseGetLocation(cMyID, kbBaseGetMainID(cMyID));
    // Focus on crates in our main base.
    if ((mainBaseVec != cInvalidVector) && (totalNumCrates >= 1))
+   {
       closeNumCrates = getUnitCountByLocation(cUnitTypeAbstractResourceCrate, cMyID, cUnitStateAlive, mainBaseVec, 20.0) +
-                       getUnitCountByLocation(cUnitTypeAbstractResourceCrate, 0, cUnitStateAlive, mainBaseVec, 20.0);
-
+         getUnitCountByLocation(cUnitTypeAbstractResourceCrate, 0, cUnitStateAlive, mainBaseVec, 20.0);
+   }
+   
    if (closeNumCrates <= 0)
    {
       gatherersWanted = 1; // One gatherer if the crates are not close to our base.
@@ -990,12 +996,12 @@ minInterval 5
          gatherersWanted = 5;
       }
    }
-
+   
    if (totalNumCrates <= 0)
    {
       gatherersWanted = 0;
    }
-
+   
    if (cratePlanID < 0) // First run or after plan has gone invalid.
    {
       cratePlanID = aiPlanCreate("Main Base Crate", cPlanGather);
@@ -1008,7 +1014,7 @@ minInterval 5
       aiPlanSetActive(cratePlanID);
       debugEconomy("Activated crate gather plan " + cratePlanID);
    }
-
+   
    if (aiPlanGetState(cratePlanID) == -1)
    {
       debugEconomy("Crate gather plan " + cratePlanID + " is invalid");
@@ -1016,7 +1022,7 @@ minInterval 5
       cratePlanID = -1;
       return; // Set up a valid plan next run.
    }
-
+   
    if (cMyCiv != cCivGermans)
    {
       aiPlanAddUnitType(cratePlanID, gEconUnit, gatherersWanted, gatherersWanted, gatherersWanted);
@@ -1043,12 +1049,17 @@ minInterval 5
 float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 80.0, bool searchAllAreaGroups = false)
 {
    int mainBaseID = kbBaseGetMainID(cMyID);
-
+   
    if (mainBaseID < 0)
    {
-      return (0.0);
+      return 0.0;
    }
-
+   vector searchPosition = aiGetGatherCenterPositionOverride();
+   if (searchPosition == cInvalidVector)
+   {
+      searchPosition = kbBaseGetLocation(cMyID, mainBaseID);
+   }
+   
    //int numGatherers = kbUnitCount(cMyID, gEconUnit, cUnitStateAlive) +
    //                   kbUnitCount(cMyID, cUnitTypeSettlerWagon, cUnitStateAlive);
    int numberBases = kbBaseGetNumber(cMyID);
@@ -1056,7 +1067,7 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
    int resourceAmount = 0;
    //float percentOnResource = xsArrayGetFloat(gRawResourcePercentages, resource);
    //int numResourceGatherers = percentOnResource * numGatherers;
-
+   
    switch (resource)
    {
       case cResourceFood:
@@ -1066,7 +1077,7 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
          {
             if ((cMyCiv != cCivJapanese) && (cMyCiv != cCivSPCJapanese) && (cMyCiv != cCivSPCJapaneseEnemy))
             {
-               startingHuntAmount = kbGetAmountValidResources(mainBaseID, cResourceFood, cAIResourceSubTypeHunt,
+               startingHuntAmount = kbGetAmountValidResourcesByLocation(searchPosition, cResourceFood, cAIResourceSubTypeHunt,
                   maxDistance, searchAllAreaGroups);
             }
             else
@@ -1074,7 +1085,7 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
                startingHuntAmount = 0;
             }
          }
-   
+         
          for (i = 0; < numberBases)
          {
             baseID = kbBaseGetIDByIndex(cMyID, i);
@@ -1084,23 +1095,16 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
             }
             if ((cMyCiv != cCivJapanese) && (cMyCiv != cCivSPCJapanese) && (cMyCiv != cCivSPCJapaneseEnemy))
             {
-               resourceAmount += kbGetAmountValidResources(baseID, cResourceFood, cAIResourceSubTypeHunt,
+               resourceAmount += kbGetAmountValidResourcesByLocation(searchPosition, cResourceFood, cAIResourceSubTypeHunt,
                   maxDistance, searchAllAreaGroups);
             }
             // Don't count fruits unless we're Japanese, they're too slow compared to huntables.
             if ((startingHuntAmount == 0) || (gCountBerries == true))
             {
-               resourceAmount += kbGetAmountValidResources(baseID, cResourceFood, cAIResourceSubTypeEasy,
+               resourceAmount += kbGetAmountValidResourcesByLocation(searchPosition, cResourceFood, cAIResourceSubTypeEasy,
                   maxDistance, searchAllAreaGroups);
             }
          }
-   
-         /*if (civIsAsian() == true || civIsAfrican() == true)
-            numFarms = gNumberFoodPaddies;
-         else
-            numFarms = kbUnitCount(cMyID, gFarmUnit, cUnitStateAlive);
-   
-         numResourceGatherers = numResourceGatherers - numFarms * cMaxSettlersPerFarm;*/
          break;
       }
       case cResourceWood:
@@ -1112,14 +1116,14 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
             {
                continue;
             }
-            resourceAmount += kbGetAmountValidResources(baseID, cResourceWood, cAIResourceSubTypeEasy,
+            resourceAmount += kbGetAmountValidResourcesByLocation(searchPosition, cResourceWood, cAIResourceSubTypeEasy,
                maxDistance, searchAllAreaGroups);
          }
          break;
       }
       case cResourceGold:
       {
-         if ((cMyCiv != cCivXPIroquois) && (cMyCiv != cCivXPSioux) && (cMyCiv != cCivInuit) && (cMyCiv != cCivCharrua))
+         if ((cMyCiv != cCivXPIroquois) && (cMyCiv != cCivXPSioux) && (cMyCiv != cCivInuit) && (cMyCiv != cCivCharrua) && (cMyCiv != cCivCalusa))
          {
             for (i = 0; < numberBases)
             {
@@ -1128,7 +1132,7 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
                {
                   continue;
                }
-               resourceAmount += kbGetAmountValidResources( baseID, cResourceGold, cAIResourceSubTypeEasy,
+               resourceAmount += kbGetAmountValidResourcesByLocation(searchPosition, cResourceGold, cAIResourceSubTypeEasy,
                   maxDistance, searchAllAreaGroups);
             }
          }
@@ -1146,9 +1150,9 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
                kbUnitQuerySetUnitType(mineQuery, cUnitTypeAbstractMine);
                kbUnitQuerySetAscendingSort(mineQuery, true); // Ascending distance from initial location.
             }
-   
+            
             kbUnitQuerySetMaximumDistance(mineQuery, maxDistance);
-   
+            
             for (i = 0; < numberBases)
             {
                baseID = kbBaseGetIDByIndex(cMyID, i);
@@ -1175,7 +1179,7 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
                }
             }
          }
-   
+         
          /*if (civIsAsian() == true || civIsAfrican() == true)
             numFarms = gNumberGoldPaddies;
          else
@@ -1185,8 +1189,8 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
          break;
       }
    }
-
-   return (resourceAmount);
+   
+   return resourceAmount;
 }
 
 
@@ -1204,9 +1208,9 @@ ValidResourceInfo getValidResourceInfo(int resource = cResourceFood, float maxDi
 {
    ValidResourceInfo result;
    int numGatherers = kbUnitCount(cMyID, gEconUnit, cUnitStateAlive) +
-                      kbUnitCount(cMyID, cUnitTypeSettlerWagon, cUnitStateAlive);
+      kbUnitCount(cMyID, cUnitTypeSettlerWagon, cUnitStateAlive);
    float percentOnResource = xsArrayGetFloat(gRawResourcePercentages, resource);
-
+   
    result.amount = getValidResourceAmount(resource, maxDistance, searchAllAreaGroups);
    result.numEstimatedGatherers = percentOnResource * numGatherers;
    if (result.numEstimatedGatherers > 0)
@@ -1217,7 +1221,7 @@ ValidResourceInfo getValidResourceInfo(int resource = cResourceFood, float maxDi
    {
       result.amountPerGatherer = result.amount;
    }
-   return(result);
+   return result;
 }
 
 //==============================================================================
@@ -1231,19 +1235,19 @@ bool handleExcessResources()
    float foodAmount = kbResourceGet(cResourceFood);
    int age = kbGetAge();
    bool inAgeTransition = agingUp();
-
+   
    if (inAgeTransition == true)
    {
       age++;
    }
-
+   
    if (age == cAge1 && gAgeUpResearchPlan < 0)
    {
       xsArraySetFloat(gExtraResourceNeeds, cResourceGold, 0.0);
       xsArraySetFloat(gExtraResourceNeeds, cResourceWood, 0.0);
       xsArraySetFloat(gExtraResourceNeeds, cResourceFood, 800.0);
-
-      return (true);
+      
+      return true;
    }
    else if (age == cAge2 && inAgeTransition == true)
    {
@@ -1252,7 +1256,7 @@ bool handleExcessResources()
       float goldValue = 0.0;
       float woodValue = 0.0;
       float foodValue = 0.0;
-
+      
       if (aiPlanGetType(gAgeUpResearchPlan) == cPlanBuild)
       {
          ageUpPolitician = aiPlanGetVariableInt(gAgeUpResearchPlan, cBuildPlanBuildingTypeID, 0);
@@ -1262,17 +1266,17 @@ bool handleExcessResources()
       {
          ageUpPolitician = aiPlanGetVariableInt(gAgeUpResearchPlan, cResearchPlanTechID, 0);
       }
-
+      
       flags = kbTechGetHCCardFlags(ageUpPolitician);
       goldValue = kbTechGetHCCardValuePerResource(ageUpPolitician, cResourceGold);
       woodValue = kbTechGetHCCardValuePerResource(ageUpPolitician, cResourceWood);
       foodValue = kbTechGetHCCardValuePerResource(ageUpPolitician, cResourceFood);
-
+      
       if (btRushBoom > 0.0)
       {
          // Any politician delivering gold and wood
          if ((goldValue >= 100.0 && woodValue < 100.0 && foodValue < 100.0) ||
-             (goldValue < 100.0 && woodValue >= 100.0 && foodValue < 100.0))
+            (goldValue < 100.0 && woodValue >= 100.0 && foodValue < 100.0))
          {
             xsArraySetFloat(gExtraResourceNeeds, cResourceGold, 0.0);
             xsArraySetFloat(gExtraResourceNeeds, cResourceWood, 0.0);
@@ -1292,21 +1296,21 @@ bool handleExcessResources()
          xsArraySetFloat(gExtraResourceNeeds, cResourceWood, 0.0);
          xsArraySetFloat(gExtraResourceNeeds, cResourceFood, 800.0);
       }
-
-      return (true);
+      
+      return true;
    }
    else if ((age < cAge4) && (gAgeUpResearchPlan < 0))
    {
       // start gathering resources for age up.
       float ageUpGoldNeeded = 1000.0;
       float ageUpFoodNeeded = 1200.0;
-
+      
       if (age == cAge3)
       {
          ageUpGoldNeeded = 1200.0;
          ageUpFoodNeeded = 2000.0;
       }
-
+      
       if (goldAmount < ageUpGoldNeeded)
       {
          xsArraySetFloat(gExtraResourceNeeds, cResourceGold, goldAmount - ageUpGoldNeeded);
@@ -1316,63 +1320,12 @@ bool handleExcessResources()
       {
          xsArraySetFloat(gExtraResourceNeeds, cResourceFood, foodAmount - ageUpFoodNeeded);
       }
-      // We have excess resources, so start planning for age upgrades.
-      gAgeUpPlanTime = 0;
-      return (true);
+      return true;
    }
 
-   /*if (cvOkToTrainArmy == true)
-   {
-      // grab the total resource cost of military maintain plans.
-      float armyGoldNeeded = 0.0 - goldAmount;
-      float armyWoodNeeded = 0.0 - woodAmount;
-      float armyFoodNeeded = 0.0 - foodAmount;
-      int numberMaintainPlans = xsArrayGetSize(gArmyUnitMaintainPlans);
-
-      // Add more until if we have a resource amount exceeding 1000.
-      while (true)
-      {
-         for (i = 0; < numberMaintainPlans)
-         {
-            int maintainPlanID = xsArrayGetInt(gArmyUnitMaintainPlans, i);
-            if (maintainPlanID < 0)
-               continue;
-            int numberToMaintain = aiPlanGetVariableInt(maintainPlanID, cTrainPlanNumberToMaintain, 0);
-            int maintainPUID = aiPlanGetVariableInt(maintainPlanID, cTrainPlanUnitType, 0);
-
-            armyGoldNeeded = armyGoldNeeded + kbUnitCostPerResource(maintainPUID, cResourceGold) * numberToMaintain;
-            armyWoodNeeded = armyWoodNeeded + kbUnitCostPerResource(maintainPUID, cResourceWood) * numberToMaintain;
-            armyFoodNeeded = armyFoodNeeded + kbUnitCostPerResource(maintainPUID, cResourceFood) * numberToMaintain;
-         }
-
-         if (armyGoldNeeded >= 1000.0 || armyWoodNeeded >= 1000.0 || armyFoodNeeded >= 1000.0)
-            break;
-         // Avoiding an infinite loop when there are no plans/nothing to train/units cost nothing.
-         if (armyGoldNeeded <= 0.0 - goldAmount && armyWoodNeeded <= 0.0 - woodAmount &&
-             armyFoodNeeded <= 0.0 - foodAmount)
-            break;
-      }
-
-      if (armyGoldNeeded < 0.0)
-         armyGoldNeeded = 0.0;
-      if (armyWoodNeeded < 0.0)
-         armyWoodNeeded = 0.0;
-      if (armyFoodNeeded < 0.0)
-         armyFoodNeeded = 0.0;
-
-      if (armyGoldNeeded > 0.0 || armyWoodNeeded > 0.0 || armyFoodNeeded > 0.0)
-      {
-         xsArraySetFloat(gExtraResourceNeeds, cResourceGold, armyGoldNeeded);
-         xsArraySetFloat(gExtraResourceNeeds, cResourceWood, armyWoodNeeded);
-         xsArraySetFloat(gExtraResourceNeeds, cResourceFood, armyFoodNeeded);
-
-         return (true);
-      }
-   }*/
-
    debugEconomy("***** WARNING: UNHANDLED EXCESS RESOURCES *****");
-
-   return (false);
+   
+   return false;
 }
 
 //==============================================================================
@@ -1432,7 +1385,7 @@ void updateResourceDistribution(bool force = false)
    int numberBuildingsWanted = 0;
    static int lastChangeTime = 0;
    int time = xsGetTime();
-
+   
    aiSetResourceGathererPercentageWeight(cRGPScript, 1.0);
    aiSetResourceGathererPercentageWeight(cRGPCost, 0.0);
    debugEconomy("updateResourceDistribution(): number plans=" + numPlans);
@@ -1449,7 +1402,7 @@ void updateResourceDistribution(bool force = false)
          {
             // Ottomans train villager automatically.
             if ((cMyCiv != cCivOttomans || (gRevolutionType & cRevolutionEconomic) == cRevolutionEconomic) &&
-                kbUnitCount(cMyID, gEconUnit, cUnitStateABQ) < trainCount && kbGetPop() < kbGetPopCap())
+               kbUnitCount(cMyID, gEconUnit, cUnitStateABQ) < trainCount && kbGetPop() < kbGetPopCap())
             {
                // Reserve gather rate so we always have Villager training at each Town Center
                reserveForVillagers = true;
@@ -1459,7 +1412,7 @@ void updateResourceDistribution(bool force = false)
          if (trainUnitType == gFishingUnit)
          {
             if ((gRevolutionType == 0 || (gRevolutionType & cRevolutionEconomic) == cRevolutionEconomic) &&
-                kbUnitCount(cMyID, gFishingUnit, cUnitStateABQ) < trainCount && kbGetPop() < kbGetPopCap())
+               kbUnitCount(cMyID, gFishingUnit, cUnitStateABQ) < trainCount && kbGetPop() < kbGetPopCap())
             {
                reserveForFishingBoats = true;
             }
@@ -1467,14 +1420,14 @@ void updateResourceDistribution(bool force = false)
          }
       }
       if (planType == cPlanTrain || planType == cPlanBuild || planType == cPlanBuildWall || planType == cPlanResearch ||
-          planType == cPlanRepair)
+         planType == cPlanRepair)
       {
          planGoldNeeded = aiPlanGetFutureNeedsCostPerResource(planID, cResourceGold);
          planWoodNeeded = aiPlanGetFutureNeedsCostPerResource(planID, cResourceWood);
          planFoodNeeded = aiPlanGetFutureNeedsCostPerResource(planID, cResourceFood);
-         totalPlanGoldNeeded = totalPlanGoldNeeded + planGoldNeeded;
-         totalPlanWoodNeeded = totalPlanWoodNeeded + planWoodNeeded;
-         totalPlanFoodNeeded = totalPlanFoodNeeded + planFoodNeeded;
+         totalPlanGoldNeeded += planGoldNeeded;
+         totalPlanWoodNeeded += planWoodNeeded;
+         totalPlanFoodNeeded += planFoodNeeded;
          if (planPri > highestPri)
          {
             highestPri = planPri;
@@ -1487,7 +1440,7 @@ void updateResourceDistribution(bool force = false)
             planGoldNeeded + ", " + planWoodNeeded + ", " + planFoodNeeded + ")");
       }
    }
-
+   
    // Additional build plan demands because we only queue up 1 building of each type at a time.
    if (cvOkToBuild == true)
    {
@@ -1503,65 +1456,12 @@ void updateResourceDistribution(bool force = false)
                planWoodNeeded + ", 0.0)");
          }
       }
-
-      // Mill
-      /*if (gTimeToFarm == true)
-      {
-         if (civIsAsian() == true || civIsAfrican() == true || cMyCiv == cCivDEMexicans)
-            numberBuildingsWanted =
-                ((aiGetNumberDesiredGatherers(cResourceFood) + cMaxSettlersPerFarm - 1) / cMaxSettlersPerFarm) -
-                (gNumberFoodPaddies + gNumberQueuedFoodPaddies);
-         else
-            numberBuildingsWanted = ((aiGetNumberDesiredGatherers(cResourceFood) - 1) / cMaxSettlersPerFarm) -
-                                    kbUnitCount(cMyID, gFarmUnit, cUnitStateABQ);
-         if (numberBuildingsWanted > 0)
-         {
-            planWoodNeeded = numberBuildingsWanted * kbUnitCostPerResource(gFarmUnit, cResourceWood);
-            totalPlanWoodNeeded = totalPlanWoodNeeded + planWoodNeeded;
-            debugEconomy("updateResourceDistribution(): additional mills=" + numberBuildingsWanted + ", needed=(0.0, " +
-                   planWoodNeeded + ", 0.0)");
-         }
-      }
-	  
-	  // Grove
-      if (gTimeForWoodBuildings == true)
-      {
-            numberBuildingsWanted = ((aiGetNumberDesiredGatherers(cResourceWood) - 1) / cMaxSettlersPerWoodBuilding) -
-                                    kbUnitCount(cMyID, gWoodUnit, cUnitStateABQ);
-									
-         if (numberBuildingsWanted > 0)
-         {
-            planWoodNeeded = numberBuildingsWanted * kbUnitCostPerResource(gWoodUnit, cResourceWood);
-            totalPlanWoodNeeded = totalPlanWoodNeeded + planWoodNeeded;
-            debugEconomy("updateResourceDistribution(): additional wood buildings=" + numberBuildingsWanted + ", needed=(0.0, " +
-                   planWoodNeeded + ", 0.0)");
-         }
-      }
-
-      // Plantation
-      if (gTimeForPlantations == true)
-      {
-         if (civIsAsian() == true || civIsAfrican() == true || cMyCiv == cCivDEMexicans)
-            numberBuildingsWanted = ((aiGetNumberDesiredGatherers(cResourceGold) + cMaxSettlersPerPlantation - 1) /
-                                     cMaxSettlersPerPlantation) -
-                                    (gNumberGoldPaddies + gNumberQueuedGoldPaddies);
-         else
-            numberBuildingsWanted = ((aiGetNumberDesiredGatherers(cResourceGold) - 1) / cMaxSettlersPerPlantation) -
-                                    kbUnitCount(cMyID, gPlantationUnit, cUnitStateABQ);
-         if (numberBuildingsWanted > 0)
-         {
-            planWoodNeeded = numberBuildingsWanted * kbUnitCostPerResource(gPlantationUnit, cResourceWood);
-            totalPlanWoodNeeded = totalPlanWoodNeeded + planWoodNeeded;
-            debugEconomy("updateResourceDistribution(): additional plantations=" + numberBuildingsWanted + ", needed=(0.0, " +
-                   planWoodNeeded + ", 0.0)");
-         }
-      }*/
    }
-
+   
    goldAmount = kbResourceGet(cResourceGold);
    woodAmount = kbResourceGet(cResourceWood);
    foodAmount = kbResourceGet(cResourceFood);
-
+   
    // Add resource amount of sending cards from HC.
    for (i = 0; < numberSendingCards)
    {
@@ -1574,7 +1474,7 @@ void updateResourceDistribution(bool force = false)
          foodAmount = foodAmount + aiHCDeckGetCardValuePerResource(gDefaultDeck, cardIndex, cResourceFood) * handicap;
       }
    }
-
+   
    // Add resource amount of crates we have now.
    for (i = 0; < numberCrates)
    {
@@ -1583,21 +1483,21 @@ void updateResourceDistribution(bool force = false)
       woodAmount += kbUnitGetResourceAmount(crateID, cResourceWood) * handicap;
       foodAmount += kbUnitGetResourceAmount(crateID, cResourceFood) * handicap;
    }
-
+   
    debugEconomy("updateResourceDistribution(): total=(" + totalPlanGoldNeeded + ", " + totalPlanWoodNeeded + ", " +
       totalPlanFoodNeeded + "), amount=(" + goldAmount + ", " + woodAmount + ", " + foodAmount + ")");
-
+   
    // If we don't have enough resources for our highest priority plan, limit other plans' resource needs to prioritize
    // the plan first.
    float actualGoldRate = aiGetActualGatherRate(cResourceGold);
    float actualWoodRate = aiGetActualGatherRate(cResourceWood);
    float actualFoodRate = aiGetActualGatherRate(cResourceFood);
    bool ignoreChange = false;
-
+   
    if (highestPriPlanID == lastHighestPriPlanID)
    {
       if (goldAmount < highestPriPlanGoldNeeded || woodAmount < highestPriPlanWoodNeeded ||
-          foodAmount < highestPriPlanFoodNeeded)
+         foodAmount < highestPriPlanFoodNeeded)
       {
          if (time - lastChangeTime < 60000)
          {
@@ -1607,8 +1507,8 @@ void updateResourceDistribution(bool force = false)
          }
          // If one minute passed, make sure we have gatherers on the resource we need.
          else if ((goldAmount >= highestPriPlanGoldNeeded || actualGoldRate > 0.0) &&
-                  (woodAmount >= highestPriPlanWoodNeeded || actualWoodRate > 0.0) &&
-                  (foodAmount >= highestPriPlanFoodNeeded || actualFoodRate > 0.0))
+            (woodAmount >= highestPriPlanWoodNeeded || actualWoodRate > 0.0) &&
+            (foodAmount >= highestPriPlanFoodNeeded || actualFoodRate > 0.0))
          {
             debugEconomy("updateResourceDistribution(): Ignoring resource distribution change until we have enough resources for " +
                aiPlanGetName(planID));
@@ -1621,16 +1521,16 @@ void updateResourceDistribution(bool force = false)
          }
       }
    }
-
+   
    if (((goldAmount + actualGoldRate * 60.0) < highestPriPlanGoldNeeded ||
-        (woodAmount + actualWoodRate * 60.0) < highestPriPlanWoodNeeded ||
-        (foodAmount + actualFoodRate * 60.0) < highestPriPlanFoodNeeded) &&
-       ignoreChange == false)
+      (woodAmount + actualWoodRate * 60.0) < highestPriPlanWoodNeeded ||
+      (foodAmount + actualFoodRate * 60.0) < highestPriPlanFoodNeeded) &&
+      ignoreChange == false)
    {
       float ratio = kbUnitCount(cMyID, gEconUnit, cUnitStateAlive) +
-                    2 * kbUnitCount(cMyID, cUnitTypeSettlerWagon, cUnitStateAlive);
+         2 * kbUnitCount(cMyID, cUnitTypeSettlerWagon, cUnitStateAlive);
       ratio = ratio * handicap;
-
+      
       // 1 minute income of the most needed resource gather rate
       if (goldAmount < highestPriPlanGoldNeeded)
       {
@@ -1694,7 +1594,7 @@ void updateResourceDistribution(bool force = false)
          }
       }
       ratio = ratio / (totalPlanGoldNeeded + totalPlanWoodNeeded + totalPlanFoodNeeded);
-
+      
       totalPlanGoldNeeded = highestPriPlanGoldNeeded + ratio * (totalPlanGoldNeeded - highestPriPlanGoldNeeded);
       totalPlanWoodNeeded = highestPriPlanWoodNeeded + ratio * (totalPlanWoodNeeded - highestPriPlanWoodNeeded);
       totalPlanFoodNeeded = highestPriPlanFoodNeeded + ratio * (totalPlanFoodNeeded - highestPriPlanFoodNeeded);
@@ -1704,17 +1604,17 @@ void updateResourceDistribution(bool force = false)
    {
       highestPriPlanID = -1;
    }
-
+   
    goldNeeded = totalPlanGoldNeeded - goldAmount;
    woodNeeded = totalPlanWoodNeeded - woodAmount;
    foodNeeded = totalPlanFoodNeeded - foodAmount;
-
+   
    debugEconomy("Resource needed, gold=" + goldNeeded + ", wood=" + woodNeeded + ", food=" + foodNeeded);
-
+   
    xsArraySetFloat(gResourceNeeds, cResourceGold, goldNeeded);
    xsArraySetFloat(gResourceNeeds, cResourceWood, woodNeeded);
    xsArraySetFloat(gResourceNeeds, cResourceFood, foodNeeded);
-
+   
    if (reserveForVillagers == true)
    {
       // reserve gather rate so we always have villager training at each town center
@@ -1722,14 +1622,14 @@ void updateResourceDistribution(bool force = false)
       if (gRevolutionType == 0 || (gRevolutionType & cRevolutionEconomic) == cRevolutionEconomic)
       {
          trainPoints = kbUnitGetTrainPoints(gEconUnit);
-
+         
          cost = kbUnitCostPerResource(gEconUnit, cResourceFood);
-
+         
          if (cMyCiv == cCivRussians)
          {
             cost = cost * 3.0;
          }
-         else if (cost > 0.0)
+         if (cost > 0.0)
          {
             if (foodNeeded > -2.0 * cost)
             {
@@ -1799,8 +1699,8 @@ void updateResourceDistribution(bool force = false)
          woodReservedRate = woodReservedRate + (woodNeeded + cost) / (0.0 - cost) * (cost / trainPoints);
       }
    }
-
-
+   
+   
    if (cvOkToGatherFood == false || (gMarketBuySellTypes & (1 << cMarketBuyFoodWithGold)) != 0)
    {
       foodReservedRate = 0.0;
@@ -1817,12 +1717,12 @@ void updateResourceDistribution(bool force = false)
    {
       goldReservedRate = 0.0;
    }
-
+   
    aiSetReservedGatherRate(cResourceGold, goldReservedRate);
    aiSetReservedGatherRate(cResourceWood, woodReservedRate);
    aiSetReservedGatherRate(cResourceFood, foodReservedRate);
    debugEconomy("updateResourceDistribution(): reserved rate=("+goldReservedRate+", "+woodReservedRate+", "+foodReservedRate+")");
-
+   
    if (goldNeeded < 0.0)
    {
       goldNeeded = 0.0;
@@ -1835,7 +1735,7 @@ void updateResourceDistribution(bool force = false)
    {
       foodNeeded = 0.0;
    }
-
+   
    if (cvOkToGatherGold == false)
    {
       goldNeeded = 0.0;
@@ -1851,10 +1751,10 @@ void updateResourceDistribution(bool force = false)
       foodNeeded = 0.0;
       totalPlanFoodNeeded = 0.0;
    }
-
+   
    totalNeeded = goldNeeded + woodNeeded + foodNeeded;
    gExcessResources = false;
-
+   
    if (totalNeeded > 0.0)
    {
       goldPercentage = goldNeeded / totalNeeded;
@@ -1867,24 +1767,24 @@ void updateResourceDistribution(bool force = false)
       woodPercentage = 0.333;
       foodPercentage = 0.333;
    }
-
+   
    xsArraySetFloat(gRawResourcePercentages, cResourceGold, goldPercentage);
    xsArraySetFloat(gRawResourcePercentages, cResourceWood, woodPercentage);
    xsArraySetFloat(gRawResourcePercentages, cResourceFood, foodPercentage);
-
+   
    // We have enough resource for our plans
    if (totalNeeded <= 0.0)
    {
       if (totalNeeded == 0.0)
       {
          bool excessResources = handleExcessResources();
-
+         
          if (excessResources == true)
          {
             goldNeeded = xsArrayGetFloat(gResourceNeeds, cResourceGold) + xsArrayGetFloat(gExtraResourceNeeds, cResourceGold);
             woodNeeded = xsArrayGetFloat(gResourceNeeds, cResourceWood) + xsArrayGetFloat(gExtraResourceNeeds, cResourceWood);
             foodNeeded = xsArrayGetFloat(gResourceNeeds, cResourceFood) + xsArrayGetFloat(gExtraResourceNeeds, cResourceFood);
-
+            
             // Do we at least have 1 resource not enough in stock?
             if (goldNeeded > 0.0 || woodNeeded > 0.0 || foodNeeded > 0.0)
             {
@@ -1900,10 +1800,10 @@ void updateResourceDistribution(bool force = false)
                {
                   foodNeeded = 0.0;
                }
-
+               
                totalNeeded = goldNeeded + woodNeeded + foodNeeded;
                debugEconomy("Extra resource needed, gold=" + goldNeeded + ", wood=" + woodNeeded + ", food=" + foodNeeded);
-
+               
                excessResources = false;
             }
          }
@@ -1912,7 +1812,7 @@ void updateResourceDistribution(bool force = false)
             // Unhandled situation, nothing can be done now to prevent us from having excess resources.
             excessResources = true;
          }
-
+         
          if (excessResources == true)
          {
             // We have excess resources, don't move around until we have resources in demand.
@@ -1921,7 +1821,7 @@ void updateResourceDistribution(bool force = false)
          }
       }
    }
-
+   
    // recalculate resource needed when market buy sell is enabled.
    if (gMarketBuySellTypes != 0)
    {
@@ -1931,7 +1831,7 @@ void updateResourceDistribution(bool force = false)
          float goldNeededForFood = 0.0;
          float goldNeededForWood = 0.0;
          float totalGoldNeededForBuying = 0.0;
-
+         
          if ((gMarketBuySellTypes & (1 << cMarketBuyFoodWithGold)) != 0)
          {
             goldNeededForFood = foodNeeded * aiGetMarketBuyCost(cResourceFood) / 100.0;
@@ -1942,7 +1842,7 @@ void updateResourceDistribution(bool force = false)
             goldNeededForWood = woodNeeded * aiGetMarketBuyCost(cResourceWood) / 100.0;
             woodNeeded = 0.0;
          }
-
+         
          totalGoldNeededForBuying = goldNeeded + goldNeededForFood + goldNeededForWood;
          if (totalGoldNeededForBuying > 0.0)
          {
@@ -1954,7 +1854,7 @@ void updateResourceDistribution(bool force = false)
             xsArraySetFloat(gMarketBuySellPercentages, cMarketBuyFoodWithGold, 0.0);
             xsArraySetFloat(gMarketBuySellPercentages, cMarketBuyWoodWithGold, 0.0);
          }
-
+         
          goldNeeded = totalGoldNeededForBuying;
          woodNeeded = 0.0;
          totalNeeded = goldNeeded + foodNeeded;
@@ -1964,7 +1864,7 @@ void updateResourceDistribution(bool force = false)
          // amount of food needed to sell for gold.
          float foodNeededForGold = goldNeeded / aiGetMarketSellCost(cResourceFood) * 100.0;
          float totalFoodNeededForSelling = foodNeeded + foodNeededForGold;
-
+         
          if (totalFoodNeededForSelling > 0.0)
          {
             xsArraySetFloat(gMarketBuySellPercentages, cMarketSellFoodForGold, foodNeededForGold / totalFoodNeededForSelling);
@@ -1973,7 +1873,7 @@ void updateResourceDistribution(bool force = false)
          {
             xsArraySetFloat(gMarketBuySellPercentages, cMarketSellFoodForGold, 0.0);
          }
-
+         
          foodNeeded = totalFoodNeededForSelling;
          goldNeeded = 0.0;
          totalNeeded = woodNeeded + foodNeeded;
@@ -1983,7 +1883,7 @@ void updateResourceDistribution(bool force = false)
          // amount of wood needed to sell for gold.
          float woodNeededForGold = goldNeeded / aiGetMarketSellCost(cResourceWood) * 100.0;
          float totalWoodNeededForSelling = woodNeeded + woodNeededForGold;
-
+         
          if (totalWoodNeededForSelling > 0.0)
          {
             xsArraySetFloat(gMarketBuySellPercentages, cMarketSellWoodForGold, woodNeededForGold / totalWoodNeededForSelling);
@@ -1992,7 +1892,7 @@ void updateResourceDistribution(bool force = false)
          {
             xsArraySetFloat(gMarketBuySellPercentages, cMarketSellWoodForGold, 0.0);
          }
-
+         
          woodNeeded = totalWoodNeededForSelling;
          goldNeeded = 0.0;
          totalNeeded = woodNeeded + foodNeeded;
@@ -2003,9 +1903,9 @@ void updateResourceDistribution(bool force = false)
       xsArraySetFloat(gMarketBuySellPercentages, cMarketBuyFoodWithGold, 0.0);
       xsArraySetFloat(gMarketBuySellPercentages, cMarketBuyWoodWithGold, 0.0);
       xsArraySetFloat(gMarketBuySellPercentages, cMarketSellFoodForGold, 0.0);
-      xsArraySetFloat(gMarketBuySellPercentages, cMarketSellWoodForGold, 0.0);      
+      xsArraySetFloat(gMarketBuySellPercentages, cMarketSellWoodForGold, 0.0);
    }
-
+   
    if (totalNeeded > 0.0)
    {
       goldPercentage = goldNeeded / totalNeeded;
@@ -2018,15 +1918,15 @@ void updateResourceDistribution(bool force = false)
       woodPercentage = 0.333;
       foodPercentage = 0.333;
    }
-
+   
    float goldError = goldPercentage - lastGoldPercentage;
    float woodError = woodPercentage - lastWoodPercentage;
    float foodError = foodPercentage - lastFoodPercentage;
-
+   
    float actualGoldError = goldError;
    float actualWoodError = woodError;
    float actualFoodError = foodError;
-
+   
    // If we didn't change percentages for a while, check against actual resource percentages, calculated by the internal solver.
    if (time - lastChangeTime >= 20 * 1000)
    {
@@ -2034,43 +1934,43 @@ void updateResourceDistribution(bool force = false)
       actualWoodError = woodPercentage - aiGetActualResourcePercentage(cResourceWood);
       actualFoodError = foodPercentage - aiGetActualResourcePercentage(cResourceFood);
    }
-
+   
    // sum of resource percentage errors over the past few runs, if we are over gathering certain resources
    // these values will surely become larger otherwise it should not increase overtime when our resource percentages are ideal.
    static float goldIntegral = 0.0;
    static float woodIntegral = 0.0;
    static float foodIntegral = 0.0;
-
+   
    goldIntegral += (goldError + actualGoldError) / 2.0;
    woodIntegral += (woodError + actualWoodError) / 2.0;
    foodIntegral += (foodError + actualFoodError) / 2.0;
-
+   
    debugEconomy("updateResourceDistribution(): resource percentage=(" + lastGoldPercentage + ", " + lastWoodPercentage + ", " +
       lastFoodPercentage + ")");
    debugEconomy("updateResourceDistribution(): resource percentage error=(" + goldError + ", " + woodError + ", " +
       foodError + ")");
    debugEconomy("updateResourceDistribution(): actual resource percentage error=(" + actualGoldError + ", " + actualWoodError + ", " +
-      actualFoodError + ")");      
+      actualFoodError + ")");
    debugEconomy("updateResourceDistribution(): resource percentage integral=(" + goldIntegral + ", " + woodIntegral + ", " +
       foodIntegral + ")");
-
+   
    // TODO: other possible ways to reduce resource percentage changes, such as not changing military production unit types too
    // often.
    if (ignoreChange == false)
    {
       float absError = abs(goldError) + abs(woodError) + abs(foodError);
       float actualAbsError = abs(actualGoldError) + abs(actualWoodError) + abs(actualFoodError);
-
+      
       // Pick the larger one.
       if (absError < actualAbsError)
       {
          absError = actualAbsError;
       }
-
+      
       float absIntegral = abs(goldIntegral) + abs(woodIntegral) + abs(foodIntegral);
-
+      
       int changeTimeThreshold = 30;
-
+      
       // When we need more resource types, it usually indicates our distribution is more stable, thus we could increase the time
       // threshold for changing.
       if (goldPercentage > 0.0)
@@ -2089,36 +1989,36 @@ void updateResourceDistribution(bool force = false)
       {
          changeTimeThreshold = 60;
       }
-
+      
       int changeFlags = 0;
       const int cChangeFlagTooSoon = 1;
       const int cChangeFlagLowDemand = 2;
       const int cChangeFlagSmallError = 4;
-
+      
       if (time - lastChangeTime < changeTimeThreshold * 1000 &&
-          (highestPriPlanID < 0 || highestPriPlanID == lastHighestPriPlanID) && absIntegral < 8.0)
+         (highestPriPlanID < 0 || highestPriPlanID == lastHighestPriPlanID) && absIntegral < 8.0)
       {
          changeFlags |= cChangeFlagTooSoon;
       }
-
-	   // Avoid ignoring change when we need a certain resource, but previously not.
-	  if ((goldPercentage == 0.0 || lastGoldPercentage > 0.0) &&
+      
+      // Avoid ignoring change when we need a certain resource, but previously not.
+      if ((goldPercentage == 0.0 || lastGoldPercentage > 0.0) &&
          (woodPercentage == 0.0 || lastWoodPercentage > 0.0) && (foodPercentage == 0.0 || lastFoodPercentage > 0.0))
-	  {
-		  // Avoid tasking villagers around if we are on low demand.
-		  if ((actualGoldRate * changeTimeThreshold >= goldNeeded) && (actualWoodRate * changeTimeThreshold >= woodNeeded) &&
-				   (actualFoodRate * changeTimeThreshold >= foodNeeded))
-		  {
-			 changeFlags |= cChangeFlagLowDemand;
-		  }
-
-		  // When we are over gathering a certain resource also ignore this check.
-		  if (absError < 0.5 && absIntegral < 8.0)
-		  {
-			 changeFlags |= cChangeFlagSmallError;
-		  }
-	  }
-
+      {
+         // Avoid tasking villagers around if we are on low demand.
+         if ((actualGoldRate * changeTimeThreshold >= goldNeeded) && (actualWoodRate * changeTimeThreshold >= woodNeeded) &&
+            (actualFoodRate * changeTimeThreshold >= foodNeeded))
+         {
+            changeFlags |= cChangeFlagLowDemand;
+         }
+         
+         // When we are over gathering a certain resource also ignore this check.
+         if (absError < 0.5 && absIntegral < 8.0)
+         {
+            changeFlags |= cChangeFlagSmallError;
+         }
+      }
+      
       // Let's not move around in a minute unless there are urgent plans or large errors.
       if ((changeFlags & cChangeFlagTooSoon) != 0 && (changeFlags & cChangeFlagSmallError) != 0)
       {
@@ -2140,321 +2040,238 @@ void updateResourceDistribution(bool force = false)
             ", integral=" + absIntegral);
          ignoreChange = true;
       }
-
+      
    }
-
-   // Update gather plan priorities, make sure the most needed resource has the highest priority
-   if ((gRevolutionType & cRevolutionFinland) == 0)
+   
+   if (goldPercentage > woodPercentage && goldPercentage > foodPercentage)
    {
-      if (goldPercentage > woodPercentage && goldPercentage > foodPercentage)
-      {
-         if (woodPercentage > foodPercentage)
-         { // gold > wood > food
-            if (gPrioritizeFarms == true)
-            {
-               gGatherPlanPriorityHunt = 79;
-               gGatherPlanPriorityBerry = 78;
-               gGatherPlanPriorityMill = 80;
-            }
-            else
-            {
-               gGatherPlanPriorityHunt = 80;
-               gGatherPlanPriorityBerry = 79;
-               gGatherPlanPriorityMill = 78;
-            }
-            if (gPrioritizeWoodBuildings == true)
-            {
-               gGatherPlanPriorityWoodBuilding = 81;
-               gGatherPlanPriorityWood = 80;
-            }
-            else
-            {
-               gGatherPlanPriorityWoodBuilding = 80;
-               gGatherPlanPriorityWood = 81;
-            }
-            if (gPrioritizeEstates == true)
-            {
-               gGatherPlanPriorityMine = 82;
-               gGatherPlanPriorityEstate = 83;
-            }
-            else
-            {
-               gGatherPlanPriorityMine = 83;
-               gGatherPlanPriorityEstate = 82;
-            }
-            gGatherPlanPriorityFish = 19;
-            gGatherPlanPriorityWhale = 20;
+      if (woodPercentage > foodPercentage)
+      { // gold > wood > food
+         if (gPrioritizeFarms == true)
+         {
+            gGatherPlanPriorityHunt = 79;
+            gGatherPlanPriorityBerry = 78;
+            gGatherPlanPriorityMill = 80;
          }
          else
-         { // gold > food > wood
-            if (gPrioritizeFarms == true)
-            {
-               gGatherPlanPriorityHunt = 80;
-               gGatherPlanPriorityBerry = 79;
-               gGatherPlanPriorityMill = 81;
-            }
-            else
-            {
-               gGatherPlanPriorityHunt = 81;
-               gGatherPlanPriorityBerry = 80;
-               gGatherPlanPriorityMill = 79;
-            }
-            if (gPrioritizeWoodBuildings == true)
-            {
-               gGatherPlanPriorityWoodBuilding = 78;
-               gGatherPlanPriorityWood = 77;
-            }
-            else
-            {
-               gGatherPlanPriorityWoodBuilding = 77;
-               gGatherPlanPriorityWood = 78;
-            }
-            if (gPrioritizeEstates == true)
-            {
-               gGatherPlanPriorityMine = 82;
-               gGatherPlanPriorityEstate = 83;
-            }
-            else
-            {
-               gGatherPlanPriorityMine = 83;
-               gGatherPlanPriorityEstate = 82;
-            }
-            gGatherPlanPriorityFish = 19;
-            gGatherPlanPriorityWhale = 20;
+         {
+            gGatherPlanPriorityHunt = 80;
+            gGatherPlanPriorityBerry = 79;
+            gGatherPlanPriorityMill = 78;
          }
-      }
-      else if (woodPercentage > foodPercentage)
-      {
-         if (goldPercentage > foodPercentage)
-         { // wood > gold > food
-            if (gPrioritizeFarms == true)
-            {
-               gGatherPlanPriorityHunt = 79;
-               gGatherPlanPriorityBerry = 78;
-               gGatherPlanPriorityMill = 80;
-            }
-            else
-            {
-               gGatherPlanPriorityHunt = 80;
-               gGatherPlanPriorityBerry = 79;
-               gGatherPlanPriorityMill = 78;
-            }
-            if (gPrioritizeWoodBuildings == true)
-            {
-               gGatherPlanPriorityWoodBuilding = 83;
-               gGatherPlanPriorityWood = 81;
-            }
-            else
-            {
-               gGatherPlanPriorityWoodBuilding = 81;
-               gGatherPlanPriorityWood = 83;
-            }
-            if (gPrioritizeEstates == true)
-            {
-               gGatherPlanPriorityMine = 81;
-               gGatherPlanPriorityEstate = 82;
-            }
-            else
-            {
-               gGatherPlanPriorityMine = 82;
-               gGatherPlanPriorityEstate = 81;
-            }
-            gGatherPlanPriorityFish = 19;
-            gGatherPlanPriorityWhale = 20;
+		if (gPrioritizeWoodBuildings == true)
+		{
+		   gGatherPlanPriorityWoodBuilding = 81;
+		   gGatherPlanPriorityWood = 80;
+		}
+		else
+		{
+		   gGatherPlanPriorityWoodBuilding = 80;
+		   gGatherPlanPriorityWood = 81;
+		}
+         if (gPrioritizeEstates == true)
+         {
+            gGatherPlanPriorityMine = 82;
+            gGatherPlanPriorityEstate = 83;
          }
          else
-         { // wood > food > gold
-            if (gPrioritizeFarms == true)
-            {
-               gGatherPlanPriorityHunt = 81;
-               gGatherPlanPriorityBerry = 80;
-               gGatherPlanPriorityMill = 82;
-            }
-            else
-            {
-               gGatherPlanPriorityHunt = 82;
-               gGatherPlanPriorityBerry = 81;
-               gGatherPlanPriorityMill = 80;
-            }
-			if (gPrioritizeWoodBuildings == true)
-            {
-               gGatherPlanPriorityWoodBuilding = 83;
-               gGatherPlanPriorityWood = 81;
-            }
-            else
-            {
-               gGatherPlanPriorityWoodBuilding = 81;
-               gGatherPlanPriorityWood = 83;
-            }
-            if (gPrioritizeEstates == true)
-            {
-               gGatherPlanPriorityMine = 78;
-               gGatherPlanPriorityEstate = 79;
-            }
-            else
-            {
-               gGatherPlanPriorityMine = 79;
-               gGatherPlanPriorityEstate = 78;
-            }
-            gGatherPlanPriorityFish = 20;
-            gGatherPlanPriorityWhale = 19;
+         {
+            gGatherPlanPriorityMine = 83;
+            gGatherPlanPriorityEstate = 82;
          }
+         gGatherPlanPriorityFish = 19;
+         gGatherPlanPriorityWhale = 20;
       }
       else
-      {
-         if (goldPercentage > woodPercentage)
-         { // food > gold > wood
-            if (gPrioritizeFarms == true)
-            {
-               gGatherPlanPriorityHunt = 82;
-               gGatherPlanPriorityBerry = 81;
-               gGatherPlanPriorityMill = 83;
-            }
-            else
-            {
-               gGatherPlanPriorityHunt = 83;
-               gGatherPlanPriorityBerry = 82;
-               gGatherPlanPriorityMill = 81;
-            }
-            if (gPrioritizeWoodBuildings == true)
-            {
-               gGatherPlanPriorityWoodBuilding = 78;
-               gGatherPlanPriorityWood = 77;
-            }
-            else
-            {
-               gGatherPlanPriorityWoodBuilding = 77;
-               gGatherPlanPriorityWood = 78;
-            }
-            if (gPrioritizeEstates == true)
-            {
-               gGatherPlanPriorityMine = 79;
-               gGatherPlanPriorityEstate = 80;
-            }
-            else
-            {
-               gGatherPlanPriorityMine = 80;
-               gGatherPlanPriorityEstate = 79;
-            }
-            gGatherPlanPriorityFish = 20;
-            gGatherPlanPriorityWhale = 19;
+      { // gold > food > wood
+         if (gPrioritizeFarms == true)
+         {
+            gGatherPlanPriorityHunt = 80;
+            gGatherPlanPriorityBerry = 79;
+            gGatherPlanPriorityMill = 81;
          }
          else
-         { // food > wood > gold
-            if (gPrioritizeFarms == true)
-            {
-               gGatherPlanPriorityHunt = 82;
-               gGatherPlanPriorityBerry = 81;
-               gGatherPlanPriorityMill = 83;
-            }
-            else
-            {
-               gGatherPlanPriorityHunt = 83;
-               gGatherPlanPriorityBerry = 82;
-               gGatherPlanPriorityMill = 81;
-            }
-            if (gPrioritizeWoodBuildings == true)
-            {
-               gGatherPlanPriorityWoodBuilding = 80;
-               gGatherPlanPriorityWood = 79;
-            }
-            else
-            {
-               gGatherPlanPriorityWoodBuilding = 79;
-               gGatherPlanPriorityWood = 80;
-            }
-            if (gPrioritizeEstates == true)
-            {
-               gGatherPlanPriorityMine = 78;
-               gGatherPlanPriorityEstate = 79;
-            }
-            else
-            {
-               gGatherPlanPriorityMine = 79;
-               gGatherPlanPriorityEstate = 78;
-            }
-            gGatherPlanPriorityFish = 20;
-            gGatherPlanPriorityWhale = 19;
+         {
+            gGatherPlanPriorityHunt = 81;
+            gGatherPlanPriorityBerry = 80;
+            gGatherPlanPriorityMill = 79;
          }
+		if (gPrioritizeWoodBuildings == true)
+		{
+		   gGatherPlanPriorityWoodBuilding = 78;
+		   gGatherPlanPriorityWood = 77;
+		}
+		else
+		{
+		   gGatherPlanPriorityWoodBuilding = 77;
+		   gGatherPlanPriorityWood = 78;
+		}
+         if (gPrioritizeEstates == true)
+         {
+            gGatherPlanPriorityMine = 82;
+            gGatherPlanPriorityEstate = 83;
+         }
+         else
+         {
+            gGatherPlanPriorityMine = 83;
+            gGatherPlanPriorityEstate = 82;
+         }
+         gGatherPlanPriorityFish = 19;
+         gGatherPlanPriorityWhale = 20;
+      }
+   }
+   else if (woodPercentage > foodPercentage)
+   {
+      if (goldPercentage > foodPercentage)
+      { // wood > gold > food
+         if (gPrioritizeFarms == true)
+         {
+            gGatherPlanPriorityHunt = 79;
+            gGatherPlanPriorityBerry = 78;
+            gGatherPlanPriorityMill = 80;
+         }
+         else
+         {
+            gGatherPlanPriorityHunt = 80;
+            gGatherPlanPriorityBerry = 79;
+            gGatherPlanPriorityMill = 78;
+         }
+		if (gPrioritizeWoodBuildings == true)
+		{
+		   gGatherPlanPriorityWoodBuilding = 83;
+		   gGatherPlanPriorityWood = 81;
+		}
+		else
+		{
+		   gGatherPlanPriorityWoodBuilding = 81;
+		   gGatherPlanPriorityWood = 83;
+		}
+         if (gPrioritizeEstates == true)
+         {
+            gGatherPlanPriorityMine = 81;
+            gGatherPlanPriorityEstate = 82;
+         }
+         else
+         {
+            gGatherPlanPriorityMine = 82;
+            gGatherPlanPriorityEstate = 81;
+         }
+         gGatherPlanPriorityFish = 19;
+         gGatherPlanPriorityWhale = 20;
+      }
+      else
+      { // wood > food > gold
+         if (gPrioritizeFarms == true)
+         {
+            gGatherPlanPriorityHunt = 81;
+            gGatherPlanPriorityBerry = 80;
+            gGatherPlanPriorityMill = 82;
+         }
+         else
+         {
+            gGatherPlanPriorityHunt = 82;
+            gGatherPlanPriorityBerry = 81;
+            gGatherPlanPriorityMill = 80;
+         }
+		if (gPrioritizeWoodBuildings == true)
+		{
+		   gGatherPlanPriorityWoodBuilding = 83;
+		   gGatherPlanPriorityWood = 81;
+		}
+		else
+		{
+		   gGatherPlanPriorityWoodBuilding = 81;
+		   gGatherPlanPriorityWood = 83;
+		}
+         if (gPrioritizeEstates == true)
+         {
+            gGatherPlanPriorityMine = 78;
+            gGatherPlanPriorityEstate = 79;
+         }
+         else
+         {
+            gGatherPlanPriorityMine = 79;
+            gGatherPlanPriorityEstate = 78;
+         }
+         gGatherPlanPriorityFish = 20;
+         gGatherPlanPriorityWhale = 19;
       }
    }
    else
    {
-      // For Finland revolution, gather plans need to be below defend plan, but higher than reserve plan.
-      if (goldPercentage > woodPercentage && goldPercentage > foodPercentage)
-      {
-         if (woodPercentage > foodPercentage)
-         { // gold > wood > food
-            gGatherPlanPriorityHunt = 7;
-            gGatherPlanPriorityBerry = 6;
-            gGatherPlanPriorityMill = 0;
-            gGatherPlanPriorityWood = 8;
-            gGatherPlanPriorityMine = 9;
-            gGatherPlanPriorityEstate = 0;
-            gGatherPlanPriorityFish = 19;
-            gGatherPlanPriorityWhale = 20;
+      if (goldPercentage > woodPercentage)
+      { // food > gold > wood
+         if (gPrioritizeFarms == true)
+         {
+            gGatherPlanPriorityHunt = 82;
+            gGatherPlanPriorityBerry = 81;
+            gGatherPlanPriorityMill = 83;
          }
          else
-         { // gold > food > wood
-            gGatherPlanPriorityHunt = 8;
-            gGatherPlanPriorityBerry = 7;
-            gGatherPlanPriorityMill = 0;
-            gGatherPlanPriorityWood = 6;
-            gGatherPlanPriorityMine = 9;
-            gGatherPlanPriorityEstate = 0;
-            gGatherPlanPriorityFish = 19;
-            gGatherPlanPriorityWhale = 20;
+         {
+            gGatherPlanPriorityHunt = 83;
+            gGatherPlanPriorityBerry = 82;
+            gGatherPlanPriorityMill = 81;
          }
-      }
-      else if (woodPercentage > foodPercentage)
-      {
-         if (goldPercentage > foodPercentage)
-         { // wood > gold > food
-            gGatherPlanPriorityHunt = 7;
-            gGatherPlanPriorityBerry = 6;
-            gGatherPlanPriorityMill = 0;
-            gGatherPlanPriorityWood = 9;
-            gGatherPlanPriorityMine = 8;
-            gGatherPlanPriorityEstate = 0;
-            gGatherPlanPriorityFish = 19;
-            gGatherPlanPriorityWhale = 20;
+		if (gPrioritizeWoodBuildings == true)
+		{
+		   gGatherPlanPriorityWoodBuilding = 78;
+		   gGatherPlanPriorityWood = 77;
+		}
+		else
+		{
+		   gGatherPlanPriorityWoodBuilding = 77;
+		   gGatherPlanPriorityWood = 78;
+		}
+         if (gPrioritizeEstates == true)
+         {
+            gGatherPlanPriorityMine = 79;
+            gGatherPlanPriorityEstate = 80;
          }
          else
-         { // wood > food > gold
-            gGatherPlanPriorityHunt = 8;
-            gGatherPlanPriorityBerry = 7;
-            gGatherPlanPriorityMill = 0;
-            gGatherPlanPriorityWood = 9;
-            gGatherPlanPriorityMine = 6;
-            gGatherPlanPriorityEstate = 0;
-            gGatherPlanPriorityFish = 20;
-            gGatherPlanPriorityWhale = 19;
+         {
+            gGatherPlanPriorityMine = 80;
+            gGatherPlanPriorityEstate = 79;
          }
+         gGatherPlanPriorityFish = 20;
+         gGatherPlanPriorityWhale = 19;
       }
       else
-      {
-         if (goldPercentage > woodPercentage)
-         { // food > gold > wood
-            gGatherPlanPriorityHunt = 9;
-            gGatherPlanPriorityBerry = 8;
-            gGatherPlanPriorityMill = 0;
-            gGatherPlanPriorityWood = 6;
-            gGatherPlanPriorityMine = 7;
-            gGatherPlanPriorityEstate = 0;
-            gGatherPlanPriorityFish = 20;
-            gGatherPlanPriorityWhale = 19;
+      { // food > wood > gold
+         if (gPrioritizeFarms == true)
+         {
+            gGatherPlanPriorityHunt = 82;
+            gGatherPlanPriorityBerry = 81;
+            gGatherPlanPriorityMill = 83;
          }
          else
-         { // food > wood > gold
-            gGatherPlanPriorityHunt = 9;
-            gGatherPlanPriorityBerry = 8;
-            gGatherPlanPriorityMill = 0;
-            gGatherPlanPriorityWood = 7;
-            gGatherPlanPriorityMine = 6;
-            gGatherPlanPriorityEstate = 0;
-            gGatherPlanPriorityFish = 20;
-            gGatherPlanPriorityWhale = 19;
+         {
+            gGatherPlanPriorityHunt = 83;
+            gGatherPlanPriorityBerry = 82;
+            gGatherPlanPriorityMill = 81;
          }
+		if (gPrioritizeWoodBuildings == true)
+		{
+		   gGatherPlanPriorityWoodBuilding = 80;
+		   gGatherPlanPriorityWood = 79;
+		}
+		else
+		{
+		   gGatherPlanPriorityWoodBuilding = 79;
+		   gGatherPlanPriorityWood = 80;
+		}
+         if (gPrioritizeEstates == true)
+         {
+            gGatherPlanPriorityMine = 78;
+            gGatherPlanPriorityEstate = 79;
+         }
+         else
+         {
+            gGatherPlanPriorityMine = 79;
+            gGatherPlanPriorityEstate = 78;
+         }
+         gGatherPlanPriorityFish = 20;
+         gGatherPlanPriorityWhale = 19;
       }
    }
 
@@ -2464,22 +2281,21 @@ void updateResourceDistribution(bool force = false)
       aiSetResourcePercentage(cResourceWood, false, woodPercentage);
       aiSetResourcePercentage(cResourceFood, false, foodPercentage);
       aiNormalizeResourcePercentages(); // Set them to 1.0 total, just in case these don't add up.*/
-
       debugEconomy("updateResourceDistribution(): resource percentage=(" + goldPercentage + ", " + woodPercentage + ", " +
          foodPercentage + ")");
       debugEconomy("updateResourceDistribution(): resource needed=(" + goldNeeded + ", " + woodNeeded + ", " + foodNeeded + ")");
-
+      
       xsArraySetInt(gAdjustBreakdownAttempts, cResourceGold, xsArrayGetInt(gAdjustBreakdownAttempts, cResourceGold) + 1);
       xsArraySetInt(gAdjustBreakdownAttempts, cResourceWood, xsArrayGetInt(gAdjustBreakdownAttempts, cResourceWood) + 1);
       xsArraySetInt(gAdjustBreakdownAttempts, cResourceFood, xsArrayGetInt(gAdjustBreakdownAttempts, cResourceFood) + 1);
-
+      
       goldIntegral = 0.0;
       woodIntegral = 0.0;
       foodIntegral = 0.0;
-
+      
       lastChangeTime = time;
    }
-
+   
    lastHighestPriPlanID = highestPriPlanID;
 }
 
@@ -2512,7 +2328,7 @@ minInterval 10
       }
       return;
    }
-
+   
    if (kbGetAge() > cAge1)
    { // See if we have a critical shortage of anything
       float totalResources = kbResourceGet(cResourceFood) + kbResourceGet(cResourceWood) + kbResourceGet(cResourceGold);
@@ -2525,7 +2341,7 @@ minInterval 10
             static int lastHumanTributeRequestTime = 0;
             static int lastComputerTributeRequestTime = 0;
             int statement = cAICommPromptToAllyRequestFood;
-
+            
             if (mostNeededResource == cResourceWood)
             {
                statement = cAICommPromptToAllyRequestWood;
@@ -2534,7 +2350,7 @@ minInterval 10
             {
                statement = cAICommPromptToAllyRequestCoin;
             }
-
+            
             for (int player = 1; player <= cNumberPlayers; player++)
             {
                if (kbIsPlayerAlly(player) == false || player == cMyID)
@@ -2545,7 +2361,7 @@ minInterval 10
                {
                   // Don't request tribute too often from human players.
                   if ((time - lastHumanTributeRequestTime) <= 5 * 60 * 1000 ||
-                      (time - gLastTribSentTime) <= 2 * 60 * 1000)
+                     (time - gLastTribSentTime) <= 2 * 60 * 1000)
                   {
                      continue;
                   }
@@ -2559,13 +2375,13 @@ minInterval 10
                   }
                   lastComputerTributeRequestTime = time;
                }
-
+               
                sendStatement(player, statement);
             }
          }
       }
    }
-
+   
    if (kbUnitCount(cMyID, gMarketUnit, cUnitStateAlive) > 0)
    {
       // Actively buy and sell resources when we have no other way to get these resources.
@@ -2573,13 +2389,13 @@ minInterval 10
       static float lastTotalWoodAmount = 0.0;
       static float lastTotalFoodAmount = 0.0;
       float totalAmount = 0.0;
-
+      
       if ((gMarketBuySellTypes & (1 << cMarketBuyFoodWithGold)) != 0 && aiResourceIsLocked(cResourceFood) == false)
       {
          totalAmount = kbTotalResourceGet(cResourceGold);
          // Percentage of gold to buy for food.
          if ((totalAmount - lastTotalGoldAmount) * xsArrayGetFloat(gMarketBuySellPercentages, cMarketBuyFoodWithGold) >=
-             aiGetMarketBuyCost(cResourceFood))
+            aiGetMarketBuyCost(cResourceFood))
          {
             aiBuyResourceOnMarket(cResourceFood);
             lastTotalGoldAmount = totalAmount;
@@ -2587,13 +2403,13 @@ minInterval 10
             goAgain = true;
          }
       }
-
+      
       if (goAgain == false && (gMarketBuySellTypes & (1 << cMarketBuyWoodWithGold)) != 0 && aiResourceIsLocked(cResourceWood) == false)
       {
          totalAmount = kbTotalResourceGet(cResourceGold);
          // Percentage of gold to buy for wood.
          if ((totalAmount - lastTotalGoldAmount) * xsArrayGetFloat(gMarketBuySellPercentages, cMarketBuyWoodWithGold) >=
-             aiGetMarketBuyCost(cResourceWood))
+            aiGetMarketBuyCost(cResourceWood))
          {
             aiBuyResourceOnMarket(cResourceWood);
             lastTotalGoldAmount = totalAmount;
@@ -2601,13 +2417,13 @@ minInterval 10
             goAgain = true;
          }
       }
-
+      
       if (goAgain == false && (gMarketBuySellTypes & (1 << cMarketSellFoodForGold)) != 0 && aiResourceIsLocked(cResourceGold) == false)
       {
          totalAmount = kbTotalResourceGet(cResourceFood);
          // Percentage of wood to sell for gold.
          if ((totalAmount - lastTotalFoodAmount) * xsArrayGetFloat(gMarketBuySellPercentages, cMarketSellFoodForGold) >=
-             (10000.0 / aiGetMarketSellCost(cResourceFood)))
+            (10000.0 / aiGetMarketSellCost(cResourceFood)))
          {
             aiSellResourceOnMarket(cResourceFood);
             lastTotalFoodAmount = totalAmount;
@@ -2615,13 +2431,13 @@ minInterval 10
             goAgain = true;
          }
       }
-
+      
       if (goAgain == false && (gMarketBuySellTypes & (1 << cMarketSellWoodForGold)) != 0 && aiResourceIsLocked(cResourceGold) == false)
       {
          totalAmount = kbTotalResourceGet(cResourceWood);
          // Percentage of wood to sell for gold.
          if ((totalAmount - lastTotalWoodAmount) * xsArrayGetFloat(gMarketBuySellPercentages, cMarketSellWoodForGold) >=
-             (10000.0 / aiGetMarketSellCost(cResourceWood)))
+            (10000.0 / aiGetMarketSellCost(cResourceWood)))
          {
             aiSellResourceOnMarket(cResourceWood);
             lastTotalWoodAmount = totalAmount;
@@ -2629,12 +2445,12 @@ minInterval 10
             goAgain = true;
          }
       }
-
+      
       // Normal imbalance rules apply.
       if ((goAgain == false) && (aiResourceIsLocked(cResourceGold) == false))
       {
          if (xsArrayGetFloat(gResourceNeeds, cResourceFood) < -1000.0 && xsArrayGetFloat(gResourceNeeds, cResourceGold) > 100.0 &&
-             aiResourceIsLocked(cResourceFood) == false)
+            aiResourceIsLocked(cResourceFood) == false)
          {
             aiSellResourceOnMarket(cResourceFood);
             xsArraySetFloat(gResourceNeeds, cResourceFood, xsArrayGetFloat(gResourceNeeds, cResourceFood) + 100.0);
@@ -2644,7 +2460,7 @@ minInterval 10
             goAgain = true;
          }
          if (xsArrayGetFloat(gResourceNeeds, cResourceWood) < -1000.0 && xsArrayGetFloat(gResourceNeeds, cResourceGold) > 100.0 &&
-             aiResourceIsLocked(cResourceWood) == false)
+            aiResourceIsLocked(cResourceWood) == false)
          {
             aiSellResourceOnMarket(cResourceWood);
             xsArraySetFloat(gResourceNeeds, cResourceWood, xsArrayGetFloat(gResourceNeeds, cResourceWood) + 100.0);
@@ -2653,7 +2469,7 @@ minInterval 10
             debugEconomy("Selling 100 wood");
             goAgain = true;
          }
-
+         
          if (xsArrayGetFloat(gResourceNeeds, cResourceGold) < -1000.0)
          {
             if (xsArrayGetFloat(gResourceNeeds, cResourceFood) > 100.0 && aiResourceIsLocked(cResourceFood) == false)
@@ -2677,7 +2493,7 @@ minInterval 10
          }
       }
    }
-
+   
    if ((goAgain == true) && (fastMode == false))
    {
       // We need to set fast mode.
@@ -2701,11 +2517,17 @@ rule startFishing
 inactive
 minInterval 15
 {
+   if (cvOkToFish == false)
+   {
+      return;
+   }
+   debugEconomy("--- Running rule startFishing ---");
+
    static int fishQuery = -1;
    int fishID = -1;
    int fishAreaGroup = -1;
    int navyVecAreaGroup = kbAreaGroupGetIDByPosition(gNavyVec);
-
+   
    if (fishQuery < 0) // First Run.
    {
       fishQuery = kbUnitQueryCreate("fish query");
@@ -2735,13 +2557,13 @@ minInterval 15
       debugEconomy("No fish found near " + gNavyVec + ", don't start fishing yet");
       return; // No fish near enough, keep looking.
    }
-
+   
    debugEconomy("Creating maintain plan for fishing boats");
    // We make a plan to maintain 0 fishing boats, fishManager actually decides when we really start fishing.
    gFishingBoatMaintainPlan = createSimpleMaintainPlan(gFishingUnit, 0, true, kbBaseGetMainID(cMyID), 1);
-
+   
    xsEnableRule("fishManager");
-   xsDisableSelf();
+   xsDisableRule("startFishing");
 }
 
 //==============================================================================
@@ -2752,6 +2574,12 @@ rule fishManager
 inactive
 minInterval 30
 {
+   if (cvOkToFish == false)
+   {
+      return;
+   }
+   debugEconomy("--- Running rule fishManager ---");
+
    if (gTimeToFish == false)
    {
       // Don't fish until age2 transition.
@@ -2759,40 +2587,83 @@ minInterval 30
       {
          return;
       }
-      static int randomizer = -1;
-      if (randomizer < 0) // We roll once to enable it, otherwise other economy code can enable it.
+      static int timeToFish = -1;
+      if (timeToFish == -1)
       {
-         randomizer = aiRandInt(10);
+         if (aiTreatyGetEnd() > xsGetTime() + 10 * 60 * 1000)
+         {
+            debugEconomy("A longer treaty is active, start instantly fishing.");
+            timeToFish = 0;
+         }
+         else if (btRushBoom < 0.0 && aiRandInt(5) <= 1)
+         {
+            debugEconomy("We're boom orientated and rolled correctly, start instantly fishing.");
+            timeToFish = 0;
+         }
+         else
+         {
+            // Default is 5 minutes before we start fishing. If we're rushing it's 10 minutes, if we're booming it's instant!
+            timeToFish = 300 + (300 * btRushBoom);
+            timeToFish *= 1000;
+         }
       }
-      if (btRushBoom <= 0.0 && randomizer < 3)
+      if (xsGetTime() < timeToFish)
       {
-         gTimeToFish = true;
+         debugEconomy("We will start fishing at: " + turnNumberIntoTimeDisplay(timeToFish) + ".");
+         return;
       }
       else
       {
-         return;
+         debugEconomy("We will start fishing now!");
+         gTimeToFish = true;
       }
    }
-
+   
+   int fishingBoatQuery = createSimpleUnitQuery(gFishingUnit, cMyID, cUnitStateAlive);
+   kbUnitQuerySetActionType(fishingBoatQuery, cActionTypeIdle);
+   int numberFound = kbUnitQueryExecute(fishingBoatQuery);
+   
+   static int idleIterationCount = 0;
+   if (numberFound > 1) // We have idle boats indicating we don't know what to use them for so don't train more.
+   {
+      idleIterationCount++;
+      debugEconomy("We've had idle Fishing Ships for count: " + idleIterationCount + ".");
+      if (idleIterationCount >= 6)
+      {
+         debugEconomy("We have had idle Fishing Boats for too long, delete them.");
+         for (int i = 0; i < numberFound; i++)
+         {
+            aiTaskUnitDelete(kbUnitQueryGetResult(fishingBoatQuery, i));
+         }
+         idleIterationCount = 0;
+      }
+      aiPlanSetVariableInt(gFishingBoatMaintainPlan, cTrainPlanNumberToMaintain, 0, 0);
+      return;
+   }
+   else
+   {
+      idleIterationCount = 0;
+   }
+   
    if (kbUnitCount(cMyID, gDockUnit, cUnitStateAlive) < 1)
    {
       aiPlanSetVariableInt(gFishingBoatMaintainPlan, cTrainPlanNumberToMaintain, 0, 0);
       return;
    }
-
+   
    static float maxDistance = 80.0;
    const int cMaxFishingBoats = 30;
    int numberFishingBoats = kbUnitCount(cMyID, gFishingUnit, cUnitStateABQ);
    int numberFoodFishingBoats = kbGetAmountValidResourcesByLocation(gNavyVec,
       cResourceFood, cAIResourceSubTypeFish, maxDistance) / 400.0;
    int numberGoldFishingBoats = getUnitCountByLocation(cUnitTypeAbstractWhale, 0, cUnitStateAny, gNavyVec, maxDistance) * 4;
-
+   
    if ((numberFishingBoats > numberFoodFishingBoats) || (numberFishingBoats > numberGoldFishingBoats))
    {
       maxDistance = maxDistance + 30.0;
       return;
    }
-
+   
    if (numberFishingBoats < numberFoodFishingBoats)
    {
       numberFishingBoats = numberFoodFishingBoats;
@@ -2805,19 +2676,14 @@ minInterval 30
    {
       numberFishingBoats = cMaxFishingBoats;
    }
-
-   int fishingBoatQuery = createSimpleUnitQuery(gFishingUnit, cMyID, cUnitStateAlive);
-   kbUnitQuerySetActionType(fishingBoatQuery, cActionTypeIdle);
-   int numberFound = kbUnitQueryExecute(fishingBoatQuery);
-
-   if (numberFound > 1) // We have idle boats indicating we don't know what to use them for so don't train more.
-   {
-      numberFishingBoats = 0;
-   }
-
+   
    if ((gStartOnDifferentIslands == true) && (numberFishingBoats < 1))
    {
       numberFishingBoats = 1; // Train at least 1 Fishing Boat on these maps to explore.
+   }
+   if (cvMaxFishingPop >= 0)
+   {
+      numberFishingBoats = cvMaxFishingPop;
    }
 
    aiPlanSetVariableInt(gFishingBoatMaintainPlan, cTrainPlanNumberToMaintain, 0, numberFishingBoats);
@@ -2827,30 +2693,30 @@ minInterval 30
 //==============================================================================
 // addMillBuildPlan
 //==============================================================================
-void addMillBuildPlan(void)
+void addMillBuildPlan()
 {
    int numberToBuild = 1;
-
+   
    if (gFarmUnit == cUnitTypedeField)
    {
       numberToBuild = 4;
    }
-
+   
    if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gFarmUnit, true) >= 0)
    {
       return;
    }
-
+   
    // Also need to check queued plans.
    if (numberToBuild > 1 && aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gFarmUnit, false) >= 0)
    {
       return;
    }
-
+   
    if (gFarmFoodTactic >= 0)
    {
       // We have enough Rice Paddies / Fields.
-      if (kbUnitCount(cMyID, gEconUnit, cUnitStateABQ) < 
+      if (kbUnitCount(cMyID, gEconUnit, cUnitStateABQ) <
          (kbUnitCount(cMyID, gFarmUnit, cUnitStateABQ) - 1) * cMaxSettlersPerFarm)
       {
          return;
@@ -2865,33 +2731,68 @@ void addMillBuildPlan(void)
          return;
       }
    }
+   
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      return;
+   }
+   
+   createSimpleBuildPlan(gFarmUnit, numberToBuild, 70, true, cEconomyEscrowID, mainBaseID, 1);
+}
 
-   createSimpleBuildPlan(gFarmUnit, numberToBuild, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+//==============================================================================
+// addFarmFolwark
+//==============================================================================
+void addFarmFolwark()
+{
+   int folwarkID = getUnit(cUnitTypedeFolwark);
+   if (folwarkID == -1)
+   {
+      debugEconomy("We currently have no Folwark alive, can't transform it into a farming variant either.");
+      return;
+   }
+   debugEconomy("We will try and transform Folwark " + folwarkID + " into a farming variant.");
+   int planID = createProtoUnitCommandResearchPlan(cProtoUnitCommanddeFolwarkUpgradeFarm, folwarkID);
+   aiPlanSetVariableInt(planID, cResearchPlanTransformToPUID, 0, cUnitTypedeFolwarkFarm);
+}
+
+//==============================================================================
+// removeFarmFolwark
+//==============================================================================
+void removeFarmFolwark()
+{
+   int planID = aiPlanGetIDByTypeAndVariableType(cPlanResearch, cResearchPlanProtoUnitCommandID, cProtoUnitCommanddeFolwarkUpgradeFarm);
+   if (planID >= 0)
+   {
+      debugEconomy("Deleting Folwark to Farm plan with ID: " + planID + ".");
+      aiPlanDestroy(planID);
+   }
 }
 
 //==============================================================================
 // addPlantationBuildPlan
 //==============================================================================
-void addPlantationBuildPlan(void)
+void addPlantationBuildPlan()
 {
    int numberToBuild = 1;
-
+   
    if (gPlantationUnit == cUnitTypedeField)
    {
       numberToBuild = 4;
    }
-
+   
    if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gPlantationUnit, true) >= 0)
    {
       return;
    }
-
+   
    // Also need to check queued plans.
    if (numberToBuild > 1 && aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gPlantationUnit, false) >= 0)
    {
       return;
    }
-
+   
    if (gFarmGoldTactic >= 0)
    {
       // We have enough Rice Paddies.
@@ -2905,13 +2806,18 @@ void addPlantationBuildPlan(void)
    {
       // We have enough Plantations.
       if (kbUnitCount(cMyID, gEconUnit, cUnitStateABQ) <
-          kbUnitCount(cMyID, gPlantationUnit, cUnitStateABQ) * cMaxSettlersPerPlantation)
+         kbUnitCount(cMyID, gPlantationUnit, cUnitStateABQ) * cMaxSettlersPerPlantation)
       {
          return;
       }
    }
-
-   createSimpleBuildPlan(gPlantationUnit, numberToBuild, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+   
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      return;
+   }
+   createSimpleBuildPlan(gPlantationUnit, numberToBuild, 70, true, cEconomyEscrowID, mainBaseID, 1);
 }
 
 //==============================================================================
@@ -2934,7 +2840,6 @@ void addWoodBuildingBuildPlan(void)
 
    if (gFarmWoodTactic >= 0)
    {
-      // We have enough Rice Paddies.
       if (kbUnitCount(cMyID, gEconUnit, cUnitStateABQ) <
          (kbUnitCount(cMyID, gWoodUnit, cUnitStateABQ) - 1) * cMaxSettlersPerWoodBuilding)
       {
@@ -2943,7 +2848,6 @@ void addWoodBuildingBuildPlan(void)
    }
    else
    {
-      // We have enough Plantations.
       if (kbUnitCount(cMyID, gEconUnit, cUnitStateABQ) <
           kbUnitCount(cMyID, gWoodUnit, cUnitStateABQ) * cMaxSettlersPerWoodBuilding)
       {
@@ -2957,37 +2861,42 @@ void addWoodBuildingBuildPlan(void)
 //==============================================================================
 // addTribalMarketplaceBuildPlan
 //==============================================================================
-void addTribalMarketplaceBuildPlan(void)
+void addTribalMarketplaceBuildPlan()
 {
    if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeFurTrade) >= 0)
    {
       return;
    }
-
-   int buildPlanID = createSimpleBuildPlan(cUnitTypedeFurTrade, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+   
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID == -1)
+   {
+      return;
+   }
+   int buildPlanID = createSimpleBuildPlan(cUnitTypedeFurTrade, 1, 70, true, cEconomyEscrowID, mainBaseID, 1);
    aiPlanSetDesiredResourcePriority(buildPlanID, 60); // above average but below villager production.
 }
 
 //==============================================================================
 // removeMillBuildPlan
 //==============================================================================
-void removeMillBuildPlan(void)
+void removeMillBuildPlan()
 {
    int numberToBuild = 1;
-
+   
    if (gFarmUnit == cUnitTypedeField)
    {
       numberToBuild = 4;
    }
-
+   
    if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gFarmUnit) >= 0)
    {
       return;
    }
-
+   
    int planID = -1;
    int numPlans = 0;
-
+   
    if (numberToBuild == 1)
    {
       planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gFarmUnit);
@@ -3018,23 +2927,23 @@ void removeMillBuildPlan(void)
 //==============================================================================
 // removePlantationBuildPlan
 //==============================================================================
-void removePlantationBuildPlan(void)
+void removePlantationBuildPlan()
 {
    int numberToBuild = 1;
-
+   
    if (gPlantationUnit == cUnitTypedeField)
    {
       numberToBuild = 4;
    }
-
+   
    if (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gPlantationUnit) >= 0)
    {
       return;
    }
-
+   
    int planID = -1;
    int numPlans = 0;
-
+   
    if (numberToBuild == 1)
    {
       planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gPlantationUnit);
@@ -3117,7 +3026,7 @@ void updateFoodBreakdown()
       gGatherPlanNumFishPlans = 0;
       return;
    }
-
+   
    // Return when we run out of attempts.
    // We still need to update when there are idle villagers to assign them to new gather plans.
    int attempts = xsArrayGetInt(gAdjustBreakdownAttempts, cResourceFood);
@@ -3132,38 +3041,45 @@ void updateFoodBreakdown()
    {
       xsArraySetInt(gAdjustBreakdownAttempts, cResourceFood, attempts - 1);
    }
-
+   
    int numberMills = 0;
-
+   
    if (gFarmFoodTactic >= 0)
    {
       // We only make sure the tactic is correct for fully built farms.
-      numberMills = kbUnitCount(cMyID, gFarmUnit, cUnitStateBuilding) + 
-                    getUnitCountByTactic(gFarmUnit, cMyID, cUnitStateAlive, gFarmFoodTactic);
+      numberMills = kbUnitCount(cMyID, gFarmUnit, cUnitStateBuilding) +
+         getUnitCountByTactic(gFarmUnit, cMyID, cUnitStateAlive, gFarmFoodTactic);
    }
    else
    {
       numberMills = kbUnitCount(cMyID, gFarmUnit, cUnitStateABQ);
    }
-
+   
    // Get an estimate for the number of food gatherers.
    // Figure out how many mill plans that should be, and how many villagers will be farming.
    // Look at how many hunt plans we'd have, and see if that's a reasonable number.
-
+   
    int numFarmGatherers = getNumberPlanGatherers(cResourceFood, cAIResourceSubTypeFarm);
    int numHuntBerryGatherers = getNumberPlanGatherers(cResourceFood, cAIResourceSubTypeHunt) +
-                               getNumberPlanGatherers(cResourceFood, cAIResourceSubTypeEasy);
+      getNumberPlanGatherers(cResourceFood, cAIResourceSubTypeEasy);
    float foodPercentage = aiGetResourcePercentage(cResourceFood);
    float actualFoodPercentage = aiGetActualResourcePercentage(cResourceFood);
    // Can we max out the farms?
    if ((foodPercentage > 0.0 || actualFoodPercentage > 0.0 || xsArrayGetFloat(gRawResourcePercentages, cResourceFood) > 0.0) &&
-       (numFarmGatherers >= (numberMills * cMaxSettlersPerFarm) ||
-       (numFarmGatherers >= (numberMills * cMaxSettlersPerFarm - 3) && numHuntBerryGatherers > 0)))
+      (numFarmGatherers >= (numberMills * cMaxSettlersPerFarm) ||
+      (numFarmGatherers >= (numberMills * cMaxSettlersPerFarm - 3) && numHuntBerryGatherers > 0)))
    {
       if (gTimeToFarm == true)
       {
-         addMillBuildPlan(); // If we don't have enough mills, and we need to farm, and we're not building one, build
-                             // one.
+         // If we don't have enough mills, and we need to farm, and we're not building one, build one.
+         if (cMyCiv == cCivDEPolish)
+         {
+            addFarmFolwark();
+         }
+         else
+         {
+            addMillBuildPlan();
+         }
       }
    }
    else
@@ -3171,118 +3087,28 @@ void updateFoodBreakdown()
       // We can't fill the farms.
       if (foodPercentage == 0.0)
       {
-         removeMillBuildPlan();
+         if (cMyCiv == cCivDEPolish)
+         {
+            removeFarmFolwark();
+         }
+         else
+         {
+            removeMillBuildPlan();
+         }
       }
    }
-
+   
    // Anything greater than 0 means we allow gatherers on the associated resource breakdown.
    gGatherPlanNumHuntPlans = 1;
    gGatherPlanNumBerryPlans = 1;
    gGatherPlanNumMillPlans = 1;
-   if (kbUnitCount(cMyID, cUnitTypeAbstractFishingBoat, cUnitStateABQ) > 0)
+   if (kbUnitCount(cMyID, cUnitTypeAbstractFishingBoat, cUnitStateABQ) > 0 && cvOkToFish == true)
    {
       gGatherPlanNumFishPlans = 1;
    }
    else
    {
       gGatherPlanNumFishPlans = 0;
-   }
-}
-
-//==============================================================================
-// updateGoldBreakdown
-//==============================================================================
-void updateGoldBreakdown()
-{
-   if (cvOkToGatherGold == false)
-   {
-      gGatherPlanNumMinePlans = 0;
-      gGatherPlanNumEstatePlans = 0;
-      gGatherPlanNumWhalePlans = 0;
-      return;
-   }
-
-   // Don't create resource breakdowns for invalid bases.
-   int mainBaseID = kbBaseGetMainID(cMyID);
-   if (mainBaseID < 0)
-   {
-      return;
-   }
-
-   // Return when we run out of attempts.
-   // We still need to update when there are idle villagers to assign them to new gather plans.
-   int attempts = xsArrayGetInt(gAdjustBreakdownAttempts, cResourceGold);
-   if (attempts <= 0)
-   {
-      if (getNumberIdleVillagers(false) < 3)
-      {
-         return;
-      }
-   }
-   else
-   {
-      xsArraySetInt(gAdjustBreakdownAttempts, cResourceGold, attempts - 1);
-   }
-
-   int numberPlants = 0;
-   int numGoldGatherers = aiGetNumberDesiredGatherers(cResourceGold);
-   int numPlantGatherers = getNumberPlanGatherers(cResourceGold, cAIResourceSubTypeFarm);
-   int numMineGatherers = getNumberPlanGatherers(cResourceGold, cAIResourceSubTypeEasy);
-   // We didn't supply enough plans to get the desired resource percentage.
-   float goldPercentage = aiGetResourcePercentage(cResourceGold);
-   float actualGoldPercentage = aiGetActualResourcePercentage(cResourceGold);
-
-   if (gFarmGoldTactic >= 0)
-   {
-      // We only make sure the tactic is correct for fully built farms.
-      numberPlants = kbUnitCount(cMyID, gPlantationUnit, cUnitStateBuilding) +
-                     getUnitCountByTactic(gPlantationUnit, cMyID, cUnitStateAlive, gFarmGoldTactic);
-   }
-   else
-   {
-      numberPlants = kbUnitCount(cMyID, gPlantationUnit, cUnitStateABQ);
-   }
-
-   if ((goldPercentage > 0.0 || actualGoldPercentage > 0.0 || xsArrayGetFloat(gRawResourcePercentages, cResourceGold) > 0.0) &&
-       (numPlantGatherers >= (numberPlants * cMaxSettlersPerPlantation) ||
-        (numPlantGatherers >= (numberPlants * cMaxSettlersPerPlantation - 3) &&
-         numMineGatherers > 0))) // Can we max out the farms?
-   {
-      if (gTimeForPlantations == true)
-      {
-         addPlantationBuildPlan(); // If we don't have enough plantations, and we need to farm, and we're not building
-                                   // one, build one.
-      }
-   }
-   else
-   { // We can't fill the Estates.
-      if (goldPercentage == 0.0)
-      {
-         removePlantationBuildPlan();
-      }
-   }
-
-   if ((cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivInuit) || (cMyCiv == cCivCharrua))
-   {
-      int numTribalMarketplace = kbUnitCount(cMyID, cUnitTypedeFurTrade, cUnitStateABQ);
-      const int cMaxSettlersPerTribalMarketplace = 10;
-      if ((goldPercentage > 0.0 || actualGoldPercentage > 0.0 || xsArrayGetFloat(gRawResourcePercentages, cResourceGold) > 0.0) &&
-          (numTribalMarketplace == 0 || numMineGatherers >= (numTribalMarketplace * cMaxSettlersPerTribalMarketplace - 5)))
-      {
-         addTribalMarketplaceBuildPlan();
-      }
-   }
-
-   // Anything greater than 0 means we allow gatherers on the associated resource breakdown.
-   gGatherPlanNumMinePlans = 1;
-   gGatherPlanNumEstatePlans = 1;
-   if (kbUnitCount(cMyID, cUnitTypeAbstractFishingBoat, cUnitStateABQ) > 0)
-   {
-      gGatherPlanNumWhalePlans = 1;
-   }
-   else
-   {
-      gGatherPlanNumWhalePlans = 0;
    }
 }
 
@@ -3364,6 +3190,103 @@ void updateWoodBreakdown()
 }
 
 //==============================================================================
+// updateGoldBreakdown
+//==============================================================================
+void updateGoldBreakdown()
+{
+   if (cvOkToGatherGold == false)
+   {
+      gGatherPlanNumMinePlans = 0;
+      gGatherPlanNumEstatePlans = 0;
+      gGatherPlanNumWhalePlans = 0;
+      return;
+   }
+   
+   // Don't create resource breakdowns for invalid bases.
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   if (mainBaseID < 0)
+   {
+      return;
+   }
+   
+   // Return when we run out of attempts.
+   // We still need to update when there are idle villagers to assign them to new gather plans.
+   int attempts = xsArrayGetInt(gAdjustBreakdownAttempts, cResourceGold);
+   if (attempts <= 0)
+   {
+      if (getNumberIdleVillagers(false) < 3)
+      {
+         return;
+      }
+   }
+   else
+   {
+      xsArraySetInt(gAdjustBreakdownAttempts, cResourceGold, attempts - 1);
+   }
+   
+   int numberPlants = 0;
+   int numGoldGatherers = aiGetNumberDesiredGatherers(cResourceGold);
+   int numPlantGatherers = getNumberPlanGatherers(cResourceGold, cAIResourceSubTypeFarm);
+   int numMineGatherers = getNumberPlanGatherers(cResourceGold, cAIResourceSubTypeEasy);
+   // We didn't supply enough plans to get the desired resource percentage.
+   float goldPercentage = aiGetResourcePercentage(cResourceGold);
+   float actualGoldPercentage = aiGetActualResourcePercentage(cResourceGold);
+   
+   if (gFarmGoldTactic >= 0)
+   {
+      // We only make sure the tactic is correct for fully built farms.
+      numberPlants = kbUnitCount(cMyID, gPlantationUnit, cUnitStateBuilding) +
+         getUnitCountByTactic(gPlantationUnit, cMyID, cUnitStateAlive, gFarmGoldTactic);
+   }
+   else
+   {
+      numberPlants = kbUnitCount(cMyID, gPlantationUnit, cUnitStateABQ);
+   }
+   
+   if ((goldPercentage > 0.0 || actualGoldPercentage > 0.0 || xsArrayGetFloat(gRawResourcePercentages, cResourceGold) > 0.0) &&
+      (numPlantGatherers >= (numberPlants * cMaxSettlersPerPlantation) ||
+      (numPlantGatherers >= (numberPlants * cMaxSettlersPerPlantation - 3) &&
+      numMineGatherers > 0))) // Can we max out the farms?
+   {
+      if (gTimeForPlantations == true)
+      {
+         addPlantationBuildPlan(); // If we don't have enough plantations, and we need to farm, and we're not building
+                                   // one, build one.
+      }
+   }
+   else
+   { // We can't fill the Estates.
+      if (goldPercentage == 0.0)
+      {
+         removePlantationBuildPlan();
+      }
+   }
+   
+   if ((cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivInuit) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa))
+   {
+      int numTribalMarketplace = kbUnitCount(cMyID, cUnitTypedeFurTrade, cUnitStateABQ);
+      const int cMaxSettlersPerTribalMarketplace = 10;
+      if ((goldPercentage > 0.0 || actualGoldPercentage > 0.0 || xsArrayGetFloat(gRawResourcePercentages, cResourceGold) > 0.0) &&
+         (numTribalMarketplace == 0 || numMineGatherers >= (numTribalMarketplace * cMaxSettlersPerTribalMarketplace - 5)))
+      {
+         addTribalMarketplaceBuildPlan();
+      }
+   }
+   
+   // Anything greater than 0 means we allow gatherers on the associated resource breakdown.
+   gGatherPlanNumMinePlans = 1;
+   gGatherPlanNumEstatePlans = 1;
+   if (kbUnitCount(cMyID, cUnitTypeAbstractFishingBoat, cUnitStateABQ) > 0)
+   {
+      gGatherPlanNumWhalePlans = 1;
+   }
+   else
+   {
+      gGatherPlanNumWhalePlans = 0;
+   }
+}
+
+//==============================================================================
 // updateResourceBreakdowns
 //==============================================================================
 rule updateResourceBreakdowns
@@ -3373,7 +3296,7 @@ minInterval 29
 {
    static int executionCount = 0;
    int mainBaseID = kbBaseGetMainID(cMyID);
-
+   
    switch (executionCount)
    {
       case 0:
@@ -3391,7 +3314,7 @@ minInterval 29
       {
          updateGoldBreakdown();
          xsSetRuleMinIntervalSelf(29);
-   
+         
          // Update resource breakdowns in one go to reduce chance villagers move around in a short timespan.
          if (mainBaseID >= 0)
          {
@@ -3404,13 +3327,13 @@ minInterval 29
                gGatherPlanPriorityMill, 1.0, mainBaseID, 999.0);
             aiSetResourceBreakdown(cResourceFood, cAIResourceSubTypeFish, gGatherPlanNumFishPlans,
                gGatherPlanPriorityFish, 1.0, mainBaseID, 999.0);
-
+            
             // Wood.
             aiSetResourceBreakdown(cResourceWood, cAIResourceSubTypeEasy, gGatherPlanNumWoodPlans,
                gGatherPlanPriorityWood, 1.0, mainBaseID);
             aiSetResourceBreakdown(cResourceWood, cAIResourceSubTypeFarm, gGatherPlanNumWoodBuildingPlans,
                gGatherPlanPriorityWoodBuilding, 1.0, mainBaseID, 999.0);
-
+            
             // Gold.
             aiSetResourceBreakdown(cResourceGold, cAIResourceSubTypeEasy, gGatherPlanNumMinePlans,
                gGatherPlanPriorityMine, 1.0, mainBaseID);
@@ -3422,7 +3345,7 @@ minInterval 29
          break;
       }
    }
-
+   
    executionCount = (executionCount + 1) % 3;
 }
 
@@ -3435,7 +3358,7 @@ void initResourceBreakdowns()
    aiSetResourcePercentage(cResourceFood, false, 1.0);
    aiSetResourcePercentage(cResourceWood, false, 0.0);
    aiSetResourcePercentage(cResourceGold, false, 0.0);
-
+   
    if (cMyCiv == cCivDutch)
    {
       aiSetResourcePercentage(cResourceFood, false, 0.0);
@@ -3446,11 +3369,11 @@ void initResourceBreakdowns()
       aiSetResourcePercentage(cResourceFood, false, 0.0);
       aiSetResourcePercentage(cResourceWood, false, 1.0);
    }
-
+   
    // Set up the initial resource breakdowns.
    int mainBaseID = kbBaseGetMainID(cMyID);
    bool hasFishingBoats = kbUnitCount(cMyID, cUnitTypeAbstractFishingBoat, cUnitStateAlive) > 0;
-
+   
    if (mainBaseID >= 0) // Don't bother if we don't have a main base
    {
       if (cvOkToGatherFood == true)
@@ -3464,7 +3387,7 @@ void initResourceBreakdowns()
          else
          {
             // All on easy food at start
-            aiSetResourceBreakdown(cResourceFood, cAIResourceSubTypeEasy, 1, 49, 1.0, mainBaseID); 
+            aiSetResourceBreakdown(cResourceFood, cAIResourceSubTypeEasy, 1, 49, 1.0, mainBaseID);
             aiSetResourceBreakdown(cResourceFood, cAIResourceSubTypeHunt, 0, 49, 1.0, mainBaseID);
          }
          aiSetResourceBreakdown(cResourceFood, cAIResourceSubTypeHerdable, 0, 24, 0.0, mainBaseID);
@@ -3517,7 +3440,7 @@ highFrequency
       return;
    }
    initResourceBreakdowns();
-   xsDisableSelf();
+   xsDisableRule("initResourceBreakdownsDelay");
 }
 
 //==============================================================================
@@ -3525,43 +3448,80 @@ highFrequency
 //==============================================================================
 rule earlySlaughterMonitor
 inactive
-minInterval 1
+highFrequency
 {
    if (cvOkToGatherFood == false)
    {
       return;
    }
-
-   int cattleID = -1;
-
-   vector loc = kbUnitGetPosition(getUnit(cUnitTypeAgeUpBuilding, cMyID, cUnitStateABQ));
-   cattleID = getUnitByLocation(cUnitTypedeAutoSangaCattle, cPlayerRelationAny, cUnitStateAny, loc, 10.0);
+   
+   static int cattleID = -1;
    if (cattleID < 0)
    {
-      cattleID = getUnitByLocation(cUnitTypedeAutoZebuCattle, cPlayerRelationAny, cUnitStateAny, loc, 10.0);
+      vector loc = kbUnitGetPosition(getUnit(cUnitTypeAgeUpBuilding, cMyID, cUnitStateABQ));
+      if (loc != cInvalidVector)
+      {
+         cattleID = getUnitByLocation(cUnitTypedeAutoSangaCattle, cPlayerRelationAny, cUnitStateAny, loc, 10.0);
+         if (cattleID < 0)
+         {
+            cattleID = getUnitByLocation(cUnitTypedeAutoZebuCattle, cPlayerRelationAny, cUnitStateAny, loc, 10.0);
+         }
+         if (cattleID < 0)
+         {
+            debugEconomy("Couldn't find the starting cattle at all!");
+            xsDisableRule("earlySlaughterMonitor");
+            return;
+         }
+      }
+      else
+      {
+         return;
+      }
    }
-
+   
    static int planID = -1;
-
-   if (planID < 0) // First run.
+   if (planID < 0)
    {
       planID = aiPlanCreate("Early cattle slaughter plan", cPlanReserve);
       aiPlanAddUnitType(planID, gEconUnit, 5, 5, 5);
       aiPlanSetDesiredPriority(planID, 95);
       aiPlanSetActive(planID);
+      int queryID = createSimpleUnitQuery(gEconUnit);
+      int numVills = kbUnitQueryExecute(queryID);
+      for (iVillager = 0; iVillager < numVills && iVillager < 5; iVillager++)
+      {
+         aiPlanAddUnit(planID, kbUnitQueryGetResult(queryID, iVillager));
+      }
    }
-
-   if ((cattleID < 0) || (kbUnitGetPosition(cattleID) == cInvalidVector))
+   
+   if (kbUnitGetResourceAmount(cattleID, cResourceFood) < 1.0)
    {
+      // We need to make sure the unitAI doesn't start killing the other cattle too, force a cancelling of the gather action.
+      loc = kbUnitGetPosition(getUnit(cUnitTypeAgeUpBuilding, cMyID, cUnitStateABQ));
+      for (i = 0; < aiPlanGetNumberUnits(planID))
+      {
+         int workerUnitID = aiPlanGetUnitByIndex(planID, i);
+         aiTaskUnitMove(workerUnitID, loc);
+      }
       aiPlanDestroy(planID);
-      xsDisableSelf();
+      xsDisableRule("earlySlaughterMonitor");
    }
    else
    {
-      for (i = 0; < 5)
+      // Don't spam commands, kbUnitGetTargetUnitID isn't so reliably apparently.
+      static int lastCheckTime = 0;
+      int time = xsGetTime();
+      if (lastCheckTime == 0 || time > lastCheckTime + 3000)
       {
-         int workerUnitID = aiPlanGetUnitByIndex(planID, i);
-         aiTaskUnitWork(workerUnitID, cattleID);
+        lastCheckTime = time;
+         for (i = 0; < aiPlanGetNumberUnits(planID))
+         {
+            workerUnitID = aiPlanGetUnitByIndex(planID, i);
+            if (kbUnitGetTargetUnitID(workerUnitID) != cattleID)
+            {
+               aiTaskUnitWork(workerUnitID, cattleID);
+            }
+         }
       }
    }
 }
@@ -3572,15 +3532,20 @@ minInterval 1
 void updateResources()
 {
    int mainBaseID = kbBaseGetMainID(cMyID);
-   float maxDistance = kbBaseGetMaximumResourceDistance(cMyID, mainBaseID);
-   vector mainBaseLocation = kbBaseGetLocation(cMyID, mainBaseID);
    float newMaxDistance = 0.0;
    static bool isBlacklistEnabled = false;
-
+   
    if (mainBaseID < 0)
    {
       return;
    }
+
+   float maxDistance = aiGetMaxGatherRangeOverride();
+   if (maxDistance == -1.0)
+   {
+      maxDistance = kbBaseGetMaximumResourceDistance(cMyID, mainBaseID);
+   }
+
    // When we are gathering natural resources over this distance, start farming.
    const float cFarmNaturalResourceDistance = 25.0;
    // Max distance to gather natural resources.
@@ -3589,33 +3554,33 @@ void updateResources()
    int numberFarms = 0;
    int numberPlants = 0;
    int numberWoodBuildings = 0;
-
+   
    if (time <= 5000)
    {
       return;
    }
-
+   
    gResourceCanExceedMaxDistance = 0;
-
+   
    ValidResourceInfo foodInfo = getValidResourceInfo(cResourceFood, maxDistance, gResourceSearchAllAreaGroups);
    ValidResourceInfo woodInfo = getValidResourceInfo(cResourceWood, maxDistance, gResourceSearchAllAreaGroups);
    ValidResourceInfo goldInfo = getValidResourceInfo(cResourceGold, maxDistance, gResourceSearchAllAreaGroups);
-
+   
    debugEconomy("Per gatherer:   Food " + foodInfo.amountPerGatherer + ", Wood " + woodInfo.amountPerGatherer +
       ", Gold " + goldInfo.amountPerGatherer);
    debugEconomy("Estimated gatherers:   Food " + foodInfo.numEstimatedGatherers + ", Wood " +
       woodInfo.numEstimatedGatherers + ", Gold " + goldInfo.numEstimatedGatherers);
    debugEconomy("Resource Amount:   Food " + foodInfo.amount + ", Wood " + woodInfo.amount + ", Gold " + goldInfo.amount);
-
+   
    gLowOnResources = false;
    gDepletedResources = 0;
    gMarketBuySellTypes = 0;
-
+   
    if (time > 120000)
    {
       if ((foodInfo.amountPerGatherer < cMinResourcePerGatherer) ||
-          (woodInfo.amountPerGatherer < cMinResourcePerGatherer) ||
-          (goldInfo.amountPerGatherer < cMinResourcePerGatherer))
+         (woodInfo.amountPerGatherer < cMinResourcePerGatherer) ||
+         (goldInfo.amountPerGatherer < cMinResourcePerGatherer))
       {
          if (gResourceSearchAllAreaGroups == true)
          {
@@ -3627,7 +3592,7 @@ void updateResources()
             gResourceSearchAllAreaGroups = true;
             return;
          }
-
+         
          // When we run out of resources, but have no farms to gather from, allow exceeding max resource distance.
          if (maxDistance >= cMaxNaturalResourceDistance)
          {
@@ -3635,15 +3600,15 @@ void updateResources()
             {
                if (gTimeToFarm == true)
                {
-				      // Avoid setting the depleted resources flag if we have any farm foundations.
-				      // This will eventually turn off food gathering which can bug out the AI.
+                  // Avoid setting the depleted resources flag if we have any farm foundations.
+                  // This will eventually turn off food gathering which can bug out the AI.
                   // The bit flag should only be set when we have absolutely no way to gather food.
                   numberFarms = kbUnitCount(cMyID, gFarmUnit, cUnitStateABQ);
                }
                if (numberFarms == 0)
                {
                   // Check for fishing.
-                  if (gTimeToFish == false || kbUnitCount(0, cUnitTypeAbstractFish, cUnitStateAny) == 0) 
+                  if (gTimeToFish == false || kbUnitCount(0, cUnitTypeAbstractFish, cUnitStateAny) == 0)
                   {
                      gDepletedResources |= 1 << cResourceFood;
                   }
@@ -3664,39 +3629,39 @@ void updateResources()
             {
                if (gTimeForPlantations == true)
                {
-			   	   // Avoid setting the depleted resources flag if we have any estate foundations.
-				      // This will eventually turn off gold gathering which can bug out the AI.
+                  // Avoid setting the depleted resources flag if we have any estate foundations.
+                  // This will eventually turn off gold gathering which can bug out the AI.
                   // The bit flag should only be set when we have absolutely no way to gather gold.
                   numberPlants = kbUnitCount(cMyID, gPlantationUnit, cUnitStateABQ);
                }
                if (numberPlants == 0)
                {
                   // Check for whaling.
-                  if (gTimeToFish == false || kbUnitCount(0, cUnitTypeAbstractWhale, cUnitStateAny) == 0) 
+                  if (gTimeToFish == false || kbUnitCount(0, cUnitTypeAbstractWhale, cUnitStateAny) == 0)
                   {
                      gDepletedResources |= 1 << cResourceGold;
                   }
                   gResourceCanExceedMaxDistance |= cResourceCanExceedMaxDistanceGold;
                }
             }
-
-            if (gDepletedResources != 0 && ((gRevolutionType & cRevolutionFinland) == 0) && (kbUnitCount(cMyID, gMarketUnit, cUnitStateAlive) > 0))
+            
+            if (gDepletedResources != 0 && (kbUnitCount(cMyID, gMarketUnit, cUnitStateAlive) > 0))
             {
                // Determine which resources to buy/sell.
                if ((gDepletedResources & (1 << cResourceFood)) != 0 && (gDepletedResources & (1 << cResourceGold)) == 0 &&
-                   xsArrayGetFloat(gResourceNeeds, cResourceFood) > 0.0)
+                  xsArrayGetFloat(gResourceNeeds, cResourceFood) > 0.0)
                {  // Buy 100 food with gold.
-                  gMarketBuySellTypes |= 1 << cMarketBuyFoodWithGold;
+                     gMarketBuySellTypes |= 1 << cMarketBuyFoodWithGold;
                   debugEconomy("***** We are out of food, enable selling gold for food");
                }
-
+               
                if ((gDepletedResources & (1 << cResourceWood)) != 0 && (gDepletedResources & (1 << cResourceGold)) == 0 &&
-                   xsArrayGetFloat(gResourceNeeds, cResourceWood) > 0.0)
+                  xsArrayGetFloat(gResourceNeeds, cResourceWood) > 0.0)
                {  // Buy 100 wood with gold.
-                  gMarketBuySellTypes |= 1 << cMarketBuyWoodWithGold;
+                     gMarketBuySellTypes |= 1 << cMarketBuyWoodWithGold;
                   debugEconomy("***** We are out of wood, enable selling gold for wood");
                }
-
+               
                if ((gDepletedResources & (1 << cResourceGold)) != 0 && xsArrayGetFloat(gResourceNeeds, cResourceGold) > 0.0)
                {
                   // Decide whether to sell food or wood for gold.
@@ -3720,21 +3685,21 @@ void updateResources()
                         foodSellValue *= kbProtoUnitGetGatherRate(gEconUnit, cUnitTypeHuntable);
                      }
                   }
-
+                  
                   if ((gDepletedResources & (1 << cResourceWood)) == 0)
                   {
                      woodSellValue = aiGetMarketSellCost(cResourceWood) * kbProtoUnitGetGatherRate(gEconUnit, cUnitTypeTree);
                   }
-
+                  
                   if (foodSellValue > 0.0 || woodSellValue > 0.0)
                   {
                      gMarketBuySellTypes |= 1 << (foodSellValue >= woodSellValue ? cMarketSellFoodForGold : cMarketSellWoodForGold);
                      debugEconomy("***** We are out of gold, enable selling "+(foodSellValue >= woodSellValue ? "food" : "wood")+" for gold.");
                   }
-               }               
+               }
             }
          }
-
+         
          // Increase max distance.
          newMaxDistance = maxDistance + 5.0;
          if ((gResourceCanExceedMaxDistance != 0) && (newMaxDistance > cMaxNaturalResourceDistance))
@@ -3744,7 +3709,7 @@ void updateResources()
          kbBaseSetMaximumResourceDistance(cMyID, mainBaseID, newMaxDistance);
       }
    }
-
+   
    // After 10 minutes into the game, check for resources to blacklist every 60 seconds.
    if ((time > 540000) && (isBlacklistEnabled == false))
    {
@@ -3752,17 +3717,15 @@ void updateResources()
       xsEnableRule("blacklistResourceMonitor");
       debugEconomy("Enabling blacklistResourceMonitor");
    }
-
+   
    // We ran out of resources pretty early, find a new base
    /*if (gLowOnResources == true)
       {
       if (xsIsRuleEnabled("findNewBase") == false)
          xsEnableRule("findNewBase");
    }*/
-
    if ((gTimeToFarm == false) && (time > 120000) &&
-       (foodInfo.amountPerGatherer < cMinResourcePerGatherer || maxDistance >= cFarmNaturalResourceDistance) &&
-       (gRevolutionType & cRevolutionFinland) == 0)
+      (foodInfo.amountPerGatherer < cMinResourcePerGatherer || maxDistance >= cFarmNaturalResourceDistance))
    {
       // Check within farming distance again as max distance can be increased by other resources running out.
       ValidResourceInfo farmInfo = getValidResourceInfo(cResourceFood, cFarmNaturalResourceDistance, gResourceSearchAllAreaGroups);
@@ -3797,10 +3760,10 @@ void updateResources()
             foodInfo.numEstimatedGatherers+", amount_per_gatherer="+foodInfo.amountPerGatherer);
       }
    }
-
+   
    if ((gTimeForPlantations == false) &&
-       (goldInfo.amountPerGatherer < cMinResourcePerGatherer || maxDistance >= cFarmNaturalResourceDistance) &&
-       (gRevolutionType & cRevolutionFinland) == 0 && (civIsAsian() == true || civIsAfrican() == true || kbGetAge() >= cAge3))
+      (goldInfo.amountPerGatherer < cMinResourcePerGatherer || maxDistance >= cFarmNaturalResourceDistance) &&
+      (civIsAsian() == true || civIsAfrican() == true || kbGetAge() >= cAge3))
    {
       // Check within farming distance again as max distance can be increased by other resources running out.
       ValidResourceInfo estateInfo = getValidResourceInfo(cResourceGold, cFarmNaturalResourceDistance, gResourceSearchAllAreaGroups);
@@ -3825,8 +3788,7 @@ void updateResources()
    }
    
    if ((gTimeForWoodBuildings == false) &&
-       (woodInfo.amountPerGatherer < cMinResourcePerGatherer || maxDistance >= cFarmNaturalResourceDistance) &&
-       (gRevolutionType & cRevolutionFinland) == 0 && kbGetAge() >= cAge3)
+       (woodInfo.amountPerGatherer < cMinResourcePerGatherer || maxDistance >= cFarmNaturalResourceDistance) && kbGetAge() >= cAge3)
    {
       // Check within farming distance again as max distance can be increased by other resources running out.
       ValidResourceInfo woodbuildingInfo = getValidResourceInfo(cResourceWood, cFarmNaturalResourceDistance, gResourceSearchAllAreaGroups);
@@ -3849,10 +3811,9 @@ void updateResources()
             woodInfo.numEstimatedGatherers+", amount_per_gatherer="+woodInfo.amountPerGatherer);
       }
    }
-
+   
    if ((gTimeToFish == false) && (gGoodFishingMap == true) && (time > 5000) &&
-       (foodInfo.amountPerGatherer < 1.5 * cMinResourcePerGatherer || goldInfo.amountPerGatherer < 1.5 * cMinResourcePerGatherer) &&
-       (gRevolutionType & cRevolutionFinland) == 0)
+      (foodInfo.amountPerGatherer < 1.5 * cMinResourcePerGatherer || goldInfo.amountPerGatherer < 1.5 * cMinResourcePerGatherer))
    {
       gTimeToFish = true;
       debugEconomy("It's time to start fishing, maxDistance="+maxDistance);
@@ -3866,7 +3827,7 @@ void updateResources()
 //==============================================================================
 // blacklistResourceMonitor
 //
-// Break apart from updateResources as it could take a lot of time to go through 
+// Break apart from updateResources as it could take a lot of time to go through
 // all resources on large maps.
 //==============================================================================
 rule blacklistResourceMonitor
@@ -3879,20 +3840,20 @@ minInterval 60
    static ValidResourceInfo goldInfo;
    static int currentResourceIndex = 0;
    static int numResources = 0;
-
+   
    // Initialize variables in the first run.
    if (currentResourceIndex == 0)
    {
       int mainBaseID = kbBaseGetMainID(cMyID);
       float maxDistance = kbBaseGetMaximumResourceDistance(cMyID, mainBaseID);
-
+      
       mainBaseLocation = kbBaseGetLocation(cMyID, mainBaseID);
       foodInfo = getValidResourceInfo(cResourceFood, maxDistance, gResourceSearchAllAreaGroups);
       woodInfo = getValidResourceInfo(cResourceWood, maxDistance, gResourceSearchAllAreaGroups);
       goldInfo = getValidResourceInfo(cResourceGold, maxDistance, gResourceSearchAllAreaGroups);
       numResources = kbResourceGetNumber();
    }
-
+   
    int resourceID = -1;
    int resourceType = -1;
    int resourceSubType = -1;
@@ -3900,14 +3861,14 @@ minInterval 60
    const int cNumResourcesPerUpdate = 64;
    int startResourceIndex = currentResourceIndex;
    int endResourceIndex = currentResourceIndex + cNumResourcesPerUpdate;
-
+   
    if (endResourceIndex >= numResources)
    {
       endResourceIndex = numResources;
-
+      
       // Reset resource index and rule interval.
       currentResourceIndex = 0;
-
+      
       int interval = 60 - numResources / cNumResourcesPerUpdate;
       if (interval < 30)
       {
@@ -3920,24 +3881,24 @@ minInterval 60
       currentResourceIndex = endResourceIndex;
       xsSetRuleMinIntervalSelf(1);
    }
-
+   
    // go through all resources, blacklist any too close to enemy bases.
    for (i = startResourceIndex; i < endResourceIndex; i++)
    {
       resourceID = kbResourceGetIDByIndex(i);
       resourceType = kbResourceGetType(resourceID);
       resourceSubType = kbResourceGetSubType(resourceID);
-
+      
       // Allow all fish and whales on the map for now.
       if (resourceSubType == cAIResourceSubTypeFarm || resourceSubType == cAIResourceSubTypeFish)
       {
          continue;
       }
-
+      
       blacklisted = false;
-
+      
       bool checkDistanceToEnemy = true;
-
+      
       // If we have no resources to gather, don't blacklist.
       // TODO: this check does not work when once we have access to resources previoulsy blacklisted.
       switch (resourceType)
@@ -3970,7 +3931,7 @@ minInterval 60
             break;
          }
       }
-
+      
       if (checkDistanceToEnemy == true)
       {
          int unitID = kbResourceGetUnit(resourceID, 0);
@@ -3986,7 +3947,7 @@ minInterval 60
             }
          }
       }
-
+      
       kbResourceSetBlacklisted(resourceID, blacklisted);
    }
 }
@@ -4004,26 +3965,26 @@ void econMaster(int mode = -1, int value = -1)
 {
    static int lastUpdateTime = 0;
    int time = xsGetTime();
-
+   
    // These functions can be called less frequently than updateResourceDistribution().
    if (time - lastUpdateTime >= 30000)
    {
       // Monitor main base supply of food and gold, activate farming and plantations when resources run low
       updateResources();
-
+      
       lastUpdateTime = time;
    }
-
+   
    // Maintain list of possible future econ bases, prioritize them
    // updateEconSiteList(); // TODO
-
+   
    // Evaluate active base status...are all bases still usable?  Adjust if not.
    // evaluateBases();        // TODO
-
+   
    // Set desired gatherer ratios.  Spread them out per base, set per-base
    // resource breakdowns.
    // updateGatherers();
-
+   
    updateResourceDistribution();
 }
 
@@ -4059,26 +4020,25 @@ minInterval 15
    int gatherersWanted = -1;
    vector mainBaseVec = cInvalidVector;
    int time = xsGetTime();
-
+   
    // Don't slaughter cattle early on.
-   if (((time < 900000) &&
+   if ((time < 900000) &&
         ((time < 500000) || ((gTimeToFarm == false) && (kbUnitCount(cMyID, cUnitTypeFarm, cUnitStateAlive) <= 0) &&
                              (kbUnitCount(cMyID, cUnitTypeLivestockPen, cUnitStateAlive) <= 0) &&
-                             (kbUnitCount(cMyID, cUnitTypeypVillage, cUnitStateAlive) <= 0)))) &&
-       (civIsAfrican() == false || time > 300000))
+                             (kbUnitCount(cMyID, cUnitTypeypVillage, cUnitStateAlive) <= 0))))
    {
       return;
    }
-
+   
    // If we have a main base, count the number of herdables in it
    if (kbBaseGetMainID(cMyID) < 0)
    {
       return;
    }
-
+   
    mainBaseVec = kbBaseGetLocation(cMyID, kbBaseGetMainID(cMyID));
    numCattle = getUnitCountByLocation(cUnitTypeHerdable, cPlayerRelationAny, cUnitStateAny, mainBaseVec, 60.0);
-
+   
    if (numCattle <= 0)
    {
       gatherersWanted = 0;
@@ -4087,7 +4047,7 @@ minInterval 15
    {
       gatherersWanted = 2;
    }
-
+   
    if (slaughterPlanID < 0) // First run or our plan went invalid.
    {
       slaughterPlanID = aiPlanCreate("Cattle slaughter", cPlanGather);
@@ -4103,7 +4063,7 @@ minInterval 15
    else
    {
       // 2-4 gatherers if there is cattle
-      aiPlanAddUnitType( slaughterPlanID, gEconUnit, gatherersWanted, gatherersWanted, 2 * gatherersWanted); 
+      aiPlanAddUnitType( slaughterPlanID, gEconUnit, gatherersWanted, gatherersWanted, 2 * gatherersWanted);
    }
    
    if (aiPlanGetState(slaughterPlanID) == -1)
@@ -4127,7 +4087,7 @@ minInterval 11
                           // assignments.
    updateWoodBreakdown();
    updateGoldBreakdown();
-   xsDisableSelf();
+   xsDisableRule("reInitGatherers");
 }
 
 //==============================================================================
@@ -4135,7 +4095,7 @@ minInterval 11
 //==============================================================================
 rule herdMonitor
 inactive
-minInterval 20
+minInterval 20 // This interval is referenced in African only logic.
 {
    // Activated when a livestock pen is being built.  Wait for completion, and then
    // move the herd plan to the livestock pen.
@@ -4178,7 +4138,7 @@ minInterval 20
          }
       }
    }
-
+   
    // Gather at TC as fallback.
    int tcID = getUnit(cUnitTypeAgeUpBuilding);
    aiPlanSetVariableInt(gHerdPlanID, cHerdPlanBuildingTypeID, 0, kbUnitGetProtoUnitID(tcID));
@@ -4196,17 +4156,22 @@ rule backHerdMonitor
 inactive
 priority 100
 minInterval 10
+maxInterval 10
 {
    if (cvOkToGatherFood == false)
    {
       return;
    }
 
+   debugEconomy("--- Running rule backHerdMonitor ---");
+   
    static int planID = -1;
    static int herdResourceID = -1;
    static int herdUnitID = -1;
    static vector herdUnitPosition = cInvalidVector;
    static float herdUnitHitpoints = 0.0;
+   
+   debugEconomy("Current information: herdResourceID: " + herdResourceID + ", herdUnitID: " + herdUnitID + ".");
 
    if (gTimeToFarm == true)
    {
@@ -4214,68 +4179,72 @@ minInterval 10
       {
          aiPlanDestroy(planID);
       }
-      xsDisableSelf();
+      xsDisableRule("backHerdMonitor");
       return;
    }
-
+   
    if (planID < 0)
    {
       planID = aiPlanCreate("Backherd plan", cPlanReserve);
       aiPlanAddUnitType(planID, gEconUnit, 1, 1, 1);
       aiPlanSetDesiredPriority(planID, 95);
    }
-
+   
    int workerUnitID = aiPlanGetUnitByIndex(planID, 0);
-
    if (workerUnitID < 0)
    {
+      // Reset.
+      xsSetRuleMinIntervalSelf(10);
+      xsSetRuleMaxIntervalSelf(10);
       return;
    }
-
+   
    int numberResources = 0;
    int resourceID = -1;
    int numberUnits = 0;
    int unitID = -1;
    vector position = cInvalidVector;
    float hitpoints = 0.0;
-   int mainBaseID = kbBaseGetMainID(cMyID);
    float dist = 0.0;
-   float maxDist = kbBaseGetMaximumResourceDistance(cMyID, mainBaseID);
    int baseID = -1;
    int baseOwner = -1;
-   vector mainBaseLocation = cInvalidVector;
-
-   // We herd towards our first Granary when we're an African civ (if we have one).
-   if (civIsAfrican() == true)
+   int mainBaseID = kbBaseGetMainID(cMyID);
+   float maxDist = aiGetMaxGatherRangeOverride();
+   vector mainBaseLocation = aiGetGatherCenterPositionOverride();
+   if (maxDist == -1.0)
    {
-      int granaryID = getUnit(cUnitTypedeGranary, cMyID, cUnitStateABQ);
-      if (granaryID != -1)
-      {
-         mainBaseLocation = kbUnitGetPosition(granaryID);
-      }
-      else
-      {
-         aiPlanDestroy(planID);
-         planID = -1;
-         return;
-      }
-   }
-   else
-   {
+      maxDist = kbBaseGetMaximumResourceDistance(cMyID, mainBaseID);
       mainBaseLocation = kbBaseGetLocation(cMyID, mainBaseID);
+      // Herd towards the closest Granary if available.
+      if (civIsAfrican() == true && herdResourceID >= 0)
+      {
+         int granaryID = getClosestUnitByLocation(cUnitTypedeGranary, cMyID, cUnitStateABQ, kbUnitGetPosition(herdUnitID), 20.0);
+         if (granaryID != -1)
+         {
+            debugEconomy("We already have a herdResourceID and are herding towards a Granary.");
+            mainBaseLocation = kbUnitGetPosition(granaryID);
+         }
+         else
+         {
+            debugEconomy("We already have a herdResourceID but don't see a Granary to herd towards.");
+         }
+      }
    }
-
+        
    if (herdResourceID < 0)
    {
       int compareAmount = aiGetNumberGatherers(cUnitTypeAbstractVillager, cResourceFood, cAIResourceSubTypeHunt) > 15 ? 2 : 1;
       ValidResourceInfo info = getValidResourceInfo(cResourceFood, 30.0, false);
       if (info.amountPerGatherer >= compareAmount * cMinResourcePerGatherer)
       {
+         // Reset.
+         xsSetRuleMinIntervalSelf(10);
+         xsSetRuleMaxIntervalSelf(10);
          aiPlanDestroy(planID);
          planID = -1;
          return;
       }
-
+      
       numberResources = kbResourceGetNumber();
       for (i = 0; < numberResources)
       {
@@ -4290,6 +4259,21 @@ minInterval 10
             continue;
          }
          position = kbUnitGetPosition(unitID);
+         // If we're African and already next to a Granary, we're "herded".
+         if (civIsAfrican() == true &&
+             getUnitCountByLocation(cUnitTypedeGranary, cMyID, cUnitStateABQ, position, 20.0) > 0)
+         {
+            if (getUnitCountByLocation(cUnitTypedeGranary, cMyID, cUnitStateABQ, position, 20.0) > 0)
+            {
+               debugEconomy("Analyzing resourceID: " + resourceID + " and we already have a Granary for it, skipping.");
+               continue;
+            }
+            else
+            {
+               debugEconomy("Didn't find a Granary for resourceID: " + resourceID + ".");
+            }
+         }
+         
          dist = distance(position, mainBaseLocation);
          if (dist < 30.0 || dist >= maxDist)
          {
@@ -4325,6 +4309,7 @@ minInterval 10
          {
             continue;
          }
+         debugEconomy("Starting to herd for resourceID: " + herdResourceID + ".");
          herdResourceID = resourceID;
          aiPlanSetActive(planID, true);
          xsSetRuleMinIntervalSelf(1);
@@ -4332,14 +4317,17 @@ minInterval 10
          break;
       }
    }
-
+   
    if (herdResourceID < 0)
    {
+      // Reset.
+      xsSetRuleMinIntervalSelf(10);
+      xsSetRuleMaxIntervalSelf(10);
       aiPlanDestroy(planID);
       planID = -1;
       return;
    }
-
+   
    if (herdUnitID < 0)
    {
       unitID = kbResourceGetUnit(herdResourceID, 0);
@@ -4358,11 +4346,12 @@ minInterval 10
          {
             continue;
          }
-
+         
          herdUnitID = unitID;
          herdUnitPosition = kbUnitGetPosition(unitID);
          herdUnitHitpoints = hitpoints;
-
+         
+         debugEconomy("Start herding unitID: " + herdUnitID + ".");
          aiTaskUnitMove(workerUnitID, herdUnitPosition + (xsVectorNormalize(herdUnitPosition - mainBaseLocation)
             * aiRandFloat(16.0, 20.0)));
          aiTaskUnitWork(workerUnitID, herdUnitID, true);
@@ -4371,15 +4360,15 @@ minInterval 10
       herdResourceID = -1;
       return;
    }
-
+   
    if (herdUnitID < 0)
    {
       herdResourceID = -1;
       xsSetRuleMinIntervalSelf(10);
-      xsSetRuleMaxIntervalSelf(20);
+      xsSetRuleMaxIntervalSelf(10);
       return;
    }
-
+   
    position = kbUnitGetPosition(herdUnitID);
    if (position != herdUnitPosition)
    {
@@ -4389,7 +4378,7 @@ minInterval 10
       aiTaskUnitWork(workerUnitID, herdUnitID, true);
       return;
    }
-
+   
    hitpoints = kbUnitGetCurrentHitpoints(herdUnitID);
    if (hitpoints < herdUnitHitpoints)
    {
@@ -4397,85 +4386,6 @@ minInterval 10
       herdUnitID = -1;
       herdUnitHitpoints = 0.0;
       return;
-   }
-}
-
-//==============================================================================
-// maintainCreeCoureurs
-//==============================================================================
-rule maintainCreeCoureurs
-inactive
-minInterval 30
-{
-   static int creePlan = -1;
-
-   if (kbUnitCount(0, cUnitTypeSocketCree, cUnitStateAny) == 0)
-   {
-      return;
-   }
-
-   // Check build limit.
-   int buildLimit = kbGetBuildLimit(cMyID, cUnitTypeCoureurCree);
-
-   if (kbUnitCount(cMyID, cUnitTypeTradingPost, cUnitStateAlive) < 1)
-   {
-      buildLimit = 0;
-   }
-
-   // Create/update maintain plan
-   if ((creePlan < 0) && (buildLimit >= 1))
-   {
-      creePlan = createSimpleMaintainPlan(cUnitTypeCoureurCree, buildLimit, true, kbBaseGetMainID(cMyID), 1);
-   }
-   else
-   {
-      aiPlanSetVariableInt(creePlan, cTrainPlanNumberToMaintain, 0, buildLimit);
-   }
-}
-
-//==============================================================================
-// maintainBerberNomads
-//==============================================================================
-rule maintainBerberNomads
-inactive
-minInterval 30
-{
-   static int nomadPlan = -1;
-   int buildLimit = 0;
-
-   // Berber Nomads are bad at anything but natural resources, so don't bother with them if we've ran out of those.
-   if ((gTimeForPlantations == true) && (gTimeToFarm == true))
-   {
-      if (nomadPlan > 0)
-      {
-         aiPlanDestroy(nomadPlan);
-      }
-      xsDisableSelf();
-   }
-
-   if ((cMyCiv != cCivDEHausa) || (kbTechGetStatus(cTechDEAllegianceBerberUnlockShadow) != cTechStatusActive) &&
-         (kbUnitCount(0, cUnitTypedeSocketBerbers, cUnitStateAny) == 0))
-   {
-      return;
-   }
-
-   // Check build limit.
-   buildLimit = kbGetBuildLimit(cMyID, cUnitTypedeNatNomad);
-
-   if ((kbUnitCount(cMyID, cUnitTypeTradingPost, cUnitStateAlive) < 1) &&
-       (kbTechGetStatus(cTechDEAllegianceBerberUnlockShadow) != cTechStatusActive))
-   {
-      buildLimit = 0;
-   }
-
-   // Create/update maintain plan.
-   if ((nomadPlan < 0) && (buildLimit >= 1))
-   {
-      nomadPlan = createSimpleMaintainPlan(cUnitTypedeNatNomad, buildLimit, true, kbBaseGetMainID(cMyID), 1);
-   }
-   else
-   {
-      aiPlanSetVariableInt(nomadPlan, cUnitTypedeNatNomad, 0, buildLimit);
    }
 }
 
@@ -4508,9 +4418,10 @@ minInterval 60
    // We have no active feeds anymore so disable.
    if ((gFeedGoldTo < 1) && (gFeedWoodTo < 1) && (gFeedFoodTo < 1))
    {
-      xsDisableSelf();
+      xsDisableRule("monitorFeeding");
+      return;
    }
-
+   
    if (gFeedGoldTo > 0)
    {
       if (handleTributeRequest(cResourceGold, gFeedGoldTo) == false)
@@ -4548,7 +4459,7 @@ minInterval 60
    int tradingPostID = -1;
    int tradingPostTactic = -1;
    const int crateTypeInfluence = 3;
-
+   
    for (routeIndex = 0; < gNumberTradeRoutes)
    {
       numberTradingPostsOnRoute = kbTradeRouteGetNumberTradingPosts(routeIndex);
@@ -4559,33 +4470,30 @@ minInterval 60
          {
             // Check if the TR is capable of generating resources.
             if ((kbBuildingTechGetStatus(
-                     xsArrayGetInt(gTradeRouteUpgrades, cTradeRouteFirstUpgrade + (routeIndex * 2)), tradingPostID) ==
-                 cTechStatusActive) ||
-                (xsArrayGetInt(gTradeRouteIndexAndType, routeIndex) == cTradeRouteCapturableAfrica) ||
-                (xsArrayGetInt(gTradeRouteIndexAndType, routeIndex) == cTradeRouteCapturableAsia))
+               xsArrayGetInt(gTradeRouteUpgrades, cTradeRouteFirstUpgrade + (routeIndex * 2)), tradingPostID) ==
+               cTechStatusActive) ||
+               (xsArrayGetInt(gTradeRouteIndexAndType, routeIndex) == cTradeRouteCapturableAfrica) ||
+               (xsArrayGetInt(gTradeRouteIndexAndType, routeIndex) == cTradeRouteCapturableAsia))
             {
                if (tradingPostTactic == -1) // If we didn't calculate a tactic yet do so, this carries over for all routes/tps.
                {
                   // Get which resource type should be generated.
                   tradingPostTactic = getMostNeededResource();
-                  // 20% Chance for African civs to just set it to Influence when we're below 500 Influence.
+                  // African civs just set it to Influence when we're below 1500 Influence, Influence is hard for us to gather.
                   // Don't do this when we absolutely need wood though.
-                  if ((civIsAfrican() == true) && (gDepletedResources == 0))
+                  // Also don't do this for Ethiopians in Commerce, they don't have much to spend it on then, Hausa have Maigadi.
+                  if ((gDepletedResources == 0) &&
+                      (cMyCiv == cCivDEHausa || (cMyCiv == cCivDEEthiopians && kbGetAge() >= cAge3)))
                   {
-                     if ((aiRandInt(5) < 1) &&
-                         (kbResourceGet(cResourceInfluence) < 500)) 
+                     if (kbResourceGet(cResourceInfluence) < 1500)
                      {
                         tradingPostTactic = crateTypeInfluence;
                      }
                   }
                   debugEconomy("Setting all Trading Posts to collect: " +
-                     kbGetProtoUnitName(xsArrayGetInt(gTradeRouteCrates, tradingPostTactic + (routeIndex * 4))));
-                  aiSetTradingPostUnitType(tradingPostID, xsArrayGetInt(gTradeRouteCrates, tradingPostTactic + (routeIndex * 4)));
+                     kbGetProtoUnitName(xsArrayGetInt(gTradeRouteCrates, tradingPostTactic + (routeIndex * 4))) + ".");
                }
-               else
-               {
-                  aiSetTradingPostUnitType(tradingPostID, xsArrayGetInt(gTradeRouteCrates, tradingPostTactic + (routeIndex * 4)));
-               }
+               aiSetTradingPostUnitType(tradingPostID, xsArrayGetInt(gTradeRouteCrates, tradingPostTactic + (routeIndex * 4)));
             }
             else
             {
@@ -4596,6 +4504,9 @@ minInterval 60
    }
 }
 
+//==============================================================================
+// factoryTacticMonitor
+//==============================================================================
 rule factoryTacticMonitor
 inactive
 minInterval 60
@@ -4603,11 +4514,15 @@ minInterval 60
    int factoryQueryID = createSimpleUnitQuery(cUnitTypeFactory, cMyID, cUnitStateABQ);
    int numberFound = kbUnitQueryExecute(factoryQueryID);
    
-   if ((numberFound < 1) &&
-       (kbUnitCount(cMyID, cUnitTypeFactoryWagon, cUnitStateAlive) < 1))
+   // We can rebuild factories in Independence mode.
+   if (aiGetGameMode() != cGameModeIndependence)
    {
-      xsDisableSelf();
-      return;
+      if ((numberFound < 1) &&
+         (kbUnitCount(cMyID, cUnitTypeFactoryWagon, cUnitStateAlive) < 1))
+      {
+         xsDisableRule("factoryTacticMonitor");
+         return;
+      }
    }
    
    if (numberFound > 0)
@@ -4615,7 +4530,7 @@ minInterval 60
       int factoryTactic = -1;
       
       if ((gExcessResources == true) && // Make sure we have some population room so the Cannon can finish.
-          (aiGetAvailableMilitaryPop() - aiGetMilitaryPop() >= 20))
+         (aiGetMilitaryPop() - aiGetAvailableMilitaryPop() >= 20))
       {
          factoryTactic = cTacticCannon;
       }
@@ -4623,21 +4538,21 @@ minInterval 60
       {
          switch (getMostNeededResource())
          {
-         case cResourceGold:
-         {
-            factoryTactic = cTacticNormal;
-            break;
-         }
-         case cResourceWood:
-         {
-            factoryTactic = cTacticWood;
-            break;
-         }
-         default: // Food.
-         {
-            factoryTactic = cTacticFood;
-            break;
-         }
+            case cResourceGold:
+            {
+               factoryTactic = cTacticNormal;
+               break;
+            }
+            case cResourceWood:
+            {
+               factoryTactic = cTacticWood;
+               break;
+            }
+            default: // Food.
+            {
+               factoryTactic = cTacticFood;
+               break;
+            }
          }
       }
       
@@ -4649,42 +4564,48 @@ minInterval 60
    }
 }
 
+//==============================================================================
+// porcelainTowerTacticMonitor
+//==============================================================================
 rule porcelainTowerTacticMonitor
 inactive
-mininterval 60
+minInterval 60
 {
    // Check for the Porcelain Tower, if we don't find one we've lost it and we can disable this Rule.
    int porcelainTowerID = getUnit(gPorcelainTowerPUID);
    if (porcelainTowerID < 0)
    {
-      xsDisableSelf();
+      xsDisableRule("porcelainTowerTacticMonitor");
       return;
    }
    
    int porcelainTowerTactic = -1;
    switch (getMostNeededResource())
    {
-   case cResourceGold:
-   {
-      porcelainTowerTactic = cTacticWonderCoin;
-      break;
+      case cResourceGold:
+      {
+         porcelainTowerTactic = cTacticWonderCoin;
+         break;
+      }
+      case cResourceWood:
+      {
+         porcelainTowerTactic = cTacticWonderWood;
+         break;
+      }
+      default: // Food.
+      {
+         porcelainTowerTactic = cTacticWonderFood;
+         break;
+      }
    }
-   case cResourceWood:
-   {
-      porcelainTowerTactic = cTacticWonderWood;
-      break;
-   }
-   default: // Food.
-   {
-      porcelainTowerTactic = cTacticWonderFood;
-      break;
-   }
-   }
-
+   
    debugEconomy("Setting our Porcelain Tower to collect: " + porcelainTowerTactic);
    aiUnitSetTactic(porcelainTowerID, porcelainTowerTactic);
 }
 
+//==============================================================================
+// shrineTacticMonitor
+//==============================================================================
 rule shrineTacticMonitor
 inactive
 minInterval 60
@@ -4698,21 +4619,21 @@ minInterval 60
       
       switch (getMostNeededResource())
       {
-      case cResourceGold:
-      {
-         shrineTactic = cTacticShrineCoin;
-         break;
-      }
-      case cResourceWood:
-      {
-         shrineTactic = cTacticShrineWood;
-         break;
-      }
-      default: // Food.
-      {
-         shrineTactic = cTacticShrineFood;
-         break;
-      }
+         case cResourceGold:
+         {
+            shrineTactic = cTacticShrineCoin;
+            break;
+         }
+         case cResourceWood:
+         {
+            shrineTactic = cTacticShrineWood;
+            break;
+         }
+         default: // Food.
+         {
+            shrineTactic = cTacticShrineFood;
+            break;
+         }
       }
       
       // Shrines share their tactic so setting 1 also sets the others + a potential Toshogu Shrine.
@@ -4721,127 +4642,53 @@ minInterval 60
    }
 }
 
-rule sacredFieldMonitor
+//==============================================================================
+// earlyLivestockMarketMonitor
+// Manages selling livestock at the start of the game.
+//==============================================================================
+rule earlyLivestockMarketMonitor
 inactive
-minInterval 60
+minInterval 10
 {
-
-   static int cowPlan = -1;
-   int numHerdables = 0;
-   int numCows = 0;
-
-   // Build a sacred field if there is none and we're either in age2, have herdables or excess wood
-   if ((kbUnitCount(cMyID, cUnitTypeypSacredField, cUnitStateAlive) < 1) &&
-           ((kbGetAge() >= cAge2) || (kbUnitCount(cMyID, cUnitTypeHerdable, cUnitStateAlive) +
-                                          kbUnitCount(cMyID, cUnitTypeypSacredCow, cUnitStateAlive) >
-                                      0)) ||
-       (kbResourceGet(cResourceWood) > 650))
-   { // Make sure we're not at the limit yet or are already trying to build one
-      if ((kbGetBuildLimit(cMyID, cUnitTypeypSacredField) > kbUnitCount(cMyID, cUnitTypeypSacredField, cUnitStateAlive)) &&
-          (aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeypSacredField) < 0))
-      {
-         createSimpleBuildPlan(cUnitTypeypSacredField, 1, 50, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         return;
-      }
-   }
-
-   // Quit if there is no sacred field around or we're in age1 without excess food
-   if ((kbUnitCount(cMyID, cUnitTypeypSacredField, cUnitStateAlive) < 1) && (kbGetAge() == cAge1) &&
-       (kbResourceGet(cResourceFood) < 925))
+   if (gSPC == true)
    {
+      xsDisableRule("earlyLivestockMarketMonitor");
       return;
    }
+   debugEconomy("--- Running rule earlyLivestockMarketMonitor ---");
 
-   // Check number of captured herdables, add sacred cows as necessary to bring total number to 10
-   numHerdables = kbUnitCount(cMyID, cUnitTypeHerdable, cUnitStateAlive) -
-                  kbUnitCount(cMyID, cUnitTypeypSacredCow, cUnitStateAlive);
-   if (numHerdables < 0)
-      numHerdables = 0;
-   numCows = 10 - numHerdables;
-   if (numCows > 0)
-   {
-      // Create/update maintain plan
-      if (cowPlan < 0)
-      {
-         cowPlan = createSimpleMaintainPlan(cUnitTypeypSacredCow, numCows, true, kbBaseGetMainID(cMyID), 1);
-      }
-      else
-      {
-         aiPlanSetVariableInt(cowPlan, cTrainPlanNumberToMaintain, 0, numCows);
-      }
-   }
-
-   if (numHerdables > 0)
-   {
-      int upgradePlanID = -1;
-
-      // Get XP upgrade
-      if (kbTechGetStatus(cTechypLivestockHoliness) == cTechStatusObtainable)
-      {
-         if (aiPlanGetIDByTypeAndVariableType(cPlanResearch, cResearchPlanTechID, cTechypLivestockHoliness) >= 0)
-            return;
-         createSimpleResearchPlan(cTechypLivestockHoliness, cUnitTypeypSacredField, cMilitaryEscrowID, 50);
-         return;
-      }
-   }
-}
-
-//==============================================================================
-// livestockMarketMonitor
-// Manages selling livestock.
-//==============================================================================
-rule livestockMarketMonitor
-inactive
-minInterval 20
-{
    if (kbUnitCount(cMyID, cUnitTypedeLivestockMarket, cUnitStateAlive) == 0)
    {
+      debugEconomy("Don't have a Livestock Market, quiting.");
       return;
    }
-
+   if (aiGetGameMode() != cGameModeSupremacy && aiGetGameMode() != cGameModeRegicide)
+   {
+      debugEconomy("We're not playing a game mode with a standard start, don't need to do this custom selling.");
+      xsDisableRule("earlyLivestockMarketMonitor");
+      return;
+   }
+   if (aiGetGameStartingResources() != cGameStartingResourcesStandard)
+   {
+      debugEconomy("We're not playing a game with standard resource start, don't need to do this custom selling.");
+      xsDisableRule("earlyLivestockMarketMonitor");
+      return;
+   }
+   
    static int herdableQuery = -1;
-   static bool sellEarlyForWood = false;
-
    if (herdableQuery < 0)
    {
-      herdableQuery = kbUnitQueryCreate("Herdable query for livestock selling");
+      herdableQuery = kbUnitQueryCreate("Herdable query for early livestock selling");
       kbUnitQuerySetPlayerID(herdableQuery, cMyID);
       kbUnitQuerySetUnitType(herdableQuery, cUnitTypeHerdable);
       kbUnitQuerySetState(herdableQuery, cUnitStateAlive);
-      if ((gSPC == false) && (xsIsRuleEnabled("houseMonitor") == false))
-      {
-         sellEarlyForWood = true;
-      }
    }
-
    kbUnitQueryResetResults(herdableQuery);
-
    int herdableCount = kbUnitQueryExecute(herdableQuery);
    int herdableID = -1;
    int bestHerdableID = -1;
    float bestAmount = 0.0;
    float amount = 0.0;
-   int sellingResource = cResourceWood;
-
-   if (sellEarlyForWood == false)
-   {
-      float maxRate = aiLivestockGetMaximumRate();
-      if (xsArrayGetFloat(gResourceNeeds, cResourceGold) > xsArrayGetFloat(gResourceNeeds, cResourceWood))
-      {
-         sellingResource = cResourceGold;
-      }
-      if (aiLivestockGetExchangeRate(sellingResource) < maxRate)
-      {
-         return;
-      }
-   }
-   else
-   {
-      if (xsGetTime() < 70000) // Sell on the fourth iteration which should make sure we get at least 100 wood.
-      {
-         return;
-      }
-   }
 
    for (i = 0; < herdableCount)
    {
@@ -4853,29 +4700,211 @@ minInterval 20
          bestAmount = amount;
       }
    }
-
-   // Just sell when we reached maximum exchange rate and the herdable's carry capacity.
-   if (sellEarlyForWood == false)
+   if (aiLivestockGetExchangeRate(cResourceWood) * bestAmount >= 150.0)
    {
-      if (bestAmount < kbUnitGetCarryCapacity(bestHerdableID, cResourceFood))
-      {
-         return;
-      }
-   }
-
-   if (sellEarlyForWood == true)
-   {
-      // We sell 2 Cattle instantly to be able to afford a House + Hunting Dogs upgrade.
-      aiLivestockSell(sellingResource, kbUnitQueryGetResult(herdableQuery, 0));
-      aiLivestockSell(sellingResource, kbUnitQueryGetResult(herdableQuery, 1));
+      debugEconomy("Time to sell our first cattle and get 150.0 wood foor a House + Village Dogs.");
+      aiLivestockSell(cResourceWood, bestHerdableID);
       xsEnableRule("houseMonitor");
-      houseMonitor();
-      econUpgrades();
-      sellEarlyForWood = false;
+      econUpgradeMonitor();
+      xsDisableRule("earlyLivestockMarketMonitor");
    }
    else
    {
-      aiLivestockSell(sellingResource, bestHerdableID);
+      debugEconomy("Our cattle hasn't fattened enough yet to yield us 150 wood, waiting some more.");
+   }
+}
+
+//==============================================================================
+// livestockMarketMonitor
+// Manages selling livestock.
+//==============================================================================
+rule livestockMarketMonitor
+inactive
+minInterval 20
+{
+   debugEconomy("--- Running rule livestockMarketMonitor ---");
+   if (kbUnitCount(cMyID, cUnitTypedeLivestockMarket, cUnitStateAlive) == 0)
+   {
+      debugEconomy("We have no Livestock Market alive, can't do anything.");
+      return;
+   }
+   if (kbTechGetStatus(cTechDECowLoans) != cTechStatusActive)
+   {
+      //  Wait with selling until we can get back new cattle for free, we really need these for influence.
+      debugEconomy("We don't have Cow Loans research yet, don't sell anything.");
+      return;
+   }
+
+   static int herdableQuery = -1;
+   
+   if (herdableQuery < 0)
+   {
+      herdableQuery = kbUnitQueryCreate("Herdable query for livestock selling");
+      kbUnitQuerySetPlayerID(herdableQuery, cMyID);
+      kbUnitQuerySetUnitType(herdableQuery, cUnitTypeHerdable);
+      kbUnitQuerySetState(herdableQuery, cUnitStateAlive);
+   }
+   
+   kbUnitQueryResetResults(herdableQuery);
+   
+   int herdableCount = kbUnitQueryExecute(herdableQuery);
+   if (herdableCount == 0)
+   {
+      debugEconomy("We have no herdables alive, can't sell them either obv.");
+      return;
+   }
+   int herdableID = -1;
+   int bestHerdableID = -1;
+   float bestAmount = 0.0;
+   float amount = 0.0;
+   int sellingResource = cResourceWood;
+   
+   float maxRate = aiLivestockGetMaximumRate();
+   if (xsArrayGetFloat(gResourceNeeds, cResourceGold) > xsArrayGetFloat(gResourceNeeds, cResourceWood))
+   {
+      sellingResource = cResourceGold;
+   }
+   debugEconomy("We want to potentially sell for " + kbGetResourceName(sellingResource) + ".");
+   if (aiLivestockGetExchangeRate(sellingResource) < maxRate)
+   {
+      debugEconomy("Rate for this resource isn't at the maximum, dont sell.");
+      return;
+   }
+   for (i = 0; < herdableCount)
+   {
+      herdableID = kbUnitQueryGetResult(herdableQuery, i);
+      amount = kbUnitGetResourceAmount(herdableID, cResourceFood);
+      // Only sell fully fattened.
+      if (amount < kbUnitGetCarryCapacity(herdableID, cResourceFood))
+      {
+         continue;
+      }
+      if (bestAmount < amount)
+      {
+         bestHerdableID = herdableID;
+         bestAmount = amount;
+      }
+   }
+   
+   // Just sell when we reached maximum exchange rate and the herdable's carry capacity.
+   debugEconomy("Selling herdable: " + bestHerdableID + ".");
+   aiLivestockSell(sellingResource, bestHerdableID);
+}
+
+//==============================================================================
+// livestockMaintainMonitor
+//==============================================================================
+rule livestockMaintainMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToTrainCattle == false)
+   {
+      return;
+   }
+   debugEconomy("--- Running rule livestockMaintainMonitor ---");
+
+   int cattleType = cUnitTypedeZebuCattle;
+   if (cMyCiv == cCivDEHausa)
+   {
+      cattleType = cUnitTypedeSangaCattle;
+   }
+
+   static int cattleMaintainPlanID = -1;
+   if (cattleMaintainPlanID == -1)
+   {
+      cattleMaintainPlanID = aiPlanCreate("Zebu Cattle maintain", cPlanTrain);
+      aiPlanSetVariableInt(cattleMaintainPlanID, cTrainPlanUnitType, 0, cattleType);
+      aiPlanSetVariableInt(cattleMaintainPlanID, cTrainPlanNumberToMaintain, 0, 0); // Start with 0, adjust later.
+      aiPlanSetActive(cattleMaintainPlanID);
+   }
+
+   int numberToMaintain = 0;
+   int age = kbGetAge();
+   if (age == cAge3)
+   {
+      numberToMaintain = selectByDifficulty(3, 3, 6, 6, 8, 10);
+   }
+   else if (age == cAge4)
+   {
+      numberToMaintain = selectByDifficulty(4, 4, 9, 9, 12, 15);
+   }
+   else if (age == cAge5)
+   {
+      numberToMaintain = selectByDifficulty(5, 6, 9, 12, 15, 20);
+   }
+   debugEconomy("We want to have a total of " + numberToMaintain + " cattle.");
+   // Now we need to do some math. Because we the number we've arrived at is the total "Herdable" we want to have.
+   // And since we're maintaining a specific PU we need to set our train plan to the number which we need of that PU.
+
+   int numHerdables = kbUnitCount(cMyID, cUnitTypeHerdable, cUnitStateAlive);
+   int numAfricanCattle = kbUnitCount(cMyID, cattleType, cUnitStateAlive);
+   debugEconomy("We have a total of " + numHerdables + " cattle, and have " + numAfricanCattle + " trainable cattle.");
+   numberToMaintain = numberToMaintain - (numHerdables - numAfricanCattle);
+   debugEconomy("This means we are going to maintain: " + numberToMaintain + " cattle.");
+   aiPlanSetVariableInt(cattleMaintainPlanID, cTrainPlanNumberToMaintain, 0, numberToMaintain);
+}
+
+//==============================================================================
+// abunMaintainMonitor
+//==============================================================================
+rule abunMaintainMonitor
+inactive
+minInterval 30
+{
+   if (cvOkToGatherGold == false)
+   {
+      return;
+   }
+   debugEconomy("--- Running rule abunMaintainMonitor ---");
+
+   static int abunMaintainPlanID = -1;
+   if (abunMaintainPlanID == -1)
+   {
+      abunMaintainPlanID = aiPlanCreate("Abun maintain", cPlanTrain);
+      aiPlanSetVariableInt(abunMaintainPlanID, cTrainPlanUnitType, 0, cUnitTypedeAbun);
+      aiPlanSetVariableInt(abunMaintainPlanID, cTrainPlanNumberToMaintain, 0, 0); // Start with 0, adjust later.
+      aiPlanSetVariableInt(abunMaintainPlanID, cTrainPlanFrequency, 0, 20); // This costs a lot of gold, don't strain too much.
+      aiPlanSetActive(abunMaintainPlanID);
+   }
+
+   int numberToMaintain = 0;
+   int age = kbGetAge();
+   if (age == cAge2)
+   {
+      numberToMaintain = selectByDifficulty(1, 1, 1, 2, 2, 3);
+   }
+   else if (age == cAge3)
+   {
+      numberToMaintain = selectByDifficulty(1, 2, 3, 3, 4, 5);
+   }
+   else if (age >= cAge4)
+   {
+      numberToMaintain = selectByDifficulty(2, 3, 4, 4, 5, 5);
+   }
+   debugEconomy("We want to have a total of " + numberToMaintain + " Abuns.");
+
+   int queryID = createSimpleUnitQuery(cUnitTypedeMountainMonastery);
+   int numMonasteries = kbUnitQueryExecute(queryID);
+   bool foundValidMonastery = false;
+   for (int i = 0; i < numMonasteries; i++)
+   {
+      int monasteryID = kbUnitQueryGetResult(queryID, i);
+      if (getUnitCountByLocation(cUnitTypeAbstractMine, 0, cUnitStateAlive, kbUnitGetPosition(monasteryID), 5.0) != 0)
+      {
+         foundValidMonastery = true;
+         break;
+      }
+   }
+
+   if (foundValidMonastery == true)
+   {
+      aiPlanSetVariableInt(abunMaintainPlanID, cTrainPlanNumberToMaintain, 0, numberToMaintain);
+   }
+   else
+   {
+      debugEconomy("Found no valid Moutain Monastery the Abuns can gather from, not maintaining any now.");
+      aiPlanSetVariableInt(abunMaintainPlanID, cTrainPlanNumberToMaintain, 0, 0);
    }
 }
 
@@ -4893,7 +4922,7 @@ minInterval 5
    }
    aiUnitSetTactic(unitID, cTacticMonasteryInfluence50);
    debugEconomy("Setting Mountain Monasteries to gather 50 percent Influence/Coin");
-   xsDisableSelf();
+   xsDisableRule("setMountainMonasteryTactic");
 }
 
 //==============================================================================
@@ -4904,43 +4933,44 @@ rule haciendaMonitor
 inactive
 minInterval 20
 {
+   debugEconomy("--- Running rule haciendaMonitor ---");
    static int idleHaciendas = -1;
-
+   
    if (idleHaciendas < 0)
    {
       idleHaciendas = xsArrayCreateBool(10, false, "Idle haciendas");
    }
-
+   
    int haciendaQuery = createSimpleUnitQuery(cUnitTypedeHacienda, cMyID, cUnitStateAlive);
    int numberFound = kbUnitQueryExecute(haciendaQuery);
-
+   
    if (numberFound == 0)
    {
       return;
    }
-
+   
    int numFarmPlans = aiPlanGetNumberByTypeAndVariableType( cPlanGather, cGatherPlanResourceSubType, cAIResourceSubTypeFarm, true);
    int planID = -1;
    int unitID = -1;
-
+   
    for (i = 0; < numberFound)
    {
       xsArraySetBool(idleHaciendas, i, true);
    }
-
+   
    for (i = 0; < numFarmPlans)
    {
       planID = aiPlanGetIDByTypeAndVariableType(cPlanGather, cGatherPlanResourceSubType, cAIResourceSubTypeFarm, true, i);
-
+      
       // Make sure there are no villagers assigned.
       if (aiPlanGetNumberNeededUnits(planID) == 0 && aiPlanGetNumberWantedUnits(planID) == 0 &&
-          aiPlanGetNumberMaxUnits(planID) == 0)
+         aiPlanGetNumberMaxUnits(planID) == 0)
       {
          continue;
       }
-
+      
       unitID = kbResourceGetUnit(aiPlanGetVariableInt(planID, cGatherPlanKBResourceID, 0), 0);
-
+      
       for (j = 0; < numberFound)
       {
          if (unitID == kbUnitQueryGetResult(haciendaQuery, j))
@@ -4950,26 +4980,26 @@ minInterval 20
          }
       }
    }
-
+   
    static int lastTacticID = cTacticHaciendaCoin;
    static int lastTacticTime = -60000;
    int time = xsGetTime();
    int tacticID = cTacticHaciendaCoin;
    int haciendaID = -1;
-
+   
    if (time - lastTacticTime < 60 * 1000)
    {
       // Don't change too often.
       return;
    }
-
+   
    lastTacticTime = time;
-
+   
    if (xsArrayGetFloat(gResourceNeeds, cResourceFood) > xsArrayGetFloat(gResourceNeeds, cResourceGold))
    {
       tacticID = cTacticHaciendaFood;
    }
-
+   
    for (i = 0; i < numberFound; i++)
    {
       if (xsArrayGetBool(idleHaciendas, i) == false)
@@ -5014,4 +5044,44 @@ minInterval 20
       aiUnitSetTactic(kbUnitQueryGetResult(haciendaQuery, i), tacticID);
    }
    */
+}
+
+//==============================================================================
+// sejmTacticMonitor
+//==============================================================================
+rule sejmTacticMonitor
+inactive
+minInterval 60
+{
+   int sejmID = getUnit(cUnitTypedeSejm);
+   if (sejmID < 0)
+   {
+      // Wait for us to build it.
+      return;
+   }
+   
+   int sejmTactic = -1;
+   switch (getMostNeededResource())
+   {
+      case cResourceGold:
+      {
+         debugEconomy("Setting our Sejm to collect: gold.");
+         sejmTactic = cTacticPolicyCoin;
+         break;
+      }
+      case cResourceWood:
+      {
+         debugEconomy("Setting our Sejm to collect: wood.");
+         sejmTactic = cTacticPolicyWood;
+         break;
+      }
+      default: // Food.
+      {
+         debugEconomy("Setting our Sejm to collect: food.");
+         sejmTactic = cTacticPolicyFood;
+         break;
+      }
+   }
+   
+   aiUnitSetTactic(sejmID, sejmTactic);
 }

@@ -6250,255 +6250,8 @@
       <effect type="TechStatus" status="obtainable">PoliticianBlackDukeScottish</effect>
     </effects>
   </tech>
-  <tech name="Age0Danes" type="Normal">
-    <dbid>2000027</dbid>
-    <status>UNOBTAINABLE</status>
-    <flag>Shadow</flag>
-    <effects>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Explorer</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">TownCenter</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">DanishOxCart</target>
-      </effect>
-      <effect type="TechStatus" status="active">AAStandardStartingTechs</effect>
-      <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
-      <effect type="TechStatus" status="active">XPTrickle</effect>
-      <effect type="TechStatus" status="obtainable">Bayonet</effect>
-      <effect type="TechStatus" status="active">Levy</effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Cow</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">PlantedForest</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">ForestPlanter</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="Cow" relativity="Absolute">
-        <target type="ProtoUnit">LivestockPen</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Priest</target>
-      </effect>
-	  <effect type="CommandAdd" command="TransformOutpostWallSocket" page="6" column="0">
-        <target type="ProtoUnit">WallConnector</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">HouseNorth</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Settler</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Mill</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Plantation</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">deTavern</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">LivestockPen</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Capitol</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Barracks</target>
-      </effect>
-      <effect type="TechStatus" status="obtainable">VeteranPikemen</effect>
-      <effect type="TechStatus" status="obtainable">VeteranSnapphane</effect>
-      <effect type="TechStatus" status="obtainable">GuardSnapphane</effect>
-      <effect type="TechStatus" status="obtainable">ImperialSnapphane</effect>
-      <effect type="TechStatus" status="obtainable">VeteranIngenior</effect>
-      <effect type="TechStatus" status="obtainable">RGShcleswigIngeniors</effect>
-      <effect type="TechStatus" status="obtainable">ImperialShcleswigIngenior</effect>
-      <effect type="TechStatus" status="obtainable">RGFodgardens</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFodgardens</effect>
-	  <effect type="TechStatus" status="obtainable">VeteranRoyalLivgardeShadow</effect>
-	  <effect type="TechStatus" status="obtainable">GuardRoyalLivgardeShadow</effect>
-	  <effect type="TechStatus" status="obtainable">ImperialRoyalLivgarde</effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Falconet</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Stable</target>
-      </effect>
-      <effect type="TechStatus" status="obtainable">VeteranHussars</effect>
-      <effect type="TechStatus" status="obtainable">RGGuardHussars</effect>
-      <effect type="TechStatus" status="obtainable">ImperialGuardHussars</effect>
-      <effect type="TechStatus" status="obtainable">GuardJyllaender</effect>
-      <effect type="TechStatus" status="obtainable">ImperialJyllaender</effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">ArtilleryDepot</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">TradingPost</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">OutpostWallSocket</target>
-      </effect>
-	  <effect type="Data" protoaction="BuildingHP" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-	  <effect type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
-        <target type="ProtoUnit">Outpost</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Dock</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="Dock" relativity="Absolute">
-        <target type="ProtoUnit">DanishAnchorageIcon</target>
-      </effect>
-	  <effect type="SetName" proto="Dock" culture="none" newname="605878" newrollover="605879">
-      </effect>
-	  <effect type="Data" action="AnchorageShipSlow" amount="1.00" subtype="ActionEnable" relativity="Absolute">
-        <target type="ProtoUnit">Dock</target>
-      </effect>
-	  <effect type="Data" amount="40.00" subtype="DisplayedRange" relativity="Assign">
-        <target type="ProtoUnit">Dock</target>
-      </effect>	  
-      <effect type="Data" amount="1.00" subtype="SquareAura" relativity="Assign">
-        <target type="ProtoUnit">Dock</target>
-      </effect>
-      <effect type="TechStatus" status="obtainable">ShipHowitzers</effect>
-      <effect type="TechStatus" status="obtainable">ImperialManOWar</effect>
-      <effect type="TechStatus" status="obtainable">ImperialMonitors</effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Market</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Arsenal</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">CWallGate</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">DanishChurch</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">FishingBoat</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Mortar</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">WallStraight2</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">WallStraight5</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">WallConnector</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Frigate</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Galleon</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Culverin</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">DanishGunboat</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Monitor</target>
-      </effect>
-      <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
-        <target type="ProtoUnit">Factory</target>
-      </effect>
-      <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
-        <target type="ProtoUnit">deHanoverFactory</target>
-      </effect>
-      <effect type="TechStatus" status="obtainable">GuardEspingol</effect>
-      <effect type="TechStatus" status="obtainable">ImperialEspingol</effect>
-      <effect type="TechStatus" status="obtainable">ImperialCannon</effect>
-      <effect type="TechStatus" status="obtainable">ImperialFieldGun</effect>
-      <effect type="TechStatus" status="obtainable">FieldGun</effect>
-      <effect type="TechStatus" status="obtainable">ImperialHorseArtillery</effect>
-      <effect type="TechStatus" status="obtainable">HeavyHorseArtillery</effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Espingol</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">xpPetard</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">xpHorseArtillery</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">xpSpy</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Jyllaender</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Hussar</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Pikeman</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">DanishSnapphane</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">DanishIngenior</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Halberdier</target>
-      </effect>
-	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">DanishRoyalLivgarde</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Falconet</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">MercHuskarl</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">MercThingman</target>
-      </effect>	  
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">MercSkiloper</target>
-      </effect>	  
-      <effect type="TechStatus" status="active">SaloonJaeger</effect>
-      <effect type="TechStatus" status="active">SaloonBlackRider</effect>
-      <effect type="TechStatus" status="active">SaloonLandsknecht</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianLogisticianColonialDutch</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianNaturalist</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianGovernor</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianQuartermaster</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianInventorColonial</effect>	  
-      <effect type="TechStatus" status="obtainable">PoliticianAdmiralDanish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianScout</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianPirate</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianBishopFortress</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianExiledPrince</effect>	  
-      <effect type="TechStatus" status="obtainable">PoliticianViceroyPortuguese</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianTycoon</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianPope</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianEngineerDanish</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianWarMinisterAct3</effect>	  
-      <effect type="TechStatus" status="obtainable">PoliticianGeneral</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianPresidente</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianKnight</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianMercContractor</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianRoyalistDanish</effect>
-    </effects>
-  </tech>
   <tech name="Age0Romanians" type="Normal">
-    <dbid>2000028</dbid>
+    <dbid>2000027</dbid>
     <status>UNOBTAINABLE</status>
     <flag>Shadow</flag>
     <effects>
@@ -6769,7 +6522,7 @@
     </effects>
   </tech>
   <tech name="Age0Muisca" type="Normal">
-    <dbid>2000029</dbid>
+    <dbid>2000028</dbid>
     <status>UNOBTAINABLE</status>
     <flag>Shadow</flag>
     <effects>
@@ -6988,6 +6741,266 @@
       <effect type="TechStatus" status="obtainable">TribalMuiscaChief3</effect>
       <effect type="TechStatus" status="obtainable">TribalMuiscaChief4</effect>
       <effect type="TechStatus" status="obtainable">TribalMuiscaChief5</effect>
+    </effects>
+  </tech>
+  <tech name="Age0Persians" type="Normal">
+    <dbid>2000029</dbid>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="TechStatus" status="active">AAStandardStartingTechs</effect>
+      <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
+      <effect type="TechStatus" status="active">XPTrickle</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Priest</target>
+      </effect>
+	  <effect type="CommandAdd" command="TransformOutpostWallSocket" page="6" column="0">
+        <target type="ProtoUnit">WallConnector</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">HouseEast</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="SetName" proto="Settler" culture="none" newname="604900" neweditorname="604901" newrollover="604902" newshortrollover="125561">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="Settler" relativity="Absolute">
+        <target type="ProtoUnit">BohemianVillagerIcon</target>
+      </effect>
+	  <effect type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+	  <effect type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="AbstractBerryBush" relativity="BasePercent">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">PlantedForest</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ForestPlanter</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Capitol</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">LivestockPen</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Sheep</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Mill</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranCrossbowmen</effect>
+      <effect type="TechStatus" status="obtainable">GuardCrossbowmen</effect>
+      <effect type="TechStatus" status="obtainable">ImperialCrossbowmen</effect>
+	  <effect type="TechStatus" status="obtainable">VeteranHussiteFlail</effect>
+      <effect type="TechStatus" status="obtainable">GuardHussiteFlail</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHussiteFlail</effect>
+      <effect type="TechStatus" status="obtainable">RGEarspooners</effect>
+      <effect type="TechStatus" status="obtainable">ImperialRGEarspooners</effect>
+	  <effect type="TechStatus" status="obtainable">VeteranBohemianHandgunner</effect>
+      <effect type="TechStatus" status="obtainable">GuardBohemianHandgunner</effect>
+      <effect type="TechStatus" status="obtainable">ImperialBohemianHandgunner</effect>
+      <effect type="TechStatus" status="obtainable">VeteranSkirmishersShadow</effect>
+      <effect type="TechStatus" status="obtainable">GuardSkirmishers</effect>
+      <effect type="TechStatus" status="obtainable">ImperialSkirmishers</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Falconet</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Stable</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranHussars</effect>
+      <effect type="TechStatus" status="obtainable">GuardHussars</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHussars</effect>
+      <effect type="TechStatus" status="obtainable">VeteranDragoonsShadow</effect>
+      <effect type="TechStatus" status="obtainable">RGBohemianDragoons</effect>
+      <effect type="TechStatus" status="obtainable">ImperialRGBohemianDragoons</effect>
+      <effect type="TechStatus" status="obtainable">GuardHussiteWagon</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHussiteWagon</effect>
+      <effect type="TechStatus" status="obtainable">VeteranHussiteWagonCrossbowmanShadow</effect>
+      <effect type="TechStatus" status="obtainable">GuardHussiteWagonCrossbowmanShadow</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHussiteWagonCrossbowmanShadow</effect>
+      <effect type="TechStatus" status="obtainable">GuardHussiteWagonHalberdierShadow</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHussiteWagonHalberdierShadow</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranTarasnice</effect>
+      <effect type="TechStatus" status="obtainable">GuardTarasnice</effect>
+      <effect type="TechStatus" status="obtainable">ImperialTarasnice</effect>
+      <effect type="TechStatus" status="obtainable">ImperialFieldGun</effect>
+      <effect type="TechStatus" status="obtainable">FieldGun</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHorseArtillery</effect>
+      <effect type="TechStatus" status="obtainable">HeavyHorseArtillery</effect>
+      <effect type="TechStatus" status="obtainable">RGHoufnices</effect>
+      <effect type="TechStatus" status="obtainable">ImperialRGHoufnices</effect>
+      <effect type="CommandRemove" tech="Howitzer">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="CommandRemove" tech="ImperialHowitzer">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">TradingPost</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">OutpostWallSocket</target>
+      </effect>
+	  <effect type="Data" protoaction="BuildingHP" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Dock</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ImperialManOWar</effect>
+      <effect type="TechStatus" status="obtainable">ImperialMonitors</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Market</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">BohemianMuseum</target>
+      </effect>
+	  <effect type="TechStatus" status="obtainable">ProfessionalGunners</effect>
+      <effect type="TechStatus" status="obtainable">Trunion</effect>
+      <effect type="TechStatus" status="obtainable">Pillage</effect>
+      <effect type="TechStatus" status="obtainable">MilitaryDrummers</effect>
+      <effect type="TechStatus" status="obtainable">Flintlock</effect>
+      <effect type="TechStatus" status="obtainable">PaperCartridge</effect>
+      <effect type="TechStatus" status="obtainable">Bayonet</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">BohemianWagenburg</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">CWallGate</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">FishingBoat</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Mortar</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">FieldHospital</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">WallStraight2</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">WallStraight5</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">WallConnector</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Frigate</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Galleon</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Culverin</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Caravel</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Monitor</target>
+      </effect>
+      <effect type="TechStatus" status="active">Levy</effect>
+      <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">deHanoverFactory</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ImperialCannon</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">xpPetard</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">xpHorseArtillery</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">xpSpy</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ShipHowitzers</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Hussar</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">HussiteWagon</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">HussiteFlail</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Halberdier</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Tarasnice</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">BohemianHandgunner</target>
+      </effect>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Skirmisher</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Falconet</target>
+      </effect>	  
+      <effect type="TechStatus" status="obtainable">PoliticianArtisan</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianNaturalistBohemians</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianGovernor</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianQuartermaster</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianInventorColonial</effect>	
+      <effect type="TechStatus" status="obtainable">PoliticianCurator</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianMarksmanBohemians</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianBishopFortress</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianExiledPrince</effect>	  
+      <effect type="TechStatus" status="obtainable">PoliticianSergeantDutch</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianChemist</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianLogistician</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianEngineer</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianTycoon</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianAntipope</effect>	  
+      <effect type="TechStatus" status="obtainable">DEPoliticianBlackDukeGerman</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianPresidente</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianKnight</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianMercContractor</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianGeneral</effect>
     </effects>
   </tech>
   <tech name="NativeInuit" type="Normal">
@@ -7800,6 +7813,50 @@
       </effect>
 	  <effect type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
         <target type="ProtoUnit">Outpost</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Danish" type="Normal">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ForestPlanter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">PlantedForest</target>
+      </effect> 
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">OutpostWallSocket</target>
+      </effect>
+	  <effect type="Data" protoaction="BuildingHP" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect type="CommandAdd" command="TransformOutpostWallSocket" page="6" column="0">
+        <target type="ProtoUnit">WallConnector</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="DEAge0Polish" type="Normal">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ForestPlanter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">PlantedForest</target>
+      </effect> 
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">OutpostWallSocket</target>
+      </effect>
+	  <effect type="Data" protoaction="BuildingHP" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect type="CommandAdd" command="TransformOutpostWallSocket" page="6" column="0">
+        <target type="ProtoUnit">WallConnector</target>
       </effect>
     </effects>
   </tech>
@@ -16821,6 +16878,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">CherokeeGhigau</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="CherokeeGhigau" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -39438,6 +39499,147 @@
       <effect type="CommandRemove" tech="JesuitShaolinAllies">
         <target type="ProtoUnit">JesuitAsianMission</target>
       </effect>
+    </effects>
+  </tech>
+  <tech name="ScandinaviaMerenariesShadow1" type="Normal">
+    <dbid>801501</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>SHADOW</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>~
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">MercHuskarl</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">MercHuskarl</target>
+      </effect>
+	  <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">MercThingman</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">MercThingman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ScandinaviaMerenariesShadow2" type="Normal">
+    <dbid>801502</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>SHADOW</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>~
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">MercHuskarl</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">MercHuskarl</target>
+      </effect>
+	  <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">MercThingman</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">MercThingman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ScandinaviaMerenariesShadow3" type="Normal">
+    <dbid>801503</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>SHADOW</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">MercHuskarl</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">MercHuskarl</target>
+      </effect>
+	  <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">MercThingman</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">MercThingman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="AotWDanesShadow" type="Normal">
+    <dbid>801504</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>OBTAINABLE</status>
+    <flag>SHADOW</flag>
+    <prereqs>
+      <techstatus status="Active">DEAge0Danish</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="Dock" relativity="Absolute">
+        <target type="ProtoUnit">DanishAnchorageIcon</target>
+      </effect>
+	  <effect type="SetName" proto="Dock" culture="none" newname="605878" newrollover="605879">
+      </effect>
+	  <effect type="Data" action="AnchorageShipSlow" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Dock</target>
+      </effect>
+	  <effect type="Data" amount="40.00" subtype="DisplayedRange" relativity="Assign">
+        <target type="ProtoUnit">Dock</target>
+      </effect>	  
+      <effect type="Data" amount="1.00" subtype="SquareAura" relativity="Assign">
+        <target type="ProtoUnit">Dock</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">DanishOxCart</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Espingol</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">GuardEspingol</effect>
+      <effect type="TechStatus" status="obtainable">ImperialEspingol</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">MercHuskarl</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">MercThingman</target>
+      </effect>	  
+      <effect type="Data" amount="0.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deChurchDanish</target>
+      </effect>
+      <effect type="CommandRemove" proto="deChurchDanish">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="CommandRemove" proto="deChurchDanish">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandAdd" proto="DanishChurch" page="6" column="10">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="CommandAdd" proto="DanishChurch" page="6" column="10">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="CommandRemove" proto="deChurchDanish">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="CommandAdd" proto="deCustomsHouse" page="6" column="2">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="CommandAdd" proto="DanishChurch" page="6" column="3">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deCustomsHouse</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ScandinaviaMerenariesShadow1</effect>
+      <effect type="TechStatus" status="obtainable">ScandinaviaMerenariesShadow2</effect>
+      <effect type="TechStatus" status="obtainable">ScandinaviaMerenariesShadow3</effect>
     </effects>
   </tech>
   <tech name="TribalInuitChief2" type="Normal">
@@ -85398,89 +85600,8 @@
       </effect>
     </effects>
   </tech>
-  <tech name="ColonializeDanes" type="Normal">
-    <dbid>4000100</dbid>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\post_game\time_line_age_2.png</icon>
-    <effects>
-      <effect type="TechStatus" status="active">Colonialize</effect>
-      <effect type="CreatePower" protopower="DanishGoldenAge2">
-      </effect>
-    </effects>
-  </tech>
-  <tech name="FortressizeDanes" type="Normal">
-    <dbid>4000101</dbid>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\post_game\time_line_age_3.png</icon>
-    <effects>
-      <effect type="TechStatus" status="active">Fortressize</effect>
-	  <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
-        <target type="ProtoUnit">TownCenter</target>
-      </effect>
-      <effect type="CreatePower" protopower="DanishGoldenAge3">
-      </effect>
-	  <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">MercHuskarl</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">MercHuskarl</target>
-      </effect>
-	  <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">MercThingman</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">MercThingman</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="IndustrializeDanes" type="Normal">
-    <dbid>4000102</dbid>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\post_game\time_line_age_4.png</icon>
-    <flag>Shadow</flag>
-    <effects>
-      <effect type="TechStatus" status="active">Industrialize</effect>
-      <effect type="CreatePower" protopower="DanishGoldenAge4">
-      </effect>
-	  <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">MercHuskarl</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">MercHuskarl</target>
-      </effect>
-	  <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">MercThingman</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">MercThingman</target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="ImperializeDanes" type="Normal">
-    <dbid>4000103</dbid>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\post_game\time_line_age_5.png</icon>
-    <flag>Shadow</flag>
-    <effects>
-      <effect type="TechStatus" status="active">Imperialize</effect>
-      <effect type="CreatePower" protopower="DanishGoldenAge5">
-      </effect>
-	  <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">MercHuskarl</target>
-      </effect>
-      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">MercHuskarl</target>
-      </effect>
-	  <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">MercThingman</target>
-      </effect>
-      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">MercThingman</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="ColonializeRomanians" type="Normal">
-    <dbid>4000104</dbid>
+    <dbid>4000100</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_2.png</icon>
     <effects>
@@ -85497,7 +85618,7 @@
     </effects>
   </tech>
   <tech name="FortressizeRomanians" type="Normal">
-    <dbid>4000105</dbid>
+    <dbid>4000101</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_3.png</icon>
     <effects>
@@ -85517,7 +85638,7 @@
     </effects>
   </tech>
   <tech name="IndustrializeRomanians" type="Normal">
-    <dbid>4000106</dbid>
+    <dbid>4000102</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_4.png</icon>
     <flag>Shadow</flag>
@@ -85535,7 +85656,7 @@
     </effects>
   </tech>
   <tech name="ImperializeRomanians" type="Normal">
-    <dbid>4000107</dbid>
+    <dbid>4000103</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_5.png</icon>
     <flag>Shadow</flag>
@@ -85553,7 +85674,7 @@
     </effects>
   </tech>
   <tech name="ColonializeMuisca" type="Normal">
-    <dbid>4000108</dbid>
+    <dbid>4000104</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_2.png</icon>
     <effects>
@@ -85564,7 +85685,7 @@
     </effects>
   </tech>
   <tech name="FortressizeMuisca" type="Normal">
-    <dbid>4000109</dbid>
+    <dbid>4000105</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_3.png</icon>
     <effects>
@@ -85583,7 +85704,7 @@
     </effects>
   </tech>
   <tech name="IndustrializeMuisca" type="Normal">
-    <dbid>4000110</dbid>
+    <dbid>4000106</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_4.png</icon>
     <flag>Shadow</flag>
@@ -85600,7 +85721,7 @@
     </effects>
   </tech>
   <tech name="ImperializeMuisca" type="Normal">
-    <dbid>4000111</dbid>
+    <dbid>4000107</dbid>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\post_game\time_line_age_5.png</icon>
     <flag>Shadow</flag>
@@ -85614,6 +85735,43 @@
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">MuiscaTempleGuard</target>
       </effect>
+    </effects>
+  </tech>
+  <tech name="ColonializePersians" type="Normal">
+    <dbid>4000108</dbid>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\post_game\time_line_age_2.png</icon>
+    <effects>
+      <effect type="TechStatus" status="active">Colonialize</effect>
+    </effects>
+  </tech>
+  <tech name="FortressizePersians" type="Normal">
+    <dbid>4000109</dbid>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\post_game\time_line_age_3.png</icon>
+    <effects>
+      <effect type="TechStatus" status="active">Fortressize</effect>
+	  <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="IndustrializePersians" type="Normal">
+    <dbid>4000110</dbid>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\post_game\time_line_age_4.png</icon>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="TechStatus" status="active">Industrialize</effect>
+    </effects>
+  </tech>
+  <tech name="ImperializePersians" type="Normal">
+    <dbid>4000111</dbid>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\post_game\time_line_age_5.png</icon>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="TechStatus" status="active">Imperialize</effect>
     </effects>
   </tech>
   
@@ -89539,6 +89697,56 @@
       </effect>
       <effect mergeMode="add" type="SetName" proto="CapturedFieldCannon" culture="none" newname="602272">
       </effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="DEHCTychosObservatory" type="Normal">
+    <dbid>12026</dbid>
+    <displaynameid>126949</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\danish\advanced_round_house.png</icon>
+    <rollovertextid>130744</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="DisplayAbilitiesOnHUD" relativity="Assign">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandAdd" command="Abilities" page="11" column="0">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="Data" amount="1.60" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="Data" action="AutoGather" amount="2.00" subtype="WorkRate" unittype="XP" relativity="BasePercent">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandRemove" tech="ChurchStandingArmy">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandRemove" tech="ChurchMassCavalry">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandRemove" tech="ChurchMissionFervor">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandRemove" command="SetBuildingAsHomeCityGatherPointEconomic">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandAdd" tech="ChurchStandingArmy" page="2" column="0">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandAdd" tech="ChurchMassCavalry" page="2" column="1">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandAdd" tech="ChurchMissionFervor" page="2" column="2">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="CommandAdd" command="SetBuildingAsHomeCityGatherPointEconomic" page="2" column="3">
+        <target type="ProtoUnit">DanishChurch</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">DETriangulationRoyalDecreeShadow</effect>
+      <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
   

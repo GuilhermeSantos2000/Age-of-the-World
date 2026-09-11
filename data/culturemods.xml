@@ -83,4 +83,8 @@
     <name>Muisca</name>
     <displaynameid>605658</displaynameid>
   </culture>
+  <culture>
+    <name>MiddleEast</name>
+    <displaynameid>606579</displaynameid>
+  </culture>
 </culturemods>

@@ -1594,6 +1594,7 @@
     </protoaction>
 </unit>
 <unit name="ypSettlerAsian">
+    <train row="0" page="255" column="1">PlantedForest</train>
 	<protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -1629,6 +1630,7 @@
     </protoaction>
 </unit>
 <unit name="ypSettlerIndian">
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -1663,6 +1665,7 @@
     </protoaction>
 </unit>
 <unit name="ypSettlerJapanese">
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -1696,6 +1699,7 @@
     </protoaction>
 </unit>
 <unit name="Coureur">
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.840000</rate>
@@ -65074,9 +65078,10 @@
     <tech row="0" page="1" column="5">ChurchEnlightenment</tech>
     <tech row="0" page="1" column="6">ChurchStandingArmy</tech>
     <tech row="0" page="1" column="7">ChurchMassCavalry</tech>
-    <tech row="0" page="1" column="8">ChurchRigsradet</tech>
-    <tech row="0" page="1" column="9">ChurchCountsFeud</tech>
-    <tech row="0" page="1" column="10">ChurchDukeOfHolstein</tech>
+    <tech row="0" page="1" column="8">DEChurchStruenseeReforms</tech>
+    <tech row="0" page="1" column="9">DEChurchZealandBosniaks</tech>
+    <tech row="0" page="1" column="9">DEChurchZealandBosniaksIndependence</tech>
+    <tech row="0" page="1" column="10">DEChurchEspingolen</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
