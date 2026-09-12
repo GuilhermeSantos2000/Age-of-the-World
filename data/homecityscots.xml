@@ -15,7 +15,7 @@
   <lightset>St_Louis</lightset>
   <watertype>Paris</watertype>
   <levelmodifier>0.7</levelmodifier>
-  <maxcardsperdeck>44</maxcardsperdeck>
+  <maxcardsperdeck>25</maxcardsperdeck>
   <numpropunlocksearned>0</numpropunlocksearned>
   <ambientsounds>homecity\spcact3ambientsounds.xml</ambientsounds>
   <xsai>generic_city</xsai>

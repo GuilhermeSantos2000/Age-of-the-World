@@ -1,0 +1,1343 @@
+<powermods>
+  <power name="BakseiChamkrongHPIncrease" type="UnitModify">
+    <displaynameid>600720</displaynameid>
+    <rolloverid>600721</rolloverid>
+    <icon>resources\images\icons\abilities\BakseiChamkrong_Fortification.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+	<powerplayerrelation>player</powerplayerrelation>
+    <activetime>30</activetime>
+	<radius>5000.0</radius>
+    <unitmodify amount="2.5" apply="multiply">MaxHP</unitmodify>
+    <abstractattacktargettype>Building</abstractattacktargettype>
+    <placement forceonmap="1">full</placement>
+	<startsoundset>PowerInformers</startsoundset>
+  </power>
+  <power name="PhnomYatMeditation" type="GeneralEffect">
+    <displaynameid>600724</displaynameid>
+    <rolloverid>600725</rolloverid>
+    <icon>resources\images\icons\abilities\PhnomYat_Meditation.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>10</activetime>
+    <effect type="ActionEnable" action="AreaHeal">
+      <target type="ProtoUnit">WCPhnomYat2</target>
+    </effect>
+    <effect type="ActionEnable" action="ExtraDamage">
+      <target type="ProtoUnit">WCPhnomYat2</target>
+    </effect>
+	<effect type="ActionEnable" action="AreaHeal">
+      <target type="ProtoUnit">WCPhnomYat3</target>
+    </effect>
+    <effect type="ActionEnable" action="ExtraDamage">
+      <target type="ProtoUnit">WCPhnomYat3</target>
+    </effect>
+	<effect type="ActionEnable" action="AreaHeal">
+      <target type="ProtoUnit">WCPhnomYat4</target>
+    </effect>
+    <effect type="ActionEnable" action="ExtraDamage">
+      <target type="ProtoUnit">WCPhnomYat4</target>
+    </effect>
+	<effect type="ActionEnable" action="AreaHeal">
+      <target type="ProtoUnit">WCPhnomYat5</target>
+    </effect>
+    <effect type="ActionEnable" action="ExtraDamage">
+      <target type="ProtoUnit">WCPhnomYat5</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="Caster">PowerGoodFortune</soundset>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+  </power>
+  <power name="PetardElephantCharge" type="SelfModify">
+    <displaynameid>600751</displaynameid>
+    <rolloverid>600752</rolloverid>
+    <activetime>3</activetime>
+	<icon>resources\images\icons\abilities\PetardElephantCharge.png</icon>
+    <unitmodify amount="1.80" apply="multiply">Speed</unitmodify>
+	<startsoundset>WildElephantGrunt</startsoundset>
+  </power>
+  <power name="PowerBirdAttack" type="UnitAction">
+    <displaynameid>600885</displaynameid>
+    <rolloverid>600886</rolloverid>
+    <icon>resources\images\icons\abilities\BirdStrike.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>LogicalTypeValidSharpshoot</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>BirdStrikeAttack</unitaction>
+  </power>
+  <power name="JesuitPacifism" type="UnitAction">
+    <displaynameid>601321</displaynameid>
+    <rolloverid>601327</rolloverid>
+    <icon>resources\images\icons\abilities\JesuitPacifism.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="JesuitDivineInspiration" type="UnitAction">
+    <displaynameid>601323</displaynameid>
+    <rolloverid>601328</rolloverid>
+    <icon>resources\images\icons\abilities\JesuitDivineInspiration.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="WatAura" type="UnitAction">
+    <displaynameid>601475</displaynameid>
+    <rolloverid>601476</rolloverid>
+    <icon>resources\images\icons\abilities\WatAura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="CherokeePassiveAbility" type="UnitAction">
+    <displaynameid>49885</displaynameid>
+    <rolloverid>601519</rolloverid>
+    <icon>\resources\images\icons\abilities\tech_passive_cherokee_ability.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="InuitPassiveAbility" type="UnitAction">
+    <displaynameid>49885</displaynameid>
+    <rolloverid>601522</rolloverid>
+    <icon>\resources\images\icons\abilities\tech_passive_inuit_ability.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerChiefNetAttack" type="UnitAction">
+    <displaynameid>601520</displaynameid>
+    <rolloverid>601521</rolloverid>
+    <icon>resources\images\icons\abilities\InuitChiefNetAttack.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>2</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>LogicalTypeValidSharpshoot</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>CrackshotAttack</unitaction>
+  </power>
+  <power name="UokeRaze2" type="GeneralEffect">
+    <displaynameid>601549</displaynameid>
+    <rolloverid>601550</rolloverid>
+    <icon>resources\images\icons\abilities\UokeRaze.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>30</activetime>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <effect type="DamageAction" action="BuildingAttack" relativity="BasePercent" amount="1.3">
+      <target type="ProtoUnit">Unit</target>
+    </effect>
+  </power>
+  <power name="UokeRaze3" type="GeneralEffect">
+    <displaynameid>601549</displaynameid>
+    <rolloverid>601550</rolloverid>
+    <icon>resources\images\icons\abilities\UokeRaze.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>30</activetime>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <effect type="DamageAction" action="BuildingAttack" relativity="BasePercent" amount="1.5">
+      <target type="ProtoUnit">Unit</target>
+    </effect>
+  </power>
+  <power name="UokeRaze4" type="GeneralEffect">
+    <displaynameid>601549</displaynameid>
+    <rolloverid>601550</rolloverid>
+    <icon>resources\images\icons\abilities\UokeRaze.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>30</activetime>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <effect type="DamageAction" action="BuildingAttack" relativity="BasePercent" amount="1.7">
+      <target type="ProtoUnit">Unit</target>
+    </effect>
+  </power>
+  <power name="UokeRaze5" type="GeneralEffect">
+    <displaynameid>601549</displaynameid>
+    <rolloverid>601550</rolloverid>
+    <icon>resources\images\icons\abilities\UokeRaze.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>30</activetime>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <effect type="DamageAction" action="BuildingAttack" relativity="BasePercent" amount="2.0">
+      <target type="ProtoUnit">Unit</target>
+    </effect>
+  </power>
+  <power name="EraNukuFertilization2" type="GeneralEffect">
+    <displaynameid>601551</displaynameid>
+    <rolloverid>601552</rolloverid>
+	<icon>resources\images\icons\abilities\EraNukuFertilization.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>50</activetime>
+    <effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Food" relativity="BasePercent" amount="1.5">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Gold" relativity="BasePercent" amount="1.5">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Wood" relativity="BasePercent" amount="1.5">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="Caster">GatherFarm</soundset>
+  </power>
+  <power name="EraNukuFertilization3" type="GeneralEffect">
+    <displaynameid>601551</displaynameid>
+    <rolloverid>601552</rolloverid>
+	<icon>resources\images\icons\abilities\EraNukuFertilization.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>50</activetime>
+    <effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Food" relativity="BasePercent" amount="2.0">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Gold" relativity="BasePercent" amount="2.0">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Wood" relativity="BasePercent" amount="2.0">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="Caster">GatherFarm</soundset>
+  </power>
+  <power name="EraNukuFertilization4" type="GeneralEffect">
+    <displaynameid>601551</displaynameid>
+    <rolloverid>601552</rolloverid>
+	<icon>resources\images\icons\abilities\EraNukuFertilization.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>50</activetime>
+    <effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Food" relativity="BasePercent" amount="2.5">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Gold" relativity="BasePercent" amount="2.5">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Wood" relativity="BasePercent" amount="2.5">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="Caster">GatherFarm</soundset>
+  </power>
+  <power name="EraNukuFertilization5" type="GeneralEffect">
+    <displaynameid>601551</displaynameid>
+    <rolloverid>601552</rolloverid>
+	<icon>resources\images\icons\abilities\EraNukuFertilization.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>50</activetime>
+    <effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Food" relativity="BasePercent" amount="3.0">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Gold" relativity="BasePercent" amount="3.0">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<effect type="WorkRateSpecific" action="Gather" unittype="RapaNuyVegetablePatch" resource="Wood" relativity="BasePercent" amount="3.0">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="Caster">GatherFarm</soundset>
+  </power>
+  <power name="HinaOioMarineScouts2" type="TechActivate">
+    <displaynameid>601553</displaynameid>
+    <rolloverid>601554</rolloverid>
+	<icon>resources\images\icons\abilities\HinaOioMarineScouts.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <Tech>HinaOioBlessing2Shadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="HinaOioMarineScouts3" type="TechActivate">
+    <displaynameid>601553</displaynameid>
+    <rolloverid>601554</rolloverid>
+	<icon>resources\images\icons\abilities\HinaOioMarineScouts.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <Tech>HinaOioBlessing3Shadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="HinaOioMarineScouts4" type="TechActivate">
+    <displaynameid>601553</displaynameid>
+    <rolloverid>601554</rolloverid>
+	<icon>resources\images\icons\abilities\HinaOioMarineScouts.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <Tech>HinaOioBlessing4Shadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="HinaOioMarineScouts5" type="TechActivate">
+    <displaynameid>601553</displaynameid>
+    <rolloverid>601554</rolloverid>
+	<icon>resources\images\icons\abilities\HinaOioMarineScouts.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <Tech>HinaOioBlessing5Shadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="MakeMakeCreation2" type="GeneralEffect">
+    <displaynameid>601555</displaynameid>
+    <rolloverid>601556</rolloverid>
+	<icon>resources\images\icons\abilities\MakeMakeCreation.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <effect type="TrainPoints" relativity="BasePercent" amount="0.75">
+      <target type="ProtoUnit">LogicalTypeLandMilitary</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="MakeMakeCreation3" type="GeneralEffect">
+    <displaynameid>601555</displaynameid>
+    <rolloverid>601556</rolloverid>
+	<icon>resources\images\icons\abilities\MakeMakeCreation.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <effect type="TrainPoints" relativity="BasePercent" amount="0.65">
+      <target type="ProtoUnit">LogicalTypeLandMilitary</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="MakeMakeCreation4" type="GeneralEffect">
+    <displaynameid>601555</displaynameid>
+    <rolloverid>601556</rolloverid>
+	<icon>resources\images\icons\abilities\MakeMakeCreation.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <effect type="TrainPoints" relativity="BasePercent" amount="0.55">
+      <target type="ProtoUnit">LogicalTypeLandMilitary</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="MakeMakeCreation5" type="GeneralEffect">
+    <displaynameid>601555</displaynameid>
+    <rolloverid>601556</rolloverid>
+	<icon>resources\images\icons\abilities\MakeMakeCreation.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <effect type="TrainPoints" relativity="BasePercent" amount="0.40">
+      <target type="ProtoUnit">LogicalTypeLandMilitary</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="MananaTakeBlessing2" type="TechActivate">
+    <displaynameid>601557</displaynameid>
+    <rolloverid>601558</rolloverid>
+    <icon>resources\images\icons\abilities\MananaTakeBlessing.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>1</activetime>
+    <Tech>MananaTakeBlessing2Shadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="MananaTakeBlessing3" type="TechActivate">
+    <displaynameid>601557</displaynameid>
+    <rolloverid>601558</rolloverid>
+    <icon>resources\images\icons\abilities\MananaTakeBlessing.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>1</activetime>
+    <Tech>MananaTakeBlessing3Shadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="MananaTakeBlessing4" type="TechActivate">
+    <displaynameid>601557</displaynameid>
+    <rolloverid>601558</rolloverid>
+    <icon>resources\images\icons\abilities\MananaTakeBlessing.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>1</activetime>
+    <Tech>MananaTakeBlessing4Shadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="MananaTakeBlessing5" type="TechActivate">
+    <displaynameid>601557</displaynameid>
+    <rolloverid>601558</rolloverid>
+    <icon>resources\images\icons\abilities\MananaTakeBlessing.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>1</activetime>
+    <Tech>MananaTakeBlessing5Shadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="PowerRapaNuySwashbuckler" type="UnitAction">
+    <displaynameid>601570</displaynameid>
+    <rolloverid>34136</rolloverid>
+    <icon>resources\images\icons\abilities\ClubSwing.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>All</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>SwashbucklerAttack</unitaction>
+  </power>
+  <power name="HeartStrike" type="UnitAction">
+    <displaynameid>601569</displaynameid>
+    <rolloverid>601568</rolloverid>
+    <icon>resources\images\icons\abilities\HeartStrike.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>LogicalTypeValidSharpshoot</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>CrackshotAttack</unitaction>
+  </power>
+  <power name="BirdmanSpeedAura" type="UnitAction">
+    <displaynameid>601599</displaynameid>
+    <rolloverid>601600</rolloverid>
+    <icon>\resources\images\icons\abilities\BirdmanPassive.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="RapaNuyWarDance" type="GeneralEffect">
+    <displaynameid>601603</displaynameid>
+    <rolloverid>601604</rolloverid>
+    <icon>resources\images\icons\abilities\RapaNuyWarriorDance.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>15</activetime>
+    <effect type="ActionEnable" action="RoarROF">
+      <target type="ProtoUnit">RapaNuyChief</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <startsoundset>LionMove</startsoundset>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+  </power>
+  <power name="ChargeJavelinAttack" type="GeneralEffect">
+    <displaynameid>601708</displaynameid>
+    <rolloverid>601709</rolloverid>
+    <icon>resources\images\icons\abilities\passive_halberd_hook.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="YorubaPlazaAura" type="UnitAction">
+    <displaynameid>601987</displaynameid>
+    <rolloverid>601988</rolloverid>
+    <icon>resources\images\icons\abilities\YorubaPlazaAura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="EgyptianTempleAura" type="UnitAction">
+    <displaynameid>601989</displaynameid>
+    <rolloverid>601990</rolloverid>
+    <icon>resources\images\icons\abilities\EgyptianTempleAura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="EgyptianMonumentAura" type="UnitAction">
+    <displaynameid>601991</displaynameid>
+    <rolloverid>601992</rolloverid>
+    <icon>resources\images\icons\abilities\EgyptianMonumentAura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="MayanPassiveAbility" type="UnitAction">
+    <displaynameid>49885</displaynameid>
+    <rolloverid>601998</rolloverid>
+    <icon>\resources\images\icons\abilities\tech_passive_mayan_ability.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerRecruitAnimalGuardian" type="UnitAction">
+    <displaynameid>603086</displaynameid>
+    <rolloverid>601999</rolloverid>
+    <icon>resources\images\icons\abilities\animal_friendship.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="" gaiaonly="">unit</placement>
+    <abstractattacktargettype>AnimalGuardian</abstractattacktargettype>
+    <unitaction>RecruitGuardian</unitaction>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerPoisonShot" type="UnitAction">
+    <displaynameid>602000</displaynameid>
+    <rolloverid>602001</rolloverid>
+    <icon>resources\images\icons\abilities\poison_shot.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>LogicalTypeValidSharpshoot</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>PoisonShot</unitaction>
+  </power>
+  <power name="CaribPassiveAbility" type="UnitAction">
+    <displaynameid>49885</displaynameid>
+    <rolloverid>602008</rolloverid>
+    <icon>\resources\images\icons\abilities\tech_passive_carib_ability.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="TupiPassiveAbility" type="UnitAction">
+    <displaynameid>49885</displaynameid>
+    <rolloverid>602009</rolloverid>
+    <icon>\resources\images\icons\abilities\tech_passive_tupi_ability.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="LoleiTemplePassive" type="UnitAction">
+    <displaynameid>602020</displaynameid>
+    <rolloverid>602021</rolloverid>
+    <icon>resources\images\icons\abilities\LoleiTemplePassive.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerIngunguDrums" type="GeneralEffect">
+    <displaynameid>602153</displaynameid>
+    <rolloverid>602155</rolloverid>
+    <icon>resources\images\icons\abilities\IngunguDrums.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>60</activetime>
+    <effect type="ActionEnable" action="RoarROF">
+      <target type="ProtoUnit">ZuluShaka</target>
+    </effect>
+    <effect type="ActionEnable" action="RoarSpeed">
+      <target type="ProtoUnit">ZuluShaka</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <startsoundset>IngunguDrums</startsoundset>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+  </power>
+  <power name="PowerSpearThrow" type="UnitAction">
+    <displaynameid>602217</displaynameid>
+    <rolloverid>602218</rolloverid>
+    <icon>resources\images\icons\abilities\Spear_Throw.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>Guardian</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>Hero</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>LogicalTypeImmuneToSharpshoot</explicitlyrestrictedattacktargettype>
+    <unitaction>SpearThrow</unitaction>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="CharruaPassiveAbility" type="UnitAction">
+    <displaynameid>49885</displaynameid>
+    <rolloverid>602219</rolloverid>
+    <icon>\resources\images\icons\abilities\tech_passive_charrua_ability.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>  
+  <power name="KarelianSpearThrowChargedAbility" type="GeneralEffect">
+    <displaynameid>602217</displaynameid>
+    <rolloverid>602230</rolloverid>
+    <icon>resources\images\icons\abilities\Spear_Throw_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="CharruaSpearmanSpinChargedAbility" type="GeneralEffect">
+    <displaynameid>602265</displaynameid>
+    <rolloverid>602266</rolloverid>
+    <icon>resources\images\icons\abilities\Spear_Spin_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="OrendaHeal" type="GoodFortune">
+    <displaynameid>62772</displaynameid>
+    <rolloverid>62766</rolloverid>
+    <icon>resources\images\icons\abilities\ability_good_fortune.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>2</activetime>
+    <radius>10.0</radius>
+    <placement forceonmap="1" ally="">full</placement>
+    <abstractattacktargettype>LogicalTypeHealed</abstractattacktargettype>
+    <rangeindicatorprotoid radius="10.0" indicatorcount="8" speed="0.6">PowerRanger</rangeindicatorprotoid>
+    <unitaction>Heal</unitaction>
+    <hitpointstoheal>1000</hitpointstoheal>
+    <ignorehitpointcap>1</ignorehitpointcap>
+    <rate>1000</rate>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="CalusaNetThrowChargedAbility" type="GeneralEffect">
+    <displaynameid>602579</displaynameid>
+    <rolloverid>602580</rolloverid>
+    <icon>resources\images\icons\abilities\Calusa_NetThrow_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="CaribFeastWarriorChargedAbility" type="GeneralEffect">
+    <displaynameid>602587</displaynameid>
+    <rolloverid>602588</rolloverid>
+    <icon>resources\images\icons\abilities\CaribFeastWarrior_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>  
+  <power name="CaribFeastWarriorHeal" type="SelfModify">
+    <icon>resources\images\icons\abilities\CaribFeastWarrior_Charged.png</icon>
+    <activetime>15</activetime>
+    <unitmodify amount="1.35" apply="multiply">MaxHP</unitmodify>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="SoutherBelleCharmPassive" type="GeneralEffect">
+    <displaynameid>602738</displaynameid>
+    <rolloverid>602739</rolloverid>
+    <icon>resources\images\icons\abilities\SouthernBelleCharm.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="CowboyRangerChargedAbility" type="GeneralEffect">
+    <displaynameid>602747</displaynameid>
+    <rolloverid>602748</rolloverid>
+    <icon>resources\images\icons\abilities\CowboyRangerChargedAbility.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerDynamiteAttack" type="UnitAction">
+    <displaynameid>602816</displaynameid>
+    <rolloverid>602817</rolloverid>
+    <icon>resources\images\icons\abilities\DynamiteBlast.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>LogicalTypeValidSharpshoot</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>DynamiteAttack</unitaction>
+  </power>
+  <power name="PowerDynamiteAttack2" type="UnitAction">
+    <displaynameid>602927</displaynameid>
+    <rolloverid>602928</rolloverid>
+    <icon>resources\images\icons\abilities\DynamiteBlast2.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>Building</abstractattacktargettype>
+    <unitaction>DynamiteAttack2</unitaction>
+  </power>
+  <power name="BourbonBombardierPassiveAbility" type="GeneralEffect">
+    <displaynameid>602911</displaynameid>
+    <rolloverid>602913</rolloverid>
+    <icon>resources\images\icons\abilities\BourbonBombardierPassiveAbility.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>  
+  <power name="BlackPowderWagonPowderRush" type="SelfModify">
+    <displaynameid>602921</displaynameid>
+    <rolloverid>602923</rolloverid>
+    <activetime>8</activetime>
+	<icon>resources\images\icons\abilities\BlackPowderWagonPowderRush.png</icon>
+    <unitmodify amount="2.00" apply="multiply">Speed</unitmodify>
+    <placement forceonmap="1" ally="">full</placement>
+	<startsoundset>GrenadeLight</startsoundset>
+  </power>
+  <power name="PowerDynamiteAttackCanyonStronghold" type="UnitAction">
+    <displaynameid>602816</displaynameid>
+    <rolloverid>602937</rolloverid>
+    <icon>resources\images\icons\abilities\DynamiteBlast.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>Unit</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>DynamiteAttack</unitaction>
+  </power>
+  <power name="PowerLongshotAttackCanyonStronghold" type="UnitAction">
+    <displaynameid>602934</displaynameid>
+    <rolloverid>602938</rolloverid>
+    <icon>resources\images\icons\abilities\ability_long_range_fire.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>Unit</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>LongshotAttack</unitaction>
+  </power>
+  <power name="PowerBourbonBarrageCanyonStronghold" type="UnitAction">
+    <displaynameid>602936</displaynameid>
+    <rolloverid>602935</rolloverid>
+    <icon>resources\images\icons\abilities\BourbonBarrage.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>Unit</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>RangedAttack</unitaction>
+  </power>  
+  <power name="AbuSimbelSunFestival" type="GeneralEffect">
+    <displaynameid>603119</displaynameid>
+    <rolloverid>603121</rolloverid>
+	<icon>resources\images\icons\abilities\AbuSimbelSunFestival.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>25</activetime>
+    <effect type="TrainPoints" relativity="BasePercent" amount="0.33">
+      <target type="ProtoUnit">AbstractVillager</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="PowerBeaumontHeal" type="UnitAction">
+    <displaynameid>603325</displaynameid>
+    <rolloverid>603326</rolloverid>
+    <icon>resources\images\icons\abilities\ability_rejuvenating_waters.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>10.0</radius>
+    <placement forceonmap="1" ally="">full</placement>
+    <abstractattacktargettype>LogicalTypeHealed</abstractattacktargettype>
+    <rangeindicatorprotoid radius="10.0" indicatorcount="8" speed="0.6">PowerRanger</rangeindicatorprotoid>
+    <unitaction>Heal</unitaction>
+    <hitpointstoheal>400</hitpointstoheal>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerBeaumontHeadshot" type="UnitAction">
+    <displaynameid>603323</displaynameid>
+    <rolloverid>603324</rolloverid>
+    <icon>resources\images\icons\abilities\ability_snipe.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>LogicalTypeValidSharpshoot</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>HeadshotAttack</unitaction>
+  </power>
+  <power name="PowerEntanglingVines" type="TempUnit">
+    <displaynameid>603432</displaynameid>
+    <rolloverid>603433</rolloverid>
+    <icon>resources\images\icons\abilities\entangling_vines.png</icon>
+    <minimapeventtime sendalertto="ally">1</minimapeventtime>
+    <activetime>20</activetime>
+    <createunit quantity="1" radius="0" delay="0.0">OssusCultistsEntangledVines</createunit>
+    <placement forceonmap="1">full</placement>
+    <rangeindicatorprotoid radius="10.0" indicatorcount="16" speed="0.6">PowerRanger</rangeindicatorprotoid>
+    <allowduringnorush>1</allowduringnorush>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+    <startsoundset>EntanglingVines</startsoundset>
+  </power>
+  <power name="PowerCursedGround" type="TempUnit">
+    <displaynameid>603434</displaynameid>
+    <rolloverid>603435</rolloverid>
+    <icon>resources\images\icons\abilities\cursed_ground.png</icon>
+    <minimapeventtime sendalertto="ally">1</minimapeventtime>
+    <activetime>20</activetime>
+    <createunit quantity="1" radius="0" delay="0.0">OssusCultistsCursedGround</createunit>
+    <placement forceonmap="1">full</placement>
+    <rangeindicatorprotoid radius="10.0" indicatorcount="16" speed="0.6">PowerRanger</rangeindicatorprotoid>
+    <allowduringnorush>1</allowduringnorush>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+    <startsoundset>CursedGround</startsoundset>
+  </power>
+  <power name="PowerMindPossession" type="UnitAction">
+    <displaynameid>603436</displaynameid>
+    <rolloverid>603437</rolloverid>
+    <icon>resources\images\icons\abilities\mind_possession.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>12</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>Unit</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>Hero</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>AbstractDaimyo</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>AbstractHealer</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>Building</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>AbstractWagon</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>RailroadUnit</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>Resource</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>AbstractNugget</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>EmbellishmentClass</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>Unattackable</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>Projectile</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>AbstractVillager</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>HotAirBalloon</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>xpAdvancedBalloon</explicitlyrestrictedattacktargettype>
+    <unitaction>Convert</unitaction>
+    <allowduringnorush>0</allowduringnorush>
+  </power>  
+  <power name="PowerArcaneBlast" type="UnitAction">
+    <displaynameid>603457</displaynameid>
+    <rolloverid>603458</rolloverid>
+    <icon>resources\images\icons\abilities\arcane_blast.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>Unit</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>ArcaneBlast</unitaction>
+  </power>
+  <power name="PowerEnrage" type="GeneralEffect">
+    <displaynameid>603459</displaynameid>
+    <rolloverid>603460</rolloverid>
+    <icon>resources\images\icons\abilities\enrage.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>15</activetime>
+    <effect type="ActionEnable" action="RoarROF">
+      <target type="ProtoUnit">OssusCultists</target>
+    </effect>
+    <effect type="ActionEnable" action="ExtraDamage">
+      <target type="ProtoUnit">OssusCultists</target>
+    </effect>
+    <effect type="ActionEnable" action="ReducedHitPoints">
+      <target type="ProtoUnit">OssusCultists</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <startsoundset>Enrage</startsoundset>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+  </power>  
+  <power name="OssusFixedGunTransform" type="SwapUnit">
+    <displaynameid>600595</displaynameid>
+    <rolloverid>603205</rolloverid>
+    <activetime>0.6</activetime>
+	<radius>1.0</radius>
+	<icon>resources\images\icons\command\command_pack.png</icon>
+	<placement forceonmap="1">full</placement>
+	<convertusingminmax minswapamount="2" maxswapamount="2"></convertusingminmax>
+	<powerplayerrelation>player</powerplayerrelation>
+	<abstracttype swapto="OssusFixedGunWagon">OssusFixedGun</abstracttype>
+	<abstracttype swapto="PoisonAttachment">OssusFixedGunSocket</abstracttype>
+	<swapdelay>0.1</swapdelay>
+  </power>
+  <power name="PirateMoneyTalksPower" type="GeneralEffect">
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>60</activetime>
+    <effect type="TrainPoints" relativity="BasePercent" amount="0.50">
+      <target type="ProtoUnit">LogicalTypeLandMilitary</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="PirateFlintlockPistolChargedAttack" type="GeneralEffect">
+    <displaynameid>603510</displaynameid>
+    <rolloverid>603511</rolloverid>
+    <icon>resources\images\icons\abilities\PirateFlintlockPistolChargedAttack.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerCannonSalvo" type="UnitAction">
+    <displaynameid>603640</displaynameid>
+    <rolloverid>603641</rolloverid>
+    <icon>resources\images\icons\command\mode_broadside.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>5</activetime>
+    <radius>10.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>LogicalTypeRangedUnitsAttack</abstractattacktargettype>
+    <unitaction>CannonSalvo</unitaction>
+  </power>
+  <power name="PowerLiesmiths" type="TechActivate">
+    <displaynameid>603700</displaynameid>
+    <minimapeventtime sendalertto="all">1</minimapeventtime>
+    <Tech>HCOssusLieSmithsShadow</Tech>
+    <powerplayerrelation>enemy</powerplayerrelation>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="CalusaPassiveAbility" type="UnitAction">
+    <displaynameid>49885</displaynameid>
+    <rolloverid>603834</rolloverid>
+    <icon>resources\images\icons\abilities\tech_passive_calusa_ability.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="ChargeAbilityBearRoar" type="GeneralEffect">
+    <displaynameid>603841</displaynameid>
+    <rolloverid>603842</rolloverid>
+    <icon>resources\images\icons\abilities\passive_bear_roar.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="CalusaShellShamanSpawnFish" type="TechActivate">
+    <displaynameid>603961</displaynameid>
+    <rolloverid>603962</rolloverid>
+	<icon>resources\images\icons\abilities\CalusaShellShamanSpawnFish.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <Tech>ShellShamanCreateFishShadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="CalusaShellShamanSpawnWhale" type="TechActivate">
+    <displaynameid>603963</displaynameid>
+    <rolloverid>603964</rolloverid>
+	<icon>resources\images\icons\abilities\CalusaShellShamanSpawnWhale.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <Tech>ShellShamanCreateWhaleShadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="CalusaSacredRainAux" type="UnitModify">
+    <displaynameid>603969</displaynameid>
+    <rolloverid>603971</rolloverid>
+	<icon>resources\images\icons\abilities\CalusaSacredRain.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>20</activetime>
+    <unitmodify amount="1.00" apply="multiply" nostackignorepuid="">BuildingWorkRate</unitmodify>
+    <modelattachment>effects\weather\rain.xml</modelattachment>
+    <modelattachmentbone>bone_hitpointbar</modelattachmentbone>
+    <powerplayerrelation>player</powerplayerrelation>
+	<radius>5000.0</radius>
+    <abstractattacktargettype>CalusaWatercourt</abstractattacktargettype>
+    <abstractattacktargettype>CalusaWarChief</abstractattacktargettype>
+    <abstractattacktargettype>PlantedForest</abstractattacktargettype>
+    <abstractattacktargettype>CalusaFarm</abstractattacktargettype>
+    <abstractattacktargettype>CalusaShellStalls</abstractattacktargettype>
+    <isauxiliarypower>1</isauxiliarypower>
+    <placement forceonmap="1" ally="">full</placement>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+	<startsoundset>RainPowerAmbience</startsoundset>
+  </power>
+  <power name="CalusaSacredRain" type="TechActivate">
+    <displaynameid>603969</displaynameid>
+    <rolloverid>603971</rolloverid>
+	<icon>resources\images\icons\abilities\CalusaSacredRain.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>20</activetime>
+    <Tech>CalusaSacredRainShadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <auxiliarypower>CalusaSacredRainAux</auxiliarypower>
+    <auxiliarypowertargettype>self</auxiliarypowertargettype>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="CaucasianLordRoyalAura" type="UnitAction">
+    <displaynameid>604104</displaynameid>
+    <rolloverid>604105</rolloverid>
+    <icon>resources\images\icons\abilities\caucasian_lord_royal_aura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerMorganTakedown" type="UnitAction">
+    <displaynameid>604239</displaynameid>
+    <rolloverid>32909</rolloverid>
+    <icon>resources\images\icons\abilities\ability_sharpshooter.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>Guardian</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>Hero</explicitlyrestrictedattacktargettype>
+    <explicitlyrestrictedattacktargettype>LogicalTypeImmuneToSharpshoot</explicitlyrestrictedattacktargettype>
+    <unitaction>TakeDownAttack</unitaction>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="GranSoccorso" type="UnitModify">
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>20</activetime>
+    <unitmodify amount="1.25" apply="multiply">Speed</unitmodify>
+    <powerplayerrelation>ally</powerplayerrelation>
+    <radius>5000.0</radius>
+    <abstractattacktargettype>LogicalTypeLandMilitary</abstractattacktargettype>
+    <placement forceonmap="1">full</placement>
+  </power>  
+  <power name="GeorgianGoldenAge" type="TechActivate">
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>60</activetime>
+    <Tech>GeorgiansGoldenAgeShadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="Caster">DENatPowerPhanar</soundset>
+  </power>
+  <power name="DidgorobaPower" type="GeneralEffect">
+    <timerrolloverid>604671</timerrolloverid>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>60</activetime>
+    <effect type="WorkRate" action="Gather" unittype="Huntable" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractBerryBush" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Herdable" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Tree" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="PlantedForest" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractMine" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Plantation" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Mill" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Farm" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="ypBerryBuilding" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="ypGroveBuilding" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="deFurTrade" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="deMountainMonastery" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="deTorpBush2" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="deHacienda" resource="Food" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="deHacienda" resource="Gold" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="deHacienda" resource="Wood" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="ypRicePaddy" resource="Food" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="ypRicePaddy" resource="Gold" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="deField" resource="Food" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRateSpecific" action="Gather" unittype="deField" resource="Gold" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Build" relativity="BasePercent" amount="2.00">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
+  <power name="GeorgianLeadTheChargeAura" type="UnitAction">
+    <displaynameid>604659</displaynameid>
+    <rolloverid>604662</rolloverid>
+    <icon>resources\images\icons\abilities\georgian_lead_the_charge_aura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="GeorgianGenerosityAura" type="UnitAction">
+    <displaynameid>604657</displaynameid>
+    <rolloverid>604661</rolloverid>
+    <icon>resources\images\icons\abilities\georgian_generosity_aura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="GeorgianTadzreuliSwordThrowCharged" type="UnitAction">
+    <displaynameid>604508</displaynameid>
+    <rolloverid>604509</rolloverid>
+    <icon>resources\images\icons\abilities\Sword_Throw_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="ArmeniansInspireAura" type="UnitAction">
+    <displaynameid>604663</displaynameid>
+    <rolloverid>604667</rolloverid>
+    <icon>resources\images\icons\abilities\armenians_inspire_aura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="ArmeniansStrengthenResolveAura" type="UnitAction">
+    <displaynameid>604665</displaynameid>
+    <rolloverid>604668</rolloverid>
+    <icon>resources\images\icons\abilities\armenians_strengthen_resolve_aura.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="ArmenianBowmanFocusedShotCharged" type="UnitAction">
+    <displaynameid>604703</displaynameid>
+    <rolloverid>604704</rolloverid>
+    <icon>resources\images\icons\abilities\Focused_Shot_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="ArmenianAyruzdiMaceThrow" type="UnitAction">
+    <displaynameid>604678</displaynameid>
+    <rolloverid>604679</rolloverid>
+    <icon>resources\images\icons\abilities\MaceThrow_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="FalconTamerFalconStrikeCharged" type="UnitAction">
+    <displaynameid>600024</displaynameid>
+    <rolloverid>600027</rolloverid>
+    <icon>resources\images\icons\abilities\FalconStrike_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="ZuluFireSpearSiegeDamageBoost" type="GeneralEffect">
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>10</activetime>
+    <effect type="ActionEnable" action="SiegeAttackBoost">
+      <target type="ProtoUnit">ZuluFireSpear</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+  </power>
+  <power name="ZuluFireSpearBuildingAttackCharged" type="UnitAction">
+    <displaynameid>605126</displaynameid>
+    <rolloverid>605127</rolloverid>
+    <icon>resources\images\icons\abilities\ZuluFireSpearBuildingAttackCharged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="NaffatunChargedRangedAttack" type="UnitAction">
+    <displaynameid>605286</displaynameid>
+    <rolloverid>605287</rolloverid>
+    <icon>resources\images\icons\abilities\passive_buckshot.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="HussiteWagonRoundelAttack" type="UnitAction">
+    <displaynameid>605427</displaynameid>
+    <rolloverid>605428</rolloverid>
+    <icon>resources\images\icons\abilities\HussiteWagonRoundelAttack.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>2</activetime>
+    <radius>16.0</radius>
+    <placement forceonmap="1">unit</placement>
+    <abstractattacktargettype>LogicalTypeRangedUnitsAttack</abstractattacktargettype>
+    <unitaction>RoundelAttack</unitaction>
+  </power>
+  <power name="WagenburgRoundelAttack" type="UnitAction">
+    <displaynameid>605427</displaynameid>
+    <rolloverid>605428</rolloverid>
+    <icon>resources\images\icons\abilities\HussiteWagonRoundelAttack.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>3</activetime>
+    <radius>24.0</radius>
+    <placement forceonmap="1">unit</placement>
+    <abstractattacktargettype>LogicalTypeRangedUnitsAttack</abstractattacktargettype>
+    <unitaction>RoundelAttack</unitaction>
+  </power>
+  <power name="InuitTagTeamChargedBirdSlingAttack" type="UnitAction">
+    <displaynameid>605638</displaynameid>
+    <rolloverid>605639</rolloverid>
+    <icon>resources\images\icons\abilities\Inuit_Bolas_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="MuiscaPassiveAbility" type="UnitAction">
+    <displaynameid>49885</displaynameid>
+    <rolloverid>605765</rolloverid>
+    <icon>resources\images\icons\abilities\tech_passive_muisca_ability.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="GuechaSpearmanChargedJavelinAttack" type="UnitAction">
+    <displaynameid>605779</displaynameid>
+    <rolloverid>605780</rolloverid>
+    <icon>resources\images\icons\abilities\Guecha_Spearman_Charged.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="DanishGoldenAge2" type="GeneralEffect">
+    <timerrolloverid>605945</timerrolloverid>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>45</activetime>
+    <effect type="ActionEnable" action="DanishGoldenAge2XP">
+      <target type="ProtoUnit">Settler</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Huntable" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractMine" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="PlantedForest" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Tree" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Mill" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Plantation" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="ypGroveBuilding" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractFish" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractWhale" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractFish" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">AbstractFishingBoat</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractWhale" relativity="BasePercent" amount="1.20">
+      <target type="ProtoUnit">AbstractFishingBoat</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <soundset type="StartSound" listenertype="Caster">DanishGoldenAge</soundset>
+  </power>
+  <power name="DanishGoldenAge3" type="GeneralEffect">
+    <timerrolloverid>605945</timerrolloverid>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>45</activetime>
+    <effect type="ActionEnable" action="DanishGoldenAge3XP">
+      <target type="ProtoUnit">Settler</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Huntable" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractMine" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="PlantedForest" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Tree" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Mill" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Plantation" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="ypGroveBuilding" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractFish" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractWhale" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractFish" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">AbstractFishingBoat</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractWhale" relativity="BasePercent" amount="1.30">
+      <target type="ProtoUnit">AbstractFishingBoat</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <soundset type="StartSound" listenertype="Caster">DanishGoldenAge</soundset>
+  </power>
+  <power name="DanishGoldenAge4" type="GeneralEffect">
+    <timerrolloverid>605945</timerrolloverid>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>45</activetime>
+    <effect type="ActionEnable" action="DanishGoldenAge4XP">
+      <target type="ProtoUnit">Settler</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Huntable" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractMine" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="PlantedForest" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Tree" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Mill" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Plantation" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="ypGroveBuilding" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractFish" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractWhale" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractFish" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">AbstractFishingBoat</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractWhale" relativity="BasePercent" amount="1.40">
+      <target type="ProtoUnit">AbstractFishingBoat</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <soundset type="StartSound" listenertype="Caster">DanishGoldenAge</soundset>
+  </power>
+  <power name="DanishGoldenAge5" type="GeneralEffect">
+    <timerrolloverid>605945</timerrolloverid>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>45</activetime>
+    <effect type="ActionEnable" action="DanishGoldenAge5XP">
+      <target type="ProtoUnit">Settler</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Huntable" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractMine" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="PlantedForest" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Tree" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Mill" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="Plantation" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="ypGroveBuilding" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractFish" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractWhale" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">LogicalTypeLandEconomy</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractFish" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">AbstractFishingBoat</target>
+    </effect>
+    <effect type="WorkRate" action="Gather" unittype="AbstractWhale" relativity="BasePercent" amount="1.50">
+      <target type="ProtoUnit">AbstractFishingBoat</target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <soundset type="StartSound" listenertype="Caster">DanishGoldenAge</soundset>
+  </power>
+  <power name="PowerHighNoon" type="Informers">
+    <msgenemystringid>606066</msgenemystringid>
+    <msgselfstringid>606068</msgselfstringid>
+    <msgallystringid>606067</msgallystringid>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>20</activetime>
+    <effect type="SharedLOS">
+      <target type="General">
+      </target>
+    </effect>
+    <placement forceonmap="1" ally="">full</placement>
+    <allowduringnorush>1</allowduringnorush>
+    <startsoundset>HighNoonPower</startsoundset>
+  </power>
+  <power name="CurrachTailwindAbility" type="SelfModify">
+    <displaynameid>606130</displaynameid>
+    <rolloverid>606131</rolloverid>
+    <activetime>4</activetime>
+	<icon>resources\images\icons\abilities\CurrachTailwindAbility.png</icon>
+    <unitmodify amount="1.75" apply="multiply">Speed</unitmodify>
+	<startsoundset>TailwindAbility</startsoundset>
+  </power>
+  <power name="deChargeAbilityClaymoreChop" type="GeneralEffect">
+    <displaynameid>130916</displaynameid>
+    <rolloverid>130917</rolloverid>
+    <icon>resources\images\icons\abilities\passive_chop.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerCalps" type="CeaseFire2">
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>20</activetime>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="All">PowerCalps</soundset>
+  </power>
+  <power name="PowerHighlandGames" type="GeneralEffect">
+    <timerrolloverid>606247</timerrolloverid>
+    <displaynameid>606244</displaynameid>
+    <rolloverid>606246</rolloverid>
+	<icon>resources\images\icons\abilities\HighlandGames.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>45</activetime>
+    <effect type="TrainPoints" relativity="BasePercent" amount="0.75">
+      <target type="ProtoUnit">Unit</target>
+    </effect>
+    <effect type="MaximumVelocity" relativity="BasePercent" amount="1.15">
+      <target type="ProtoUnit">Unit</target>
+    </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="All">PowerCalps</soundset>
+  </power>
+  <power name="deBagpiperAura" type="GeneralEffect">
+    <displaynameid>104912</displaynameid>
+    <rolloverid>63758</rolloverid>
+    <icon>resources\images\icons\abilities\passive_gaelic_support.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="deBagpiperFrightenAura" type="GeneralEffect">
+    <displaynameid>41865</displaynameid>
+    <rolloverid>41860</rolloverid>
+    <icon>resources\images\icons\abilities\passive_pipes_death.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="CircusXPGenerationPassive" type="UnitAction">
+    <displaynameid>605203</displaynameid>
+    <rolloverid>606314</rolloverid>
+    <icon>resources\images\icons\fire_pit\CircusXP_on.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  
+</powermods>    

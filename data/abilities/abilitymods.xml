@@ -1,4 +1,4 @@
-<abilities>
+<abilitymods>
   <ypeggicecreamtruck>
     <ability>ypIceCream<rof>240</rof><activetimecooldown>true</activetimecooldown></ability>
   </ypeggicecreamtruck>
@@ -248,6 +248,7 @@
     <ability>PowerHealRussian<tech>DEREVUnlockHeal</tech><civ>Russians</civ><rof>120</rof><activetimecooldown>true</activetimecooldown></ability>
     <ability>PowerBalloon<tech>deEnableBalloonPower</tech><rof>240</rof><activetimecooldown>true</activetimecooldown></ability>
     <ability>PowerBalloonFrench<tech>DEHCShipBalloonsFrench</tech><rof>200</rof><activetimecooldown>true</activetimecooldown></ability>
+    <ability>deRecruitGuardianDanish<tech>DEHCExplorerDanish</tech><rof>90</rof></ability>
     <ability>deUnitHealthRegen<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
   </explorer>
   <xpiroquoiswarchief>
@@ -1357,4 +1358,7 @@
   <romaniancircus>
     <ability>CircusXPGenerationPassive<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
   </romaniancircus>
-</abilities>
+  <danishchurch>
+    <ability>deTriangulation<rof>630</rof><typecountrofbonus unittype="deChurchDanish">60</typecountrofbonus><typecountrofbonus unittype="Outpost">15</typecountrofbonus><typecountrofbonus unittype="deBatteryTower">15</typecountrofbonus><typecountrofbonuscap>0.90</typecountrofbonuscap><tech>DEHCTychosObservatory</tech><castonself>true</castonself><usebigabilitybutton3>true</usebigabilitybutton3><activetimecooldown>true</activetimecooldown></ability>
+  </danishchurch>
+</abilitymods>

@@ -637,9 +637,9 @@
   </protounitcommand>
   <protounitcommand>
     <name>FactoryProduceXP</name>
-    <icon>resources\images\icons\command\generate_fame_off.png</icon>
-    <activeicon>resources\images\icons\command\generate_fame_on.png</activeicon>
-    <disabledicon>resources\images\icons\command\generate_fame_off.png</disabledicon>
+    <icon>resources\images\icons\command\factory_produce_xp_off.png</icon>
+    <activeicon>resources\images\icons\command\factory_produce_xp_on.png</activeicon>
+    <disabledicon>resources\images\icons\command\factory_produce_xp_off.png</disabledicon>
     <rollovertextid>604114</rollovertextid>
     <activerollovertextid>604115</activerollovertextid>
     <command>unitSetTactic("XP")</command>

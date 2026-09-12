@@ -52,6 +52,9 @@
     <maxrange>1.0</maxrange>
     <rate type="AbstractFish">0.4</rate>
     <rate type="AbstractWhale">0.4</rate>
+    <typedminrange type="deFishTrap">3.000000</typedminrange>
+    <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+    <typedanim type="deFishTrap">GatherFish</typedanim>
   </action>
   <action>
     <name stringid="43019">AutoGatherCoinFish</name>
@@ -76,12 +79,16 @@
     <rate type="Food">0.150000</rate>
   </action>
   <action>
-    <name stringid="69147">Build</name>
+    <name>Build</name>
     <type>Build</type>
-    <anim>GatherFish</anim>
-    <active>0</active>
-    <maxrange>0.2</maxrange>
-    <rate type="CalusaFishTrap">2.0</rate>
+    <rate type="deFishTrap">1.0</rate>
+    <rate type="CalusaFishTrap">1.0</rate>
+    <typedanim type="deFishTrap">GatherFish</typedanim>
+    <typedanim type="deFishTrap">CalusaFishTrap</typedanim>
+    <typedminrange type="deFishTrap">3.000000</typedminrange>
+    <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+    <typedminrange type="CalusaFishTrap">3.000000</typedminrange>
+    <typedmaxrange type="CalusaFishTrap">6.000000</typedmaxrange>
   </action>
   <tactic>Normal<speedmodifier>1.0</speedmodifier><action priority="100">BuildingAttack</action><action priority="75">RangedAttack</action><action>Discover</action><action>Gather</action><action>BoatManager</action><action>AutoGatherCoinFish</action><action>AutoGatherFoodWhales</action><action>Build</action><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>1</runaway><autoretarget>1</autoretarget></tactic>
 </tactics>

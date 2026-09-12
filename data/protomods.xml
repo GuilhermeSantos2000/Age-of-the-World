@@ -2367,7 +2367,6 @@
     <train row="0" page="0" column="0">Piroga</train>
     <train row="0" page="0" column="0">ScottishCurrach</train>
 	<train row="0" page="0" column="1">StJohnGalley</train>
-	<train row="0" page="0" column="1">DanishGunboat</train>
 	<train row="0" page="0" column="1">NokaCanoe</train>
 	<train row="0" page="0" column="1">OutriggerCanoe</train>
 	<train row="0" page="0" column="1">Korjaal</train>
@@ -2540,23 +2539,6 @@
 <unit name="FishingBoat">
     <train row="0" page="0" column="0">CalusaFishTrap</train>
     <train row="0" page="0" column="0">ScottishCrannog</train>
-    <protoaction>
-      <name>Build</name>
-      <rate type="CalusaFishTrap">1.000000</rate>
-      <rate type="ScottishCrannog">1.000000</rate>
-    </protoaction>
-</unit>
-<unit name="deFishingBoatAfrican">
-    <protoaction>
-      <name>Build</name>
-      <rate type="CalusaFishTrap">1.000000</rate>
-    </protoaction>
-</unit>
-<unit name="ypFishingBoatAsian">
-    <protoaction>
-      <name>Build</name>
-      <rate type="CalusaFishTrap">1.000000</rate>
-    </protoaction>
 </unit>
 <unit name="Pikeman">
     <flag>CanAutoHeal</flag>
@@ -15619,7 +15601,7 @@
     <animfile>buildings\calusa_fish_trap\calusa_fish_trap.xml</animfile>
     <impacttype>Wood</impacttype>
     <physicsinfo>house</physicsinfo>
-    <placementfile>fishtrap.xml</placementfile>
+    <placementfile>calusafishtrap.xml</placementfile>
     <icon>resources\art\buildings\fishtrap_icon.png</icon>
     <portraiticon>resources\art\buildings\fishtrap_portrait.png</portraiticon>
     <rollovertextid>602410</rollovertextid>
@@ -28556,6 +28538,7 @@
     <unittype>CountsTowardEconomicScore</unittype>
     <unittype>ValidIdleVillager</unittype>
     <unittype>AbstractFishingBoat</unittype>
+    <train row="0" page="0" column="0">deFishTrap</train>
     <flag>TieToWaterSurface</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>DontRotateObstruction</flag>
@@ -28785,6 +28768,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -28887,6 +28873,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -28989,6 +28978,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -29236,6 +29228,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -29304,6 +29299,7 @@
     <unittype>CountsTowardEconomicScore</unittype>
     <unittype>ValidIdleVillager</unittype>
     <unittype>AbstractFishingBoat</unittype>
+    <train row="0" page="0" column="0">deFishTrap</train>
     <flag>TieToWaterSurface</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>DontRotateObstruction</flag>
@@ -34880,6 +34876,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -38540,6 +38539,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -42080,7 +42082,7 @@
     <command page="10" column="7">Delete</command>
     <command page="10" column="1">Stop</command>
     <command page="10" column="0">Garrison</command>
-    <tactics>optstealtharcheraccurate.tactics</tactics>
+    <tactics>archeraccurate.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
       <damage>10.000000</damage>
@@ -53581,6 +53583,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.590000</rate>
       <rate type="AbstractWhale">0.400000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -55848,6 +55853,7 @@
     <unittype>CountsTowardEconomicScore</unittype>
     <unittype>ValidIdleVillager</unittype>
     <unittype>AbstractFishingBoat</unittype>
+    <train row="0" page="0" column="0">deFishTrap</train>
     <flag>TieToWaterSurface</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>DontRotateObstruction</flag>
@@ -56006,6 +56012,9 @@
       <name>Gather</name>
       <rate type="AbstractWhale">0.500000</rate>
       <rate type="AbstractFish">0.670000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -62702,6 +62711,7 @@
     <sharedbuildlimitunittypes>
       <unittype>PirogaAttack</unittype>
     </sharedbuildlimitunittypes>
+    <train row="0" page="0" column="0">deFishTrap</train>
     <flag>TieToWaterSurface</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>DontRotateObstruction</flag>
@@ -62983,6 +62993,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -64564,6 +64577,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.450000</rate>
       <rate type="AbstractWhale">0.30000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -67110,7 +67126,8 @@
     </protoaction>
     <protoaction>
       <name>Build</name>
-      <rate type="ScottishBurgh">1.000000</rate>
+      <rate type="deFishTrap">1.000000</rate>
+      <rate type="ScottishCurrach">1.000000</rate>
     </protoaction>
   </unit>
   <unit id="6820" name="ScottishClansman">
