@@ -12,6 +12,7 @@
     <string _locid="104878">Las técnicas de cordones estadounidenses mejoran los puntos de resistencia de las canoas de guerra, las canoas tláloc, las balsas chincha, las piraguas y las canoas petate.</string>
     <string _locid="104880">Mejora el daño y los puntos de resistencia de las canoas de guerra, canoas tláloc, balsas chincha, piraguas y canoas petate.</string>
 	<string _locid="23402">El ganado engorda más rápido cuando se asigna a edificios de ganado.</string>
+	<string _locid="130744">Aumenta los puntos de resistencia y la generación de experiencia de las iglesias de madera. Permite la habilidad "triangulación", que revela temporalmente la posición de todos los puntos de entrega de las metrópolis enemigas.</string>
 	
 	<string _locid="103122">Desbloquea mejoras fulani únicas en tu universidad u oja.</string>
 	<string _locid="103193">Desbloquea mejoras nativas yoruba en tu universidad u oja.</string>
@@ -133,6 +134,8 @@
     <string _locid="26061" symbol="cStringCivRolloverSpanish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos envíos llegan más rápido.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nPiquero (tercios), rodelero (espadachines), lancero (garrochistas)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPerro de guerra, misionero, rodelero, lancero\n\nEspaña, una de las mayores potencias colonizadoras de América del Norte y del Sur, fue conocida por haber amasado grandes fortunas gracias a las colonias durante el siglo XVII. Si bien España se centró principalmente en Sudamérica, los acontecimientos en Europa a menudo la involucraron en los asuntos de otras naciones colonizadoras.</string>
     <string _locid="91501" symbol="cStringCivRolloverSwedish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos torps recolectan recursos cercanos. Los mercenarios jaeger y jinetes negros siempre pueden reclutarse en la taberna. Los envíos de mercenarios son más baratos y llegan más rápido. Hay mejoras avanzadas disponibles en el arsenal.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nPiquero (dalkarl) y hakkapelita (trabante)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCarolino, cañón de cuero, y hakkapelita\n\nEl Imperio sueco se convirtió en uno de los más grandes de Europa gracias a la innovación en tácticas militares y logística. Su artillería y sus cargas de caballería dominaron los campos de batalla, especialmente durante la Guerra de los Treinta Años. A pesar de tener una población relativamente pequeña, los suecos desplegaron algunos de los ejércitos más grandes de Europa, en parte gracias al reclutamiento de mercenarios.</string>
     <string _locid="110001" symbol="cStringCivRolloverAmericans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; angloparlante\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nSe pueden convocar repetidamente tropas desde los centros urbanos y los puestos de avanzada. Desbloquea dos cartas de fábrica en la Era Industrial.\n&lt;color=1.0, 1.0, 0.0&gt;Bono cultural:&lt;/color&gt;\nComienza con un general que puede plantar una bandera inspiradora y construir fuertes en lugar de centros urbanos. Avanza de Edad eligiendo un Estado Federal que desbloquea dos poderosas cartas únicas. Tiene acceso a salones, sloops, barcos de vapor y forajidos únicos.n&lt;color=1.0, 1.0, 0.0&gt;National guard units:&lt;/color&gt;\nState Militia (Volunteer)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nPionero, caballería con carabina, milicia estatal, regular, sharpshooter y cañón gatling\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nSe puede construir una casa de reuniones y un capitolio estatal donde se puedan entrenar carros de construcción o investigar mejoras únicas.\n\nLa "tierra de las oportunidades" brindó un mundo nuevo a personas de muchas naciones, creando el famoso crisol de culturas. Desde milicias expertas en tácticas de escaramuza y puntería hasta un ejército profesional, los Estados Unidos de América aseguraron su independencia y su impresionante camino hacia la prosperidad.</string>
+	<string _locid="130100" symbol="cStringCivRolloverDanish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLas edades son más baratas, pero no puede haber revueltas. Comienza con una aduana que contiene todos las cajones de recursos y genera ingresos por los envíos de otros jugadores.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nTodas las unidades militares de tierra.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nSnaphane, espingol, carro de bueyes y barco de cañón.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLa aduana obtiene recursos de los envíos enemigos. La iglesia de madera entrena mercenarios escandinavos únicos. La casa de vigilancia entrena snaphanes.\n\nEn su apogeo, el Imperio danés ostentó el dominio marítimo y el control territorial, moldeando la política regional y el comercio en el norte de Europa. A través de adquisiciones estratégicas e iniciativas coloniales en Groenlandia, Islandia, India y el Caribe, Dinamarca-Noruega reforzó su prosperidad y aumentó su importancia en los asuntos europeos.</string>
+    <string _locid="130101" symbol="cStringCivRolloverPolish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLos edificios cuestan menos y se construyen más rápido, pero son más débiles. Comienza con un hetman, un héroe de caballería que puede construir el sejm, un edificio que produce recursos según la población de colonos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nArquero de caballería (pancerny), piechur (tirador kurpie), piquero (guadañero), y vasallo (vanguardia).\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nHetman, húsar alado, vasallo, piechur.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLos folwarks pueden crear unidades militares y también reemplazar molinos y corrales. El sejm combina un capitolio temprano y una fábrica.\n\nLa Mancomunidad de Polonia-Lituania fue uno de los mayores estados territoriales de la Europa del siglo XVII, extendiéndose desde el mar Báltico hasta el mar Negro. Fue un estado multinacional de gran diversidad étnica, conocido por su singular sistema político, su producción agrícola y su temible caballería, especialmente los húsares alados. A través de sus vínculos con el Ducado de Curlandia, la Mancomunidad incluso participó en pequeñas iniciativas coloniales en el Caribe. La incapacidad de la Mancomunidad para adaptarse y modernizarse, junto con varias invasiones de potencias vecinas, acabó provocando su disolución en 1795.</string>
 	
 	<!--Vanilla vs. Age of the World-->
 	
@@ -2325,7 +2328,7 @@
 		<string _locid="601627">2 umiaks</string>
 		<string _locid="601628">3 umiaks</string>
 		<string _locid="601629">5 umiacos</string>
-		<string _locid="601630">Carnicería de cadáveres sin desperdicio</string>
+		<string _locid="601630">Carneado sin desperdicio</string>
 		<string _locid="601631">Aumenta la tasa de recolección de los animales cazados y su rendimiento.</string>
 		<string _locid="601632">Pesca sostenible</string>
 		<string _locid="601633">Las prácticas de pesca inuit aumentan las tasas de recolección de los hoyos de pesca en hielo, los peces y la producción de peces.</string>
@@ -4299,15 +4302,15 @@
         <string _locid="603609">Festival de Ođđajagemánnu</string>
         <string _locid="603610">Los sámi envían 30 boazovázzis para vigilar (y celebrar) el festival Ođđajagemánnu.</string>
         <string _locid="603611">Saunas</string>
-        <string _locid="603612">Las saunas finlandesas tradicionales están instaladas en los alojamientos de mercenarios y en los centros urbanos, lo que permite que tus unidades se curen cuando están cerca de ellos, especialmente en los centros urbanos.</string>
+        <string _locid="603612">Los saunas fineses tradicionales están instaladas en los alojamientos de mercenarios y en los centros urbanos, lo que permite que tus unidades se curen cuando están cerca de ellos, especialmente en los centros urbanos.</string>
         <string _locid="603613">Comerciantes tártaros de Mishar</string>
         <string _locid="603614">Envía 8 arqueros tártaros.</string>
         <string _locid="603615">Tratado de Nystad</string>
-        <string _locid="603616">Proporciona a tu iglesia mejoras finlandesas únicas.</string>
+        <string _locid="603616">Proporciona a tu iglesia mejoras finesas únicas.</string>
         <string _locid="603617">Tajada del propietario</string>
         <string _locid="603618">Los alojamientos de mercenarios ahora producen un goteo pequeño de oro, pero también son un poco más caros.</string>
-		<string _locid="603619">Björneborg hakkapeliitta</string>
-		<string _locid="603620">Björneborg hakkapeliitta imperial</string>
+		<string _locid="603619">Hakkapeliitta de Björneborg</string>
+		<string _locid="603620">Hakkapeliitta de Björneborg imperial</string>
 		<string _locid="603621">Aumenta el ataque y los puntos de resistencia del hackapell finlandés.</string>
 		<string _locid="603622">Aumenta el ataque y los puntos de resistencia del hackapell finlandés considerablemente.</string>
 		<string _locid="603624">Piqueros de Lifgardet</string>
@@ -6013,7 +6016,7 @@
                 <string _locid="605334">Este agbo-ile oko está produciendo alimentos.</string>
                 <string _locid="605335">Configura este agbo-ile oko para producir madera.</string>
                 <string _locid="605336">Este agbo-ile oko está produciendo madera.</string>
-                <string _locid="605337">Adzes</string>
+                <string _locid="605337">Azuelas</string>
                 <string _locid="605338">Tallas de máscara de gelede y tambor omele</string>
                 <string _locid="605339">Guantes sagrados òrìṣà</string>
                 <string _locid="605340">Los aldeanos recolectan madera más rápido de los agbo-ile okos.</string>
@@ -7255,15 +7258,12 @@
         <string _locid="606576">3 maloneros charrúa</string>
         <string _locid="606577">4 maloneros charrúa</string>
         <string _locid="606578">6 maloneros charrúa</string>
+		<string _locid="606579">Medio oriente</string>
+		<string _locid="606580" symbol="cStringCivNamePersians">Persas</string>
+		<string _locid="606581" symbol="cStringCivRolloverPersians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; Medio oriente\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nCan train Roma Peasants, villagers that don't cost population, from Vardos. Roma Peasant build limit increases with each shipment, and Vardo, Painted Monastery and Fortareata build limit increases each age.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nCrossbowman (Ciohodari), Skirmisher (Dorobant), Cavalry Archer (Wallachian Horse Archer), Dragoon (Roșior Dragoon)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nVoivode, Roma Peasant, Trained Bear, Vardo, Lefegii, Vanator, Boyar, Mule Artillery.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCarpathian Pasture, Painted Monastery, Travelling Circus, Fortareata.\n\nStanding at the crossroads of East and West, the Kingdom of Romania traces its legacy to the principality of Wallachia, where Vlad III "the Impaler" fiercely resisted Ottoman expansion. Guarding Europe's southeastern frontier, Romanian rulers defended Christendom through relentless warfare, diplomacy, and the fortified passes of the Carpathians.</string>
+        <string _locid="606582">Isfahan</string>
 	
-    <string _locid="41865" symbol="cStringdeBagpiperFrighten">Tubos de la muerte</string>	
-    <string _locid="130916">Corte Claymore</string>
-    <string _locid="130917">Habilidad cargada: Un poderoso corte con la espada que inflige daño en área.</string>
-    <string _locid="130619">Gaitero</string>
-    <string _locid="130638">Músico de las tierras altas cuyas melodías tradicionales aumentan los puntos de resistencia de la infantería cercana y disminuyen el daño infligido por la infantería enemiga próxima.</string>
-    <string _locid="130606">Gaitero veterano</string>
-    <string _locid="130610">Gaitero vigía</string>
-    <string _locid="130614">Gaitero imperial</string>
+
 		
 			<!--INNIGOP'S VANILLA FIXES-->		
 		
@@ -7361,7 +7361,7 @@
          <string _locid="104606">Restaura tu baraja original y te hace avanzar a la Edad de las Fortalezas. \n\nGuarda cartas federales.</string>
 		<string _locid="104914">Envía dragones poderosos.</string>
 	    <string _locid="126775">Un ejército de dragones de contracarga rusos (dragones) y culebrinas.\n9 dragones de contracarga: caballería a distancia, eficaz contra caballería.\n3 culebrinas: artillería ligera, eficaz contra artillería.</string>
-        <string _locid="126847">Permite que los dragones de contracarga rusos (dragones mejorados) y los jaegers de contracarga(infantería tipo schiavone) se creen en establos y cuarteles o blocaos, respectivamente.</string>
+        <string _locid="126847">Permite que los dragones de contracarga rusos (dragones mejorados) y los jaegers de contracarga (infantería tipo schiavone) se creen en establos y cuarteles o blocaos, respectivamente.</string>
 	    <string _locid="126848">Dragón de contracarga</string>
 		<string _locid="126849">CAB Dragón de contracarga</string>
 		<string _locid="126850">Jaeger de contracarga</string>
@@ -7443,6 +7443,7 @@
 		<string _locid="200149">Mejora enormemente el tiempo de entrenamiento de ballesteros y piqueros. Investiga sus mejoras de vigía. Los ballesteros se convierten en fusileros de ordenanza que son más baratos y más fuertes contra la infantería pesada.</string>
 		<string _locid="101343">Jinete con jabalina campeón</string>
 		<string _locid="62063">Cipayo fanático</string>
+		<string _locid="122459">Húsar alado vigía</string>
 		
 </Language>
 </StringTable>
