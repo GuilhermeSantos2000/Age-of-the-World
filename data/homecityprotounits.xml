@@ -887,6 +887,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>aztec\aztec_homecity_explorer_camera.cam</camera>
     <widescreencamera>aztec\aztec_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -1301,6 +1303,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>china/china_homecity_explorer_camera.cam</camera>
     <widescreencamera>china/china_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -1467,6 +1471,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>inca\inca_homecity_explorer_camera.cam</camera>
     <widescreencamera>inca\inca_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -1690,6 +1696,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>american\american_homecity_explorer_camera.cam</camera>
     <widescreencamera>american\american_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -1708,7 +1716,7 @@
   </protounit>
   <protounit>
     <name>AEEthiopianManRich</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\ethiopia_male_high_villager.xml</visual>
     <script>citizen</script>
     <mincount>3</mincount>
@@ -1719,7 +1727,7 @@
   </protounit>
   <protounit>
     <name>AEEthiopianMan01</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\ethiopia_male_middle_villager.xml</visual>
     <script>citizen</script>
     <mincount>3</mincount>
@@ -1730,7 +1738,7 @@
   </protounit>
   <protounit>
     <name>AEEthiopianMan02</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\ethiopia_male_lower_villager.xml</visual>
     <script>citizen</script>
     <mincount>3</mincount>
@@ -1741,7 +1749,7 @@
   </protounit>
   <protounit>
     <name>AEOromoMale</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\oromo_male_villager.xml</visual>
     <script>citizen</script>
     <mincount>3</mincount>
@@ -1752,7 +1760,7 @@
   </protounit>
   <protounit>
     <name>AEOromoFemale</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\oromo_female_villager.xml</visual>
     <script>citizen</script>
     <mincount>3</mincount>
@@ -1762,19 +1770,8 @@
     <minturnangle>45.0</minturnangle>
   </protounit>
   <protounit>
-    <name>AETimkatPriest</name>
-    <culturegroup>AfricaEast</culturegroup>
-    <visual>homecity\homecity_units\african_villager\timkat_male_priest.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>6</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
     <name>AEPeasantChildFemale</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\peasant_class_child_female\peasant_class_child_female_az.xml</visual>
     <script>citizen</script>
     <mincount>3</mincount>
@@ -1785,7 +1782,7 @@
   </protounit>
   <protounit>
     <name>AESomaliMan</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\somali_male_villager.xml</visual>
     <script>citizen</script>
     <mincount>3</mincount>
@@ -1796,7 +1793,7 @@
   </protounit>
   <protounit>
     <name>AESomaliWoman</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\somali_female_villager.xml</visual>
     <script>citizen</script>
     <mincount>3</mincount>
@@ -1807,7 +1804,7 @@
   </protounit>
   <protounit>
     <name>AESudaneseMan</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\sudanese_male_villager.xml</visual>
     <script>citizen</script>
     <mincount>2</mincount>
@@ -1818,11 +1815,55 @@
   </protounit>
   <protounit>
     <name>AESudaneseWoman</name>
-    <culturegroup>AfricaEast</culturegroup>
+    <culturegroup>AfricansGeneric</culturegroup>
     <visual>homecity\homecity_units\african_villager\sudanese_female_villager.xml</visual>
     <script>citizen</script>
     <mincount>2</mincount>
     <maxcount>4</maxcount>
+    <maxwalkvelocity>2.0</maxwalkvelocity>
+    <turnrate>360.0</turnrate>
+    <minturnangle>45.0</minturnangle>
+  </protounit>
+  <protounit>
+    <name>AELevySpearman</name>
+    <culturegroup>AfricansGeneric</culturegroup>
+    <visual>homecity\homecity_units\african_military\hc_levy_spearman.xml</visual>
+    <script>citizen</script>
+    <mincount>3</mincount>
+    <maxcount>5</maxcount>
+    <maxwalkvelocity>2.2</maxwalkvelocity>
+    <turnrate>360.0</turnrate>
+    <minturnangle>45.0</minturnangle>
+  </protounit>
+  <protounit>
+    <name>AELevyGunner</name>
+    <culturegroup>AfricansGeneric</culturegroup>
+    <visual>homecity\homecity_units\african_military\hc_levy_gunner.xml</visual>
+    <script>citizen</script>
+    <mincount>1</mincount>
+    <maxcount>3</maxcount>
+    <maxwalkvelocity>2.2</maxwalkvelocity>
+    <turnrate>360.0</turnrate>
+    <minturnangle>45.0</minturnangle>
+  </protounit>
+  <protounit>
+    <name>AELevyArcher</name>
+    <culturegroup>AfricansGeneric</culturegroup>
+    <visual>homecity\homecity_units\african_military\hc_levy_archer.xml</visual>
+    <script>citizen</script>
+    <mincount>1</mincount>
+    <maxcount>3</maxcount>
+    <maxwalkvelocity>2.2</maxwalkvelocity>
+    <turnrate>360.0</turnrate>
+    <minturnangle>45.0</minturnangle>
+  </protounit>
+  <protounit>
+    <name>AETimkatPriest</name>
+    <culturegroup>AfricaEast</culturegroup>
+    <visual>homecity\homecity_units\african_villager\timkat_male_priest.xml</visual>
+    <script>citizen</script>
+    <mincount>3</mincount>
+    <maxcount>6</maxcount>
     <maxwalkvelocity>2.0</maxwalkvelocity>
     <turnrate>360.0</turnrate>
     <minturnangle>45.0</minturnangle>
@@ -1839,37 +1880,14 @@
     <minturnangle>45.0</minturnangle>
   </protounit>
   <protounit>
-    <name>AELevySpearman</name>
+    <name>EthTimkatFestival</name>
     <culturegroup>AfricaEast</culturegroup>
-    <visual>homecity\homecity_units\african_military\hc_levy_spearman.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.2</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AELevyGunner</name>
-    <culturegroup>AfricaEast</culturegroup>
-    <visual>homecity\homecity_units\african_military\hc_levy_gunner.xml</visual>
-    <script>citizen</script>
+    <visual>homecity/ethiopia/ethiopia_timkat.xml</visual>
     <mincount>1</mincount>
-    <maxcount>3</maxcount>
-    <maxwalkvelocity>2.2</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AELevyArcher</name>
-    <culturegroup>AfricaEast</culturegroup>
-    <visual>homecity\homecity_units\african_military\hc_levy_archer.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>3</maxcount>
-    <maxwalkvelocity>2.2</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
+    <bone>bone_harbour</bone>
+    <maxcount>1</maxcount>
+    <locked>
+    </locked>
   </protounit>
   <protounit>
     <name>EthExplorer</name>
@@ -1879,151 +1897,10 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>ethiopia\ethiopia_explorer_camera.cam</camera>
     <widescreencamera>ethiopia\ethiopia_explorer_widescreencamera.cam</widescreencamera>
-  </protounit>
-  <protounit>
-    <name>AEEthiopianManRich</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\ethiopia_male_high_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AEEthiopianMan01</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\ethiopia_male_middle_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AEEthiopianMan02</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\ethiopia_male_lower_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AEOromoMale</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\oromo_male_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AEOromoFemale</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\oromo_female_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AEPeasantChildFemale</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\peasant_class_child_female\peasant_class_child_female_az.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>8</maxcount>
-    <maxwalkvelocity>1.4</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AESomaliMan</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\somali_male_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AESomaliWoman</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\somali_female_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AESudaneseMan</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\sudanese_male_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>2</mincount>
-    <maxcount>4</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AESudaneseWoman</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_villager\sudanese_female_villager.xml</visual>
-    <script>citizen</script>
-    <mincount>2</mincount>
-    <maxcount>4</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AELevySpearman</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_military\hc_levy_spearman.xml</visual>
-    <script>citizen</script>
-    <mincount>3</mincount>
-    <maxcount>5</maxcount>
-    <maxwalkvelocity>2.2</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AELevyGunner</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_military\hc_levy_gunner.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>3</maxcount>
-    <maxwalkvelocity>2.2</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>AELevyArcher</name>
-    <culturegroup>AfricansGeneric</culturegroup>
-    <visual>homecity\homecity_units\african_military\hc_levy_archer.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>3</maxcount>
-    <maxwalkvelocity>2.2</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
   </protounit>
   <protounit>
     <name>HausaSangaCow</name>
@@ -2399,140 +2276,10 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>hausa\hausa_explorer_camera.cam</camera>
     <widescreencamera>hausa\hausa_explorer_widescreencamera.cam</widescreencamera>
-  </protounit>
-  <protounit>
-    <name>PeasantMale01MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_low_01_male.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>2</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>PeasantFemale01MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_low_01_female.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>2</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>PeasantMale02MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_low_02_male.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>2</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>PeasantFemale02MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_low_02_female.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>2</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>MiddleClassMale01MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_middle_01_male.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>2</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>MiddleClassFemale01MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_middle_01_female.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>2</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>MiddleClassMale02MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_middle_02_male.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>2</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>MiddleClassFemale02MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_middle_02_female.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>2</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>UpperClassMale01MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_high_01_male.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>1</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>UpperClassFemale01MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_high_01_female.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>1</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>UpperClassMale02MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_high_02_male.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>1</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
-  </protounit>
-  <protounit>
-    <name>UpperClassFemale02MX</name>
-    <culturegroup>LatinAmerica</culturegroup>
-    <visual>homecity\homecity_units\mexican_villager\mexican_hc_villager_high_02_female.xml</visual>
-    <script>citizen</script>
-    <mincount>1</mincount>
-    <maxcount>1</maxcount>
-    <maxwalkvelocity>2.0</maxwalkvelocity>
-    <turnrate>360.0</turnrate>
-    <minturnangle>45.0</minturnangle>
   </protounit>
   <protounit>
     <name>PeasantMale01MX</name>
@@ -2706,6 +2453,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>mexico\mexico_homecity_explorer_camera.cam</camera>
     <widescreencamera>mexico\mexico_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -2717,6 +2466,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>british\british_homecity_dock_camera.cam</camera>
     <widescreencamera>british\british_homecity_dock_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -2728,6 +2479,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>spanish\spanish_homecity_explorer_camera.cam</camera>
     <widescreencamera>spanish\spanish_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -2739,6 +2492,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>italy\italy_homecity_explorer_camera.cam</camera>
     <widescreencamera>italy\italy_homecity_explorer_camera_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -2750,6 +2505,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>malta\malta_homecity_explorer_camera.cam</camera>
     <widescreencamera>malta\malta_homecity_explorer_camera_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -2942,6 +2699,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>sioux\sioux_homecity_explorer_camera.cam</camera>
     <widescreencamera>sioux\sioux_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3013,12 +2772,14 @@
   </protounit>
   <protounit>
     <name>xpIroquoisWarChief</name>
-    <culturegroup>Iroquois</culturegroup>
+    <culturegroup>IroquoisNotCampaign</culturegroup>
     <visual>units\natives\iroquois\war_chief\war_chief.xml</visual>
     <bone>bone_explorer_special</bone>
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>iroquois\iroquois_homecity_explorer_camera.cam</camera>
     <widescreencamera>iroquois\iroquois_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3030,6 +2791,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>dutch\dutch_homecity_explorer_camera.cam</camera>
     <widescreencamera>dutch\dutch_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3041,6 +2804,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>french\french_homecity_explorer_camera.cam</camera>
     <widescreencamera>french\french_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3052,6 +2817,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>german\german_homecity_explorer_camera.cam</camera>
     <widescreencamera>german\german_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3063,6 +2830,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>india\india_homecity_explorer_camera.cam</camera>
     <widescreencamera>india\india_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3078,6 +2847,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>japan\japan_homecity_explorer_camera.cam</camera>
     <widescreencamera>japan\japan_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3093,6 +2864,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>ottoman\ottoman_homecity_explorer_camera.cam</camera>
     <widescreencamera>ottoman\ottoman_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3104,6 +2877,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>portuguese\portuguese_homecity_explorer_camera.cam</camera>
     <widescreencamera>portuguese\portuguese_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3115,6 +2890,8 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>russian\russian_homecity_explorer_camera.cam</camera>
     <widescreencamera>russian\russian_homecity_explorer_widescreencamera.cam</widescreencamera>
   </protounit>
@@ -3126,8 +2903,75 @@
     <script>explorer</script>
     <selectable>
     </selectable>
+    <explorer>
+    </explorer>
     <camera>swedish\swedish_homecity_explorer_camera.cam</camera>
     <widescreencamera>swedish\swedish_homecity_explorer_widescreencamera.cam</widescreencamera>
+  </protounit>
+  <protounit>
+    <name>ExplorerDEHetmanPolish</name>
+    <civilization>DEPolish</civilization>
+    <visual>units\hetman\hetman_horse.xml</visual>
+    <bone>bone_explorer_special</bone>
+    <script>hetman</script>
+    <selectable>
+    </selectable>
+    <explorer>
+    </explorer>
+    <camera>polish\polish_homecity_explorer_camera.cam</camera>
+    <widescreencamera>polish\polish_homecity_explorer_widescreencamera.cam</widescreencamera>
+  </protounit>
+  <protounit>
+    <name>ExplorerDEDanish</name>
+    <civilization>DEDanish</civilization>
+    <visual>units/explorers/explorer.xml</visual>
+    <bone>bone_explorer_special</bone>
+    <script>explorer</script>
+    <selectable>
+    </selectable>
+    <explorer>
+    </explorer>
+    <camera>danish\danish_homecity_explorer_camera.cam</camera>
+    <widescreencamera>danish\danish_homecity_explorer_widescreencamera.cam</widescreencamera>
+  </protounit>
+  <protounit>
+    <name>BrownCat</name>
+    <culturegroup>Europeans</culturegroup>
+    <visual>units\animals\cat\catbrown.xml</visual>
+    <script>cat</script>
+    <mincount>1</mincount>
+    <maxcount>2</maxcount>
+    <locked>
+    </locked>
+    <maxwalkvelocity>1.3</maxwalkvelocity>
+    <turnrate>360.0</turnrate>
+    <minturnangle>22.5</minturnangle>
+  </protounit>
+  <protounit>
+    <name>BlackCat</name>
+    <culturegroup>Europeans</culturegroup>
+    <visual>units\animals\cat\catblack.xml</visual>
+    <script>cat</script>
+    <mincount>1</mincount>
+    <maxcount>2</maxcount>
+    <locked>
+    </locked>
+    <maxwalkvelocity>1.3</maxwalkvelocity>
+    <turnrate>360.0</turnrate>
+    <minturnangle>22.5</minturnangle>
+  </protounit>
+  <protounit>
+    <name>Lighter</name>
+    <culturegroup>Europeans</culturegroup>
+    <visual>homecity\homecity_units\lighter\lighter.xml</visual>
+    <script>lighter</script>
+    <mincount>1</mincount>
+    <maxcount>3</maxcount>
+    <locked>
+    </locked>
+    <maxwalkvelocity>2.0</maxwalkvelocity>
+    <turnrate>360.0</turnrate>
+    <minturnangle>45.0</minturnangle>
   </protounit>
   <protounit>
     <name>CalusaFemaleVillager</name>

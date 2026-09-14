@@ -1,11 +1,15 @@
 <protounitsounddef>
-  <protounit name="Pig">
+  <protounit name="TupideGuardianArcticFox">
     <soundtype name="Select">
-      <soundset name="Pig_Selection">
+      <soundset name="DogSelect">
+      </soundset>
+    </soundtype>
+    <soundtype name="Grunt">
+      <soundset name="DogGrunt">
       </soundset>
     </soundtype>
     <soundtype name="Death">
-      <soundset name="Pig_Death">
+      <soundset name="DogDie">
       </soundset>
     </soundtype>
     <soundtype name="Creation">
@@ -13,7 +17,7 @@
       </soundset>
     </soundtype>
     <soundtype name="Acknowledge">
-      <soundset name="Pig_Move">
+      <soundset name="DogAcknowledge">
       </soundset>
     </soundtype>
   </protounit>

@@ -18872,28 +18872,28 @@
 	  <effect type="Data" amount="50.00" subtype="Cost" resource="Wood" relativity="Assign">
         <target type="ProtoUnit">AnimalGuardian</target>
       </effect>
-	  <effect type="Data" amount="20.00" subtype="Cost" resource="Food" relativity="Assign">
+	  <effect type="Data" amount="20.00" subtype="Cost" resource="Food" relativity="Absolute">
         <target type="ProtoUnit">TupiypRhino</target>
       </effect>
-	  <effect type="Data" amount="20.00" subtype="Cost" resource="Wood" relativity="Assign">
+	  <effect type="Data" amount="20.00" subtype="Cost" resource="Wood" relativity="Absolute">
         <target type="ProtoUnit">TupiypRhino</target>
       </effect>
-	  <effect type="Data" amount="20.00" subtype="Cost" resource="Food" relativity="Assign">
+	  <effect type="Data" amount="20.00" subtype="Cost" resource="Food" relativity="Absolute">
         <target type="ProtoUnit">TupiypLion</target>
       </effect>
-	  <effect type="Data" amount="20.00" subtype="Cost" resource="Wood" relativity="Assign">
+	  <effect type="Data" amount="20.00" subtype="Cost" resource="Wood" relativity="Absolute">
         <target type="ProtoUnit">TupiypLion</target>
       </effect>
-	  <effect type="Data" amount="20.00" subtype="Cost" resource="Food" relativity="Assign">
+	  <effect type="Data" amount="20.00" subtype="Cost" resource="Food" relativity="Absolute">
         <target type="ProtoUnit">TupideHippopotamus</target>
       </effect>
-	  <effect type="Data" amount="20.00" subtype="Cost" resource="Wood" relativity="Assign">
+	  <effect type="Data" amount="20.00" subtype="Cost" resource="Wood" relativity="Absolute">
         <target type="ProtoUnit">TupideHippopotamus</target>
       </effect>
-	  <effect type="Data" amount="50.00" subtype="Cost" resource="Food" relativity="Assign">
+	  <effect type="Data" amount="50.00" subtype="Cost" resource="Food" relativity="Absolute">
         <target type="ProtoUnit">TupideElephantGuardian</target>
       </effect>
-	  <effect type="Data" amount="50.00" subtype="Cost" resource="Wood" relativity="Assign">
+	  <effect type="Data" amount="50.00" subtype="Cost" resource="Wood" relativity="Absolute">
         <target type="ProtoUnit">TupideElephantGuardian</target>
       </effect>
 	  <effect type="SetName" proto="TupiGrizzlyBear" culture="none" newrollover="602185" newshortrollover="602186">
@@ -18966,6 +18966,8 @@
       </effect>
 	  <effect type="SetName" proto="TupideGuardianBeast" culture="none" newrollover="602185" newshortrollover="602186">
       </effect>
+	  <effect type="SetName" proto="TupideGuardianArcticFox" culture="none" newrollover="602185" newshortrollover="602186">
+      </effect>
 	  <effect type="TechStatus" status="obtainable">GrizzlyBearUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">PolarBearUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">BlackBearUnlockShadow</effect>
@@ -19000,7 +19002,8 @@
 	  <effect type="TechStatus" status="obtainable">deGuardianBoarUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">deGuardianWildDogBearUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">deGuardianBeastOfGevaudanUnlockShadow</effect>
-	  <effect type="TechStatus" status="obtainable">deGuardianBeastUnlockShadow</effect>	  
+	  <effect type="TechStatus" status="obtainable">deGuardianBeastUnlockShadow</effect>
+	  <effect type="TechStatus" status="obtainable">deGuardianArcticFoxShadow</effect>
 	  <effect type="TechStatus" status="obtainable">CowUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">GoatUnlockShadow</effect>
 	  <effect type="TechStatus" status="obtainable">LlamaUnlockShadow</effect>
@@ -39645,6 +39648,47 @@
       <effect type="TechStatus" status="obtainable">ScandinaviaMerenariesShadow3</effect>
     </effects>
   </tech>
+  <tech name="TupiArcticAnimalsShadow" type="Normal">
+    <dbid>801505</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>OBTAINABLE</status>
+    <flag>SHADOW</flag>
+    <prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <techstatus status="Active">deMapArctic</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="SetName" proto="TupiWolf" culture="none" newname="124277">
+      </effect>
+      <effect type="SetName" proto="TupideGuardianBeast" culture="none" newname="41863">
+      </effect>
+      <effect type="SetName" proto="TupideGuardianBeastOfGevaudan" culture="none" newname="124279">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="TupideGuardianBeast" relativity="Absolute">
+        <target type="ProtoUnit">deIconArcticBeast</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="TupiWolf" relativity="Absolute">
+        <target type="ProtoUnit">WhiteWolf</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="TupideGuardianBeastOfGevaudan" relativity="Absolute">
+        <target type="ProtoUnit">deIconArcticBeast</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">TupiWolf</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">TupiWolf</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="TupideGuardianBeast" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="TupideGuardianBeastOfGevaudan" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
   <tech name="TribalInuitChief2" type="Normal">
     <dbid>3000000</dbid>
     <displaynameid>45132</displaynameid>
@@ -57610,7 +57654,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\Infinite_Pigs.png</icon>
+    <icon>resources\images\icons\techs\infinite_pig.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="Pig" relativity="Absolute">
@@ -57625,7 +57669,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\pig_icon.png</icon>
+    <icon>resources\art\units\animals\pig\pig_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="Pig" relativity="Absolute">
@@ -57640,7 +57684,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\pig_icon.png</icon>
+    <icon>resources\art\units\animals\pig\pig_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="Pig" relativity="Absolute">
@@ -81378,10 +81422,10 @@
     <rollovertextid>606228</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
-      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">AbstractRifleman</target>
       </effect>
-      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">AbstractMusketeer</target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
@@ -81403,10 +81447,10 @@
       <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">AbstractMusketeer</target>
       </effect>
-      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">AbstractRifleman</target>
       </effect>
-      <effect type="Data" amount="1.15" subtype="Damage" relativity="BasePercent">
+      <effect type="Data" amount="1.15" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">AbstractMusketeer</target>
       </effect>
       <effect type="TextOutputTechName">110130</effect>
@@ -86545,6 +86589,22 @@
     <effects>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CarpathianSheep</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="deGuardianArcticFoxShadow" type="Normal">
+    <dbid>901048</dbid>
+	<researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+	<prereqs>
+      <techstatus status="Active">Age0Tupi</techstatus>
+      <typecount unit="deGuardianArcticFox" count="1" operator="gte" state="aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">TupideGuardianArcticFox</target>
       </effect>
     </effects>
   </tech>

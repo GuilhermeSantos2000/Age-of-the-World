@@ -4397,7 +4397,7 @@
     <command page="10" column="1">Stop</command>
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
-    <tactics>coureur.tactics</tactics>
+    <tactics>crewmate.tactics</tactics>
     <protoaction>
       <name>Build</name>
       <rate type="Building">1.200000</rate>
@@ -7607,6 +7607,77 @@
       <damage>14.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
+    </protoaction>
+  </unit>
+  <unit id="8035" name="TupideGuardianArcticFox">
+    <dbid>12035</dbid>
+    <displaynameid>124275</displaynameid>
+    <obstructionradiusx>0.6400</obstructionradiusx>
+    <obstructionradiusz>0.6400</obstructionradiusz>
+    <idletimeout>5.0000</idletimeout>
+    <formationcategory>Body</formationcategory>
+    <maxvelocity>7.5000</maxvelocity>
+    <maxrunvelocity>9.5000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <wanderdistance>3</wanderdistance>
+    <animfile>units\animals\ethiopian_wolf\arctic_fox.xml</animfile>
+    <impacttype>Animal</impacttype>
+    <icon>resources\art\units\animals\ethiopian_wolf\arctic_fox_portrait.png</icon>
+    <portraiticon>resources\art\units\animals\ethiopian_wolf\arctic_fox_portrait.png</portraiticon>
+    <rollovertextid>28232</rollovertextid>
+    <shortrollovertextid>28231</shortrollovertextid>
+    <initialhitpoints>80.0000</initialhitpoints>
+    <maxhitpoints>80.0000</maxhitpoints>
+    <los>9.0000</los>
+    <unitaitype>Predator</unitaitype>
+    <initialunitaistance>Defensive</initialunitaistance>
+    <bounty resourcetype="XP">5.0000</bounty>
+    <bounty resourcetype="Gold">5.0000</bounty>
+	<sharedbuildlimitunittypes>
+      <unittype>deGuardianArcticFox</unittype>
+    </sharedbuildlimitunittypes>
+	<sharedselectionunittypes>
+      <unittype>deGuardianArcticFox</unittype>
+    </sharedselectionunittypes>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>NatureClass</unittype>
+    <unittype>AnimalPrey</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Military</unittype>
+    <unittype>Guardian</unittype>
+    <unittype>AnimalGuardian</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>RMCanRotate</flag>
+    <flag>Wanders</flag>
+    <flag>DoNotShowOnMiniMap</flag>
+    <flag>ForceToGaia</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>Tracked</flag>
+    <tactics>predator.tactics</tactics>
+    <protoaction>
+      <name>HandAttack</name>
+      <damage>6.000000</damage>
+      <rof>1.000000</rof>
+      <damagetype>Hand</damagetype>
     </protoaction>
   </unit>
   
@@ -18784,6 +18855,7 @@
 	<train row="0" page="0" column="2">TupideGuardianWildDog</train>
 	<train row="0" page="0" column="2">TupideGuardianBeastOfGevaudan</train>
 	<train row="0" page="0" column="2">TupideGuardianBeast</train>
+	<train row="0" page="0" column="2">TupideGuardianArcticFox</train>
     <tech row="0" page="1" column="0">ElitePoisonArcherRider</tech>
     <tech row="0" page="1" column="0">ChampionPoisonArcherRider</tech>
     <tech row="0" page="1" column="0">LegendaryPoisonArcherRider</tech>
@@ -63163,6 +63235,8 @@
     </protoaction>
     <protoaction>
       <name>Gather</name>
+      <rate type="AbstractFish">0.670000</rate>
+	  <rate type="AbstractWhale">0.500000</rate>
       <rate type="Tree">0.500000</rate>
       <rate type="Farm">0.500000</rate>
       <rate type="Plantation">0.500000</rate>
@@ -68196,6 +68270,8 @@
     </protoaction>
     <protoaction>
       <name>Gather</name>
+      <rate type="AbstractFish">0.670000</rate>
+	  <rate type="AbstractWhale">0.500000</rate>
       <rate type="Tree">0.500000</rate>
       <rate type="Farm">0.500000</rate>
       <rate type="Plantation">0.500000</rate>

@@ -178,7 +178,7 @@
 	<string _locid="599325">2 Crewmates</string>
 	<string _locid="599326">Helsinki</string>
     <string _locid="599328" symbol="cStringCivNameFinnish">Finns</string>
-    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; European\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nOutlaw-type units occupy one less population space. Maatilas allow two resources to be gathered at once.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nPikeman (Lifgardet Pikemen), Hackapell (Björneborg Hakkapeliittas)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nKarelian Jaeger, Karelian Spearman, White Guard, Hackapell, Finnish Riders, Sámi Villager (Homecity).\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nMercenary Lodging, Maatila, Lingonberry Orchard (Homecity), Reindeer Farm (Sámi Villager, Homecity), Sieidi (Sámi Villager, Homecity).\n\nFor a long time, the Finns and the Swedes shared the same history, since Finnish mercenaries served in the swedish army. Later they were conquered by the Soviets and only recently have they successfully fought for their independence.</string>
+    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; European\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nOutlaw-type units occupy one less population space. Maatilas allow two resources to be gathered at once.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nPikeman (Lifgardet Pikemen), Hackapell (Björneborg Hakkapeliittas)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nKarelian Jaeger, Karelian Spearman, White Guard, Hackapell, Finnish Riders, Sámi Noaidi (Homecity).\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nMercenary Lodging, Maatila, Lingonberry Orchard (Homecity), Reindeer Farm (Sámi Noaidi, Homecity), Sieidi (Sámi Noaidi, Homecity).\n\nFor a long time, the Finns and the Swedes shared the same history, since Finnish mercenaries served in the swedish army. Later they were conquered by the Soviets and only recently have they successfully fought for their independence.</string>
 	<string _locid="599330">Angkor</string>
     <string _locid="599331" symbol="cStringCivNameKhmers">Cambodian Khmers</string>
     <string _locid="599332" symbol="cStringCivRolloverKhmers">&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nCheaper stables: the Elephant Stables. Entire cavalry and artillery consists of Elephants.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nBhuddist Archer, Bokator Swordsman, Ph'Kak Warrior, Angkor Guard, War Elephant, Elephant Archer, Flamethrower Elephant, Ballista Elephant, Powder Keg Elephant.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nElepant Stables, Chicken Coop, Tower.\n&lt;color=1.0, 1.0, 0.0&gt;Wonders:&lt;/color&gt;\nAngkor Wat, Baksei Chamkrong, The Victory Gate, Lolei Temple, Phnom Yat.\n\nThe Khmer Empire was at it's peak in the 12th century. In the post-angkorian era the Khmers were concentrated mostly in Cambodia, where they were constantly fighting back invaders, namely the Siamese and the Vietnamese, and later, the French.</string>
@@ -6276,17 +6276,17 @@
         <string _locid="605592">Finnhorse Breeding</string>
         <string _locid="605593">Hackapell and Finnish Rider hitpoints increased. All other cavalry trains faster.</string>
 		<string _locid="605594">Sieidi</string>
-		<string _locid="605595">Task Sámi Villagers (and Reindeers) on the Sieidi to perform unique Sámi ceremonies.</string>
-		<string _locid="605596">Sámi Villager</string>
+		<string _locid="605595">Task Sámi Noaidis (and Reindeers) on the Sieidi to perform unique Sámi ceremonies.</string>
+		<string _locid="605596">Sámi Noaidi</string>
 		<string _locid="605597">VIL Sámi Villager</string>
 		<string _locid="605598">Villager that gathers resources, can build unique Sámi buildings, and costs no population.</string>
-		<string _locid="605599">2 Sámi Villagers + 1 Reindeer</string>
-		<string _locid="605600">3 Sámi Villagers + 1 Reindeer</string>
-		<string _locid="605601">4 Sámi Villagers + 1 Reindeer</string>
+		<string _locid="605599">2 Sámi Noaidis + 1 Reindeer</string>
+		<string _locid="605600">3 Sámi Noaidis + 1 Reindeer</string>
+		<string _locid="605601">4 Sámi Noaidis + 1 Reindeer</string>
 		<string _locid="605602">Kuksa</string>
-		<string _locid="605603">Ships 5 Sámi Villagers and increases their effectiveness at the Sieidi.</string>
-		<string _locid="605604">Perform an Joik Ceremony to spawn Sámi Villagers over time.</string>
-		<string _locid="605605">Your Villagers are performing an Joik Ceremony, spawning Sámi Villagers over time.</string>
+		<string _locid="605603">Ships 5 Sámi Noaidis and increases their effectiveness at the Sieidi.</string>
+		<string _locid="605604">Perform an Joik Ceremony to spawn Sámi Noaidis over time.</string>
+		<string _locid="605605">Your Villagers are performing an Joik Ceremony, spawning Sámi Noaidis over time.</string>
 		<string _locid="605606">Perform an Reindeer Marking Ceremony to increase the train rate and fattening rate of Reindeers.</string>
 		<string _locid="605607">Your Villagers are performing an Reindeer Marking Ceremony, increasing the train rate and fattening rate of Reindeers.</string>
 		<string _locid="605608">TEAM Gákti</string>

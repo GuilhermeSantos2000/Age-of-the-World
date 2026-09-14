@@ -91,12 +91,26 @@
   </action>
   <action>
     <name stringid="42178">Gather</name>
-    <typedanim type="AbstractFish">GatherFish</typedanim>
+    <typedanim type="FishMahi">GatherFish</typedanim>
+    <typedanim type="FishMoonBass">GatherFish</typedanim>
+    <typedanim type="FishSalmon">GatherFish</typedanim>
+    <typedanim type="FishCod">GatherFish</typedanim>
+    <typedanim type="FishBass">GatherFish</typedanim>
+    <typedanim type="FishSardine">GatherFish</typedanim>
+    <typedanim type="FishTarpon">GatherFish</typedanim>
+    <typedanim type="ypFishCarp">GatherFish</typedanim>
+    <typedanim type="ypSquid">GatherFish</typedanim>
+    <typedanim type="ypFishCatfish">GatherFish</typedanim>
+    <typedanim type="deFishNilePerch">GatherFish</typedanim>
+    <typedanim type="deFishingGround">GatherFish</typedanim>
+    <typedanim type="ypFishTuna">GatherFish</typedanim>
+    <typedanim type="ypFishMolaMola">GatherFish</typedanim>
     <typedanim type="AbstractWhale">GatherFish</typedanim>
     <typedanim type="PlantedForest">GatherChop</typedanim>
     <typedanim type="OssusLibrary">GatherChop</typedanim>
     <typedanim type="RomanianCircus">GatherCircus</typedanim>
     <typedmaxrange type="RomanianCircus">0.01</typedmaxrange>
+    <typedanim type="deFishingHole">GatherFishingHole</typedanim>
     <type>Gather</type>
     <maxrange>0.5</maxrange>
     <rate type="Plantation">1.0</rate>
@@ -112,7 +126,20 @@
     <rate type="Huntable">1.0</rate>
     <rate type="ypBerryBuilding">1.0</rate>
     <rate type="ypGroveBuilding">1.0</rate>
-    <typedmaxrange type="AbstractFish">5</typedmaxrange>
+    <typedmaxrange type="FishMahi">5</typedmaxrange>
+    <typedmaxrange type="FishMoonBass">5</typedmaxrange>
+    <typedmaxrange type="FishSalmon">5</typedmaxrange>
+    <typedmaxrange type="FishCod">5</typedmaxrange>
+    <typedmaxrange type="FishBass">5</typedmaxrange>
+    <typedmaxrange type="FishSardine">5</typedmaxrange>
+    <typedmaxrange type="FishTarpon">5</typedmaxrange>
+    <typedmaxrange type="ypFishCarp">5</typedmaxrange>
+    <typedmaxrange type="ypSquid">5</typedmaxrange>
+    <typedmaxrange type="ypFishCatfish">5</typedmaxrange>
+    <typedmaxrange type="deFishNilePerch">5</typedmaxrange>
+    <typedmaxrange type="deFishingGround">5</typedmaxrange>
+    <typedmaxrange type="ypFishTuna">5</typedmaxrange>
+    <typedmaxrange type="ypFishMolaMola">5</typedmaxrange>
     <typedmaxrange type="AbstractWhale">5</typedmaxrange>
   </action>
   <action>
