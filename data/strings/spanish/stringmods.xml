@@ -178,7 +178,7 @@
 	<string _locid="599325">2 tripulantes</string>
 	<string _locid="599326">Helsinki</string>
     <string _locid="599328" symbol="cStringCivNameFinnish">Fineses</string>
-    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLas unidades de tipo forajido ocupan un espacio de población menos. Las maatilas permiten recolectar dos recursos a la vez.\n&lt;color=1.0, 1.0, 0.0&gt;Guardia real:&lt;/color&gt;\nPiquero (piquero lifgardet), hackapell (hakkapeliittas de Björneborg).\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nJaeger carelio, lancero carelio, guardia blanco, hackapell, jinetes finlandeses, aldeano sámi.\n&lt;color= 1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCabaña de mercenarios, granja de renos (metrópolis), puerto finlandés, maatila, huerto de arándanos rojos (metrópolis), sieidi (metrópolis).\n\nDurante mucho tiempo, los fineses y los suecos compartieron la misma historia, ya que los mercenarios finlandeses servían en el ejército sueco. Más tarde fueron conquistados por los soviéticos y sólo recientemente lucharon con éxito por su independencia.</string>
+    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nLas unidades de tipo forajido ocupan un espacio de población menos. Las maatilas permiten recolectar dos recursos a la vez.\n&lt;color=1.0, 1.0, 0.0&gt;Guardia real:&lt;/color&gt;\nPiquero (piquero lifgardet), hackapell (hakkapeliittas de Björneborg).\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nJaeger carelio, lancero carelio, guardia blanco, hackapell, jinetes finlandeses, noaidi sámi.\n&lt;color= 1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCabaña de mercenarios, granja de renos (noaidi), puerto finlandés, maatila, huerto de arándanos rojos (metrópolis), sieidi (noaidi).\n\nDurante mucho tiempo, los fineses y los suecos compartieron la misma historia, ya que los mercenarios finlandeses servían en el ejército sueco. Más tarde fueron conquistados por los soviéticos y sólo recientemente lucharon con éxito por su independencia.</string>
 	<string _locid="599330">Angkor</string>
     <string _locid="599331" symbol="cStringCivNameKhmers">Jemeres camboyanos</string>
     <string _locid="599332" symbol="cStringCivRolloverKhmers">&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nEstablos más baratos: los establos de elefantes. Toda la caballería y artillería está formada por elefantes.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nArquero budista, espadachín bokator, guerrero ph'kak, guardia de Angkor, elefante de guerra, arquero en elefante, elefante lanzallamas, elefante con balista, elefante con barril de pólvora.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nEstablos de elefantes, gallinero, torre.\n&lt;color=1.0 , 1.0, 0.0&gt;Maravillas:&lt;/color&gt;\nAngkor Wat, Baksei Chamkrong, La Puerta de la Victoria, Templo Lolei, Phnom Yat\n\nEl Imperio Jemer estuvo en su apogeo en el siglo XII. En la era post-angkoriana, los jemeres se concentraban principalmente en Camboya, donde luchaban constantemente contra los invasores, a saber, los siameses y los vietnamitas, y más tarde, los franceses.</string>
@@ -6274,17 +6274,17 @@
         <string _locid="605592">Cría de caballos finlandeses</string>
         <string _locid="605593">Hackapell y jinete finlandés con más puntos de resistencia. Toda la caballería se entrena más rápido.</string>
 		<string _locid="605594">Sieidi</string>
-		<string _locid="605595">Envía a los aldeanos sami (y renos) al sieidi para realizar ceremonias únicas sámi.</string>
+		<string _locid="605595">Envía a los noaidis sami (y renos) al sieidi para realizar ceremonias únicas sámi.</string>
 		<string _locid="605596">Aldeano sami</string>
 		<string _locid="605597">VIL Aldeano sami</string>
 		<string _locid="605598">Aldeano que recolecta recursos, puede construir edificios sami únicos y no cuesta población.</string>
-		<string _locid="605599">2 aldeanos sami + 1 reno</string>
-		<string _locid="605600">3 aldeanos sami + 1 reno</string>
-		<string _locid="605601">4 aldeanos sami + 1 reno</string>
+		<string _locid="605599">2 noaidis sami + 1 reno</string>
+		<string _locid="605600">3 noaidis sami + 1 reno</string>
+		<string _locid="605601">4 noaidis + 1 reno</string>
 		<string _locid="605602">Kuksa</string>
-		<string _locid="605603">Envía a 5 aldeanos sami y aumenta su efectividad en el sieidi.</string>
-		<string _locid="605604">Realiza una ceremonia Joik para que aparezcan aldeanos sami con el tiempo.</string>
-		<string _locid="605605">Tus aldeanos están realizando una ceremonia Joik, en la que, con el tiempo, aparecerán aldeanos sami.</string>
+		<string _locid="605603">Envía a 5 noaidis sami y aumenta su efectividad en el sieidi.</string>
+		<string _locid="605604">Realiza una ceremonia joik para que aparezcan noaidis sami con el tiempo.</string>
+		<string _locid="605605">Tus aldeanos están realizando una ceremonia Joik, en la que, con el tiempo, aparecerán noaidis sami.</string>
 		<string _locid="605606">Realizar una ceremonia de marcado de renos para aumentar la tasa de entrenamiento y la tasa de engorde de los renos.</string>
 		<string _locid="605607">Tus aldeanos están realizando una ceremonia de marcaje de renos, lo que aumenta la tasa de entrenamiento y la tasa de engorde de los renos.</string>
 		<string _locid="605608">EQ. Gákti</string>
