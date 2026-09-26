@@ -3863,12 +3863,12 @@
 		<string _locid="603170">拉丁美洲</string>
         <string _locid="603171">训练和升级藏骨秘团步兵和骑兵单位。</string>
         <string _locid="603172">缓慢治疗所有空闲单位，提供游戏后期改良技术。</string>
-        <string _locid="603173">奇兽群</string>
+        <string _locid="603173">奇兽场</string>
         <string _locid="603174">训练秘团白色动物。</string>
         <string _locid="603175">圣所</string>
         <string _locid="603176">训练和升级秘教徒，提供改良和稳定经验值产出。</string>
 		<string _locid="603177" symbol="cStringCivNameCircleOfOssus">藏骨秘团</string>
-        <string _locid="603178" symbol="cStringCivRolloverCircleOfOssus">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;战役文明\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过建立飞地进入新时代，每次建立解锁两张来自飞地国家的特有卡片，可以在飞地获得支援单位。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n藏骨长枪兵、骨卫火枪兵、骨卫剑兵、藏骨猎头者、藏骨枪骑兵、骑乘骨卫、骨卫喷火兵、藏骨大炮、白狼、白美洲豹、白美洲狮、白牛、藏骨、藏骨秘教徒。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n藏骨殿、奇兽群、圣所、飞地、隐秘图书馆、、青春之泉。\n\n藏骨秘团（Circle of Ossus）是强大的秘密组织，目标是获得权力、财富和永生，从而维护自己在新世界的支配权。尽管约翰（John）和阿梅莉亚·布莱克（Amelia Black）连同盟友表面上摧毁了秘团，但实际上皮埃尔·博蒙（Piérre Beaumont）不过是佯装死亡，藏骨秘团在他的策划下暗中展开重建。如今秘团的力量已经足以重新向世人展露自己，争当世界强权。</string>
+        <string _locid="603178" symbol="cStringCivRolloverCircleOfOssus">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;战役文明\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过建立飞地进入新时代，每次建立解锁两张来自飞地国家的特有卡片，可以在飞地获得支援单位。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n藏骨长枪兵、骨卫火枪兵、骨卫剑兵、藏骨猎头者、藏骨枪骑兵、骑乘骨卫、骨卫喷火兵、藏骨大炮、白狼、白美洲豹、白美洲狮、白牛、藏骨、藏骨秘教徒。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n藏骨殿、奇兽场、圣所、飞地、隐秘图书馆、青春之泉。\n\n藏骨秘团（Circle of Ossus）是强大的秘密组织，目标是获得权力、财富和永生，从而维护自己在新世界的支配权。尽管约翰（John）和阿梅莉亚·布莱克（Amelia Black）连同盟友表面上摧毁了秘团，但实际上皮埃尔·博蒙（Piérre Beaumont）不过是佯装死亡，藏骨秘团在他的策划下暗中展开重建。如今秘团的力量已经足以重新向世人展露自己，争当世界强权。</string>
         <string _locid="603179">哈瓦那</string>
         <string _locid="603180">皮埃尔·博蒙</string>
 		<string _locid="603181">纽曼·海恩斯·克兰顿，绰号“老人”，带领大批名为“牛仔”的亡命徒游走于墨西哥边境，四处偷牛、劫车、伏击赶畜者和杀人。</string>
@@ -6401,7 +6401,7 @@
 		<string _locid="605717">转变为另一单位</string>
 		<string _locid="605718">60 钱币成本——圭查疾行兵：移动迅速的战士，配备棍锤。可以轻易脱离战斗。擅于对付散兵和炮械。</string>
 		<string _locid="605719">65 钱币成本——圭查吹管手：远距步兵，使用吹管。发射带毒飞镖，造成持续伤害。</string>
-		<string _locid="605720">65 铅笔成本——圭查矛兵：重步兵，配备长矛。擅于对付骑兵和建筑。</string>
+		<string _locid="605720">65 钱币成本——圭查矛兵：重步兵，配备长矛。擅于对付骑兵和建筑。</string>
 		<string _locid="605721">70 钱币成本——圭查投石兵：远距战士，投掷流星索造成区域效果。流星索可以减慢敌人。擅于对付骑兵。</string>
 		<string _locid="605722">通用步兵</string>
 		<string _locid="605723">金饰筏</string>
