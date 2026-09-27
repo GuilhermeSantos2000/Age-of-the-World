@@ -4,7 +4,10 @@
     <type>Gather</type>
     <maxrange>1.0</maxrange>
     <typedanim type="AbstractFish">GatherFish</typedanim>
+    <typedanim type="deFishTrap">GatherFish</typedanim>
     <typedanim type="AbstractWhale">GatherWhale</typedanim>
+    <typedminrange type="deFishTrap">3.000000</typedminrange>
+    <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
     <rate type="AbstractFish">0.4</rate>
     <rate type="AbstractWhale">0.4</rate>
   </action>

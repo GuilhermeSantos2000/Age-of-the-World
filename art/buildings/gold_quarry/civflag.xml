@@ -1,6 +1,0 @@
-<animfile>
-  <definebone>ashanti_prop</definebone>
-  <attachment>flag<include>buildings\1civflag\shortflag.xml</include></attachment>
-  <component>flagattachment<assetreference type="GrannyModel"><file>buildings\gold_quarry\FlagAttachment_Model</file></assetreference><attach a="flag" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
-  <anim>Idle<component>flagattachment</component></anim>
-</animfile>

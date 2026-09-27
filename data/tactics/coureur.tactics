@@ -70,6 +70,7 @@
     <typedanim type="AbstractWhale">GatherFish</typedanim>
     <typedanim type="PlantedForest">GatherChop</typedanim>
     <typedanim type="Shipwreck">GatherChop</typedanim>
+    <typedanim type="deFishingHole">GatherFish</typedanim>
     <anim>Gather</anim>
     <type>Gather</type>
     <maxrange>0.5</maxrange>

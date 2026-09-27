@@ -41024,6 +41024,2507 @@
 			</Sentence>
 		</Tag>
 	</Chatset>
+    <Chatset name="Christian">
+        <Tag type="AIChat" name="ToAllyConfirm" priority="Emergency">
+            <Sentence>
+                <String>Ja, that sounds good!</String>
+                <Sound>chats\CHRI0001.mp3</Sound>
+                <StringID>300000</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyConfirmArt" priority="Emergency">
+            <Sentence>
+                <String>Let's blow them away with some artillery!</String>
+                <Sound>chats\CHRI0002.mp3</Sound>
+                <StringID>300001</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyConfirmCav" priority="Emergency">
+            <Sentence>
+                <String>Cavalry? Excellent idea! Horse Guards or Dragoons from Jylland?</String>
+                <Sound>chats\CHRI0003.mp3</Sound>
+                <StringID>300002</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyConfirmInf" priority="Emergency">
+            <Sentence>
+                <String>Yes! Let me send some royal infantrymen for the good cause!</String>
+                <Sound>chats\CHRI0004.mp3</Sound>
+                <StringID>300003</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyDeclineGeneral" priority="Emergency">
+            <Sentence>
+                <String>I am afraid that is not possible right now – but try again later!</String>
+                <Sound>chats\CHRI0005.mp3</Sound>
+                <StringID>300004</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyDeclineNoArmy" priority="Emergency">
+            <Sentence>
+                <String>I am sorry! I have some building projects that don't permit me to have an army right now.</String>
+                <Sound>chats\CHRI0006.mp3</Sound>
+                <StringID>300005</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadAmerican" priority="Background">
+            <Sentence>
+                <String>These Americans love their flag so much, but the only truly Inspiring Flag is the Dannebrog!</String>
+                <Sound>chats\CHRI0007.mp3</Sound>
+                <StringID>300006</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadAztec" priority="Background">
+            <Sentence>
+                <String>The Aztec tax system needs a reform! They kept losing their heads to their own head tax.</String>
+                <Sound>chats\CHRI0008.mp3</Sound>
+                <StringID>300007</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadBritish" priority="Background">
+            <Sentence>
+                <String>We used to look up to the British as a role model, but eventually the Queen's lands are just as flat as Denmark.</String>
+                <Sound>chats\CHRI0009.mp3</Sound>
+                <StringID>300008</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadDanes" priority="Background">
+            <Sentence>
+                <String>Even I could not understand what this other Dane was mumbling, not that he's much of a talker. Surely, my bigger Dannebrog flag intimidated him!</String>
+                <Sound>chats\CHRI0010.mp3</Sound>
+                <StringID>300009</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadDutch" priority="Background">
+            <Sentence>
+                <String>A Dutch bank tax? Ha-HA! That truly was a stroke of genius!</String>
+                <Sound>chats\CHRI0011.mp3</Sound>
+                <StringID>300010</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadEthiopian" priority="Background">
+            <Sentence>
+                <String>We control the lowlands now. If those Ethiopian highlanders want to come down they'll be hit by a hefty highland tax! (cheerful laughter)</String>
+                <Sound>chats\CHRI0012.mp3</Sound>
+                <StringID>300011</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadFrench" priority="Background">
+            <Sentence>
+                <String>The Coureurs do indeed have a lot of courage, however, the French missed that we not only have a lot more royal military, but also that the Danes actually love their king!</String>
+                <Sound>chats\CHRI0013.mp3</Sound>
+                <StringID>300012</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadGerman" priority="Background">
+            <Sentence>
+                <String>Frederiksborg, Frederikshavn – all wonderful places, but none of them ever belonged to that 'German' Frederick.</String>
+                <Sound>chats\CHRI0014.mp3</Sound>
+                <StringID>300013</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadHausa" priority="Background">
+            <Sentence>
+                <String>The Hausa did not realize until battle that these Dane guns we sold them were not exactly of the finest quality.</String>
+                <Sound>chats\CHRI0015.mp3</Sound>
+                <StringID>300014</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadIroquois" priority="Background">
+            <Sentence>
+                <String>The people of the Longhouse did not last as long as advertised. I guess we expected to meet the fierce Skrælling in battle.</String>
+                <Sound>chats\CHRI0016.mp3</Sound>
+                <StringID>300015</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadItalian" priority="Background">
+            <Sentence>
+                <String>These Italians either hide behind their big shields or run away – probably not quite what Julius Caesar imagined the future to look like.</String>
+                <Sound>chats\CHRI0017.mp3</Sound>
+                <StringID>300016</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadMaltese" priority="Background">
+            <Sentence>
+                <String>These Maltese call themselves knights, but their cheap attempt to steal our beloved Dannebrog flag could not go unpunished!</String>
+                <Sound>chats\CHRI0018.mp3</Sound>
+                <StringID>300017</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadMexican" priority="Background">
+            <Sentence>
+                <String>The Mexicans were very unhappy with their form of government. Now they'll be as happy as the Danes are with me, King Christian.</String>
+                <Sound>chats\CHRI0019.mp3</Sound>
+                <StringID>300018</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadOttoman" priority="Background">
+            <Sentence>
+                <String>Their own coffee was too strong for the Ottomans, it made them go 'deli', crazy. </String>
+                <Sound>chats\CHRI0020.mp3</Sound>
+                <StringID>300019</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadPoles" priority="Background">
+            <Sentence>
+                <String>The Poles could not possibly win as they already lost the decisive battle in the Sejm!</String>
+                <Sound>chats\CHRI0021.mp3</Sound>
+                <StringID>300020</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadPortuguese" priority="Background">
+            <Sentence>
+                <String>I admire that the Portuguese punched above their weight, but it was a weight that would eventually drown them.</String>
+                <Sound>chats\CHRI0022.mp3</Sound>
+                <StringID>300021</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadRussian" priority="Background">
+            <Sentence>
+                <String>I enjoyed teasing the Swedes together with the Russians, but eventually it is me that rules the Baltic Sea.</String>
+                <Sound>chats\CHRI0023.mp3</Sound>
+                <StringID>300022</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadSioux" priority="Background">
+            <Sentence>
+                <String>Maybe if the Lakota embraced the concept of hygge between aaall these hectic cavalry attacks, their strategic choices would've been more reasonable.</String>
+                <Sound>chats\CHRI0024.mp3</Sound>
+                <StringID>300023</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadSpanish" priority="Background">
+            <Sentence>
+                <String>Look how this grand Queen Isabella has shrunk into a little mermaid! Now I like her much better!</String>
+                <Sound>chats\CHRI0025.mp3</Sound>
+                <StringID>300024</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadSwedes" priority="Background">
+            <Sentence>
+                <String>(relieved) Aaah, there's nothing that makes us Danes happier than the view of defeated Swedes!</String>
+                <Sound>chats\CHRI0026.mp3</Sound>
+                <StringID>300025</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadInca" priority="Background">
+            <Sentence>
+                <String>(a bit arrogant) To be honest these funny little Inca fellows with their feathers and plumes looked more like a theme park than a serious adversary!</String>
+                <Sound>chats\CHRI0027.mp3</Sound>
+                <StringID>300026</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadChinese" priority="Background">
+            <Sentence>
+                <String>Once the Chinese capitulate I will order the entire Danish navy to load as much porcelain and silk as they can carry!</String>
+                <Sound>chats\CHRI0028.mp3</Sound>
+                <StringID>300027</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadJapanese" priority="Background">
+            <Sentence>
+                <String>Now that we've defeated the Japanese, maybe we preserve their base and turn it into a theme park?</String>
+                <Sound>chats\CHRI0029.mp3</Sound>
+                <StringID>300028</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadIndian" priority="Background">
+            <Sentence>
+                <String>It appears that the open invoice I had with this Mughal emperor is going to be settled once and for all! No one attacks my Trading company without retribution!</String>
+                <Sound>chats\CHRI0030.mp3</Sound>
+                <StringID>300029</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongAmerican" priority="Background">
+            <Sentence>
+                <String>The Americans keep shouting 'No taxation without representation!' I don't think they're big fans of our Customs House.</String>
+                <Sound>chats\CHRI0031.mp3</Sound>
+                <StringID>300030</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongAztec" priority="Background">
+            <Sentence>
+                <String>The Aztec Warrior Priests are imposing a hefty head tax on us, literally HEADS.</String>
+                <Sound>chats\CHRI0032.mp3</Sound>
+                <StringID>300031</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongBritish" priority="Background">
+            <Sentence>
+                <String>I was hoping that promoting my musketeers to the royal guard would do the trick, but I suppose the British Redcoats are better known for a reason.</String>
+                <Sound>chats\CHRI0033.mp3</Sound>
+                <StringID>300032</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongDanes" priority="Background">
+            <Sentence>
+                <String>This other Dane fights like Ragnar Lodbrok himself! I do applaud his revival of Viking virtues, but I'm also ... scared?</String>
+                <Sound>chats\CHRI0034.mp3</Sound>
+                <StringID>300033</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongDutch" priority="Background">
+            <Sentence>
+                <String>The Dutch bankers have recently started finding coins in flowers. Shipments are not coming in fast enough for our customs to keep up!</String>
+                <Sound>chats\CHRI0035.mp3</Sound>
+                <StringID>300034</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongEthiopian" priority="Background">
+            <Sentence>
+                <String>The Ethiopian ruler titles himself the King of Kings. If they keep outnumbering us I may indeed be demoted to a petty king..</String>
+                <Sound>chats\CHRI0036.mp3</Sound>
+                <StringID>300035</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongFrench" priority="Background">
+            <Sentence>
+                <String>The French king truly takes his absolute rule to the absolute level. I am a little bit ... jealous.</String>
+                <Sound>chats\CHRI0037.mp3</Sound>
+                <StringID>300036</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongGerman" priority="Background">
+            <Sentence>
+                <String>Could it be that those German tin soldiers are so steadfast because they're made out of stainless steel? I suppose poorly made toy soldiers would leave a stain on Germany.</String>
+                <Sound>chats\CHRI0038.mp3</Sound>
+                <StringID>300037</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongHausa" priority="Background">
+            <Sentence>
+                <String>Do you think Denmark could pass as a Hausa Kingdom? It might save us from extinction. Also, I would be emir. Emir Christian!</String>
+                <Sound>chats\CHRI0039.mp3</Sound>
+                <StringID>300038</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongIroquois" priority="Background">
+            <Sentence>
+                <String>This Confederacy of Longhouses managed to fit a concerning amount of hardened warriors within their housings.</String>
+                <Sound>chats\CHRI0040.mp3</Sound>
+                <StringID>300039</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongItalian" priority="Background">
+            <Sentence>
+                <String>The Italian troops strike with a potent kind of blessing. I may need to rename all my royal troops to Papal troops if we still want to have a chance..</String>
+                <Sound>chats\CHRI0041.mp3</Sound>
+                <StringID>300040</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongMaltese" priority="Background">
+            <Sentence>
+                <String>The Maltese challenge us at sea and bombard our Customs House with that monstrum of a cannon. I'm starting to feel small, like Malta.</String>
+                <Sound>chats\CHRI0042.mp3</Sound>
+                <StringID>300041</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongMexican" priority="Background">
+            <Sentence>
+                <String>These Mexican Revolutionaries have become experts at dismantling monarchies. I'll send the Snaphaner – maybe they won't see us as enemies?</String>
+                <Sound>chats\CHRI0043.mp3</Sound>
+                <StringID>300042</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongOttoman" priority="Background">
+            <Sentence>
+                <String>Is there something the Ottomans cannot do? Wait – is it.. losing?</String>
+                <Sound>chats\CHRI0044.mp3</Sound>
+                <StringID>300043</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongPoles" priority="Background">
+            <Sentence>
+                <String>When the Winged Hussars arrive, ... take a ship and escape. Right?</String>
+                <Sound>chats\CHRI0045.mp3</Sound>
+                <StringID>300044</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongPortuguese" priority="Background">
+            <Sentence>
+                <String>Portuguese music makes me very sad – oh, and so does the sight of their well-drilled troops.</String>
+                <Sound>chats\CHRI0046.mp3</Sound>
+                <StringID>300045</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongRussian" priority="Background">
+            <Sentence>
+                <String>I don't think the Russian tsar is looking for peace anytime soon, with an army as big as his.</String>
+                <Sound>chats\CHRI0047.mp3</Sound>
+                <StringID>300046</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongSioux" priority="Background">
+            <Sentence>
+                <String>The Lakota keep evading customs fees. They're too fast and keep changing their address.</String>
+                <Sound>chats\CHRI0048.mp3</Sound>
+                <StringID>300047</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongSpanish" priority="Background">
+            <Sentence>
+                <String>The Spanish paradox is that they are paying the customs for their shipments, but still end up with more gold than they started with. We need the Spanish Inspection!</String>
+                <Sound>chats\CHRI0049.mp3</Sound>
+                <StringID>300048</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongSwedes" priority="Background">
+            <Sentence>
+                <String>The battle between Danes and Swedes over the best cinnamon bun is now! A battle future generations to come will write poems about, while enjoying a cinnamon bun – hopefully a Danish one.</String>
+                <Sound>chats\CHRI0050.mp3</Sound>
+                <StringID>300049</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongInca" priority="Background">
+            <Sentence>
+                <String>My spies told me the Inca households enhance the production of their potent drink by spitting on it. Maybe that explains why I'm currently not in the mood for celebrating.</String>
+                <Sound>chats\CHRI0051.mp3</Sound>
+                <StringID>300050</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongChinese" priority="Background">
+            <Sentence>
+                <String>I really don't like spice. The Mandarin Duck Squad is already too much for me to handle – and the heat we're getting from the Chinese right now is at Sichuan level.</String>
+                <Sound>chats\CHRI0052.mp3</Sound>
+                <StringID>300051</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongJapanese" priority="Background">
+            <Sentence>
+                <String>The Japanese don't seem to mind the shipment tax as their brilliant warlords found a secret way to completely cut the shipping time from the Harbor to the line of battle.</String>
+                <Sound>chats\CHRI0053.mp3</Sound>
+                <StringID>300052</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongIndian" priority="Background">
+            <Sentence>
+                <String>I still have an invoice to settle with the Mughal emperor, but right now it seems as if he would prefer his elephants to trample it.</String>
+                <Sound>chats\CHRI0054.mp3</Sound>
+                <StringID>300053</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyHeAdvancesAhead" priority="Background">
+            <Sentence>
+                <String>Sail ahead, my friend! Discover new lands – and potential new taxpayers.</String>
+                <Sound>chats\CHRI0055.mp3</Sound>
+                <StringID>300054</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyHeIsAge1Late" priority="Background">
+            <Sentence>
+                <String>The first age is hygge. Hunting, exploring, finding treasures. What more does a king want?</String>
+                <Sound>chats\CHRI0056.mp3</Sound>
+                <StringID>300055</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyHeIsStillAgeBehind" priority="Background">
+            <Sentence>
+                <String>There's no cow on the ice, being a little slower probably just means your plan takes a little more preparation!</String>
+                <Sound>chats\CHRI0057.mp3</Sound>
+                <StringID>300056</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyHeReachesAge2Last" priority="Background">
+            <Sentence>
+                <String>Unfortunately the discounts on new ages are linked to Danish citizenship. Eventually, all these taxes need to be worth it!</String>
+                <Sound>chats\CHRI0058.mp3</Sound>
+                <StringID>300057</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyImReadyToQuit" priority="Emergency">
+            <Sentence>
+                <String>This little war game was fun! - but maybe let's play again another time? I forgot I actually have a ball to attend!</String>
+                <Sound>chats\CHRI0059.mp3</Sound>
+                <StringID>300058</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyINeedHelpMyBase" priority="Background">
+            <Sentence>
+                <String>Alarm! The enemy is in my town! Please send reinforcements! – It's quite likely some angry Swedes.</String>
+                <Sound>chats\CHRI0060.mp3</Sound>
+                <StringID>300059</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntro" priority="Background">
+            <Sentence>
+                <String>Greetings! I am King Christian of Denmark and Norway, Duke of Holstein, and – if you ask my architects – the man who will bankrupt the realm in style! Let us begin.</String>
+                <Sound>chats\CHRI0061.mp3</Sound>
+                <StringID>300060</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenDifficultyHigher" priority="Background">
+            <Sentence>
+                <String>Hah! You have the spirit of a Viking! Let us sail into the storm!</String>
+                <Sound>chats\CHRI0062.mp3</Sound>
+                <StringID>300061</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenDifficultyLower" priority="Background">
+            <Sentence>
+                <String>Ouch, I heard you stepped on a brick! Indeed a very painful experience. But put your feet up, King Christian is going to bail you out.</String>
+                <Sound>chats\CHRI0063.mp3</Sound>
+                <StringID>300062</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenHeBeatMeLastGame" priority="Background">
+            <Sentence>
+                <String>Oof! That slap you gave me last game did leave a little impression! However, I let the beard grow over it. Nothing happened!</String>
+                <Sound>chats\CHRI0064.mp3</Sound>
+                <StringID>300063</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenIBeatHimLastGame" priority="Background">
+            <Sentence>
+                <String>I let you sail in my Longboat last time. Now I'm curious whether you picked up a few tricks from a Jarl like me.</String>
+                <Sound>chats\CHRI0065.mp3</Sound>
+                <StringID>300064</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenMapRepeats" priority="Background">
+            <Sentence>
+                <String>I believe the Vikings discovered this place first. The perfect place to continue their legacy with mine!</String>
+                <Sound>chats\CHRI0066.mp3</Sound>
+                <StringID>300065</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIRansomedMyExplorer" priority="Background">
+            <Sentence>
+                <String>My royal explorer is a true hero of our time. I freed him from the claws of our enemies, so that his saga can continue!</String>
+                <Sound>chats\CHRI0067.mp3</Sound>
+                <StringID>300066</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyITributedCoin" priority="Emergency">
+            <Sentence>
+                <String>I sent you some of our customs revenue. I hope those coins made you happy!</String>
+                <Sound>chats\CHRI0068.mp3</Sound>
+                <StringID>300067</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyITributedFood" priority="Emergency">
+            <Sentence>
+                <String>Red Danish hot dog coming in hot!</String>
+                <Sound>chats\CHRI0069.mp3</Sound>
+                <StringID>300068</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyITributedWood" priority="Emergency">
+            <Sentence>
+                <String>Take this lumber. If I see you building fishing boats instead of warships, however, I will be cross.</String>
+                <Sound>chats\CHRI0070.mp3</Sound>
+                <StringID>300069</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillAttackEnemyTown" priority="Background">
+            <Sentence>
+                <String>It is time to expand the Danish realm at the expense of this enemy town that's been tax dodging for too long!</String>
+                <Sound>chats\CHRI0071.mp3</Sound>
+                <StringID>300070</StringID>
+            </Sentence>
+        </Tag>
+		<Tag type="AiChat" name="ToAllyIWillAttackTradeSite" priority="Background">
+			<Sentence>
+				<String>This holding of the enemy's trading company needs to shut down at all costs!</String>
+				<Sound>chats\CHRI0072.mp3</Sound>
+				<StringID>300071</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToAllyIWillAttackNativeSite" priority="Background">
+			<Sentence>
+				<String>This holding of the enemy's trading company needs to shut down at all costs!</String>
+				<Sound>chats\CHRI0072.mp3</Sound>
+				<StringID>300071</StringID>
+			</Sentence>
+		</Tag>
+        <Tag type="AIChat" name="ToAllyIWillAttackWithYou" priority="Emergency">
+            <Sentence>
+                <String>Excellent! My army of tin soldiers is ready! Tell me, what military adventure are we getting into?</String>
+                <Sound>chats\CHRI0073.mp3</Sound>
+                <StringID>300072</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillBuildMilitaryBase" priority="Emergency">
+            <Sentence>
+                <String>I will erect a pretty military base here! Of course it is going to be functional, but my soldiers also need to know the grandness of the king they are fighting for.</String>
+                <Sound>chats\CHRI0074.mp3</Sound>
+                <StringID>300073</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillFeedCoin" priority="Emergency">
+            <Sentence>
+                <String>You ask, what is hygge? To me it is the sound of clinking coins from my Customs House. Here, have some!</String>
+                <Sound>chats\CHRI0075.mp3</Sound>
+                <StringID>300074</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillFeedFood" priority="Emergency">
+            <Sentence>
+                <String>I will send food. Do you like fiskefilet?</String>
+                <Sound>chats\CHRI0076.mp3</Sound>
+                <StringID>300075</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillFeedWood" priority="Emergency">
+            <Sentence>
+                <String>I will send you some fine Norwegian wood!</String>
+                <Sound>chats\CHRI0077.mp3</Sound>
+                <StringID>300076</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillHelpDefend" priority="Emergency">
+            <Sentence>
+                <String>You need help? Ahh! The moment has come for my royal guard to shine!</String>
+                <Sound>chats\CHRI0078.mp3</Sound>
+                <StringID>300077</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyLull" priority="Background">
+            <Sentence>
+                <String>I fell off a horse, lost an eye, and set my own fleet on fire. And yet, I am still the best looking King in Europe!</String>
+                <Sound>chats\CHRI0079.mp3</Sound>
+                <StringID>300078</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyRequestCoin" priority="Background">
+            <Sentence>
+                <String>My revenue from the customs tax is in decline. Could you spare some coins?</String>
+                <Sound>chats\CHRI0080.mp3</Sound>
+                <StringID>300079</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyRequestFood" priority="Background">
+            <Sentence>
+                <String>Do you have some food for me? A smørrebrød would be really nice now.</String>
+                <Sound>chats\CHRI0081.mp3</Sound>
+                <StringID>300080</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyRequestWood" priority="Background">
+            <Sentence>
+                <String>I want to build something, but all trees of Denmark have been chopped. Care to help a friend?</String>
+                <Sound>chats\CHRI0082.mp3</Sound>
+                <StringID>300081</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyThanksForResources" priority="Background">
+            <Sentence>
+                <String>A kingly gift! Remind me to knight you for these supplies when this is all over.</String>
+                <Sound>chats\CHRI0083.mp3</Sound>
+                <StringID>300082</StringID>
+            </Sentence>
+            <Sentence>
+                <String>Those resources arrived just in time! My war chest was echoing, it was so empty.</String>
+                <Sound>chats\CHRI0084.mp3</Sound>
+                <StringID>300083</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyAmerican" priority="Background">
+            <Sentence>
+                <String>People sometimes wonder: Why is the Danish hot dog red? Some think it is angry that the American hot dog is trying to take its place, but I would say it is ... embarrassment.</String>
+                <Sound>chats\CHRI0085.mp3</Sound>
+                <StringID>300084</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyAztec" priority="Background">
+            <Sentence>
+                <String>The Aztec head tax is hitting us hard and without mercy. I just hope I can enjoy one more piece of chocolate with the head I still have left.</String>
+                <Sound>chats\CHRI0086.mp3</Sound>
+                <StringID>300085</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyBritish" priority="Background">
+            <Sentence>
+                <String>At this point it might be fair to admit that the British royal guards live up more to their name than my little tin soldiers.</String>
+                <Sound>chats\CHRI0087.mp3</Sound>
+                <StringID>300086</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyDanes" priority="Background">
+            <Sentence>
+                <String>I cannot fathom how I have been dethroned by this Danish charlatan. Who even is he? Some liberal physician I guess.</String>
+                <Sound>chats\CHRI0088.mp3</Sound>
+                <StringID>300087</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyDutch" priority="Background">
+            <Sentence>
+                <String>Our customs tax angered the Dutch too much. Now we got company – a Dutch trading company armed to its teeth!</String>
+                <Sound>chats\CHRI0089.mp3</Sound>
+                <StringID>300088</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyEthiopian" priority="Background">
+            <Sentence>
+                <String>It appears the Ethiopians smuggled those shotel swords through customs, now they are cutting us down like cheese!</String>
+                <Sound>chats\CHRI0090.mp3</Sound>
+                <StringID>300089</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyFrench" priority="Background">
+            <Sentence>
+                <String>It appears the French king is more absolute than me. (sighs) Well, at least I'll be dancing to the finest court music in all of Europe!</String>
+                <Sound>chats\CHRI0091.mp3</Sound>
+                <StringID>300090</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyGerman" priority="Background">
+            <Sentence>
+                <String>Thirty years of war against the Germans has bankrupted me – but I am from a German family after all. So I am not really losing, am I?</String>
+                <Sound>chats\CHRI0092.mp3</Sound>
+                <StringID>300091</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyHausa" priority="Background">
+            <Sentence>
+                <String>The Hausa are besting us with the poor weapons we traded them. I'm unsure whether their superior tactics or our greed brought us down.</String>
+                <Sound>chats\CHRI0093.mp3</Sound>
+                <StringID>300092</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyIroquois" priority="Background">
+            <Sentence>
+                <String>Hopefully I will be lodged in a more luxurious Longhouse and get to dance with royalty when this spat is resolved.</String>
+                <Sound>chats\CHRI0094.mp3</Sound>
+                <StringID>300093</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyItalian" priority="Background">
+            <Sentence>
+                <String>I did send some artists to Italy to study their architecture. Little did I know the Italian architects would eventually occupy Denmark culturally.</String>
+                <Sound>chats\CHRI0095.mp3</Sound>
+                <StringID>300094</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyMaltese" priority="Background">
+            <Sentence>
+                <String>I will admit I rather thought them to be glorified Knights of Iceland, but it turns out these Knights of Malta are true giants.</String>
+                <Sound>chats\CHRI0096.mp3</Sound>
+                <StringID>300095</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyMexican" priority="Background">
+            <Sentence>
+                <String>Having Mexican insurgents in your base is like having ants in your pants – and the itch is making me faint!</String>
+                <Sound>chats\CHRI0097.mp3</Sound>
+                <StringID>300096</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyOttoman" priority="Background">
+            <Sentence>
+                <String>Next to the Sultan I feel like the little match girl, because the matches needed for the fuses of Ottoman bombards are ... unmatched.</String>
+                <Sound>chats\CHRI0098.mp3</Sound>
+                <StringID>300097</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyPoles" priority="Background">
+            <Sentence>
+                <String>I look like an ugly duckling in red shoes, but the Polish nobles have pulled it off and might conquer court fashion as quickly as their riders storm though my base!</String>
+                <Sound>chats\CHRI0099.mp3</Sound>
+                <StringID>300098</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyPortuguese" priority="Background">
+            <Sentence>
+                <String>The Portuguese ships sail farther and their hunters hit all their targets, we can only withdraw to the Arctic at this point.</String>
+                <Sound>chats\CHRI0100.mp3</Sound>
+                <StringID>300099</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyRussian" priority="Background">
+            <Sentence>
+                <String>The Russians already broke the treaty over Livonia. So it was only a matter of time until they would continue breaking us.</String>
+                <Sound>chats\CHRI0101.mp3</Sound>
+                <StringID>300100</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemySioux" priority="Background">
+            <Sentence>
+                <String>We were holding our horses as Leif Eriksson's accounts didn't mention any. It seems like the warriors he encountered were not the Lakota.</String>
+                <Sound>chats\CHRI0102.mp3</Sound>
+                <StringID>300101</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemySpanish" priority="Background">
+            <Sentence>
+                <String>We never had a real advantage over the Spanish. They advance faster, we pay less. A zero-sum game!</String>
+                <Sound>chats\CHRI0103.mp3</Sound>
+                <StringID>300102</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemySwedes" priority="Background">
+            <Sentence>
+                <String>Our Scanian resistance failed! A humiliation so big it is only superseded by the foul odor of rotten Swedish fish!</String>
+                <Sound>chats\CHRI0104.mp3</Sound>
+                <StringID>300103</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyInca" priority="Background">
+            <Sentence>
+                <String>My men are exhausted from fighting an uphill battle against the Inca. Figuratively and literally!</String>
+                <Sound>chats\CHRI0105.mp3</Sound>
+                <StringID>300104</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyChinese" priority="Background">
+            <Sentence>
+                <String>For the Chinese the road into my base has literally gotten as smooth as silk. At least we'll get to drink tea with the emperor – hopefully he is in new clothes this time.</String>
+                <Sound>chats\CHRI0106.mp3</Sound>
+                <StringID>300105</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyJapanese" priority="Background">
+            <Sentence>
+                <String>Suddenly the isolationist policy of the Japanese shogunate does not seem so isolationist anymore. </String>
+                <Sound>chats\CHRI0107.mp3</Sound>
+                <StringID>300106</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyIndian" priority="Background">
+            <Sentence>
+                <String>We Danes don't have an Order of the Elephant for no good reason, because there's this Indian Elephant in my base trampling us into submission!</String>
+                <Sound>chats\CHRI0108.mp3</Sound>
+                <StringID>300107</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosing" priority="Background">
+            <Sentence>
+                <String>(confused) Are we losing? We are losing. Ehh ... let's try again next year?</String>
+                <Sound>chats\CHRI0109.mp3</Sound>
+                <StringID>300108</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreWinning" priority="Background">
+            <Sentence>
+                <String>We are winning! What an explosive experience! – Like C4 in the enemy's base. (chuckles)</String>
+                <Sound>chats\CHRI0110.mp3</Sound>
+                <StringID>300109</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeShouldResign1" priority="Emergency">
+            <Sentence>
+                <String>It is unfortunate, but I'm sensing that our mutual saga is coming to an end. Let's write the ending while we still can?</String>
+                <Sound>chats\CHRI0111.mp3</Sound>
+                <StringID>300110</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeShouldResign2" priority="Emergency">
+            <Sentence>
+                <String>A fool can see this ship is sinking!  Let's negotiate a truce that saves our palaces from fire.</String>
+                <Sound>chats\CHRI0112.mp3</Sound>
+                <StringID>300111</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeShouldResign3" priority="Emergency">
+            <Sentence>
+                <String>(pretending to be calm)  Do you want some tea? Cake? Pastries? – By the way, we are losing.</String>
+                <Sound>chats\CHRI0113.mp3</Sound>
+                <StringID>300112</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenEnemiesGetMonopoly" priority="Emergency">
+            <Sentence>
+                <String>These frauds are trying to evade my customs taxes! Quick, let us assemble a force and strike the key points of their trade route!</String>
+                <Sound>chats\CHRI0114.mp3</Sound>
+                <StringID>300113</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersFirstNugget" priority="Background">
+            <Sentence>
+                <String>You are one lucky potato.</String>
+                <Sound>chats\CHRI0115.mp3</Sound>
+                <StringID>300114</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNugget" priority="Background">
+            <Sentence>
+                <String>Another amazing find! By the way, you can store your finds at Kronborg castle, it will be safe there.</String>
+                <Sound>chats\CHRI0116.mp3</Sound>
+                <StringID>300115</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetCoin" priority="Background">
+            <Sentence>
+                <String>Another amazing find! By the way, you can store your finds at Kronborg castle, it will be safe there.</String>
+                <Sound>chats\CHRI0116.mp3</Sound>
+                <StringID>300115</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetFood" priority="Background">
+            <Sentence>
+                <String>Salted herring! The breakfast of champions... and sailors.</String>
+                <Sound>chats\CHRI0118.mp3</Sound>
+                <StringID>300117</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetWood" priority="Background">
+            <Sentence>
+                <String>Don't burn that! We need every plank to rebuild the fleet after... well, never mind the last battle.</String>
+                <Sound>chats\CHRI0119.mp3</Sound>
+                <StringID>300118</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetHeIsAhead" priority="Background">
+            <Sentence>
+                <String>(surprised) My friend! Are you slowly turning into a Pirate? Shall I draw up a letter of marque for you?</String>
+                <Sound>chats\CHRI0120.mp3</Sound>
+                <StringID>300119</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetMyBase" priority="Background">
+            <Sentence>
+                <String>Ah, thanks for grabbing that. Bring it to the galley, will you? The crew hasn't eaten since we left the Kattegat.</String>
+                <Sound>chats\CHRI0121.mp3</Sound>
+                <StringID>300120</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetNatives" priority="Background">
+            <Sentence>
+                <String>You found a survivor? Excellent! Can he shoot a musket or sail a boat?</String>
+                <Sound>chats\CHRI0122.mp3</Sound>
+                <StringID>300121</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetSettlers" priority="Background">
+            <Sentence>
+                <String>A lost soul? Good. Hand him a brick. I have a Stock Exchange to build!</String>
+                <Sound>chats\CHRI0123.mp3</Sound>
+                <StringID>300122</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNugget" priority="Background">
+            <Sentence>
+                <String>Even with one eye, I could see that was a good treasure!</String>
+                <Sound>chats\CHRI0124.mp3</Sound>
+                <StringID>300123</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetCoin" priority="Background">
+            <Sentence>
+                <String>A fine sum. Enough to found yet another city named... Christiania! I like the sound of that.</String>
+                <Sound>chats\CHRI0125.mp3</Sound>
+                <StringID>300124</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetFood" priority="Background">
+            <Sentence>
+                <String>Beer! Tell me there is beer in that crate. The water here is undrinkable.</String>
+                <Sound>chats\CHRI0126.mp3</Sound>
+                <StringID>300125</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetHisBase" priority="Background">
+            <Sentence>
+                <String>By the Order of the Elephant, that was a lucky find! Truly, you didn't even notice the elephant in the room.</String>
+                <Sound>chats\CHRI0127.mp3</Sound>
+                <StringID>300126</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetIAmAhead" priority="Background">
+            <Sentence>
+                <String>Those treasure hunts are exciting! – And better in our hands than in the pockets of the Swedes, eh?</String>
+                <Sound>chats\CHRI0128.mp3</Sound>
+                <StringID>300127</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetNatives" priority="Background">
+            <Sentence>
+                <String>.. and then I told him: 'Welcome to the Danish Navy, son! You start scrubbing that deck immediately.' (laughs)</String>
+                <Sound>chats\CHRI0129.mp3</Sound>
+                <StringID>300128</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetSettlers" priority="Background">
+            <Sentence>
+                <String>I just freed this settler, but I don't think he knows any Danish. He will still have to pay taxes.</String>
+                <Sound>chats\CHRI0130.mp3</Sound>
+                <StringID>300129</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetWood" priority="Background">
+            <Sentence>
+                <String>Danish Oak! The terror of the Baltic Sea starts with this log – hmm, or a fine mast for my flagship!</String>
+                <Sound>chats\CHRI0131.mp3</Sound>
+                <StringID>300130</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIWallIn" priority="Background">
+            <Sentence>
+                <String>Time to go on the .. defense! I'm going to fortify this city and call it ... Fredericia.</String>
+                <Sound>chats\CHRI0132.mp3</Sound>
+                <StringID>300131</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenWeGetMonopoly" priority="Background">
+            <Sentence>
+                <String>Together with my Øresund Customs and this trade monopoly we are going to be unstoppable!</String>
+                <Sound>chats\CHRI0133.mp3</Sound>
+                <StringID>300132</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemy1MinuteLeftEnemyMonopoly" priority="Background">
+            <Sentence>
+                <String>Watch out for Berserkers and Longships burning down your illusion of a trade monopoly!</String>
+                <Sound>chats\CHRI0134.mp3</Sound>
+                <StringID>300133</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyHeAdvancesAhead" priority="Background">
+            <Sentence>
+                <String>If my city had been as architecturally neglected as yours, I would have progressed much faster, too.</String>
+                <Sound>chats\CHRI0135.mp3</Sound>
+                <StringID>300134</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyHeIsAge1Late" priority="Background">
+            <Sentence>
+                <String>What exactly were you trying to find in the last age? A corner at one of my Round Churches?</String>
+                <Sound>chats\CHRI0136.mp3</Sound>
+                <StringID>300135</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyHeIsStillAgeBehind" priority="Background">
+            <Sentence>
+                <String>Can you not afford to advance? Shall I toss a few coins over the wall for you? I hate beating poor people.</String>
+                <Sound>chats\CHRI0137.mp3</Sound>
+                <StringID>300136</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyHeReachesAge2Last" priority="Background">
+            <Sentence>
+                <String>Look! The barbarians have finally discovered gunpowder, while we're already sending expeditions to the North Pole.</String>
+                <Sound>chats\CHRI0138.mp3</Sound>
+                <StringID>300137</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIDestroyedMonopoly" priority="Emergency">
+            <Sentence>
+                <String>Only the Danish king is allowed to have a monopoly on revenue such as this!</String>
+                <Sound>chats\CHRI0139.mp3</Sound>
+                <StringID>300138</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIntro" priority="Background">
+            <Sentence>
+                <String>I am the Danish King Christian and you will have to pay customs for aall your shipments! I'll make you, if I have to.</String>
+                <Sound>chats\CHRI0140.mp3</Sound>
+                <StringID>300139</StringID>
+            </Sentence>
+            <Sentence>
+                <String>(official) I am King Christian the Fourth, my folk do call me C4 – (bragging) because for a Dane, I've got quite the explosive character. </String>
+                <Sound>chats\CHRI0141.mp3</Sound>
+                <StringID>300140</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIntroWhenDifficultyHigher" priority="Background">
+            <Sentence>
+                <String>Splendid, a challenge! We won't charge you more customs, but we will charge more often.</String>
+                <Sound>chats\CHRI0142.mp3</Sound>
+                <StringID>300141</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIntroWhenDifficultyLower" priority="Background">
+            <Sentence>
+                <String>You are aware the customs fee isn't lower on easier difficulty, yes?</String>
+                <Sound>chats\CHRI0143.mp3</Sound>
+                <StringID>300142</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIntroWhenMapRepeats" priority="Background">
+            <Sentence>
+                <String>No matter where you are, customs control is going to find you!</String>
+                <Sound>chats\CHRI0144.mp3</Sound>
+                <StringID>300143</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISeeHisExplorerFirstTime" priority="Background">
+            <Sentence>
+                <String>I just saw your explorer. Are you searching for the North pole? </String>
+                <Sound>chats\CHRI0145.mp3</Sound>
+                <StringID>300144</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISeeHisFirstMilitary" priority="Background">
+            <Sentence>
+                <String>There's no need to walk like the cat around the hot porridge, I see what your soldiers are up to!</String>
+                <Sound>chats\CHRI0146.mp3</Sound>
+                <StringID>300145</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISeeHisFirstMilitaryMyTown" priority="Background">
+            <Sentence>
+                <String>I suppose you did not stop by for some cinnamon buns and a cup of tea. Ærgerligt!</String>
+                <Sound>chats\CHRI0147.mp3</Sound>
+                <StringID>300146</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisArmyMyBaseLarge" priority="Background">
+            <Sentence>
+                <String>That is an impressive collection of tin soldiers! – but this is just a hobby, right?</String>
+                <Sound>chats\CHRI0148.mp3</Sound>
+                <StringID>300147</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisArmyMyBaseMedium" priority="Background">
+            <Sentence>
+                <String>(oblivious to threat) Uuh! I also enjoy a good collection of fashionable toy soldiers! Pay special attention to the hats. Everyone uses the same boring uniforms these days.</String>
+                <Sound>chats\CHRI0149.mp3</Sound>
+                <StringID>300148</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisArmyMyBaseOverrun" priority="Background">
+            <Sentence>
+                <String>Pah! You do pillage like a Viking! Alas, I can still assemble a new force in Norway, in Iceland and even in Greenland if I want to!</String>
+                <Sound>chats\CHRI0150.mp3</Sound>
+                <StringID>300149</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisArmyMyBaseSmall" priority="Background">
+            <Sentence>
+                <String>These must be your little tin soldiers. Apparently, you are just starting to build a collection.</String>
+                <Sound>chats\CHRI0151.mp3</Sound>
+                <StringID>300150</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisTC" priority="Background">
+            <Sentence>
+                <String>Is that your Town Center? Rosenborg and Amalienborg are much prettier than this!</String>
+                <Sound>chats\CHRI0152.mp3</Sound>
+                <StringID>300151</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyLull" priority="Background">
+            <Sentence>
+                <String>In Denmark it's a good custom to pay high taxes. Don't panic, you'll get to enjoy them eventually.</String>
+                <Sound>chats\CHRI0153.mp3</Sound>
+                <StringID>300152</StringID>
+            </Sentence>
+            <Sentence>
+                <String>I am from a long line of Viking rulers. From the old Gorm, over Harald Bluetooth, Sweyn Forkbeard and the great Cnut you now have got me. Should I call my berserkers?</String>
+                <Sound>chats\CHRI0154.mp3</Sound>
+                <StringID>300153</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyMayIResign" priority="Emergency">
+            <Sentence>
+                <String>Okay, okay! Well played, well played! Let us put an end to this little war game? It is getting ugly.</String>
+                <Sound>chats\CHRI0155.mp3</Sound>
+                <StringID>300154</StringID>
+            </Sentence>
+            <Sentence>
+                <String>You truly have the military prowess and cunning of my Viking ancestors. Let's stop the bloodshed and join forces?</String>
+                <Sound>chats\CHRI0156.mp3</Sound>
+                <StringID>300155</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyTheyDestroyedMonopoly" priority="Background">
+            <Sentence>
+                <String>(downplaying) Ah! This little monopoly was just a small flirt, you know. (serious) The real profit I'm still making of you.</String>
+                <Sound>chats\CHRI0157.mp3</Sound>
+                <StringID>300156</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersFirstNugget" priority="Background">
+            <Sentence>
+                <String>You pick up scraps while I build an empire. Keep the change; you look like you need it.</String>
+                <Sound>chats\CHRI0158.mp3</Sound>
+                <StringID>300157</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNugget" priority="Background">
+            <Sentence>
+                <String>You scrounge for pennies like a beggar. I collect taxes like a King. We are not the same.</String>
+                <Sound>chats\CHRI0159.mp3</Sound>
+                <StringID>300158</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetCoin" priority="Background">
+            <Sentence>
+                <String>You found coins? Don't forget to mention them in your tax declaration – otherwise, there will be consequences.</String>
+                <Sound>chats\CHRI0160.mp3</Sound>
+                <StringID>300159</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetFood" priority="Background">
+            <Sentence>
+                <String>Not bad, but I would always prefer a Spandauer pastry or cinnamon bun over whatever you just found in the dirt.</String>
+                <Sound>chats\CHRI0161.mp3</Sound>
+                <StringID>300160</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetWood" priority="Background">
+            <Sentence>
+                <String>Once you have lost, I will build a Round Church in your name from this exquisite piece of wood that you just found.</String>
+                <Sound>chats\CHRI0162.mp3</Sound>
+                <StringID>300161</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetHeIsAhead" priority="Background">
+            <Sentence>
+                <String>You loot like a Viking, I admire that! – and I do not care, because I'm a modern Viking who has industrialized piracy.</String>
+                <Sound>chats\CHRI0163.mp3</Sound>
+                <StringID>300162</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetMyBase" priority="Background">
+            <Sentence>
+                <String>Did you think you just stole this from me? I will get it back later from your customs tax – with interest.</String>
+                <Sound>chats\CHRI0164.mp3</Sound>
+                <StringID>300163</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetNatives" priority="Background">
+            <Sentence>
+                <String>Don't get too attached. My cannons do not discriminate between you and your new ally.</String>
+                <Sound>chats\CHRI0165.mp3</Sound>
+                <StringID>300164</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetSettlers" priority="Background">
+            <Sentence>
+                <String>You may have found a peasant, but you still can't build a Round Church or a Customs House – and you never will.</String>
+                <Sound>chats\CHRI0166.mp3</Sound>
+                <StringID>300165</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeWallsIn" priority="Background">
+            <Sentence>
+                <String>Trying to avoid paying the customs tax? There is no escape, even behind that little piece of brickwork!</String>
+                <Sound>chats\CHRI0167.mp3</Sound>
+                <StringID>300166</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIClaimFirstTrade" priority="Background">
+            <Sentence>
+                <String>Technically, I do not need this trading post. Due to my customs income this is really more of a hobby!</String>
+                <Sound>chats\CHRI0168.mp3</Sound>
+                <StringID>300167</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNugget" priority="Background">
+            <Sentence>
+                <String>I have one good eye, and I still spot more treasure than you do with two!</String>
+                <Sound>chats\CHRI0169.mp3</Sound>
+                <StringID>300168</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetCoin" priority="Background">
+            <Sentence>
+                <String>I have a magnetic personality. Gold ... just finds me.</String>
+                <Sound>chats\CHRI0170.mp3</Sound>
+                <StringID>300169</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetFood" priority="Background">
+            <Sentence>
+                <String>Good. The royal belly rumbles no more! I was getting tired of chewing on my own mustache.</String>
+                <Sound>chats\CHRI0171.mp3</Sound>
+                <StringID>300170</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetHisBase" priority="Background">
+            <Sentence>
+                <String>You can't blow and have flour in your mouth – but I can take this flour from your base and blow a raspberry! (make noise or chuckle)</String>
+                <Sound>chats\CHRI0172.mp3</Sound>
+                <StringID>300171</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetIAmAhead" priority="Background">
+            <Sentence>
+                <String>I have found so many treasures, I am technically playing 'Bankrupt the Hanseatic League'. It is a burden, really, being this successful.</String>
+                <Sound>chats\CHRI0173.mp3</Sound>
+                <StringID>300172</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetNatives" priority="Background">
+            <Sentence>
+                <String>This native is now telling me all about my favorite enemy, you.</String>
+                <Sound>chats\CHRI0174.mp3</Sound>
+                <StringID>300173</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetSettlers" priority="Background">
+            <Sentence>
+                <String>This guy just won the lottery, the Danish citizenship. Bravo!</String>
+                <Sound>chats\CHRI0175.mp3</Sound>
+                <StringID>300174</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetWood" priority="Background">
+            <Sentence>
+                <String>Timber! Pile it high! (excited) The Builder King has a new project in mind.</String>
+                <Sound>chats\CHRI0176.mp3</Sound>
+                <StringID>300175</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenTheyClaimFirstTrade" priority="Background">
+            <Sentence>
+                <String>(serious) A Trading Post without my permission? Are you trying to generate untaxed income? </String>
+                <Sound>chats\CHRI0177.mp3</Sound>
+                <StringID>300176</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenTheyGetMonopoly" priority="Background">
+            <Sentence>
+                <String>You try to cut ME out of the market!? I will blockade your ports until you eat your own boots!</String>
+                <Sound>chats\CHRI0178.mp3</Sound>
+                <StringID>300177</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenWeGetMonopoly" priority="Background">
+            <Sentence>
+                <String>I may have lost an eye in a battle, but I can still spot a victory from miles away. This one is very close!</String>
+                <Sound>chats\CHRI0179.mp3</Sound>
+                <StringID>300178</StringID>
+            </Sentence>
+        </Tag>
+    </Chatset>
+    <Chatset name="Sobieski">
+        <Tag type="AIChat" name="ToAllyConfirm" priority="Emergency">
+            <Sentence>
+                <String>Zajmę się tym, no problem, mój chłop!</String>
+                <Sound>chats\SOBI0001.mp3</Sound>
+                <StringID>300179</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyConfirmArt" priority="Emergency">
+            <Sentence>
+                <String>Artillery? Okay, but only horse-drawn artillery!</String>
+                <Sound>chats\SOBI0002.mp3</Sound>
+                <StringID>300180</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyConfirmCav" priority="Emergency">
+            <Sentence>
+                <String>No matter how dire the situation seems, there's always a charge of Winged Hussars to turn the tide!</String>
+                <Sound>chats\SOBI0003.mp3</Sound>
+                <StringID>300181</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyConfirmInf" priority="Emergency">
+            <Sentence>
+                <String>Is this a joke? Polish infantry!? Well, let me look a bit ...</String>
+                <Sound>chats\SOBI0004.mp3</Sound>
+                <StringID>300182</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyDeclineGeneral" priority="Emergency">
+            <Sentence>
+                <String>(slightly irritated) Czego znowu? Can't you see? I'm a lil busy.</String>
+                <Sound>chats\SOBI0005.mp3</Sound>
+                <StringID>300183</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyDeclineNoArmy" priority="Emergency">
+            <Sentence>
+                <String>Apologies, but the Sejm is still discussing the army budget..</String>
+                <Sound>chats\SOBI0006.mp3</Sound>
+                <StringID>300184</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadAmerican" priority="Background">
+            <Sentence>
+                <String>Those Americans have yet to master the art of rebellion! But it's going to take more than a minute, (mockingly) man.</String>
+                <Sound>chats\SOBI0007.mp3</Sound>
+                <StringID>300185</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadAztec" priority="Background">
+            <Sentence>
+                <String>The Aztecs readily surrendered at the sight of the first Winged Hussar. They thought, Quetzalcoatl, their feathered god had returned!</String>
+                <Sound>chats\SOBI0008.mp3</Sound>
+                <StringID>300186</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadBritish" priority="Background">
+            <Sentence>
+                <String>The British showed up late on the battlefield, because their general had to have his tea 'five past nineteen'.</String>
+                <Sound>chats\SOBI0009.mp3</Sound>
+                <StringID>300187</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadDanes" priority="Background">
+            <Sentence>
+                <String>The Danes played too long with their little bricks and forgot that speed always wins.</String>
+                <Sound>chats\SOBI0010.mp3</Sound>
+                <StringID>300188</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadDutch" priority="Background">
+            <Sentence>
+                <String>Some unhappy Winged Hussars were about to be bribed, but they came back quickly when the Dutch tried to replace their wings with tulips.</String>
+                <Sound>chats\SOBI0011.mp3</Sound>
+                <StringID>300189</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadEthiopian" priority="Background">
+            <Sentence>
+                <String>Our Lithuanian warriors were so upset by the Ethiopians claiming to have the better honey that I hardly had to interfere.</String>
+                <Sound>chats\SOBI0012.mp3</Sound>
+                <StringID>300190</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadFrench" priority="Background">
+            <Sentence>
+                <String>The French were naive to believe that our Polish legionaries wouldn't turn their back on them for a restored Poland!</String>
+                <Sound>chats\SOBI0013.mp3</Sound>
+                <StringID>300191</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadGerman" priority="Background">
+            <Sentence>
+                <String>When we attacked the Germans they were still in their Barracks planning, filling out their little forms. (laughter)</String>
+                <Sound>chats\SOBI0014.mp3</Sound>
+                <StringID>300192</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadHausa" priority="Background">
+            <Sentence>
+                <String>Better not to add salt than oversalt. The Hausa merchants got a little too greedy in their salt trade.</String>
+                <Sound>chats\SOBI0015.mp3</Sound>
+                <StringID>300193</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadIroquois" priority="Background">
+            <Sentence>
+                <String>What can I say? The Haudenosaunee threw the axes in our direction that we picked up to cut them down. </String>
+                <Sound>chats\SOBI0016.mp3</Sound>
+                <StringID>300194</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadItalian" priority="Background">
+            <Sentence>
+                <String>In our hymn it says 'march from Italy to Poland/under your command' - so I will gladly bring those Italian architects to the Polish court under MY command.</String>
+                <Sound>chats\SOBI0017.mp3</Sound>
+                <StringID>300195</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadMaltese" priority="Background">
+            <Sentence>
+                <String>The Knights of St. John will soon be the Knights of Jan Sobieski (laughter)! - But they will have to learn horse riding - and Polish. So maybe not.</String>
+                <Sound>chats\SOBI0018.mp3</Sound>
+                <StringID>300196</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadMexican" priority="Background">
+            <Sentence>
+                <String>Angry farmers with pitchforks, proud lancers, great estates -  it sounds strangely familiar. I think those Mexicans will like our Folwarks.</String>
+                <Sound>chats\SOBI0019.mp3</Sound>
+                <StringID>300197</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadOttoman" priority="Background">
+            <Sentence>
+                <String>When life gives you Ottomans, make history – and maybe a victory parade or two.</String>
+                <Sound>chats\SOBI0020.mp3</Sound>
+                <StringID>300198</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadPoles" priority="Background">
+            <Sentence>
+                <String>That other Hetman kept blocking votes in the Sejm, so I need to make sure to silence him!</String>
+                <Sound>chats\SOBI0021.mp3</Sound>
+                <StringID>300199</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadPortuguese" priority="Background">
+            <Sentence>
+                <String>(laughter) Those Portuguese hunters were too cocky about their own range and also underestimated that of our kopia lances!</String>
+                <Sound>chats\SOBI0022.mp3</Sound>
+                <StringID>300200</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadRussian" priority="Background">
+            <Sentence>
+                <String>What sound is more imposing than a horde of Russian Streltsy marching? – Polish cavalry, crushing them! (gritty laughter)</String>
+                <Sound>chats\SOBI0023.mp3</Sound>
+                <StringID>300201</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadSioux" priority="Background">
+            <Sentence>
+                <String>To those noble Lakota warriors I would like to say: If you reject metal, you reject victory!</String>
+                <Sound>chats\SOBI0024.mp3</Sound>
+                <StringID>300202</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadSpanish" priority="Background">
+            <Sentence>
+                <String>Those Spanish lancers fell off their high horses. They shouldn't have skipped riding school if they wanted to compete with our talented riders!</String>
+                <Sound>chats\SOBI0025.mp3</Sound>
+                <StringID>300203</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadSwedes" priority="Background">
+            <Sentence>
+                <String>To free our fatherland from chains of the Swede we would even charge across the sea - like the horses of Neptun!</String>
+                <Sound>chats\SOBI0026.mp3</Sound>
+                <StringID>300204</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadInca" priority="Background">
+            <Sentence>
+                <String>(laughter) Have you seen those lame Inca horses?! No wonder they prefer to run.</String>
+                <Sound>chats\SOBI0027.mp3</Sound>
+                <StringID>300205</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadChinese" priority="Background">
+            <Sentence>
+                <String>Banner armies – it won't work for China! But it works for us!</String>
+                <Sound>chats\SOBI0028.mp3</Sound>
+                <StringID>300206</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadJapanese" priority="Background">
+            <Sentence>
+                <String>Our cavalry is going to pierce the paper walls of the Japanese houses and skewer those 'yummy' archers hiding within! (boisterous laughter)</String>
+                <Sound>chats\SOBI0029.mp3</Sound>
+                <StringID>300207</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyNearlyDeadIndian" priority="Background">
+            <Sentence>
+                <String>Have you seen how much those Indian elephants have to eat? Not even our great Polish Folwark economy could sustain them.</String>
+                <Sound>chats\SOBI0030.mp3</Sound>
+                <StringID>300208</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongAmerican" priority="Background">
+            <Sentence>
+                <String>O Kościuszko and Pulaski, what have you done?! Our patriots taught those hamerykańce the power of cavalry and good defenses – and maybe patriotism, too ..</String>
+                <Sound>chats\SOBI0031.mp3</Sound>
+                <StringID>300209</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongAztec" priority="Background">
+            <Sentence>
+                <String>We should consider ourselves lucky that those Aztecs haven't learnt how to ride a horse yet. Regardless, Jaguars and Pumas are scary enough!</String>
+                <Sound>chats\SOBI0032.mp3</Sound>
+                <StringID>300210</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongBritish" priority="Background">
+            <Sentence>
+                <String>That British queen is a scary baba. Watch, as her houses create new villagers out of nowhere!</String>
+                <Sound>chats\SOBI0033.mp3</Sound>
+                <StringID>300211</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongDanes" priority="Background">
+            <Sentence>
+                <String>I can see a large Danish fleet on the horizon, but our Couronian allies are nowhere in sight!</String>
+                <Sound>chats\SOBI0034.mp3</Sound>
+                <StringID>300212</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongDutch" priority="Background">
+            <Sentence>
+                <String>Money, money, money! If it goes on like this the Dutch will soon field Winged Hussars fully clad in gold.</String>
+                <Sound>chats\SOBI0035.mp3</Sound>
+                <StringID>300213</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongEthiopian" priority="Background">
+            <Sentence>
+                <String>This silly honey debate between my Lithuanian brothers and the Ethiopians escalated into a full-blown conflict – a sticky situation.</String>
+                <Sound>chats\SOBI0036.mp3</Sound>
+                <StringID>300214</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongFrench" priority="Background">
+            <Sentence>
+                <String>"(grumpy) The French Cuirassier is a blatant attempt to copy our Winged Hussars! – one that seems to be working out.. </String>
+                <Sound>chats\SOBI0037.mp3</Sound>
+                <StringID>300215</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongGerman" priority="Background">
+            <Sentence>
+                <String>The Teutonic Knights are back! We need Lithuanian support and another Battle of Grunwald to defeat those Germans! </String>
+                <Sound>chats\SOBI0038.mp3</Sound>
+                <StringID>300216</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongHausa" priority="Background">
+            <Sentence>
+                <String>I hate to admit it, but the Hausa cavalry is a formidable match for my husaria. Let us avert further humiliation!</String>
+                <Sound>chats\SOBI0039.mp3</Sound>
+                <StringID>300217</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongIroquois" priority="Background">
+            <Sentence>
+                <String>It appears the confederacy of the Haudenosaunee is at least on equal footing with my beloved Rzeczpospolita!</String>
+                <Sound>chats\SOBI0040.mp3</Sound>
+                <StringID>300218</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongItalian" priority="Background">
+            <Sentence>
+                <String>(shocked) Niemożliwe! Those Italian knights and guards are not only protected by armor, but also the Pope's blessing.</String>
+                <Sound>chats\SOBI0041.mp3</Sound>
+                <StringID>300219</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongMaltese" priority="Background">
+            <Sentence>
+                <String>My Pancerni and Winged Hussars wear fine armor, but how bulletproof do they need to be to stop those massive Maltese cannonballs?!</String>
+                <Sound>chats\SOBI0042.mp3</Sound>
+                <StringID>300220</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongMexican" priority="Background">
+            <Sentence>
+                <String>I had a nightmare of Mexican Chinacos growing wings and Insurgentes burning down our Folwarks, but now I realize it must be a vision.</String>
+                <Sound>chats\SOBI0043.mp3</Sound>
+                <StringID>300221</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongOttoman" priority="Background">
+            <Sentence>
+                <String>The Janissaries may be ready to die, but a Winged Hussar can only fit so many on a lance. The battle is on!</String>
+                <Sound>chats\SOBI0044.mp3</Sound>
+                <StringID>300222</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongPoles" priority="Background">
+            <Sentence>
+                <String>The enemy Hetman is a magnate's lapdog, unfortunately that means he can actually pay his soldiers.</String>
+                <Sound>chats\SOBI0045.mp3</Sound>
+                <StringID>300223</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongPortuguese" priority="Background">
+            <Sentence>
+                <String>The Portuguese crave a good tragedy like us, so the contest will be fierce! Whose downfall will be more tragic?</String>
+                <Sound>chats\SOBI0046.mp3</Sound>
+                <StringID>300224</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongRussian" priority="Background">
+            <Sentence>
+                <String>The Russians have a lot of soldiers, but one cannot find me a scale that is able to weigh up Streltsy against a single Polish Winged Hussar.</String>
+                <Sound>chats\SOBI0047.mp3</Sound>
+                <StringID>300225</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongSioux" priority="Background">
+            <Sentence>
+                <String>There must be something in the Bison meat that makes the skin of these unarmored Lakota warriors tough as nails!</String>
+                <Sound>chats\SOBI0048.mp3</Sound>
+                <StringID>300226</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongSpanish" priority="Background">
+            <Sentence>
+                <String>The Spanish receive reinforcements from their home city faster than the Sejm can agree on the spelling of everyone's name. Jazda!</String>
+                <Sound>chats\SOBI0049.mp3</Sound>
+                <StringID>300227</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongSwedes" priority="Background">
+            <Sentence>
+                <String>Another Swedish deluge of Caroleans might flood my dear Commonwealth, I hope the Sejm will finally vote!</String>
+                <Sound>chats\SOBI0050.mp3</Sound>
+                <StringID>300228</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongInca" priority="Background">
+            <Sentence>
+                <String>My heavy cavalry refuses to charge uphill! We need a new strategy against the Inca.</String>
+                <Sound>chats\SOBI0051.mp3</Sound>
+                <StringID>300229</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongChinese" priority="Background">
+            <Sentence>
+                <String>I found a huge Chinese banner army in my fortune cookie – and now I no longer consider myself fortunate.</String>
+                <Sound>chats\SOBI0052.mp3</Sound>
+                <StringID>300230</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongJapanese" priority="Background">
+            <Sentence>
+                <String>This daimyo's achievements dwarf my hetman's. No wonder Japan is called the land of the Rising Sun.</String>
+                <Sound>chats\SOBI0053.mp3</Sound>
+                <StringID>300231</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyEnemyStrongIndian" priority="Background">
+            <Sentence>
+                <String>It is no fun charging into Indian elephants and camels! Maybe my Winged Hussars need to switch to camels, too..</String>
+                <Sound>chats\SOBI0054.mp3</Sound>
+                <StringID>300232</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyHeAdvancesAhead" priority="Background">
+            <Sentence>
+                <String>Your technological progress rivals the speed of my fastest horses!</String>
+                <Sound>chats\SOBI0055.mp3</Sound>
+                <StringID>300233</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyHeIsAge1Late" priority="Background">
+            <Sentence>
+                <String>I assume you walked here? Next time, buy a horse. The Commonwealth does not wait for pedestrians.</String>
+                <Sound>chats\SOBI0056.mp3</Sound>
+                <StringID>300234</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyHeIsStillAgeBehind" priority="Background">
+            <Sentence>
+                <String>Are you running your economy like the Sejm? Less debating, more action! Age up!</String>
+                <Sound>chats\SOBI0057.mp3</Sound>
+                <StringID>300235</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyHeReachesAge2Last" priority="Background">
+            <Sentence>
+                <String>Ahh, you have finally discovered cannons! Careful now, try not to hurt yourself — it is new technology for you.</String>
+                <Sound>chats\SOBI0058.mp3</Sound>
+                <StringID>300236</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyImReadyToQuit" priority="Emergency">
+            <Sentence>
+                <String>My wings are heavy, my saber is dull, and my back hurts. I invoke the Liberum Veto to end this!</String>
+                <Sound>chats\SOBI0059.mp3</Sound>
+                <StringID>300237</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyINeedHelpMyBase" priority="Background">
+            <Sentence>
+                <String>Another deluge of enemy soldiers is plaguing my Commonwealth. Please send a relief force, noble friend!</String>
+                <Sound>chats\SOBI0060.mp3</Sound>
+                <StringID>300238</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntro" priority="Background">
+            <Sentence>
+                <String>I am Jan Sobieski, King of Poland and Grand Duke of Lithuania, Savior of Vienna and Western civilization – but don't thank me yet, we've got work to do on the battlefield!</String>
+                <Sound>chats\SOBI0061.mp3</Sound>
+                <StringID>300239</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenDifficultyHigher" priority="Background">
+            <Sentence>
+                <String>I understand! With the Lion of Lechistan all enemies look like fair game.</String>
+                <Sound>chats\SOBI0062.mp3</Sound>
+                <StringID>300240</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenDifficultyLower" priority="Background">
+            <Sentence>
+                <String>Less enemies, more landscape! My horses will appreciate the easy scenic ride.</String>
+                <Sound>chats\SOBI0063.mp3</Sound>
+                <StringID>300241</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenHeBeatMeLastGame" priority="Background">
+            <Sentence>
+                <String>In all fairness, I was sleeping in my tent when you attacked last game! – But now I am awake and glad to join forces!</String>
+                <Sound>chats\SOBI0064.mp3</Sound>
+                <StringID>300242</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIntroWhenIBeatHimLastGame" priority="Background">
+            <Sentence>
+                <String>Uuh! I see my horse's hoof left an impression on you. Let's ride together now – and restore that smile on your face.</String>
+                <Sound>chats\SOBI0065.mp3</Sound>
+                <StringID>300243</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIRansomedMyExplorer" priority="Background">
+            <Sentence>
+                <String>My Hetman keeps getting into trouble. The great Polish szlachta is not what it once used to be!</String>
+                <Sound>chats\SOBI0066.mp3</Sound>
+                <StringID>300244</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyITributedCoin" priority="Emergency">
+            <Sentence>
+                <String>You needed coin and one of filthy-rich magnates kindly answered your call!</String>
+                <Sound>chats\SOBI0068.mp3</Sound>
+                <StringID>300245</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyITributedFood" priority="Emergency">
+            <Sentence>
+                <String>Hunger has been drilling a hole into your belly, hasn't it?</String>
+                <Sound>chats\SOBI0069.mp3</Sound>
+                <StringID>300246</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyITributedWood" priority="Emergency">
+            <Sentence>
+                <String>The Polish forests have plenty of wood to offer. Take some!</String>
+                <Sound>chats\SOBI0070.mp3</Sound>
+                <StringID>300247</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillAttackEnemyTown" priority="Background">
+            <Sentence>
+                <String>The enemy base will be flat like Poland! – and thereby become ours.</String>
+                <Sound>chats\SOBI0071.mp3</Sound>
+                <StringID>300248</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillAttackTradeSite" priority="Background">
+            <Sentence>
+                <String>I will hit them where it hurts! Right in the shiny parts!	I will hit them where it hurts! Right in the shiny parts!</String>
+                <Sound>chats\SOBI0072.mp3</Sound>
+                <StringID>300249</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillAttackNativeSite" priority="Background">
+            <Sentence>
+                <String>I will hit them where it hurts! Right in the shiny parts!	I will hit them where it hurts! Right in the shiny parts!</String>
+                <Sound>chats\SOBI0072.mp3</Sound>
+                <StringID>300249</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillAttackWithYou" priority="Background">
+            <Sentence>
+                <String>The Polish cavalry stands by your side, ready to turn the tide!</String>
+                <Sound>chats\SOBI0073.mp3</Sound>
+                <StringID>300250</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillBuildMilitaryBase" priority="Emergency">
+            <Sentence>
+                <String>I will quickly construct my ... Folwark base there.</String>
+                <Sound>chats\SOBI0074.mp3</Sound>
+                <StringID>300251</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillFeedCoin" priority="Background">
+            <Sentence>
+                <String>I just managed to get this huuuge loan approved by the Sejm – for you to spend!</String>
+                <Sound>chats\SOBI0075.mp3</Sound>
+                <StringID>300252</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillFeedFood" priority="Background">
+            <Sentence>
+                <String>Na zdrowie! Here is some kiełbasa and our special .. Folwark drink! It is strong, but it is gooood!</String>
+                <Sound>chats\SOBI0076.mp3</Sound>
+                <StringID>300253</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillFeedWood" priority="Background">
+            <Sentence>
+                <String>(joyful) Tiiiimber! Don't worry, my friend. We are not running out of wood any time soon.</String>
+                <Sound>chats\SOBI0077.mp3</Sound>
+                <StringID>300254</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyIWillHelpDefend" priority="Background">
+            <Sentence>
+                <String>(slightly rhyming) A cry for help in time of need? I will arrive as agreed! Then Winged Hussars will turn the tide, charging down the mountainside!</String>
+                <Sound>chats\SOBI0078.mp3</Sound>
+                <StringID>300255</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyLull" priority="Background">
+            <Sentence>
+                <String>Some people say patience is a virtue. Clearly, they've never seen me charge into battle.</String>
+                <Sound>chats\SOBI0079.mp3</Sound>
+                <StringID>300256</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyRequestCoin" priority="Background">
+            <Sentence>
+                <String>The grain market crashed, the szlachta won't pay taxes – could you spare some coins for an old friend?</String>
+                <Sound>chats\SOBI0080.mp3</Sound>
+                <StringID>300257</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyRequestFood" priority="Background">
+            <Sentence>
+                <String>Our exporters in Gdańsk sold all our grain – could you share some food with us?</String>
+                <Sound>chats\SOBI0081.mp3</Sound>
+                <StringID>300258</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyRequestWood" priority="Background">
+            <Sentence>
+                <String>A lot of buildings burned down in a recent raid – please send us some wood!</String>
+                <Sound>chats\SOBI0082.mp3</Sound>
+                <StringID>300259</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyThanksForResources" priority="Emergency">
+            <Sentence>
+                <String>Dziękuję, my friend! I owe you a relief force in times of need!</String>
+                <Sound>chats\SOBI0083.mp3</Sound>
+                <StringID>300260</StringID>
+            </Sentence>
+            <Sentence>
+                <String>Thank you! With these resources I will rebuild some devastated villages –  hmm, or MORE cavalry!</String>
+                <Sound>chats\SOBI0084.mp3</Sound>
+                <StringID>300261</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyAmerican" priority="Background">
+            <Sentence>
+                <String>Can you really call that an American victory if their commanders are called Pulaski and Kościuszko? I doubt it!</String>
+                <Sound>chats\SOBI0085.mp3</Sound>
+                <StringID>300262</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyAztec" priority="Background">
+            <Sentence>
+                <String>There was no need for the Aztecs to master the horse. Their Feathered serpent devours horses for breakfast.</String>
+                <Sound>chats\SOBI0086.mp3</Sound>
+                <StringID>300263</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyBritish" priority="Background">
+            <Sentence>
+                <String>Is this the Battle of Agincourt all over again? British Longbowmen decimating knights in heavy armor..</String>
+                <Sound>chats\SOBI0087.mp3</Sound>
+                <StringID>300264</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyDanes" priority="Background">
+            <Sentence>
+                <String>The Danes oppress us with too many royal units. It appears as if only kings fought in their army.</String>
+                <Sound>chats\SOBI0088.mp3</Sound>
+                <StringID>300265</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyDutch" priority="Background">
+            <Sentence>
+                <String>Someone explain to me how the Dutch field more cavalry than us Poles! (angry) Outrageous! (harrumphs)</String>
+                <Sound>chats\SOBI0089.mp3</Sound>
+                <StringID>300266</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyEthiopian" priority="Background">
+            <Sentence>
+                <String>Ethiopian javelins pierce us like crazed bees after they got a taste of the Lithuanian mead.</String>
+                <Sound>chats\SOBI0090.mp3</Sound>
+                <StringID>300267</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyFrench" priority="Background">
+            <Sentence>
+                <String>Polish generals like Dąbrowski and Poniatowski fight for the French, the Commonwealth is doomed!</String>
+                <Sound>chats\SOBI0091.mp3</Sound>
+                <StringID>300268</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyGerman" priority="Background">
+            <Sentence>
+                <String>Those "Germans" beat us with Hussite War Wagons and Polish Uhlans. Can you really call that a German victory?</String>
+                <Sound>chats\SOBI0092.mp3</Sound>
+                <StringID>300269</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyHausa" priority="Background">
+            <Sentence>
+                <String>To add salt to the wound: We were already doomed the second Berber Salt Camels beat my royal saltworks.</String>
+                <Sound>chats\SOBI0093.mp3</Sound>
+                <StringID>300270</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyIroquois" priority="Background">
+            <Sentence>
+                <String>The Haudenosaunee brought together Six Nations. I guess our Polish-Lithuanian Commonwealth was a few nations short!</String>
+                <Sound>chats\SOBI0094.mp3</Sound>
+                <StringID>300271</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyItalian" priority="Background">
+            <Sentence>
+                <String>"March from Italy to Poland!" I might have misunderstood this part of our hymn. I always thought it was about coming home from a nice vacation!</String>
+                <Sound>chats\SOBI0095.mp3</Sound>
+                <StringID>300272</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyMaltese" priority="Background">
+            <Sentence>
+                <String>These cowardly Maltese kept firing from behind their walls, if only the Winged Hussar could actually fly!</String>
+                <Sound>chats\SOBI0096.mp3</Sound>
+                <StringID>300273</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyMexican" priority="Background">
+            <Sentence>
+                <String>It is too hot! My riders are cooking under their armor like a Mexican burrito, later we all need to cool down with a Lithuanian cold beet soup.</String>
+                <Sound>chats\SOBI0097.mp3</Sound>
+                <StringID>300274</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyOttoman" priority="Background">
+            <Sentence>
+                <String>This amount of Ottoman artillery is an abuse of funds! I will write a complaint to the honorless Sultan!</String>
+                <Sound>chats\SOBI0098.mp3</Sound>
+                <StringID>300275</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyPoles" priority="Background">
+            <Sentence>
+                <String>When this is over, I am going to challenge this enemy Hetman to a duel at the next Sejm!</String>
+                <Sound>chats\SOBI0099.mp3</Sound>
+                <StringID>300276</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyPortuguese" priority="Background">
+            <Sentence>
+                <String>The Portuguese knew that our cavalry couldn't cross the seas to burn down their Town Centers. Clever!</String>
+                <Sound>chats\SOBI0100.mp3</Sound>
+                <StringID>300277</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyRussian" priority="Background">
+            <Sentence>
+                <String>(complaining) Always rushing, the Russian! I could not even finish my meal.</String>
+                <Sound>chats\SOBI0101.mp3</Sound>
+                <StringID>300278</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemySioux" priority="Background">
+            <Sentence>
+                <String>The master’s eye makes the horse fat. Nobody seems to understand this better than the Lakota.</String>
+                <Sound>chats\SOBI0102.mp3</Sound>
+                <StringID>300279</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemySpanish" priority="Background">
+            <Sentence>
+                <String>My riders keep getting stuck in the Spanish Tercios, nasty!</String>
+                <Sound>chats\SOBI0103.mp3</Sound>
+                <StringID>300280</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemySwedes" priority="Background">
+            <Sentence>
+                <String>(theatrical) Our arch nemesis, the Swedes, will be victorious! (surprised) Unless their king is called Władysław - then he is actually our new king!</String>
+                <Sound>chats\SOBI0104.mp3</Sound>
+                <StringID>300281</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyInca" priority="Background">
+            <Sentence>
+                <String>The scythe has met the stone. Even our angriest farmers can't tear down those Inca walls and strongholds!</String>
+                <Sound>chats\SOBI0105.mp3</Sound>
+                <StringID>300282</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyChinese" priority="Background">
+            <Sentence>
+                <String>I wrote a nice letter to the Chinese emperor, but he never replied. I suppose his army's invasion counts.</String>
+                <Sound>chats\SOBI0106.mp3</Sound>
+                <StringID>300283</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyJapanese" priority="Background">
+            <Sentence>
+                <String>Our young Poles, distracted by Japanese fiction and food, completely missed the invasion!</String>
+                <Sound>chats\SOBI0107.mp3</Sound>
+                <StringID>300284</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosingEnemyIndian" priority="Background">
+            <Sentence>
+                <String>The elephant in the room is the Indian emperor who is trampling on my Sejm!</String>
+                <Sound>chats\SOBI0108.mp3</Sound>
+                <StringID>300285</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreLosing" priority="Background">
+            <Sentence>
+                <String>Are we losing or what?! Mój chłop, you can still turn the tide – yes? </String>
+                <Sound>chats\SOBI0109.mp3</Sound>
+                <StringID>300286</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeAreWinning" priority="Background">
+            <Sentence>
+                <String>For the integrity of the Polish-Lithuanian Commonwealth! Ogniem i Mieczem!</String>
+                <Sound>chats\SOBI0110.mp3</Sound>
+                <StringID>300287</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeShouldResign1" priority="Emergency">
+            <Sentence>
+                <String>Poland is not yet lost; emphasis on YET!</String>
+                <Sound>chats\SOBI0111.mp3</Sound>
+                <StringID>300288</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeShouldResign2" priority="Emergency">
+            <Sentence>
+                <String>A Pole is wise after the harm has been done. Are you wise yet?</String>
+                <Sound>chats\SOBI0112.mp3</Sound>
+                <StringID>300289</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWeShouldResign3" priority="Emergency">
+            <Sentence>
+                <String>Aaarghh! We are losing again, because that damned Sejm refused to send sufficient funds for my Winged Hussars!</String>
+                <Sound>chats\SOBI0113.mp3</Sound>
+                <StringID>300290</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenEnemiesGetMonopoly" priority="Emergency">
+            <Sentence>
+                <String>Gather your most ruthless pillagers! We've got buildings to burn.</String>
+                <Sound>chats\SOBI0114.mp3</Sound>
+                <StringID>300291</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersFirstNugget" priority="Background">
+            <Sentence>
+                <String>The first step in your career as Hajduk – treasure this moment.</String>
+                <Sound>chats\SOBI0115.mp3</Sound>
+                <StringID>300292</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNugget" priority="Background">
+            <Sentence>
+                <String>Roaming the steppe, looting the wilderness? It is the true Sarmatian way.</String>
+                <Sound>chats\SOBI0116.mp3</Sound>
+                <StringID>300293</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetCoin" priority="Background">
+            <Sentence>
+                <String>Woow, is that Ottoman silver? – Wash the blood off, then put it in the bank.</String>
+                <Sound>chats\SOBI0117.mp3</Sound>
+                <StringID>300294</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetFood" priority="Background">
+            <Sentence>
+                <String>Is that Bigos I smell? Or just a dead sheep? No matter, bring it. Let us feast!</String>
+                <Sound>chats\SOBI0118.mp3</Sound>
+                <StringID>300295</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetHeIsAhead" priority="Background">
+            <Sentence>
+                <String>You have the eye of a spy and the hands of a thief. I approve!</String>
+                <Sound>chats\SOBI0119.mp3</Sound>
+                <StringID>300296</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetMyBase" priority="Background">
+            <Sentence>
+                <String>Can you please train your looters in another player's base? Poland has been through enough.</String>
+                <Sound>chats\SOBI0120.mp3</Sound>
+                <StringID>300297</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetNatives" priority="Background">
+            <Sentence>
+                <String>What did you get? He looks a little lost. I would be, too, without a horse.</String>
+                <Sound>chats\SOBI0121.mp3</Sound>
+                <StringID>300298</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetSettlers" priority="Background">
+            <Sentence>
+                <String>You rescued a peasant? How noble! Now put a scythe in his hand and point him to the fields.</String>
+                <Sound>chats\SOBI0122.mp3</Sound>
+                <StringID>300299</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenHeGathersNuggetWood" priority="Background">
+            <Sentence>
+                <String>Congratulations! With that you can build a wooden .. horse!</String>
+                <Sound>chats\SOBI0123.mp3</Sound>
+                <StringID>300300</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNugget" priority="Background">
+            <Sentence>
+                <String>Excellent! More loot! War is expensive, and my Hussars do not ride for free.</String>
+                <Sound>chats\SOBI0124.mp3</Sound>
+                <StringID>300301</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetCoin" priority="Background">
+            <Sentence>
+                <String>Ah, złoty! I'll put it in the war chest before the Sejm tries to spend it.</String>
+                <Sound>chats\SOBI0125.mp3</Sound>
+                <StringID>300302</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetFood" priority="Background">
+            <Sentence>
+                <String>They say the way to a man's heart is through his stomach. In Poland, it's through a hearty meal of pierogi and kiełbasa.</String>
+                <Sound>chats\SOBI0126.mp3</Sound>
+                <StringID>300303</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetHisBase" priority="Background">
+            <Sentence>
+                <String>Finders keepers, as the Teutonic Knights used to say... before we crushed them.</String>
+                <Sound>chats\SOBI0127.mp3</Sound>
+                <StringID>300304</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetIAmAhead" priority="Background">
+            <Sentence>
+                <String>The secret to my treasuring success? Hire the riders of apocalypse to loot the lands!</String>
+                <Sound>chats\SOBI0128.mp3</Sound>
+                <StringID>300305</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetNatives" priority="Background">
+            <Sentence>
+                <String>Another local who is happy to join the ranks of my piechota! – I know, poor fellow can't afford a horse, bummer.</String>
+                <Sound>chats\SOBI0129.mp3</Sound>
+                <StringID>300306</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetSettlers" priority="Background">
+            <Sentence>
+                <String>A new subject for the crown! I'll see that he pays his taxes.</String>
+                <Sound>chats\SOBI0130.mp3</Sound>
+                <StringID>300307</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIGatherNuggetWood" priority="Background">
+            <Sentence>
+                <String>Some useful planks. We can reinforce the walls of Kamieniec with this.</String>
+                <Sound>chats\SOBI0131.mp3</Sound>
+                <StringID>300308</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenIWallIn" priority="Background">
+            <Sentence>
+                <String>When I want to feel all cozy, I build a nice barbican.</String>
+                <Sound>chats\SOBI0132.mp3</Sound>
+                <StringID>300309</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToAllyWhenWeGetMonopoly" priority="Background">
+            <Sentence>
+                <String>We came. We saw. God conquered!</String>
+                <Sound>chats\SOBI0133.mp3</Sound>
+                <StringID>300310</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemy1MinuteLeftEnemyMonopoly" priority="Background">
+            <Sentence>
+                <String>(calm) Your trade empire is vast, exposed, vulnerable – (agitated) to the riders of the Apocalypse that I've sent after you!!</String>
+                <Sound>chats\SOBI0134.mp3</Sound>
+                <StringID>300311</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyHeAdvancesAhead" priority="Background">
+            <Sentence>
+                <String>You gallop ahead like the devil! You might be a Tartar after all.</String>
+                <Sound>chats\SOBI0135.mp3</Sound>
+                <StringID>300312</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyHeIsAge1Late" priority="Background">
+            <Sentence>
+                <String>Look who decided to show up! Did you get stuck in the Pripet Marshes?</String>
+                <Sound>chats\SOBI0136.mp3</Sound>
+                <StringID>300313</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyHeIsStillAgeBehind" priority="Background">
+            <Sentence>
+                <String>You advance with the urgency of a noble after a heavy lunch. In fact, I believe you might be sleeping!</String>
+                <Sound>chats\SOBI0137.mp3</Sound>
+                <StringID>300314</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyHeReachesAge2Last" priority="Background">
+            <Sentence>
+                <String>Welcome! My Winged Hussars have been polishing their armor here for hours, waiting for you. </String>
+                <Sound>chats\SOBI0138.mp3</Sound>
+                <StringID>300315</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIDestroyedMonopoly" priority="Emergency">
+            <Sentence>
+                <String>Oh that Trading Post was yours? It was so small and insignificant. My horse must've stepped on it..</String>
+                <Sound>chats\SOBI0139.mp3</Sound>
+                <StringID>300316</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIntro" priority="Background">
+            <Sentence>
+                <String>I am Jan Sobieski, King of Poland and Grand Duke of Lithuania, and I'm honored to be your worst nightmare on the field of battle and in your base! Hahaha!</String>
+                <Sound>chats\SOBI0140.mp3</Sound>
+                <StringID>300317</StringID>
+            </Sentence>
+            <Sentence>
+                <String>Let's skip the pleasantries. Meet me and the Polish cavalry on the field of battle in aboouut 5 minutes! (evil) Then we will ... talk.</String>
+                <Sound>chats\SOBI0141.mp3</Sound>
+                <StringID>300318</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIntroWhenDifficultyHigher" priority="Background">
+            <Sentence>
+                <String>Enough with the boastful saber swings! The sharp point of my koncerz will find and pierce your heart in the heat of battle!</String>
+                <Sound>chats\SOBI0142.mp3</Sound>
+                <StringID>300319</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIntroWhenDifficultyLower" priority="Background">
+            <Sentence>
+                <String>Not quite ready to face a REAL cavalry charge yet, are you? No problem, let's practice with teddy bears for now. (short laugh)</String>
+                <Sound>chats\SOBI0143.mp3</Sound>
+                <StringID>300320</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyIntroWhenMapRepeats" priority="Background">
+            <Sentence>
+                <String>I agree, this map is so much fun with Polish cavalry on it!</String>
+                <Sound>chats\SOBI0144.mp3</Sound>
+                <StringID>300321</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISeeHisExplorerFirstTime" priority="Background">
+            <Sentence>
+                <String>Ah, your little Copernicus is here! Isn't my Commonwealth beautiful? Make sure you'll also explore Kraków, Gdańsk, and Vilnius.</String>
+                <Sound>chats\SOBI0145.mp3</Sound>
+                <StringID>300322</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISeeHisFirstMilitary" priority="Background">
+            <Sentence>
+                <String>Ahh, I see you're trying to form a military banner, but still a few men short. </String>
+                <Sound>chats\SOBI0146.mp3</Sound>
+                <StringID>300323</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISeeHisFirstMilitaryMyTown" priority="Background">
+            <Sentence>
+                <String>(upset) WHAT is this poczet doing in my base?!</String>
+                <Sound>chats\SOBI0147.mp3</Sound>
+                <StringID>300324</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisArmyMyBaseLarge" priority="Background">
+            <Sentence>
+                <String>Kurczę! That is a sizeable army, but don't forget MY army has more horses than your soldiers have feet!</String>
+                <Sound>chats\SOBI0148.mp3</Sound>
+                <StringID>300325</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisArmyMyBaseMedium" priority="Background">
+            <Sentence>
+                <String>(sarcastically mumbling to himself) hmm-Hm! Some piechota, pathetic riders with little daggers, (slightly surprised) Artillery? (continues) some useless 'hero'.. - (concluding) interesting! Interesting! But you'll still lose.</String>
+                <Sound>chats\SOBI0149.mp3</Sound>
+                <StringID>300326</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisArmyMyBaseOverrun" priority="Background">
+            <Sentence>
+                <String>Do licha! Did my beloved Winged Hussars turn on me or what demon did just fly through my base?!</String>
+                <Sound>chats\SOBI0150.mp3</Sound>
+                <StringID>300327</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisArmyMyBaseSmall" priority="Background">
+            <Sentence>
+                <String>These little boys in my base, are they cosplaying as soldiers?</String>
+                <Sound>chats\SOBI0151.mp3</Sound>
+                <StringID>300328</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyISpotHisTC" priority="Background">
+            <Sentence>
+                <String>When tourists come to visit our Wawel they say wooow! But at your place the plaster is flying off!</String>
+                <Sound>chats\SOBI0152.mp3</Sound>
+                <StringID>300329</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyLull" priority="Background">
+            <Sentence>
+                <String>If I could free Europe from the Ottoman chokehold, then YOU will be child's play!</String>
+                <Sound>chats\SOBI0153.mp3</Sound>
+                <StringID>300330</StringID>
+            </Sentence>
+            <Sentence>
+                <String>Have you ever been trampled on by a war horse? – No? I heard from our enemies that it's a humbling experience. It is your lucky day!</String>
+                <Sound>chats\SOBI0154.mp3</Sound>
+                <StringID>300331</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyMayIResign" priority="Emergency">
+            <Sentence>
+                <String>I'm ready to admit defeat. Just promise me you won't partition Poland. Deal?</String>
+                <Sound>chats\SOBI0155.mp3</Sound>
+                <StringID>300332</StringID>
+            </Sentence>
+            <Sentence>
+                <String>This time no Winged Hussars will save the day. Let us end this?</String>
+                <Sound>chats\SOBI0156.mp3</Sound>
+                <StringID>300333</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyTheyDestroyedMonopoly" priority="Background">
+            <Sentence>
+                <String>Splendid! You have guts after all. I was hoping we would eventually settle this on the field of battle. Charge!</String>
+                <Sound>chats\SOBI0157.mp3</Sound>
+                <StringID>300334</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersFirstNugget" priority="Background">
+            <Sentence>
+                <String>Copernicus already found that one, but he told me it wouldn't be worth my time.</String>
+                <Sound>chats\SOBI0158.mp3</Sound>
+                <StringID>300335</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNugget" priority="Background">
+            <Sentence>
+                <String>I don't know how much slower I can clap my hands to show how unimpressed I am by your little treasure hunt!</String>
+                <Sound>chats\SOBI0159.mp3</Sound>
+                <StringID>300336</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetCoin" priority="Background">
+            <Sentence>
+                <String>Not all that glitters is gold! This land is crying tears of pain, because you put your boot on it.</String>
+                <Sound>chats\SOBI0160.mp3</Sound>
+                <StringID>300337</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetFood" priority="Background">
+            <Sentence>
+                <String>Did you notice the Polish eagle watching you as you steal food? Sooner or later he will snatch it back!</String>
+                <Sound>chats\SOBI0161.mp3</Sound>
+                <StringID>300338</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetHeIsAhead" priority="Background">
+            <Sentence>
+                <String>You loot the land like a Lisowchik! Loot me and you'll swiftly know the penalty!</String>
+                <Sound>chats\SOBI0162.mp3</Sound>
+                <StringID>300339</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetMyBase" priority="Background">
+            <Sentence>
+                <String>Stolen things don't burn – but you will make a spectacular fire!</String>
+                <Sound>chats\SOBI0163.mp3</Sound>
+                <StringID>300340</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetNatives" priority="Background">
+            <Sentence>
+                <String>What do you want with this man whose words you don't understand? I speak at least five languages, just send him to me.</String>
+                <Sound>chats\SOBI0164.mp3</Sound>
+                <StringID>300341</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetSettlers" priority="Background">
+            <Sentence>
+                <String>Hey! Swój chłop! We will get him back! – Dead or alive!</String>
+                <Sound>chats\SOBI0165.mp3</Sound>
+                <StringID>300342</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeGathersNuggetWood" priority="Background">
+            <Sentence>
+                <String>Why do you need more wood? You are already made of wood and will taste my axe soon!</String>
+                <Sound>chats\SOBI0166.mp3</Sound>
+                <StringID>300343</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenHeWallsIn" priority="Background">
+            <Sentence>
+                <String>Walls? You do realize we have more than horsemen in our army, tak?</String>
+                <Sound>chats\SOBI0167.mp3</Sound>
+                <StringID>300344</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIClaimFirstTrade" priority="Background">
+            <Sentence>
+                <String>Ahh! My trading post just opened! COIN is what I'm after. I am already stuffed from the pierogi.</String>
+                <Sound>chats\SOBI0168.mp3</Sound>
+                <StringID>300345</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNugget" priority="Background">
+            <Sentence>
+                <String>Gifts! I love gifts! – and this land is giving me plenty.</String>
+                <Sound>chats\SOBI0169.mp3</Sound>
+                <StringID>300346</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetCoin" priority="Background">
+            <Sentence>
+                <String>Gifts! I love gifts! – and this land is giving me plenty.</String>
+                <Sound>chats\SOBI0169.mp3</Sound>
+                <StringID>300346</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetFood" priority="Background">
+            <Sentence>
+                <String>It's not your rabbit, so don't be rabid about it!</String>
+                <Sound>chats\SOBI0171.mp3</Sound>
+                <StringID>300348</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetHisBase" priority="Background">
+            <Sentence>
+                <String>There are no lost-and-found offices in Poland, because everything you lose is obviously mine!</String>
+                <Sound>chats\SOBI0172.mp3</Sound>
+                <StringID>300349</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetIAmAhead" priority="Background">
+            <Sentence>
+                <String>You see, I'm on a horse. Of course, I will gather these lavish gifts faster than you little Piechur!</String>
+                <Sound>chats\SOBI0173.mp3</Sound>
+                <StringID>300350</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetNatives" priority="Background">
+            <Sentence>
+                <String>It is only one guy now, but wait until he tells his people! They will form a whole banner in my army.</String>
+                <Sound>chats\SOBI0174.mp3</Sound>
+                <StringID>300351</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetSettlers" priority="Background">
+            <Sentence>
+                <String>I freed this civilian - he is going to make a fine contribution to the Sejm.</String>
+                <Sound>chats\SOBI0175.mp3</Sound>
+                <StringID>300352</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenIGatherNuggetWood" priority="Background">
+            <Sentence>
+                <String>More wood, more Folwarks, more ARMY!</String>
+                <Sound>chats\SOBI0176.mp3</Sound>
+                <StringID>300353</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenTheyClaimFirstTrade" priority="Background">
+            <Sentence>
+                <String>Pah! Sooner or later these people will realize they traded their freedom for your greed.</String>
+                <Sound>chats\SOBI0177.mp3</Sound>
+                <StringID>300354</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenTheyGetMonopoly" priority="Background">
+            <Sentence>
+                <String>Really? A trade monopoly?! Are you scared to face my cavalry? – You better be.</String>
+                <Sound>chats\SOBI0178.mp3</Sound>
+                <StringID>300355</StringID>
+            </Sentence>
+        </Tag>
+        <Tag type="AIChat" name="ToEnemyWhenWeGetMonopoly" priority="Background">
+            <Sentence>
+                <String>Once we control the trade routes, your price to buy into Polish nobility will rise A LOT! (laughs)</String>
+                <Sound>chats\SOBI0179.mp3</Sound>
+                <StringID>300356</StringID>
+            </Sentence>
+        </Tag>
+    </Chatset>
 	<Chatset name="Cunhambebe">
 	   <Tag type="AiChat" name="ToEnemyMayIResign" priority="Emergency">
 			<Sentence>

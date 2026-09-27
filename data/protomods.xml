@@ -484,7 +484,6 @@
 	<train row="0" page="6" column="0">FinnishHouse</train>
 	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
-    <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
     <train row="0" page="6" column="19">OliveOrchard</train>
     <train row="0" page="6" column="10">OssusSanctuary</train>
@@ -612,8 +611,7 @@
 	  <rate type="ZuluKraal">0.500000</rate>
 	  <rate type="ZuluHerbalistMarket">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.777300</rate>
-      <rate type="PolishCrops" resource="Gold">0.598500</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -694,7 +692,6 @@
 	<train row="0" page="6" column="0">FinnishHouse</train>
 	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
-    <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
     <train row="0" page="6" column="19">OliveOrchard</train>
     <train row="0" page="6" column="10">OssusSanctuary</train>
@@ -822,8 +819,7 @@
 	  <rate type="ZuluKraal">0.500000</rate>
 	  <rate type="ZuluHerbalistMarket">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.777300</rate>
-      <rate type="PolishCrops" resource="Gold">0.598500</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -906,7 +902,6 @@
 	<train row="0" page="6" column="0">FinnishHouse</train>
 	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
-    <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
     <train row="0" page="6" column="19">OliveOrchard</train>
     <train row="0" page="6" column="10">OssusSanctuary</train>
@@ -1034,8 +1029,7 @@
 	  <rate type="ZuluKraal">0.500000</rate>
 	  <rate type="ZuluHerbalistMarket">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -1116,7 +1110,6 @@
 	<train row="0" page="6" column="0">FinnishHouse</train>
 	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
-    <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
     <train row="0" page="6" column="19">OliveOrchard</train>
     <train row="0" page="6" column="10">OssusSanctuary</train>
@@ -1232,9 +1225,8 @@
 	  <rate type="AbstractWhale">0.630000</rate>
       <rate type="Huntable">1.040000</rate>
       <rate type="Mill">0.840000</rate>
+      <rate type="AbstractFolwark">0.630000</rate>
       <rate type="Plantation">0.630000</rate>
-      <rate type="PolishCrops" resource="Food">0.777300</rate>
-      <rate type="PolishCrops" resource="Gold">0.598500</rate>
       <rate type="Tree">0.620000</rate>
       <rate type="Herdable">2.500000</rate>
       <rate type="AbstractMine">0.740000</rate>
@@ -1300,6 +1292,214 @@
       <rate type="CowboyRanch">0.630000</rate>
     </protoaction>
 </unit>
+<unit name="deNatNoaidi">
+    <train row="0" page="6" column="0">ZuluHut</train>
+	<train row="0" page="6" column="2">ZuluHerbalistMarket</train>
+	<train row="0" page="6" column="3">YorubaField</train>
+	<train row="0" page="6" column="3">ZuluKraal</train>
+	<train row="0" page="6" column="11">ZuluSangomaHut</train>
+	<train row="0" page="6" column="10">EgyptianMonument</train>
+    <train row="0" page="6" column="10">AfricanMosque</train>
+    <train row="0" page="6" column="12">YorubaWarSettlement</train>
+	<train row="0" page="6" column="12">ZuluWarSettlement</train>
+    <train row="0" page="6" column="13">YorubaStables</train>
+	<train row="0" page="6" column="13">ZuluHorseKraal</train>
+    <train row="0" page="6" column="6">YorubaTower</train>
+	<train row="0" page="6" column="6">ZuluTower</train>
+    <train row="0" page="6" column="15">YorubaPlaza</train>
+    <train row="0" page="6" column="16">YorubaPalace</train>
+    <train row="0" page="6" column="3">EgyptianField</train>
+    <train row="0" page="6" column="6">EgyptianStela</train>
+    <train row="0" page="6" column="15">EgyptianTemple</train>
+    <train row="0" page="6" column="15">ZuluGranaryKraal</train>
+	<train row="0" page="6" column="16">ZuluRoyalHut</train>
+	<train row="0" page="6" column="0">HouseNorth</train>
+	<train row="0" page="6" column="0">HouseAnglos</train>
+	<train row="0" page="6" column="0">HouseLatin</train>
+	<train row="0" page="6" column="0">FinnishHouse</train>
+	<train row="0" page="6" column="0">ScottishBurgh</train>
+    <train row="0" page="6" column="3">FinnishRanch</train>
+    <train row="0" page="6" column="4">PolishFolwark</train>
+    <train row="0" page="6" column="19">OliveOrchard</train>
+    <train row="0" page="6" column="10">OssusSanctuary</train>
+    <train row="0" page="6" column="11">OssusOssuary</train>
+    <train row="0" page="6" column="12">OssusBoneyard</train>
+    <train row="0" page="6" column="14">OssusEnclave</train>
+    <train row="0" page="6" column="16">OssusLibrary</train>
+    <train row="0" page="6" column="17">OssusFountainOfYouth</train>
+    <train row="0" page="6" column="2">WesternTradePost</train>
+    <train row="0" page="6" column="2">MayanCabal</train>
+    <train row="0" page="6" column="3">CampfirePot</train>
+    <train row="0" page="6" column="1">CaribHut</train>
+    <train row="0" page="6" column="1">TreeHuts</train>
+	<train row="0" page="6" column="11">NativeGatheringHouse</train>
+    <train row="0" page="6" column="11">WarSettlement</train>
+    <train row="0" page="6" column="11">ComancheWarSettlement</train>
+    <train row="0" page="6" column="12">RainforestSentryPost</train>
+	<train row="0" page="6" column="13">ArtilleryScrapyard</train>
+	<train row="0" page="6" column="16">CaribbeanTreePlot</train>
+    <train row="0" page="6" column="3">TupiPlantation</train>
+    <train row="0" page="6" column="11">TupiWarSettlement</train>
+    <train row="0" page="6" column="12">AnimalPen</train>
+	<train row="0" page="6" column="12">KhmerElephantStables</train>
+	<train row="0" page="6" column="11">KhmerBarracks</train>
+    <train row="0" page="6" column="6">KhmerTower</train>
+    <train row="0" page="6" column="4">KhmerChickenCoop</train>
+    <train row="0" page="6" column="0">PolynesianCeremonialSite</train>
+	<train row="0" page="6" column="4">PolynesianLivestockPen</train>
+    <train row="0" page="6" column="1">ComancheHorsemenCamp</train>
+    <train row="0" page="6" column="1">MuiscaBohio</train>
+    <train row="0" page="6" column="1">CharruaTolderia</train>
+    <train row="0" page="6" column="13">SentryPost</train>
+    <train row="0" page="6" column="13">InuitSentryPost</train>
+	<train row="0" page="6" column="13">PolynesianSentryTower</train>
+    <train row="0" page="6" column="0">MayanHouse</train>
+	<train row="0" page="6" column="0">RapaNuyShack</train>
+    <train row="0" page="6" column="0">Igloo</train>
+    <train row="0" page="6" column="3">CharruaPasture</train>
+	<train row="0" page="6" column="3">RapaNuyVegetablePatch</train>
+	<train row="0" page="6" column="3">CalusaFarm</train>
+    <train row="0" page="6" column="3">InuitIceFishingHole</train>
+	<train row="0" page="6" column="4">InuitFarm</train>
+    <train row="0" page="6" column="11">WarTemple</train>
+	<train row="0" page="6" column="11">CharruaWarSettlement</train>
+    <train row="0" page="6" column="11">CherokeeWarSettlement</train>
+	<train row="0" page="6" column="11">RapaNuyWarSettlement</train>
+    <train row="0" page="6" column="11">InuitWarSettlement</train>
+    <train row="0" page="6" column="0">CherokeeHut</train>
+	<train row="0" page="6" column="12">CherokeeStables</train>
+	<train row="0" page="6" column="18">MayanFort</train>
+    <train row="0" page="6" column="12">InuitStables</train>
+    <train row="0" page="6" column="12">CharruaCorral</train>
+    <train row="0" page="6" column="12">ComanchePaddock</train>
+	<train row="0" page="6" column="14">RapaNuyArtilleryFoundry</train>
+    <train row="0" page="6" column="14">CherokeeArtilleryFoundry</train>
+    <train row="0" page="6" column="14">ComancheArtilleryFoundry</train>
+    <train row="0" page="6" column="14">InuitArtilleryFoundry</train>
+    <train row="0" page="6" column="14">MayanArtilleryFoundry</train>
+    <train row="0" page="6" column="14">CharruaArtilleryFoundry</train>
+    <train row="0" page="6" column="6">MayanOutpost</train>
+    <train row="0" page="6" column="16">InuitPlantation</train>
+    <train row="0" page="6" column="16">CalusaShellStalls</train>
+    <train row="0" page="6" column="16">CharruaFabricHut</train>
+    <train row="0" page="6" column="0">Hideout</train>
+    <train row="0" page="6" column="2">TradingCamp</train>
+    <train row="0" page="6" column="5">PirateDocks</train>
+    <train row="0" page="6" column="10">Lookout</train>
+    <train row="0" page="255" column="1">FishermanBountyAI</train>
+    <train row="0" page="6" column="16">SunkenTreasureShip</train>
+    <train row="0" page="6" column="11">PirateEncampment</train>
+    <train row="0" page="6" column="12">PirateStables</train>
+    <train row="0" page="6" column="17">OutlawHangout</train>
+    <train row="0" page="6" column="13">ArtilleryShip</train>
+    <train row="0" page="6" column="21">FortTortuga</train>
+    <train row="0" page="6" column="0">JesuitHouse</train>
+	<train row="0" page="6" column="2">JesuitMarket</train>
+    <train row="0" page="6" column="4">BanquetTable</train>
+	<train row="0" page="6" column="10">JesuitChurch</train>
+	<train row="0" page="6" column="11">JesuitCollege</train>
+    <train row="0" page="6" column="12">JesuitCantonment</train>
+    <train row="0" page="6" column="7">MoroccanPlantation</train>
+    <train row="0" page="6" column="2">MoroccanMarket</train>
+    <train row="0" page="6" column="15">CowboyCoalMine</train>
+    <train row="0" page="6" column="11">CowboySaloon</train>
+    <train row="0" page="6" column="14">CowboyCanyonStronghold</train>
+    <train row="0" page="6" column="12">CowboyStables</train>
+    <train row="0" page="6" column="16">CowboyInn</train>
+    <train row="0" page="6" column="13">CowboyDynamiteShop</train>
+    <train row="0" page="6" column="0">CowboyRanch</train>
+	<train row="0" page="6" column="16">CowboyLumberyard</train>
+    <train row="0" page="6" column="20">CowboyCantina</train>
+    <train row="0" page="6" column="21">CowboyNativeCamp</train>
+    <train row="0" page="6" column="1">CalusaHouse</train>
+	<train row="0" page="6" column="3">CalusaFarm</train>
+    <train row="0" page="6" column="12">CalusaSeminoleChickee</train>
+    <train row="0" page="6" column="16">CalusaShellStalls</train>
+    <train row="0" page="6" column="11">CalusaWarSettlement</train>
+	<train row="0" page="6" column="5">CalusaWatercourt</train>
+	<train row="0" page="6" column="0">HouseCaucasus</train>
+    <train row="0" page="6" column="11">GeorgianArmyCamp</train>
+    <train row="0" page="6" column="12">GeorgianKeep</train>
+    <train row="0" page="6" column="10">FortifiedChurch</train>
+    <train row="0" page="6" column="6">ArmenianNakhTower</train>
+    <train row="0" page="6" column="4">ArmenianGrainCartBuilding</train>
+    <train row="0" page="6" column="10">Chapel</train>
+    <train row="0" page="6" column="17">GrandHospital</train>
+    <train row="0" page="6" column="17">ScottishCouncil</train>
+    <train row="0" page="6" column="14">BohemianMuseum</train>
+    <train row="0" page="255" column="1">PlantedForest</train>
+    <protoaction mergeMode='replace'>
+      <name>Gather</name>
+      <rate type="AbstractFish">1.700000</rate>
+	  <rate type="AbstractWhale">1.700000</rate>
+      <rate type="Huntable">1.700000</rate>
+      <rate type="Mill">1.340000</rate>
+      <rate type="AbstractFolwark">1.000000</rate>
+      <rate type="Plantation">1.000000</rate>
+      <rate type="Tree">1.000000</rate>
+      <rate type="Herdable">4.000000</rate>
+      <rate type="AbstractMine">1.200000</rate>
+      <rate type="AbstractBerryBush">1.340000</rate>
+      <rate type="Farm">1.000000</rate>
+      <rate type="CalusaFarm">1.000000</rate>
+      <rate type="CalusaShellStalls">1.000000</rate>
+      <rate type="ypRicePaddy" resource="Food">1.000000</rate>
+      <rate type="ypBerryBuilding">1.340000</rate>
+      <rate type="ypRicePaddy" resource="Gold">0.540000</rate>
+      <rate type="ypGroveBuilding">1.000000</rate>
+      <rate type="deFurTrade" yield="1.100000">1.200000</rate>
+      <rate type="AbstractInfiniteCrate">16.000000</rate>
+      <rate type="deTorpBush2">1.340000</rate>
+      <rate type="AbstractMountainMonastery">1.200000</rate>
+      <rate type="deField" resource="Food">1.000000</rate>
+      <rate type="deField" resource="Gold">0.754000</rate>
+      <rate type="deField" resource="Wood">0.680000</rate>
+      <rate type="deField" resource="Influence">0.680000</rate>
+      <rate type="deHacienda">0.500000</rate>
+      <rate type="deHacienda" resource="Food">1.000000</rate>
+      <rate type="deHacienda" resource="Gold">0.680000</rate>
+      <rate type="deHacienda" resource="Wood">1.500000</rate>
+      <rate type="PlantedForest">1.000000</rate>
+      <rate type="AmasiCow">4.000000</rate>
+	  <rate type="ZuluKraal">1.000000</rate>
+	  <rate type="ZuluHerbalistMarket">1.000000</rate>
+      <rate type="YorubaField" resource="Food">1.000000</rate>
+      <rate type="YorubaField" resource="Gold">1.000000</rate>
+      <rate type="YorubaField" resource="Wood">1.000000</rate>
+      <rate type="EgyptianField" resource="Food">0.754000</rate>
+      <rate type="EgyptianField" resource="Gold">0.754000</rate>
+      <rate type="EgyptianField" resource="Wood">0.754000</rate>
+	  <rate type="FinnishRanch">0.500000</rate>
+	  <rate type="FinnishRanch" resource="Food">0.500000</rate>
+      <rate type="FinnishRanch" resource="Gold">0.500000</rate>
+      <rate type="FinnishRanch" resource="Wood">0.500000</rate>
+      <rate type="OssusLibrary">1.000000</rate>
+      <rate type="CaribbeanTreePlot">1.000000</rate>
+      <rate type="CampfirePot">1.340000</rate>
+      <rate type="TupiPlantation" resource="Food">1.340000</rate>
+      <rate type="TupiPlantation" resource="Wood">1.340000</rate>
+      <rate type="CharruaWildCattle">1.340000</rate>
+      <rate type="CharruaRubiaGalegaCattle">1.340000</rate>
+      <rate type="CharruaFabricHut">1.000000</rate>
+      <rate type="CalusaShellStalls">1.000000</rate>
+	  <rate type="PolynesianCeremonialSite">0.200000</rate>
+	  <rate type="PolynesianCeremonialSite" resource="Trade">1.000000</rate>
+      <rate type="CalusaFarm">1.000000</rate>
+      <rate type="InuitIceFishingHole">1.340000</rate>
+      <rate type="RapaNuyVegetablePatch" resource="Food">0.754000</rate>
+      <rate type="RapaNuyVegetablePatch" resource="Wood">0.754000</rate>
+      <rate type="RapaNuyVegetablePatch" resource="Gold">0.754000</rate>
+      <rate type="InuitPlantation" resource="Gold">1.000000</rate>
+      <rate type="InuitPlantation" resource="Wood">1.000000</rate>
+      <rate type="FishermanBounty">1.000000</rate>
+      <rate type="FishermanBountyAI">1.000000</rate>
+      <rate type="MoroccanPlantation" resource="Wood">1.000000</rate>
+      <rate type="MoroccanPlantation" resource="Influence">1.000000</rate>
+      <rate type="MoroccanMarket">1.000000</rate>
+      <rate type="CowboyLumberyard">1.000000</rate>
+      <rate type="CowboyRanch">1.000000</rate>
+    </protoaction>
+</unit>
 <unit name="deSettlerAfrican">
     <train row="0" page="6" column="0">ZuluHut</train>
 	<train row="0" page="6" column="2">ZuluHerbalistMarket</train>
@@ -1346,8 +1546,7 @@
       <rate type="Farm">0.500000</rate>
 	  <rate type="ZuluKraal">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -1511,8 +1710,7 @@
       <rate type="AbstractBerryBush">0.550000</rate>
       <rate type="Farm">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
 	  <rate type="OliveOrchard">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
@@ -1544,7 +1742,6 @@
 	<train row="0" page="6" column="0">FinnishHouse</train>
 	<train row="0" page="6" column="0">ScottishBurgh</train>
     <train row="0" page="6" column="3">FinnishRanch</train>
-    <train row="0" page="6" column="3">PolishCrops</train>
     <train row="0" page="6" column="4">PolishFolwark</train>
     <train row="0" page="6" column="19">OliveOrchard</train>
     <train row="0" page="6" column="10">OssusSanctuary</train>
@@ -1563,9 +1760,8 @@
       <rate type="PlantedForest">1.000000</rate>
       <rate type="OssusLibrary">1.000000</rate>
       <rate type="Mill">1.340000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="Plantation">1.000000</rate>
-      <rate type="PolishCrops" resource="Food">1.240000</rate>
-      <rate type="PolishCrops" resource="Gold">0.950000</rate>
       <rate type="Herdable">4.000000</rate>
       <rate type="Huntable">1.700000</rate>
       <rate type="AbstractMine">1.200000</rate>
@@ -1594,6 +1790,7 @@
     </protoaction>
 </unit>
 <unit name="ypSettlerAsian">
+    <train row="0" page="255" column="1">PlantedForest</train>
 	<protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -1608,8 +1805,7 @@
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="ypRicePaddy" resource="Gold">0.340000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -1629,6 +1825,7 @@
     </protoaction>
 </unit>
 <unit name="ypSettlerIndian">
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -1642,8 +1839,7 @@
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="ypRicePaddy" resource="Gold">0.340000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -1663,6 +1859,7 @@
     </protoaction>
 </unit>
 <unit name="ypSettlerJapanese">
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.670000</rate>
@@ -1676,8 +1873,7 @@
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
       <rate type="ypGroveBuilding">0.500000</rate>
@@ -1696,14 +1892,14 @@
     </protoaction>
 </unit>
 <unit name="Coureur">
+    <train row="0" page="255" column="1">PlantedForest</train>
     <protoaction mergeMode='replace'>
       <name>Gather</name>
       <rate type="AbstractFish">0.840000</rate>
 	  <rate type="AbstractWhale">0.630000</rate>
       <rate type="Huntable">1.040000</rate>
       <rate type="Mill">0.840000</rate>
-      <rate type="PolishCrops" resource="Food">0.777300</rate>
-      <rate type="PolishCrops" resource="Gold">0.598500</rate>
+      <rate type="AbstractFolwark">0.630000</rate>
       <rate type="AbstractMine">0.740000</rate>
       <rate type="Plantation">0.630000</rate>
       <rate type="Tree">0.620000</rate>
@@ -1816,8 +2012,7 @@
       <rate type="CommunityPlaza">0.100000</rate>
 	  <rate type="PolynesianCeremonialSite">0.100000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="InuitIceFishingHole">0.670000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
@@ -1948,6 +2143,21 @@
 	<tech row="0" page="1" column="14">ChurchTudorConquestOfIreland</tech>
 	<tech row="0" page="1" column="14">ChurchJacobitism</tech>
 	<tech row="0" page="1" column="15">ChurchHighlandHost</tech>
+</unit>
+<unit name="deChurchPolish">
+    <tech row="0" page="1" column="0">Bastion</tech>
+    <tech row="0" page="1" column="0">MalteseBastion</tech>
+    <tech row="0" page="1" column="1">ChurchGasLighting</tech>
+    <tech row="0" page="1" column="2">ChurchTownWatch</tech>
+    <tech row="0" page="1" column="3">ChurchMercantilism</tech>
+    <tech row="0" page="1" column="4">ChurchMissionFervor</tech>
+    <tech row="0" page="1" column="5">ChurchEnlightenment</tech>
+    <tech row="0" page="1" column="6">ChurchStandingArmy</tech>
+    <tech row="0" page="1" column="7">ChurchMassCavalry</tech>
+    <tech row="0" page="1" column="8">DEChurchLiberumVeto</tech>
+    <tech row="0" page="1" column="9">DEChurchCrownJanissaries</tech>
+    <tech row="0" page="1" column="9">DEChurchCrownGrenadiers</tech>
+    <tech row="0" page="1" column="10">DEChurchBarConfederation</tech>
 </unit>
 <unit name="ypMonastery">
 	<tech row="0" page="1" column="0">ypKhmerMonasteryPetAura</tech>
@@ -2363,7 +2573,6 @@
     <train row="0" page="0" column="0">Piroga</train>
     <train row="0" page="0" column="0">ScottishCurrach</train>
 	<train row="0" page="0" column="1">StJohnGalley</train>
-	<train row="0" page="0" column="1">DanishGunboat</train>
 	<train row="0" page="0" column="1">NokaCanoe</train>
 	<train row="0" page="0" column="1">OutriggerCanoe</train>
 	<train row="0" page="0" column="1">Korjaal</train>
@@ -2536,23 +2745,6 @@
 <unit name="FishingBoat">
     <train row="0" page="0" column="0">CalusaFishTrap</train>
     <train row="0" page="0" column="0">ScottishCrannog</train>
-    <protoaction>
-      <name>Build</name>
-      <rate type="CalusaFishTrap">1.000000</rate>
-      <rate type="ScottishCrannog">1.000000</rate>
-    </protoaction>
-</unit>
-<unit name="deFishingBoatAfrican">
-    <protoaction>
-      <name>Build</name>
-      <rate type="CalusaFishTrap">1.000000</rate>
-    </protoaction>
-</unit>
-<unit name="ypFishingBoatAsian">
-    <protoaction>
-      <name>Build</name>
-      <rate type="CalusaFishTrap">1.000000</rate>
-    </protoaction>
 </unit>
 <unit name="Pikeman">
     <flag>CanAutoHeal</flag>
@@ -2864,6 +3056,18 @@
       <rate type="YPLivestockPenAsian">1.000000</rate>
       <rate type="deLivestockMarket">0.500000</rate>
       <rate type="deFolwarkLivestock">1.000000</rate>
+    </protoaction>
+</unit>
+<unit name="Pig">
+    <protoaction mergeMode='replace'>
+      <name>Gather</name>
+      <rate type="LivestockPen">0.500000</rate>
+      <rate type="AbstractLivestockBuilding">0.500000</rate>
+      <rate type="Farm">0.500000</rate>
+      <rate type="ypVillage">0.500000</rate>
+      <rate type="YPLivestockPenAsian">0.500000</rate>
+      <rate type="deLivestockMarket">0.250000</rate>
+      <rate type="deFolwarkLivestock">0.500000</rate>
     </protoaction>
 </unit>
 <unit name="deChonkyCattle">
@@ -3298,125 +3502,6 @@
     <protoaction>
       <name>ShrineGather</name>
       <rate type="AbstractShrine">0.150000</rate>
-    </protoaction>
-  </unit>
-  <unit id="6366" name="Pig">
-    <dbid>10366</dbid>
-    <displaynameid>600640</displaynameid>
-    <obstructionradiusx>0.4900</obstructionradiusx>
-    <obstructionradiusz>0.4900</obstructionradiusz>
-    <idletimeout>3.0000</idletimeout>
-    <maxvelocity>4.0000</maxvelocity>
-    <maxrunvelocity>6.0000</maxrunvelocity>
-    <movementtype>land</movementtype>
-    <turnrate>18.0000</turnrate>
-    <wanderdistance>4</wanderdistance>
-    <animfile>units\animals\pig\pig.xml</animfile>
-    <impacttype>Animal</impacttype>
-    <icon>resources\art\units\pig_icon.png</icon>
-    <portraiticon>resources\art\units\pig_portrait.png</portraiticon>
-    <rollovertextid>22828</rollovertextid>
-    <shortrollovertextid>25709</shortrollovertextid>
-    <initialhitpoints>20.0000</initialhitpoints>
-    <maxhitpoints>20.0000</maxhitpoints>
-    <los>9.0000</los>
-    <unitaitype>HerdAnimal</unitaitype>
-    <trainpoints>10.0000</trainpoints>
-    <buildlimit>30</buildlimit>
-    <sharedbuildlimitunit>Sheep</sharedbuildlimitunit>
-    <sharedbuildlimitunittypes>
-      <unittype>AbstractCaprine</unittype>
-    </sharedbuildlimitunittypes>
-    <bounty>0.0000</bounty>
-    <cost resourcetype="Food">100.0000</cost>
-    <carrycapacity resourcetype="Food">400.0000</carrycapacity>
-    <initialresource resourcetype="Food">50.0000</initialresource>
-    <resourcedecay>0.7500</resourcedecay>
-    <resourcesubtype>meat</resourcesubtype>
-    <allowedage>0</allowedage>
-    <decay delay="0.0000" duration="0.0000">
-    </decay>
-    <minimapcolor red="1.0000" blue="1.0000" green="1.0000">
-    </minimapcolor>
-    <gathererlimit>8</gathererlimit>
-    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
-    <unittype>LogicalTypeEasySelectAvoid</unittype>
-    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeGarrisonInShips</unittype>
-    <unittype>LogicalTypeVillagersAttack</unittype>
-    <unittype>Unit</unittype>
-    <unittype>Resource</unittype>
-    <unittype>HuntedResource</unittype>
-    <unittype>AnimalPrey</unittype>
-    <unittype>Herdable</unittype>
-    <unittype>NatureClass</unittype>
-    <unittype>Food</unittype>
-    <unittype>AbstractCaprine</unittype>
-    <flag>CivSpecificText</flag>
-    <flag>NonAutoFormedUnit</flag>
-    <flag>InvulnerableIfGaia</flag>
-    <flag>ColorTransformNonGaia</flag>
-    <flag>CollidesWithProjectiles</flag>
-    <flag>ConstrainOrientation</flag>
-    <flag>CorpseDecays</flag>
-    <flag>DieAtZeroResources</flag>
-    <flag>DoNotDieAtZeroHitpoints</flag>
-    <flag>DontRotateObstruction</flag>
-    <flag>DoppleOnlyWhenDead</flag>
-    <flag>ObscuredByUnits</flag>
-    <flag>OrientUnitWithGround</flag>
-    <flag>RMCanRotate</flag>
-    <flag>Wanders</flag>
-    <flag>Tracked</flag>
-    <flag>UseSharedBuildLimit</flag>
-    <flag>ApplyResourceReturnIfDeleted</flag>
-    <flag>InvulnerableToAreaDamage</flag>
-    <command page="0" column="0">deSellLivestockForWood</command>
-    <command page="0" column="1">deSellLivestockForCoin</command>
-    <command page="10" column="7">Delete</command>
-    <command page="10" column="0">Garrison</command>
-    <command page="10" column="1">Stop</command>
-    <tactics>herd.tactics</tactics>
-    <protoaction>
-      <name>AutoGatherFood</name>
-      <rate type="Food">0.200000</rate>
-    </protoaction>
-    <protoaction>
-      <name>AutoGatherFood2</name>
-      <rate type="Food">0.200000</rate>
-    </protoaction>
-    <protoaction>
-      <name>AutoGatherXP</name>
-      <rate type="XP">0.080000</rate>
-    </protoaction>
-    <protoaction>
-      <name>AutoGatherInfluence</name>
-      <rate type="Influence">0.050000</rate>
-      <fullcapacitymultiplier>3.0</fullcapacitymultiplier>
-    </protoaction>
-    <protoaction>
-      <name>Gather</name>
-      <rate type="LivestockPen">1.000000</rate>
-      <rate type="AbstractLivestockBuilding">1.000000</rate>
-      <rate type="Farm">1.000000</rate>
-      <rate type="ypVillage">1.000000</rate>
-      <rate type="YPLivestockPenAsian">1.000000</rate>
-      <rate type="deLivestockMarket">0.500000</rate>
-    </protoaction>
-    <protoaction>
-      <name>GatherHacienda</name>
-      <rate type="deHacienda" inventoryrate="1.000000">1.000000</rate>
-      <rate type="deHacienda" resource="Food">0.100000</rate>
-      <rate type="deHacienda" resource="Gold">0.068004</rate>
-      <rate type="deHacienda" resource="Wood">0.150000</rate>
-    </protoaction>
-    <protoaction>
-      <name>GatherXP</name>
-      <rate type="ypSacredField">0.140000</rate>
-    </protoaction>
-    <protoaction>
-      <name>ShrineGather</name>
-      <rate type="AbstractShrine">0.110000</rate>
     </protoaction>
   </unit>
   <unit id="6410" name="ReindeerHerdable">
@@ -4179,8 +4264,7 @@
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="Farm">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -4313,7 +4397,7 @@
     <command page="10" column="1">Stop</command>
     <command page="10" column="0">Garrison</command>
     <command page="10" column="7">Delete</command>
-    <tactics>coureur.tactics</tactics>
+    <tactics>crewmate.tactics</tactics>
     <protoaction>
       <name>Build</name>
       <rate type="Building">1.200000</rate>
@@ -4350,8 +4434,7 @@
 	  <rate type="AbstractWhale">0.630000</rate>
       <rate type="Huntable">1.040000</rate>
       <rate type="Mill">0.840000</rate>
-      <rate type="PolishCrops" resource="Food">0.777300</rate>
-      <rate type="PolishCrops" resource="Gold">0.598500</rate>
+      <rate type="AbstractFolwark">0.630000</rate>
       <rate type="AbstractMine">0.740000</rate>
       <rate type="Plantation">0.630000</rate>
       <rate type="Tree">0.620000</rate>
@@ -4615,8 +4698,7 @@
       <rate type="AbstractBerryBush">0.550000</rate>
       <rate type="Farm">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
 	  <rate type="OliveOrchard">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
@@ -4747,7 +4829,6 @@
     <flag>CorpseDecays</flag>
     <flag>ShowGarrisonButton</flag>
     <flag>DontRotateObstruction</flag>
-    <flag>CanAutoHeal</flag>
     <flag>ObscuredByUnits</flag>
     <flag>DeadReplacementWhenDestroyed</flag>
     <flag>VisibleUnderFogIfGaia</flag>
@@ -4802,8 +4883,7 @@
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Farm">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -5009,8 +5089,7 @@
       <rate type="Farm">0.500000</rate>
       <rate type="CowboyRanch">0.500000</rate>
       <rate type="Mill">0.670000</rate>
-      <rate type="PolishCrops" resource="Food">0.620000</rate>
-      <rate type="PolishCrops" resource="Gold">0.475000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -7528,6 +7607,77 @@
       <damage>14.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
+    </protoaction>
+  </unit>
+  <unit id="8035" name="TupideGuardianArcticFox">
+    <dbid>12035</dbid>
+    <displaynameid>124275</displaynameid>
+    <obstructionradiusx>0.6400</obstructionradiusx>
+    <obstructionradiusz>0.6400</obstructionradiusz>
+    <idletimeout>5.0000</idletimeout>
+    <formationcategory>Body</formationcategory>
+    <maxvelocity>7.5000</maxvelocity>
+    <maxrunvelocity>9.5000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <wanderdistance>3</wanderdistance>
+    <animfile>units\animals\ethiopian_wolf\arctic_fox.xml</animfile>
+    <impacttype>Animal</impacttype>
+    <icon>resources\art\units\animals\ethiopian_wolf\arctic_fox_portrait.png</icon>
+    <portraiticon>resources\art\units\animals\ethiopian_wolf\arctic_fox_portrait.png</portraiticon>
+    <rollovertextid>28232</rollovertextid>
+    <shortrollovertextid>28231</shortrollovertextid>
+    <initialhitpoints>80.0000</initialhitpoints>
+    <maxhitpoints>80.0000</maxhitpoints>
+    <los>9.0000</los>
+    <unitaitype>Predator</unitaitype>
+    <initialunitaistance>Defensive</initialunitaistance>
+    <bounty resourcetype="XP">5.0000</bounty>
+    <bounty resourcetype="Gold">5.0000</bounty>
+	<sharedbuildlimitunittypes>
+      <unittype>deGuardianArcticFox</unittype>
+    </sharedbuildlimitunittypes>
+	<sharedselectionunittypes>
+      <unittype>deGuardianArcticFox</unittype>
+    </sharedselectionunittypes>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>NatureClass</unittype>
+    <unittype>AnimalPrey</unittype>
+    <unittype>Unit</unittype>
+    <unittype>Military</unittype>
+    <unittype>Guardian</unittype>
+    <unittype>AnimalGuardian</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ConstrainOrientation</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>RMCanRotate</flag>
+    <flag>Wanders</flag>
+    <flag>DoNotShowOnMiniMap</flag>
+    <flag>ForceToGaia</flag>
+    <flag>VisibleUnderFogIfGaia</flag>
+    <flag>Tracked</flag>
+    <tactics>predator.tactics</tactics>
+    <protoaction>
+      <name>HandAttack</name>
+      <damage>6.000000</damage>
+      <rof>1.000000</rof>
+      <damagetype>Hand</damagetype>
     </protoaction>
   </unit>
   
@@ -15615,7 +15765,7 @@
     <animfile>buildings\calusa_fish_trap\calusa_fish_trap.xml</animfile>
     <impacttype>Wood</impacttype>
     <physicsinfo>house</physicsinfo>
-    <placementfile>fishtrap.xml</placementfile>
+    <placementfile>calusafishtrap.xml</placementfile>
     <icon>resources\art\buildings\fishtrap_icon.png</icon>
     <portraiticon>resources\art\buildings\fishtrap_portrait.png</portraiticon>
     <rollovertextid>602410</rollovertextid>
@@ -18705,6 +18855,7 @@
 	<train row="0" page="0" column="2">TupideGuardianWildDog</train>
 	<train row="0" page="0" column="2">TupideGuardianBeastOfGevaudan</train>
 	<train row="0" page="0" column="2">TupideGuardianBeast</train>
+	<train row="0" page="0" column="2">TupideGuardianArcticFox</train>
     <tech row="0" page="1" column="0">ElitePoisonArcherRider</tech>
     <tech row="0" page="1" column="0">ChampionPoisonArcherRider</tech>
     <tech row="0" page="1" column="0">LegendaryPoisonArcherRider</tech>
@@ -28552,6 +28703,7 @@
     <unittype>CountsTowardEconomicScore</unittype>
     <unittype>ValidIdleVillager</unittype>
     <unittype>AbstractFishingBoat</unittype>
+    <train row="0" page="0" column="0">deFishTrap</train>
     <flag>TieToWaterSurface</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>DontRotateObstruction</flag>
@@ -28781,6 +28933,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -28883,6 +29038,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -28985,6 +29143,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -29232,6 +29393,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -29300,6 +29464,7 @@
     <unittype>CountsTowardEconomicScore</unittype>
     <unittype>ValidIdleVillager</unittype>
     <unittype>AbstractFishingBoat</unittype>
+    <train row="0" page="0" column="0">deFishTrap</train>
     <flag>TieToWaterSurface</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>DontRotateObstruction</flag>
@@ -34876,6 +35041,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -37534,10 +37702,9 @@
       <name>Gather</name>
       <rate type="Huntable">1.040000</rate>
       <rate type="Mill">0.840000</rate>
+      <rate type="AbstractFolwark">0.630000</rate>
       <rate type="AbstractMine">0.740000</rate>
       <rate type="Plantation">0.630000</rate>
-      <rate type="PolishCrops" resource="Food">0.777300</rate>
-      <rate type="PolishCrops" resource="Gold">0.598500</rate>
       <rate type="Tree">0.620000</rate>
       <rate type="PlantedForest">0.620000</rate>
       <rate type="Herdable">2.500000</rate>
@@ -38536,6 +38703,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -42076,7 +42246,7 @@
     <command page="10" column="7">Delete</command>
     <command page="10" column="1">Stop</command>
     <command page="10" column="0">Garrison</command>
-    <tactics>optstealtharcheraccurate.tactics</tactics>
+    <tactics>archeraccurate.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
       <damage>10.000000</damage>
@@ -52311,7 +52481,7 @@
     <command page="10" column="7">Delete</command>
     <command page="10" column="1">Stop</command>
     <command page="10" column="0">Garrison</command>
-    <tactics>optstealtharcheraccurate.tactics</tactics>
+    <tactics>archeraccurate.tactics</tactics>
     <protoaction>
       <name>BuildingAttack</name>
       <damage>10.000000</damage>
@@ -52922,6 +53092,14 @@
     </protoaction>
     <protoaction>
       <name>MeleeHandAttack</name>
+      <damage>24.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>GuardianAttack</name>
       <damage>24.000000</damage>
       <damagetype>Hand</damagetype>
       <rof>1.500000</rof>
@@ -53577,6 +53755,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.590000</rate>
       <rate type="AbstractWhale">0.400000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -55844,6 +56025,7 @@
     <unittype>CountsTowardEconomicScore</unittype>
     <unittype>ValidIdleVillager</unittype>
     <unittype>AbstractFishingBoat</unittype>
+    <train row="0" page="0" column="0">deFishTrap</train>
     <flag>TieToWaterSurface</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>DontRotateObstruction</flag>
@@ -56002,6 +56184,9 @@
       <name>Gather</name>
       <rate type="AbstractWhale">0.500000</rate>
       <rate type="AbstractFish">0.670000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -60431,96 +60616,6 @@
     <command page="10" column="2">SetGatherPointEconomy</command>
     <command page="10" column="8">CancelAllQueued</command>
   </unit>
-  <unit id="6748" name="PolishCrops">
-    <dbid>10748</dbid>
-    <displaynameid>605187</displaynameid>
-    <obstructionradiusx>3.0000</obstructionradiusx>
-    <obstructionradiusz>3.0000</obstructionradiusz>
-    <farmingradiusx>2.7000</farmingradiusx>
-    <farmingradiusz>2.7000</farmingradiusz>
-    <farmingnumstops>5</farmingnumstops>
-    <maxvelocity>0.0000</maxvelocity>
-    <movementtype>land</movementtype>
-    <animfile>buildings\polish_crops\polish_crops.xml</animfile>
-    <impacttype>Wood</impacttype>
-    <physicsinfo>mill</physicsinfo>
-    <placementfile>field.xml</placementfile>
-    <icon>resources\art\buildings\polishcrops_icon.png</icon>
-    <portraiticon>resources\art\buildings\polishcrops_portrait.png</portraiticon>
-    <rollovertextid>605188</rollovertextid>
-    <shortrollovertextid>60202</shortrollovertextid>
-    <legacyhotkeycontext>RicePaddyAccel</legacyhotkeycontext>
-    <initialhitpoints>500.0000</initialhitpoints>
-    <maxhitpoints>500.0000</maxhitpoints>
-    <los>3.0000</los>
-    <buildpoints>10.0000</buildpoints>
-    <freebuildpoints>30.0000</freebuildpoints>
-    <bounty>20.0000</bounty>
-    <buildbounty>10.0000</buildbounty>
-    <cost resourcetype="Wood">50.0000</cost>
-    <carrycapacity resourcetype="Food">100.0000</carrycapacity>
-    <carrycapacity resourcetype="Gold">100.0000</carrycapacity>
-    <initialresource resourcetype="Food">999.0000</initialresource>
-    <initialresource resourcetype="Gold">0.0000</initialresource>
-    <resourcesubtype>grain</resourcesubtype>
-    <buildingworkrate>1.0000</buildingworkrate>
-    <allowedage>0</allowedage>
-    <armor type="Siege" value="0.0000">
-    </armor>
-    <gathererlimit>2</gathererlimit>
-    <builderlimit>2</builderlimit>
-    <unittype>LogicalTypeValidSabotage</unittype>
-    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
-    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeBuildingsNotWalls</unittype>
-    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
-    <unittype>LogicalTypeVillagersAttack</unittype>
-    <unittype>LogicalTypeHandUnitsAttack</unittype>
-    <unittype>LogicalTypeShipsAndBuildings</unittype>
-    <unittype>LogicalTypeRangedUnitsAttack</unittype>
-    <unittype>ConvertsHerds</unittype>
-    <unittype>HasBountyValue</unittype>
-    <unittype>CountsTowardEconomicScore</unittype>
-    <unittype>Resource</unittype>
-    <unittype>Building</unittype>
-    <unittype>LogicalTypeBuildingsNoRangedAttack</unittype>
-    <unittype>AbstractFarm</unittype>
-    <unittype>ColonyBuilding</unittype>
-    <unittype>Food</unittype>
-    <unittype>BuildingClass</unittype>
-    <unittype>Economic</unittype>
-    <unittype>AbstractFarmBuilding</unittype>
-    <flag>EnterHotkeyContext</flag>
-    <flag>CollidesWithProjectiles</flag>
-    <flag>StartsAtFullEfficiency</flag>
-    <flag>Immoveable</flag>
-    <flag>NoBloodOnDeath</flag>
-    <flag>NonAutoFormedUnit</flag>
-    <flag>Doppled</flag>
-    <flag>SelectWithObstruction</flag>
-    <flag>PaintTextureWhenPlacing</flag>
-    <flag>UnlimitedSupply</flag>
-    <flag>ColonyBuilding</flag>
-    <flag>Tracked</flag>
-    <flag>BuildingShowTactics</flag>
-    <flag>NonSolid</flag>
-    <flag>UseFarmingAnims</flag>
-    <flag>BuiltWithSeedingAnim</flag>
-    <flag>DoNotDeleteDeadHuntOnPlacement</flag>
-    <command page="10" column="7">Delete</command>
-    <command page="9" column="1">deFieldCoin</command>
-    <command page="9" column="0">deFieldFood</command>
-    <tactics>field.tactics</tactics>
-    <protoaction>
-      <name>ModifyGatherCoin</name>
-      <rate type="Gold">1.000000</rate>
-    </protoaction>
-    <protoaction>
-      <name>ModifyGatherFood</name>
-      <rate type="Food">1.000000</rate>
-    </protoaction>
-  </unit>
   <unit id="6749" name="PolishClothHallIcon">
     <dbid>10749</dbid>
     <icon>resources\art\buildings\polishclothhall_icon.png</icon>
@@ -62698,6 +62793,7 @@
     <sharedbuildlimitunittypes>
       <unittype>PirogaAttack</unittype>
     </sharedbuildlimitunittypes>
+    <train row="0" page="0" column="0">deFishTrap</train>
     <flag>TieToWaterSurface</flag>
     <flag>CollidesWithProjectiles</flag>
     <flag>DontRotateObstruction</flag>
@@ -62979,6 +63075,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.220000</rate>
       <rate type="AbstractWhale">0.170000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -63136,6 +63235,8 @@
     </protoaction>
     <protoaction>
       <name>Gather</name>
+      <rate type="AbstractFish">0.670000</rate>
+	  <rate type="AbstractWhale">0.500000</rate>
       <rate type="Tree">0.500000</rate>
       <rate type="Farm">0.500000</rate>
       <rate type="Plantation">0.500000</rate>
@@ -63145,6 +63246,7 @@
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Mill">0.670000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>
@@ -64560,6 +64662,9 @@
       <name>Gather</name>
       <rate type="AbstractFish">0.450000</rate>
       <rate type="AbstractWhale">0.30000</rate>
+      <typedminrange type="deFishTrap">3.000000</typedminrange>
+      <typedmaxrange type="deFishTrap">6.000000</typedmaxrange>
+      <typedanim type="deFishTrap">GatherFish</typedanim>
     </protoaction>
     <protoaction>
       <name>RangedAttack</name>
@@ -65074,9 +65179,10 @@
     <tech row="0" page="1" column="5">ChurchEnlightenment</tech>
     <tech row="0" page="1" column="6">ChurchStandingArmy</tech>
     <tech row="0" page="1" column="7">ChurchMassCavalry</tech>
-    <tech row="0" page="1" column="8">ChurchRigsradet</tech>
-    <tech row="0" page="1" column="9">ChurchCountsFeud</tech>
-    <tech row="0" page="1" column="10">ChurchDukeOfHolstein</tech>
+    <tech row="0" page="1" column="8">DEChurchStruenseeReforms</tech>
+    <tech row="0" page="1" column="9">DEChurchZealandBosniaks</tech>
+    <tech row="0" page="1" column="9">DEChurchZealandBosniaksIndependence</tech>
+    <tech row="0" page="1" column="10">DEChurchEspingolen</tech>
     <flag>CollidesWithProjectiles</flag>
     <flag>StartsAtFullEfficiency</flag>
     <flag>Immoveable</flag>
@@ -67071,6 +67177,7 @@
     <unittype>Economic</unittype>
     <unittype>EconomicUnit</unittype>
     <unittype>AbstractVillager</unittype>
+    <unittype>AbstractDoubleVillager</unittype>
     <unittype>UnitClass</unittype>
     <unittype>Unit</unittype>
     <unittype>HasBountyValue</unittype>
@@ -67105,7 +67212,8 @@
     </protoaction>
     <protoaction>
       <name>Build</name>
-      <rate type="ScottishBurgh">1.000000</rate>
+      <rate type="deFishTrap">1.000000</rate>
+      <rate type="ScottishCurrach">1.000000</rate>
     </protoaction>
   </unit>
   <unit id="6820" name="ScottishClansman">
@@ -68162,6 +68270,8 @@
     </protoaction>
     <protoaction>
       <name>Gather</name>
+      <rate type="AbstractFish">0.670000</rate>
+	  <rate type="AbstractWhale">0.500000</rate>
       <rate type="Tree">0.500000</rate>
       <rate type="Farm">0.500000</rate>
       <rate type="Plantation">0.500000</rate>
@@ -68172,6 +68282,7 @@
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="RomanianCircus">0.500000</rate>
       <rate type="Mill">0.670000</rate>
+      <rate type="AbstractFolwark">0.500000</rate>
       <rate type="ypRicePaddy" resource="Food">0.500000</rate>
       <rate type="AbstractTradeMarket">1.500000</rate>
       <rate type="ypBerryBuilding">0.670000</rate>

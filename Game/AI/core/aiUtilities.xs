@@ -10,134 +10,125 @@
 // Debug output functions.
 //==============================================================================
 
-void debugUtilities (string message = "")
+void debugUtilities(string message = "")
 {
-   if (cDebugUtilities == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugUtilitiesID, message);
 }
 
-void debugBuildings (string message = "")
+void debugBuildings(string message = "")
 {
-   if (cDebugBuildings == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugBuildingsID, message);
 }
 
-void debugTechs (string message = "")
+void debugTechs(string message = "")
 {
-   if (cDebugTechs == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugTechsID, message);
 }
 
-void debugExploration (string message = "")
+void debugExploration(string message = "")
 {
-   if (cDebugExploration == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugExplorationID, message);
 }
 
-void debugEconomy (string message = "")
+void debugEconomy(string message = "")
 {
-   if (cDebugEconomy == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugEconomyID, message);
 }
 
-void debugMilitary (string message = "")
+void debugEconomicUnits(string message = "")
 {
-   if (cDebugMilitary == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugEconomicUnitsID, message);
 }
 
-void debugHCCards (string message = "")
+void debugMilitaryAttacking(string message = "")
 {
-   if (cDebugHCCards == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugMilitaryAttackingID, message);
 }
 
-void debugChats (string message = "")
+void debugMilitaryDefending(string message = "")
 {
-   if (cDebugChats == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugMilitaryDefendingID, message);
 }
 
-void debugSetup (string message = "")
+void debugMilitaryUnits(string message = "")
 {
-   if (cDebugSetup == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugMilitaryUnitsID, message);
 }
 
-void debugCore (string message = "")
+void debugMilitaryNavy(string message = "")
 {
-   if (cDebugCore == true)
-   {
-      aiEcho(message);
-   }
+   aiEchoCategory(gDebugMilitaryNavyID, message);
+}
+
+void debugHCCards(string message = "")
+{
+   aiEchoCategory(gDebugHCCardsID, message);
+}
+
+void debugChats(string message = "")
+{
+   aiEchoCategory(gDebugChatsID, message);
+}
+
+void debugSetup(string message = "")
+{
+   aiEchoCategory(gDebugSetupID, message);
+}
+
+void debugCore(string message = "")
+{
+   aiEchoCategory(gDebugCoreID, message);
 }
 
 //==============================================================================
 // Civilization checks.
 //==============================================================================
 
-bool civIsNative(void)
+bool civIsNative()
 {
    if ((cMyCiv == cCivXPAztec) || (cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivDEInca) || (cMyCiv == cCivFinnish) || (cMyCiv == cCivPirates) || (cMyCiv == cCivJesuits) || (cMyCiv == cCivCaribsMain) || (cMyCiv == cCivCherokeeMain) || (cMyCiv == cCivTupiMain) || (cMyCiv == cCivInuit) || (cMyCiv == cCivMayans) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa) || (cMyCiv == cCivMuisca))
    {
-      return (true);
+      return true;
    }
-   return (false);
+   return false;
 }
 
-bool civIsAsian(void)
+bool civIsAsian()
 {
-   if ((cMyCiv == cCivJapanese) || (cMyCiv == cCivChinese) || (cMyCiv == cCivIndians) ||
-       (cMyCiv == cCivSPCIndians) || (cMyCiv == cCivSPCChinese) || (cMyCiv == cCivSPCJapanese) || (cMyCiv == cCivSPCJapaneseEnemy))
+   if ((cMyCiv == cCivJapanese) || (cMyCiv == cCivChinese) || (cMyCiv == cCivIndians) || (cMyCiv == cCivSPCIndians) ||
+      (cMyCiv == cCivSPCChinese) || (cMyCiv == cCivSPCJapanese) || (cMyCiv == cCivSPCJapaneseEnemy))
    {
-      return (true);
+      return true;
    }
-   return (false);
+   return false;
 }
 
-bool civIsAfrican(void)
+bool civIsAfrican()
 {
    if ((cMyCiv == cCivDEEthiopians) || (cMyCiv == cCivDEHausa) || (cMyCiv == cCivEgyptians) || (cMyCiv == cCivZulu) || (cMyCiv == cCivYorubaMain) || (cMyCiv == cCivMoroccans))
    {
-      return (true);
+      return true;
    }
-   return (false);
+   return false;
 }
 
-bool civIsEuropean(void) { return (civIsNative() == false && civIsAsian() == false && civIsAfrican() == false); }
+bool civIsEuropean() { return (civIsNative() == false && civIsAsian() == false && civIsAfrican() == false); }
 
-bool civIsDEciv(void)
+bool civIsDEciv()
 {
    if ((cMyCiv == cCivDEInca) || (cMyCiv == cCivDESwedish) || (cMyCiv == cCivDEAmericans) || (cMyCiv == cCivDEEthiopians) ||
-       (cMyCiv == cCivDEHausa) || (cMyCiv == cCivDEMexicans) || (cMyCiv == cCivDEItalians) || (cMyCiv == cCivDEMaltese))
+      (cMyCiv == cCivDEHausa) || (cMyCiv == cCivDEMexicans) || (cMyCiv == cCivDEItalians) || (cMyCiv == cCivDEMaltese) ||
+      (cMyCiv == cCivDEDanish) || (cMyCiv == cCivDEPolish))
    {
-      return (true);
+      return true;
    }
-   return (false);
+   return false;
 }
 
 bool isMinorNativePresent(int minorNative = -1)
 {
-   return(minorNative >= 0 ? ((gNativeTribeCiv1 == minorNative) || (gNativeTribeCiv2 == minorNative) || 
-          (gNativeTribeCiv3 == minorNative)) : false);
+   return(minorNative >= 0 ? ((gNativeTribeCiv1 == minorNative) || (gNativeTribeCiv2 == minorNative) ||
+      (gNativeTribeCiv3 == minorNative)) : false);
 }
 
 //==============================================================================
@@ -154,14 +145,16 @@ bool isMinorNativePresent(int minorNative = -1)
 vector rotateByReferencePoint(vector refPoint = cInvalidVector, vector vec = cInvalidVector, float angle = 0.0)
 {
    if ((refPoint == cInvalidVector) || (vec == cInvalidVector))
-      return (cInvalidVector);
-
+   {
+      return cInvalidVector;
+   }
+   
    float x = xsVectorGetX(vec);
    float z = xsVectorGetZ(vec);
    vector finalLocation = cInvalidVector;
    finalLocation = xsVectorSet(x * cos(angle) - z * sin(angle) + xsVectorGetX(refPoint),
       0.0, x * sin(angle) + z * cos(angle) + xsVectorGetZ(refPoint));
-   return (finalLocation);
+   return finalLocation;
 }
 
 void randomShuffleIntArray(int array = -1, int size = 0)
@@ -188,7 +181,7 @@ void arraySortInt(int arrayID = -1, int begin = 0, int end = -1, bool(int, int) 
 {
    int j = 0;
    int key = 0;
-
+   
    if (end < 0)
    {
       end = xsArrayGetSize(arrayID);
@@ -226,9 +219,9 @@ bool arraySortFloat(int sourceArray = -1, int targetArray = -1)
    if (size != xsArrayGetSize(targetArray))
    {
       debugUtilities("ArraySort error, source and target are not of same size");
-      return (false);
+      return false;
    }
-
+   
    float highestScore = 1000000.0; // Highest score found on previous pass
    float highScore = -1000000.0;   // Highest score found on this pass
    int highestScoreIndex = -1;     // Which element had the high score last pass?
@@ -244,7 +237,7 @@ bool arraySortFloat(int sourceArray = -1, int targetArray = -1)
             continue;
          }
          if ((xsArrayGetFloat(sourceArray, i) == highestScore) &&
-             (highestScoreIndex >= i)) // Tie with a later one, we've been selected.  Skip.
+            (highestScoreIndex >= i)) // Tie with a later one, we've been selected.  Skip.
          {
             continue;
          }
@@ -259,7 +252,7 @@ bool arraySortFloat(int sourceArray = -1, int targetArray = -1)
       highestScore = highScore; // Save this for next pass
       highestScoreIndex = highScoreIndex;
    }
-   return (true);
+   return true;
 }
 
 //==============================================================================
@@ -304,45 +297,49 @@ float sigmoid(float base = -1.0 /*required*/, float adjust = 1.0, float floor = 
    float retVal = -1.0;
    if (base < 0.0)
    {
-      return (retVal);
+      return retVal;
    }
    if (ceiling <= floor)
    {
-      return (retVal);
+      return retVal;
    }
    if (base < floor)
    {
-      return (retVal);
+      return retVal;
    }
    if (base > ceiling)
    {
-      return (retVal);
+      return retVal;
    }
-
+   
    float footroom = base - floor;
    float headroom = ceiling - base;
-
+   
    float footBasedNewValue = 0.0; // This will be the value created by adjusting the footroom, i.e.
                                   // increasing a small value.
    float headBasedNewValue = 0.0; // This will be the value created by adjusting the headroom, i.e.
                                   // increasing a value that's closer to ceiling than floor.
-
+   
    if (adjust > 1.0)
    { // Increasing
       footBasedNewValue = floor + (footroom * adjust);
       headBasedNewValue = ceiling - (headroom / adjust);
-
+      
       // Pick the value that resulted in the smaller net movement
       if ((footBasedNewValue - base) < (headBasedNewValue - base))
+      {
          retVal = footBasedNewValue; // The foot adjustment gave the smaller move.
+      }
       else
+      {
          retVal = headBasedNewValue; // The head adjustment gave the smaller move
+      }
    }
    else
    { // Decreasing
       footBasedNewValue = floor + (footroom * adjust);
       headBasedNewValue = ceiling - (headroom / adjust);
-
+      
       // Pick the value that resulted in the smaller net movement
       if ((base - footBasedNewValue) < (base - headBasedNewValue))
       {
@@ -351,11 +348,11 @@ float sigmoid(float base = -1.0 /*required*/, float adjust = 1.0, float floor = 
       else
       {
          retVal = headBasedNewValue; // The head adjustment gave the smaller move
+      }
    }
-   }
-
+   
    debugUtilities("sigmoid(" + base + ", " + adjust + ", " + floor + ", " + ceiling + ") is " + retVal);
-   return (retVal);
+   return retVal;
 }
 
 //==============================================================================
@@ -411,14 +408,14 @@ int getAreaGroupNumberTiles(int areaGroupID = -1)
       areaID = kbAreaGroupGetAreaID(areaGroupID, i);
       numberTotalTiles = numberTotalTiles + kbAreaGetNumberTiles(areaID);
    }
-   return (numberTotalTiles);
+   return numberTotalTiles;
 }
 
-vector getStartingLocation(void)
+vector getStartingLocation()
 {
    if (gStartingLocationOverride != cInvalidVector)
    {
-      return (gStartingLocationOverride);
+      return gStartingLocationOverride;
    }
    return (kbGetPlayerStartingPosition(cMyID));
 }
@@ -430,7 +427,7 @@ vector guessEnemyLocation(int player = -1)
       player = aiGetMostHatedPlayerID();
    }
    vector position = kbGetPlayerStartingPosition(player);
-
+   
    if ((cDifficultyCurrent >= cDifficultyHard) && (position != cInvalidVector))
    {
       // For higher difficulties, assuming the AI played on this map before, it should have a rough idea of the enemy
@@ -448,44 +445,35 @@ vector guessEnemyLocation(int player = -1)
       vector centerOffset = mapCenter - myBaseLocation;
       position = mapCenter + centerOffset;
    }
-
-   return (position);
+   
+   return position;
 }
 
-int getMapID(void)
+int getMapID()
 {
    int mapIndex = 0;
    for (mapIndex = 0; < xsArrayGetSize(gMapNames))
    {
       if (xsArrayGetString(gMapNames, mapIndex) == cRandomMapName)
       {
-         return (mapIndex);
+         return mapIndex;
       }
    }
-   return (-1);
-}
-
-float getMilitaryUnitStrength(int puid = -1)
-{
-   float retVal = 0.0;
-   retVal = retVal + kbUnitCostPerResource(puid, cResourceFood) * 0.992 + kbUnitCostPerResource(puid, cResourceWood) * 1.818 +
-            kbUnitCostPerResource(puid, cResourceGold) * 1.587;
-   retVal = retVal * 0.01;
-   return (retVal);
+   return -1;
 }
 
 int indexProtoUnitInUnitPicker(int puid = -1)
 {
    int result = -1;
-   for (i = 0; < gNumArmyUnitTypes)
+   for (i = 0; < xsArrayGetSize(gArmyUnitMaintainPlans))
    {
       result = kbUnitPickGetResult(gLandUnitPicker, i);
       if (puid == result)
       {
-         return (i);
+         return i;
       }
    }
-   return (-1);
+   return -1;
 }
 
 int getSettlerShortfall()
@@ -502,7 +490,7 @@ int getSettlerShortfall()
 int getAllyCount()
 {
    int retVal = 0;
-
+   
    int player = 0;
    for (player = 1; < cNumberPlayers)
    {
@@ -513,10 +501,10 @@ int getAllyCount()
       if (kbIsPlayerAlly(player) == true)
       {
          retVal = retVal + 1;
+      }
    }
-   }
-
-   return (retVal);
+   
+   return retVal;
 }
 
 //==============================================================================
@@ -525,7 +513,7 @@ int getAllyCount()
 int getHumanAllyCount()
 {
    int retVal = 0;
-
+   
    int player = 0;
    for (player = 1; < cNumberPlayers)
    {
@@ -536,10 +524,10 @@ int getHumanAllyCount()
       if (((kbIsPlayerAlly(player)) == true) && (kbIsPlayerHuman(player)))
       {
          retVal = retVal + 1;
+      }
    }
-   }
-
-   return (retVal);
+   
+   return retVal;
 }
 
 //==============================================================================
@@ -548,7 +536,7 @@ int getHumanAllyCount()
 int getEnemyCount()
 {
    int retVal = 0;
-
+   
    int player = 0;
    for (player = 1; < cNumberPlayers)
    {
@@ -559,10 +547,10 @@ int getEnemyCount()
       if (kbIsPlayerEnemy(player) == true)
       {
          retVal = retVal + 1;
+      }
    }
-   }
-
-   return (retVal);
+   
+   return retVal;
 }
 
 //==============================================================================
@@ -590,10 +578,10 @@ int getTeamPosition(int playerID = -1)
       }
       if (index == playerID)
       {
-         return (retVal);
+         return retVal;
+      }
    }
-   }
-   return (-1);
+   return -1;
 }
 
 //==============================================================================
@@ -606,7 +594,7 @@ int getTeamPosition(int playerID = -1)
 //==============================================================================
 int getEnemyPlayerByTeamPosition(int position = -1)
 {
-
+   
    int matchCount = 0;
    int index = -1;       // Used for traversal
    int playerToGet = -1; // i.e. get the 2nd matching playe
@@ -618,13 +606,13 @@ int getEnemyPlayerByTeamPosition(int position = -1)
       {
          matchCount = matchCount + 1; // Enemy player, add to the count
       }
-
+      
       if (matchCount == position)
       {
-         return (index);
+         return index;
+      }
    }
-   }
-   return (-1);
+   return -1;
 }
 
 
@@ -653,7 +641,7 @@ bool needMoreHouses()
    // Nothing to do with Lakota because we always max out pop cap without anything.
    if (cMyCiv == cCivXPSioux)
    {
-      return (false);
+      return false;
    }
    int age = kbGetAge();
    // Nothing to do with lakota because we always max out pop cap without anything.
@@ -661,14 +649,14 @@ bool needMoreHouses()
    {
       int ownedHouses = kbUnitCount(cMyID, gHouseUnit, cUnitStateAlive) +
          aiPlanGetNumberByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, gHouseUnit, true);
-      if ((ownedHouses == 0) || 
-          ((ownedHouses == 1) && (agingUp() == true)))
+      if ((ownedHouses == 0) ||
+         ((ownedHouses == 1) && (agingUp() == true)))
       {
-         return (true);
+         return true;
       }
       else
       {
-         return (false);
+         return false;
       }
    }
    
@@ -683,13 +671,13 @@ bool needMoreHouses()
 int getUnit(int unitTypeID = -1, int playerRelationOrID = cMyID, int state = cUnitStateAlive)
 {
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("miscGetUnitQuery");
    }
-
+   
    // Define a query to get all matching units
    if (unitQueryID != -1)
    {
@@ -706,35 +694,36 @@ int getUnit(int unitTypeID = -1, int playerRelationOrID = cMyID, int state = cUn
       kbUnitQuerySetUnitType(unitQueryID, unitTypeID);
       kbUnitQuerySetState(unitQueryID, state);
       kbUnitQuerySetIgnoreKnockedOutUnits(unitQueryID, true);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
-      return (-1);
+      return -1;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
    int numberFound = kbUnitQueryExecute(unitQueryID);
    if (numberFound > 0)
    {
       return (kbUnitQueryGetResult(unitQueryID, aiRandInt(numberFound))); // Return a random dude(tte)
    }
-   return (-1);
+   return -1;
 }
 
 //==============================================================================
 // createSimpleUnitQuery
 //==============================================================================
 int createSimpleUnitQuery(int unitTypeID = -1, int playerRelationOrID = cMyID, int state = cUnitStateAlive,
-                          vector position = cInvalidVector, float radius = -1.0)
+   vector position = cInvalidVector, float radius = -1.0)
 {
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("miscSimpleUnitQuery");
    }
-
+   
    // Define a query to get all matching units
    if (unitQueryID != -1)
    {
@@ -753,14 +742,15 @@ int createSimpleUnitQuery(int unitTypeID = -1, int playerRelationOrID = cMyID, i
       kbUnitQuerySetPosition(unitQueryID, position);
       kbUnitQuerySetMaximumDistance(unitQueryID, radius);
       kbUnitQuerySetIgnoreKnockedOutUnits(unitQueryID, true);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
-      return (-1);
+      return -1;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
-   return (unitQueryID);
+   return unitQueryID;
 }
 
 //==============================================================================
@@ -769,16 +759,16 @@ int createSimpleUnitQuery(int unitTypeID = -1, int playerRelationOrID = cMyID, i
 // Then in your code first kbUnitQueryExecute the query BEFORE you switch back to cMyID.
 //==============================================================================
 int createSimpleGaiaUnitQuery(int unitTypeID = -1, int state = cUnitStateAlive, vector position = cInvalidVector,
-                              float radius = -1.0)
+   float radius = -1.0)
 {
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("miscSimpleUnitQuery");
    }
-
+   
    // Define a query to get all matching units
    if (unitQueryID != -1)
    {
@@ -787,14 +777,15 @@ int createSimpleGaiaUnitQuery(int unitTypeID = -1, int state = cUnitStateAlive, 
       kbUnitQuerySetState(unitQueryID, state);
       kbUnitQuerySetPosition(unitQueryID, position);
       kbUnitQuerySetMaximumDistance(unitQueryID, radius);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
-      return (-1);
+      return -1;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
-   return (unitQueryID);
+   return unitQueryID;
 }
 
 //==============================================================================
@@ -806,7 +797,7 @@ int getGaiaUnitCount(int unitTypeID = -1)
    xsSetContextPlayer(0);
    int numberFound = kbUnitCount(0, unitTypeID);
    xsSetContextPlayer(cMyID);
-   return (numberFound);
+   return numberFound;
 }
 
 //==============================================================================
@@ -817,13 +808,13 @@ vector getClosestGaiaUnitPosition(int unitTypeID = -1, vector position = cInvali
 {
    xsSetContextPlayer(0);
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("getClosestGaiaUnitPositionQuery");
    }
-
+   
    // Define a query to get all matching units.
    if (unitQueryID != -1)
    {
@@ -833,24 +824,25 @@ vector getClosestGaiaUnitPosition(int unitTypeID = -1, vector position = cInvali
       kbUnitQuerySetPosition(unitQueryID, position);
       kbUnitQuerySetMaximumDistance(unitQueryID, radius);
       kbUnitQuerySetAscendingSort(unitQueryID, true);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
       xsSetContextPlayer(cMyID);
-      return (cInvalidVector);
+      return cInvalidVector;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
-
+   
    if (kbUnitQueryExecute(unitQueryID) > 0)
    {
       // Get the location of the first(closest) unit.
-      vector closestFishPosition = kbUnitGetPosition(kbUnitQueryGetResult(unitQueryID, 0)); 
+      vector closestFishPosition = kbUnitGetPosition(kbUnitQueryGetResult(unitQueryID, 0));
       xsSetContextPlayer(cMyID);
-      return (closestFishPosition);
+      return closestFishPosition;
    }
    xsSetContextPlayer(cMyID);
-   return (cInvalidVector);
+   return cInvalidVector;
 }
 
 //==============================================================================
@@ -860,13 +852,13 @@ vector getClosestGaiaUnitPosition(int unitTypeID = -1, vector position = cInvali
 int getUnitByTech(int unitTypeID = -1, int TechID = -1)
 {
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("miscGetUnitByTechQuery");
    }
-
+   
    // Define a query to get all matching units
    if (unitQueryID != -1)
    {
@@ -876,19 +868,20 @@ int getUnitByTech(int unitTypeID = -1, int TechID = -1)
       kbUnitQuerySetTechID(unitQueryID, TechID);
       kbUnitQuerySetState(unitQueryID, cUnitStateAlive);
       kbUnitQuerySetIgnoreKnockedOutUnits(unitQueryID, true);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
-      return (-1);
+      return -1;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
    int numberFound = kbUnitQueryExecute(unitQueryID);
    if (numberFound > 0)
    {
       return (kbUnitQueryGetResult(unitQueryID, aiRandInt(numberFound)));
    }
-   return (-1);
+   return -1;
 }
 
 //==============================================================================
@@ -896,16 +889,16 @@ int getUnitByTech(int unitTypeID = -1, int TechID = -1)
 // Will return a random unit matching the parameters
 //==============================================================================
 int getUnitByLocation(int unitTypeID = -1, int playerRelationOrID = cMyID, int state = cUnitStateAlive,
-                      vector location = cInvalidVector, float radius = 20.0)
+   vector location = cInvalidVector, float radius = 20.0)
 {
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("miscGetUnitLocationQuery");
    }
-
+   
    // Define a query to get all matching units
    if (unitQueryID != -1)
    {
@@ -924,19 +917,20 @@ int getUnitByLocation(int unitTypeID = -1, int playerRelationOrID = cMyID, int s
       kbUnitQuerySetPosition(unitQueryID, location);
       kbUnitQuerySetMaximumDistance(unitQueryID, radius);
       kbUnitQuerySetIgnoreKnockedOutUnits(unitQueryID, true);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
-      return (-1);
+      return -1;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
    int numberFound = kbUnitQueryExecute(unitQueryID);
    if (numberFound > 0)
    {
       return (kbUnitQueryGetResult(unitQueryID, aiRandInt(numberFound))); // Return a random dude(tte)
    }
-   return (-1);
+   return -1;
 }
 
 //==============================================================================
@@ -944,16 +938,16 @@ int getUnitByLocation(int unitTypeID = -1, int playerRelationOrID = cMyID, int s
 // Will return a random unit matching the parameters
 //==============================================================================
 int getClosestUnitByLocation(int unitTypeID = -1, int playerRelationOrID = cMyID, int state = cUnitStateAlive,
-                             vector location = cInvalidVector, float radius = 20.0)
+   vector location = cInvalidVector, float radius = 20.0)
 {
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("miscGetUnitLocationQuery");
    }
-
+   
    // Define a query to get all matching units
    if (unitQueryID != -1)
    {
@@ -973,19 +967,20 @@ int getClosestUnitByLocation(int unitTypeID = -1, int playerRelationOrID = cMyID
       kbUnitQuerySetMaximumDistance(unitQueryID, radius);
       kbUnitQuerySetIgnoreKnockedOutUnits(unitQueryID, true);
       kbUnitQuerySetAscendingSort(unitQueryID, true);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
-      return (-1);
+      return -1;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
    int numberFound = kbUnitQueryExecute(unitQueryID);
    if (numberFound > 0)
    {
       return (kbUnitQueryGetResult(unitQueryID, 0)); // Return the first unit
    }
-   return (-1);
+   return -1;
 }
 
 //==============================================================================
@@ -993,16 +988,16 @@ int getClosestUnitByLocation(int unitTypeID = -1, int playerRelationOrID = cMyID
 // Returns the number of matching units in the point/radius specified
 //==============================================================================
 int getUnitCountByLocation(int unitTypeID = -1, int playerRelationOrID = cMyID, int state = cUnitStateAlive,
-                           vector location = cInvalidVector, float radius = 20.0)
+   vector location = cInvalidVector, float radius = 20.0)
 {
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("miscGetUnitLocationQuery");
    }
-
+   
    // Define a query to get all matching units
    if (unitQueryID != -1)
    {
@@ -1021,12 +1016,14 @@ int getUnitCountByLocation(int unitTypeID = -1, int playerRelationOrID = cMyID, 
       kbUnitQuerySetPosition(unitQueryID, location);
       kbUnitQuerySetMaximumDistance(unitQueryID, radius);
       kbUnitQuerySetIgnoreKnockedOutUnits(unitQueryID, true);
+      kbUnitQuerySetSeeableOnly(unitQueryID, true);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
-      return (-1);
+      return -1;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
    return (kbUnitQueryExecute(unitQueryID));
 }
@@ -1038,14 +1035,14 @@ int getUnitCountByTactic(int unitTypeID = -1, int playerRelationOrID = cMyID, in
 {
    int count = 0;
    static int unitQueryID = -1;
-
+   
    // If we don't have the query yet, create one.
    if (unitQueryID < 0)
    {
       unitQueryID = kbUnitQueryCreate("tacticUnitQuery");
       kbUnitQuerySetIgnoreKnockedOutUnits(unitQueryID, true);
    }
-
+   
    // Define a query to get all matching units
    if (unitQueryID != -1)
    {
@@ -1061,12 +1058,13 @@ int getUnitCountByTactic(int unitTypeID = -1, int playerRelationOrID = cMyID, in
       }
       kbUnitQuerySetUnitType(unitQueryID, unitTypeID);
       kbUnitQuerySetState(unitQueryID, state);
+      kbUnitQuerySetIgnoreFakified(unitQueryID, true);
    }
    else
    {
-      return (0);
+      return 0;
    }
-
+   
    kbUnitQueryResetResults(unitQueryID);
    int numberFound = kbUnitQueryExecute(unitQueryID);
    for (i = 0; < numberFound)
@@ -1074,10 +1072,10 @@ int getUnitCountByTactic(int unitTypeID = -1, int playerRelationOrID = cMyID, in
       if (aiUnitGetTactic(kbUnitQueryGetResult(unitQueryID, i)) == tacticID)
       {
          count = count + 1;
+      }
    }
-   }
-
-   return (count);
+   
+   return count;
 }
 
 //==============================================================================
@@ -1095,10 +1093,10 @@ int checkAliveSuitableTradingPost(int subCivID = -1)
       tradingPostID = kbUnitQueryGetResult(queryID, i);
       if (kbUnitGetSubCiv(tradingPostID) == subCivID)
       {
-         return (tradingPostID); // We've found a Trading Post that has the right subciv so we return this ID and quit.
+         return tradingPostID; // We've found a Trading Post that has the right subciv so we return this ID and quit.
       }
    }
-   return (-1);
+   return -1;
 }
 
 //==============================================================================
@@ -1108,7 +1106,7 @@ int checkAliveSuitableTradingPost(int subCivID = -1)
 int baseBuildingCount(int baseID = -1, int relation = cPlayerRelationAny, int state = cUnitStateAlive)
 {
    int retVal = -1;
-
+   
    if (baseID >= 0)
    {
       // Check for buildings in the base, regardless of player ID (only baseOwner can have buildings there)
@@ -1116,8 +1114,8 @@ int baseBuildingCount(int baseID = -1, int relation = cPlayerRelationAny, int st
       retVal = getUnitCountByLocation(cUnitTypeBuilding, relation, state,
          kbBaseGetLocation(owner, baseID), kbBaseGetDistance(owner, baseID));
    }
-
-   return (retVal);
+   
+   return retVal;
 }
 
 //==============================================================================
@@ -1138,10 +1136,10 @@ bool isProtoUnitAffordable(int puid = -1)
       }
       if (total < kbUnitCostPerResource(puid, resource))
       {
-         return (false);
+         return false;
+      }
    }
-   }
-   return (true);
+   return true;
 }
 
 //==============================================================================
@@ -1159,18 +1157,20 @@ int getMostNeededResource(bool checkDepletedResources = true)
    {
       if ((gMarketBuySellTypes & (1 << cMarketBuyFoodWithGold)) != 0 && neededFood > 0.0)
       {
-         return (cResourceFood);
+         return cResourceFood;
       }
       if ((gMarketBuySellTypes & (1 << cMarketBuyWoodWithGold)) != 0 && neededWood > 0.0)
       {
-         return (cResourceWood);
-   }
-
+         return cResourceWood;
+      }
+      
       // cMarketSellFoodForGold and cMarketSellWoodForGold
       if (neededGold > 0.0)
-         return (cResourceGold);
+      {
+         return cResourceGold;
+      }
    }
-
+   
    if (neededWood > neededFood)
    {
       retval = cResourceWood;
@@ -1184,7 +1184,7 @@ int getMostNeededResource(bool checkDepletedResources = true)
       retval = cResourceGold;
    }
    
-   return (retval);
+   return retval;
 }
 
 //==============================================================================
@@ -1197,7 +1197,7 @@ int getNumberIdleVillagers(bool reset = true)
    kbUnitQuerySetActionType(villagerQuery, cActionTypeIdle);
    int numberFound = kbUnitQueryExecute(villagerQuery);
    static int numberIdleVillagers = 0;
-
+   
    if (reset == true)
    {
       for (i = 0; < numberFound)
@@ -1210,8 +1210,8 @@ int getNumberIdleVillagers(bool reset = true)
          numberIdleVillagers = numberIdleVillagers + 1;
       }
    }
-
-   return (numberIdleVillagers);
+   
+   return numberIdleVillagers;
 }
 
 //==============================================================================
@@ -1224,20 +1224,21 @@ int getNumberIdleVillagers(bool reset = true)
 float getPlayerArmyHPs(int playerID = -1, bool considerHealth = false)
 {
    int queryID = -1; // Will recreate each time, as changing player trashes existing query settings.
-
+   
    if (playerID <= 0)
    {
-      return (-1.0);
+      return -1.0;
    }
-
+   
    queryID = kbUnitQueryCreate("getStrongestEnemyArmyHPs");
    kbUnitQuerySetIgnoreKnockedOutUnits(queryID, true);
    kbUnitQuerySetPlayerID(queryID, playerID, true);
    kbUnitQuerySetUnitType(queryID, cUnitTypeLogicalTypeLandMilitary);
    kbUnitQuerySetState(queryID, cUnitStateAlive);
+   kbUnitQuerySetIgnoreFakified(queryID, true);
    kbUnitQueryResetResults(queryID);
    kbUnitQueryExecute(queryID);
-
+   
    return (kbUnitQueryGetUnitHitpoints(queryID, considerHealth));
 }
 
@@ -1245,7 +1246,7 @@ float getPlayerArmyHPs(int playerID = -1, bool considerHealth = false)
 // createSimpleResearchPlan
 //==============================================================================
 int createSimpleResearchPlan(int techID = -1, int buildingPUID = -1, int escrowID = cRootEscrowID,
-                             int pri = 50, int resourcePri = 50)
+   int pri = 50, int resourcePri = 50)
 {
    int planID = aiPlanCreate("Simple Research Plan, " + kbGetTechName(techID), cPlanResearch);
    if (planID < 0)
@@ -1261,15 +1262,15 @@ int createSimpleResearchPlan(int techID = -1, int buildingPUID = -1, int escrowI
       aiPlanSetActive(planID);
       debugTechs("Created a Simple Research Plan for: " + kbGetTechName(techID) + " with plan number: " + planID);
    }
-
-   return (planID);
+   
+   return planID;
 }
 
 //==============================================================================
 // createProtoUnitCommandResearchPlan
 //==============================================================================
 int createProtoUnitCommandResearchPlan(int protoUnitCommandID = -1, int buildingID = -1, int escrowID = cRootEscrowID,
-                             int pri = 50, int resourcePri = 50)
+   int pri = 50, int resourcePri = 50)
 {
    int planID = aiPlanCreate("Proto Unit Command Research Plan, " + kbProtoUnitCommandGetName(protoUnitCommandID), cPlanResearch);
    if (planID < 0)
@@ -1285,15 +1286,15 @@ int createProtoUnitCommandResearchPlan(int protoUnitCommandID = -1, int building
       aiPlanSetActive(planID);
       debugTechs("Created a Proto Unit Command Research Plan for: " + kbProtoUnitCommandGetName(protoUnitCommandID) + " with plan number: " + planID);
    }
-
-   return (planID);
+   
+   return planID;
 }
 
 //==============================================================================
 // createSimpleResearchPlanSpecificBuilding
 //==============================================================================
 int createSimpleResearchPlanSpecificBuilding(int techID = -1, int buildingID = -1, int escrowID = cRootEscrowID,
-                                             int pri = 50, int resourcePri = 50)
+   int pri = 50, int resourcePri = 50)
 {
    int planID = aiPlanCreate("Simple Research Plan Specific Building, " + kbGetTechName(techID), cPlanResearch);
    if (planID < 0)
@@ -1309,8 +1310,8 @@ int createSimpleResearchPlanSpecificBuilding(int techID = -1, int buildingID = -
       aiPlanSetActive(planID);
       debugTechs("Created a Simple Research Plan Specific Building for: " + kbGetTechName(techID) + " with plan number: " + planID);
    }
-
-   return (planID);
+   
+   return planID;
 }
 
 //==============================================================================
@@ -1321,26 +1322,26 @@ bool researchSimpleTech(int techID = -1, int buildingPUID = -1, int buildingID =
    int techStatus = kbTechGetStatus(techID);
    if (techStatus == cTechStatusActive)
    {
-      return (true);
+      return true;
    }
    if (techStatus == cTechStatusUnobtainable)
    {
-      return (false);
-   } // If it's Obtainable we continue with the logic.
-
+      return false;
+   }
+   // If it's Obtainable we continue with the logic.
    int upgradePlanID = aiPlanGetIDByTypeAndVariableType(cPlanResearch, cResearchPlanTechID, techID);
    if (upgradePlanID < 0) // We have no plan yet, check if we should create one.
    {
-      if (buildingPUID >= 0)
-      {
-         createSimpleResearchPlan(techID, buildingPUID, cMilitaryEscrowID, 50, resourcePri);
-      }
-      else
+      if (buildingID >= 0)
       {
          createSimpleResearchPlanSpecificBuilding(techID, buildingID, cMilitaryEscrowID, 50, resourcePri);
       }
+      else
+      {
+         createSimpleResearchPlan(techID, buildingPUID, cMilitaryEscrowID, 50, resourcePri);
+      }
    }
-   return (false);
+   return false;
 }
 
 bool researchSimpleTechShouldCreate() { return (true); }
@@ -1348,18 +1349,18 @@ bool researchSimpleTechShouldCreate() { return (true); }
 // researchSimpleTechByCondition
 //==============================================================================
 bool researchSimpleTechByCondition(int techID = -1, bool() shouldCreate = researchSimpleTechShouldCreate,
-                                   int buildingPUID = -1, int buildingID = -1, int resourcePri = 50)
+   int buildingPUID = -1, int buildingID = -1, int resourcePri = 50)
 {
    int techStatus = kbTechGetStatus(techID);
    if (techStatus == cTechStatusActive)
    {
-      return (true);
+      return true;
    }
    if (techStatus == cTechStatusUnobtainable)
    {
-      return (false);
+      return false;
    } // If it's Obtainable we continue with the logic.
-
+   
    bool create = shouldCreate();
    int upgradePlanID = aiPlanGetIDByTypeAndVariableType(cPlanResearch, cResearchPlanTechID, techID);
    if (upgradePlanID >= 0) // We have a plan already.
@@ -1371,35 +1372,35 @@ bool researchSimpleTechByCondition(int techID = -1, bool() shouldCreate = resear
    }
    else if (create == true) // We have no plan yet, check if we should create one.
    {
-      if (buildingPUID >= 0)
-      {
-         createSimpleResearchPlan(techID, buildingPUID, cMilitaryEscrowID, 50, resourcePri);
-      }
-      else
+      if (buildingID >= 0)
       {
          createSimpleResearchPlanSpecificBuilding(techID, buildingID, cMilitaryEscrowID, 50, resourcePri);
       }
+      else
+      {
+         createSimpleResearchPlan(techID, buildingPUID, cMilitaryEscrowID, 50, resourcePri);
+      }
    }
-   return (false);
+   return false;
 }
 
 //==============================================================================
 // researchSimpleTechByConditionEventHandler
 //==============================================================================
 bool researchSimpleTechByConditionEventHandler(int techID = -1, bool() shouldCreate = researchSimpleTechShouldCreate,
-                                               string eventHandlerName = "", int buildingPUID = -1, int buildingID = -1,
-                                               int resourcePri = 50)
+   string eventHandlerName = "", int buildingPUID = -1, int buildingID = -1,
+   int resourcePri = 50)
 {
    int techStatus = kbTechGetStatus(techID);
    if (techStatus == cTechStatusActive)
    {
-      return (true);
+      return true;
    }
    if (techStatus == cTechStatusUnobtainable)
    {
-      return (false);
+      return false;
    } // If it's Obtainable we continue with the logic.
-
+   
    bool create = shouldCreate();
    int upgradePlanID = aiPlanGetIDByTypeAndVariableType(cPlanResearch, cResearchPlanTechID, techID);
    if (upgradePlanID >= 0) // We have a plan already.
@@ -1411,50 +1412,17 @@ bool researchSimpleTechByConditionEventHandler(int techID = -1, bool() shouldCre
    }
    else if (create == true) // We have no plan yet, check if we should create one.
    {
-      if (buildingPUID >= 0)
-      {
-         upgradePlanID = createSimpleResearchPlan(techID, buildingPUID, cMilitaryEscrowID, 50, resourcePri);
-      }
-      else
+      if (buildingID >= 0)
       {
          upgradePlanID = createSimpleResearchPlanSpecificBuilding(techID, buildingID, cMilitaryEscrowID, 50, resourcePri);
       }
+      else
+      {
+         upgradePlanID = createSimpleResearchPlan(techID, buildingPUID, cMilitaryEscrowID, 50, resourcePri);
+      }
       aiPlanSetEventHandler(upgradePlanID, cPlanEventStateChange, eventHandlerName);
    }
-   return (false);
-}
-
-//==============================================================================
-// createNativeResearchPlan
-//==============================================================================
-int createNativeResearchPlan(int tacticID = cTacticNormal, int pri = 50, int need = 1, int want = 5, int max = 10)
-{
-   int buildingID = getUnit(cUnitTypeCommunityPlaza);
-   int planID = -1;
-
-   if (buildingID == -1)
-   {
-      return (-1);
-   }
-
-   debugCore("Creating native research plan for tactic ID " + tacticID);
-   planID = aiPlanCreate("NativeResearch " + tacticID, cPlanNativeResearch);
-
-   if (planID < 0)
-   {
-      debugCore("Failed to create simple research plan for " + tacticID);
-      return (-1);
-   }
-   else
-   {
-      // TODO: Change tactic ID based on power you want and remove use of tech ID
-      aiPlanSetVariableInt(planID, cNativeResearchPlanTacticID, 0, tacticID);
-      aiPlanSetVariableInt(planID, cNativeResearchPlanBuildingID, 0, buildingID);
-      aiPlanSetDesiredPriority(planID, pri);
-      aiPlanAddUnitType(planID, gEconUnit, need, want, max);
-      aiPlanSetActive(planID);
-   }
-   return (planID);
+   return false;
 }
 
 //==============================================================================
@@ -1472,16 +1440,16 @@ int createSimpleMaintainPlan(int puid = -1, int number = 1, bool economy = true,
    int planID = aiPlanCreate(planName, cPlanTrain);
    if (planID < 0)
    {
-      return (-1);
+      return -1;
    }
-
+   
    // Unit type.
    aiPlanSetVariableInt(planID, cTrainPlanUnitType, 0, puid);
    // Number.
    aiPlanSetVariableInt(planID, cTrainPlanNumberToMaintain, 0, number);
    // Batch size
    aiPlanSetVariableInt(planID, cTrainPlanBatchSize, 0, batchSize);
-
+   
    // If we have a base ID, use it.
    if (baseID >= 0)
    {
@@ -1489,11 +1457,11 @@ int createSimpleMaintainPlan(int puid = -1, int number = 1, bool economy = true,
       if (economy == false)
       {
          aiPlanSetVariableVector(planID, cTrainPlanGatherPoint, 0, kbBaseGetMilitaryGatherPoint(cMyID, baseID));
+      }
    }
-   }
-
+   
    aiPlanSetActive(planID);
-   return (planID);
+   return planID;
 }
 
 //==============================================================================
@@ -1502,236 +1470,149 @@ int createSimpleMaintainPlan(int puid = -1, int number = 1, bool economy = true,
 // It returns the plan ID of the last made plan (in the case of multiple plans in 1 go).
 //==============================================================================
 int createSimpleBuildPlan(int puid = -1, int numberWanted = 1, int pri = 100, bool economy = true,
-                          int escrowID = -1, int baseID = -1, int numberBuilders = 1, int parentPlanID = -1,
-                          bool noQueue = false)
+   int escrowID = -1, int baseID = -1, int numberBuilders = 1, int parentPlanID = -1)
 {
-   if (cvOkToBuild == false)
+   if ((puid == gPlantationUnit || puid == gFarmUnit) && cvOkToBuildResourceBuildings == false)
    {
-      return (-1); // Return invalid plan ID.
+      return -1; // Return invalid plan ID.
    }
-
+   
    int planID = -1;
-
+   
    // Create the right number of plans.
    for (i = 0; < numberWanted)
    {
-      planID = aiPlanCreate("Simple Build Plan for " + numberWanted + " " + kbGetUnitTypeName(puid), cPlanBuild, parentPlanID);
+      planID = aiPlanCreate("Simple Build Plan for " + numberWanted + " " + kbGetProtoUnitName(puid), cPlanBuild, parentPlanID);
       if (planID < 0) // We somehow failed to create a plan.
       {
-         debugBuildings("Failed to create a Simple Build Plan for " + kbGetUnitTypeName(puid));
-         return (-1);
+         debugBuildings("Failed to create a Simple Build Plan for " + kbGetProtoUnitName(puid));
+         return -1;
       }
       // What to build.
       aiPlanSetVariableInt(planID, cBuildPlanBuildingTypeID, 0, puid);
-
+      
       // 3 Meter separation between buildings, this can still be overwritten in selectBuildPlanPosition.
-      aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 6.0);
-      if (puid == gFarmUnit || puid == gPlantationUnit || puid == cUnitTypedeBasilica)
+      if (puid == gFarmUnit || puid == gPlantationUnit)
       {
-         aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 12.0);
+         // Can walk over these.
+         if (puid == cUnitTypedeField)
+         {
+            aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 0.0);
+         }
+         else
+         {
+            aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 1.0);
+         }
       }
-
+      else if (puid == gHouseUnit)
+      {
+         // These can clump a bit.
+         aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 1.0);
+      }
+      else
+      {
+         aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 3.0);
+      }
+      
       // Set the priority.
       aiPlanSetDesiredPriority(planID, pri);
-
+      
       // Add builders to the plan if that is requested.
       // This only adds the needed/wanted/minimum variables of the unittype to the plan not the actual builders.
       if (numberBuilders > 0)
       {
          if (addBuilderToPlan(planID, puid, numberBuilders) == false)
          {
+            debugBuildings("We couldn't add a valid builder to this plan, instantly destroy it.");
             aiPlanDestroy(planID);
-            return (-1);
+            return -1;
          }
       }
-
-      // If we don't create a queue all the plans will take builders instantly.
-      // If those builders are Settlers for example you will suddenly have a lot less gathering.
-      if (noQueue == true)
-      {
-         selectBuildPlanPosition(planID, puid, baseID);
-      }
-      else
-      {
-         bool queue = (i > 0);
-         if (queue == false)
-         {
-            // Position.
-            if (selectBuildPlanPosition(planID, puid, baseID) == false)
-            {
-               queue = true;
-            }
-         }
-
-         if (queue == true)
-         {
-            // Queue this building.
-            aiPlanSetActive(planID, false);
-            // Save the base ID.
-            aiPlanSetBaseID(planID, baseID);
-
-            int queueSize = xsArrayGetSize(gQueuedBuildPlans);
-
-            queue = false;
-
-            for (j = 0; < queueSize)
-            {
-               if (xsArrayGetInt(gQueuedBuildPlans, j) >= 0)
-               {
-                  continue;
-               }
-               xsArraySetInt(gQueuedBuildPlans, j, planID);
-               queue = true;
-               break;
-            }
-
-            if (queue == false)
-            {
-               xsArrayResizeInt(gQueuedBuildPlans, queueSize + 1);
-               xsArraySetInt(gQueuedBuildPlans, queueSize, planID);
-            }
-
-            continue;
-         }
-      }
-
-      debugBuildings("Created a Simple Build Plan for: " + numberWanted + " " + kbGetUnitTypeName(puid) +
+      
+      selectBuildPlanPosition(planID, puid, baseID);
+      debugBuildings("Created a Simple Build Plan for: " + numberWanted + " " + kbGetProtoUnitName(puid) +
          " with plan number: " + planID);
       aiPlanSetActive(planID, true);
    }
-
-   return (planID); // Only really useful if numberWanted == 1, otherwise returns last plan ID.
+   
+   return planID; // Only really useful if numberWanted == 1, otherwise returns last plan ID.
 }
 
 //==============================================================================
 // createLocationBuildPlan
 //==============================================================================
 int createLocationBuildPlan(int puid = -1, int number = 1, int pri = 100, bool economy = true,
-                            int escrowID = -1, vector position = cInvalidVector, int numberBuilders = 1)
+   int escrowID = -1, vector position = cInvalidVector, int numberBuilders = 1)
 {
-   if (cvOkToBuild == false)
+   if ((puid == gPlantationUnit || puid == gFarmUnit) && cvOkToBuildResourceBuildings == false)
    {
-      return (-1);
+      return -1; // Return invalid plan ID.
    }
+   
    // Create the right number of plans.
    for (i = 0; < number)
    {
-      int planID = aiPlanCreate("Location Build Plan, " + number + " " + kbGetUnitTypeName(puid), cPlanBuild);
+      int planID = aiPlanCreate("Location Build Plan, " + number + " " + kbGetProtoUnitName(puid), cPlanBuild);
       if (planID < 0)
       {
-         return (-1);
+         return -1;
       }
       // What to build
       aiPlanSetVariableInt(planID, cBuildPlanBuildingTypeID, 0, puid);
-
+      
       aiPlanSetVariableVector(planID, cBuildPlanCenterPosition, 0, position);
       aiPlanSetVariableFloat(planID, cBuildPlanCenterPositionDistance, 0, 30.0);
-
+      
       // 3 meter separation
-      aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 3.0);
       if (puid == gFarmUnit)
       {
-         aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 8.0);
+         // Can walk over these.
+         if (puid == cUnitTypedeField)
+         {
+            aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 0.0);
+         }
+         else
+         {
+            aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 1.0);
+         }
       }
-
+      else if (puid == gHouseUnit)
+      {
+         // These can clump a bit.
+         aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 1.0);
+      }
+      else
+      {
+         aiPlanSetVariableFloat(planID, cBuildPlanBuildingBufferSpace, 0, 3.0);
+      }
+      
       // Priority.
       aiPlanSetDesiredPriority(planID, pri);
-
+      
       // Builders.
       if (numberBuilders > 0 && addBuilderToPlan(planID, puid, numberBuilders) == false)
       {
+         debugBuildings("We couldn't add a valid builder to this plan, instantly destroy it.");
          aiPlanDestroy(planID);
-         return (-1);
+         return -1;
       }
-
+      
       aiPlanSetVariableVector(planID, cBuildPlanInfluencePosition, 0, position);              // Influence toward position
       aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionDistance, 0, 100.0);          // 100m range.
       aiPlanSetVariableFloat(planID, cBuildPlanInfluencePositionValue, 0, 200.0);             // 200 points max
       aiPlanSetVariableInt(planID, cBuildPlanInfluencePositionFalloff, 0, cBPIFalloffLinear); // Linear slope falloff
 
-      debugBuildings("Created a Location Build Plan for: " + kbGetUnitTypeName(puid) + " with plan number: " + planID);
+      debugBuildings("Created a Location Build Plan for: " + kbGetProtoUnitName(puid) + " with plan number: " + planID);
       aiPlanSetActive(planID);
    }
-   return (planID); // Only really useful if number == 1, otherwise returns last value.
-}
-
-
-//==============================================================================
-// createRepairPlan
-//==============================================================================
-int createRepairPlan(int pri = 50)
-{
-   // Check if we're under attack.
-   if (gDefenseReflexBaseID == kbBaseGetMainID(cMyID))
-   {
-      return (-1);
-   }
-
-   int buildingQueryID = createSimpleUnitQuery(cUnitTypeBuilding, cMyID, cUnitStateAlive);
-   int buildingID = -1;
-   int buildingToRepair = -1;
-   int buildingTypeID = -1;
-   int planID = -1;
-
-   int numberFound = kbUnitQueryExecute(buildingQueryID);
-   for (i = 0; < numberFound)
-   {
-      // search for important buildings, this list seems to be wildly incomplete.
-      buildingID = kbUnitQueryGetResult(buildingQueryID, i);
-      buildingTypeID = kbUnitGetProtoUnitID(buildingID);
-      if ((buildingTypeID == cUnitTypeFortFrontier) || (buildingTypeID == cUnitTypeFactory) || (buildingTypeID == cUnitTypeypDojo) ||
-          (buildingTypeID == cUnitTypeTownCenter) || (buildingTypeID == cUnitTypedeSPCCommandPost) || (buildingTypeID == cUnitTypeTradingPost))
-      {
-         if (kbUnitGetHealth(buildingID) < 0.75)
-         {
-            buildingToRepair = buildingID;
-            break;
-         }
-      }
-   }
-
-   if (buildingToRepair == -1)
-   {
-      for (i = 0; < numberFound)
-      {
-         buildingID = kbUnitQueryGetResult(buildingQueryID, i);
-         if (kbUnitGetHealth(buildingID) < 0.5)
-         {
-            buildingToRepair = buildingID;
-            break;
-         }
-      }
-   }
-
-   if (buildingToRepair == -1)
-   {
-      return (-1);
-   }
-
-   debugBuildings("Creating repair plan for building ID " + buildingToRepair);
-   planID = aiPlanCreate(kbGetUnitTypeName(kbUnitGetProtoUnitID(buildingToRepair)) +
-      " Repair " + buildingToRepair, cPlanRepair);
-
-   if (planID < 0)
-   {
-      debugBuildings("Failed to create simple repair plan for " + buildingID);
-      return (-1);
-   }
-   else
-   {
-      aiPlanSetVariableInt(planID, cRepairPlanTargetID, 0, buildingToRepair);
-      aiPlanSetVariableBool(planID, cRepairPlanPersistent, 0, false);
-      aiPlanSetDesiredResourcePriority(planID, pri);
-      aiPlanSetActive(planID);
-   }
-   return (planID);
+   return planID; // Only really useful if number == 1, otherwise returns last value.
 }
 
 //==============================================================================
 // createTransportPlan
 //==============================================================================
 int createTransportPlan(vector gatherPoint = cInvalidVector, vector targetPoint = cInvalidVector,
-                        int pri = 50, bool returnWhenDone = true)
+   int pri = 50, bool returnWhenDone = true)
 {
    int shipQueryID = createSimpleUnitQuery(cUnitTypeTransport, cMyID, cUnitStateAlive);
    int numberFound = kbUnitQueryExecute(shipQueryID);
@@ -1756,19 +1637,19 @@ int createTransportPlan(vector gatherPoint = cInvalidVector, vector targetPoint 
          transportHitpoints = shipHitpoints;
       }
    }
-
+   
    if (transportID < 0)
    {
-      return (-1);
+      return -1;
    }
-
-   int planID = aiPlanCreate(kbGetUnitTypeName(kbUnitGetProtoUnitID(transportID)) + " Transport Plan, ", cPlanTransport);
-
+   
+   int planID = aiPlanCreate(kbGetProtoUnitName(kbUnitGetProtoUnitID(transportID)) + " Transport Plan, ", cPlanTransport);
+   
    if (planID < 0)
    {
-      return (-1);
+      return -1;
    }
-
+   
    aiPlanSetVariableInt(planID, cTransportPlanTransportID, 0, transportID);
    aiPlanSetVariableInt(planID, cTransportPlanTransportTypeID, 0, kbUnitGetProtoUnitID(transportID));
    // must add the transport unit otherwise other plans might try to use this unit
@@ -1776,21 +1657,21 @@ int createTransportPlan(vector gatherPoint = cInvalidVector, vector targetPoint 
    if (aiPlanAddUnit(planID, transportID) == false)
    {
       aiPlanDestroy(planID);
-      return (-1);
+      return -1;
    }
-
+   
    aiPlanSetVariableVector(planID, cTransportPlanGatherPoint, 0, gatherPoint);
    aiPlanSetVariableVector(planID, cTransportPlanTargetPoint, 0, targetPoint);
    aiPlanSetVariableBool(planID, cTransportPlanReturnWhenDone, 0, returnWhenDone);
    aiPlanSetVariableBool(planID, cTransportPlanPersistent, 0, false);
    aiPlanSetVariableBool(planID, cTransportPlanMaximizeXportMovement, 0, true);
    aiPlanSetVariableInt(planID, cTransportPlanPathType, 0, cTransportPathTypePoints);
-
+   
    aiPlanSetRequiresAllNeedUnits(planID, true);
    aiPlanSetDesiredPriority(planID, pri);
    aiPlanSetActive(planID);
-
-   return (planID);
+   
+   return planID;
 }
 
 //==============================================================================
@@ -1801,15 +1682,15 @@ int createMainBase(vector mainVec = cInvalidVector)
    debugBuildings("Creating main base at " + mainVec);
    if (mainVec == cInvalidVector)
    {
-      return (-1);
+      return -1;
    }
-
+   
    int oldMainID = kbBaseGetMainID(cMyID);
-
+   
    while (oldMainID >= 0)
    {
       debugBuildings("Old main base was " + oldMainID + " at " + kbBaseGetLocation(cMyID, oldMainID));
-
+      
       // Remove old base's resource breakdowns
       aiRemoveResourceBreakdown(cResourceFood, cAIResourceSubTypeEasy, oldMainID);
       aiRemoveResourceBreakdown(cResourceFood, cAIResourceSubTypeHunt, oldMainID);
@@ -1819,11 +1700,11 @@ int createMainBase(vector mainVec = cInvalidVector)
       aiRemoveResourceBreakdown(cResourceFood, cAIResourceSubTypeFarm, oldMainID);
       aiRemoveResourceBreakdown(cResourceWood, cAIResourceSubTypeEasy, oldMainID);
       aiRemoveResourceBreakdown(cResourceGold, cAIResourceSubTypeEasy, oldMainID);
-
+      
       kbBaseDestroy(cMyID, oldMainID);
       oldMainID = kbBaseGetMainID(cMyID);
    }
-
+   
    // Also destroy bases nearby that can overlap with our radius.
    for (i = 0; < kbBaseGetNumber(cMyID))
    {
@@ -1831,9 +1712,9 @@ int createMainBase(vector mainVec = cInvalidVector)
       if (distance(kbBaseGetLocation(cMyID, baseID), mainVec) < kbBaseGetDistance(cMyID, baseID))
       {
          kbBaseDestroy(cMyID, baseID);
+      }
    }
-   }
-
+   
    int newBaseID = kbBaseCreate(cMyID, "Base" + kbBaseGetNextID(), mainVec, 50.0);
    debugBuildings("New main base ID is " + newBaseID);
    if (newBaseID > -1)
@@ -1851,16 +1732,16 @@ int createMainBase(vector mainVec = cInvalidVector)
          if (milDist < 6.0)
          {
             break;
-      }
+         }
       }
       vector militaryGatherPoint = mainVec + (baseFront * milDist);
-
+      
       kbBaseSetMilitaryGatherPoint(cMyID, newBaseID, militaryGatherPoint);
       // Set the other flags.
       kbBaseSetMilitary(cMyID, newBaseID, true);
       kbBaseSetEconomy(cMyID, newBaseID, true);
       // Set the resource distance limit.
-
+      
       // 200m x 200m map, assume I'm 25 meters in, I'm 150m from enemy base.  This sets the range at 80m.
       //(cMyID, newBaseID, (kbGetMapXSize() + kbGetMapZSize())/5);   // 40% of average of map x and z dimensions.
       float dist = distance(kbGetMapCenter(), kbBaseGetLocation(cMyID, newBaseID));
@@ -1873,23 +1754,23 @@ int createMainBase(vector mainVec = cInvalidVector)
       {
          kbBaseSetMaximumResourceDistance(cMyID, newBaseID, 50.0); // down from 150, 100 led to age-2 gold starvation
       }
-
+      
       kbBaseSetSettlement(cMyID, newBaseID, true);
       // Set the main-ness of the base.
       kbBaseSetMain(cMyID, newBaseID, true);
-
+      
       // Add the TC, if any.
       int tcID = getUnit(cUnitTypeAgeUpBuilding, cMyID, cUnitStateABQ);
       if (tcID >= 0)
       {
          kbBaseAddUnit(cMyID, newBaseID, tcID);
+      }
    }
-   }
-
+   
    // Move the defend plan and reserve plan
    xsEnableRule("endDefenseReflexDelay"); // Delay so that new base ID will exist
-
-   return (newBaseID);
+   
+   return newBaseID;
 }
 
 //==============================================================================
@@ -1905,7 +1786,7 @@ bool handleTributeRequest(int resourceToTribute = -1, int playerToTributeTo = -1
       amountAvailable = 0.0;
    }
    if (amountAvailable > 100.0) // We will tribute something.
-   { 
+   {
       debugUtilities("We will tribute some: " + kbGetResourceName(resourceToTribute) + " to player: " + playerToTributeTo);
       gLastTribSentTime = xsGetTime();
       if (amountAvailable > 200.0)
@@ -1916,56 +1797,258 @@ bool handleTributeRequest(int resourceToTribute = -1, int playerToTributeTo = -1
       {
          aiTribute(playerToTributeTo, resourceToTribute, 100.0);
       }
-      return (true);
+      return true;
    }
    debugUtilities("We don't have enough: "+ kbGetResourceName(resourceToTribute) + " to tribute to player: " + playerToTributeTo);
-   return (false);
+   return false;
 }
 
 //==============================================================================
-/* isDefendingOrAttacking
-   We only allow 1 "real" combat plan to be active at a time
-   So that would be either a main attack plan or a defend plan not being one
-   of the 5 persistent combat defend plans. So exclude all those in this search.
-*/
+// turnNumberIntoTimeDisplay
 //==============================================================================
-bool isDefendingOrAttacking()
+string turnNumberIntoTimeDisplay(int input = -1)
 {
-   int numPlans = aiPlanGetActiveCount();
-   int existingPlanID = -1;
-   
-   for (int i = 0; i < numPlans; i++)
+   int minutes = input / 60000;
+   int seconds = input % 60000;
+   return "minutes: " + minutes + " seconds: " + (seconds / 1000);
+}
+
+//==============================================================================
+// maxInteger
+//==============================================================================
+int maxInteger(int input1 = 0, int input2 = 0)
+{
+   if (input1 > input2)
    {
-      existingPlanID = aiPlanGetIDByActiveIndex(i);
-      if (aiPlanGetType(existingPlanID) != cPlanCombat)
+      return input1;
+   }
+   return input2;
+}
+
+//==============================================================================
+// minInteger
+//==============================================================================
+int minInteger(int input1 = 0, int input2 = 0)
+{
+   if (input1 < input2)
+   {
+      return input1;
+   }
+   return input2;
+}
+
+//==============================================================================
+// maxFloat
+//==============================================================================
+int maxFloat(float input1 = 0, float input2 = 0)
+{
+   if (input1 > input2)
+   {
+      return input1;
+   }
+   return input2;
+}
+
+//==============================================================================
+// getWaterEdge
+//==============================================================================
+vector getWaterEdge(vector landPoint = cInvalidVector, vector waterPoint = cInvalidVector, bool waterSide = false)
+{
+   debugBuildings("Trying to get a water edge for landPoint: " + landPoint + ", waterPoint: " + waterPoint +
+      ", waterSide: " + waterSide + ".");
+
+	// Start at land point. Take small increments toward water point until we hit water
+	vector testPoint = landPoint;
+	int range = distance(landPoint, waterPoint);
+   int numSteps = maxInteger(1, range / 10.0);
+	vector normalizedVector = xsVectorNormalize(waterPoint - landPoint) * numSteps;
+   debugBuildings("range: " + range + ", numSteps: " + numSteps + ", normalizedVector: " + normalizedVector + ".");
+	int testAreaID = -1;
+
+   bool foundWater = false;
+	for (i = 0; i < numSteps; i++)
+	{
+		testPoint += normalizedVector;
+      debugBuildings("  Testing: " + testPoint + ".");
+		testAreaID = kbAreaGetIDByPosition(testPoint);
+
+		if (kbAreaGetType(testAreaID) == cAreaTypeWater)
+		{
+         debugBuildings("   This point is water!");
+         foundWater = true;
+         break;
+		}
+	}
+   if (foundWater == false)
+   {
+      debugBuildings("We didn't find any water, returning cInvalidVector.");
+      return cInvalidVector;
+   }
+
+   if (waterSide == true)
+   {
+      return testPoint;
+   }
+   // Land is a step back.
+   return testPoint - normalizedVector;
+}
+
+//==============================================================================
+// selectByDifficultyCampaign
+//==============================================================================
+int selectByDifficultyCampaign(int standard = -1, int moderate = -1, int hard = -1)
+{
+   if (cDifficultyCurrent == cDifficultyEasy)
+   {
+      return standard;
+   }
+   if (cDifficultyCurrent == cDifficultyModerate)
+   {
+      return moderate;
+   }
+   if (cDifficultyCurrent == cDifficultyHard)
+   {
+      return hard;
+   }
+   aiEchoWarning("Invalid difficulty?");
+   return -1;
+}
+
+//==============================================================================
+// selectByDifficulty
+//==============================================================================
+int selectByDifficulty(int easy = -1, int standard = -1, int moderate = -1, int hard = -1, int expert = -1, int extreme = -1)
+{
+   if (cDifficultyCurrent == cDifficultySandbox)
+   {
+      return easy;
+   }
+   if (cDifficultyCurrent == cDifficultyEasy)
+   {
+      return standard;
+   }
+   if (cDifficultyCurrent == cDifficultyModerate)
+   {
+      return moderate;
+   }
+   if (cDifficultyCurrent == cDifficultyHard)
+   {
+      return hard;
+   }
+   if (cDifficultyCurrent == cDifficultyExpert)
+   {
+      return expert;
+   }
+   if (cDifficultyCurrent == cDifficultyExtreme)
+   {
+      return extreme;
+   }
+   aiEchoWarning("Invalid difficulty?");
+   return -1;
+}
+
+//==============================================================================
+// isHouseBoomingCiv
+//==============================================================================
+bool isHouseBoomingCiv()
+{
+   if (cMyCiv == cCivBritish ||
+       cMyCiv == cCivSPCAct3 ||
+       cMyCiv == cCivPirate ||
+       cMyCiv == cCivDEInca ||
+       cMyCiv == cCivDESwedish ||
+       cMyCiv == cCivJapanese ||  cMyCiv == cCivSPCJapanese || cMyCiv == cCivSPCJapaneseEnemy)
+   {
+      return true;
+   }
+   return false;
+}
+
+//==============================================================================
+// findScoutingUnit
+//==============================================================================
+int findScoutingUnit(int planID = -1, int outputCategoryID = -1)
+{
+   if (aiPlanGetVariableBool(gLandReservePlan, cCombatPlanInCombat, 0) == true)
+   {
+      aiEchoCategory(outputCategoryID, "Reserve units are in combat, not stealing from that plan now.");
+      return -1;
+   }
+   int numDefendingUnits = aiPlanGetNumberUnits(gLandReservePlan, -1, true);
+   for (int i = 0; i < numDefendingUnits; i++)
+   {
+      int unitID = aiPlanGetUnitByIndex(gLandReservePlan, i, true);
+      // Skip arty and heroes.
+      if (kbProtoUnitIsType(1, kbUnitGetProtoUnitID(unitID), cUnitTypeAbstractArtillery) == true ||
+          kbProtoUnitIsType(1, kbUnitGetProtoUnitID(unitID), cUnitTypeHero) == true ||
+          kbUnitGetProtoUnitID(unitID) == cUnitTypeypFlameThrower)
       {
          continue;
       }
-      if (aiPlanGetVariableInt(existingPlanID, cCombatPlanCombatType, 0) == cCombatPlanCombatTypeDefend)
+      aiEchoCategory(outputCategoryID, "Adding unitID: " + unitID + " to the land explore plan.");
+      aiPlanAddUnitType(planID, kbUnitGetProtoUnitID(unitID), 1, 1, 1);
+      aiPlanAddUnit(planID, unitID);
+      return unitID;
+   }
+   return -1;
+}
+
+//==============================================================================
+// setupDefaultCampaignCV
+//==============================================================================
+void setupDefaultCampaignCV()
+{
+   debugSetup("Calling setupDefaultCampaignCV.");
+   gDelayAttacks = false;
+   cvOkToForwardBase = false;
+   cvOkToDefendAllies = false;
+   cvOkToGatherNuggets = false;
+   cvOkToBuildConsulate = false;
+   cvPlayerToAttack = 1;
+   cvNumMaxTownCenters = 1;
+}
+
+
+//==============================================================================
+// getPUIDFromBannerArmy
+//==============================================================================
+int getPUIDFromBannerArmy(int bannerArmyPUID = -1)
+{
+   switch (bannerArmyPUID)
+   {
+      case cUnitTypeypOldHanArmy:
       {
-         if ((existingPlanID != gExplorerControlPlan) &&
-             (existingPlanID != gLandDefendPlan0) && 
-             (existingPlanID != gLandReservePlan) && 
-             (existingPlanID != gHealerPlan) && 
-             (existingPlanID != gNavyRepairPlan) && 
-             (existingPlanID != gNavyDefendPlan))
-         {
-            debugUtilities("isDefendingOrAttacking: don't create another combat plan because we already have one named: "
-               + aiPlanGetName(existingPlanID));
-            return (true);
-         }
+         return aiRandInt(2) == 0 ? cUnitTypeypChuKoNu : cUnitTypeypQiangPikeman;
       }
-      else // Attack plan.
+      case cUnitTypeypStandardArmy:
       {
-         if ((aiPlanGetParentID(existingPlanID) < 0) && // No parent so not a reinforcing child plan.
-             (existingPlanID != gNavyAttackPlan))
-         {
-            debugUtilities("isDefendingOrAttacking: don't create another combat plan because we already have one named: "
-               + aiPlanGetName(existingPlanID));
-            return (true);
-         }
+         return aiRandInt(2) == 0 ? cUnitTypeypChuKoNu : cUnitTypeypSteppeRider;
+      }
+      case cUnitTypeypMingArmy:
+      {
+         return aiRandInt(2) == 0 ? cUnitTypeypKeshik : cUnitTypeypQiangPikeman;
+      }
+      case cUnitTypeypImperialArmy:
+      {
+         return aiRandInt(2) == 0 ? cUnitTypeypIronFlail : cUnitTypeypArquebusier;
+      }
+      case cUnitTypeypForbiddenArmy:
+      {
+         return aiRandInt(2) == 0 ? cUnitTypeypIronFlail : cUnitTypeypMeteorHammer;
+      }
+      case cUnitTypeypTerritorialArmy:
+      {
+         return aiRandInt(2) == 0 ? cUnitTypeypArquebusier : cUnitTypeypChangdao;
+      }
+      case cUnitTypeypBlackFlagArmy:
+      {
+         return aiRandInt(2) == 0 ? cUnitTypeypChangdao : cUnitTypeypMeteorHammer;
+      }
+      case cUnitTypeypMongolianArmy:
+      {
+         return aiRandInt(2) == 0 ? cUnitTypeypKeshik : cUnitTypeypSteppeRider;
       }
    }
-
-   return (false);
+   // Aka it wasn't a banner army after all.
+   return bannerArmyPUID;
 }

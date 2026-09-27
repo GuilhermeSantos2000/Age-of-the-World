@@ -1,0 +1,22 @@
+<damagetemplate>
+  <model name="buildings\inuit_ice_fishing_hole\ice_fishing_hole_damaged">
+    <impactpoint name="boneimpact00" bone="boneimpact00" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris00" bone="debris00" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+    <impactpoint name="boneimpact01" bone="boneimpact01" impacttype="wood" motionstopfadetime="2.0" motionstopfadedelay="8.0" splasheffect="watersplash_med">
+      <part mesh="debris01" bone="debris01" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+      <part mesh="debris02" bone="debris02" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+      <part mesh="debris03" bone="debris03" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+      <part mesh="debris04" bone="debris04" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+      <part mesh="debris05" bone="debris05" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+      <part mesh="debris06" bone="debris06" halfextents="0.25, .5, 1.0" effect="effects\splinter_streamer.xml">
+      </part>
+    </impactpoint>
+  </model>
+</damagetemplate>

@@ -3,18 +3,19 @@
   <name>$$602654$$</name>
   <heroname>$$599930$$</heroname>
   <gatherpointunit>HomeCityGatherFlag</gatherpointunit>
-  <visual>cowboys\cowboys_homecity.xml</visual>
-  <backgroundvisual>cowboys\cowboys_background.xml</backgroundvisual>
-  <pathdata>spc\pathable_area.gr2</pathdata>
-  <camera>cowboys\cowboys_homecity_camera.cam</camera>
-  <widescreencamera>cowboys\cowboys_homecity_widescreencamera.cam</widescreencamera>
+  <visual>st_louis\st_louis_homecity.xml</visual>
+  <watervisual>st_louis\st_louis_homecity_water.xml</watervisual>
+  <backgroundvisual>st_louis\st_louis_background.xml</backgroundvisual>
+  <pathdata>st_louis\pathable_area_object.gr2</pathdata>
+  <camera>st_louis\st_louis_homecity_camera.cam</camera>
+  <widescreencamera>st_louis\st_louis_homecity_widescreencamera.cam</widescreencamera>
   <transportroundtriptime>1</transportroundtriptime>
   <transportactivationtime>0</transportactivationtime>
   <level>1</level>
   <lightset>St_Louis</lightset>
   <watertype>Paris</watertype>
   <levelmodifier>0.7</levelmodifier>
-  <maxcardsperdeck>21</maxcardsperdeck>
+  <maxcardsperdeck>44</maxcardsperdeck>
   <numpropunlocksearned>0</numpropunlocksearned>
   <ambientsounds>homecity\spcact3ambientsounds.xml</ambientsounds>
   <xsai>generic_city</xsai>
