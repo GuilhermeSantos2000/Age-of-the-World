@@ -1,0 +1,37 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_emissive_advanced"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\british\british_tol\textures\british_tol_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\british\british_tol\textures\british_tol_matA_Normals"/>
+			<texture name="Masks" override="homecity\british\british_tol\textures\british_tol_matA_Masks"/>
+			<texture name="Emissive" override="homecity\british\british_tol\textures\british_tol_emissive"/>
+			<float name="EmissiveIntensity" override="2.1000"/>
+			<vector4 name="EmissiveColor" override="0.425, 0.338, 0.258, 1.000"/>
+		</parameters>
+		<parameters variant="1">
+			<texture name="BaseColor" override="homecity\british\british_tol\textures\british_tol_01_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\british\british_tol\textures\british_tol_01_matA_Normals"/>
+			<texture name="Masks" override="homecity\british\british_tol\textures\british_tol_01_matA_Masks"/>
+			<texture name="Emissive" override="homecity\british\british_tol\textures\british_tol_emissive"/>
+			<float name="EmissiveIntensity" override="2.1000"/>
+			<vector4 name="EmissiveColor" override="0.425, 0.338, 0.258, 1.000"/>
+		</parameters>
+		<parameters variant="2">
+			<texture name="BaseColor" override="homecity\british\british_tol\textures\british_tol_02_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\british\british_tol\textures\british_tol_02_matA_Normals"/>
+			<texture name="Masks" override="homecity\british\british_tol\textures\british_tol_02_matA_Masks"/>
+			<texture name="Emissive" override="homecity\british\british_tol\textures\british_tol_emissive"/>
+			<float name="EmissiveIntensity" override="2.1000"/>
+			<vector4 name="EmissiveColor" override="0.425, 0.338, 0.258, 1.000"/>
+		</parameters>
+		<parameters variant="3">
+			<texture name="BaseColor" override="homecity\british\british_tol\textures\british_tol_03_matA_BaseColor"/>
+			<texture name="Normals" override="homecity\british\british_tol\textures\british_tol_03_matA_Normals"/>
+			<texture name="Masks" override="homecity\british\british_tol\textures\british_tol_03_matA_Masks"/>
+			<texture name="Emissive" override="homecity\british\british_tol\textures\british_tol_emissive"/>
+			<float name="EmissiveIntensity" override="2.1000"/>
+			<vector4 name="EmissiveColor" override="0.425, 0.338, 0.258, 1.000"/>
+		</parameters>
+	</submaterial>
+</material>

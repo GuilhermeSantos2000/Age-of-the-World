@@ -3,12 +3,12 @@
   <name>$$605184$$</name>
   <heroname>$$91503$$</heroname>
   <gatherpointunit>HomeCityGatherFlag</gatherpointunit>
-  <visual>polish\polish_homecity.xml</visual>
-  <watervisual>polish\polish_homecity_water.xml</watervisual>
-  <backgroundvisual>polish\background\polish_background.xml</backgroundvisual>
-  <pathdata>polish\pathable_area.gr2</pathdata>
-  <camera>ethiopia\ethiopia_homecity_camera.cam</camera>
-  <widescreencamera>ethiopia\ethiopia_homecity_widescreencamera.cam</widescreencamera>
+	<visual>scotish\scotish_homecity.xml</visual>
+	<watervisual>moroccans\moroccan_homecity_water.xml</watervisual>
+	<backgroundvisual>ethiopia\ethiopia_background.xml</backgroundvisual>
+	<pathdata>scotish\HC Scot_pathable.gr2</pathdata>
+	<camera>ethiopia\ethiopia_homecity_camera.cam</camera>
+	<widescreencamera>ethiopia\ethiopia_homecity_widescreencamera.cam</widescreencamera>
   <transportroundtriptime>1</transportroundtriptime>
   <transportactivationtime>0</transportactivationtime>
   <level>1</level>
@@ -1679,16 +1679,15 @@
   <building>
     <name>Market</name>
 		<visual>
-			<file>buildings_west\french_market.xml</file>
-			<bone>bone_plant</bone>
+			<file>scotish\scot_market.xml</file>
+			<bone>bone_main</bone>
 		</visual>
 		<uix>250</uix>
 		<uiy>375</uiy>
 		<unlocklevel>0</unlocklevel>
-		<camera>ethiopia\ethiopia_homecity_plant_camera.cam</camera>
-		<widescreencamera>ethiopia\ethiopia_homecity_plant_widescreencamera.cam</widescreencamera>
-    <unlocklevel>0</unlocklevel>
-    <portrait>homecity\buildings_west\market_icon</portrait>
+		<camera>ethiopia\ethiopia_homecity_dock_camera.cam</camera>
+		<widescreencamera>ethiopia\ethiopia_homecity_dock_widescreencamera.cam</widescreencamera>
+		<portrait>homecity\buildings_west\market_icon</portrait>
     <displaynamestringid>24970</displaynamestringid>
     <rolloverstringid>25536</rolloverstringid>
     <obtainabletechs>
@@ -1772,16 +1771,15 @@
   <building>
     <name>Academy</name>
 		<visual>
-			<file>buildings_west\academy.xml</file>
-			<bone>bone_tol</bone>
+			<file>scotish\scot_tol.xml</file>
+			<bone>bone_main</bone>
 		</visual>
 		<uix>460</uix>
 		<uiy>125</uiy>
 		<unlocklevel>0</unlocklevel>
 		<camera>ethiopia\ethiopia_homecity_academy_camera.cam</camera>
 		<widescreencamera>ethiopia\ethiopia_homecity_academy_widescreencamera.cam</widescreencamera>
-    <unlocklevel>0</unlocklevel>
-    <portrait>homecity\buildings_west\academy_icon</portrait>
+		<portrait>homecity\buildings_west\academy_icon</portrait>
     <displaynamestringid>24965</displaynamestringid>
     <rolloverstringid>25533</rolloverstringid>
     <obtainabletechs>
@@ -1925,15 +1923,15 @@
   <building>
     <name>Cathedral</name>
 		<visual>
-			<file>british\british_cathedral.xml</file>
-			<bone>bone_cathedral</bone>
+			<file>scotish\scot_cathedral.xml</file>
+			<bone>bone_main</bone>
 		</visual>
 		<uix>80</uix>
 		<uiy>475</uiy>
 		<camera>ethiopia\ethiopia_homecity_cathedral_camera.cam</camera>
 		<widescreencamera>ethiopia\ethiopia_homecity_cathedral_widescreencamera.cam</widescreencamera>
-    <unlocklevel>0</unlocklevel>
-    <portrait>homecity\buildings_west\cathedral_icon</portrait>
+		<unlocklevel>0</unlocklevel>
+		<portrait>homecity\buildings_west\cathedral_icon</portrait>
     <displaynamestringid>24969</displaynamestringid>
     <rolloverstringid>25538</rolloverstringid>
     <obtainabletechs>
@@ -2017,15 +2015,15 @@
   <building>
 		<name>ManufacturingPlant</name>
 		<visual>
-			<file>british\british_manufacturing_plant.xml</file>
-			<bone>bone_market</bone>
+			<file>scotish\scot_plant.xml</file>
+			<bone>bone_main</bone>
 		</visual>
 		<uix>450</uix>
 		<uiy>275</uiy>
-		<camera>ethiopia\ethiopia_homecity_dock_camera.cam</camera>
-		<widescreencamera>ethiopia\ethiopia_homecity_dock_widescreencamera.cam</widescreencamera>
-    <unlocklevel>0</unlocklevel>
-    <portrait>ui\home_city\manufacturing_plant_icon</portrait>
+		<camera>ethiopia\ethiopia_homecity_plant_camera.cam</camera>
+		<widescreencamera>ethiopia\ethiopia_homecity_plant_widescreencamera.cam</widescreencamera>
+		<unlocklevel>0</unlocklevel>
+		<portrait>homecity\buildings_west\manufacturing_plant_icon</portrait>
     <displaynamestringid>24972</displaynamestringid>
     <rolloverstringid>25535</rolloverstringid>
     <obtainabletechs>
@@ -2084,16 +2082,16 @@
   </building>
   <building>
     <name>Dock</name>
-    <visual>
-			<file>scotish\scottish_burgha.xml</file>
-			<bone>bone_dock</bone>
+		<visual>
+			<file>scotish\scot_dock.xml</file>
+			<bone>bone_main</bone>
 		</visual>
 		<uix>200</uix>
 		<uiy>250</uiy>
 		<camera>ethiopia\ethiopia_homecity_market_camera.cam</camera>
 		<widescreencamera>ethiopia\ethiopia_homecity_market_widescreencamera.cam</widescreencamera>
-    <unlocklevel>0</unlocklevel>
-    <portrait>ui\home_city\harbor_icon</portrait>
+		<unlocklevel>0</unlocklevel>
+		<portrait>homecity\buildings_west\dock_icon</portrait>
     <displaynamestringid>35745</displaynamestringid>
     <rolloverstringid>35746</rolloverstringid>
     <obtainabletechs>

@@ -1,0 +1,34 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_market\textures\french_market_mata_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_market\textures\french_market_mata_normals"/>
+			<texture name="Masks" override="homecity\french\french_market\textures\french_market_mata_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_market\textures\french_market_matb_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_market\textures\french_market_matb_normals"/>
+			<texture name="Masks" override="homecity\french\french_market\textures\french_market_matb_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_market\textures\market_generic_matc_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_market\textures\market_generic_matc_normals"/>
+			<texture name="Masks" override="homecity\french\french_market\textures\market_generic_matc_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_props\textures\dutch_homecity_props_mata_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_props\textures\dutch_homecity_props_mata_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_props\textures\dutch_homecity_props_mata_masks"/>
+		</parameters>
+	</submaterial>
+</material>

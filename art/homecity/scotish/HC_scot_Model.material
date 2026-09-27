@@ -1,0 +1,133 @@
+<material>
+	<submaterial name="mata">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\brickbase_masks"/>
+			<texture name="BaseColorA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_basecolor"/>
+			<texture name="BaseColorB" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_basecolor"/>
+			<texture name="BaseColorC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_basecolor"/>
+			<float name="MaskMaxB" override="1.1200"/>
+			<float name="MaskMaxA" override="1.2600"/>
+			<texture name="NormalsA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_normals"/>
+			<texture name="MasksA" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt2_masks"/>
+			<texture name="NormalsB" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_normals"/>
+			<texture name="MasksB" override="homecity\dutch\dutch_homecity_ground\textures\brickdirt_masks"/>
+			<texture name="NormalsC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_normals"/>
+			<texture name="MasksC" override="homecity\dutch\dutch_homecity_ground\textures\brickmoss2_masks"/>
+			<float name="MaskMaxC" override="1.4600"/>
+			<float name="MaskMinC" override="0.2900"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matb">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate_masks"/>
+			<texture name="BaseColorA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_basecolor"/>
+			<texture name="NormalsA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_normals"/>
+			<texture name="MasksA" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_mate2_masks"/>
+			<float name="MaskMaxA" override="0.2900"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matc">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matd">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matc_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mate">
+		<materialdef name="default_emissive_advanced"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_normals"/>
+			<texture name="Masks" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_mata_masks"/>
+			<texture name="Emissive" override="homecity\american\american_filler_buildings\textures\american_fillerhouse_mata_emissive"/>
+			<float name="EmissiveIntensity" override="2.1000"/>
+			<vector4 name="EmissiveColor" override="0.425, 0.338, 0.258, 1.000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matf">
+		<materialdef name="default_doublesided_cutout"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_matb_basecolor"/>
+			<texture name="Normals" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_matb_normals"/>
+			<texture name="Masks" override="homecity\french\french_fillerhouse\textures\french_fillerhouse_matb_masks"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="matg">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_masks"/>
+			<texture name="BaseColorA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_basecolor"/>
+			<texture name="NormalsA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_normals"/>
+			<texture name="MasksA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_masks"/>
+			<texture name="BaseColorB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_basecolor"/>
+			<texture name="NormalsB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_normals"/>
+			<texture name="MasksB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_masks"/>
+			<texture name="BaseColorC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_basecolor"/>
+			<texture name="NormalsC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_normals"/>
+			<texture name="MasksC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_masks"/>
+			<float name="TextureScaleC" override="1.5000"/>
+			<float name="TextureScaleB" override="1.5000"/>
+			<float name="TextureScaleA" override="2.0000"/>
+			<float name="TextureScale" override="1.0000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="math">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_masks"/>
+			<texture name="BaseColorA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_basecolor"/>
+			<texture name="NormalsA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_normals"/>
+			<texture name="MasksA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_masks"/>
+			<texture name="BaseColorB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_basecolor"/>
+			<texture name="NormalsB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_normals"/>
+			<texture name="MasksB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_masks"/>
+			<texture name="BaseColorC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_basecolor"/>
+			<texture name="NormalsC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_normals"/>
+			<texture name="MasksC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_masks"/>
+			<float name="TextureScaleC" override="1.5000"/>
+			<float name="TextureScaleB" override="1.5000"/>
+			<float name="TextureScaleA" override="2.0000"/>
+			<float name="TextureScale" override="1.0000"/>
+		</parameters>
+	</submaterial>
+	<submaterial name="mati">
+		<materialdef name="blended_colors"/>
+		<parameters>
+			<texture name="BaseColor" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_basecolor"/>
+			<texture name="Normals" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_normals"/>
+			<texture name="Masks" override="homecity\dutch\dutch_homecity_ground\textures\dutch_homecity_ground_matd_masks"/>
+			<texture name="BaseColorA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_basecolor"/>
+			<texture name="NormalsA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_normals"/>
+			<texture name="MasksA" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_x_masks"/>
+			<texture name="BaseColorB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_basecolor"/>
+			<texture name="NormalsB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_normals"/>
+			<texture name="MasksB" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_y_masks"/>
+			<texture name="BaseColorC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_basecolor"/>
+			<texture name="NormalsC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_normals"/>
+			<texture name="MasksC" override="homecity\ethiopia\ethiopia_ground\textures\ethiopia_ground_mata_z_masks"/>
+			<float name="TextureScaleC" override="1.5000"/>
+			<float name="TextureScaleB" override="1.5000"/>
+			<float name="TextureScaleA" override="2.0000"/>
+			<float name="TextureScale" override="1.0000"/>
+		</parameters>
+	</submaterial>
+</material>

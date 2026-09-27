@@ -81,7 +81,7 @@
 	<component>
 		ground
 		<assetreference type="GrannyModel">
-			<file>homecity\scotish\Scots_HC</file>
+			<file>homecity\scotish\HC_scot_Model</file>
 		</assetreference>
 		<attach a="filler_houses" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
 		<attach a="ethiopia_trees" frombone="ATTACHPOINT" tobone="ATTACHPOINT" syncanims="0"/>
