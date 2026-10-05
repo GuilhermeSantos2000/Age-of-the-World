@@ -33,6 +33,7 @@ void initDebugCategories()
 void initCivUnitTypes()
 {
    debugSetup("*** Initializing civilization specific unit types ***");
+   xsEnableRule("AotWbuildingMonitor");
    if (civIsEuropean() == true)
    {
       // Navy related.
@@ -329,7 +330,7 @@ void initCivUnitTypes()
          cMaxSettlersPerWoodBuilding = 10;
       }
 	  
-      if (cMyCiv == cCivInuit)
+      if (cMyCiv == cCivInuitsMain)
       {
          gHouseUnit = cUnitTypeIgloo;
 	     gTowerUnit = cUnitTypeSentryPost;
@@ -889,7 +890,7 @@ void initArrays()
       xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeAnimalPen);
       xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeNativeEmbassy);
    }
-   else if (cMyCiv == cCivInuit)
+   else if (cMyCiv == cCivInuitsMain)
    {
       gMilitaryBuildings = xsArrayCreateInt(4, -1, "Military Buildings");
       xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeInuitWarSettlement);

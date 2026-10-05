@@ -600,6 +600,9 @@
       <rate type="Tree">0.500000</rate>
       <rate type="PlantedForest">0.500000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="Herdable">2.000000</rate>
       <rate type="AmasiCow">2.000000</rate>
@@ -808,6 +811,9 @@
       <rate type="Tree">0.500000</rate>
       <rate type="PlantedForest">0.500000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="Herdable">2.000000</rate>
       <rate type="AmasiCow">2.000000</rate>
@@ -1018,6 +1024,9 @@
       <rate type="Tree">0.500000</rate>
       <rate type="PlantedForest">0.500000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="Herdable">2.000000</rate>
       <rate type="AmasiCow">2.000000</rate>
@@ -1230,6 +1239,9 @@
       <rate type="Tree">0.620000</rate>
       <rate type="Herdable">2.500000</rate>
       <rate type="AbstractMine">0.740000</rate>
+      <rate type="CowboyCoalMine">0.740000</rate>
+      <rate type="SunkenTreasureShip">0.740000</rate>
+      <rate type="MoroccanSaltMine">0.740000</rate>
       <rate type="AbstractBerryBush">0.830000</rate>
       <rate type="Farm">0.630000</rate>
       <rate type="CalusaFarm">0.630000</rate>
@@ -1439,6 +1451,9 @@
       <rate type="Tree">1.000000</rate>
       <rate type="Herdable">4.000000</rate>
       <rate type="AbstractMine">1.200000</rate>
+      <rate type="CowboyCoalMine">1.200000</rate>
+      <rate type="SunkenTreasureShip">1.200000</rate>
+      <rate type="MoroccanSaltMine">1.200000</rate>
       <rate type="AbstractBerryBush">1.340000</rate>
       <rate type="Farm">1.000000</rate>
       <rate type="CalusaFarm">1.000000</rate>
@@ -1538,6 +1553,9 @@
       <rate type="Tree">0.500000</rate>
       <rate type="PlantedForest">0.500000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="Herdable">2.000000</rate>
       <rate type="AmasiCow">2.000000</rate>
@@ -1704,6 +1722,9 @@
       <rate type="PlantedForest">0.500000</rate>
       <rate type="OssusLibrary">0.500000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="Herdable">2.000000</rate>
       <rate type="Huntable">0.840000</rate>
@@ -1765,6 +1786,9 @@
       <rate type="Herdable">4.000000</rate>
       <rate type="Huntable">1.700000</rate>
       <rate type="AbstractMine">1.200000</rate>
+      <rate type="CowboyCoalMine">1.200000</rate>
+      <rate type="SunkenTreasureShip">1.200000</rate>
+      <rate type="MoroccanSaltMine">1.200000</rate>
       <rate type="AbstractBerryBush">1.340000</rate>
       <rate type="Farm">1.000000</rate>
       <rate type="ypBerryBuilding">1.340000</rate>
@@ -1802,6 +1826,9 @@
       <rate type="Herdable">2.000000</rate>
       <rate type="Huntable">0.840000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Mill">0.670000</rate>
@@ -1836,6 +1863,9 @@
       <rate type="Plantation">0.500000</rate>
       <rate type="Huntable">0.840000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Mill">0.670000</rate>
@@ -1870,6 +1900,9 @@
       <rate type="Farm">0.500000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Mill">0.670000</rate>
@@ -1901,6 +1934,9 @@
       <rate type="Mill">0.840000</rate>
       <rate type="AbstractFolwark">0.630000</rate>
       <rate type="AbstractMine">0.740000</rate>
+      <rate type="CowboyCoalMine">0.740000</rate>
+      <rate type="SunkenTreasureShip">0.740000</rate>
+      <rate type="MoroccanSaltMine">0.740000</rate>
       <rate type="Plantation">0.630000</rate>
       <rate type="Tree">0.620000</rate>
       <rate type="PlantedForest">0.500000</rate>
@@ -2008,6 +2044,9 @@
       <rate type="Herdable">2.000000</rate>
       <rate type="Huntable">0.840000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
 	  <rate type="PolynesianCeremonialSite">0.100000</rate>
@@ -2105,6 +2144,7 @@
     <flag>AllowGatheringWhenFull</flag>
 </unit>
 <unit name="Farm">
+    <unittype>AbstractLivestockBuilding</unittype>
     <train row="0" page="0" column="0">HerdableBison</train>
     <tech row="0" page="1" column="0">CerealCultivation</tech>
     <tech row="0" page="1" column="0">ForestBasedFarming</tech>
@@ -2112,6 +2152,21 @@
     <tech row="0" page="2" column="0">BigFarmMuisca</tech>
     <tech row="0" page="2" column="0">BigFarmMayan</tech>
     <tech row="0" page="2" column="0">BigFarmCherokee</tech>
+</unit>
+<unit name="LivestockPen">
+    <unittype>AbstractLivestockBuilding</unittype>
+</unit>
+<unit name="deLivestockMarket">
+    <unittype>AbstractLivestockBuilding</unittype>
+</unit>
+<unit name="ypVillage">
+    <unittype>AbstractLivestockBuilding</unittype>
+</unit>
+<unit name="YPLivestockPenAsian">
+    <unittype>AbstractLivestockBuilding</unittype>
+</unit>
+<unit name="deFolwarkLivestock">
+    <unittype>AbstractLivestockBuilding</unittype>
 </unit>
 <unit name="deHacienda">
 	<tech row="0" page="1" column="0">CerealCultivation</tech>
@@ -4258,6 +4313,9 @@
       <rate type="Tree">0.500000</rate>
       <rate type="PlantedForest">0.500000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="Herdable">2.000000</rate>
       <rate type="Huntable">0.840000</rate>
@@ -4436,6 +4494,9 @@
       <rate type="Mill">0.840000</rate>
       <rate type="AbstractFolwark">0.630000</rate>
       <rate type="AbstractMine">0.740000</rate>
+      <rate type="CowboyCoalMine">0.740000</rate>
+      <rate type="SunkenTreasureShip">0.740000</rate>
+      <rate type="MoroccanSaltMine">0.740000</rate>
       <rate type="Plantation">0.630000</rate>
       <rate type="Tree">0.620000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
@@ -4692,6 +4753,9 @@
       <rate type="Tree">0.500000</rate>
       <rate type="PlantedForest">0.500000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="Herdable">2.000000</rate>
       <rate type="Huntable">0.840000</rate>
@@ -4829,6 +4893,7 @@
     <flag>CorpseDecays</flag>
     <flag>ShowGarrisonButton</flag>
     <flag>DontRotateObstruction</flag>
+    <flag>CanAutoHeal</flag>
     <flag>ObscuredByUnits</flag>
     <flag>DeadReplacementWhenDestroyed</flag>
     <flag>VisibleUnderFogIfGaia</flag>
@@ -5082,6 +5147,9 @@
       <rate type="Tree">0.500000</rate>
       <rate type="CowboyLumberyard">0.500000</rate>
       <rate type="AbstractMine">0.670000</rate>
+      <rate type="CowboyCoalMine">0.670000</rate>
+      <rate type="SunkenTreasureShip">0.670000</rate>
+      <rate type="MoroccanSaltMine">0.670000</rate>
       <rate type="Plantation">0.500000</rate>
       <rate type="Herdable">2.500000</rate>
       <rate type="Huntable">1.040000</rate>
@@ -37704,6 +37772,9 @@
       <rate type="Mill">0.840000</rate>
       <rate type="AbstractFolwark">0.630000</rate>
       <rate type="AbstractMine">0.740000</rate>
+      <rate type="CowboyCoalMine">0.740000</rate>
+      <rate type="SunkenTreasureShip">0.740000</rate>
+      <rate type="MoroccanSaltMine">0.740000</rate>
       <rate type="Plantation">0.630000</rate>
       <rate type="Tree">0.620000</rate>
       <rate type="PlantedForest">0.620000</rate>
@@ -38935,6 +39006,9 @@
     <protoaction>
       <name>Gather</name>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
     </protoaction>
     <protoaction>
       <name>CrateGather</name>
@@ -43854,85 +43928,6 @@
       <active>1</active>
       <rate type="Gold">0.600000</rate>
     </protoaction>
-  </unit>
-  <unit id="6558" name="KhmerChickenCoop">
-    <dbid>10558</dbid>
-    <displaynameid>602707</displaynameid>
-    <obstructionradiusx>3.0000</obstructionradiusx>
-    <obstructionradiusz>3.0000</obstructionradiusz>
-    <maxvelocity>0.0000</maxvelocity>
-    <movementtype>land</movementtype>
-    <animfile>buildings\livestock pen\livestock pen.xml</animfile>
-    <deadreplacement>BuildingRubble3x3</deadreplacement>
-    <deadreplacementlifespan>15</deadreplacementlifespan>
-    <impacttype>Wood</impacttype>
-    <physicsinfo>livestockpen</physicsinfo>
-    <placementfile>buildingsmall.xml</placementfile>
-    <icon>resources\art\buildings\chickencoop_icon.png</icon>
-    <portraiticon>resources\art\buildings\chickencoop_portrait.png</portraiticon>
-    <rollovertextid>602708</rollovertextid>
-    <shortrollovertextid>602709</shortrollovertextid>
-    <initialhitpoints>1200.0000</initialhitpoints>
-    <maxhitpoints>1200.0000</maxhitpoints>
-    <los>10.0000</los>
-    <buildpoints>20.0000</buildpoints>
-    <freebuildpoints>75.0000</freebuildpoints>
-    <bounty>60.0000</bounty>
-    <buildbounty>30.0000</buildbounty>
-    <cost resourcetype="Wood">150.0000</cost>
-    <carrycapacity resourcetype="Food">100.0000</carrycapacity>
-    <initialresource resourcetype="Food">999.0000</initialresource>
-    <resourcesubtype>grain</resourcesubtype>
-    <buildingworkrate>1.0000</buildingworkrate>
-    <allowedage>0</allowedage>
-    <armor type="Siege" value="0.0000">
-    </armor>
-    <gathererlimit>10</gathererlimit>
-    <builderlimit>8</builderlimit>
-    <unittype>LogicalTypeValidSabotage</unittype>
-    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
-    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeBuildingsNotWalls</unittype>
-    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
-    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
-    <unittype>LogicalTypeVillagersAttack</unittype>
-    <unittype>LogicalTypeHandUnitsAttack</unittype>
-    <unittype>LogicalTypeShipsAndBuildings</unittype>
-    <unittype>LogicalTypeRangedUnitsAttack</unittype>
-    <unittype>LogicalTypeBuildingsNotWallsOrGroves</unittype>
-    <unittype>LogicalTypeValidSPCBuildingsDeadCondition</unittype>
-    <unittype>CountsTowardEconomicScore</unittype>
-    <unittype>HasBountyValue</unittype>
-    <unittype>ConvertsHerds</unittype>
-    <unittype>AbstractLivestockBuilding</unittype>
-    <unittype>AbstractFarm</unittype>
-    <unittype>ColonyBuilding</unittype>
-    <unittype>Food</unittype>
-    <unittype>Economic</unittype>
-    <unittype>BuildingClass</unittype>
-    <unittype>Resource</unittype>
-    <unittype>Building</unittype>
-    <unittype>LogicalTypeBuildingsNoRangedAttack</unittype>
-    <train row="0" page="0" column="0">Chicken</train>
-    <tech row="0" page="1" column="5">CornFeed</tech>
-    <flag>UnlimitedSupply</flag>
-    <flag>CollidesWithProjectiles</flag>
-    <flag>StartsAtFullEfficiency</flag>
-    <flag>Immoveable</flag>
-    <flag>NoBloodOnDeath</flag>
-    <flag>ObscuresUnits</flag>
-    <flag>NonAutoFormedUnit</flag>
-    <flag>Doppled</flag>
-    <flag>SelectWithObstruction</flag>
-    <flag>PaintTextureWhenPlacing</flag>
-    <flag>FlattenGround</flag>
-    <flag>ColonyBuilding</flag>
-    <flag>ColonyPlacementL</flag>
-    <flag>HasGatherPoint</flag>
-    <flag>Tracked</flag>
-    <command page="10" column="7">Delete</command>
-    <command page="10" column="2">SetGatherPointEconomy</command>
-    <command page="10" column="8">CancelAllQueued</command>
   </unit>
   <unit id="6559" name="Abouna">
     <dbid>10559</dbid>
@@ -63243,6 +63238,9 @@
       <rate type="Herdable">2.000000</rate>
       <rate type="Huntable">0.840000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="Mill">0.670000</rate>
@@ -68278,6 +68276,9 @@
       <rate type="Herdable">2.000000</rate>
       <rate type="Huntable">0.840000</rate>
       <rate type="AbstractMine">0.600000</rate>
+      <rate type="CowboyCoalMine">0.600000</rate>
+      <rate type="SunkenTreasureShip">0.600000</rate>
+      <rate type="MoroccanSaltMine">0.600000</rate>
       <rate type="AbstractBerryBush">0.670000</rate>
       <rate type="CommunityPlaza">0.100000</rate>
       <rate type="RomanianCircus">0.500000</rate>

@@ -3,11 +3,11 @@
    <script>aiLoaderStandard</script>
    <nameID>600272</nameID>
    <tooltipID>600273</tooltipID>
-   <forcedciv>inuit</forcedciv>
+   <forcedciv>InuitsMain</forcedciv>
    <rushboom>0</rushboom>
    <icon>resources/images/icons/singleplayer/cpai_avatar_inuit.png</icon>
    <chatset>Kusugak</chatset>
    <playerNames>
-      <nameID>600272<civ>inuit</civ></nameID> 
+      <nameID>600272<civ>InuitsMain</civ></nameID> 
 	</playerNames>
 </AI>

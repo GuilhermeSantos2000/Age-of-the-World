@@ -8264,22 +8264,7 @@
     <rollovertextid>23402</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="LivestockPen" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="ypVillage" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="YPLivestockPenAsian" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="deLivestockMarket" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="MoroccanMarket" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
     </effects>
@@ -8788,22 +8773,10 @@
     <rollovertextid>23402</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="LivestockPen" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
       <effect type="Data" action="GatherHacienda" amount="1.25" subtype="InventoryRate" unittype="deHacienda" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="ypVillage" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="YPLivestockPenAsian" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="deLivestockMarket" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
     </effects>
@@ -11785,25 +11758,10 @@
     <rollovertextid>23402</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
-	  <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="PolynesianLivestockPen" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="LivestockPen" relativity="BasePercent">
+	  <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
       <effect type="Data" action="GatherHacienda" amount="1.25" subtype="InventoryRate" unittype="deHacienda" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="ypVillage" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="YPLivestockPenAsian" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="deLivestockMarket" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
     </effects>
@@ -20006,34 +19964,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="TupiSelectiveBreeding" type="Normal">
-    <dbid>800693</dbid>
-    <displaynameid>23403</displaynameid>
-    <cost resourcetype="Food">100.0000</cost>
-    <cost resourcetype="Wood">100.0000</cost>
-    <researchpoints>30.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\selective_breeding\selective_breeding.png</icon>
-    <rollovertextid>23402</rollovertextid>
-    <flag>CountsTowardEconomicScore</flag>
-    <effects>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="LivestockPen" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="ypVillage" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="YPLivestockPenAsian" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="deLivestockMarket" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-    </effects>
-  </tech>
   <tech name="TupiGillNets" type="Normal">
     <dbid>800694</dbid>
     <displaynameid>24304</displaynameid>
@@ -22139,28 +22069,10 @@
 	<rollovertextid>601868</rollovertextid>
     <flag>CountsTowardEconomicScore</flag>
     <effects>
-      <effect type="Data" action="Gather" amount="1.75" subtype="WorkRate" unittype="PolynesianLivestockPen" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.75" subtype="WorkRate" unittype="LivestockPen" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.75" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
       <effect type="Data" action="GatherHacienda" amount="1.75" subtype="InventoryRate" unittype="deHacienda" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.75" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.75" subtype="WorkRate" unittype="ypVillage" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.75" subtype="WorkRate" unittype="YPLivestockPenAsian" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.75" subtype="WorkRate" unittype="deLivestockMarket" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-	  <effect type="Data" action="Gather" amount="1.75" subtype="WorkRate" unittype="MoroccanMarket" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
 	  <effect type="Data" amount="2.10" subtype="LivestockRecoveryRate" resource="Wood" relativity="BasePercent">
@@ -25810,37 +25722,6 @@
       </effect>
     </effects>
   </tech>
-  <tech name="CornFeed" type="Normal">
-    <dbid>800975</dbid>
-    <displaynameid>602711</displaynameid>
-    <cost resourcetype="Wood">75.0000</cost>
-    <cost resourcetype="Gold">75.0000</cost>
-    <researchpoints>30.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\CornFeed.png</icon>
-    <rollovertextid>23402</rollovertextid>
-    <flag>CountsTowardEconomicScore</flag>
-    <effects>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="LivestockPen" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="GatherHacienda" amount="1.25" subtype="InventoryRate" unittype="deHacienda" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="ypVillage" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="YPLivestockPenAsian" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-      <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="deLivestockMarket" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
-    </effects>
-  </tech>  
   <tech name="MosqueProphets" type="Normal">
     <dbid>800976</dbid>
     <displaynameid>602713</displaynameid>
@@ -30181,7 +30062,7 @@
       <techstatus status="Active">CalusaSaltPreservation</techstatus>
     </prereqs>
     <effects>
-      <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="CalusaFarm" relativity="BasePercent">
+      <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
       <effect type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
@@ -39256,6 +39137,9 @@
 	  <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
+      <effect type="Data" action="GatherHacienda" amount="1.25" subtype="InventoryRate" unittype="deHacienda" relativity="BasePercent">
+        <target type="ProtoUnit">Herdable</target>
+      </effect>
       <effect type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="Herdable" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
@@ -46485,7 +46369,7 @@
         <target type="Player">
         </target>
       </effect>
-	  <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="CowboyRanch" relativity="BasePercent">
+	  <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
       <effect type="TechStatus" status="unobtainable">CowboyRaidSonoraBank2</effect>
@@ -46518,7 +46402,7 @@
         <target type="Player">
         </target>
       </effect>
-	  <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="CowboyRanch" relativity="BasePercent">
+	  <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
       <effect type="TechStatus" status="unobtainable">CowboyRaidSonoraBank3</effect>
@@ -46554,7 +46438,7 @@
         <target type="Player">
         </target>
       </effect>
-	  <effect type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="CowboyRanch" relativity="BasePercent">
+	  <effect type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
       <effect type="TechStatus" status="unobtainable">CowboyRaidSonoraBank4</effect>
@@ -46585,7 +46469,7 @@
         <target type="Player">
         </target>
       </effect>
-	  <effect type="Data" action="Gather" amount="1.40" subtype="WorkRate" unittype="CowboyRanch" relativity="BasePercent">
+	  <effect type="Data" action="Gather" amount="1.40" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
       <effect type="TechStatus" status="unobtainable">CowboyRaidSonoraBank5</effect>
@@ -59834,7 +59718,7 @@
       <effect type="Data" action="Gather" amount="3.00" subtype="WorkRate" unittype="ZuluHerbalistMarket" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
-	  <effect type="Data" action="Gather" amount="3.00" subtype="WorkRate" unittype="ZuluKraal" relativity="BasePercent">
+	  <effect type="Data" action="Gather" amount="3.00" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
     </effects>
@@ -76656,6 +76540,7 @@
     <icon>resources\images\icons\techs\TupiWarChiefCard.png</icon>
     <rollovertextid>605557</rollovertextid>
     <flag>HomeCity</flag>
+    <flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
     <effects>
       <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
         <target type="ProtoUnit">TupiWarChief</target>
@@ -87084,9 +86969,6 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="ZuluHerbalistMarket" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
-	  <effect mergeMode="add" type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="ZuluKraal" relativity="BasePercent">
-        <target type="ProtoUnit">Herdable</target>
-      </effect>
     </effects>
   </tech>
   <tech name="DEAllegianceBritishArtillery">
@@ -87790,13 +87672,13 @@
         <target type="ProtoUnit">RomanianPaintedMonastery</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">deHospital</target>
+        <target type="ProtoUnit">FieldHospital</target>
       </effect>
     </effects>
   </tech>
   <tech name="HCStockyards" type="Normal">
     <effects>
-      <effect mergeMode="add" type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="CowboyRanch" relativity="BasePercent">
+      <effect mergeMode="add" type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="AbstractLivestockBuilding" relativity="BasePercent">
         <target type="ProtoUnit">Herdable</target>
       </effect>
     </effects>

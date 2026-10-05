@@ -506,7 +506,7 @@ minInterval 20
 			xsArraySetInt(danceTactics, 7, cTacticWarChiefDanceTupi);
             break;
          }
-         case cCivInuit:
+         case cCivInuitsMain:
          {
             danceTactics = xsArrayCreateInt(7, -1, "Dance tactics");
    
@@ -720,7 +720,7 @@ minInterval 20
    }
    
    // Huskies.
-   if (freeBonusDancers > 0 && cMyCiv == cCivInuit)
+   if (freeBonusDancers > 0 && cMyCiv == cCivInuitsMain)
    {
       toAdd = numInuitDogVillagers;
       toAdd = minInteger(toAdd, freeBonusDancers);

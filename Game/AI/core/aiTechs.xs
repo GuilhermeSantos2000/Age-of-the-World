@@ -2309,7 +2309,7 @@ minInterval 60
       towerUpgrade1 = cTechFrontierBlockhouse;
       towerUpgrade2 = cTechFortifiedBlockhouse;
    }
-   else if ((cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivXPAztec) || (cMyCiv == cCivDEInca) || (cMyCiv == cCivCaribsMain) || (cMyCiv == cCivCherokeeMain) || (cMyCiv == cCivMayans) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa) || (cMyCiv == cCivInuit) || (cMyCiv == cCivMuisca))
+   else if ((cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivXPAztec) || (cMyCiv == cCivDEInca) || (cMyCiv == cCivCaribsMain) || (cMyCiv == cCivCherokeeMain) || (cMyCiv == cCivMayans) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa) || (cMyCiv == cCivInuitsMain) || (cMyCiv == cCivMuisca))
    {
 	  towerUpgrade1 = cTechStrongSentryPost;
       towerUpgrade2 = cTechMightySentryPost;
@@ -4136,7 +4136,7 @@ minInterval 60
       bool canDisableSelf = ((researchSimpleTech(cTechBigCommunityPlazaJesuits, cUnitTypeCommunityPlaza, -1, 100)) ||
       (cvMaxAge < cAge2));
    }
-   if (cMyCiv == cCivInuit)
+   if (cMyCiv == cCivInuitsMain)
    {
       canDisableSelf &= ((researchSimpleTech(cTechBigCommunityPlazaInuit, cUnitTypeCommunityPlaza, -1, 100)) ||
       (cvMaxAge < cAge2));

@@ -1352,15 +1352,6 @@ rule AotWbuildingMonitor
 inactive
 minInterval 5
 {
-   if (cvOkToBuild == false)
-   {
-      return;
-   }
-   debugBuildings("--- Running rule militaryBuildingMonitor ---");
-
-   // Build enough military buildings for military production.
-   static int lastForwardBaseCheckTime = 0;
-   int numberMilitaryBuildings = xsArrayGetSize(gMilitaryBuildings);
    int age = kbGetAge();
    int time = xsGetTime();
    float numberTotalBuildingsWanted = 0.0;
@@ -1382,7 +1373,97 @@ minInterval 5
       debugBuildings("We have no main base, can't build.");
       return;
    }
+   
+   if ((cMyCiv == cCivPirates) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaidAI, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypePirateRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 90);
+      }
+   }
+   
+   if ((cMyCiv == cCivCowboys) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaidAI);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaidAI, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeCowboyRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 90);
+      }
+   }
 
+   if ((cMyCiv == cCivCaribsMain) == true)
+   {
+      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeWesternTradePost);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeWesternTradePost, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeWesternTradePost, 1, 80, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 80);
+      }
+   }
+   
+   if ((cMyCiv == cCivMoroccans) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeHouseAfrican);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeHouseAfrican, cUnitStateAlive) < 2))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypedeHouseAfrican, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 70);
+      }
+   }
+   
+   if ((cMyCiv == cCivZulu) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluHut);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluHut, cUnitStateAlive) < 2))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeZuluHut, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 70);
+      }
+   }
+   
+   if ((cMyCiv == cCivRapaNuy) == true)
+   {
+      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePolynesianCeremonialSite);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePolynesianCeremonialSite, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypePolynesianCeremonialSite, 1, 90, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 90);
+      }
+   }
+   
+   if ((cMyCiv == cCivInuitsMain) == true)
+   {
+      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeInuitFarm);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeInuitFarm, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeInuitFarm, 1, 75, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 75);
+      }
+   }
+   
+   if ((cMyCiv == cCivCharrua) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCharruaPasture);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCharruaPasture, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeCharruaPasture, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 70);
+      }
+   }
+   
+   if ((cMyCiv == cCivScots) == true)
+   {
+	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeScottishCouncil);
+      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeScottishCouncil, cUnitStateAlive) < 1))
+      { // Start a new one
+         planID = createSimpleBuildPlan(cUnitTypeScottishCouncil, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
+         aiPlanSetDesiredResourcePriority(planID, 70);
+      }
+   }
+   
    // We always want Granaries, either for early hunting or later farming.
    if (civIsAfrican() == true)
    {
@@ -1543,99 +1624,9 @@ minInterval 5
 		}
 	  }
    }
-   
-   if ((cMyCiv == cCivCaribsMain) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeWesternTradePost);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeWesternTradePost, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeWesternTradePost, 1, 80, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 80);
-      }
-   }
-   
-   if ((cMyCiv == cCivMoroccans) == true)
-   {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypedeHouseAfrican);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypedeHouseAfrican, cUnitStateAlive) < 2))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypedeHouseAfrican, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
-   
-   if ((cMyCiv == cCivZulu) == true)
-   {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeZuluHut);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeZuluHut, cUnitStateAlive) < 2))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeZuluHut, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
-   
-   if ((cMyCiv == cCivRapaNuy) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePolynesianCeremonialSite);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePolynesianCeremonialSite, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypePolynesianCeremonialSite, 1, 90, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 90);
-      }
-   }
-   
-   if ((cMyCiv == cCivInuit) == true)
-   {
-      planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeInuitFarm);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeInuitFarm, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeInuitFarm, 1, 75, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 75);
-      }
-   }
-   
-   if ((cMyCiv == cCivCharrua) == true)
-   {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCharruaPasture);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCharruaPasture, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeCharruaPasture, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
-   
-   if ((cMyCiv == cCivPirates) == true)
-   {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypePirateRaidAI);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypePirateRaidAI, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypePirateRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
-   
-   if ((cMyCiv == cCivCowboys) == true)
-   {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeCowboyRaidAI);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeCowboyRaidAI, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeCowboyRaidAI, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
-   
-   if ((cMyCiv == cCivScots) == true)
-   {
-	  planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeScottishCouncil);
-      if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeScottishCouncil, cUnitStateAlive) < 1))
-      { // Start a new one
-         planID = createSimpleBuildPlan(cUnitTypeScottishCouncil, 1, 70, true, cEconomyEscrowID, kbBaseGetMainID(cMyID), 1);
-         aiPlanSetDesiredResourcePriority(planID, 70);
-      }
-   }
 
    // That's it for age 1.
-   if (age < cAge2)
+   if (kbGetAge() < cAge2)
    {
       return;
    }
@@ -1771,7 +1762,7 @@ minInterval 5
    }
 
    // That's it for age 2.
-   if (age < cAge3)
+   if (kbGetAge() < cAge3)
    {
       return;
    }
@@ -1840,7 +1831,7 @@ minInterval 5
       }
    }
    
-   if ((cMyCiv == cCivInuit) == true)
+   if ((cMyCiv == cCivInuitsMain) == true)
    {
       planID = aiPlanGetIDByTypeAndVariableType(cPlanBuild, cBuildPlanBuildingTypeID, cUnitTypeInuitFarm);
       if ((planID < 0) && (kbUnitCount(cMyID, cUnitTypeInuitFarm, cUnitStateAlive) < 4))
@@ -1901,7 +1892,7 @@ minInterval 5
    }
 
    // That's it for age 3.
-   if (age < cAge4)
+   if (kbGetAge() < cAge3)
    {
       return;
    }
@@ -2016,7 +2007,7 @@ minInterval 5
    
 
    // That's it for age 4.
-   if (age < cAge5)
+   if (kbGetAge() < cAge5)
    {
       return;
    }

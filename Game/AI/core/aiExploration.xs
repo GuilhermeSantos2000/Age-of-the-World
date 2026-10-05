@@ -659,7 +659,7 @@ void addHeroTypesToPlan(int planID = -1)
          aiPlanAddUnitType(planID, cUnitTypeTupiWarChief, 1, 1, 1);
          break;
       }
-      case cCivInuit:
+      case cCivInuitsMain:
       {
          aiPlanAddUnitType(planID, cUnitTypeInuitWarChief, 1, 1, 1);
          break;

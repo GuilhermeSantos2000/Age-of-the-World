@@ -565,10 +565,6 @@ minInterval 1
       case 1:
       {
          militaryBuildingMonitor();
-         if (cvOkToBuild == true)
-         {
-      AotWbuildingMonitor();
-         }
          break;
       }
       case 2:
@@ -878,7 +874,6 @@ minInterval 5
       {
          xsEnableRule("bankConstructionMonitor");
       }
-      xsEnableRule("militaryBuildingMonitor");
       if (cMyCiv == cCivOttomans || cMyCiv == cCivDEItalians)
       {
          xsEnableRule("churchConstructionMonitor");

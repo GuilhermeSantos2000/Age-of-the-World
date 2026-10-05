@@ -117,6 +117,8 @@
   <transform>
     <from>CharruaTolderia</from>
     <to>TolderiaTraveller</to>
+    <tech>CharruaTolderiaTransformTravoisTimer</tech>
+    <command>CharruaTolderiaTransformTravois</command>
   </transform>
   <transform>
     <from>WallConnector</from>
@@ -173,10 +175,14 @@
   <transform>
     <from>Hideout</from>
     <to>FishermanBounty</to>
+    <tech>PirateSettlementActivateFood</tech>
+    <command>PirateSettlementFoodProduction</command>
   </transform>
   <transform>
     <from>Piroga</from>
     <to>PirogaAttack</to>
+    <tech>TupiPirogaAttackShadow</tech>
+    <command>PirogaAttackTransform</command>
   </transform>
   <transform>
     <from>GuechaWarrior</from>
@@ -197,5 +203,7 @@
   <transform>
     <from>RomanianCircus</from>
     <to>RomanianVardo</to>
+    <tech>RomanianCircusVardoTransformTimer</tech>
+    <command>RomanianCircusTransformVardo</command>
   </transform>
 </unittransforms>

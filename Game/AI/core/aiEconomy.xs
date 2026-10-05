@@ -1123,7 +1123,7 @@ float getValidResourceAmount(int resource = cResourceFood, float maxDistance = 8
       }
       case cResourceGold:
       {
-         if ((cMyCiv != cCivXPIroquois) && (cMyCiv != cCivXPSioux) && (cMyCiv != cCivInuit) && (cMyCiv != cCivCharrua) && (cMyCiv != cCivCalusa))
+         if ((cMyCiv != cCivXPIroquois) && (cMyCiv != cCivXPSioux) && (cMyCiv != cCivInuitsMain) && (cMyCiv != cCivCharrua) && (cMyCiv != cCivCalusa))
          {
             for (i = 0; < numberBases)
             {
@@ -1534,7 +1534,7 @@ void updateResourceDistribution(bool force = false)
       // 1 minute income of the most needed resource gather rate
       if (goldAmount < highestPriPlanGoldNeeded)
       {
-         if ((cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivInuit) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa))
+         if ((cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivInuitsMain) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa))
          {
             if (gTimeForPlantations == true)
             {
@@ -3262,7 +3262,7 @@ void updateGoldBreakdown()
       }
    }
    
-   if ((cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivInuit) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa))
+   if ((cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivInuitsMain) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa))
    {
       int numTribalMarketplace = kbUnitCount(cMyID, cUnitTypedeFurTrade, cUnitStateABQ);
       const int cMaxSettlersPerTribalMarketplace = 10;

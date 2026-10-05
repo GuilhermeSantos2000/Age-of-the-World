@@ -86,7 +86,7 @@ void debugCore(string message = "")
 
 bool civIsNative()
 {
-   if ((cMyCiv == cCivXPAztec) || (cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivDEInca) || (cMyCiv == cCivFinnish) || (cMyCiv == cCivPirates) || (cMyCiv == cCivJesuits) || (cMyCiv == cCivCaribsMain) || (cMyCiv == cCivCherokeeMain) || (cMyCiv == cCivTupiMain) || (cMyCiv == cCivInuit) || (cMyCiv == cCivMayans) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa) || (cMyCiv == cCivMuisca))
+   if ((cMyCiv == cCivXPAztec) || (cMyCiv == cCivXPIroquois) || (cMyCiv == cCivXPSioux) || (cMyCiv == cCivDEInca) || (cMyCiv == cCivFinnish) || (cMyCiv == cCivPirates) || (cMyCiv == cCivJesuits) || (cMyCiv == cCivCaribsMain) || (cMyCiv == cCivCherokeeMain) || (cMyCiv == cCivTupiMain) || (cMyCiv == cCivInuitsMain) || (cMyCiv == cCivMayans) || (cMyCiv == cCivCharrua) || (cMyCiv == cCivCalusa) || (cMyCiv == cCivMuisca))
    {
       return true;
    }

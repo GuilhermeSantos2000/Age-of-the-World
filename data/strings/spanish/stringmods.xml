@@ -6344,7 +6344,7 @@
 		<string _locid="605662">10 guerreros guecha</string>
 		<string _locid="605663">15 guerreros guecha</string>
 		<string _locid="605664">500 de alimentos y 500 de madera</string>
-		<string _locid="605665">500 de alimentos y 1.000 de madera</string>
+		<string _locid="605665">500 de alimentos 1.000 de madera</string>
 		<string _locid="605666">2.500 de madera</string>
 		<string _locid="605667">+10% al ritmo de recolección de las minas.</string>
 		<string _locid="605668">+15% al ritmo de recolección de las minas.</string>
@@ -6457,7 +6457,7 @@
 		<string _locid="605775">Guerreros dorados</string>
 		<string _locid="605776">Esta carta se puede enviar 3 veces. Cada vez que se envía, aumenta los puntos de resistencia de las unidades muisca y su precio aumenta en 500 monedas. Además, la primera vez que se envía, permite que las unidades muisca se curen al encontrar fuentes de oro cerca.</string>
 		<string _locid="605777">Tiraderas</string>
-		<string _locid="605778">Lancero guecha con más ataque. Además, los lanceros guecha ahora pueden usar un ataque con jabalina.</string>
+		<string _locid="605778">Esta carta se puede enviar 3 veces. Cada vez que se envía, aumenta los puntos de resistencia de las unidades muisca y su precio aumenta en 500 monedas. Además, la primera vez que se envía, permite que las unidades Muisca se curen al encontrar fuentes de oro cerca.</string>
 		<string _locid="605779">Ataque con jabalina</string>
 		<string _locid="605780">Habilidad cargada: ataque a distancia con jabalina.</string>
 		<string _locid="605781">Boleadoras ardientes</string>
