@@ -117,7 +117,7 @@
     <string _locid="62430" symbol="cStringCivRolloverChinese">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; asiática\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nPuede alcanzar una población de 220. Entrena ejércitos de estandartes en la academia de guerra.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nArquebucero, espadachín changdao, chu ko nu, discípulo, junco de fuego, lanzallamas, cuervo volador, fuchuan, mortero de mano, mayal de hierro, keshik, martillo meteoro, piquero qiang, maestro shaolin, jinete estepario y junco de guerra.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLa academia es una combinación de barracones y establos. El pueblo alberga a 20 habitantes y también se dedica al engorde de ganado.\n&lt;color=1.0, 1.0, 0.0&gt;Maravillas:&lt;/color&gt;\nAcademia de Confucio, torre de porcelana, palacio de verano, templo del cielo y pagoda blanca.\n\nLa dinastía Qing fue conocida por ser el quinto imperio más grande de la historia mundial. Los chinos habían organizado "estandartes", unidades militares y sociales que incluían unidades manchúes, han y mongolas.</string>
     <string _locid="26063" symbol="cStringCivRolloverDutch">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nEntrena mercaderes, aldeanos únicos que cuestan monedas en lugar de comida y tienen un límite menor, pero recolectan monedas un 15 % más rápido. Comienza con un enviado, una unidad de exploración.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nAlabardero (stadswacht) y ruyter (carabinero)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMercader, enviado, ruyter y filibote.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLos bancos producen automáticamente monedas\n\nTras sustituir a los españoles como la nación más rica en el siglo XVIII, los holandeses fueron un actor clave en la gestión de los recursos y los beneficios obtenidos de las colonias de América del Norte y del Sur.</string>
     <string _locid="101001" symbol="cStringCivRolloverEthiopian">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; africana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nObtienes un constructor de monasterio de montaña gratuito con cada avance de edad, que se puede construir sobre las minas para acumular influencia y monedas.\n&lt;color=1.0, 1.0, 0.0&gt;Alianzas:&lt;/color&gt; (cada una otorga bonificaciones extra)\n • Dos tecnologías en el monasterio de montaña\n • Unidades en el palacio o centro urbano\n&lt;color=1.0, 1.0, 0.0&gt;Recurso único:&lt;/color&gt;\nLa influencia es un recurso poderoso que se gasta principalmente en el palacio en guerreros nativos y mercenarios. Todas las funciones desbloqueadas cuestan influencia. Se genera con monasterios de montaña, puestos comerciales y controlando grandes rebaños de ganado.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMortero de sebastopol, abún, gascenya, guerrero con shotel, neftenya y guerrero oromo\n\nSituada en el Techo de África, Etiopía pudo imponer su influencia sobre las tierras bajas circundantes, prosperando en la seguridad de sus montañas. Una posición elevada era crucial para resistir los intentos hostiles de derrocar el imperio. Etiopía y su rey de reyes desafiaron no solo a sus vecinos africanos, sino también los intentos de colonización europeos, convirtiéndose así en una de las pocas regiones africanas que escaparon a las garras del colonialismo imperial europeo.</string>
-    <string _locid="26059" symbol="cStringCivRolloverFrench">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nComienza con un explorador nativo. Entrena a coureurs des bois en lugar de colonos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nEscaramuzador (voltigeurs), cuirassier (gendarmes)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCoureurs des Bois y cuirassier\n\nDescendientes de los francos que habitaron regiones de Francia. Controlaron extensos territorios en el Nuevo Mundo hasta finales del siglo XVIII. Son conocidos por su apoyo a la Revolución Americana tras la batalla de Saratoga en 1777.</string>
+    <string _locid="26059" symbol="cStringCivRolloverFrench">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nComienza con un explorador nativo. Entrena a coureurs des bois en lugar de colonos.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nEscaramuzador (voltigeurs), cuirassier (gendarmes)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCoureurs des Bois y cuirassier\n\nDescendientes de los francos que habitaron regiones de Francia. Controlaron extensos territorios en el Nuevo Mundo hasta finales del siglo XVIII. Son conocidos por su apoyo a la Revolución Americana tras la batalla de Saratoga en 1777.\n\n&lt;color=1.0, 1.0, 0.0&gt;Variantes:&lt;/color&gt; Burgundios</string>
     <string _locid="26065" symbol="cStringCivRolloverGermans">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; europea\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nRecibe ulanos con cada envío. Comienza con tres carretones de colono.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nEscaramuzador (rifle de aguja prusiano) y ulano (ulano prusiano)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nCarretón de colono, doppelsoldner, ulano y carreta de guerra\n\nEn el Nuevo Mundo, los alemanes gobernaron territorios en Sudamérica durante el siglo XVI, como Venezuela. Su dominio fue efímero, hasta que lograron colonizar con éxito a finales del siglo XIX.</string>
     <string _locid="48934">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; nativo americano\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nComienza con un travois que construye edificios gratis. Los árboles duran más.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nAenna, merodeador del bosque, jinete kanya, cañón ligero, asediador, jinete con mosquete, ariete y tomahawk.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nLa casa larga admite hasta 15 habitantes y el taller de asedio entrena y mejora la artillería.\n&lt;color=1.0, 1.0, 0.0&gt;Ceremonias únicas:&lt;/color&gt;\nCeremonia de fundación y ceremonia de la madre tierra\n\nLos Haudenosaunee fueron una civilización nativa americana que floreció en el noreste de Norteamérica. La Confederación se regía por el principio de mantener la paz entre todos sus miembros y, frente a un enemigo, constituían una fuerza unida y poderosa.</string>
     <string _locid="101011" symbol="cStringCivRolloverHausa">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; africana\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nRecibe ganado sanga gratis con todos los envíos. Las universidades generan influencia, especialmente cuando se construyen en un reino (cerca de un centro urbano, palacio y puesto comercial).\n&lt;color=1.0, 1.0, 0.0&gt;Alianzas:&lt;/color&gt; (cada una otorga bonificaciones extra)\n • Dos nuevas tecnologías en la universidad\n • Unidades en el palacio o centro urbano\n&lt;color=1.0, 1.0, 0.0&gt;Recurso único:&lt;/color&gt;\nLa influencia es un recurso poderoso que se gasta principalmente en el Palacio en guerreros nativos y mercenarios. Todas las funciones desbloqueadas cuestan influencia. Se genera con universidades, puestos comerciales y controlando grandes rebaños de ganado.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nMaigadi, griot, arquero fulani, invasor y jinete lifida.\n\nLos prósperos reinos hausa atraían a comerciantes, intelectuales y enemigos. Sus extensas relaciones comerciales y su diplomacia les permitieron ejercer una poderosa influencia sobre vastas extensiones de África Occidental. Los reyes y emires hausa desplegaban poderosos ejércitos de caballería para competir entre sí o conquistar imperios vecinos.</string>
@@ -7262,6 +7262,104 @@
 		<string _locid="606580" symbol="cStringCivNamePersians">Persas</string>
 		<string _locid="606581" symbol="cStringCivRolloverPersians">\n&lt;color=1.0, 1.0, 0.0&gt;Cultura:&lt;/color&gt; Medio oriente\n&lt;color=1.0, 1.0, 0.0&gt;Bonificación de civilización:&lt;/color&gt;\nCan train Roma Peasants, villagers that don't cost population, from Vardos. Roma Peasant build limit increases with each shipment, and Vardo, Painted Monastery and Fortareata build limit increases each age.\n&lt;color=1.0, 1.0, 0.0&gt;Unidades de la guardia real:&lt;/color&gt;\nCrossbowman (Ciohodari), Skirmisher (Dorobant), Cavalry Archer (Wallachian Horse Archer), Dragoon (Roșior Dragoon)\n&lt;color=1.0, 1.0, 0.0&gt;Unidades únicas:&lt;/color&gt;\nVoivode, Roma Peasant, Trained Bear, Vardo, Lefegii, Vanator, Boyar, Mule Artillery.\n&lt;color=1.0, 1.0, 0.0&gt;Edificios únicos:&lt;/color&gt;\nCarpathian Pasture, Painted Monastery, Travelling Circus, Fortareata.\n\nStanding at the crossroads of East and West, the Kingdom of Romania traces its legacy to the principality of Wallachia, where Vlad III "the Impaler" fiercely resisted Ottoman expansion. Guarding Europe's southeastern frontier, Romanian rulers defended Christendom through relentless warfare, diplomacy, and the fortified passes of the Carpathians.</string>
         <string _locid="606582">Isfahan</string>
+		 <string _locid="606583">Burgundios</string>
+        <string _locid="606584" symbol="cStringCivRolloverBurgundians">\n&lt;color=1.0, 1.0, 0.0&gt;Variant Civ Of:&lt;/color&gt; French\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nVineyards slowly produce grape vines from which they gather from automatically, each variant providing a different bonus. Calling a Levy from the Town Center spawns Flemish Militia instead of the regular Militiamen.\n&lt;color=1.0, 1.0, 0.0&gt;Royal Guard Units:&lt;/color&gt;\nPikeman (Ordonnance Pikemen), Crossbowman (Arbalétriers) Gendarme (Gendarme D'Ordonnance), Grenadier (Bombardiers)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nGendarme, Coustillier, Couleuvrinier, Flemish Militia.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nVineyard\n\nThe Burgundians represent a powerful French offshoot inspired by the Duchy of Burgundy during the 15th century. Renowned for their immense wealth, lavish court and formidable military, the Burgundians developed a distinctive army combining heavily armoured cavalry, professional infantry and early gunpowder weapons.</string>
+        <string _locid="606585">Borgoña</string>
+        <string _locid="606586">Carlos el Audaz</string>
+        <string _locid="606587">Carlos el audaz buscó transformar Borgoña en un reino europeo independiente, expandiendo sus territorios y fortaleciendo su influencia política mediante campañas militares y la diplomacia. Modernizó el ejército borgoñón a través de reformas militares, estableciendo una fuerza disciplinada y profesional que combinaba la caballería pesada tradicional con una infantería cada vez más organizada y el uso de armas de pólvora.</string>
+		<string _locid="606588">Milicia flamenca</string>
+		<string _locid="606589">Infantería de combate cuerpo a cuerpo de entrenamiento rápido; pierde puntos de vida con celeridad, volviéndose menos eficaz con el paso del tiempo. Eficaz contra la caballería.</string>
+		<string _locid="606590">¡Llama a un grupo de milicianos flamencos para defender esta ciudad!</string>
+		<string _locid="606591">Gendarme veterano</string>
+		<string _locid="606592">Gendarmes d'ordonnance</string>
+		<string _locid="606593">Gendarme d'ordonnance</string>
+		<string _locid="606594">Gendarmes d'ordonnance imperiales</string>
+		<string _locid="606595">Gendarme d'ordonnance imperial</string>
+		<string _locid="606596">Gendarme d'ordonnance con mejor ataque y puntos de resistencia.</string>
+		<string _locid="606597">Gendarme con mejor ataque, armadura y puntos de resistencia.</string>
+		<string _locid="606598">Coustillier</string>
+		<string _locid="606599">Caballería ligera que sacrifica capacidad de ataque en favor de maniobrabilidad. Eficaz contra la artillería.</string>
+		<string _locid="606600">Coustillier veterano</string>
+		<string _locid="606601">Coustillier vigía</string>
+		<string _locid="606602">Coustillier imperial</string>
+		<string _locid="606603">Caballería ligera que sacrifica capacidad de ataque en favor de maniobrabilidad. Eficaz contra la artillería.</string>
+		<string _locid="606604">Piqueros ordonnance</string>
+		<string _locid="606605">Piquero ordonnance</string>
+		<string _locid="606606">Piqueros ordonnance imperiales</string>
+		<string _locid="606607">Piquero ordonnance imperial</string>
+		<string _locid="606608">Piquero ordonnance con mejor ataque y puntos de resistencia.</string>
+		<string _locid="606609">Piquero con mejor ataque, armadura a distancia y puntos de resistencia.</string>
+		<string _locid="606610">Arbalétriers</string>
+		<string _locid="606611">Arbalétrier</string>
+		<string _locid="606612">Arbalétriers imperiales</string>
+		<string _locid="606613">Arbalétrier imperial</string>
+		<string _locid="606614">Arbalétrier con mejor ataque y puntos de resistencia.</string>
+		<string _locid="606615">Ballestero con mejor ataque, rango y puntos de resistencia.</string>
+		<string _locid="606616">Bombardiers</string>
+		<string _locid="606617">Bombardier</string>
+		<string _locid="606618">Bombardiers imperiales</string>
+		<string _locid="606619">Bombardier imperial</string>
+		<string _locid="606620">Bombardier con mejor ataque y puntos de resistencia.</string>
+		<string _locid="606621">Granaderos con mejor ataque y puntos de resistencia. Además, ahora poseen un mortero de mano.</string>
+		<string _locid="606622">Couleuvrinier</string>
+		<string _locid="606623">Escaramuzador más resistente que inflige daño en un área pequeña, pero tiene una cadencia de disparo más lenta. Eficaz contra la infantería.</string>
+		<string _locid="606624">Couleuvrinier veterano</string>
+		<string _locid="606625">Couleuvrinier vigía</string>
+		<string _locid="606626">Couleuvrinier imperial</string>
+		<string _locid="606627">Couleuvrinier con mejor ataque y puntos de resistencia.</string>
+		<string _locid="606628">Vid de Chardonnay</string>
+		<string _locid="606629">Los aldeanos pueden recolectar de ellos, al igual que de un arbusto de bayas común. Los viñedos generan alimento cuando se recolecta de ellos.</string>
+		<string _locid="606630">Vid de Pinot Noir</string>
+		<string _locid="606631">Los aldeanos pueden recolectar recursos de ellos, al igual que de un arbusto de bayas común. Los viñedos obtienen monedas de ellos a una velocidad superior.</string>
+		<string _locid="606632">Viñedo</string>
+		<string _locid="606633">Fuente lenta e infinita de monedas. Limitada a 10 recolectores. Puede configurarse para producir y recolectar a partir de vides de Chardonnay o de Pinot Noir.</string>
+		<string _locid="606634">Vides de Pinot Noir</string>
+		<string _locid="606635">Configura este viñedo para producir cepas de Pinot Noir. El viñedo obtiene monedas más rápidamente a partir de las cepas de Pinot Noir.</string>
+		<string _locid="606636">Este viñedo produce actualmente cepas de Pinot Noir.</string>
+		<string _locid="606637">Vides de Chardonnay</string>
+		<string _locid="606638">Configura este viñedo para producir vides Chardonnay. El viñedo también gotea comida cuando se recolecta de vides Chardonnay.</string>
+		<string _locid="606639">Este viñedo produce actualmente vides de Chardonnay.</string>
+		<string _locid="606640">La casa del duque</string>
+		<string _locid="606641">Aumenta los puntos de resistencia de toda la caballería.</string>
+		<string _locid="606642">Reformas burgundias</string>
+		<string _locid="606643">La infantería se entrena más rápido pero cuesta un poco más de monedas.</string>
+		<string _locid="606644">Compagnie d'ordonnance</string>
+		<string _locid="606645">Las mejoras de la guardia real burgundia y otras mejoras imperiales resultan más baratas.</string>
+		<string _locid="606646">Movimiento flamenco</string>
+		<string _locid="606647">5 milicias flamencas llegan al punto de reunión de tu metrópolis. Las milicias flamencas son ascendidas a veteranos.</string>
+		<string _locid="606648">Levantamiento flamenco</string>
+		<string _locid="606649">10 milicias flamencas llegan al punto de reunión de tu metrópolis. Las milicias flamencas son ascendidas a vigías.</string>
+		<string _locid="606650">Revuelta flamenca</string>
+		<string _locid="606651">15 milicias flamencas llegan al punto de reunión de tu metrópolis. Las milicias flamencas son ascendidas a imperial.</string>
+		<string _locid="606652">Milicia flamenca veterana</string>
+		<string _locid="606653">Milicia flamenca vigía</string>
+		<string _locid="606654">Milicia flamenca imperial</string>
+		<string _locid="606655">Revolución flamenca</string>
+		<string _locid="606656">La milicia flamenca ya no pierde puntos de resistencia y puedes enviar varios grupos de milicias junto con sus mejoras en el centro urbano.</string>
+		<string _locid="606657">4 coustilliers</string>
+		<string _locid="606658">5 coustilliers</string>
+		<string _locid="606659">9 coustilliers</string>
+		<string _locid="606660">7 couleuvriniers</string>
+		<string _locid="606661">9 couleuvriniers</string>
+		<string _locid="606662">8 couleuvriniers</string>
+		<string _locid="606663">12 couleuvriniers</string>
+		<string _locid="606664">14 couleuvriniers</string>
+		<string _locid="606665">2 gendarmes</string>
+		<string _locid="606666">3 gendarmes</string>
+		<string _locid="606667">5 gendarmes</string>
+		<string _locid="606668">6 gendarmes</string>
+		<string _locid="606669">4 gendarmes</string>
+		<string _locid="606670">Casas bancarias</string>
+		<string _locid="606671">Recibe 100 monedas por cada casa que tengas actualmente.</string>
+		<string _locid="606672">EQ. Tesoro ducal</string>
+		<string _locid="606673">Prósperos países bajos</string>
+		<string _locid="606674">Los colonos se entrenan más rápido, pero su coste en comida se sustituye por monedas.</string>
+		<string _locid="606675">Armerías burgundias</string>
+		<string _locid="606676">Las mejoras básicas del arsenal pasan a ser gratuitas, y el coste de las mejoras avanzadas (mejoras avanzadas del arsenal) se reduce a la mitad.</string>
+		<string _locid="606677">Ferias comerciales de Brujas</string>
+		<string _locid="606678">Las rutas comerciales generan más ingresos y sus mejoras resultan más baratas.</string>
+		<string _locid="606679">Comercio de vino de Borgoña</string>
+		<string _locid="606680">6 coustilliers</string>
 	
 
 		
