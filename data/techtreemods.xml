@@ -7320,7 +7320,7 @@
       <effect type="TechStatus" status="obtainable">PoliticianMusketeerFrench</effect>
       <effect type="TechStatus" status="obtainable">PoliticianTycoon</effect>
       <effect type="TechStatus" status="obtainable">PoliticianEngineer</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianViceroy</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianViceroyDutch</effect>
       <effect type="TechStatus" status="obtainable">PoliticianPresidente</effect>
       <effect type="TechStatus" status="obtainable">PoliticianGeneral</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianMercContractor</effect>
@@ -40514,6 +40514,129 @@
         <target type="ProtoUnit">Minuteman</target>
       </effect>
       <effect type="SetName" proto="Minuteman" culture="none" newname="606654">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchFlemishGuilds" type="Normal">
+    <dbid>801500</dbid>
+    <displaynameid>606681</displaynameid>
+    <cost resourcetype="Food">0.0000</cost>
+    <cost resourcetype="Wood">0.0000</cost>
+    <cost resourcetype="Gold">0.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\code_napoleon\code_napoleon_64x64.png</icon>
+    <rollovertextid>23489</rollovertextid>
+    <flag>CountsTowardEconomicScore</flag>
+    <flag>UniqueTech</flag>
+    <effects>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Tree" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="deFishingHole" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Herdable" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Plantation" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="AbstractMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="AbstractMountainMonastery" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="ProtoUnit">Building</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="ProtoUnit">Building</target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Cost" resource="Food" relativity="BasePercent">
+        <target type="ProtoUnit">Building</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="AbstractBerryBush" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Farm" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="ypBerryBuilding" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="deTorpBush2" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchOrderOfTheGoldenFleece" type="Normal">
+    <dbid>801501</dbid>
+    <displaynameid>606682</displaynameid>
+    <cost resourcetype="Wood">250.0000</cost>
+    <cost resourcetype="Gold">250.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchOrderOfTheGoldenFleece.png</icon>
+    <rollovertextid>606683</rollovertextid>
+    <flag>UniqueTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.10" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="Data" amount="1.10" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchBurgundianMerchants" type="Normal">
+    <dbid>801502</dbid>
+    <displaynameid>606684</displaynameid>
+    <cost resourcetype="Food">150.0000</cost>
+    <cost resourcetype="Wood">150.0000</cost>
+    <cost resourcetype="Gold">150.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchBurgundianMerchants.png</icon>
+    <rollovertextid>606685</rollovertextid>
+    <flag>UniqueTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Colonialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="MarketReset" relativity="Assign">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Food" relativity="Percent">
+        <target type="techWithFlag">DEFarmingTechnology</target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="techWithFlag">DEFarmingTechnology</target>
+      </effect>
+	  <effect type="Data" amount="0.85" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="techWithFlag">DEFarmingTechnology</target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Food" relativity="Percent">
+        <target type="techWithFlag">DEMarketTechnology</target>
+      </effect>
+      <effect type="Data" amount="0.85" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="techWithFlag">DEMarketTechnology</target>
+      </effect>
+	  <effect type="Data" amount="0.85" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="techWithFlag">DEMarketTechnology</target>
       </effect>
     </effects>
   </tech>
@@ -84995,6 +85118,22 @@
         <target type="Player">
         </target>
       </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCRoyalDecreeBurgundians" type="Normal">
+    <dbid>105646</dbid>
+    <displaynameid>606686</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_royal_decree\hc_royal_decree.png</icon>
+    <rollovertextid>606687</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TechStatus" status="obtainable">ChurchFlemishGuilds</effect>
+	  <effect type="TechStatus" status="obtainable">ChurchOrderOfTheGoldenFleece</effect>
+	  <effect type="TechStatus" status="obtainable">ChurchBurgundianMerchants</effect>
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>

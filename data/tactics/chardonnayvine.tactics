@@ -2,7 +2,7 @@
   <action>
     <name stringid="68961">ChardonnayVineFoodBonus</name>
     <type>AutoRangedModify</type>
-    <maxrange>6.1</maxrange>
+    <maxrange>8.1</maxrange>
     <modifyabstracttype>Plantation</modifyabstracttype>
     <active>1</active>
     <persistent>1</persistent>

@@ -2209,6 +2209,9 @@
 	<tech row="0" page="1" column="14">ChurchTudorConquestOfIreland</tech>
 	<tech row="0" page="1" column="14">ChurchJacobitism</tech>
 	<tech row="0" page="1" column="15">ChurchHighlandHost</tech>
+	<tech row="0" page="1" column="13">ChurchFlemishGuilds</tech>
+	<tech row="0" page="1" column="14">ChurchOrderOfTheGoldenFleece</tech>
+	<tech row="0" page="1" column="15">ChurchBurgundianMerchants</tech>
 </unit>
 <unit name="deChurchPolish">
     <tech row="0" page="1" column="0">Bastion</tech>

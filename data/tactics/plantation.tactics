@@ -103,7 +103,7 @@
     <modifyabstracttype>BurgundianChardonnayVine</modifyabstracttype>
     <includegaia>1</includegaia>
     <active>0</active>
-    <maxrange>6.1</maxrange>
+    <maxrange>8.1</maxrange>
     <persistent>1</persistent>
     <donotignoredead>1</donotignoredead>
     <modifytype>UnitResource</modifytype>
@@ -118,7 +118,7 @@
     <modifyabstracttype>BurgundianPinotNoirVine</modifyabstracttype>
     <includegaia>1</includegaia>
     <active>0</active>
-    <maxrange>6.1</maxrange>
+    <maxrange>8.1</maxrange>
     <persistent>1</persistent>
     <donotignoredead>1</donotignoredead>
     <modifytype>UnitResource</modifytype>

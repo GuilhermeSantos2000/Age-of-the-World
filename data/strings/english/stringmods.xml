@@ -7363,7 +7363,14 @@
 		<string _locid="606677">Trade Fairs of Bruges</string>
 		<string _locid="606678">Trade routes worth more income and their upgrades become cheaper.</string>
 		<string _locid="606679">Burgundian Wine Trade</string>
-		<string _locid="606680">6 Coustilliers</string>
+		<string _locid="606680">6 Couleuvriniers</string>
+		<string _locid="606681">Flemish Guilds</string>
+		<string _locid="606682">Order of the Golden Fleece</string>
+		<string _locid="606683">Increases the attack and hitpoints of all cavalry units.</string>
+		<string _locid="606684">Burgundian Merchants</string>
+		<string _locid="606685">Fully resets the Market buy and sell rates and reduces the cost of Farming and Market technologies.</string>
+        <string _locid="606686">Treaty of Péronne</string>
+        <string _locid="606687">Provides your Church with unique Burgundian improvements.</string>
 		
 	
 </Language>

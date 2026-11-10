@@ -805,10 +805,9 @@
       <age>1</age>
     </card>
     <card>
-      <name>HCRoyalDecreeFrench</name>
+      <name>HCRoyalDecreeBurgundians</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <bindtotech>HCRoyalDecreeFrench</bindtotech>
       <prereqtech>-1</prereqtech>
       <age>1</age>
     </card>
@@ -816,8 +815,8 @@
       <name>HCBurgundiansArmouries</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>HCRoyalDecreeFrench</prereqtech>
-      <age>0</age>
+      <prereqtech>HCRoyalDecreeBurgundians</prereqtech>
+      <age>2</age>
     </card>
     <card>
       <name>HCAdvancedMill</name>
@@ -2356,7 +2355,7 @@
         <card dbid="3387">HCXPEconomicTheory</card>
         <card dbid="3440">HCXPDistributivism</card>
         <card dbid="2051">HCExplorerFrench</card>
-        <card dbid="2647">HCRoyalDecreeFrench</card>
+        <card dbid="2647">HCRoyalDecreeBurgundians</card>
         <card dbid="2091">HCExoticHardwoods</card>
         <card dbid="3388">HCXPLandGrab</card>
         <card dbid="2066">HCNorthwestPassage</card>
@@ -2386,7 +2385,7 @@
         <card dbid="2093">HCRoyalMint</card>
         <card dbid="2102">HCTextileMills</card>
         <card dbid="2101">HCRumDistillery</card>
-        <card dbid="2647">HCRoyalDecreeFrench</card>
+        <card dbid="2647">HCRoyalDecreeBurgundians</card>
         <card dbid="10254">DEHCFencingSchoolFrench</card>
         <card dbid="1847">HCNativeWarriors</card>
         <card dbid="10256">DEHCAncienRegime</card>
@@ -2419,7 +2418,7 @@
         <card dbid="2102">HCTextileMills</card>
         <card dbid="2101">HCRumDistillery</card>
         <card dbid="3421">HCBurgundiansShipGendarmesRepeat</card>
-        <card dbid="2647">HCRoyalDecreeFrench</card>
+        <card dbid="2647">HCRoyalDecreeBurgundians</card>
         <card dbid="10254">DEHCFencingSchoolFrench</card>
       </cards>
     </deck>
@@ -2679,7 +2678,7 @@
       <tech x="3.0" y="3.0">HCImprovedBuildings</tech>
       <tech x="3.7" y="1.0">HCFrontierDefenses</tech>
       <tech x="6.5" y="7.0">HCXPAssassins</tech>
-      <tech x="5.1" y="3.0">HCRoyalDecreeFrench</tech>
+      <tech x="5.1" y="3.0">HCRoyalDecreeBurgundians</tech>
       <tech x="5.1" y="4.0">HCBurgundiansArmouries</tech>
       <tech x="5.8" y="1.0">HCAdvancedMill</tech>
       <tech x="6.5" y="1.0">HCAdvancedMarket</tech>
@@ -2712,7 +2711,7 @@
       <tech x="3.0" y="3.0">HCImprovedBuildings</tech>
       <tech x="3.7" y="1.0">HCFrontierDefenses</tech>
       <tech x="6.5" y="7.0">HCXPAssassins</tech>
-      <tech x="5.1" y="3.0">HCRoyalDecreeFrench</tech>
+      <tech x="5.1" y="3.0">HCRoyalDecreeBurgundians</tech>
       <tech x="5.1" y="4.0">HCBurgundiansArmouries</tech>
       <tech x="5.8" y="1.0">HCAdvancedMill</tech>
       <tech x="6.5" y="1.0">HCAdvancedMarket</tech>
