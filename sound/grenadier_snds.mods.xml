@@ -14,6 +14,10 @@
           <soundset name="RomanianMilitarySelect">
           </soundset>
         </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchGrenadierSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -62,6 +66,18 @@
             </choice>
             <choice name="enemy">
               <soundset name="RomanianMilitaryAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Burgundians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="FrenchGrenadierAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="FrenchGrenadierAttack">
               </soundset>
             </choice>
           </targetlogic>

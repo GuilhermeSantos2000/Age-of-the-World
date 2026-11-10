@@ -870,6 +870,7 @@ minInterval 5
       }
 
       xsEnableRule("dockConstructionMonitor");
+      xsEnableRule("militaryBuildingMonitor");
       if (cMyCiv == cCivDutch)
       {
          xsEnableRule("bankConstructionMonitor");

@@ -828,6 +828,12 @@ highFrequency // Run every frame until it's disabled.
             {
                cardPriority -= 100;
             }
+			
+			if ((cMyCiv == cCivBurgundians) &&
+                (tech == cTechHCBurgundiansFlemishRevolution))
+            {
+               cardPriority += 10;
+            }
 
             bool highUnitValue = false;
             // We REALLY like these unit shipments, force get them.

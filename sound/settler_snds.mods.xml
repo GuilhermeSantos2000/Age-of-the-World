@@ -32,16 +32,16 @@
               <soundset name="BohemianVillagerMaleSelect">
               </soundset>
             </choice>
-            <choice name="Danes">
-              <soundset name="DanishVillagerMaleSelect">
-              </soundset>
-            </choice>
             <choice name="Scots">
               <soundset name="ScottishVillagerMaleSelect">
               </soundset>
             </choice>
             <choice name="Romanians">
               <soundset name="RomanianVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Burgundians">
+              <soundset name="FrenchSettlerMaleSelect">
               </soundset>
             </choice>
           </civlogic>
@@ -76,16 +76,16 @@
               <soundset name="BohemianVillagerFemaleSelect">
               </soundset>
             </choice>
-            <choice name="Danes">
-              <soundset name="DanishVillagerFemaleSelect">
-              </soundset>
-            </choice>
             <choice name="Scots">
               <soundset name="ScottishVillagerFemaleSelect">
               </soundset>
             </choice>
             <choice name="Romanians">
               <soundset name="RomanianVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Burgundians">
+              <soundset name="FrenchSettlerFemaleSelect">
               </soundset>
             </choice>
           </civlogic>
@@ -404,46 +404,6 @@
                 </choice>
               </targetlogic>
             </choice>
-            <choice name="Danes">
-              <targetlogic>
-                <choice name="default">
-                  <soundset name="DanishVillagerMaleAcknowledge">
-                  </soundset>
-                </choice>
-                <choice name="enemy">
-                  <soundset name="DanishVillagerMaleAttack">
-                  </soundset>
-                </choice>
-                <choice name="build">
-                  <soundset name="DanishVillagerMaleBuild">
-                  </soundset>
-                </choice>
-                <choice name="Huntable">
-                  <soundset name="DanishVillagerMaleGatherMeat">
-                  </soundset>
-                </choice>
-                <choice name="Tree">
-                  <soundset name="DanishVillagerMaleGatherWood">
-                  </soundset>
-                </choice>
-                <choice name="AbstractMine">
-                  <soundset name="DanishVillagerMaleMine">
-                  </soundset>
-                </choice>
-                <choice name="AbstractFarm">
-                  <soundset name="DanishVillagerMaleFarm">
-                  </soundset>
-                </choice>
-                <choice name="AbstractResourceCrate">
-                  <soundset name="DanishVillagerMaleAcknowledge">
-                  </soundset>
-                </choice>
-                <choice name="AbstractFruit">
-                  <soundset name="DanishVillagerMaleGatherFruit">
-                  </soundset>
-                </choice>
-              </targetlogic>
-            </choice>
             <choice name="Scots">
               <targetlogic>
                 <choice name="default">
@@ -520,6 +480,46 @@
                 </choice>
                 <choice name="AbstractFruit">
                   <soundset name="RomanianVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Burgundians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="FrenchSettlerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="FrenchSettlerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="FrenchSettlerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="FrenchSettlerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="FrenchSettlerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="FrenchSettlerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="FrenchSettlerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="FrenchSettlerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="FrenchSettlerMaleGatherFruit">
                   </soundset>
                 </choice>
               </targetlogic>
@@ -808,46 +808,6 @@
                 </choice>
               </targetlogic>
             </choice>
-            <choice name="Danes">
-              <targetlogic>
-                <choice name="default">
-                  <soundset name="DanishVillagerFemaleAcknowledge">
-                  </soundset>
-                </choice>
-                <choice name="enemy">
-                  <soundset name="DanishVillagerFemaleAttack">
-                  </soundset>
-                </choice>
-                <choice name="build">
-                  <soundset name="DanishVillagerFemaleBuild">
-                  </soundset>
-                </choice>
-                <choice name="Huntable">
-                  <soundset name="DanishVillagerFemaleGatherMeat">
-                  </soundset>
-                </choice>
-                <choice name="Tree">
-                  <soundset name="DanishVillagerFemaleGatherWood">
-                  </soundset>
-                </choice>
-                <choice name="AbstractMine">
-                  <soundset name="DanishVillagerFemaleMine">
-                  </soundset>
-                </choice>
-                <choice name="AbstractFarm">
-                  <soundset name="DanishVillagerFemaleFarm">
-                  </soundset>
-                </choice>
-                <choice name="AbstractResourceCrate">
-                  <soundset name="DanishVillagerFemaleAcknowledge">
-                  </soundset>
-                </choice>
-                <choice name="AbstractFruit">
-                  <soundset name="DanishVillagerFemaleGatherFruit">
-                  </soundset>
-                </choice>
-              </targetlogic>
-            </choice>
             <choice name="Scots">
               <targetlogic>
                 <choice name="default">
@@ -924,6 +884,46 @@
                 </choice>
                 <choice name="AbstractFruit">
                   <soundset name="RomanianVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Burgundians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="FrenchSettlerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="FrenchSettlerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="FrenchSettlerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="FrenchSettlerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="FrenchSettlerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="FrenchSettlerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="FrenchSettlerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="FrenchSettlerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="FrenchSettlerFemaleGatherFruit">
                   </soundset>
                 </choice>
               </targetlogic>

@@ -18,12 +18,12 @@
           <soundset name="BohemianMilitarySelect">
           </soundset>
         </choice>
-        <choice name="Danes">
-          <soundset name="DanishMilitaryAotWSelect">
-          </soundset>
-        </choice>
         <choice name="Scots">
           <soundset name="ScottishHighlanderSelect">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchFalconetSelect">
           </soundset>
         </choice>
       </civlogic>
@@ -90,18 +90,6 @@
             </choice>
           </targetlogic>
         </choice>
-        <choice name="Danes">
-          <targetlogic>
-            <choice name="default">
-              <soundset name="DanishMilitaryAotWAcknowledge">
-              </soundset>
-            </choice>
-            <choice name="enemy">
-              <soundset name="DanishMilitaryAotWAttack">
-              </soundset>
-            </choice>
-          </targetlogic>
-        </choice>
         <choice name="Scots">
           <targetlogic>
             <choice name="default">
@@ -110,6 +98,18 @@
             </choice>
             <choice name="enemy">
               <soundset name="ScottishHighlanderAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Burgundians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="FrenchFalconetAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="FrenchFalconetAttack">
               </soundset>
             </choice>
           </targetlogic>

@@ -54,12 +54,12 @@
           <soundset name="MuiscaVillagerMaleSelect">
           </soundset>
         </choice>
-        <choice name="Danes">
-          <soundset name="DanishVillagerMaleSelect">
-          </soundset>
-        </choice>
         <choice name="Romanians">
           <soundset name="RomanianVillagerMaleSelect">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchFishingBoatSelect">
           </soundset>
         </choice>
       </civlogic>
@@ -126,12 +126,12 @@
           <soundset name="MuiscaVillagerMaleAcknowledge">
           </soundset>
         </choice>
-        <choice name="Danes">
-          <soundset name="DanishVillagerMaleAcknowledge">
-          </soundset>
-        </choice>
         <choice name="Romanians">
           <soundset name="RomanianVillagerMaleAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchFishingBoatAcknowledge">
           </soundset>
         </choice>
       </civlogic>

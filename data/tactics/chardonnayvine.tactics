@@ -1,0 +1,14 @@
+<tactics>
+  <action>
+    <name stringid="68961">ChardonnayVineFoodBonus</name>
+    <type>AutoRangedModify</type>
+    <maxrange>6.1</maxrange>
+    <modifyabstracttype>Plantation</modifyabstracttype>
+    <active>1</active>
+    <persistent>1</persistent>
+    <singleunit>1</singleunit>
+    <modifytype>AutoGatherAbsolute</modifytype>
+    <modifyamount>0.35</modifyamount>
+  </action>
+  <tactic>Normal<action>ChardonnayVineFoodBonus</action></tactic>
+</tactics>

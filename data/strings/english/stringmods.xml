@@ -117,7 +117,7 @@
     <string _locid="62430" symbol="cStringCivRolloverChinese">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Asian\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nCan reach population of 220. Trains banner armies in War Academy.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nArquebusier, Changdao Swordsmen, Chu Ko Nu, Disciple, Fire Junk, Flamethrower, Flying Crow, Fuchuan, Hand Mortar, Iron Flail, Keshik, Meteor Hammer, Qiang Pikemen, Shaolin Master, Steppe Rider and War Junk.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nWar Academy is a combination of barracks and stables. Village supports 20 population and also fattens livestock.\n&lt;color=1.0, 1.0, 0.0&gt;Wonders:&lt;/color&gt;\nConfucian Academy, Porcelain Tower, Summer Palace, Temple of Heaven and White Pagoda\n\nThe Qing dynasty was known to be the 5th largest empire of world history. The Chinese had organized “banners”, military social units that included Manchu, Han and Mongol units.</string>
     <string _locid="26063" symbol="cStringCivRolloverDutch">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; European\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nTrains Merchants, unique villagers that cost coin instead of food and have lower train limit, but gather coin 15% faster. Begins with an Envoy.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nHalberdier (Stadswacht) and Ruyter (Carabineer)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nMerchant, Envoy, Ruyter and Fluyt\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nCan build Banks to automatically produce coin\n\nReplacing the Spanish as the wealthiest nation in the 18th century, the Dutch were a key proponent in managing the resources and profits gained from colonial North and South America.</string>
     <string _locid="101001" symbol="cStringCivRolloverEthiopian">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; African\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nGets a free Mountain Monastery Builder with each Age-Up that can be built on top of Mines to gather Influence and Coin.\n&lt;color=1.0, 1.0, 0.0&gt;Age-Up Alliances:&lt;/color&gt; (each grant extra bonuses)\n • Two new technologies at the Mountain Monastary\n • Units/Builders at the Palace or Town Center\n&lt;color=1.0, 1.0, 0.0&gt;Unique Resource:&lt;/color&gt;\nInfluence is a powerful resource spent primarily at the Palace on Native Warriors and Mercenaries. All unlocked features cost Influence. Generate it with Mountain Monasteries, Trading Posts and by controlling large herds of Livestock.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nSebastopol Mortar, Abun, Gascenya, Shotel Warrior, Neftenya and Oromo Warrior\n\nPlaced on the “Roof of Africa” Ethiopia was able to assert its influence over the surrounding lowlands, thriving in the safety of its mountains. A high ground badly needed against hostile attempts to take the empire down. Ethiopia and its King of kings defied not just its African neighbors but also European colonization attempts rendering it as one of the few African regions that eluded the talons of European imperial colonialism.</string>
-    <string _locid="26059" symbol="cStringCivRolloverFrench">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; European\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nBegins with a Native Scout. Trains Coureurs des Bois instead of Settlers.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nSkirmisher (Voltigeurs), Cuirassier (Gendarmes)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nCoureurs des Bois and Cuirassier\n\nDescendants of the Franks who inhabited regions in France. They held large areas in the New World until the late 1700s. They famously supported the American revolution after the Battle of Saratoga in 1777.</string>
+    <string _locid="26059" symbol="cStringCivRolloverFrench">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; European\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nBegins with a Native Scout. Trains Coureurs des Bois instead of Settlers.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nSkirmisher (Voltigeurs), Cuirassier (Gendarmes)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nCoureurs des Bois and Cuirassier\n\nDescendants of the Franks who inhabited regions in France. They held large areas in the New World until the late 1700s. They famously supported the American revolution after the Battle of Saratoga in 1777.\n\n&lt;color=1.0, 1.0, 0.0&gt;Variant Civs:&lt;/color&gt; Burgundians</string>
     <string _locid="26065" symbol="cStringCivRolloverGermans">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; European\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nReceives Uhlans with every home city shipment. Begins with three Settler Wagons.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nSkirmisher (Prussian Needle Gun) and Uhlan (Prussian Uhlan)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nSettler Wagon, Doppelsoldner, Uhlan and War Wagon\n\nIn the New World, the Germans ruled territories in South America in the 1500s, such as Venezuela. They were short lived until were able to successfully colonize in the late 1800s.</string>
     <string _locid="48934">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Native American\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nBegins with a Travois that constructs buildings for free. Trees last longer.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nAenna, Forest Prowler, Kanya Horseman, Light Cannon, Mantlet, Musket Rider, Ram and Tomahawk.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nLonghouse supports up to 15 population and Siege Workshop trains and upgrades artillery.\n&lt;color=1.0, 1.0, 0.0&gt;Unique ceremonies:&lt;/color&gt;\nFounder Ceremony and Earth Mother Ceremony\n\nThe Haudenosaunee was a Native American civilization that thrived in the northeastern part of North America. The rule of the Confederacy was to keep peace with all members, and against a foe, they were a strong united force.</string>
     <string _locid="101011" symbol="cStringCivRolloverHausa">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; African\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nGets a free Sanga Cattle with all shipments. Universities generate Influence, especially when built in a Kingdom (nearby one Town Center, Palace and Trading Post).\n&lt;color=1.0, 1.0, 0.0&gt;Age-Up Alliances:&lt;/color&gt; (each grant extra bonuses)\n • Two new technologies at the University\n • Units/Builders at the Palace or Town Center\n&lt;color=1.0, 1.0, 0.0&gt;Unique Resource:&lt;/color&gt;\nInfluence is a powerful resource spent primarily at the Palace on Native Warriors and Mercenaries. All unlocked features cost Influence. Generate it with Universities, Trading Posts and by controlling large herds of Livestock.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nMaigadi, Griot, Fulani Archers, Raider and Lifidi Knight\n\nThe wealthy Hausa kingdoms were magnets for merchants, intellectuals, and enemies. Their extensive trade relations and diplomacy enabled them to exert powerful influence over vast stretches of West Africa. The Hausa kings and emirs deployed powerful cavalry armies to compete with each other or conquer neighboring empires.</string>
@@ -7266,6 +7266,104 @@
 		<string _locid="606580" symbol="cStringCivNamePersians">Persians</string>
 		<string _locid="606581" symbol="cStringCivRolloverPersians">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Middle Eastern\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nCan train Roma Peasants, villagers that don't cost population, from Vardos. Roma Peasant build limit increases with each shipment, and Vardo, Painted Monastery and Fortareata build limit increases each age.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nCrossbowman (Ciohodari), Skirmisher (Dorobant), Cavalry Archer (Wallachian Horse Archer), Dragoon (Roșior Dragoon)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nVoivode, Roma Peasant, Trained Bear, Vardo, Lefegii, Vanator, Boyar, Mule Artillery.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nCarpathian Pasture, Painted Monastery, Travelling Circus, Fortareata.\n\nStanding at the crossroads of East and West, the Kingdom of Romania traces its legacy to the principality of Wallachia, where Vlad III "the Impaler" fiercely resisted Ottoman expansion. Guarding Europe's southeastern frontier, Romanian rulers defended Christendom through relentless warfare, diplomacy, and the fortified passes of the Carpathians.</string>
         <string _locid="606582">Isfahan</string>
+        <string _locid="606583">Burgundians</string>
+        <string _locid="606584" symbol="cStringCivRolloverBurgundians">\n&lt;color=1.0, 1.0, 0.0&gt;Variant Civ Of:&lt;/color&gt; French\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nVineyards slowly produce grape vines from which they gather from automatically, each variant providing a different bonus. Calling a Levy from the Town Center spawns Flemish Militia instead of the regular Militiamen.\n&lt;color=1.0, 1.0, 0.0&gt;Royal Guard Units:&lt;/color&gt;\nPikeman (Ordonnance Pikemen), Crossbowman (Arbalétriers) Gendarme (Gendarme D'Ordonnance), Grenadier (Bombardiers)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nGendarme, Coustillier, Couleuvrinier, Flemish Militia.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nVineyard\n\nThe Burgundians represent a powerful French offshoot inspired by the Duchy of Burgundy during the 15th century. Renowned for their immense wealth, lavish court and formidable military, the Burgundians developed a distinctive army combining heavily armoured cavalry, professional infantry and early gunpowder weapons.</string>
+        <string _locid="606585">Burgundy</string>
+        <string _locid="606586">Charles the Bold</string>
+        <string _locid="606587">Charles the Bold sought to transform Burgundy into an independent European kingdom, expanding its territories and strengthening its political influence through military campaigns and diplomacy. He modernised the Burgundian army through military reforms, establishing a disciplined and professional force that combined traditional heavy cavalry with increasingly organised infantry and gunpowder weapons.</string>
+		<string _locid="606588">Flemish Militia</string>
+		<string _locid="606589">Quick-training hand infantryman who quickly loses hitpoints, becoming less effective over time. Good against Cavalry.</string>
+		<string _locid="606590">Levy: Call a handful of Flemish Militia to defend this town!</string>
+		<string _locid="606591">Veteran Gendarme</string>
+		<string _locid="606592">Gendarmes D'Ordonnance</string>
+		<string _locid="606593">Gendarme D'Ordonnance</string>
+		<string _locid="606594">Imperial Gendarmes D'Ordonnance</string>
+		<string _locid="606595">Imperial Gendarme D'Ordonnance</string>
+		<string _locid="606596">Gendarme D'Ordonnance attack and hitpoints increased.</string>
+		<string _locid="606597">Gendarme attack, hitpoints and armor increased.</string>
+		<string _locid="606598">Coustillier</string>
+		<string _locid="606599">Fast hand cavalry that sacrifices attack for maneuverability. Good against artillery.</string>
+		<string _locid="606600">Veteran Coustillier</string>
+		<string _locid="606601">Guard Coustillier</string>
+		<string _locid="606602">Imperial Coustillier</string>
+		<string _locid="606603">Fast hand cavalry that sacrifices attack for maneuverability. Good against artillery.</string>
+		<string _locid="606604">Ordonnance Pikemen</string>
+		<string _locid="606605">Ordonnance Pikeman</string>
+		<string _locid="606606">Imperial Ordonnance Pikemen</string>
+		<string _locid="606607">Imperial Ordonnance Pikeman</string>
+		<string _locid="606608">Ordonnance Pikeman attack and hitpoints increased.</string>
+		<string _locid="606609">Pikemen attack, hitpoints and ranged armor increased.</string>
+		<string _locid="606610">Arbalétriers</string>
+		<string _locid="606611">Arbalétrier</string>
+		<string _locid="606612">Imperial Arbalétriers</string>
+		<string _locid="606613">Imperial Arbalétrier</string>
+		<string _locid="606614">Arbalétrier attack and hitpoints increased.</string>
+		<string _locid="606615">Crossbowman attack, hitpoints and range increased.</string>
+		<string _locid="606616">Bombardiers</string>
+		<string _locid="606617">Bombardier</string>
+		<string _locid="606618">Imperial Bombardiers</string>
+		<string _locid="606619">Imperial Bombardier</string>
+		<string _locid="606620">Bombardier attack and hitpoints increased.</string>
+		<string _locid="606621">Grenadiers attack and hitpoints increased and they become equipped with a hand mortar.</string>
+		<string _locid="606622">Couleuvrinier</string>
+		<string _locid="606623">Sturdier skirmisher that deals damage in a small area but has a slower fire rate. Good against infantry.</string>
+		<string _locid="606624">Veteran Couleuvrinier</string>
+		<string _locid="606625">Guard Couleuvrinier</string>
+		<string _locid="606626">Imperial Couleuvrinier</string>
+		<string _locid="606627">Couleuvrinier attack and hitpoints increased.</string>
+		<string _locid="606628">Chardonnay Vine</string>
+		<string _locid="606629">Can be gathered from by Villagers like a regular Berry Bush. Vineyards generate Food when gathering from them.</string>
+		<string _locid="606630">Pinot Noir Vine</string>
+		<string _locid="606631">Can be gathered from by Villagers like a regular Berry Bush. Vineyards gather Coin from them extra fast.</string>
+		<string _locid="606632">Vineyard</string>
+		<string _locid="606633">Slow, infinite source of Coin. Limited to 10 gatherers. Can be configured to produce and gather from either Chardonnay or Pinot Noir vines.</string>
+		<string _locid="606634">Pinot Noir Vines</string>
+		<string _locid="606635">Configure this Vineyard to produce Pinot Noir vines. The Vineyard gathers Coin faster from Pinot Noir vines.</string>
+		<string _locid="606636">This Vineyard is currently producing Pinot Noir Vines.</string>
+		<string _locid="606637">Chardonnay Vines</string>
+		<string _locid="606638">Configure this Vineyard to produce Chardonnay vines. The Vineyard also trickles Food when gathering from Chardonnay vines.</string>
+		<string _locid="606639">This Vineyard is currently producing Chardonnay Vines.</string>
+		<string _locid="606640">The Duke's Household</string>
+		<string _locid="606641">Increases the hitpoints of all cavalry.</string>
+		<string _locid="606642">Burgundian Reforms</string>
+		<string _locid="606643">Infantry trains faster but gains an aditional coin cost.</string>
+		<string _locid="606644">Compagnie D'Ordonnance</string>
+		<string _locid="606645">Burgundian Royal Guard upgrades and further imperial upgrades become cheaper.</string>
+		<string _locid="606646">Flemish Movement</string>
+		<string _locid="606647">5 Flemish Militia arrive at your Home City gather point. Flemish Militia are upgraded to Veteran.</string>
+		<string _locid="606648">Flemish Uprising</string>
+		<string _locid="606649">10 Flemish Militia arrive at your Home City gather point. Flemish Militia are upgraded to Guard.</string>
+		<string _locid="606650">Flemish Revolt</string>
+		<string _locid="606651">15 Flemish Militia arrive at your Home City gather point. Flemish Militia are upgraded to Imperial.</string>
+		<string _locid="606652">Veteran Flemish Militia</string>
+		<string _locid="606653">Guard Flemish Militia</string>
+		<string _locid="606654">Imperial Flemish Militia</string>
+		<string _locid="606655">Flemish Revolution</string>
+		<string _locid="606656">Flemish Militia no longer lose hitpoints and you are able to send waves of Flemish Militia, alongside their upgrades, at the Town Center.</string>
+		<string _locid="606657">4 Coustilliers</string>
+		<string _locid="606658">5 Coustilliers</string>
+		<string _locid="606659">9 Coustilliers</string>
+		<string _locid="606660">7 Couleuvriniers</string>
+		<string _locid="606661">9 Couleuvriniers</string>
+		<string _locid="606662">8 Couleuvriniers</string>
+		<string _locid="606663">12 Couleuvriniers</string>
+		<string _locid="606664">14 Couleuvriniers</string>
+		<string _locid="606665">2 Gendarmes</string>
+		<string _locid="606666">3 Gendarmes</string>
+		<string _locid="606667">5 Gendarmes</string>
+		<string _locid="606668">6 Gendarmes</string>
+		<string _locid="606669">4 Gendarmes</string>
+		<string _locid="606670">Banking Houses</string>
+		<string _locid="606671">Receive 100 Coin per each house you currently have.</string>
+		<string _locid="606672">TEAM Ducal Treasury</string>
+		<string _locid="606673">Rich Low Countries</string>
+		<string _locid="606674">Settlers train faster but their Food cost is replace with Coin.</string>
+		<string _locid="606675">Burgundian Armouries</string>
+		<string _locid="606676">Basic Arsenal upgrades become free and the cost of advanced upgrades (Advanced Arsenal upgrades) become halved.</string>
+		<string _locid="606677">Trade Fairs of Bruges</string>
+		<string _locid="606678">Trade routes worth more income and their upgrades become cheaper.</string>
+		<string _locid="606679">Burgundian Wine Trade</string>
+		<string _locid="606680">6 Coustilliers</string>
 		
 	
 </Language>

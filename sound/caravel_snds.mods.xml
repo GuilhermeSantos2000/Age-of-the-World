@@ -22,6 +22,10 @@
           <soundset name="ScottishHighlanderSelect">
           </soundset>
         </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchCaravelSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Death">
@@ -52,6 +56,10 @@
         </choice>
         <choice name="Scots">
           <soundset name="ScottishHighlanderAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchCaravelAcknowledge">
           </soundset>
         </choice>
       </civlogic>

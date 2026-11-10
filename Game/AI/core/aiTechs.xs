@@ -4169,6 +4169,20 @@ minInterval 60
       canDisableSelf &= ((researchSimpleTech(cTechCowboysRanchUpgrades, cUnitTypeCowboyRanch, -1, 100)) ||
       (cvMaxAge < cAge2));
    }
+   if (cMyCiv == cCivBurgundians)
+   {
+      canDisableSelf &= ((researchSimpleTech(cTechBurgundianFlemishMovement, cUnitTypeTownCenter, -1, 100)) ||
+      (cvMaxAge < cAge3));
+	  
+	  canDisableSelf &= ((researchSimpleTech(cTechBurgundianFlemishUprising, cUnitTypeTownCenter, -1, 100)) ||
+      (cvMaxAge < cAge4));
+	  
+	  if (cDifficultyCurrent >= cDifficultyHard)
+	  {
+		canDisableSelf &= ((researchSimpleTech(cTechBurgundianFlemishRevolt, cUnitTypeTownCenter, -1, 100)) ||
+		(cvMaxAge < cAge5));
+	  }
+   }
 }
 
 //==============================================================================

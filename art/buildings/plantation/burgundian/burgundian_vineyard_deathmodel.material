@@ -1,0 +1,40 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\plantation\burgundian\textures\Burgundian_Vineyard_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\plantation\burgundian\textures\Burgundian_Vineyard_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\plantation\burgundian\textures\Burgundian_Vineyard_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\plantation\burgundian\textures\Burgundian_Vineyard_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\grape_vine\textures\grapevine_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\trees\grape_vine\textures\grapevine_matc_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\trees\grape_vine\textures\grapevine_matc_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

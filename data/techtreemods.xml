@@ -7003,28 +7003,329 @@
       <effect type="TechStatus" status="obtainable">PoliticianGeneral</effect>
     </effects>
   </tech>
-  <tech name="NativeInuit" type="Normal">
-    <dbid>2000100</dbid>
+  <tech name="Age0Burgundians" type="Normal">
+    <dbid>2000030</dbid>
     <status>UNOBTAINABLE</status>
     <flag>Shadow</flag>
     <effects>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Canoe</target>
+        <target type="ProtoUnit">Explorer</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">NatInuitHuntingDogs</effect>
-      <effect type="TechStatus" status="obtainable">NatInuitInsuksuks</effect>
-      <effect type="TechStatus" status="obtainable">ChampionInuit</effect>
+      <effect type="Data" action="Build" amount="1.00" subtype="WorkRate" unittype="TradingPost" relativity="Absolute">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="1.00" subtype="Damage" relativity="Absolute">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" action="CrackshotAttack" amount="1.00" subtype="Damage" relativity="Absolute">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
+      <effect type="Data" action="SharpshooterAttack" amount="1.00" subtype="Damage" relativity="Absolute">
+        <target type="ProtoUnit">Explorer</target>
+      </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="TechStatus" status="active">AAStandardStartingTechs</effect>
+      <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
+      <effect type="TechStatus" status="obtainable">ChurchCodeNapoleon</effect>
+      <effect type="TechStatus" status="obtainable">ChurchGardeImperial1</effect>
+      <effect type="TechStatus" status="active">FlemishMilitiaShadow</effect><effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ForestPlanter</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">PlantedForest</target>
+      </effect> 
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Sheep</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">House</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Mill</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Musketeer</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ChurchGardeImperial3</effect>
+      <effect type="TechStatus" status="obtainable">ChurchGardeImperial2</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">GuardHalberdiers</effect>
+      <effect type="TechStatus" status="obtainable">GuardDragoons</effect>
+      <effect type="TechStatus" status="obtainable">VeteranPikemen</effect>
+      <effect type="TechStatus" status="obtainable">RGOrdonnancePikeman</effect>
+      <effect type="TechStatus" status="obtainable">ImperialOrdonnancePikeman</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHalberdiers</effect>
+      <effect type="TechStatus" status="obtainable">VeteranMusketeers</effect>
+      <effect type="TechStatus" status="obtainable">GuardMusketeers</effect>
+      <effect type="TechStatus" status="unobtainable">VeteranCuirassierShadow</effect>
+      <effect type="TechStatus" status="obtainable">VeteranGendarmeShadow</effect>
+      <effect type="TechStatus" status="obtainable">RGOrdonnanceGendarme</effect>
+      <effect type="TechStatus" status="obtainable">ImperialOrdonnanceGendarme</effect>
+      <effect type="TechStatus" status="obtainable">ImperialVoltigeur</effect>
+      <effect type="TechStatus" status="obtainable">ImperialMusketeers</effect>
+      <effect type="TechStatus" status="obtainable">ImperialDragoons</effect>
+      <effect type="TechStatus" status="obtainable">VeteranCrossbowmen</effect>
+      <effect type="TechStatus" status="obtainable">RGArbaletriers</effect>
+      <effect type="TechStatus" status="obtainable">ImperialArbaletriers</effect>
+      <effect type="TechStatus" status="obtainable">VeteranCouleuvrinier</effect>
+      <effect type="TechStatus" status="obtainable">GuardCouleuvrinier</effect>
+      <effect type="TechStatus" status="obtainable">ImperialCouleuvrinier</effect>
+      <effect type="TechStatus" status="obtainable">VeteranGrenadiers</effect>
+      <effect type="TechStatus" status="obtainable">RGBombardiers</effect>
+      <effect type="TechStatus" status="obtainable">ImperialBombardiers</effect>
+      <effect type="TechStatus" status="obtainable">ImperialCoustillier</effect>
+      <effect type="TechStatus" status="obtainable">GuardCoustillier</effect>
+      <effect type="TechStatus" status="obtainable">VeteranCoustillier</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Capitol</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Falconet</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Stable</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+	  <effect type="SetName" proto="Plantation" culture="none" newname="606632" newrollover="606633">
+      </effect>
+      <effect type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="Plantation" relativity="Absolute">
+        <target type="ProtoUnit">BurgundianVineyardIcon</target>
+      </effect>
+      <effect type="CommandAdd" command="VineyardPinotNoir" page="9" column="0">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="CommandAdd" command="VineyardChardonnay" page="9" column="1">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="Data" amount="1.00" tactic="PinotNoir" subtype="InitialTactic" forceapply="true" relativity="Assign">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="Data" action="MaintainChardonnayVines" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="Data" action="MaintainPinotNoirVines" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="Data" action="AreaGatherChardonnayVines" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="Data" action="AreaGatherPinotNoirVines" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="Data" action="AutoGatherFoodChardonnayVines" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Plantation</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">TradingPost</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Outpost</target>
       </effect>
 	  <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">NatInuitDogVillager</target>
+        <target type="ProtoUnit">OutpostWallSocket</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">NatInuitBlizzardBravers</effect>
-      <effect type="TechStatus" status="obtainable">WarriorSocietyInuit</effect>
-      <effect type="TechStatus" status="obtainable">NativeTreatyInuit</effect>
-      <effect type="TechStatus" status="obtainable">ypNativeEmbassyEnableShadow</effect>
-      <effect type="TechStatus" status="obtainable">ypNativeTradeTreatyTupi</effect>
+	  <effect type="Data" protoaction="BuildingHP" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect type="Data" protoaction="IncreaseHPWithWalls" amount="1.00" subtype="ProtoActionAdd" unittype="WallConnector" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+	  <effect type="CommandAdd" command="TransformOutpostWallSocket" page="6" column="0">
+        <target type="ProtoUnit">WallConnector</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Caravel</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Dock</target>
+      </effect>
+      <effect type="TechStatus" status="active">XPTrickle</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Market</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Arsenal</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">BurgundianCouleuvrinier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">CWallGate</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">LivestockPen</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">WallStraight2</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">WallStraight5</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">WallConnector</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Pikeman</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="AddTrain" unittype="NativeScout" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">NativeScout</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Halberdier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">FieldHospital</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Priest</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="-50.00" subtype="Hitpoints" relativity="Absolute">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" action="DefendHandAttack" amount="1.50" subtype="DamageArea" relativity="Assign">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="1.50" subtype="DamageArea" relativity="Assign">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" action="TrampleHandAttack" amount="3.00" subtype="DamageArea" relativity="Assign">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="-1.00" subtype="PopulationCount" relativity="Absolute">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="24.00" subtype="KillBounty" relativity="Assign">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="24.00" subtype="BuildBounty" relativity="Assign">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="130.0" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="110.0" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Cuirassier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetName" proto="Cuirassier" culture="none" newname="64281">
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Culverin</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Mortar</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Monitor</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Frigate</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Galleon</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">Bayonet</effect>
+      <effect type="TechStatus" status="active">Levy</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">FishingBoat</target>
+      </effect>
+      <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Factory</target>
+      </effect>
+      <effect type="Data" action="SpawnCannon" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">deHanoverFactory</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ImperialCannon</effect>
+      <effect type="TechStatus" status="obtainable">ImperialFieldGun</effect>
+      <effect type="TechStatus" status="obtainable">FieldGun</effect>
+      <effect type="TechStatus" status="obtainable">VeteranDragoonsShadow</effect>
+      <effect type="TechStatus" status="obtainable">VeteranSkirmishersShadow</effect>
+      <effect type="TechStatus" status="obtainable">ImperialMonitors</effect>
+      <effect type="TechStatus" status="obtainable">ImperialManOWar</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deTavern</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">DERevolutionHaiti</effect>
+      <effect type="TechStatus" status="obtainable">DERevolutionUSA</effect>
+      <effect type="TechStatus" status="obtainable">DERevolutionCanadaFrench</effect>
+      <effect type="TechStatus" status="obtainable">DERevolutionFrance</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">xpPetard</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ImperialHorseArtillery</effect>
+      <effect type="TechStatus" status="obtainable">HeavyHorseArtillery</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">xpHorseArtillery</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">xpSpy</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">ShipHowitzers</effect>
+      <effect type="Data" amount="80.00" subtype="BuildLimit" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="SetName" proto="ypConsulateCzapakaUhlan" culture="none" newname="130531">
+      </effect>
+      <effect type="SetName" tech="DEPoliticianMercContractorFortressItalian" newname="91552" newrollover="125220">
+      </effect>
+      <effect type="SetName" tech="PoliticianCavalierFrench" newname="35480" newrollover="606666">
+      </effect>
+      <effect type="TechStatus" status="obtainable">PoliticianGovernor</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianQuartermaster</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianLogisticianFrench</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianNaturalist</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianInventorColonial</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianPirate</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianMarksmanBurgundians</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianMercContractorFortressItalian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianExiledPrince</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianBishopFortress</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianCavalierFrench</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianMusketeerFrench</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianTycoon</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianEngineer</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianViceroy</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianPresidente</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianGeneral</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianMercContractor</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianKnight</effect>
+      <effect type="TechStatus" status="obtainable">DEPoliticianRoyalistItalian</effect>
     </effects>
   </tech>
   <tech name="Age0Portuguese" type="Normal">
@@ -7064,7 +7365,7 @@
 	  <effect type="SetName" proto="Plantation" culture="none" newname="600662" newrollover="605251">
       </effect>
       <effect type="Data" amount="1.00" subtype="CopyUnitPortraitAndIcon" unittype="Plantation" relativity="Absolute">
-        <target type="ProtoUnit">Vineyard</target>
+        <target type="ProtoUnit">PortugueseLagarIcon</target>
       </effect>
 	  <effect type="Data" amount="20.00" subtype="DisplayedRange" relativity="Assign">
         <target type="ProtoUnit">Plantation</target>
@@ -7072,18 +7373,12 @@
       <effect type="Data" amount="1.00" subtype="SquareAura" relativity="Assign">
         <target type="ProtoUnit">Plantation</target>
       </effect>
-	  <effect type="Data" action="VineyardHeal" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+	  <effect type="Data" action="LagarHeal" amount="1.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">Plantation</target>
       </effect>
-	  <effect type="Data" action="VineyardReduceDamageEnemyMilitary" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+	  <effect type="Data" action="LagarReduceDamageEnemyMilitary" amount="1.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">Plantation</target>
       </effect>
-	  <effect type="TechStatus" status="obtainable">Vindimas</effect>
-	  <effect type="TechStatus" status="obtainable">GrapeStomping</effect>
-	  <effect type="TechStatus" status="obtainable">WineProduction</effect>
-	  <effect type="TechStatus" status="unobtainable">Bookkeeping</effect>
-	  <effect type="TechStatus" status="unobtainable">Homesteading</effect>
-	  <effect type="TechStatus" status="unobtainable">OreRefining</effect>
     </effects>
   </tech>
   <tech name="DEAge0Americans" type="Normal">
@@ -39573,6 +39868,655 @@
       </effect>
     </effects>
   </tech>
+  <tech name="FlemishMilitiaShadow" type="Normal">
+    <dbid>801506</dbid>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="SetName" proto="Minuteman" culture="none" newname="606588" neweditorname="606588" newrollover="606589" newshortrollover="65489">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="Minuteman" relativity="Absolute">
+        <target type="ProtoUnit">FlemishMilitiaIcon</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="UnitHelpOverride" proto="deIconMilitiamanBurgher" relativity="Absolute">
+        <target type="ProtoUnit">FlemishMilitiaIcon</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Minuteman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="SetUnitType" unittype="AbstractRangedInfantry" relativity="Assign">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="SetUnitType" unittype="LogicalTypeInfantryVolleyTactic" relativity="Assign">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractHeavyInfantry" relativity="Assign">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractHandInfantry" relativity="Assign">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="SetName" tech="Levy" newname="23459" newrollover="606590">
+      </effect>
+      <effect type="Data" amount="50.00" subtype="Hitpoints" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="BuildingAttack" amount="25.00" subtype="Damage" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttackFlemish" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="CoverBuildingAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="CoverHandAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="DefendHandAttackFlemish" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="DefendHandAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="StaggerHandAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="VolleyHandAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" action="CrateGather" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="1.00" tactic="Cover" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="0.00" tactic="Volley" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="0.00" tactic="Stagger" subtype="TacticEnable" relativity="Absolute">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="1.00" tactic="Melee" subtype="InitialTactic" forceapply="true" relativity="Assign">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranCuirassierShadow" type="Normal">
+    <dbid>801507</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="SetName" proto="Cuirassier" culture="none" newname="606591">
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGOrdonnanceGendarme" type="Normal">
+    <dbid>801482</dbid>
+    <displaynameid>606592</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_cavalry\guard_cavalry.png</icon>
+    <rollovertextid>606597</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Cuirassier" culture="none" newname="606593">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="0.05" subtype="ArmorSpecific" newtype="Ranged" relativity="Absolute">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="0.10" subtype="ArmorSpecific" newtype="Hand" relativity="Absolute">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Cuirassier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialOrdonnanceGendarme" type="Normal">
+    <dbid>801483</dbid>
+    <displaynameid>606594</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
+    <rollovertextid>606596</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGOrdonnanceGendarme</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+      <effect type="SetName" proto="Cuirassier" culture="none" newname="606595">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Cuirassier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranCoustillier" type="Normal">
+    <dbid>801484</dbid>
+    <displaynameid>606600</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\veteran_cavalry\veteran_cavalry.png</icon>
+    <rollovertextid>606603</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+      <effect type="SetName" proto="BurgundianCoustillier" culture="none" newname="606600">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="BurgundianCoustillier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardCoustillier" type="Normal">
+    <dbid>801485</dbid>
+    <displaynameid>606601</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_cavalry\guard_cavalry.png</icon>
+    <rollovertextid>606603</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranCoustillier</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="BurgundianCoustillier" culture="none" newname="606601">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="BurgundianCoustillier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialCoustillier" type="Normal">
+    <dbid>801486</dbid>
+    <displaynameid>606602</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_cavalry\imperial_cavalry.png</icon>
+    <rollovertextid>606603</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardCoustillier</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+      <effect type="SetName" proto="BurgundianCoustillier" culture="none" newname="606602">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGOrdonnancePikeman" type="Normal">
+    <dbid>801487</dbid>
+    <displaynameid>606604</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_spear_infantry\guard_spear_infantry.png</icon>
+    <rollovertextid>606609</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">VeteranPikemen</techstatus>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Pikeman</target>
+      </effect>
+      <effect type="SetName" proto="Pikeman" culture="none" newname="606605">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Pikeman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Pikeman</target>
+      </effect>
+      <effect type="Data" amount="0.10" subtype="ArmorSpecific" newtype="Ranged" relativity="Absolute">
+        <target type="ProtoUnit">Pikeman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialOrdonnancePikeman" type="Normal">
+    <dbid>801488</dbid>
+    <displaynameid>606606</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_spear_infantry\imperial_spear_infantry.png</icon>
+    <rollovertextid>606608</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <prereqs>
+      <techstatus status="Active">RGOrdonnancePikeman</techstatus>
+      <techstatus status="Active">Imperialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="SetName" proto="Pikeman" culture="none" newname="606607">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Pikeman</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Pikeman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Pikeman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGArbaletriers" type="Normal">
+    <dbid>801489</dbid>
+    <displaynameid>606610</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_archer_infantry\guard_archer_infantry.png</icon>
+    <rollovertextid>606615</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranCrossbowmen</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Crossbowman" culture="none" newname="606611">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="2.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="2.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="2.00" subtype="MaximumRange" relativity="Absolute">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Crossbowman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialArbaletriers" type="Normal">
+    <dbid>801490</dbid>
+    <displaynameid>606612</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_archer_infantry\imperial_archer_infantry.png</icon>
+    <rollovertextid>606614</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGArbaletriers</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+      <effect type="SetName" proto="Crossbowman" culture="none" newname="606613">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Crossbowman</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGBombardiers" type="Normal">
+    <dbid>801491</dbid>
+    <displaynameid>606616</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_grenadier_artillery\guard_grenadier_artillery.png</icon>
+    <rollovertextid>606621</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">VeteranGrenadiers</techstatus>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Grenadier" culture="none" newname="606617">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Grenadier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">RGBombardiersShadow</effect>
+    </effects>
+  </tech>
+  <tech name="RGBombardiersShadow" type="Normal">
+    <dbid>801492</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="CopyTacticAnims" fromtactic="GrenadierMortar" totactic="Volley" relativity="Assign">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="CopyTacticAnims" fromtactic="GrenadierMortar" totactic="Defend" relativity="Assign">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="CopyTacticAnims" fromtactic="GrenadierMortar" totactic="Stagger" relativity="Assign">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="CopyTacticAnims" fromtactic="GrenadierMortar" totactic="StandGround" relativity="Assign">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="MortarAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="MortarBuildingAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="BuildingAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialBombardiers" type="Normal">
+    <dbid>801493</dbid>
+    <displaynameid>606618</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_grenadier_artillery\imperial_grenadier_artillery.png</icon>
+    <rollovertextid>606620</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGBombardiers</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="SetName" proto="Grenadier" culture="none" newname="606619">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+    </effects>
+  </tech>  
+  <tech name="VeteranCouleuvrinier" type="Normal">
+    <dbid>801494</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCouleuvrinier</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCouleuvrinier</target>
+      </effect>
+      <effect type="SetName" proto="BurgundianCouleuvrinier" culture="none" newname="606624">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardCouleuvrinier" type="Normal">
+    <dbid>801495</dbid>
+    <displaynameid>606625</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_infantry\guard_infantry.png</icon>
+    <rollovertextid>606627</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="BurgundianCouleuvrinier" culture="none" newname="606625">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCouleuvrinier</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCouleuvrinier</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="BurgundianCouleuvrinier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialCouleuvrinier" type="Normal">
+    <dbid>801496</dbid>
+    <displaynameid>606626</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_infantry\imperial_infantry.png</icon>
+    <rollovertextid>606627</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardCouleuvrinier</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCouleuvrinier</target>
+      </effect>
+      <effect type="SetName" proto="BurgundianCouleuvrinier" culture="none" newname="606626">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCouleuvrinier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="BurgundianFlemishMovement" type="Normal">
+    <dbid>801497</dbid>
+    <displaynameid>606646</displaynameid>
+    <cost resourcetype="Food">500.0000</cost>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>10.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundianFlemishMovement.png</icon>
+    <rollovertextid>606647</rollovertextid>
+    <flag>DEUseMediumButton3</flag>
+    <flag>CheckLandHCGatherPoint</flag>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Colonialize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="Minuteman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="SetName" proto="Minuteman" culture="none" newname="606652">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="BurgundianFlemishUprising" type="Normal">
+    <dbid>801498</dbid>
+    <displaynameid>606648</displaynameid>
+    <cost resourcetype="Food">500.0000</cost>
+    <cost resourcetype="Wood">500.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>10.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundianFlemishUprising.png</icon>
+    <rollovertextid>606649</rollovertextid>
+    <flag>DEUseMediumButton3</flag>
+    <flag>CheckLandHCGatherPoint</flag>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">BurgundianFlemishMovement</techstatus>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="Minuteman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="SetName" proto="Minuteman" culture="none" newname="606653">
+      </effect>
+    </effects>
+  </tech>
+   <tech name="BurgundianFlemishRevolt" type="Normal">
+    <dbid>801499</dbid>
+    <displaynameid>606650</displaynameid>
+    <cost resourcetype="Food">475.0000</cost>
+    <cost resourcetype="Wood">2000.0000</cost>
+    <cost resourcetype="Gold">2000.0000</cost>
+    <researchpoints>10.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundianFlemishRevolt.png</icon>
+    <rollovertextid>606651</rollovertextid>
+    <flag>DEUseMediumButton3</flag>
+    <flag>CheckLandHCGatherPoint</flag>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+      <techstatus status="Active">BurgundianFlemishUprising</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="Minuteman" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="SetName" proto="Minuteman" culture="none" newname="606654">
+      </effect>
+    </effects>
+  </tech>
   <tech name="TribalInuitChief2" type="Normal">
     <dbid>3000000</dbid>
     <displaynameid>45132</displaynameid>
@@ -50511,6 +51455,26 @@
         </target>
       </effect>
       <effect type="SetAge">Age3</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianMarksmanBurgundians" type="Normal">
+    <dbid>300484</dbid>
+    <displaynameid>34405</displaynameid>
+    <cost resourcetype="Food">1200.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>105.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <rollovertextid>606680</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="SetAge">Age2</effect>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="BurgundianCouleuvrinier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
     </effects>
   </tech>
   <tech name="HCInuitShipFishingBoats2" type="Normal">
@@ -83517,6 +84481,523 @@
       </effect>
     </effects>
   </tech>
+  <tech name="HCBurgundiansDukesHousehold" type="Normal">
+    <dbid>105623</dbid>
+    <displaynameid>606640</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansDukesHousehold.png</icon>
+    <rollovertextid>606641</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansReforms" type="Normal">
+    <dbid>105624</dbid>
+    <displaynameid>606642</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansReforms.png</icon>
+    <rollovertextid>606643</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.50" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+      <effect type="Data" amount="20.00" subtype="Cost" resource="Gold" relativity="Absolute">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansCompagnieDOrdonnance" type="Normal">
+    <dbid>105625</dbid>
+    <displaynameid>606644</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansCompagnieDOrdonnance.png</icon>
+    <rollovertextid>606645</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>      
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">RGOrdonnancePikeman</target>
+      </effect> 
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">RGOrdonnancePikeman</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">ImperialOrdonnancePikeman</target>
+      </effect> 
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">ImperialOrdonnancePikeman</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">RGArbaletriers</target>
+      </effect> 
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">RGArbaletriers</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">ImperialArbaletriers</target>
+      </effect> 
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">ImperialArbaletriers</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">RGOrdonnanceGendarme</target>
+      </effect> 
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">RGOrdonnanceGendarme</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">ImperialOrdonnanceGendarme</target>
+      </effect> 
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">ImperialOrdonnanceGendarme</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">RGBombardiers</target>
+      </effect> 
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">RGBombardiers</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">ImperialBombardiers</target>
+      </effect> 
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">ImperialBombardiers</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansFlemishRevolution" type="Normal">
+    <dbid>105626</dbid>
+    <displaynameid>606655</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansFlemishRevolution.png</icon>
+    <rollovertextid>606656</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>    
+      <effect type="Data" amount="0.00" subtype="UnitRegenRate" relativity="Assign">
+        <target type="ProtoUnit">Minuteman</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">BurgundianFlemishMovement</effect>
+      <effect type="TechStatus" status="obtainable">BurgundianFlemishUprising</effect>
+      <effect type="TechStatus" status="obtainable">BurgundianFlemishRevolt</effect>
+      <effect type="CommandRemove" command="Levy">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipCoustilliers1" type="Normal">
+    <dbid>105627</dbid>
+    <displaynameid>606657</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\coustillier_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="BurgundianCoustillier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipCoustilliers2" type="Normal">
+    <dbid>105628</dbid>
+    <displaynameid>606658</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\coustillier_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="BurgundianCoustillier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipCoustilliers3" type="Normal">
+    <dbid>105629</dbid>
+    <displaynameid>606659</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\coustillier_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="BurgundianCoustillier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipCouleuvriniers1" type="Normal">
+    <dbid>105630</dbid>
+    <displaynameid>606660</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\couleuvrinier_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="BurgundianCouleuvrinier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipCouleuvriniers2" type="Normal">
+    <dbid>105631</dbid>
+    <displaynameid>606661</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\couleuvrinier_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="BurgundianCouleuvrinier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipCouleuvriniers3" type="Normal">
+    <dbid>105632</dbid>
+    <displaynameid>606662</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\couleuvrinier_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="BurgundianCouleuvrinier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipCouleuvriniers4" type="Normal">
+    <dbid>105633</dbid>
+    <displaynameid>606663</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\couleuvrinier_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="BurgundianCouleuvrinier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipCouleuvriniers5" type="Normal">
+    <dbid>105634</dbid>
+    <displaynameid>606664</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\couleuvrinier_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="14.00" subtype="FreeHomeCityUnit" unittype="BurgundianCouleuvrinier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipGendarmes1" type="Normal">
+    <dbid>105635</dbid>
+    <displaynameid>606665</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\cavalry\cuirassier\cuirassier_icon_64x64.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="Cuirassier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipGendarmes3" type="Normal">
+    <dbid>105636</dbid>
+    <displaynameid>606666</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\cavalry\cuirassier\cuirassier_icon_64x64.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="Cuirassier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipGendarmes4" type="Normal">
+    <dbid>105637</dbid>
+    <displaynameid>606667</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\cavalry\cuirassier\cuirassier_icon_64x64.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="Cuirassier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipGendarmes5" type="Normal">
+    <dbid>105638</dbid>
+    <displaynameid>606668</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\cavalry\cuirassier\cuirassier_icon_64x64.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="Cuirassier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansShipGendarmesRepeat" type="Normal">
+    <dbid>105639</dbid>
+    <displaynameid>606669</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\infinite_cuirassier.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="Cuirassier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansBankingHouses" type="Normal">
+    <dbid>105640</dbid>
+    <displaynameid>606670</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansBankingHouses.png</icon>
+    <rollovertextid>606671</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardDynamicCountResource</flag>
+    <effects>      
+      <effect type="Data" amount="100.00" subtype="ResourceByUnitCount" unittype="House" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansDucalTreasury" type="Normal">
+    <dbid>105641</dbid>
+    <displaynameid>606672</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_team_chests_of_1000_coin\hc_team_chests_of_1000_coin.png</icon>
+    <rollovertextid>42162</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>TeamTech</flag>
+    <effects>      
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="CrateofCoinLarge" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansRichLowCountries" type="Normal">
+    <dbid>105642</dbid>
+    <displaynameid>606673</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansRichLowCountries.png</icon>
+    <rollovertextid>606674</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardDynamicCountResource</flag>
+    <effects>      
+      <effect type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="Data" amount="100.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansArmouries" type="Normal">
+    <dbid>105643</dbid>
+    <displaynameid>606675</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansArmouries.png</icon>
+    <rollovertextid>606676</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>      
+      <effect type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">Bayonet</target>
+      </effect>
+	  <effect type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">Bayonet</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">Rifling</target>
+      </effect>
+	  <effect type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">Rifling</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">GunnersQuadrant</target>
+      </effect>
+	  <effect type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">GunnersQuadrant</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">HeatedShot</target>
+      </effect>
+	  <effect type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">HeatedShot</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">InfantryBreastplate</target>
+      </effect>
+	  <effect type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">InfantryBreastplate</target>
+      </effect>
+	  <effect type="Data" amount="0.00" subtype="Cost" resource="Gold" relativity="Assign">
+        <target type="Tech">CavalryCuirass</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="Cost" resource="Food" relativity="Assign">
+        <target type="Tech">Caracole</target>
+      </effect>
+	  <effect type="Data" amount="0.00" subtype="Cost" resource="Wood" relativity="Assign">
+        <target type="Tech">Caracole</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">Pillage</target>
+      </effect>
+	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">Pillage</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">MilitaryDrummers</target>
+      </effect>
+	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">MilitaryDrummers</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">PaperCartridge</target>
+      </effect>
+	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">PaperCartridge</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">Flintlock</target>
+      </effect>
+	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">Flintlock</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">Trunion</target>
+      </effect>
+	  <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="Tech">Trunion</target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Food" relativity="BasePercent">
+        <target type="Tech">ProfessionalGunners</target>
+      </effect>
+	  <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="Tech">ProfessionalGunners</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansTradeFairsofBruges" type="Normal">
+    <dbid>105644</dbid>
+    <displaynameid>606677</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansTradeFairsofBruges.png</icon>
+    <rollovertextid>606678</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>      
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">TradeRouteUpgrade1</target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">TradeRouteUpgrade1</target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">TradeRouteUpgrade2</target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">TradeRouteUpgrade2</target>
+      </effect>
+	  <effect type="Data" amount="1.30" subtype="InventoryAmount" resource="Food" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractTradeFoodCrate</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="InventoryAmount" resource="Wood" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractTradeWoodCrate</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="InventoryAmount" resource="Gold" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractTradeCoinCrate</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="InventoryAmount" resource="XP" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractTradeCrate</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="InventoryAmount" resource="Influence" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractTradeCrate</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCBurgundiansWineTrade" type="Normal">
+    <dbid>105645</dbid>
+    <displaynameid>606679</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\BurgundiansWineTrade.png</icon>
+    <rollovertextid>47005</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.60" subtype="ResourceTrickleRate" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
   <tech name="ColonializePirates" type="Normal">
     <dbid>4000000</dbid>
     <status>UNOBTAINABLE</status>
@@ -85706,6 +87187,43 @@
       <effect type="TechStatus" status="active">Imperialize</effect>
     </effects>
   </tech>
+  <tech name="ColonializeBurgundians" type="Normal">
+    <dbid>4000112</dbid>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\post_game\time_line_age_2.png</icon>
+    <effects>
+      <effect type="TechStatus" status="active">Colonialize</effect>
+    </effects>
+  </tech>
+  <tech name="FortressizeBurgundians" type="Normal">
+    <dbid>4000113</dbid>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\post_game\time_line_age_3.png</icon>
+    <effects>
+      <effect type="TechStatus" status="active">Fortressize</effect>
+	  <effect type="Data" amount="2.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="IndustrializeBurgundians" type="Normal">
+    <dbid>4000114</dbid>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\post_game\time_line_age_4.png</icon>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="TechStatus" status="active">Industrialize</effect>
+    </effects>
+  </tech>
+  <tech name="ImperializeBurgundians" type="Normal">
+    <dbid>4000115</dbid>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\post_game\time_line_age_5.png</icon>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="TechStatus" status="active">Imperialize</effect>
+    </effects>
+  </tech>
   
   <!--TUPI GUARDIAN SHADOWTECHS TECHS-->
   
@@ -86506,8 +88024,41 @@
   </tech>
   <tech name="DEEuropeanStandardTechs">
     <effects>
-      <effect type="CommandRemove" command="FactoryTrade">
-        <target type="ProtoUnit">Factory</target>
+      <effect type="CommandRemove" tech="VeteranPikemen">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandRemove" tech="GuardPikemen">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandRemove" tech="ImperialPikemen">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandRemove" tech="VeteranCrossbowmen">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandRemove" tech="GuardCrossbowmen">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandRemove" tech="ImperialCrossbowmen">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandAdd" tech="VeteranPikemen" page="1" column="0">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandAdd" tech="GuardPikemen" page="1" column="0">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandAdd" tech="ImperialPikemen" page="1" column="0">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandAdd" tech="VeteranCrossbowmen" page="1" column="1">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandAdd" tech="GuardCrossbowmen" page="1" column="1">
+        <target type="ProtoUnit">Barracks</target>
+      </effect>
+      <effect type="CommandAdd" tech="ImperialCrossbowmen" page="1" column="1">
+        <target type="ProtoUnit">Barracks</target>
       </effect>
     </effects>
   </tech>
@@ -87509,6 +89060,16 @@
       </effect>
     </effects>
   </tech>  
+  <tech name="HCXPThoroughbreds">
+    <effects>
+      <effect mergeMode="add" type="Data" amount="0.85" subtype="Cost" resource="Food" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+      <effect mergeMode="add" type="Data" amount="0.85" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="ProtoUnit">BurgundianCoustillier</target>
+      </effect>
+    </effects>
+  </tech>
   <tech name="SeedDrill">
     <effects>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="CowboyRanch" relativity="BasePercent">

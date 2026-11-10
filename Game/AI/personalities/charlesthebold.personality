@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>606586</nameID>
+   <tooltipID>606587</tooltipID>
+   <forcedciv>burgundians</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_burgundians.png</icon>
+   <chatset>Napoleon</chatset>
+   <playerNames>
+      <nameID>606586<civ>burgundians</civ></nameID> 
+	</playerNames>
+</AI>

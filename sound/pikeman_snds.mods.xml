@@ -6,8 +6,8 @@
           <soundset name="FinnishHakkapeliittasSelect">
           </soundset>
         </choice>
-        <choice name="Danes">
-          <soundset name="DanishMilitaryAotWSelect">
+        <choice name="Burgundians">
+          <soundset name="FrenchPikemanSelect">
           </soundset>
         </choice>
       </civlogic>
@@ -38,14 +38,14 @@
             </choice>
           </targetlogic>
         </choice>
-        <choice name="Danes">
+        <choice name="Burgundians">
           <targetlogic>
             <choice name="default">
-              <soundset name="DanishMilitaryAotWAcknowledge">
+              <soundset name="FrenchPikemanAcknowledge">
               </soundset>
             </choice>
             <choice name="enemy">
-              <soundset name="DanishMilitaryAotWAttack">
+              <soundset name="FrenchPikemanAttack">
               </soundset>
             </choice>
           </targetlogic>

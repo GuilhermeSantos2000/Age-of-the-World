@@ -1,0 +1,4 @@
+<animfile>
+  <component>tree<assetreference type="GrannyModel"><file>terrain\trees\grape_vine\grape_vine_red</file></assetreference><decal><effecttype>default</effecttype><selectedtexture>shadows_selections\selection_circle_64x64</selectedtexture><width>4.00</width><height>4.00</height></decal></component>
+  <anim>Idle<component>tree</component></anim>
+</animfile>

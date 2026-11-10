@@ -1,44 +1,4 @@
 <politicianmods>
-  <wonderkhmerangkorwat2 wondername="WCAngkorWat2" techslot="0" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\angkorwat_portrait" destructiontech="wonderkhmerangkorwatDisable" portraitfilenamewpf="resources\art\buildings\wonders\angkorwat_portrait.png">
-  </wonderkhmerangkorwat2>
-  <wonderkhmerbakseichamkrong2 wondername="WCBakseiChamkrong2" techslot="1" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\bakseichamkrong_portrait" destructiontech="wonderkhmerbakseichamkrongDisable" portraitfilenamewpf="resources\art\buildings\wonders\bakseichamkrong_portrait.png">
-  </wonderkhmerbakseichamkrong2>
-  <wonderkhmervictorygate2 wondername="WCVictoryGates2" techslot="2" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\victorygates_portrait" destructiontech="wonderkhmervictorygateDisable" portraitfilenamewpf="resources\art\buildings\wonders\victorygates_portrait.png">
-  </wonderkhmervictorygate2>
-  <wonderkhmerloleitemple2 wondername="WCLoleiTemple2" techslot="3" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\loleitemple_portrait" destructiontech="wonderkhmerloleitempleDisable" portraitfilenamewpf="resources\art\buildings\wonders\loleitemple_portrait.png">
-  </wonderkhmerloleitemple2>
-  <wonderkhmerphnomyat2 wondername="WCPhnomYat2" techslot="4" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\phnomyat_portrait" destructiontech="wonderkhmerphnomyatDisable" portraitfilenamewpf="resources\art\buildings\wonders\phnomyat_portrait.png">
-  </wonderkhmerphnomyat2>
-  <wonderkhmerangkorwat3 wondername="WCAngkorWat3" techslot="0" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\angkorwat_portrait" destructiontech="wonderkhmerangkorwatDisable" portraitfilenamewpf="resources\art\buildings\wonders\angkorwat_portrait.png">
-  </wonderkhmerangkorwat3>
-  <wonderkhmerbakseichamkrong3 wondername="WCBakseiChamkrong3" techslot="1" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\bakseichamkrong_portrait" destructiontech="wonderkhmerbakseichamkrongDisable" portraitfilenamewpf="resources\art\buildings\wonders\bakseichamkrong_portrait.png">
-  </wonderkhmerbakseichamkrong3>
-  <wonderkhmervictorygate3 wondername="WCVictoryGates3" techslot="2" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\victorygates_portrait" destructiontech="wonderkhmervictorygateDisable" portraitfilenamewpf="resources\art\buildings\wonders\victorygates_portrait.png">
-  </wonderkhmervictorygate3>
-  <wonderkhmerloleitemple3 wondername="WCLoleiTemple3" techslot="3" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\loleitemple_portrait" destructiontech="wonderkhmerloleitempleDisable" portraitfilenamewpf="resources\art\buildings\wonders\loleitemple_portrait.png">
-  </wonderkhmerloleitemple3>
-  <wonderkhmerphnomyat3 wondername="WCPhnomYat3" techslot="4" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\phnomyat_portrait" destructiontech="wonderkhmerphnomyatDisable" portraitfilenamewpf="resources\art\buildings\wonders\phnomyat_portrait.png">
-  </wonderkhmerphnomyat3>
-  <wonderkhmerangkorwat4 wondername="WCAngkorWat4" techslot="0" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\angkorwat_portrait" destructiontech="wonderkhmerangkorwatDisable" portraitfilenamewpf="resources\art\buildings\wonders\angkorwat_portrait.png">
-  </wonderkhmerangkorwat4>
-  <wonderkhmerbakseichamkrong4 wondername="WCBakseiChamkrong4" techslot="1" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\bakseichamkrong_portrait" destructiontech="wonderkhmerbakseichamkrongDisable" portraitfilenamewpf="resources\art\buildings\wonders\bakseichamkrong_portrait.png">
-  </wonderkhmerbakseichamkrong4>
-  <wonderkhmervictorygate4 wondername="WCVictoryGates4" techslot="2" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\victorygates_portrait" destructiontech="wonderkhmervictorygateDisable" portraitfilenamewpf="resources\art\buildings\wonders\victorygates_portrait.png">
-  </wonderkhmervictorygate4>
-  <wonderkhmerloleitemple4 wondername="WCLoleiTemple4" techslot="3" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\loleitemple_portrait" destructiontech="wonderkhmerloleitempleDisable" portraitfilenamewpf="resources\art\buildings\wonders\loleitemple_portrait.png">
-  </wonderkhmerloleitemple4>
-  <wonderkhmerphnomyat4 wondername="WCPhnomYat4" techslot="4" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\phnomyat_portrait" destructiontech="wonderkhmerphnomyatDisable" portraitfilenamewpf="resources\art\buildings\wonders\phnomyat_portrait.png">
-  </wonderkhmerphnomyat4>
-  <wonderkhmerangkorwat5 wondername="WCAngkorWat5" techslot="0" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\angkorwat_portrait" destructiontech="wonderkhmerangkorwatDisable" portraitfilenamewpf="resources\art\buildings\wonders\angkorwat_portrait.png">
-  </wonderkhmerangkorwat5>
-  <wonderkhmerbakseichamkrong5 wondername="WCBakseiChamkrong5" techslot="1" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\bakseichamkrong_portrait" destructiontech="wonderkhmerbakseichamkrongDisable" portraitfilenamewpf="resources\art\buildings\wonders\bakseichamkrong_portrait.png">
-  </wonderkhmerbakseichamkrong5>
-  <wonderkhmervictorygate5 wondername="WCVictoryGates5" techslot="2" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\victorygates_portrait" destructiontech="wonderkhmervictorygateDisable" portraitfilenamewpf="resources\art\buildings\wonders\victorygates_portrait.png">
-  </wonderkhmervictorygate5>
-  <wonderkhmerloleitemple5 wondername="WCLoleiTemple5" techslot="3" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\loleitemple_portrait" destructiontech="wonderkhmerloleitempleDisable" portraitfilenamewpf="resources\art\buildings\wonders\loleitemple_portrait.png">
-  </wonderkhmerloleitemple5>
-  <wonderkhmerphnomyat5 wondername="WCPhnomYat5" techslot="4" nativeciv="Khmers" portraitfilename="resources\art\buildings\wonders\phnomyat_portrait" destructiontech="wonderkhmerphnomyatDisable" portraitfilenamewpf="resources\art\buildings\wonders\phnomyat_portrait.png">
-  </wonderkhmerphnomyat5>
   <tribalinuitchief2 portraitfilename="ui\ingame\politicians\politician_inuit_elder" nativeciv="Inuit" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_elder.png">
   </tribalinuitchief2>
   <tribalinuitchief3 portraitfilename="ui\ingame\politicians\politician_inuit_elder" nativeciv="Inuit" techslot="3" portraitfilenamewpf="resources/images/icons/politicians/politician_inuit_elder.png">
@@ -993,4 +953,6 @@
   </politicianmarksmanromanian>
   <politicianwarministerromanian portraitfilename="ui\ingame\politicians\politician_war_minister" portraitfilenamewpf="resources/images/icons/politicians/politician_war_minister.png">
   </politicianwarministerromanian>
+  <politicianmarksmanburgundians portraitfilename="ui\ingame\politicians\politician_marksman" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman.png">
+  </politicianmarksmanburgundians>
 </politicianmods>

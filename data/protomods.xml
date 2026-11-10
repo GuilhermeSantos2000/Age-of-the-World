@@ -21,6 +21,9 @@
     <tech row="0" page="1" column="4">TradingCenter</tech>
     <tech row="0" page="1" column="2">TupiHCBlockadeNative</tech>
     <tech row="0" page="1" column="2">TupiSpiesNative</tech>
+    <tech row="0" page="2" column="0">BurgundianFlemishMovement</tech>
+    <tech row="0" page="2" column="0">BurgundianFlemishUprising</tech>
+    <tech row="0" page="2" column="0">BurgundianFlemishRevolt</tech>
 	<tech row="0" page="2" column="0">BigCaribsScoutingParty</tech>
 	<tech row="0" page="2" column="0">BigCaribsRaidingParty</tech>
 	<tech row="0" page="2" column="0">BigCaribsWarParty</tech>
@@ -417,7 +420,8 @@
     <tech row="0" page="1" column="0">PoliticianFrontierCaptainRomanian</tech>
     <tech row="0" page="1" column="0">PoliticianImpalerRomanian</tech>
     <tech row="0" page="1" column="0">PoliticianMarksmanRomanian</tech>
-    <tech row="0" page="1" column="0">politicianwarministerromanian</tech>
+    <tech row="0" page="1" column="0">PoliticianWarMinisterRomanian</tech>
+    <tech row="0" page="1" column="0">PoliticianMarksmanBurgundians</tech>
 	<contain>ZuluMatriarch</contain>
     <protoaction>
       <name>RangedAttackStJohn</name>
@@ -2138,6 +2142,13 @@
     <tech row="0" page="2" column="0">BigPlantationMayan</tech>
     <tech row="0" page="2" column="0">BigPlantationCherokee</tech>
     <flag>ShowAreaHealRate</flag>
+    <flag>BuildingShowTactics</flag>
+    <flag>ShowUnitResourceActionRates</flag>
+	<protoaction>
+      <name>AutoGatherFoodChardonnayVines</name>
+      <type>AutoGather</type>
+      <rate type="Food">0.001000</rate>
+    </protoaction>
 </unit>
 <unit name="Mill">
 	<tech row="0" page="1" column="0">JesuitLargeScaleAgriculture</tech>
@@ -2412,9 +2423,12 @@
 	<train row="0" page="0" column="4">FinnishWhiteGuard</train>
     <train row="0" page="0" column="4">BohemianHandgunner</train>
     <train row="0" page="0" column="5">DanishRoyalLivgarde</train>
+    <train row="0" page="0" column="5">BurgundianCouleuvrinier</train>
 	<train row="0" page="0" column="5">Knight</train>
 	<train row="0" page="0" column="5">FinnishHakkapel</train>
     <train row="0" page="0" column="5">OssusLancer</train>
+    <train row="0" page="0" column="5">RomanianBoyar</train>
+    <train row="0" page="0" column="5">BurgundianCoustillier</train>
 	<train row="0" page="0" column="6">Cranequinier</train>
     <train row="0" page="0" column="6">OssusMountedBoneguard</train>
 	<train row="0" page="0" column="6">Jyllaender</train>
@@ -2456,8 +2470,11 @@
     <train row="0" page="0" column="4">BohemianHandgunner</train>
     <train row="0" page="0" column="5">deRanger</train>
     <train row="0" page="0" column="5">DanishRoyalLivgarde</train>
+    <train row="0" page="0" column="5">BurgundianCouleuvrinier</train>
     <tech row="0" page="1" column="0">GuardFinnishPikeman</tech>
     <tech row="0" page="1" column="0">ImperialFinnishPikeman</tech>
+    <tech row="0" page="1" column="0">RGOrdonnancePikeman</tech>
+    <tech row="0" page="1" column="0">ImperialOrdonnancePikeman</tech>
     <tech row="0" page="1" column="0">VeteranClansman</tech>
     <tech row="0" page="1" column="0">RGCovenanters</tech>
     <tech row="0" page="1" column="0">ImperialCovenanters</tech>
@@ -2472,6 +2489,8 @@
     <tech row="0" page="1" column="1">ImperialKern</tech>
     <tech row="0" page="1" column="1">RGCiohodari</tech>
     <tech row="0" page="1" column="1">ImperialCiohodari</tech>
+    <tech row="0" page="1" column="1">RGArbaletriers</tech>
+    <tech row="0" page="1" column="1">ImperialArbaletriers</tech>
     <tech row="0" page="1" column="2">VeteranIngenior</tech>
 	<tech row="0" page="1" column="2">RGShcleswigIngeniors</tech>
     <tech row="0" page="1" column="2">ImperialShcleswigIngenior</tech>
@@ -2531,12 +2550,15 @@
     <tech row="0" page="1" column="5">DEGuardRangersShadow</tech>
     <tech row="0" page="1" column="5">DEImperialRangersShadow</tech>
     <tech row="0" page="1" column="5">ImperialRoyalLivgarde</tech>
+    <tech row="0" page="1" column="5">GuardCouleuvrinier</tech>
+    <tech row="0" page="1" column="5">ImperialCouleuvrinier</tech>
     <tech row="0" page="1" column="6">ImperialCounterJaeger</tech>
 </unit>
 <unit name="Stable">
 	<train row="0" page="0" column="0">FinnishHakkapel</train>
 	<train row="0" page="0" column="0">Knight</train>
 	<train row="0" page="0" column="0">RomanianBoyar</train>
+	<train row="0" page="0" column="0">BurgundianCoustillier</train>
 	<train row="0" page="0" column="1">CavalryArcher</train>
 	<train row="0" page="0" column="1">Cranequinier</train>
 	<train row="0" page="0" column="1">Jyllaender</train>
@@ -2560,6 +2582,9 @@
 	<tech row="0" page="1" column="0">VeteranBoyar</tech>
     <tech row="0" page="1" column="0">GuardBoyar</tech>
     <tech row="0" page="1" column="0">ImperialBoyar</tech>
+	<tech row="0" page="1" column="0">VeteranCoustillier</tech>
+    <tech row="0" page="1" column="0">GuardCoustillier</tech>
+    <tech row="0" page="1" column="0">ImperialCoustillier</tech>
     <tech row="0" page="1" column="1">GuardFinnishRider</tech>
     <tech row="0" page="1" column="1">ImperialFinnishRider</tech>
     <tech row="0" page="1" column="1">VeteranCranequinier</tech>
@@ -2571,6 +2596,8 @@
     <tech row="0" page="1" column="1">ImperialReiver</tech>
     <tech row="0" page="1" column="1">RGWallachianArchers</tech>
     <tech row="0" page="1" column="1">ImperialWallachianArchers</tech>
+    <tech row="0" page="1" column="1">RGOrdonnanceGendarme</tech>
+    <tech row="0" page="1" column="1">ImperialOrdonnanceGendarme</tech>
     <tech row="0" page="1" column="2">RGBohemianDragoons</tech>
     <tech row="0" page="1" column="2">ImperialRGBohemianDragoons</tech>
     <tech row="0" page="1" column="2">GuardJyllaender</tech>
@@ -2607,6 +2634,8 @@
     <tech row="0" page="1" column="0">VeteranMuleArtillery</tech>
     <tech row="0" page="1" column="0">RGBronzeCannons</tech>
     <tech row="0" page="1" column="0">ImperialBronzeCannons</tech>
+    <tech row="0" page="1" column="0">RGBombardiers</tech>
+    <tech row="0" page="1" column="0">ImperialBombardiers</tech>
     <tech row="0" page="1" column="5">GuardOssusFixedGun</tech>
     <tech row="0" page="1" column="5">ImperialOssusFixedGun</tech>
     <tech row="0" page="1" column="5">RGCappedRams</tech>
@@ -2822,6 +2851,44 @@
       <name>Gather</name>
       <rate type="CommunityPlaza">0.100000</rate>
 	  <rate type="PolynesianCeremonialSite">0.100000</rate>
+    </protoaction>
+  </unit>
+  <unit name="Minuteman">
+    <protoaction>
+      <name>MeleeHandAttackFlemish</name>
+      <damage>23.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+      <damagebonus type="AbstractSiegeTrooper">2.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.50000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>CoverBuildingAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>CoverHandAttack</name>
+      <damage>12.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+      <damagebonus type="AbstractSiegeTrooper">2.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.50000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttackFlemish</name>
+      <damage>23.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">1.500000</damagebonus>
+      <damagebonus type="AbstractSiegeTrooper">2.000000</damagebonus>
+      <damagebonus type="AbstractVillager">0.50000</damagebonus>
     </protoaction>
   </unit>
   <unit mergeMode='replace' id="1710" name="CommunityPlaza">
@@ -27625,7 +27692,7 @@
     <obstructionradiusz>0.4900</obstructionradiusz>
     <maxvelocity>0.0000</maxvelocity>
     <movementtype>land</movementtype>
-    <animfile>terrain\trees\grape_vine\grape_vine.xml</animfile>
+    <animfile>terrain\trees\grape_vine\grape_vine_red.xml</animfile>
     <impacttype>Wood</impacttype>
     <icon>resources\art\terrain\trees\berrybush_icon_64.png</icon>
     <portraiticon>resources\art\terrain\grapevine_portrait.png</portraiticon>
@@ -29365,10 +29432,10 @@
       <damageflags>GAIAEnemy</damageflags>
     </protoaction>
   </unit>
-  <unit id="6372" name="Vineyard">
+  <unit id="6372" name="PortugueseLagarIcon">
     <dbid>10372</dbid>
-    <icon>resources\art\buildings\vineyard_icon.png</icon>
-    <portraiticon>resources\art\buildings\vineyard_portrait.png</portraiticon>
+    <icon>resources\art\buildings\lagar_icon.png</icon>
+    <portraiticon>resources\art\buildings\lagar_portrait.png</portraiticon>
   </unit>
   <unit id="6373" name="Pirogue">
     <dbid>10373</dbid>
@@ -69476,5 +69543,387 @@
       <type>Heal</type>
       <rate type="LogicalTypeHealed">4.000000</rate>
     </protoaction>
+  </unit>
+  <unit id="6842" name="FlemishMilitiaIcon">
+    <dbid>10842</dbid>
+    <icon>resources\art\units\flemishmilitia_icon.png</icon>
+    <portraiticon>resources\art\units\flemishmilitia_portrait.png</portraiticon>
+  </unit>
+  <unit id="6843" name="BurgundianCoustillier">
+    <dbid>10843</dbid>
+    <displaynameid>606598</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.7900</obstructionradiusx>
+    <obstructionradiusz>0.7900</obstructionradiusz>
+    <formationcategory>Mobile</formationcategory>
+    <maxvelocity>7.2500</maxvelocity>
+    <maxrunvelocity>9.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\cavalry\coustillier\coustillier_horse.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>cav</physicsinfo>
+    <icon>resources\art\units\coustillier_icon.png</icon>
+    <portraiticon>resources\art\units\coustillier_portrait.png</portraiticon>
+    <rollovertextid>606599</rollovertextid>
+    <shortrollovertextid>25651</shortrollovertextid>
+    <initialhitpoints>260.0000</initialhitpoints>
+    <maxhitpoints>260.0000</maxhitpoints>
+    <los>15.0000</los>
+    <unitaitype>HandCombative</unitaitype>
+    <trainpoints>40.0000</trainpoints>
+    <bounty>16.0000</bounty>
+    <buildbounty>16.0000</buildbounty>
+    <cost resourcetype="Food">100.0000</cost>
+    <cost resourcetype="Gold">60.0000</cost>
+    <allowedage>1</allowedage>
+    <armor type="Ranged" value="0.2000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractHandCavalry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>AbstractHeavyCavalry</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>AbstractCavalry</unittype>
+    <flag>ConstrainOrientation</flag>
+    <flag>OrientUnitWithGround</flag>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="10" column="7">Delete</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>handCavalry.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>15.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>18.000000</damage>
+      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+    </protoaction>
+    <protoaction>
+      <name>GuardianAttack</name>
+      <damage>18.000000</damage>
+      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>18.000000</damage>
+      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+    </protoaction>
+    <protoaction>
+      <name>TrampleHandAttack</name>
+      <damage>12.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>2.000000</rof>
+      <damagecap>60.000000</damagecap>
+      <damagebonus type="AbstractArtillery">1.500000</damagebonus>
+      <damagearea>3.000000</damagearea>
+      <damageflags>Enemy</damageflags>
+    </protoaction>
+  </unit>
+  <unit id="6844" name="BurgundianCouleuvrinier">
+    <dbid>10844</dbid>
+    <displaynameid>606622</displaynameid>
+    <populationcount>1</populationcount>
+    <obstructionradiusx>0.4900</obstructionradiusx>
+    <obstructionradiusz>0.4900</obstructionradiusz>
+    <formationcategory>Ranged</formationcategory>
+    <maxvelocity>4.0000</maxvelocity>
+    <maxrunvelocity>6.0000</maxrunvelocity>
+    <movementtype>land</movementtype>
+    <turnrate>18.0000</turnrate>
+    <animfile>units\infantry_ranged\couleuvrinier\couleuvrinier.xml</animfile>
+    <impacttype>Flesh</impacttype>
+    <physicsinfo>dude</physicsinfo>
+    <icon>resources\art\units\couleuvrinier_icon.png</icon>
+    <portraiticon>resources\art\units\couleuvrinier_portrait.png</portraiticon>
+    <rollovertextid>606623</rollovertextid>
+    <shortrollovertextid>25712</shortrollovertextid>
+    <initialhitpoints>135.0000</initialhitpoints>
+    <maxhitpoints>135.0000</maxhitpoints>
+    <los>24.0000</los>
+    <projectileprotounit>InvisibleProjectile</projectileprotounit>
+    <autoattackrange>16.0000</autoattackrange>
+    <unitaitype>RangedCombative</unitaitype>
+    <trainpoints>33.0000</trainpoints>
+    <bounty>14.0000</bounty>
+    <buildbounty>14.0000</buildbounty>
+    <cost resourcetype="Food">60.0000</cost>
+    <cost resourcetype="Gold">75.0000</cost>
+    <carrycapacity resourcetype="Food">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Wood">1.0000</carrycapacity>
+    <carrycapacity resourcetype="Gold">1.0000</carrycapacity>
+    <allowedage>2</allowedage>
+    <armor type="Ranged" value="0.3000">
+    </armor>
+    <unittype>LogicalTypeHealed</unittype>
+    <unittype>LogicalTypeValidSharpshoot</unittype>
+    <unittype>LogicalTypeNeededForVictory</unittype>
+    <unittype>LogicalTypeHandUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeLandMilitary</unittype>
+    <unittype>LogicalTypeScout</unittype>
+    <unittype>LogicalTypeValidSPCUnitsDeadCondition</unittype>
+    <unittype>LogicalTypeGarrisonInShips</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAutoAttackNoVillagers</unittype>
+    <unittype>LogicalTypeVillagersAttack</unittype>
+    <unittype>LogicalTypeHandUnitsAttack</unittype>
+    <unittype>LogicalTypeRangedUnitsAttack</unittype>
+    <unittype>LogicalTypeMinimapFilterMilitary</unittype>
+    <unittype>ConvertsHerds</unittype>
+    <unittype>AbstractRangedInfantry</unittype>
+    <unittype>LogicalTypeInfantryVolleyTactic</unittype>
+    <unittype>AbstractCavalryInfantry</unittype>
+    <unittype>CountsTowardMilitaryScore</unittype>
+    <unittype>HasBountyValue</unittype>
+    <unittype>Ranged</unittype>
+    <unittype>AbstractGunpowderTrooper</unittype>
+    <unittype>Unit</unittype>
+    <unittype>UnitClass</unittype>
+    <unittype>Military</unittype>
+    <unittype>AbstractInfantry</unittype>
+    <unittype>AbstractRifleman</unittype>
+    <unittype>AbstractSkirmisher</unittype>
+    <flag>CollidesWithProjectiles</flag>
+    <flag>ApplyHandicapTraining</flag>
+    <flag>CorpseDecays</flag>
+    <flag>ShowGarrisonButton</flag>
+    <flag>DontRotateObstruction</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>Tracked</flag>
+    <flag>GatherFromTrees</flag>
+    <command page="10" column="7">Delete</command>
+    <command page="10" column="1">Stop</command>
+    <command page="10" column="0">Garrison</command>
+    <command page="11" column="0">Abilities</command>
+    <tactics>rifleman.tactics</tactics>
+    <protoaction>
+      <name>BuildingAttack</name>
+      <damage>12.000000</damage>
+      <damagetype>Siege</damagetype>
+      <rof>3.000000</rof>
+    </protoaction>
+    <protoaction>
+      <name>DefendHandAttack</name>
+      <damage>6.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>DefendRangedAttack</name>
+      <damage>22.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>4.000000</rof>
+      <damagearea>1.000000</damagearea>
+      <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.500000</damagebonus>
+      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">0.600000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>MeleeHandAttack</name>
+      <damage>6.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
+      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerHandAttack</name>
+      <damage>6.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
+      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>StaggerRangedAttack</name>
+      <damage>22.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>4.000000</rof>
+      <damagearea>1.000000</damagearea>
+      <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.500000</damagebonus>
+      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">0.600000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyHandAttack</name>
+      <damage>6.000000</damage>
+      <damagetype>Hand</damagetype>
+      <rof>1.500000</rof>
+      <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">2.000000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractCavalry">0.750000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">0.750000</damagebonus>
+    </protoaction>
+    <protoaction>
+      <name>VolleyRangedAttack</name>
+      <damage>22.000000</damage>
+      <damagetype>Ranged</damagetype>
+      <minrange>2.000000</minrange>
+      <maxrange>20.000000</maxrange>
+      <rof>4.000000</rof>
+      <damagearea>1.000000</damagearea>
+      <damagebonus type="AbstractHeavyInfantry">2.000000</damagebonus>
+      <damagebonus type="AbstractLightCavalry">2.500000</damagebonus>
+      <damagebonus type="AbstractRangedShockInfantry">2.500000</damagebonus>
+      <damagebonus type="AbstractCavalry">0.600000</damagebonus>
+      <damagebonus type="AbstractLightInfantry">0.600000</damagebonus>
+    </protoaction>
+  </unit>
+  <unit id="6845" name="BurgundianChardonnayVine">
+    <dbid>10845</dbid>
+    <displaynameid>606628</displaynameid>
+    <obstructionradiusx>1.5000</obstructionradiusx>
+    <obstructionradiusz>1.5000</obstructionradiusz>
+    <maxvelocity>0.0000</maxvelocity>
+    <movementtype>land</movementtype>
+    <animfile>terrain\trees\grape_vine\grape_vine_white.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <icon>resources\art\terrain\chardonnayvine_icon.png</icon>
+    <portraiticon>resources\art\terrain\chardonnayvine_portrait.png</portraiticon>
+    <selectionpriority>15</selectionpriority>
+    <rollovertextid>606629</rollovertextid>
+    <shortrollovertextid>30219</shortrollovertextid>
+    <initialresource resourcetype="Gold">300.0000</initialresource>
+    <resourcesubtype>forage</resourcesubtype>
+    <gathererlimit>8</gathererlimit>
+    <buildingworkrate>1.0000</buildingworkrate>
+    <scalingaurascale>1.8</scalingaurascale>
+    <decay delay="0.0000" duration="1.0000">
+    </decay>
+    <buildlimit>10</buildlimit>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeVillagersRespondToAttack</unittype>
+    <unittype>Resource</unittype>
+    <unittype>Nature</unittype>
+    <unittype>Gold</unittype>
+    <unittype>AbstractFruit</unittype>
+    <unittype>AbstractBerryBush</unittype>
+    <flag>NoHPBar</flag>
+    <flag>StartsAtFullEfficiency</flag>
+    <flag>Immoveable</flag>
+    <flag>NoBloodOnDeath</flag>
+    <flag>ObscuresUnits</flag>
+    <flag>NoIdleActions</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>Doppled</flag>
+    <flag>SelectWithObstruction</flag>
+    <flag>PaintTextureWhenPlacing</flag>
+    <flag>FlattenGround</flag>
+    <flag>NotDeleteable</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>DieAtZeroResources</flag>
+    <flag>Invulnerable</flag>
+    <flag>DoNotValidateResourceInventory</flag>
+    <flag>Tracked</flag>
+    <flag>NonSolid</flag>
+    <tactics>chardonnayvine.tactics</tactics>
+  </unit>
+  <unit id="6846" name="BurgundianPinotNoirVine">
+    <dbid>10846</dbid>
+    <displaynameid>606630</displaynameid>
+    <obstructionradiusx>1.5000</obstructionradiusx>
+    <obstructionradiusz>1.5000</obstructionradiusz>
+    <maxvelocity>0.0000</maxvelocity>
+    <movementtype>land</movementtype>
+    <animfile>terrain\trees\grape_vine\grape_vine_red.xml</animfile>
+    <impacttype>Wood</impacttype>
+    <icon>resources\art\terrain\pinotnoirvine_icon.png</icon>
+    <portraiticon>resources\art\terrain\pinotnoirvine_portrait.png</portraiticon>
+    <selectionpriority>15</selectionpriority>
+    <rollovertextid>606631</rollovertextid>
+    <shortrollovertextid>30219</shortrollovertextid>
+    <initialresource resourcetype="Gold">300.0000</initialresource>
+    <resourcesubtype>forage</resourcesubtype>
+    <gathererlimit>8</gathererlimit>
+    <buildingworkrate>1.0000</buildingworkrate>
+    <scalingaurascale>1.8</scalingaurascale>
+    <decay delay="0.0000" duration="1.0000">
+    </decay>
+    <buildlimit>10</buildlimit>
+    <unittype>LogicalTypeMinimapFilterEconomic</unittype>
+    <unittype>LogicalTypeVillagersRespondToAttack</unittype>
+    <unittype>Resource</unittype>
+    <unittype>Nature</unittype>
+    <unittype>Gold</unittype>
+    <unittype>AbstractFruit</unittype>
+    <unittype>AbstractBerryBush</unittype>
+    <flag>NoHPBar</flag>
+    <flag>StartsAtFullEfficiency</flag>
+    <flag>Immoveable</flag>
+    <flag>NoBloodOnDeath</flag>
+    <flag>ObscuresUnits</flag>
+    <flag>NoIdleActions</flag>
+    <flag>NonAutoFormedUnit</flag>
+    <flag>Doppled</flag>
+    <flag>SelectWithObstruction</flag>
+    <flag>PaintTextureWhenPlacing</flag>
+    <flag>FlattenGround</flag>
+    <flag>NotDeleteable</flag>
+    <flag>ObscuredByUnits</flag>
+    <flag>DieAtZeroResources</flag>
+    <flag>Invulnerable</flag>
+    <flag>DoNotValidateResourceInventory</flag>
+    <flag>Tracked</flag>
+    <flag>NonSolid</flag>
+  </unit>
+  <unit id="6847" name="BurgundianVineyardIcon">
+    <dbid>10847</dbid>
+    <icon>resources\art\buildings\vineyard_icon.png</icon>
+    <portraiticon>resources\art\buildings\vineyard_portrait.png</portraiticon>
   </unit>
 </protomods>

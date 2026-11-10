@@ -947,4 +947,24 @@
     <transformselected>
     </transformselected>
   </protounitcommand>
+  <protounitcommand>
+    <name>VineyardChardonnay</name>
+    <icon>resources\images\icons\command\VineyardChardonnay.png</icon>
+    <activeicon>resources\images\icons\command\VineyardChardonnay_On.png</activeicon>
+    <disabledicon>resources\images\icons\command\VineyardChardonnay.png</disabledicon>
+    <displaytextid>606637</displaytextid>
+    <rollovertextid>606638</rollovertextid>
+    <activerollovertextid>606639</activerollovertextid>
+    <command>unitSetTactic("Chardonnay")</command>
+  </protounitcommand>
+  <protounitcommand>
+    <name>VineyardPinotNoir</name>
+    <icon>resources\images\icons\command\VineyardPinotNoir.png</icon>
+    <activeicon>resources\images\icons\command\VineyardPinotNoir_On.png</activeicon>
+    <disabledicon>resources\images\icons\command\VineyardPinotNoir.png</disabledicon>
+    <displaytextid>606634</displaytextid>
+    <rollovertextid>606635</rollovertextid>
+    <activerollovertextid>606636</activerollovertextid>
+    <command>unitSetTactic("PinotNoir")</command>
+  </protounitcommand>
 </protounitcommandmods>

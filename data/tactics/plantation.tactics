@@ -53,7 +53,7 @@
     <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
   </action>
   <action>
-    <name stringid="112252">VineyardHeal</name>
+    <name stringid="112252">LagarHeal</name>
     <type>AutoRangedModify</type>
     <maxrange>20</maxrange>
     <active>0</active>
@@ -67,7 +67,7 @@
     <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
   </action>
   <action>
-    <name stringid="68994">VineyardReduceDamageEnemyMilitary</name>
+    <name stringid="68994">LagarReduceDamageEnemyMilitary</name>
     <type>AutoRangedModify</type>
     <targetenemy>1</targetenemy>
     <active>0</active>
@@ -81,5 +81,59 @@
     <modelattachment>effects\ypack_auras\frightpower.xml</modelattachment>
     <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
   </action>
-  <tactic>Normal<action>SpawnSkullKnight</action><action>SpawnCrateGold</action><action>AutoGatherGold</action><action>deSpawnSettlerWagon</action><action>deSpawnStateMilitia</action><action>FarmSlowEnemyMilitary</action><action>VineyardHeal</action><action>VineyardReduceDamageEnemyMilitary</action></tactic>
+  <action>
+    <name stringid="605158">MaintainChardonnayVines</name>
+    <type>Maintain</type>
+    <active>0</active>
+    <rate type="BurgundianChardonnayVine">1.0</rate>
+    <maintaintrainpoints>100.0000</maintaintrainpoints>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="605158">MaintainPinotNoirVines</name>
+    <type>Maintain</type>
+    <active>0</active>
+    <rate type="BurgundianPinotNoirVine">1.0</rate>
+    <maintaintrainpoints>100.0000</maintaintrainpoints>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherChardonnayVines</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>BurgundianChardonnayVine</modifyabstracttype>
+    <includegaia>1</includegaia>
+    <active>0</active>
+    <maxrange>6.1</maxrange>
+    <persistent>1</persistent>
+    <donotignoredead>1</donotignoredead>
+    <modifytype>UnitResource</modifytype>
+    <modifyamount>0.5</modifyamount>
+    <modifytargetlimit>3</modifytargetlimit>
+    <modelattachment>effects\ypack_auras\torpgatherpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="91720">AreaGatherPinotNoirVines</name>
+    <type>AutoRangedModify</type>
+    <modifyabstracttype>BurgundianPinotNoirVine</modifyabstracttype>
+    <includegaia>1</includegaia>
+    <active>0</active>
+    <maxrange>6.1</maxrange>
+    <persistent>1</persistent>
+    <donotignoredead>1</donotignoredead>
+    <modifytype>UnitResource</modifytype>
+    <modifyamount>0.85</modifyamount>
+    <modifytargetlimit>3</modifytargetlimit>
+    <modelattachment>effects\ypack_auras\torpgatherpower.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="43019">AutoGatherFoodChardonnayVines</name>
+    <type>AutoGather</type>
+    <active>0</active>
+    <persistent>1</persistent>
+  </action>
+  <tactic>Normal<action>SpawnSkullKnight</action><action>SpawnCrateGold</action><action>AutoGatherGold</action><action>deSpawnSettlerWagon</action><action>deSpawnStateMilitia</action><action>FarmSlowEnemyMilitary</action><action>LagarHeal</action><action>LagarReduceDamageEnemyMilitary</action></tactic>
+  <tactic>Chardonnay<action>MaintainChardonnayVines</action><action>AreaGatherChardonnayVines</action><action>AreaGatherPinotNoirVines</action><action>AutoGatherFoodChardonnayVines</action><action>SpawnSkullKnight</action><action>SpawnCrateGold</action><action>AutoGatherGold</action><action>deSpawnSettlerWagon</action><action>deSpawnStateMilitia</action><action>FarmSlowEnemyMilitary</action><transition><tactic>PinotNoir</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleWhite</idleanim></tactic>
+  <tactic>PinotNoir<action>MaintainPinotNoirVines</action><action>AreaGatherChardonnayVines</action><action>AreaGatherPinotNoirVines</action><action>AutoGatherFoodChardonnayVines</action><action>SpawnSkullKnight</action><action>SpawnCrateGold</action><action>AutoGatherGold</action><action>deSpawnSettlerWagon</action><action>deSpawnStateMilitia</action><action>FarmSlowEnemyMilitary</action><transition><tactic>Chardonnay</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleRed</idleanim></tactic>
 </tactics>

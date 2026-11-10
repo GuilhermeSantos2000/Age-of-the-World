@@ -1,0 +1,18 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\cuirassier\textures\ordonnance_gendarme_horse_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\cuirassier\textures\ordonnance_gendarme_horse_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\elmeti\textures\elmeti_horse_mata_masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\elmeti\textures\elmeti_horse_mata_details">
+      </texture>
+      <float name="AO Intensity" override="0.0000">
+      </float>
+    </parameters>
+  </submaterial>
+</material>

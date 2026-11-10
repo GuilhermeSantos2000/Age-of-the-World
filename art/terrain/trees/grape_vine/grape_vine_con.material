@@ -1,0 +1,14 @@
+<material>
+  <submaterial name="matc">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\trees\grape_vine\textures\grapevine_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="terrain\trees\grape_vine\textures\grapevine_matc_Normals">
+      </texture>
+      <texture name="Masks" override="terrain\trees\grape_vine\textures\grapevine_matc_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>
