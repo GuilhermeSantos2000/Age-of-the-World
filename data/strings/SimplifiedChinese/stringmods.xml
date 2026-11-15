@@ -13,6 +13,7 @@
     <string _locid="104878">学习美洲绳索技术，征战划艇、特拉洛克划艇、钦查桴筏、皮拉瓦艇和棕榈席划艇生命值增强。</string>
     <string _locid="104880">征战划艇、特拉洛克划艇、钦查桴筏、皮拉瓦艇和棕榈席划艇伤害力和生命值增强。</string>
     <string _locid="23402">牲畜在牲畜建筑增肥变快。</string>
+    <string _locid="130744">木板教堂生命值和经验值产出效率提升。获得【三角测量】能力，可以短暂地显露其他玩家船舶和家乡城市集结点的位置。</string>
 	
 	<string _locid="103122">可以在大学或奥贾市集获得富拉尼人特有改良。</string>
 	<string _locid="103193">可以在大学或奥贾市集获得原住民约鲁巴人改良。</string>
@@ -116,7 +117,7 @@
     <string _locid="62430" symbol="cStringCivRolloverChinese">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;亚洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n人口可达 220。在武备学堂训练旗军。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n火绳枪兵、长刀兵、诸葛弩兵、弟子、火船、喷火器、飞鸦、福船、便携臼炮、鞭棍兵、怯薛宿卫、流星锤兵、长枪步卒、少林高僧、草原骑手、兵船\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n武备学堂是兵营的马厩的结合体。村庄支持 20 人口并且可以增肥牲畜。\n&lt;color=1.0, 1.0, 0.0&gt;奇观：&lt;/color&gt;\n学宫、琉璃宝塔、颐和园、天坛、白塔\n\n大清帝国是世界历史上的第五大帝国，以“旗”管理包含满、汉和蒙人的军队。</string>
     <string _locid="26063" symbol="cStringCivRolloverDutch">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n训练特有村民商人——消耗钱币而非食物而且训练数量上限较低，但收集钱币快 15%。游戏开始时拥有 1 特使。\n&lt;color=1.0, 1.0, 0.0&gt;御前卫队单位：&lt;/color&gt;\n长戟兵（城卫）、勒伊特骑兵（卡宾枪手）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n商人、特使、勒伊特骑兵、弗勒伊特船\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n可以建造银行从而自动产生钱币。\n\n尼德兰人（Dutch）在 18 世纪取代西班牙人（Spanish）成为最富有的国家，他们大力提倡管控南北美洲殖民地产出的资源与利益。</string>
     <string _locid="101001" symbol="cStringCivRolloverEthiopian">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每次升级时代获得 1 免费的山地修道院建造者，可以在矿区修建山地修道院从而收集影响力和钱币。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt; （各给予不同效果）\n • 可以在山地修道院获得两项新科技\n • 可以在宫殿或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于在宫殿获得原住民战士和雇佣兵。所有解锁内容成本均为影响力。使用山地修道院、贸易站和控制大量牲畜产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n塞瓦斯托波尔臼炮、阿布恩、加萨尼亚兵、肖特尔刀战士、纳夫特尼亚步枪兵、奥罗莫战士\n\n埃塞俄比亚（Ethiopia）位于“非洲屋脊（Roof of Africa）”，安坐群山之中蓬勃发展，影响力遍及周边低地。拥有制高点就势必要面对试图推翻帝国的敌人。埃塞俄比亚及其万王之王（King of Kings）所要对抗的不仅仅是自己的非洲近邻，还有来自欧洲的殖民者。这片土地是非洲少数免遭欧洲帝国殖民主义蹂躏的地区。</string>
-    <string _locid="26059" symbol="cStringCivRolloverFrench">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n游戏开始时拥有 1 原住民侦察兵。训练树林闯客而非定居者。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n散兵（腾跃兵）、胸甲骑兵（宪骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n树林闯客、胸甲骑兵\n\n居住在法兰西（France）的法兰克人（Frank）后裔。19 世纪前，在新世界占有大量土地。众所周知，法兰西人（French）在 1777 年的萨拉托加战役（Battle of Saratoga）后开始支持美利坚独立战争(American Revolution）。</string>
+    <string _locid="26059" symbol="cStringCivRolloverFrench">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n游戏开始时拥有 1 原住民侦察兵。训练树林闯客而非定居者。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n散兵（腾跃兵）、胸甲骑兵（宪骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n树林闯客、胸甲骑兵\n\n居住在法兰西（France）的法兰克人（Frank）后裔。19 世纪前，在新世界占有大量土地。众所周知，法兰西人（French）在 1777 年的萨拉托加战役（Battle of Saratoga）后开始支持美利坚独立战争(American Revolution）。\n\n&lt;color=1.0, 1.0, 0.0&gt;变体文明：&lt;/color&gt;勃艮第人</string>
     <string _locid="26065" symbol="cStringCivRolloverGermans">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每次家乡城市船运可以收到乌兰骑兵。游戏开始时拥有 3 驱车定居者。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n散兵（普鲁士针发枪）、乌兰骑兵（普鲁士乌兰骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n驱车定居者、双酬兵、乌兰骑兵、兵车\n\n在 16 世纪的新世界，德意志人（German）在南美洲有若干土地，如委内瑞拉（Venezuela）。然而这些殖民地都难以维持，德意志人直到 19 世纪末才成功建立起海外殖民地。</string>
     <string _locid="48934">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n起始获得免费运载架，可用于建造建筑。树木维持时间较长。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n阿恩纳弓兵、森林潜踪兵、加尼亚马兵、轻型加农炮、掩护盾、火枪骑手、冲锤、塔马哈克斧兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n长屋提供多达 15 人口，攻坚作坊用于训练和升级器械。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n奠基仪式、地母仪式\n\n霍迪诺肖尼人（Haudenosaunee）是居住在北美洲东北部的原住民。霍迪诺肖尼联盟致力于让各成员族群和谐共处，以强大而团结的姿态一致向外。</string>
     <string _locid="101011" symbol="cStringCivRolloverHausa">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n所有船运附带 1 免费的桑格牛。大学产出影响力，建造在王国内（邻近城镇中心、宫殿和贸易站）时产出提升。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt; （各给予不同效果）\n • 可以在大学获得两项新科技\n • 可以在宫殿或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于在宫殿获得原住民战士和雇佣兵。所有解锁内容成本均为影响力。使用大学、贸易站和控制大量牲畜产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n马伊加迪卫兵、颂古乐师、富拉尼弓兵、掠袭者、利菲迪骑士\n\n富饶的豪萨诸国（Hausa Kingdoms）吸引了众多商人、知识分子乃至敌人。其不断扩张的贸易关系和外交方针为自己赢得了西非地区的广泛影响力。豪萨人（Hausa）的君主拥有强大的骑兵部队，使自己在和邻近邦国较量中不落下风，甚至足以将对方征服。</string>
@@ -133,6 +134,8 @@
     <string _locid="26061" symbol="cStringCivRolloverSpanish">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n从家乡城市获得船运更快\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（特西奥兵）、罗德莱罗盾兵（埃斯帕达钦剑士）、枪骑兵（驱畜枪骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n战犬、传教士、罗德莱罗盾兵、枪骑兵\n\n在南北美洲都极具影响力的强大殖民者，在 17 世纪通过殖民地获取了大量财富。正当西班牙（Spain）将集中力主要投放于南美洲时，欧洲的发展总是让其陷入其他殖民国家的纷扰之中。</string>
     <string _locid="91501" symbol="cStringCivRolloverSwedish">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n托尔普农舍可以收集附近资源。可以在酒店稳定获得耶格猎兵和黑骑兵。雇佣兵船运较低廉并且抵达较快。可以在兵工厂获得先进改良技术。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（达拉纳兵）、哈卡佩利塔骑兵（亲卫兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n卡尔步兵、皮炮、哈卡佩利塔骑兵\n\n瑞典帝国（Swedish Empire）通过革新军事战术和后勤，一跃成为欧洲强权。其炮械和骑兵冲锋叱咤战场，在三十年战争（Thirty Years War）中尤为夺目。尽管人口相对较少，但是瑞典人（Swede）的军队规模在欧洲地区不容小觑，其军队部分兵员是雇佣兵。</string>
     <string _locid="110001" symbol="cStringCivRolloverAmericans">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;英语人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n分钟人可以在城镇中心和哨站多次征募。进入工业时代后解锁两张工厂卡片。\n&lt;color=1.0, 1.0, 0.0&gt;文化特色：&lt;/color&gt;\n起始拥有一名将军，可以竖立一面振奋之旗和建造堡垒而非城镇中心。通过选择联邦州进入新时代并获取两张强大的特有卡片。可以获得酒馆、斯卢普船、汽船和特有亡命徒。\n&lt;color=1.0, 1.0, 0.0&gt;国民卫队单位：&lt;/color&gt;\n州民兵（志愿兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n开路者、卡宾枪骑兵、分钟人、州民兵、正规兵、神射手、加特林机枪\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n可以建造一座聚会所和一座州议会从而获得工程运载车和独特改良技术。\n\n被誉为“机遇之地（land of opportunity）”，对世界各地许多人而言是一片全新的天地，进而形成实至名归的文化大熔炉。美利坚合众国（United Satates of America）从精于散兵战术和狙击的民兵部队，一路培养出专业军队，时刻捍卫着自己的独立和通往繁荣富强的道路。</string>
+    <string _locid="130100" symbol="cStringCivRolloverDanish">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n进入新时代成本较低，但是无法发动革命。起始时拥有 1 海关，用于提供所有资源箱，同时给予来自其他玩家船运的经济收入。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n所有陆地军事单位\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n斯纳普哈内匪兵、埃斯平戈尔连射炮、牛车和炮艇\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n海关，用于通过船运获得资源；木板教堂，可以训练斯堪的纳维亚特有雇佣兵；岗哨房舍，用于训练和升级斯纳普哈内匪兵\n\n鼎盛时期的丹麦帝国（Danish Empires）凭借海上霸权和领土控制力主导着北欧（Northern Europe）的政治与商业格局。通过战略扩张以及在格陵兰（Greenland）、冰岛（Iceland）、印度（India）和加勒比地区（Caribbean）的殖民冒险，丹麦-挪威（Denmark-Norway）增强了国力，提升了自身在欧洲（Europe）大大小小事务中的话语权。</string>
+    <string _locid="130101" symbol="cStringCivRolloverPolish">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n建筑成本较低，建造较快，但是较为孱弱。起始时拥有 1 盖特曼，该骑兵英雄可以建造贵族议会——一种基于定居者人口产出资源的建筑。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n骑射弓兵（潘采尔尼甲兵）、皮耶胡尔步兵（库尔皮耶精射手）、长枪兵（镰刀手）、扈从兵（前锋兵）&lt;/color&gt;\n所有陆地军事单位\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n盖特曼、翼骑兵、扈从兵、皮耶胡尔步兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n封建庄园，用于训练军事单位，同时替代磨坊和畜圈；贵族议会，早期议会和工厂的结合体\n\n波兰-立陶宛共主邦联（Polish-Lithuanian Commonwealth）在 17 世纪的欧洲（Europe）是领土面积最大的几个国家之一，疆域从波罗的海（Baltic Sea）延伸至黑海（Black Sea）。作为一个多族裔国家，它以其独特的政治制度、农业生产以及令人闻风丧胆的骑兵而闻名，其中最负盛名的当属翼骑兵（Winged Hussar）。通过让库尔兰公国（Duchy of Courland）成为自己的附属国，共主邦联甚至参与了加勒比地区（Caribbean）的小规模殖民活动。不过，由于自身无法适应时代和进行现代化，再加上周边各势力多次入侵，共主邦联最终于 1795 年解体。</string>
 	
 <!--Vanilla vs. Age of the World-->
 	
@@ -175,10 +178,10 @@
 	<string _locid="599325">2 船员</string>
 	<string _locid="599326">赫尔辛基</string>
     <string _locid="599328" symbol="cStringCivNameFinnish">芬兰人</string>
-    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n亡命徒类单位占用人口空间降低 1。马蒂拉农场可以同时提供两种资源。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（近卫长枪兵）、哈卡佩尔（熊城哈卡佩利塔）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n卡累利阿猎兵、卡累利阿矛兵、白卫兵、哈卡佩尔骑兵和芬兰骑手、萨米村民（家乡城市）。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n雇佣兵旅舍、马蒂拉农场、越橘果园（家乡城市）、驯鹿农场（萨米村民、家乡城市）、供灵石（萨米村民、家乡城市）。\n\n在很长一段时间里，芬兰人（Finnish）和瑞典人（Swedes）的历史难以分开，芬兰人常常以雇佣兵的身份出现在瑞典人的军队之中。后来，芬兰人被俄罗斯人（Russian）征服，不久前才通过抗争获得独立。</string>
+    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n亡命徒类单位占用人口空间降低 1。马蒂拉农场可以同时提供两种资源。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（近卫长枪兵）、哈卡佩尔（熊城哈卡佩利塔）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n卡累利阿猎兵、卡累利阿矛兵、白卫兵、哈卡佩尔骑兵和芬兰骑手、萨米诺埃迪通灵者（家乡城市）\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n雇佣兵旅舍、马蒂拉农场、越橘果园（家乡城市）、驯鹿农场（萨米诺埃迪通灵者、家乡城市）、供灵石（萨米诺埃迪通灵者、家乡城市）\n\n在很长一段时间里，芬兰人（Finnish）和瑞典人（Swedes）的历史难以分开，芬兰人常常以雇佣兵的身份出现在瑞典人的军队之中。后来，芬兰人被俄罗斯人（Russian）征服，不久前才通过抗争获得独立。</string>
 	<string _locid="599330">吴哥</string>
     <string _locid="599331" symbol="cStringCivNameKhmers">柬埔寨高棉人</string>
-    <string _locid="599332" symbol="cStringCivRolloverKhmers">&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n较低廉的马厩：象厩。所有骑兵和炮械由象兵组成。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n佛教弓手、斗狮刀手、普卡克长斧战士、吴哥卫兵、战象、骑象弓兵、喷火器象兵、矢炮象兵、火药桶象兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n象厩、鸡舍、塔楼。\n&lt;color=1.0, 1.0, 0.0&gt;奇观：&lt;/color&gt;\n吴哥窟、巴色占空寺、胜利门、 洛莱寺、亚山。\n\n高棉帝国（Khmer Empire）在 12 世纪达至鼎盛。吴哥王朝（Dynasty of Angkor）后，高棉人（Khmer）主要集中在柬埔寨（Cambodia），不断驱逐入侵者——当中包括暹罗人（Siamese）、越南人（Vietnamese）以及之后的法兰西人（French）。</string>
+    <string _locid="599332" symbol="cStringCivRolloverKhmers">&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n较低廉的马厩：象厩。所有骑兵和炮械由象兵组成。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n佛教弓手、斗狮刀手、普卡克长斧战士、吴哥卫兵、战象、骑象弓兵、喷火器象兵、矢炮象兵、火药桶象兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n象厩、鸡舍、塔楼\n&lt;color=1.0, 1.0, 0.0&gt;奇观：&lt;/color&gt;\n吴哥窟、巴色占空寺、胜利门、 洛莱寺、亚山\n\n高棉帝国（Khmer Empire）在 12 世纪达至鼎盛。吴哥王朝（Dynasty of Angkor）后，高棉人（Khmer）主要集中在柬埔寨（Cambodia），不断驱逐入侵者——当中包括暹罗人（Siamese）、越南人（Vietnamese）以及之后的法兰西人（French）。</string>
     <string _locid="599333" symbol="cStringCultureKhmer">高棉人</string>
     <string _locid="599334">含 1400 影响力信物的补给</string>
 	<string _locid="599335">4 加特林机枪</string>
@@ -403,8 +406,8 @@
 	<string _locid="599559">13 因纳克兵</string>
 	<string _locid="599560">10 因纳克兵</string>
 	<string _locid="599561">6 因纳克兵</string>
-    <string _locid="599562">5 哈士奇犬外加建造上限提升</string>
-    <string _locid="599563">3 哈士奇犬外加可通过城镇中心获得</string>
+    <string _locid="599562">5 哈士奇犬 + 建造上限提升</string>
+    <string _locid="599563">3 哈士奇犬 + 可通过城镇中心获得</string>
     <string _locid="599564">北极油灯</string>
     <string _locid="599565">建筑可视范围提升。</string>
 	<string _locid="599566">运送 5 哈士奇犬，哈士奇犬建造上限提升</string>
@@ -421,11 +424,11 @@
     <string _locid="599577" symbol="cStringCivNameMaltese">马耳他人</string>
 	<string _locid="599578">夸布拉瓦约</string>
     <string _locid="599579" symbol="cStringCivNameZulu">祖鲁人</string>
-    <string _locid="599580" symbol="cStringCivRolloverZulu">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n祖鲁人训练单位可以获得少量影响力，牛提供的影响力涓流流量远大于其他非洲人文明。起始时拥有 1 族母，每次进入新时代获得 1 族母。伊坎达营舍建造完成后会生成 1 族母，通过家乡城市发送提升建造上限。 族母持续生成祖鲁村民和步兵。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt;（各给予不同效果）\n • 可以在巫医小屋获得两项新科技\n • 可以在君主营舍或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于原住民战士和升级。所有解锁项目均通过花费影响力获得。训练单位，建造贸易站和控制大量牲畜均可产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n阿瑟盖投矛兵、因皮兵、火枪战士、伊布托军团兵、科拉纳马兵、伊维约战团兵、巴苏托侦察兵、温帕加蒂兵、作战兵车、恩古尼冲锤、巫医通灵者。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n伊坎达营舍、伊乌夸内屋、药草市场、巫医小屋、养畜围栏、君主营舍。\n\n祖鲁王国（Zulu Kingdom）一度统治了当今南非（Southern Africa）的夸祖鲁-纳塔尔（KwaZulu-Natal）地区。1879 年，不列颠帝国（British Empire）入侵，盎格鲁-祖鲁战争（Anglo-Zulu War）爆发。尽管祖鲁人在一月的伊桑德卢瓦纳战役（Battle of Isandlwana）率先取下一胜，但是不列颠人（British）的军队迅速重整旗鼓，在七月的乌伦迪战役（Battle of Ulundi）击败祖鲁人（Zulu）。</string>
+    <string _locid="599580" symbol="cStringCivRolloverZulu">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n祖鲁人训练单位可以获得少量影响力，牛提供的影响力涓流流量远大于其他非洲人文明。起始时拥有 1 族母，每次进入新时代获得 1 族母。伊坎达营舍建造完成后会生成 1 族母，通过家乡城市发送提升建造上限。 族母持续生成祖鲁村民和步兵。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt;（各给予不同效果）\n • 可以在巫医小屋获得两项新科技\n • 可以在君主营舍或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于原住民战士和升级。所有解锁项目均通过花费影响力获得。训练单位，建造贸易站和控制大量牲畜均可产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n阿瑟盖投矛兵、因皮兵、火枪战士、伊布托军团兵、科拉纳马兵、伊维约战团兵、巴苏托侦察兵、温帕加蒂兵、作战兵车、恩古尼冲锤、巫医通灵者\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n伊坎达营舍、伊乌夸内屋、药草市场、巫医小屋、养畜围栏、君主营舍\n\n祖鲁王国（Zulu Kingdom）一度统治了当今南非（Southern Africa）的夸祖鲁-纳塔尔（KwaZulu-Natal）地区。1879 年，不列颠帝国（British Empire）入侵，盎格鲁-祖鲁战争（Anglo-Zulu War）爆发。尽管祖鲁人在一月的伊桑德卢瓦纳战役（Battle of Isandlwana）率先取下一胜，但是不列颠人（British）的军队迅速重整旗鼓，在七月的乌伦迪战役（Battle of Ulundi）击败祖鲁人（Zulu）。</string>
     <string _locid="599581" symbol="cStringCultureZulu">祖鲁人</string>
     <string _locid="599582">开罗</string>
     <string _locid="599583" symbol="cStringCivNameEgyptians">埃及人</string>
-    <string _locid="599584" symbol="cStringCivRolloverEgyptians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n纪念地标产出影响力，同时使邻近村民收集资源时产出经验值。努比亚农场可以切换收集食物、黄金或木材。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt;（各给予不同效果）\n • 可以在纪念地标获得两项新科技\n • 可以在宫殿或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于原住民战士和升级。所有解锁项目均通过花费影响力获得。使用纪念地标、贸易站和控制大量牲畜产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n投火兵、法拉欣火枪兵、巴津基尔奴兵、马穆鲁克、骆驼标枪兵、加特林机枪、加特林驼兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n努比亚农场、碑柱、纪念地标、清真寺。\n\n尼罗河（Nile River）流经之处以及入海口属于埃及的核心土地，孕育出了古代中东（Middle East）一个极为重要的文明，和东方的美索不达米亚（Mesopotamia）遥相呼应。 这里在历史上很早便出现了城市和拥有文字的社会。</string>
+    <string _locid="599584" symbol="cStringCivRolloverEgyptians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n纪念地标产出影响力，同时使邻近村民收集资源时产出经验值。努比亚农场可以切换收集食物、黄金或木材。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt;（各给予不同效果）\n • 可以在纪念地标获得两项新科技\n • 可以在宫殿或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于原住民战士和升级。所有解锁项目均通过花费影响力获得。使用纪念地标、贸易站和控制大量牲畜产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n投火兵、法拉欣火枪兵、巴津基尔奴兵、马穆鲁克、骆驼标枪兵、加特林机枪、加特林驼兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n努比亚农场、碑柱、纪念地标、清真寺\n\n尼罗河（Nile River）流经之处以及入海口属于埃及的核心土地，孕育出了古代中东（Middle East）一个极为重要的文明，和东方的美索不达米亚（Mesopotamia）遥相呼应。 这里在历史上很早便出现了城市和拥有文字的社会。</string>
     <string _locid="599585" symbol="cStringCultureEgypt">埃及</string>
     <string _locid="599586">斯堪的纳维亚</string>
     <string _locid="599587" symbol="cStringCultureCherokee">切罗基人</string>
@@ -439,7 +442,7 @@
     <string _locid="599598">6 黑曜石弓兵\n \n神力：创造之佑 - 短暂地使陆地军事单位训练时间降低 35%。</string>
     <string _locid="599599">3 黑曜石弓兵\n \n神力：创造之佑 - 短暂地使陆地军事单位训练时间降低 25%。</string>
     <string _locid="599600" symbol="cStringCivNameRapaNui">大拉帕人</string>
-    <string _locid="599601" symbol="cStringCivRolloverRapaNui">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;波利尼西亚人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n波利尼西亚人文明通过在神庙选取神祇进入新时代，神庙成为所选神祇供奉处，同时解锁特有神力。各文明拥有标志性雕像用于提供一系列效果——大拉帕人所拥有的是莫艾巨像。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n马塔阿矛兵、黑曜石弓兵、马塔阿矛投掷者、马塔托阿无畏者、飞鸟疾行兵、灼岩投石兵、燃火冲锤、巨型弹弓。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n艇形屋、石围园地、攻坚卡胡斯。\n&lt;color=1.0, 1.0, 0.0&gt;特有雕像：&lt;/color&gt;\n莫艾巨像\n\n大拉帕人（Rapa Nui）是居住在复活节岛（Easter Island）的波利尼西亚人（Polynesian）。霍图·马图阿（Hotu Matuꞌa）带领人们离开希瓦岛（Hiva），登陆阿纳克纳（Anakena）的海滩，随后在岛上开枝散叶。拉帕努伊人可以细分为多个氏族，各自声称是霍图·马图阿的后裔，在这个波利尼西亚三角（Polynesian Triangle）东南端的岛屿与世隔绝地生活了上千年。</string>
+    <string _locid="599601" symbol="cStringCivRolloverRapaNui">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;波利尼西亚人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n波利尼西亚人文明通过在神庙选取神祇进入新时代，神庙成为所选神祇供奉处，同时解锁特有神力。各文明拥有标志性雕像用于提供一系列效果——大拉帕人所拥有的是莫艾巨像。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n马塔阿矛兵、黑曜石弓兵、马塔阿矛投掷者、马塔托阿无畏者、飞鸟疾行兵、灼岩投石兵、燃火冲锤、巨型弹弓\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n艇形屋、石围园地、攻坚卡胡斯\n&lt;color=1.0, 1.0, 0.0&gt;特有雕像：&lt;/color&gt;\n莫艾巨像\n\n大拉帕人（Rapa Nui）是居住在复活节岛（Easter Island）的波利尼西亚人（Polynesian）。霍图·马图阿（Hotu Matuꞌa）带领人们离开希瓦岛（Hiva），登陆阿纳克纳（Anakena）的海滩，随后在岛上开枝散叶。拉帕努伊人可以细分为多个氏族，各自声称是霍图·马图阿的后裔，在这个波利尼西亚三角（Polynesian Triangle）东南端的岛屿与世隔绝地生活了上千年。</string>
     <string _locid="599602">安加罗阿</string>
     <string _locid="599603">大拉帕人</string>
     <string _locid="599604">树 - 橄榄</string>
@@ -490,7 +493,7 @@
     <string _locid="599653">阿巴蒂伊巴农地</string>
     <string _locid="599654">缓慢而无限的食物和木材</string>
     <string _locid="599655">缓慢、无限的食物或木材来源。收集者上限 10。</string>
-	<string _locid="599627" symbol="cStringCivRolloverInuit">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n因纽特人在游戏开始时拥有 4 常规村民和 4 哈士奇犬，后者只能从猎物和牲畜收集食物，可以在仪式广场参与仪式，通过家乡城市船运获得并使其可通过城镇中心获得。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n夸特利克兵、乌尼亚克渔人、伊格利克图克旅人、北极猎人、鄂温克骑手、极地雪橇、狼群、伊夸莱克点火者、因纳克兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n伊格卢屋、狩猎营地、伊努克苏克石堆、蒂基加克、捕鱼冰洞、畜牧栏。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n冰渔仪式\n\n过着半定居生活的因纽特人（Inuit）既是渔夫也是猎人，他们在湖泊、海洋、冰台和冻原觅食谋生。虽然有人指因纽特人对早期前来探险的法兰西人（French）和英格兰人（English）持有敌意，但近期研究认为他们的早期在拉布拉多（Labrador）沿岸乃至詹姆斯湾（James Bay）的捕鲸站的关系更多地是建基于相互贸易往来。</string>
+	<string _locid="599627" symbol="cStringCivRolloverInuit">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n因纽特人在游戏开始时拥有 4 常规村民和 4 哈士奇犬，后者只能从猎物和牲畜收集食物，可以在仪式广场参与仪式，通过家乡城市船运获得并使其可通过城镇中心获得。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n夸特利克兵、乌尼亚克渔人、伊格利克图克旅人、北极猎人、鄂温克骑手、极地雪橇、狼群、伊夸莱克点火者、因纳克兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n伊格卢屋、狩猎营地、伊努克苏克石堆、蒂基加克、捕鱼冰洞、畜牧栏\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n冰渔仪式\n\n过着半定居生活的因纽特人（Inuit）既是渔夫也是猎人，他们在湖泊、海洋、冰台和冻原觅食谋生。虽然有人指因纽特人对早期前来探险的法兰西人（French）和英格兰人（English）持有敌意，但近期研究认为他们的早期在拉布拉多（Labrador）沿岸乃至詹姆斯湾（James Bay）的捕鲸站的关系更多地是建基于相互贸易往来。</string>
     <string _locid="599656" symbol="cStringCultureInuit">因纽特人</string>
 	<string _locid="599657" symbol="cStringCivNameInuit">因纽特人</string>
 	<string _locid="599658">努纳武特</string>
@@ -516,7 +519,7 @@
 	<string _locid="599678">畜牧栏</string>
 	<string _locid="599679">树屋</string>
     <string _locid="599680" symbol="cStringCivNameTupi">图皮人</string>
-    <string _locid="599681" symbol="cStringCivRolloverTupi">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n雨林原住民文明 - 无法收集黄金。他们并不使用黄金，经济依赖食物和木材。战酋可以收服动物类宝藏守护者，同时可以在畜牧栏训练它们。牲畜（除限定从主城获得者）据为己有后可以在阿巴蒂伊巴农地获得。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n黑木弓兵、亚瓜拉巴虎兵、卡阿蒙多萨拉猎兵、波卡巴巴兵、塔莫约点火者、瓜亚库鲁人、美洲豹、皮罗格艇、招得动物宝藏守护者。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n奥卡屋、阿巴蒂伊巴农地、畜牧栏。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n亚马孙再生仪式\n\n葡萄牙人（Portuguese）首次抵达时，图皮人（ Tupi）在巴西（Brazil）几乎所有海岸地区都有分布。他们的人口最多达到了 100 万，差不多等同于同一时期的葡萄牙（Portugal）。图皮人以部族形式居住生活，每个部族的人口从 300 到 2.000 不等。</string>
+    <string _locid="599681" symbol="cStringCivRolloverTupi">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n雨林原住民文明 - 无法收集黄金。他们并不使用黄金，经济依赖食物和木材。战酋可以收服动物类宝藏守护者，同时可以在畜牧栏训练它们。牲畜（除限定从主城获得者）据为己有后可以在阿巴蒂伊巴农地获得。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n黑木弓兵、亚瓜拉巴虎兵、卡阿蒙多萨拉猎兵、波卡巴巴兵、塔莫约点火者、瓜亚库鲁人、美洲豹、皮罗格艇、招得动物宝藏守护者\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n奥卡屋、阿巴蒂伊巴农地、畜牧栏\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n亚马孙再生仪式\n\n葡萄牙人（Portuguese）首次抵达时，图皮人（ Tupi）在巴西（Brazil）几乎所有海岸地区都有分布。他们的人口最多达到了 100 万，差不多等同于同一时期的葡萄牙（Portugal）。图皮人以部族形式居住生活，每个部族的人口从 300 到 2.000 不等。</string>
 	<string _locid="599682">伊佩罗伊格</string>
     <string _locid="599683" symbol="cStringCultureTupi">图皮人</string>
     <string _locid="599684">村民建造上限提升 45。</string>
@@ -552,7 +555,7 @@
 	<string _locid="599716">铁路工作站点</string>
 	<string _locid="599717">塔勒夸</string>
     <string _locid="599718" symbol="cStringCivNameCherokee">切罗基人</string>
-    <string _locid="599719" symbol="cStringCivRolloverCherokee">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以从家乡城市运送大量被囚定居者，在铁路工作站点研究科技后可以在炮械铸造厂获得铁路工人。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n奇克莫加战棍兵、切罗基步枪兵、鲍伊刀手、吉高女战士、切罗基轻装马兵、切罗基骑乘步枪兵、刺槐弓兵和铁路工人。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n切罗基小屋、铁路工作站点、切罗基征战营舍、营火。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n绿玉米\n\n切罗基人（Cherokee）生活于合众国（United States）东南部林地的原住民。在 18 世纪前，他们世代居住在祖辈的土地上，城镇沿河分布于如今的北卡罗来纳（North Carolina）南部、田纳西（Tennessee）东南部、南卡罗来纳（South Carolina）西部变远、佐治亚（Georgia）北部和阿拉巴马（Alabama）东北部。</string>
+    <string _locid="599719" symbol="cStringCivRolloverCherokee">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以从家乡城市运送大量被囚定居者，在铁路工作站点研究科技后可以在炮械铸造厂获得铁路工人。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n奇克莫加战棍兵、切罗基步枪兵、鲍伊刀手、吉高女战士、切罗基轻装马兵、切罗基骑乘步枪兵、刺槐弓兵、铁路工人\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n切罗基小屋、铁路工作站点、切罗基征战营舍、营火\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n绿玉米\n\n切罗基人（Cherokee）生活于合众国（United States）东南部林地的原住民。在 18 世纪前，他们世代居住在祖辈的土地上，城镇沿河分布于如今的北卡罗来纳（North Carolina）南部、田纳西（Tennessee）东南部、南卡罗来纳（South Carolina）西部变远、佐治亚（Georgia）北部和阿拉巴马（Alabama）东北部。</string>
     <string _locid="599720" symbol="cStringCultureCherokee">切罗基人</string>
     <string _locid="599721">精英远距步兵</string>
     <string _locid="599722">训练有素的盲僧，来自莲花会。尤其擅于对付骑兵和步兵。</string>
@@ -672,7 +675,7 @@
 	<string _locid="599884">阿甘树种植园</string>
 	<string _locid="599885">西部平原农场</string>
     <string _locid="599886" symbol="cStringCivNameMoroccans">摩洛哥人</string>
-    <string _locid="599887" symbol="cStringCivRolloverMoroccans">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n阿甘树种植园可以切换为产出木材或影响力。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt;（各给予不同效果）\n • 可以在阿甘树种植园获得两项新科技\n • 可以在宫殿或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于原住民战士和升级。所有解锁项目均通过花费影响力获得。通过从阿甘树种植园收集，建造贸易站和控制大量牲畜产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n柏柏尔弓兵、柏柏尔长矛兵、祖阿夫兵、里夫阿马齐格人、图阿雷格骆驼夫、泽奈泰骑手、杰巴拉纵火者、骆驼掷弹兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n西部平原农场、阿甘树种植园、盐矿、清真寺。\n\n摩洛哥王国（Kingdom of Morocco）是北非（North African）地处最西端的国家，又被称为马格里布（Meghreb）地区。这个地区的原住民如今被统称做柏柏尔人（Berber），而摩洛哥（Morocco）长期存在大规模人口迁徙，城镇社区的居民往往来自于地区之外。</string>
+    <string _locid="599887" symbol="cStringCivRolloverMoroccans">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n阿甘树种植园可以切换为产出木材或影响力。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt;（各给予不同效果）\n • 可以在阿甘树种植园获得两项新科技\n • 可以在宫殿或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于原住民战士和升级。所有解锁项目均通过花费影响力获得。通过从阿甘树种植园收集，建造贸易站和控制大量牲畜产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n柏柏尔弓兵、柏柏尔长矛兵、祖阿夫兵、里夫阿马齐格人、图阿雷格骆驼夫、泽奈泰骑手、杰巴拉纵火者、骆驼掷弹兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n西部平原农场、阿甘树种植园、盐矿、清真寺\n\n摩洛哥王国（Kingdom of Morocco）是北非（North African）地处最西端的国家，又被称为马格里布（Meghreb）地区。这个地区的原住民如今被统称做柏柏尔人（Berber），而摩洛哥（Morocco）长期存在大规模人口迁徙，城镇社区的居民往往来自于地区之外。</string>
     <string _locid="599888" symbol="cStringCultureMoroccan">摩洛哥人</string>
 	<string _locid="599889">马拉喀什</string>
 	<string _locid="599890">阿蒂列罗铳手</string>
@@ -684,7 +687,7 @@
     <string _locid="599896" symbol="cStringCultureYoruba">约鲁巴人</string>
 	<string _locid="599897">旧奥约</string>
     <string _locid="599898" symbol="cStringCivNameYoruba">约鲁巴人</string>
-    <string _locid="599899" symbol="cStringCivRolloverYoruba">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n奥贾市集取代粮仓，拥有粮仓能力并基于邻近工作者产出影响力。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt;（各给予不同效果）\n • 可以在奥贾市集获得两项新科技\n • 可以在宫殿或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于原住民战士和升级。所有解锁项目均通过花费影响力获得。使用奥贾市集、贸易站和控制大量牲畜产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n贾贡贾贡战士、约鲁巴奥约军团兵、奥尼科伊战士、埃索射弹战士、约鲁巴埃索骑手、埃索伊科伊战士、约鲁巴铳手、苏丹犀牛骑手。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n院田、奥贾市集。\n\n约鲁巴人（Yuruba）以其被奥约帝国（Oyo Empire）最为出名，该帝国的领袖（Oba）被称为奥约的阿拉菲（Alaafin of Oyo）。他们在 18 世纪参与了奴隶贸易活动，常常从臣服于自己的群体中索取奴隶作为贡品，而这些群体常常会转为对其他人群发起战争从而俘获所需的奴隶。</string>
+    <string _locid="599899" symbol="cStringCivRolloverYoruba">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;非洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n奥贾市集取代粮仓，拥有粮仓能力并基于邻近工作者产出影响力。\n&lt;color=1.0, 1.0, 0.0&gt;时代升级同盟：&lt;/color&gt;（各给予不同效果）\n • 可以在奥贾市集获得两项新科技\n • 可以在宫殿或城镇中心获得单位/建造者\n&lt;color=1.0, 1.0, 0.0&gt;特有资源：&lt;/color&gt;\n影响力是一种强大的资源，主要用于原住民战士和升级。所有解锁项目均通过花费影响力获得。使用奥贾市集、贸易站和控制大量牲畜产出该资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n贾贡贾贡战士、约鲁巴奥约军团兵、奥尼科伊战士、埃索射弹战士、约鲁巴埃索骑手、埃索伊科伊战士、约鲁巴铳手、苏丹犀牛骑手\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n院田、奥贾市集\n\n约鲁巴人（Yuruba）以其被奥约帝国（Oyo Empire）最为出名，该帝国的领袖（Oba）被称为奥约的阿拉菲（Alaafin of Oyo）。他们在 18 世纪参与了奴隶贸易活动，常常从臣服于自己的群体中索取奴隶作为贡品，而这些群体常常会转为对其他人群发起战争从而俘获所需的奴隶。</string>
 	<string _locid="599900">支持 5 人口。</string>
     <string _locid="599901" symbol="cStringCultureCarib">加勒比人</string>
     <string _locid="599902" symbol="cStringCultureEgypt">埃及</string>
@@ -694,7 +697,7 @@
     <string _locid="599910" symbol="cStringCultureMayan">玛雅人</string>
 	<string _locid="599911">蒂卡尔</string>
     <string _locid="599912" symbol="cStringCivNameMayans">玛雅人</string>
-    <string _locid="599913" symbol="cStringCivRolloverMayans">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n城镇中心替换为广场，可以研究探索时代市场科技。玛雅人可以建立凯巴尔市集网络，用于持续产出资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n霍尔坎战士、胡尔切标枪兵、克鲁索布步兵、克鲁索布长矛兵、羽饰弓兵、掷蜂手、克鲁索布通灵者。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n纳屋、图卢姆、宫殿、说话十字架神庙、帕伦克塔楼、养蜂场。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n刚毅仪式\n\n玛雅人（Maya）属于中部美洲文明（Mesoamerican civilization），最值得一提的是其所使用的音意文字——这种书写体系的精巧而成熟程度在前哥伦布时代美洲（pre-Columbian America）无出其右。同时，玛雅人也发展出了令人赞叹不已的艺术、建筑、数学、历法和天文学体系。</string>
+    <string _locid="599913" symbol="cStringCivRolloverMayans">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n城镇中心替换为广场，可以研究探索时代市场科技。玛雅人可以建立凯巴尔市集网络，用于持续产出资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n霍尔坎战士、胡尔切标枪兵、克鲁索布步兵、克鲁索布长矛兵、羽饰弓兵、掷蜂手、克鲁索布通灵者\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n纳屋、图卢姆、宫殿、说话十字架神庙、帕伦克塔楼、养蜂场\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n刚毅仪式\n\n玛雅人（Maya）属于中部美洲文明（Mesoamerican civilization），最值得一提的是其所使用的音意文字——这种书写体系的精巧而成熟程度在前哥伦布时代美洲（pre-Columbian America）无出其右。同时，玛雅人也发展出了令人赞叹不已的艺术、建筑、数学、历法和天文学体系。</string>
 	<string _locid="599914">征战神庙</string>
 	<string _locid="599915">威格瓦姆屋</string>
 	<string _locid="599916">哨卫站</string>
@@ -712,7 +715,7 @@
     <string _locid="599928" symbol="cStringCultureJesuits">耶稣会</string>
 	<string _locid="599929">安提瓜和巴布达</string>
     <string _locid="599931" symbol="cStringCivNameCaribs">加勒比人</string>
-    <string _locid="599932" symbol="cStringCivRolloverCaribs">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n雨林原住民文明 - 无法收集黄金。不过他们确实使用黄金，黄金通过在西式贸易站使用食物和木材购买获得。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n吹筒战士、洛科诺持棍兵、加勒比潜踪兵、卡利纳戈持斧斗士、加里富纳掩护盾、泰诺胡椒炸弹手、锅巴狗、科尔亚尔艇、皮拉瓦艇。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n威格瓦姆屋、新世界贸易站、作物小屋、加勒比植树地、仪式小屋、攻坚废品厂。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n逐浪仪式和加勒比竞赛仪式\n\n加勒比人（Carib）和西班牙人（Spanish）发生接触时遍布加勒比海（Caribbean Sea），这个地区的称呼正是源于他们。加勒比人的居住地包括了南美（South America）东北部、特立尼达和多巴哥（Trinidad and Tobago）、巴巴多斯（Barbados）、向风群岛（Windward Islands）、多米尼克（Dominica），背风群岛（Leeward Islands）南部也可能在内。</string>
+    <string _locid="599932" symbol="cStringCivRolloverCaribs">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n雨林原住民文明 - 无法收集黄金。不过他们确实使用黄金，黄金通过在西式贸易站使用食物和木材购买获得。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n吹筒战士、洛科诺持棍兵、加勒比潜踪兵、卡利纳戈持斧斗士、加里富纳掩护盾、泰诺胡椒炸弹手、锅巴狗、科尔亚尔艇、皮拉瓦艇\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n威格瓦姆屋、新世界贸易站、作物小屋、加勒比植树地、仪式小屋、攻坚废品厂\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n逐浪仪式和加勒比竞赛仪式\n\n加勒比人（Carib）和西班牙人（Spanish）发生接触时遍布加勒比海（Caribbean Sea），这个地区的称呼正是源于他们。加勒比人的居住地包括了南美（South America）东北部、特立尼达和多巴哥（Trinidad and Tobago）、巴巴多斯（Barbados）、向风群岛（Windward Islands）、多米尼克（Dominica），背风群岛（Leeward Islands）南部也可能在内。</string>
 	<string _locid="599933">祈祷</string>
 	<string _locid="599934">增强所有战船各行动伤害力</string>
 	<string _locid="599935">增强所有战船生命值</string>
@@ -754,7 +757,7 @@
 	<string _locid="599971">探险家</string>
 	<string _locid="599972">受到祝福的女性，耶稣会会士的探险家。</string>
         <string _locid="599973" symbol="cStringCivNameJesuits">耶稣会</string>
-        <string _locid="599974" symbol="cStringCivRolloverJesuits">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;宗教军事修会\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n耶稣会会士无法直接收集黄金，而是通过在教堂收取什一税或者进入殖民时代后从农庄获得。另外，每次进入新时代获得 1 布道所建立者，用于选取结盟部族，获得所选部族战士和科技。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n伊达尔戈贵族、巴列斯特罗弩兵、征服者、阿蒂列罗铳手、管风琴炮、耶稣会祭司、皮克特兵、吐火炮、洪拉恩特兵、休伦掩护盾、缴获臼炮、奇奇梅卡兵、萨卡特卡骑手、阿尔贡金战斧兵、阿尼希纳贝持棍急行兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n传道会、耶稣会教堂、院校、征服者宿营地、奇奇梅卡布道所、瓜拉尼布道所、休伦布道所、阿尔贡金布道所。\n\n耶稣会（Jesuit，或称 Society of Jesus）是隶属于天主教会（Catholic Church）的宗教修会，在 112 个国家传播福音和吸纳信众。耶稣会重视教育、研究和文化追求，会举办静修会，参与医院和教区管理，赞助社会事务和促进合一对话。</string>
+        <string _locid="599974" symbol="cStringCivRolloverJesuits">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;宗教军事修会\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n耶稣会会士无法直接收集黄金，而是通过在教堂收取什一税或者进入殖民时代后从农庄获得。另外，每次进入新时代获得 1 布道所建立者，用于选取结盟部族，获得所选部族战士和科技。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n伊达尔戈贵族、巴列斯特罗弩兵、征服者、阿蒂列罗铳手、管风琴炮、耶稣会祭司、皮克特兵、吐火炮、洪拉恩特兵、休伦掩护盾、缴获臼炮、奇奇梅卡兵、萨卡特卡骑手、阿尔贡金战斧兵、阿尼希纳贝持棍急行兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n传道会、耶稣会教堂、院校、征服者宿营地、奇奇梅卡布道所、瓜拉尼布道所、休伦布道所、阿尔贡金布道所\n\n耶稣会（Jesuit，或称 Society of Jesus）是隶属于天主教会（Catholic Church）的宗教修会，在 112 个国家传播福音和吸纳信众。耶稣会重视教育、研究和文化追求，会举办静修会，参与医院和教区管理，赞助社会事务和促进合一对话。</string>
         <string _locid="599975" symbol="cStringCulturePirates">海盗</string>
         <string _locid="599976">建造一座种植树园。</string>
         <string _locid="599977">建造一座种植树园，作为无限的木材来源。</string>
@@ -779,7 +782,7 @@
         <string _locid="599996">探险家猴子。船长的忠实伙伴。</string>
         <string _locid="599997">探险家猴子</string>
         <string _locid="599998" symbol="cStringCivNamePirates">加勒比海盗</string>
-        <string _locid="599999" symbol="cStringCivRolloverPirates">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;传奇亡命徒\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过跟随船长掠袭进入新时代，可以在战利品营地解锁新战利品。进入殖民时代后可以获得黄金建筑，常规采矿升级对其有效。村民是船员，工作效率较高，尤其擅于收集黄金，不过黄金成本较高。十分依赖黄金，对食物需求较低。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n巴克尼尔海盗、海盗步枪兵、科塞尔海盗、猎鹰驯服者、白虎、骑乘巴克尼尔、加勒比骑手、海盗铳手、船用火炮、盗获火箭、海上臼炮、海盗双体船、私掠船、珍宝船、火船、海盗加莱翁船、海盗弗勒伊特船、雇佣战船。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n海盗住地、黑市、避风港、战利品营地、瞭望塔楼、海盗营地、走私者畜栏、攻坚作坊、武器仓库、珍宝船残骸、船壳酒店、加勒比树园、烤肉架。\n&lt;color=1.0, 1.0, 0.0&gt;特有要塞：&lt;/color&gt;\n岸防堡垒\n\n17 世纪，众多私掠者（Buccaneer）生活在加勒比海（Caribbean Sea）的伊斯帕尼奥拉岛（Hispaniola）和旁边形似乌龟的托尔图加岛（Tortuga）。当时加勒比海诸岛如牙买加（Jamaica）的管治者会雇佣这些私掠者袭击西班牙人（Spanish）的珍宝船以及港口。尽管早期的劫掠通常是以这种有官方认可的形式展开，但是这些私掠者陆续不受控制，最终所有运载价值可观的货物的船只都成为了他们的目标，完全不理会船只是否属于敌国。此时，私掠者成为了真正的海盗。</string>
+        <string _locid="599999" symbol="cStringCivRolloverPirates">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;传奇亡命徒\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过跟随船长掠袭进入新时代，可以在战利品营地解锁新战利品。进入殖民时代后可以获得黄金建筑，常规采矿升级对其有效。村民是船员，工作效率较高，尤其擅于收集黄金，不过黄金成本较高。十分依赖黄金，对食物需求较低。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n巴克尼尔海盗、海盗步枪兵、科塞尔海盗、猎鹰驯服者、白虎、骑乘巴克尼尔、加勒比骑手、海盗铳手、船用火炮、盗获火箭、海上臼炮、海盗双体船、私掠船、珍宝船、火船、海盗加莱翁船、海盗弗勒伊特船、雇佣战船\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n海盗住地、黑市、避风港、战利品营地、瞭望塔楼、海盗营地、走私者畜栏、攻坚作坊、武器仓库、珍宝船残骸、船壳酒店、加勒比树园、烤肉架\n&lt;color=1.0, 1.0, 0.0&gt;特有要塞：&lt;/color&gt;\n岸防堡垒\n\n17 世纪，众多私掠者（Buccaneer）生活在加勒比海（Caribbean Sea）的伊斯帕尼奥拉岛（Hispaniola）和旁边形似乌龟的托尔图加岛（Tortuga）。当时加勒比海诸岛如牙买加（Jamaica）的管治者会雇佣这些私掠者袭击西班牙人（Spanish）的珍宝船以及港口。尽管早期的劫掠通常是以这种有官方认可的形式展开，但是这些私掠者陆续不受控制，最终所有运载价值可观的货物的船只都成为了他们的目标，完全不理会船只是否属于敌国。此时，私掠者成为了真正的海盗。</string>
 	<string _locid="600000">营地厨房</string>
 	<string _locid="600001">珍宝船残骸</string>
 	<string _locid="600002">海盗住地</string>
@@ -829,7 +832,7 @@
 		<string _locid="600080">加里富纳掩护盾</string>
 		<string _locid="600087">奥卡屋</string>
 		<string _locid="600088">院田</string>
-		<string _locid="600093">农奴庄园</string>
+		<string _locid="600093">封建庄园</string>
 		<string _locid="600094">苏丹犀牛骑手</string>
 		<string _locid="600095">埃索射弹战士</string>
 		<string _locid="600096">贾贡贾贡战士</string>
@@ -880,21 +883,21 @@
 		<string _locid="600141">“科伊瓦拉”焚林开垦循环</string>
 		<string _locid="600142">大地复生仪式</string>
 		<string _locid="600143">村民从阿巴蒂伊巴农地收集食物和木材变快。</string>
-		<string _locid="600144">含 500 食物的补给和 2 火鸡外加 1 布道所建立者</string>
-		<string _locid="600145">含 1000 食物的补给和 5 火鸡外加 1 布道所建立者</string>
-		<string _locid="600146">含 1500 食物的补给和 9 火鸡外加 1 布道所建立者</string>
+		<string _locid="600144">含 500 食物的补给和 2 火鸡 + 1 布道所建立者</string>
+		<string _locid="600145">含 1000 食物的补给和 5 火鸡 + 1 布道所建立者</string>
+		<string _locid="600146">含 1500 食物的补给和 9 火鸡 + 1 布道所建立者</string>
 		<string _locid="600147">含 2500 食物的补给和 15 火鸡</string>
-		<string _locid="600148">1 教堂运载车、2 传教士和 1 耶稣会祭司外加 1 布道所建立者</string>
-		<string _locid="600149">1 教堂运载车、4 传教士和 2 耶稣会祭司外加 1 布道所建立者</string>
-		<string _locid="600150">2 教堂运载车、7 传教士和 4 耶稣会祭司外加 1 布道所建立者</string>
+		<string _locid="600148">1 教堂运载车、2 传教士和 1 耶稣会祭司 + 1 布道所建立者</string>
+		<string _locid="600149">1 教堂运载车、4 传教士和 2 耶稣会祭司 + 1 布道所建立者</string>
+		<string _locid="600150">2 教堂运载车、7 传教士和 4 耶稣会祭司 + 1 布道所建立者</string>
 		<string _locid="600151">2 教堂运载车、12 传教士和 8 耶稣会祭司</string>
-		<string _locid="600152">含 200 经验值的补给和 1 卡拉维尔船外加 1 布道所建立者</string>
-		<string _locid="600153">含 400 经验值的补给和 2 卡拉维尔船外加 1 布道所建立者</string>
-		<string _locid="600154">含 600 经验值的补给和 3 卡拉维尔船外加 1 布道所建立者</string>
+		<string _locid="600152">含 200 经验值的补给和 1 卡拉维尔船 + 1 布道所建立者</string>
+		<string _locid="600153">含 400 经验值的补给和 2 卡拉维尔船 + 1 布道所建立者</string>
+		<string _locid="600154">含 600 经验值的补给和 3 卡拉维尔船 + 1 布道所建立者</string>
 		<string _locid="600155">含 1000 经验值的补给和 5 卡拉维尔船</string>
-		<string _locid="600156">3 征服者外加 1 布道所建立者</string>
-		<string _locid="600157">6 征服者外加 1 布道所建立者</string>
-		<string _locid="600158">10 征服者外加 1 布道所建立者</string>
+		<string _locid="600156">3 征服者 + 1 布道所建立者</string>
+		<string _locid="600157">6 征服者 + 1 布道所建立者</string>
+		<string _locid="600158">10 征服者 + 1 布道所建立者</string>
 		<string _locid="600159">15 征服者</string>
 		<string _locid="600160">含 400 木材的补给</string>
 		<string _locid="600161">含 700 木材的补给</string>
@@ -1008,7 +1011,7 @@
 		<string _locid="600270">库年贝比</string>
 		<string _locid="600271">库年贝比是原住民图皮南巴人的领袖.在对抗葡萄牙殖民者的斗争中，库年贝比发挥着带头作用，同时是海岸部族军事同盟“塔莫约联盟”所推举的领袖。塔莫约联盟和葡萄牙人战争不断，直至在 1567 年签订伊佩罗伊格和约。他们还曾联手由胡格诺派海军指挥官尼古拉·迪朗带领的法兰西入侵者，一同对付葡萄牙人部队——由此建立起了法兰西人的殖民地。</string>
 		<string _locid="600272">库苏加克</string>
-		<string _locid="600273">乔斯·库苏加克是一位备受尊重的因纽特领袖。库苏加克促成了 1993 年加拿大政府和因纽特人之间的协议，让因纽特人获得了努纳武特的管治权，随后担任监管协议执行的组织“努纳武特权益保障联合会”的主席。2010 年，时任主席保罗·卡卢贾克因涉嫌不当支出而被迫下台，库苏加克作为临时主席再次主持组织。苏加克还担任因纽特团体“加拿大因纽特人团结组织”的主席。</string>
+		<string _locid="600273">乔斯·库苏加克是一位备受尊重的因纽特领袖。库苏加克促成了 1993 年加拿大政府和因纽特人之间的协议，让因纽特人获得了努纳武特的管治权，随后担任监管协议执行的组织“努纳武特权益保障联合会”的主席。2010 年，时任主席保罗·卡卢贾克因涉嫌不当支出而被迫下台，库苏加克作为临时主席再次主持组织。库苏加克还担任因纽特团体“加拿大因纽特人团结组织”的主席。</string>
 		<string _locid="600274">霍尔坎战士</string>
 		<string _locid="600275">加勒比人购买的钱币箱。</string>
 		<string _locid="600276">拉戈斯</string>
@@ -2897,7 +2900,7 @@
         <string _locid="602201">托尔德里亚屋</string>
         <string _locid="602202">查鲁阿人居处，支持 10 人口，可以打包然后以少 100 木材成本转变为查鲁阿建筑。</string>
 		<string _locid="602203" symbol="cStringCivNameCharrua">查鲁阿人</string>
-        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n特有房舍托尔德里亚屋可以打包为查鲁阿旅人，可以免费而缓慢地转变为任意建筑。在市场有更多狩猎升级。拥有放牧场而非农场，可以生成能作为食物来源的野生牛，可以吸引猎物，可以加速牲畜增肥。放牧场同时有狩猎产出升级，最终可以将牛转变为可供无限食物的加利西亚红牛。在特有牧栏以最多 7 单位一组训练骑兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n阿皮亚兵、尼亚蒂努兵、莱德蒂飞索兵、查鲁阿掠袭兵、 骑马猎猪人、快马步枪兵、马卡内罗兵、骑马纵火者、缴获小鹰炮。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n托尔德里亚屋、放牧场、织物小屋、查鲁阿牧栏、攻坚营地。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n狩猎仪式\n\n查鲁阿人（Charrúa）是半游居狩猎采集者，分布于乌拉圭（Uruguay）、阿根廷（Argentina）东北部和巴西（Brazil）南部。查鲁阿战士擅于战斗，因此在现代乌拉圭文化中被奉为英雄群体。据称，第一次来到的西班牙人（Spanish）就被查鲁阿人全部杀死了，抵抗活动在之后的三个世纪里更是持续不断。查鲁阿人不仅仅对抗西班牙人，还曾与不列颠人（British）、葡萄牙人（Portuguese）乃至巴西人（Brazilian）交战。</string>
+        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n特有房舍托尔德里亚屋可以打包为查鲁阿旅人，可以免费而缓慢地转变为任意建筑。在市场有更多狩猎升级。拥有放牧场而非农场，可以生成能作为食物来源的野生牛，可以吸引猎物，可以加速牲畜增肥。放牧场同时有狩猎产出升级，最终可以将牛转变为可供无限食物的加利西亚红牛。在特有牧栏以最多 7 单位一组训练骑兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n阿皮亚兵、尼亚蒂努兵、莱德蒂飞索兵、查鲁阿掠袭兵、 骑马猎猪人、快马步枪兵、马卡内罗兵、骑马纵火者、缴获小鹰炮\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n托尔德里亚屋、放牧场、织物小屋、查鲁阿牧栏、攻坚营地\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n狩猎仪式\n\n查鲁阿人（Charrúa）是半游居狩猎采集者，分布于乌拉圭（Uruguay）、阿根廷（Argentina）东北部和巴西（Brazil）南部。查鲁阿战士擅于战斗，因此在现代乌拉圭文化中被奉为英雄群体。据称，第一次来到的西班牙人（Spanish）就被查鲁阿人全部杀死了，抵抗活动在之后的三个世纪里更是持续不断。查鲁阿人不仅仅对抗西班牙人，还曾与不列颠人（British）、葡萄牙人（Portuguese）乃至巴西人（Brazilian）交战。</string>
 	    <string _locid="602205" symbol="cStringCultureCharrua">查鲁阿人</string>
         <string _locid="602206">拉普拉塔</string>
         <string _locid="602207">原住民村民，无法收集钱币。可以收集其他各种资源。</string>
@@ -3049,7 +3052,7 @@
         <string _locid="602353">被盗马匹</string>
         <string _locid="602354">查鲁阿人常常偷取敌方马匹，所有骑兵成本降低 25%。</string>
         <string _locid="602355">入侵准备</string>
-        <string _locid="602356">查鲁阿人永远在准备入侵，城镇中心可以打包为运载架。外加 1 城镇运载架。</string>
+        <string _locid="602356">查鲁阿人永远在准备入侵，城镇中心可以打包为运载架。+ 1 城镇运载架。</string>
         <string _locid="602357">查鲁阿游泳赛</string>
         <string _locid="602358">传统查鲁阿游泳竞赛，所有艇船移动变快 30%。</string>
         <string _locid="602359">查鲁阿旅人</string>
@@ -3096,13 +3099,13 @@
         <string _locid="602400">布道所运载架</string>
         <string _locid="602401">转变为一座已解锁布道所。</string>
         <string _locid="602402">转变为一座布道所</string>		
-        <string _locid="602403">400 木材外加 1 布道所建立者</string>
-        <string _locid="602404">800 木材外加 1 布道所建立者</string>
-        <string _locid="602405">1200 木材外加 1 布道所建立者</string>
+        <string _locid="602403">400 木材 + 1 布道所建立者</string>
+        <string _locid="602404">800 木材 + 1 布道所建立者</string>
+        <string _locid="602405">1200 木材 + 1 布道所建立者</string>
         <string _locid="602406">2000 木材</string>
-        <string _locid="602409">潮汐陷阱</string>
+        <string _locid="602409">潮汐捕网</string>
         <string _locid="602410">可以建在在鱼类或鲸类上，提升邻近捕鱼船收集效率。同时被动从其所在鱼类和鲸类收集资源。</string>
-        <string _locid="602411">潮汐陷阱必须建造在鱼类或鲸类。</string>
+        <string _locid="602411">潮汐捕网必须建造在鱼类或鲸类。</string>
 		<string _locid="602412">瓦伊马卡·秘鲁</string>
 		<string _locid="602413">瓦伊马卡·秘鲁在 1810 年代初被选为查鲁阿人的战酋。被法兰西人俘虏前，瓦伊马卡带领查鲁阿部族对抗过多次外来者入侵，直至在萨尔西普埃德斯战役遭遇决定性失败。</string>
 		<string _locid="602414">查鲁阿人已经无力抵抗你的入侵。哪怕我们以后没办法以盟友相称，也希望能让我们修补创口，未来在战场再见。</string>
@@ -3342,7 +3345,7 @@
 		<string _locid="602650">狩猎攻击</string>
         <string _locid="602651" symbol="cStringCultureCowboys">牛仔</string>
 		<string _locid="602652" symbol="cStringCivNameCowboys">牛仔</string>
-        <string _locid="602653" symbol="cStringCivRolloverCowboys">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;传奇亡命徒\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过领头骑手出外掠袭进入新时代，每次掠袭获得 2 特有家乡城市卡片。进入殖民时代后可以获得黄金建筑，受常规采矿升级影响。村民是农场工人，骑行移动且效率较高，食物成本较为高昂。对黄金需求较大，食物则较小。牛可以派往牧场增肥，同时缓慢产出黄金。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n快枪手、猎枪手、枭匪、放牧人、流氓奔袭兵、牛仔、猎枪骑手、波旁投弹手、炸药投掷手、加特林机枪、黑火药车。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n杂货店、牧场、酒馆（特有）、炸药店、煤矿、贮木场、旅店、原住民营地。\n&lt;color=1.0, 1.0, 0.0&gt;特有要塞：&lt;/color&gt;\n峡谷要塞\n\n纽曼·海恩斯·“老人”·克兰顿（Newman Haynes “Old Man” Clanton）和自己的儿子在 1873 年抵达亚利桑那（Arizona），最初从事货运和牧场经营工作。1878 年，克兰顿一家在贪欲的驱使下接触亡命徒勾当。“老人”克兰顿为首的“牛仔（Cowboy）”团伙控制了大片地区，从亚利桑那的汤姆斯通（Tombstone）到新墨西哥（New Mexico）的阿尼马斯谷（Animas Valley）都在其掌握之中。他们十分顽强，直至法警弗吉尔·厄普（Marshal Virgil Earp）当选后出手对付才得以平定。1881 年十月 26 日那场著名的 O.K.牧场枪战（Gunfight at the O.K. Corral）正是由此而来。</string>
+        <string _locid="602653" symbol="cStringCivRolloverCowboys">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;传奇亡命徒\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过领头骑手出外掠袭进入新时代，每次掠袭获得 2 特有家乡城市卡片。进入殖民时代后可以获得黄金建筑，受常规采矿升级影响。村民是农场工人，骑行移动且效率较高，食物成本较为高昂。对黄金需求较大，食物则较小。牛可以派往牧场增肥，同时缓慢产出黄金。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n快枪手、猎枪手、枭匪、放牧人、流氓奔袭兵、牛仔、猎枪骑手、波旁投弹手、炸药投掷手、加特林机枪、黑火药车\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n杂货店、牧场、酒馆（特有）、炸药店、煤矿、贮木场、旅店、原住民营地\n&lt;color=1.0, 1.0, 0.0&gt;特有要塞：&lt;/color&gt;\n峡谷要塞\n\n纽曼·海恩斯·“老人”·克兰顿（Newman Haynes “Old Man” Clanton）和自己的儿子在 1873 年抵达亚利桑那（Arizona），最初从事货运和牧场经营工作。1878 年，克兰顿一家在贪欲的驱使下接触亡命徒勾当。“老人”克兰顿为首的“牛仔（Cowboy）”团伙控制了大片地区，从亚利桑那的汤姆斯通（Tombstone）到新墨西哥（New Mexico）的阿尼马斯谷（Animas Valley）都在其掌握之中。他们十分顽强，直至法警弗吉尔·厄普（Marshal Virgil Earp）当选后出手对付才得以平定。1881 年十月 26 日那场著名的 O.K.牧场枪战（Gunfight at the O.K. Corral）正是由此而来。</string>
 	    <string _locid="602654">汤姆斯通</string>
 	    <string _locid="602655">煤矿</string>
 	    <string _locid="602656">煤矿，可以开采，无限的钱币来源。收集者上限 10。</string>
@@ -3860,12 +3863,12 @@
 		<string _locid="603170">拉丁美洲</string>
         <string _locid="603171">训练和升级藏骨秘团步兵和骑兵单位。</string>
         <string _locid="603172">缓慢治疗所有空闲单位，提供游戏后期改良技术。</string>
-        <string _locid="603173">奇兽群</string>
+        <string _locid="603173">奇兽场</string>
         <string _locid="603174">训练秘团白色动物。</string>
         <string _locid="603175">圣所</string>
         <string _locid="603176">训练和升级秘教徒，提供改良和稳定经验值产出。</string>
 		<string _locid="603177" symbol="cStringCivNameCircleOfOssus">藏骨秘团</string>
-        <string _locid="603178" symbol="cStringCivRolloverCircleOfOssus">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;战役文明\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过建立飞地进入新时代，每次建立解锁两张来自飞地国家的特有卡片，可以在飞地获得支援单位。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n藏骨长枪兵、骨卫火枪兵、骨卫剑兵、藏骨猎头者、藏骨枪骑兵、骑乘骨卫、骨卫喷火兵、藏骨大炮、白狼、白美洲豹、白美洲狮、白牛、藏骨、藏骨秘教徒。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n藏骨殿、奇兽群、圣所、飞地、隐秘图书馆、、青春之泉。\n\n藏骨秘团（Circle of Ossus）是强大的秘密组织，目标是获得权力、财富和永生，从而维护自己在新世界的支配权。尽管约翰（John）和阿梅莉亚·布莱克（Amelia Black）连同盟友表面上摧毁了秘团，但实际上皮埃尔·博蒙（Piérre Beaumont）不过是佯装死亡，藏骨秘团在他的策划下暗中展开重建。如今秘团的力量已经足以重新向世人展露自己，争当世界强权。</string>
+        <string _locid="603178" symbol="cStringCivRolloverCircleOfOssus">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;战役文明\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n通过建立飞地进入新时代，每次建立解锁两张来自飞地国家的特有卡片，可以在飞地获得支援单位。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n藏骨长枪兵、骨卫火枪兵、骨卫剑兵、藏骨猎头者、藏骨枪骑兵、骑乘骨卫、骨卫喷火兵、藏骨大炮、白狼、白美洲豹、白美洲狮、白牛、藏骨、藏骨秘教徒\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n藏骨殿、奇兽场、圣所、飞地、隐秘图书馆、青春之泉\n\n藏骨秘团（Circle of Ossus）是强大的秘密组织，目标是获得权力、财富和永生，从而维护自己在新世界的支配权。尽管约翰（John）和阿梅莉亚·布莱克（Amelia Black）连同盟友表面上摧毁了秘团，但实际上皮埃尔·博蒙（Piérre Beaumont）不过是佯装死亡，藏骨秘团在他的策划下暗中展开重建。如今秘团的力量已经足以重新向世人展露自己，争当世界强权。</string>
         <string _locid="603179">哈瓦那</string>
         <string _locid="603180">皮埃尔·博蒙</string>
 		<string _locid="603181">纽曼·海恩斯·克兰顿，绰号“老人”，带领大批名为“牛仔”的亡命徒游走于墨西哥边境，四处偷牛、劫车、伏击赶畜者和杀人。</string>
@@ -4478,16 +4481,16 @@
 		<string _locid="603789">卡卢萨捕鱼节抵达。根据游戏已进行时间长度，每 10 分钟获得含 500 食物的鱼箱，最多按 30 分钟计算。</string>
         <string _locid="603790">护水者</string>
         <string _locid="603791" symbol="cStringCivNameCalusa">卡卢萨人</string>
-        <string _locid="603792" symbol="cStringCivRolloverCalusa">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n水场免费产生捕鱼艇，提升邻近船舶收集效率。捕鱼艇可以在鱼类和鲸类建造潮汐陷阱，进一步提升收集提升效果，同时潮汐陷阱从中缓慢收集资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n护水者、卡卢萨渔夫、熊氏战士、山狮潜踪兵、塞米诺尔鲨齿弓手、塞米诺尔轻装马兵、汉莫克枪手、贝壳通灵者、诺卡划艇。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n土丘房舍、晾鱼场、水场、奇基屋、贝壳货摊、潮汐陷阱。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n护水仪式\n\n南佛罗里达（South Florida）曾经是卡卢萨人（Calusa）的领地，这个族群强大且社会结构复杂。面对欧洲人（European）的入侵，卡卢萨人是佛罗里达（Florida）最后一批屈服的原住民。</string>
+        <string _locid="603792" symbol="cStringCivRolloverCalusa">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n水场免费产生捕鱼艇，提升邻近船舶收集效率。捕鱼艇可以在鱼类和鲸类建造潮汐陷阱，进一步提升收集提升效果，同时潮汐陷阱从中缓慢收集资源。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n护水者、卡卢萨渔夫、熊氏战士、山狮潜踪兵、塞米诺尔鲨齿弓手、塞米诺尔轻装马兵、汉莫克枪手、贝壳通灵者、诺卡划艇\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n土丘房舍、晾鱼场、水场、奇基屋、贝壳货摊、潮汐捕网\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n护水仪式\n\n南佛罗里达（South Florida）曾经是卡卢萨人（Calusa）的领地，这个族群强大且社会结构复杂。面对欧洲人（European）的入侵，卡卢萨人是佛罗里达（Florida）最后一批屈服的原住民。</string>
         <string _locid="603793">土丘岛</string>
         <string _locid="603794">土丘房舍</string>
         <string _locid="603795">土丘房舍</string>
         <string _locid="603796">晾鱼场</string>		
         <string _locid="603797" symbol="cStringCivNameGeorgians">格鲁吉亚人</string>
-        <string _locid="603798" symbol="cStringCivRolloverGeorgians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每训练或送来 5 农民（村民）获得 1 免费农民。特有军事建筑：军队营地成本低廉，建造迅速，没有建造位置限制；据守塔楼可以提供可观的基地防卫能力。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n梅齐霍夫内城卫（克尔马兵）、山岳兵（格鲁吉亚山岳兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n卡尔特利矛兵、梅齐霍夫内城卫、塔日雷乌利兵、赫夫苏尔精射手、莫纳斯帕兵、阿兹纳乌利骑兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n军队营地、据守塔楼。\n\n塔玛尔女王（Queen Tamar）统治期间，格鲁吉亚（Georgia）达到其历史上最强盛的时刻。塔玛尔的大军击溃了突厥人（Turkish）从东南和南方而来的入侵，甚至进军突厥人所控制的南亚美尼亚（Southern Armenia）并取得成功。</string>
+        <string _locid="603798" symbol="cStringCivRolloverGeorgians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每训练或送来 5 农民（村民）获得 1 免费农民。特有军事建筑：军队营地成本低廉，建造迅速，没有建造位置限制；据守塔楼可以提供可观的基地防卫能力。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n梅齐霍夫内城卫（克尔马兵）、山岳兵（格鲁吉亚山岳兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n卡尔特利矛兵、梅齐霍夫内城卫、塔日雷乌利兵、赫夫苏尔精射手、莫纳斯帕兵、阿兹纳乌利骑兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n军队营地、据守塔楼\n\n塔玛尔女王（Queen Tamar）统治期间，格鲁吉亚（Georgia）达到其历史上最强盛的时刻。塔玛尔的大军击溃了突厥人（Turkish）从东南和南方而来的入侵，甚至进军突厥人所控制的南亚美尼亚（Southern Armenia）并取得成功。</string>
         <string _locid="603799">第比利斯</string>
         <string _locid="603800" symbol="cStringCivNameArmenians">亚美尼亚人</string>
-        <string _locid="603801" symbol="cStringCivRolloverArmenians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每训练或送来 5 农民（村民）获得 1 免费农民。纳赫塔楼在时代 3 和时代 4 自动升级，粮食搬运车是移动畜圈的同时提升邻近村民收集效率。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n亚美尼亚民兵（披甲民兵）、山岳兵（亚美尼亚山岳兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n亚美尼亚民兵、菲达伊因敢死者、纳哈拉尔贵族、复合弓手、艾鲁齐骑兵、阿斯佩特骑士。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n粮食搬运车、纳赫塔楼。\n\n在“伟岸者”莱奥（Leo the Magnificent）的带领下，亚美尼亚（Armenia）通过支持神圣罗马帝国（Holy Roman Empire）而从亲王国（Princedom）变为王国（Kingdom）。亚美尼亚人随即迅速在区域内举足轻重，此外它们还支持欧洲（Europe）的十字军（Cursader），成为基督教世界（Christendom）的堡垒。</string>
+        <string _locid="603801" symbol="cStringCivRolloverArmenians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每训练或送来 5 农民（村民）获得 1 免费农民。纳赫塔楼在时代 3 和时代 4 自动升级，粮食搬运车是移动畜圈的同时提升邻近村民收集效率。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n亚美尼亚民兵（披甲民兵）、山岳兵（亚美尼亚山岳兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n亚美尼亚民兵、菲达伊因敢死者、纳哈拉尔贵族、复合弓手、艾鲁齐骑兵、阿斯佩特骑士\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n粮食搬运车、纳赫塔楼\n\n在“伟岸者”莱奥（Leo the Magnificent）的带领下，亚美尼亚（Armenia）通过支持神圣罗马帝国（Holy Roman Empire）而从亲王国（Princedom）变为王国（Kingdom）。亚美尼亚人随即迅速在区域内举足轻重，此外它们还支持欧洲（Europe）的十字军（Cursader），成为基督教世界（Christendom）的堡垒。</string>
         <string _locid="603802">埃里温</string>
         <string _locid="603803">高加索</string>
         <string _locid="603804">军队营地</string>
@@ -4808,7 +4811,7 @@
         <string _locid="604119">弩兵的强力版本，可以连续发射多发弩箭。擅于对付步兵。</string>
 	    <string _locid="604120">马耳他</string>
         <string _locid="604121" symbol="cStringCivNameKnightsOfStJohn">圣约翰骑士团</string>
-        <string _locid="604122" symbol="cStringCivRolloverKnightsOfStJohn">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;战役文明\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每次进入新时代获得 1 免费小堂运载车，小堂建造上限提升。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n侍从兵（医院骑士）、攻坚冲锤（封顶冲锤）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n钢弩兵、叉矛兵、侍从兵、弓手、骑士、持弩骑手、掷环兵、攻坚撞锤。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n中央指挥辖地、小堂、大医院。\n\n在很长一段时间里，芬兰人（Finnish）和瑞典人（Swedes）的历史难以分开，芬兰人常常以雇佣兵的身份出现在瑞典人的军队之中。后来，芬兰人被俄罗斯人（Russian）征服，不久前才通过抗争获得独立。</string>
+        <string _locid="604122" symbol="cStringCivRolloverKnightsOfStJohn">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;战役文明\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每次进入新时代获得 1 免费小堂运载车，小堂建造上限提升。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n侍从兵（医院骑士）、攻坚冲锤（强化冲锤）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n钢弩兵、叉矛兵、侍从兵、弓手、骑士、持弩骑手、掷环兵、攻坚撞锤\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n中央指挥辖地、小堂、大医院\n\n在很长一段时间里，芬兰人（Finnish）和瑞典人（Swedes）的历史难以分开，芬兰人常常以雇佣兵的身份出现在瑞典人的军队之中。后来，芬兰人被俄罗斯人（Russian）征服，不久前才通过抗争获得独立。</string>
         <string _locid="604123">弓手</string>
         <string _locid="604124">散兵型弓弩手。擅于对付步兵。</string>
         <string _locid="604125">侍从兵</string>
@@ -4849,11 +4852,11 @@
 		<string _locid="604160">轻步兵，投掷火环，造成燃烧伤害。反制重步兵和轻骑兵。</string>
 		<string _locid="604161">攻坚冲锤</string>
 		<string _locid="604162">可靠的攻坚单位，移动缓慢，对建筑造成巨大伤害。可供少量村民或步兵进驻获得保护。</string>
-		<string _locid="604163">革新封顶冲锤</string>
-		<string _locid="604164">封顶冲锤</string>
-		<string _locid="604165">帝国封顶冲锤</string>
+		<string _locid="604163">革新强化冲锤</string>
+		<string _locid="604164">强化冲锤</string>
+		<string _locid="604165">帝国强化冲锤</string>
 		<string _locid="604166">攻坚冲锤攻击力和生命值提升，可以进驻更多单位。</string>
-		<string _locid="604167">封顶冲锤攻击力和生命值提升。</string>
+		<string _locid="604167">强化冲锤攻击力和生命值提升。</string>
 		<string _locid="604168">抛石机</string>
 		<string _locid="604169">旧时代炮械，十分擅于对付建筑，拥有可观攻击力但无法准确对付单位。</string>
 		<string _locid="604170">旧时代攻坚炮械</string>
@@ -4923,7 +4926,7 @@
 		<string _locid="604235">奴隶阴谋</string>
 		<string _locid="604236">定居者获得可观的攻坚攻击力。</string>
 		<string _locid="604237">马耳他猎鹰贡品</string>
-		<string _locid="604238">钱币补给附带猎鹰，擅于探索和稳定提供钱币。外加 2 马耳他猎鹰。</string>
+		<string _locid="604238">钱币补给附带猎鹰，擅于探索和稳定提供钱币。+2 马耳他猎鹰。</string>
         <string _locid="604239" symbol="cStringAbilityNameTakedown">拆卸</string>
 		<string _locid="604240">大团长</string>
 		<string _locid="604241">摩根·布莱克战斗力增强，解锁【下劈】能力（强大版的【扫荡】能力），给予强大的犬类伙伴。</string>
@@ -5009,7 +5012,7 @@
 		<string _locid="604319">配置所有小堂提升邻近村民建造速度。</string>
 		<string _locid="604329">所有小堂正在提升邻近村民建造速度。</string>
 		<string _locid="604330">忠贞骑士</string>
-		<string _locid="604331">1 小堂运载车外加 1 小堂建造上限</string>
+		<string _locid="604331">1 小堂运载车 +1 小堂建造上限</string>
 		<string _locid="604332">4 叉矛兵和 4 侍从兵</string>
 		<string _locid="604333">8 叉矛兵</string>
 		<string _locid="604334">服事兄弟</string>
@@ -5368,7 +5371,7 @@
         <string _locid="604685">转变为一座纳赫塔楼，用于前线防卫。来自家乡城市的纳赫塔楼建造速度迅速。</string>
         <string _locid="604686">转变为一座纳赫塔楼</string>
         <string _locid="604687">阿尼防御工事</string>
-        <string _locid="604688">纳赫塔楼提早一个时代升级外加 1 纳赫塔楼运载车。</string>
+        <string _locid="604688">纳赫塔楼提早一个时代升级 + 1 纳赫塔楼运载车。</string>
         <string _locid="604689">幕墙</string>
         <string _locid="604690">围墙生命值提升，复合弓手可以进驻纳赫塔楼提升其攻击力。</string>
 		<string _locid="604691" symbol="cStringCommand">放置纳赫塔楼底座：该围墙连接点替换为纳赫塔楼底座。可以升级为纳赫塔楼。</string>
@@ -5577,7 +5580,7 @@
 		<string _locid="604896">淡黄色制造厂的升级版本。</string>
         <string _locid="604897">布拉格</string>
         <string _locid="604898" symbol="cStringCivNameBohemians">波希米亚人</string>
-        <string _locid="604899" symbol="cStringCivRolloverBohemians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n特有村民异乡民从磨坊和浆果灌木丛收集资源较快。部分胡斯派兵车和车阵堡垒通过协同升级提高能力。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长戟兵（耳勺矛兵）、龙骑兵（蒙泰库科利龙骑兵）、臼炮（豪夫尼采炮）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n胡斯派连枷手、火铳手、胡斯派兵车、小隼炮。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n珍奇屋、车阵堡垒。\n\n在“伟岸者”莱奥（Leo the Magnificent）的带领下，亚美尼亚（Armenia）通过支持神圣罗马帝国（Holy Roman Empire）而从亲王国（Princedom）变为王国（Kingdom）。亚美尼亚人随即迅速在区域内举足轻重，此外它们还支持欧洲（Europe）的十字军（Cursader），成为基督教世界（Christendom）的堡垒。</string>
+        <string _locid="604899" symbol="cStringCivRolloverBohemians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n特有村民异乡民从磨坊和浆果灌木丛收集资源较快。部分胡斯派兵车和车阵堡垒通过协同升级提高能力。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长戟兵（耳勺矛兵）、龙骑兵（蒙泰库科利龙骑兵）、臼炮（豪夫尼采炮）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n胡斯派连枷手、火铳手、胡斯派兵车、小隼炮\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n珍奇屋、车阵堡垒\n\n在“伟岸者”莱奥（Leo the Magnificent）的带领下，亚美尼亚（Armenia）通过支持神圣罗马帝国（Holy Roman Empire）而从亲王国（Princedom）变为王国（Kingdom）。亚美尼亚人随即迅速在区域内举足轻重，此外它们还支持欧洲（Europe）的十字军（Cursader），成为基督教世界（Christendom）的堡垒。</string>
         <string _locid="604900">异乡民</string>
         <string _locid="604901">VIL 异乡民</string>
         <string _locid="604902">波希米亚村民，来自巴伐利亚，从磨坊和浆果灌木丛收集资源快于常规定居者。</string>
@@ -5751,7 +5754,7 @@
         <string _locid="605070">配置所有凯巴尔市集产出木材。</string>
         <string _locid="605071">凯巴尔市集正在产出木材。</string>
         <string _locid="605072" symbol="cStringCivNameComanche">科曼切人</string>
-        <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以从家乡城市运送大量被囚定居者，在铁路工作站点研究大按钮科技后可以在炮械铸造厂获得投掷炸药的铁路工人。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n征战飞鹰、夸哈迪弓手、纳伊尚步枪兵、快针、食狗者枪骑兵、食蜜者、驭风骑手、生皮盾手、药师帽马。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n马兵营地、牧圈。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n河狸仪式、鹰舞仪式\n\n科曼切人（Comanche）是居住在当今合众国（United States）南部平原的原住民。他们曾经和西班牙人（Spanish）、墨西哥人（Mexican）以及美利坚人（American）的军队爆发多次冲突，当中既有掠袭墨西哥（Mexico）的远征也有谋求自保的防守战。科曼切人誓死捍卫家园科曼切里亚（Comancheria），他们的英勇善战的一面给世人留下了深刻印象。</string>
+        <string _locid="605073" symbol="cStringCivRolloverComanche">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以从家乡城市运送大量被囚定居者，在铁路工作站点研究大按钮科技后可以在炮械铸造厂获得投掷炸药的铁路工人。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n征战飞鹰、夸哈迪弓手、纳伊尚步枪兵、快针、食狗者枪骑兵、食蜜者、驭风骑手、生皮盾手、药师帽马\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n马兵营地、牧圈\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n河狸仪式、鹰舞仪式\n\n科曼切人（Comanche）是居住在当今合众国（United States）南部平原的原住民。他们曾经和西班牙人（Spanish）、墨西哥人（Mexican）以及美利坚人（American）的军队爆发多次冲突，当中既有掠袭墨西哥（Mexico）的远征也有谋求自保的防守战。科曼切人誓死捍卫家园科曼切里亚（Comancheria），他们的英勇善战的一面给世人留下了深刻印象。</string>
         <string _locid="605074">科曼切里亚</string>
         <string _locid="605075">夸纳·帕克</string>
         <string _locid="605076">夸纳·帕克是科曼切人的领袖，曾是夸哈迪人最后一任酋长。他曾经发起对抗白人的战争，阻止他们在德克萨斯东北部扩张。其后，夸纳·帕克成为了这片地区的重要原住民发言人以及和平时期领袖——这一职责持续了足足 30 年。</string>
@@ -5864,7 +5867,7 @@
 		<string _locid="605183">巫医通灵者生命值提升。</string>
 		<string _locid="605184">爱丁堡</string>
 		<string _locid="605185" symbol="cStringCivNameScots">苏格兰人</string>
-		<string _locid="605186" symbol="cStringCivRolloverScots">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n起始时获得 1 常务理事会运载车。常务理事会用于争取各个氏族的支持，从而获得全局提升效果。随着时代推进，这些提升效果会变强，同时解锁更多氏族选项。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n誓约派成员（氏族战士）、高地兵（低地人）、散兵（阿尔斯特旅士兵）、胡萨尔骑兵（霍比拉尔骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n氏族战士、肯恩兵、低地人、加洛格拉斯异族兵、边界掠夺、风笛手、库勒赫艇。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n堡镇、湖屋、常务理事会、敦堡（家乡城市）。\n\n苏格兰王国（Kingdom of Scotland）是地处欧洲（Europe）西北的主权国家，其疆域经过扩张和收缩后占据了大不列颠（Great Britain）北部三分之一，南界与英格兰王国（Kingdom of England）接壤。苏格兰（Scotland）与英格兰（England）之间曾发生过多次冲突，其中最突出的是苏格兰独立战争（Wars of Scottish Independence），期间苏格兰人（Scot）维护并确立了自身的独立地位。</string>
+		<string _locid="605186" symbol="cStringCivRolloverScots">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n起始时获得 1 常务理事会运载车。常务理事会用于争取各个氏族的支持，从而获得全局提升效果。随着时代推进，这些提升效果会变强，同时解锁更多氏族选项。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n誓约派成员（氏族战士）、高地兵（低地人）、散兵（阿尔斯特旅士兵）、胡萨尔骑兵（霍比拉尔骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n氏族战士、克恩兵、低地人、加洛格拉斯异族兵、边界掠夺、风笛手、库勒赫艇\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n堡镇、湖屋、常务理事会、敦堡（家乡城市）\n\n苏格兰王国（Kingdom of Scotland）是地处欧洲（Europe）西北的主权国家，其疆域经过扩张和收缩后占据了大不列颠（Great Britain）北部三分之一，南界与英格兰王国（Kingdom of England）接壤。苏格兰（Scotland）与英格兰（England）之间曾发生过多次冲突，其中最突出的是苏格兰独立战争（Wars of Scottish Independence），期间苏格兰人（Scot）维护并确立了自身的独立地位。</string>
 		<string _locid="605187">作物耕地</string>
 		<string _locid="605188">缓慢、无限的食物或钱币来源，收集者上限 2。可以通过农奴庄园免费建造。</string>
 		<string _locid="605189">“阿雅库克”通灵者巫觋教</string>
@@ -5874,9 +5877,9 @@
 		<string _locid="605193">你的村民正在举行【巫觋仪式】从而持续生成北极熊。\n当前效果：\n{danceDescription}</string>
 		<string _locid="605194">研究耕作升级，加快牲畜增肥，在周围免费建造作物耕地。提升邻近村民收集效率（每次进入新时代增强）。</string>
 		<string _locid="605195" symbol="cStringCivNameDanes">丹麦人</string>
-		<string _locid="605196" symbol="cStringCivRolloverDanes">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每次进入新时代开始一段全新的黄金时代，村民收集资源效率提升，同时收集资源时产出经验值。黄金时代效果会随着进入新时代而变强。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长戟兵（步卫兵）、工程兵（石勒苏益格工程兵）、胡萨尔骑兵（卫队胡萨尔骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n斯纳普哈内匪兵、工程兵、御前内卫、日德兰兵、炮舰、胡斯卡尔禁卫兵、庭勇。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n木板教堂、锚地、牛车。\n\n在北欧（Northern Europe）多场战争当中，丹麦人（Danes）都扮演着极为重要的角色，他们通常是与挪威（Norway）一同对抗瑞典人（Swedes）。拿破仑战争（Napoleonic Wars）期间，丹麦人则是在被不列颠人（British）攻击后选择与法兰西人（French）合作。</string>
+		<string _locid="605196" symbol="cStringCivRolloverDanes">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n每次进入新时代开始一段全新的黄金时代，村民收集资源效率提升，同时收集资源时产出经验值。黄金时代效果会随着进入新时代而变强。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长戟兵（步卫兵）、工程兵（石勒苏益格工程兵）、胡萨尔骑兵（卫队胡萨尔骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n斯纳普哈内匪兵、工程兵、御前内卫、日德兰兵、炮舰、胡斯卡尔禁卫兵、庭勇\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n木板教堂、锚地、牛车\n\n在北欧（Northern Europe）多场战争当中，丹麦人（Danes）都扮演着极为重要的角色，他们通常是与挪威（Norway）一同对抗瑞典人（Swedes）。拿破仑战争（Napoleonic Wars）期间，丹麦人则是在被不列颠人（British）攻击后选择与法兰西人（French）合作。</string>
 		<string _locid="605197" symbol="cStringCivNameRomanians">罗马尼亚人</string>
-		<string _locid="605198" symbol="cStringCivRolloverRomanians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt; 欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以在瓦尔多篷车训练罗姆农民——不占用人口空间的村民。罗姆农民建造上限随获得船运数量增加而提升，瓦尔多篷车、彩绘修道院和福尔特雷亚策堡垒建造上限随进入新时代提升。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n弩兵（乔霍达尔侍从）、散兵（多罗班特兵）、骑射弓兵（瓦拉几亚骑马弓兵）、龙骑兵（罗肖尔龙骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n沃伊沃德统帅、罗姆农民、受训熊、瓦尔多篷车、莱费久受雇兵、沃讷托尔兵、博亚尔贵族、骡炮兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n喀尔巴阡放牧场、彩绘修道院、巡回马戏团、福尔特雷亚策堡垒。\n\n罗马尼亚王国（Kingdom of Romania）位于东西方交汇点，其历史渊源可追溯至瓦拉几亚（Wallachia）的公国，“穿刺者”弗拉德三世（Vlad III "the Impaler"）曾在此顽强抵抗奥斯曼人（Ottoman）的扩张。罗马尼亚统治者守护着欧洲（Europe）东南界，通过持续不断的战争、外交手段以及喀尔巴阡山脉（Carpathians）坚固的山口要塞，捍卫了基督教世界（Christendom）。</string>
+		<string _locid="605198" symbol="cStringCivRolloverRomanians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以在瓦尔多篷车训练罗姆农民——不占用人口空间的村民。罗姆农民建造上限随获得船运数量增加而提升，瓦尔多篷车、彩绘修道院和福尔特雷亚策堡垒建造上限随进入新时代提升。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n弩兵（乔霍达尔侍从）、散兵（多罗班特兵）、骑射弓兵（瓦拉几亚骑马弓兵）、龙骑兵（罗肖尔龙骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n沃伊沃德统帅、罗姆农民、受训熊、瓦尔多篷车、莱费久受雇兵、沃讷托尔兵、博亚尔贵族、骡炮兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n喀尔巴阡放牧场、彩绘修道院、巡回马戏团、福尔特雷亚策堡垒\n\n罗马尼亚王国（Kingdom of Romania）位于东西方交汇点，其历史渊源可追溯至瓦拉几亚（Wallachia）的公国，“穿刺者”弗拉德三世（Vlad III "the Impaler"）曾在此顽强抵抗奥斯曼人（Ottoman）的扩张。罗马尼亚统治者守护着欧洲（Europe）东南界，通过持续不断的战争、外交手段以及喀尔巴阡山脉（Carpathians）坚固的山口要塞，捍卫了基督教世界（Christendom）。</string>
 		<string _locid="605199">哥本哈根</string>
 		<string _locid="605200">布加勒斯特</string>
 		<string _locid="605201">喀尔巴阡放牧场</string>
@@ -6273,17 +6276,17 @@
         <string _locid="605592">芬兰马育马</string>
         <string _locid="605593">哈卡佩尔和芬兰骑手生命值提升。所有其他骑兵训练变快。</string>
 		<string _locid="605594">供灵石</string>
-		<string _locid="605595">派萨米村民（和驯鹿）前往供灵石举行特有萨米仪式。</string>
-		<string _locid="605596">萨米村民</string>
+		<string _locid="605595">派萨米诺埃迪通灵者（和驯鹿）前往供灵石举行特有萨米仪式。</string>
+		<string _locid="605596">萨米诺埃迪通灵者</string>
 		<string _locid="605597">VIL 萨米村民</string>
 		<string _locid="605598">村民，收集资源，可以建造特有萨米建筑，不占用人口空间。</string>
-		<string _locid="605599">2 萨米村民外加 1 驯鹿</string>
-		<string _locid="605600">3 萨米村民外加 1 驯鹿</string>
-		<string _locid="605601">4 萨米村民外加 1 驯鹿</string>
+		<string _locid="605599">3 萨米诺埃迪通灵者 + 1 驯鹿</string>
+		<string _locid="605600">3 萨米诺埃迪通灵者 + 1 驯鹿</string>
+		<string _locid="605601">4 萨米诺埃迪通灵者 +1 驯鹿</string>
 		<string _locid="605602">“库克萨”杯子</string>
-		<string _locid="605603">运送 5 萨米村民，萨米村民在供灵石效率翻倍。</string>
-		<string _locid="605604">举行【约伊克歌谣仪式】从而持续生成萨米村民。</string>
-		<string _locid="605605">你的村民正在举行【约伊克歌谣仪式】从而持续生成萨米村民。</string>
+		<string _locid="605603">运送 5 萨米诺埃迪通灵者，萨米诺埃迪通灵者在供灵石效率增强。</string>
+		<string _locid="605604">举行【约伊克歌谣仪式】从而持续生成萨米诺埃迪通灵者。</string>
+		<string _locid="605605">你的村民正在举行【约伊克歌谣仪式】从而持续生成萨米诺埃迪通灵者。</string>
 		<string _locid="605606">举行【驯鹿标记仪式】从而提升驯鹿训练效率和增肥速度。</string>
 		<string _locid="605607">你的村民举行【驯鹿标记仪式】从而提升驯鹿训练效率和增肥速度。</string>
 		<string _locid="605608">【队伍】“加克蒂”传统服饰</string>
@@ -6337,7 +6340,7 @@
 		<string _locid="605656">房舍/食物建筑</string>
 		<string _locid="605657">巴卡塔</string>
 		<string _locid="605658" symbol="cStringCivNameMuisca">穆伊斯卡人</string>
-		<string _locid="605659" symbol="cStringCivRolloverMuisca">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n从矿区收集钱币快 10%。. 博伊奥小舍生成圭查战士。钱币收集效率可以变得极高，不过钱币消耗同时变高。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n圭查战士（疾行兵、矛兵、弓兵、投石兵）、神庙卫兵、 奇基祭司、金筏。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n博伊奥小舍、圭查住地、金匠坊、围寨。\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n太阳仪式、神庙防卫仪式\n\n在美洲（America），穆伊斯卡人（Muisca）和阿兹特克人（Aztec）、玛雅人（Mayan）、印加人（Inca）并称最先进的原住民文明。穆伊斯卡人的社会极为虔诚，有着精湛的技艺，同时形成了强大的联盟。</string>
+		<string _locid="605659" symbol="cStringCivRolloverMuisca">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n从矿区收集钱币快 10%。. 博伊奥小舍生成圭查战士。钱币收集效率可以变得极高，不过钱币消耗同时变高。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n圭查战士（疾行兵、矛兵、弓兵、投石兵）、神庙卫兵、 奇基祭司、金筏\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n博伊奥小舍、圭查住地、金匠坊、围寨\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n太阳仪式、神庙防卫仪式\n\n在美洲（America），穆伊斯卡人（Muisca）和阿兹特克人（Aztec）、玛雅人（Mayan）、印加人（Inca）并称最先进的原住民文明。穆伊斯卡人的社会极为虔诚，有着精湛的技艺，同时形成了强大的联盟。</string>
 		<string _locid="605660">3 圭查战士</string>
 		<string _locid="605661">6 圭查战士</string>
 		<string _locid="605662">10 圭查战士</string>
@@ -6398,7 +6401,7 @@
 		<string _locid="605717">转变为另一单位</string>
 		<string _locid="605718">60 钱币成本——圭查疾行兵：移动迅速的战士，配备棍锤。可以轻易脱离战斗。擅于对付散兵和炮械。</string>
 		<string _locid="605719">65 钱币成本——圭查吹管手：远距步兵，使用吹管。发射带毒飞镖，造成持续伤害。</string>
-		<string _locid="605720">65 铅笔成本——圭查矛兵：重步兵，配备长矛。擅于对付骑兵和建筑。</string>
+		<string _locid="605720">65 钱币成本——圭查矛兵：重步兵，配备长矛。擅于对付骑兵和建筑。</string>
 		<string _locid="605721">70 钱币成本——圭查投石兵：远距战士，投掷流星索造成区域效果。流星索可以减慢敌人。擅于对付骑兵。</string>
 		<string _locid="605722">通用步兵</string>
 		<string _locid="605723">金饰筏</string>
@@ -6816,7 +6819,7 @@
 		<string _locid="606135">火枪兵，来自苏格兰低地，近身使用长枪作战。</string>
 		<string _locid="606136">加洛格拉斯异族兵</string>
 		<string _locid="606137">迅速的重装盖尔雇佣剑士，造成区域伤害。</string>
-		<string _locid="606138">肯恩兵</string>
+		<string _locid="606138">克恩兵</string>
 		<string _locid="606139">旧时代步兵，投掷标枪。擅于近身对付骑兵。</string>
 		<string _locid="606140">边界掠夺者</string>
 		<string _locid="606141">远距骑兵，投掷斧头作战。同时擅于近身作战。</string>		
@@ -6828,10 +6831,10 @@
 		<string _locid="606147">帝国誓约派成员</string>
 		<string _locid="606148">誓约派成员攻击力和生命值提升。</string>
 		<string _locid="606149">氏族战士攻击力和生命值提升，对村民和治疗者伤害力提升。</string>
-		<string _locid="606150">骨干肯恩兵</string>
-		<string _locid="606151">卫队肯恩兵</string>
-		<string _locid="606152">帝国肯恩兵</string>
-		<string _locid="606153">肯恩兵攻击力和生命值提升。</string>
+		<string _locid="606150">骨干克恩兵</string>
+		<string _locid="606151">卫队克恩兵</string>
+		<string _locid="606152">帝国克恩兵</string>
+		<string _locid="606153">克恩兵攻击力和生命值提升。</string>
 		<string _locid="606154">骨干低地人</string>
 		<string _locid="606155">低地人攻击力和生命值提升。</string>
 		<string _locid="606156">革新高地兵</string>
@@ -6873,11 +6876,11 @@
         <string _locid="606192">10 氏族战士</string>
         <string _locid="606193">12 氏族战士</string>
         <string _locid="606194">24 氏族战士</string>
-        <string _locid="606195">8 肯恩兵</string>
-        <string _locid="606196">10 肯恩兵</string>
-        <string _locid="606197">24 肯恩兵</string>
-        <string _locid="606198">12 肯恩兵</string>
-        <string _locid="606199">20 肯恩兵</string>
+        <string _locid="606195">8 克恩兵</string>
+        <string _locid="606196">10 克恩兵</string>
+        <string _locid="606197">24 克恩兵</string>
+        <string _locid="606198">12 克恩兵</string>
+        <string _locid="606199">20 克恩兵</string>
         <string _locid="606200">6 低地人</string>
         <string _locid="606201">8 低地人</string>
         <string _locid="606202">14 低地人</string>
@@ -6900,7 +6903,7 @@
         <string _locid="606219">阔刃大剑</string>
         <string _locid="606220">加洛格拉斯异族兵变慢，伤害力提升。</string>	
         <string _locid="606221">密枪阵型</string>
-        <string _locid="606222">肯恩兵和低地人近身攻击和对骑兵伤害力提升。</string>	
+        <string _locid="606222">克恩兵和低地人近身攻击和对骑兵伤害力提升。</string>	
         <string _locid="606223">高尔夫运动</string>
         <string _locid="606224">单位可视范围提升，远距单位攻击可及范围提升。</string>	
         <string _locid="606225">“凯赫恩”氏族武装</string>
@@ -7259,15 +7262,115 @@
         <string _locid="606576">3 查鲁阿掠袭兵</string>
         <string _locid="606577">4 查鲁阿掠袭兵</string>
         <string _locid="606578">6 查鲁阿掠袭兵</string>
-	
-    <string _locid="41865" symbol="cStringdeBagpiperFrighten">死亡风笛</string>	
-    <string _locid="130916">阔刃大剑斩击</string>
-    <string _locid="130917">蓄力能力：一次自上而下的巨剑重击，造成区域伤害。</string>
-    <string _locid="130619">风笛手</string>
-    <string _locid="130638">音乐家，来自高地，其传统曲调增强邻近步兵生命值，邻近敌方步兵伤害力降低。</string>
-    <string _locid="130606">骨干风笛手</string>
-    <string _locid="130610">卫队风笛手</string>
-    <string _locid="130614">帝国风笛手</string>
+        <string _locid="606579">中东</string>
+		<string _locid="606580" symbol="cStringCivNamePersians">波斯人</string>
+		<string _locid="606581" symbol="cStringCivRolloverPersians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以在瓦尔多篷车训练罗姆农民——不占用人口空间的村民。罗姆农民建造上限随获得船运数量增加而提升，瓦尔多篷车、彩绘修道院和福尔特雷亚策堡垒建造上限随进入新时代提升。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n弩兵（乔霍达尔侍从）、散兵（多罗班特兵）、骑射弓兵（瓦拉几亚骑马弓兵）、龙骑兵（罗肖尔龙骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n沃伊沃德统帅、罗姆农民、受训熊、瓦尔多篷车、莱费久受雇兵、沃讷托尔兵、博亚尔贵族、骡炮兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n喀尔巴阡放牧场、彩绘修道院、巡回马戏团、福尔特雷亚策堡垒。\n\n罗马尼亚王国（Kingdom of Romania）位于东西方交汇点，其历史渊源可追溯至瓦拉几亚（Wallachia）的公国，“穿刺者”弗拉德三世（Vlad III "the Impaler"）曾在此顽强抵抗奥斯曼人（Ottoman）的扩张。罗马尼亚统治者守护着欧洲（Europe）东南界，通过持续不断的战争、外交手段以及喀尔巴阡山脉（Carpathians）坚固的山口要塞，捍卫了基督教世界（Christendom）。</string>
+        <string _locid="606582">伊斯法罕</string>
+        <string _locid="606583">勃艮第人</string>
+        <string _locid="606584" symbol="cStringCivRolloverBurgundians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n葡萄园缓慢种植葡萄藤并进行自动采集，每种变体提供不同效果。从城镇中心召集征募单位时获得佛兰德民兵而非常规民兵。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（法令长枪兵）、弩兵（阿巴莱特里耶弩兵）、宪骑兵（法令宪骑兵）、掷弹兵（投弹手）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n宪骑兵、简装戎兵、蛇铳手、弗拉芒民兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n葡萄园\n\n勃艮第人（Burgundian）是法兰西人（French）分支阵营，取材自 15 世纪的勃艮第公国（Duchy of Burgundy）。勃艮第人以拥有巨量财富、奢华宫廷和强大军队而闻名——他们的标志性军队由重甲骑兵、职业步兵和早期火器组成。</string>
+        <string _locid="606585">勃艮第</string>
+        <string _locid="606586">“大胆者”查理</string>
+        <string _locid="606587">“大胆者”查理致力于将勃艮第打造成一个独立的欧洲国家，他通过军事征伐和外交手段扩张领土和增强政治影响力。查理通过军事改革实现了勃艮第军队的现代化，建立出一支纪律严明、训练有素的职业军队，该军队将传统的重骑兵与组织逐渐专业化的步兵及火器结合在了一起。</string>
+		<string _locid="606588">佛兰德民兵</string>
+		<string _locid="606589">训练迅速的近距步兵，迅速失去生命值，抗敌能力持续下降。擅于对付骑兵。</string>
+		<string _locid="606590">征募：召集一批佛兰德民兵保卫该城镇！</string>
+		<string _locid="606591">骨干宪骑兵</string>
+		<string _locid="606592">革新法令宪骑兵</string>
+		<string _locid="606593">法令宪骑兵</string>
+		<string _locid="606594">帝国级法令宪骑兵</string>
+		<string _locid="606595">帝国法令宪骑兵</string>
+		<string _locid="606596">法令宪骑兵攻击力和生命值提升。</string>
+		<string _locid="606597">宪骑兵攻击力、生命值和护甲提升。</string>
+		<string _locid="606598">简装戎兵</string>
+		<string _locid="606599">迅速的近距骑兵，牺牲攻击力获得机动力。擅于对付炮械。</string>
+		<string _locid="606600">骨干简装戎兵</string>
+		<string _locid="606601">卫队简装戎兵</string>
+		<string _locid="606602">帝国简装戎兵</string>
+		<string _locid="606603">迅速的近距骑兵，牺牲攻击力获得机动力。擅于对付炮械。</string>
+		<string _locid="606604">革新法令长枪兵</string>
+		<string _locid="606605">法令长枪兵</string>
+		<string _locid="606606">帝国级法令长枪兵</string>
+		<string _locid="606607">帝国法令长枪兵</string>
+		<string _locid="606608">法令长枪兵攻击力和生命值提升。</string>
+		<string _locid="606609">长枪兵攻击力、生命值和远距护甲提升。</string>
+		<string _locid="606610">革新阿巴莱特里耶弩兵</string>
+		<string _locid="606611">阿巴莱特里耶弩兵</string>
+		<string _locid="606612">帝国级阿巴莱特里耶弩兵</string>
+		<string _locid="606613">帝国阿巴莱特里耶弩兵</string>
+		<string _locid="606614">阿巴莱特里耶弩兵攻击力和生命值提升。</string>
+		<string _locid="606615">弩兵攻击力、生命值和可及范围提升。</string>
+		<string _locid="606616">革新投弹手</string>
+		<string _locid="606617">投弹手</string>
+		<string _locid="606618">帝国级投弹手</string>
+		<string _locid="606619">帝国投弹手</string>
+		<string _locid="606620">投弹手攻击力和生命值提升。</string>
+		<string _locid="606621">掷弹兵攻击力和生命值提升，获得便携臼炮。</string>
+		<string _locid="606622">蛇铳手</string>
+		<string _locid="606623">可靠的散兵，造成范围较小的区域伤害，但是攻击速度较慢。擅于对付步兵。</string>
+		<string _locid="606624">骨干蛇铳手</string>
+		<string _locid="606625">卫队蛇铳手</string>
+		<string _locid="606626">帝国蛇铳手</string>
+		<string _locid="606627">蛇铳手攻击力和生命值提升。</string>
+		<string _locid="606628">霞多丽葡萄藤</string>
+		<string _locid="606629">可以像常规浆果灌木丛一样被村民收集资源。从中收集资源时，葡萄园产出食物。</string>
+		<string _locid="606630">黑皮诺葡萄藤</string>
+		<string _locid="606631">可以像常规浆果灌木丛一样被村民收集资源。从中收集资源时，葡萄园产出钱币，产出速度较快。</string>
+		<string _locid="606632">葡萄园</string>
+		<string _locid="606633">缓慢、无限的钱币来源。收集者上限 10。可以配置为产出霞多丽葡萄或黑皮诺葡萄并从中收集资源。</string>
+		<string _locid="606634">种植黑皮诺葡萄藤</string>
+		<string _locid="606635">配置该葡萄园种植黑皮诺葡萄藤。葡萄园从黑皮诺葡萄藤收集钱币，收集效率较高。</string>
+		<string _locid="606636">该葡萄园正在种植黑皮诺葡萄藤。</string>
+		<string _locid="606637">种植霞多丽葡萄藤</string>
+		<string _locid="606638">配置该葡萄园种植霞多丽葡萄藤。从霞多丽葡萄藤收集资源时，葡萄园同时提供食物涓流。</string>
+		<string _locid="606639">该葡萄园正在种植霞多丽葡萄藤。</string>
+		<string _locid="606640">公爵府邸</string>
+		<string _locid="606641">所有骑兵生命值提升。</string>
+		<string _locid="606642">勃艮第改革</string>
+		<string _locid="606643">步兵训练变快，但是钱币成本增加。</string>
+		<string _locid="606644">法令兵团“孔帕涅·多尔多南斯”</string>
+		<string _locid="606645">勃艮第御用卫队升级和其后的帝国级升级变低廉。</string>
+		<string _locid="606646">佛兰德运动</string>
+		<string _locid="606647">5 佛兰德民兵抵达你的家乡城市集结点。升级佛兰德民兵为骨干级。</string>
+		<string _locid="606648">佛兰德起义</string>
+		<string _locid="606649">10 佛兰德民兵抵达你的家乡城市集结点。升级佛兰德民兵为卫队级。</string>
+		<string _locid="606650">佛兰德革命</string>
+		<string _locid="606651">15 佛兰德民兵抵达你的家乡城市集结点。升级佛兰德民兵为帝国级。</string>
+		<string _locid="606652">骨干佛兰德民兵</string>
+		<string _locid="606653">卫队佛兰德民兵</string>
+		<string _locid="606654">帝国佛兰德民兵</string>
+		<string _locid="606655">佛兰德革命</string>
+		<string _locid="606656">佛兰德民兵不在失去生命值，可以在城镇中心发送多轮佛兰德民兵并予以升级。</string>
+		<string _locid="606657">4 简装戎兵</string>
+		<string _locid="606658">5 简装戎兵</string>
+		<string _locid="606659">9 简装戎兵</string>
+		<string _locid="606660">7 蛇铳手</string>
+		<string _locid="606661">9 蛇铳手</string>
+		<string _locid="606662">8 蛇铳手</string>
+		<string _locid="606663">12 蛇铳手</string>
+		<string _locid="606664">14 蛇铳手</string>
+		<string _locid="606665">2 宪骑兵</string>
+		<string _locid="606666">3 宪骑兵</string>
+		<string _locid="606667">5 宪骑兵</string>
+		<string _locid="606668">6 宪骑兵</string>
+		<string _locid="606669">4 宪骑兵</string>
+		<string _locid="606670">银行机构</string>
+		<string _locid="606671">根据当前拥有的房舍数量，每 1 房舍获得 100 钱币。</string>
+		<string _locid="606672">【队伍】公爵宝库</string>
+		<string _locid="606673">富有的低地诸国</string>
+		<string _locid="606674">定居者训练变快，但是食物成本被替换为钱币。</string>
+		<string _locid="606675">勃艮第军械库</string>
+		<string _locid="606676">基础兵工厂升级免费，先进升级（先进兵工厂升级）成本减半。</string>
+		<string _locid="606677">布鲁日商贸展</string>
+		<string _locid="606678">贸易路线收入提升，升级变低廉。</string>
+		<string _locid="606679">勃艮第红酒贸易</string>
+		<string _locid="606680">6 蛇铳手</string>
+		<string _locid="606681">佛兰德行会</string>
+		<string _locid="606682">金羊毛骑士团</string>
+		<string _locid="606683">骑兵单位攻击力和生命值提升。</string>
+		<string _locid="606684">勃艮第商人</string>
+		<string _locid="606685">完全重设市场购买和出售兑换率，耕作和市场科技成本降低。</string>
+        <string _locid="606686">佩罗讷条约</string>
+        <string _locid="606687">向你的教堂提供勃艮第人特有改良。</string>
 		
 	
 </Language>
