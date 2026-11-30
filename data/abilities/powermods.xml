@@ -1321,23 +1321,87 @@
     <placement forceonmap="1" ally="">full</placement>
     <soundset type="StartSound" listenertype="All">PowerCalps</soundset>
   </power>
-  <power name="deBagpiperAura" type="GeneralEffect">
-    <displaynameid>104912</displaynameid>
-    <rolloverid>63758</rolloverid>
-    <icon>resources\images\icons\abilities\passive_gaelic_support.png</icon>
-    <allowduringnorush>1</allowduringnorush>
-  </power>
-  <power name="deBagpiperFrightenAura" type="GeneralEffect">
-    <displaynameid>41865</displaynameid>
-    <rolloverid>41860</rolloverid>
-    <icon>resources\images\icons\abilities\passive_pipes_death.png</icon>
-    <allowduringnorush>1</allowduringnorush>
-  </power>
   <power name="CircusXPGenerationPassive" type="UnitAction">
     <displaynameid>605203</displaynameid>
     <rolloverid>606314</rolloverid>
     <icon>resources\images\icons\fire_pit\CircusXP_on.png</icon>
     <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="WelshBardAura" type="GeneralEffect">
+    <displaynameid>606724</displaynameid>
+    <rolloverid>606725</rolloverid>
+    <icon>resources\images\icons\abilities\passive_bard.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="AbilityInspiringFlagWelsh" type="TempUnit">
+    <displaynameid>110177</displaynameid>
+    <rolloverid>606755</rolloverid>
+    <icon>resources\images\icons\abilities\ability_inspiring_flag_welsh.png</icon>
+    <minimapeventtime sendalertto="ally">1</minimapeventtime>
+    <activetime>5</activetime>
+    <createunit quantity="1" radius="0" delay="0.0" permanent="" singleinstance="">deInspiringFlag</createunit>
+    <placement forceonmap="1">full</placement>
+    <rangeindicatorprotoid radius="24.0" indicatorcount="16" speed="0.6">PowerRanger</rangeindicatorprotoid>
+    <allowduringnorush>1</allowduringnorush>
+    <displayplacementruleserrors>1</displayplacementruleserrors>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+  </power>
+  <power name="PowerWelshRebellion" type="GeneralEffect">
+    <timerrolloverid>606758</timerrolloverid>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>60</activetime>
+      <effect type="Data" amount="0.40" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractInfantry</target>
+      </effect>
+      <effect type="Data" amount="0.40" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractCavalry</target>
+      </effect>
+      <effect type="Data" amount="0.40" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractArtillery</target>
+      </effect>
+      <effect type="Data" amount="0.40" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractWarShip</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">Settler</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="Huntable" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="deFishingHole" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="AbstractBerryBush" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="TextOutput">62282</effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="Herdable" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="AbstractMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="Tree" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="Plantation" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="WelshPasture" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="AbstractWhale" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractFishingBoat</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.80" subtype="WorkRate" unittype="AbstractFish" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractFishingBoat</target>
+      </effect>
+	<allowduringnorush>1</allowduringnorush>
+    <placement forceonmap="1" ally="">full</placement>
+    <soundset type="StartSound" listenertype="All">PowerWelshRebellion</soundset>
   </power>
   
 </powermods>    

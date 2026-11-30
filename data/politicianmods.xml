@@ -955,4 +955,6 @@
   </politicianwarministerromanian>
   <politicianmarksmanburgundians portraitfilename="ui\ingame\politicians\politician_marksman" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman.png">
   </politicianmarksmanburgundians>
+  <politicianmarksmanwelsh portraitfilename="ui\ingame\politicians\politician_marksman_welsh" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman_welsh.png">
+  </politicianmarksmanwelsh>
 </politicianmods>

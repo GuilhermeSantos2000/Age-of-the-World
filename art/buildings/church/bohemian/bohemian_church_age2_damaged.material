@@ -1,0 +1,58 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\church\bohemian\textures\Bohemian_Church_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\church\bohemian\textures\Bohemian_Church_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\church\bohemian\textures\Bohemian_Church_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\church\bohemian\textures\Bohemian_Church_mata_Details">
+      </texture>
+      <texture name="Emissive" override="buildings\church\bohemian\textures\Bohemian_Church_mata_Emissive">
+      </texture>
+      <vector4 name="EmissiveColor" override="1.000, 0.780, 0.365, 1.000">
+      </vector4>
+      <float name="EmissiveIntensity" override="1.4000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\town_center\west\age_3\textures\veg_fern_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\town_center\west\age_3\textures\veg_fern_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\town_center\west\age_3\textures\veg_fern_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_Normals">
+      </texture>
+      <texture name="Masks" override="homecity\spanish\spanish_colony_house_01\textures\Bush_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

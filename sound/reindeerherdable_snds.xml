@@ -4,6 +4,10 @@
       <soundset name="Reindeer_Selection">
       </soundset>
     </soundtype>
+    <soundtype name="Death">
+      <soundset name="BisonDie">
+      </soundset>
+    </soundtype>
     <soundtype name="Creation">
       <soundset name="SettlerBirth">
       </soundset>

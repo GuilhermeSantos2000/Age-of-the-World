@@ -1,0 +1,28 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\house\house_generic_a\textures\house_generic_a_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\house\house_generic_a\textures\house_generic_a_matA_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\house\house_generic_a\textures\house_generic_a_matA_Masks">
+      </texture>
+      <texture name="Details" override="buildings\house\house_generic_a\textures\house_generic_a_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matd">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

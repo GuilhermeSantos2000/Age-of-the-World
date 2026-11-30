@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>606780</nameID>
+   <tooltipID>606781</tooltipID>
+   <forcedciv>Welsh</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_welsh.png</icon>
+   <chatset>Owain</chatset>
+   <playerNames>
+      <nameID>606780<civ>Welsh</civ></nameID> 
+    </playerNames>
+</AI>

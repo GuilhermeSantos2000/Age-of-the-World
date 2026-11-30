@@ -130,6 +130,15 @@ void initCivUnitTypes()
 	     xsEnableRule("buildingBoosterMonitor");
 	     xsEnableRule("farmingBoosterBuildingMonitor");
       }
+	  
+	  if (cMyCiv == cCivWelsh)
+      {
+         gHouseUnit = cUnitTypeWelshLonghouse;
+	     gFarmUnit = cUnitTypeWelshPasture;
+		 gLivestockPenUnit = cUnitTypeWelshPasture;
+		 		 
+		 cMaxSettlersPerFarm = 10;
+      }
 	    
 	  if (cMyCiv == cCivRapaNuy)
       {
@@ -820,6 +829,14 @@ void initArrays()
       xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeBlockhouse);
       xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeStable);
       xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeArtilleryDepot);
+   }
+   else if (cMyCiv == cCivBritish)
+   {
+      gMilitaryBuildings = xsArrayCreateInt(4, -1, "Military Buildings");
+      xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeBarracks);
+      xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeArcheryRange);
+      xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeStable);
+      xsArraySetInt(gMilitaryBuildings, 3, cUnitTypeArtilleryDepot);
    }
    else if (cMyCiv == cCivDEMaltese)
    {

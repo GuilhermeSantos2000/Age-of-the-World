@@ -25,7 +25,7 @@
 	<string _locid="35379">Villagers gather Coin from Estates, Rice Paddies and Apiaries faster.</string>
 	<string _locid="35379">Villagers gather Coin from Estates, Rice Paddies and Apiaries faster.</string>
     <string _locid="47222">For the rest of the game, a steady trickle of Coin enriches you, and your Estates or Silk Plantations are more productive.</string>
-    <string _locid="47138">Farm, Estate, Pasture and Manavai upgrades available before the Imperial Age are now free.</string>
+    <string _locid="47138">Farm, Estate, Grazing Ground and Manavai upgrades available before the Imperial Age are now free.</string>
     <string _locid="110265">Age-Up Cards:</string>
     <string _locid="69440">A Samurai musters at every Castle or Tower.</string>
     <string _locid="101565">Towers get a cannon attack and more hitpoints (Towers built on walls will not benefit from the hitpoints increase).</string>
@@ -178,7 +178,7 @@
 	<string _locid="599325">2 Crewmates</string>
 	<string _locid="599326">Helsinki</string>
     <string _locid="599328" symbol="cStringCivNameFinnish">Finns</string>
-    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; European\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nOutlaw-type units occupy one less population space. Maatilas allow two resources to be gathered at once.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nPikeman (Lifgardet Pikemen), Hackapell (Björneborg Hakkapeliittas)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nKarelian Jaeger, Karelian Spearman, White Guard, Hackapell, Finnish Riders, Sámi Noaidi (Homecity).\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nMercenary Lodging, Maatila, Lingonberry Orchard (Homecity), Reindeer Farm (Sámi Noaidi, Homecity), Sieidi (Sámi Noaidi, Homecity).\n\nFor a long time, the Finns and the Swedes shared the same history, since Finnish mercenaries served in the swedish army. Later they were conquered by the Soviets and only recently have they successfully fought for their independence.</string>
+    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; European\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nOutlaw-type units occupy one less population space. Maatilas allow two resources to be gathered at once.\n&lt;color=1.0, 1.0, 0.0&gt;Royal guard units:&lt;/color&gt;\nPikeman (Lifgardet Pikemen), Hackapell (Björneborg Hakkapeliittas)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nKarelian Jaeger, Karelian Spearman, White Guard, Hackapell, Finnish Riders, Sámi Villager (Homecity).\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nMercenary Lodging, Maatila, Lingonberry Orchard (Homecity), Reindeer Farm (Sámi Villager, Homecity), Sieidi (Sámi Villager, Homecity).\n\nFor a long time, the Finns and the Swedes shared the same history, since Finnish mercenaries served in the swedish army. Later they were conquered by the Soviets and only recently have they successfully fought for their independence.</string>
 	<string _locid="599330">Angkor</string>
     <string _locid="599331" symbol="cStringCivNameKhmers">Cambodian Khmers</string>
     <string _locid="599332" symbol="cStringCivRolloverKhmers">&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nCheaper stables: the Elephant Stables. Entire cavalry and artillery consists of Elephants.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nBhuddist Archer, Bokator Swordsman, Ph'Kak Warrior, Angkor Guard, War Elephant, Elephant Archer, Flamethrower Elephant, Ballista Elephant, Powder Keg Elephant.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nElepant Stables, Chicken Coop, Tower.\n&lt;color=1.0, 1.0, 0.0&gt;Wonders:&lt;/color&gt;\nAngkor Wat, Baksei Chamkrong, The Victory Gate, Lolei Temple, Phnom Yat.\n\nThe Khmer Empire was at it's peak in the 12th century. In the post-angkorian era the Khmers were concentrated mostly in Cambodia, where they were constantly fighting back invaders, namely the Siamese and the Vietnamese, and later, the French.</string>
@@ -1101,7 +1101,7 @@
 		<string _locid="600361">Logging Lodge</string>
 		<string _locid="600362">Druid Hut</string>
 		<string _locid="600363">Heals nearby units and trains Druids that can also heal units themselves.</string>
-		<string _locid="600364">Pasture</string>
+		<string _locid="600364">Grazing Ground</string>
 		<string _locid="600365">Spawns cows over time. Livestock can also be tasked to this building to fatten faster over time.</string>
 		<string _locid="600366">Spawn Cow</string>
 		<string _locid="600367">Watch Tower</string>
@@ -2840,7 +2840,7 @@
         <string _locid="602141">Mulberry Cattle Feed</string>
         <string _locid="602142">Massively increases the rate at which cattle fatten when tasked to a Grain Kraal or Herbalist Market.</string>
         <string _locid="602143">Sacrificial Slaughters</string>
-        <string _locid="602144">When this card arrives ALL your herdables (except Amasi Cows) are exchanged for a large amount of XP and the Shipment you spent to send this card is restored.</string>>
+        <string _locid="602144">When this card arrives ALL your herdables (except Amasi Cows) are exchanged for a large amount of XP and the Shipment you spent to send this card is restored.</string>
         <string _locid="602145">Amadlozi</string>>
         <string _locid="602146">Reduces the cost of Towers and increases their hitpoints.</string>>
         <string _locid="602147">Abaphansi</string>
@@ -2900,14 +2900,14 @@
         <string _locid="602201">Toldería</string>
         <string _locid="602202">Chárrua shelter that supports 10 population and can be packed up and later transformed into a Chárrua building for 100 less Wood.</string>
 		<string _locid="602203" symbol="cStringCivNameCharrua">Charrúa</string>
-        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Native American\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nTheir unique houses, the Tolderías, can be packed into a Charrúan Traveler than can in turn transform into any building very slowly but for free. They have extra hunting upgrades at the Market and instead of Farms they have Pastures which spawn Wild Cattle they can hunt, lure hunts, fatten herdables and contain hunting yield upgrades that can eventually turn the Cattle into Rubia Gallegas which provide infinite food. They can also train cavalry in batches of 7 at their unique Corral.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nAphia, Ña Tinú, Lai Detí, Charrúan Malonero, Juai Jabalinero, Trotón Riflero, Macanero, Incendiario Montado, Captured Falconet.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nToldería, Pasture, Fabric Hut, Charrúan Corral, Siege Camp.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Ceremonies:&lt;/color&gt;\nHunting Ceremony\n\nThe Charrúa people were semi-nomadic hunter-gatherers who lived throughout Uruguay and the Northeast of Argentina as well as Southern Brazil. The Charrúa warriors became very skilled in battle and for this reason they are pivotal heroes in modern Uruguayan culture. Allegedly, the Charrúas killed the Spanish explorers on their first arrival. This led to three centuries of resistance and rebellion. Not only did the Charrúas fight against the Spanish; they were also involved in battles at times against the British, Portuguese and later Brazilian powers.</string>
+        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;Culture:&lt;/color&gt; Native American\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nTheir unique houses, the Tolderías, can be packed into a Charrúan Traveler than can in turn transform into any building very slowly but for free. They have extra hunting upgrades at the Market and instead of Farms they have Grazing Grounds which spawn Wild Cattle they can hunt, lure hunts, fatten herdables and contain hunting yield upgrades that can eventually turn the Cattle into Rubia Gallegas which provide infinite food. They can also train cavalry in batches of 7 at their unique Corral.\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nAphia, Ña Tinú, Lai Detí, Charrúan Malonero, Juai Jabalinero, Trotón Riflero, Macanero, Incendiario Montado, Captured Falconet.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nToldería, Grazing Ground, Fabric Hut, Charrúan Corral, Siege Camp.\n&lt;color=1.0, 1.0, 0.0&gt;Unique Ceremonies:&lt;/color&gt;\nHunting Ceremony\n\nThe Charrúa people were semi-nomadic hunter-gatherers who lived throughout Uruguay and the Northeast of Argentina as well as Southern Brazil. The Charrúa warriors became very skilled in battle and for this reason they are pivotal heroes in modern Uruguayan culture. Allegedly, the Charrúas killed the Spanish explorers on their first arrival. This led to three centuries of resistance and rebellion. Not only did the Charrúas fight against the Spanish; they were also involved in battles at times against the British, Portuguese and later Brazilian powers.</string>
 	    <string _locid="602205" symbol="cStringCultureCharrua">Charrúa</string>
         <string _locid="602206">Rio De La Plata</string>
         <string _locid="602207">A Native villager that can't gather coin. Can gather all other resources.</string>
-        <string _locid="602208">Pasture</string>
+        <string _locid="602208">Grazing Ground</string>
         <string _locid="602209">Spawns 2 Wild Cattle that can be immediately gathered for food when built, and generates more over time. Can also fatten other livestock and lures hunt.</string>
         <string _locid="602210">Wild Cattle</string>
-        <string _locid="602211">Wild Cattle that the Charrúa can hunt for food. Their build limit is 5 per each Pasture you currently have.</string>
+        <string _locid="602211">Wild Cattle that the Charrúa can hunt for food. Their build limit is 5 per each Grazing Ground you currently have.</string>
         <string _locid="602212">Siege Camp</string>
         <string _locid="602213">Fabric Hut</string>
         <string _locid="602214">Charrúan Corral</string>
@@ -3076,7 +3076,7 @@
         <string _locid="602377">4 Charrúan travelers</string>
         <string _locid="602378">5 Charrúan travelers and 400 Wood added to your resource inventory</string>
         <string _locid="602379">7 Charrúan travelers and 30% cheaper buildings</string>
-        <string _locid="602380">Wild Rubia Gallega cows that the Charrúa can hunt for an unlimited supply of food. Their build limit is 5 per each Pasture you currently have.</string>
+        <string _locid="602380">Wild Rubia Gallega cows that the Charrúa can hunt for an unlimited supply of food. Their build limit is 5 per each Grazing Ground you currently have.</string>
         <string _locid="602381">Missionary</string>
         <string _locid="602382">VIL Missionary</string>
         <string _locid="602383">Unique Jesuit Villager that constructs buildings and gathers resources, has no ranged attack but can (slowly) heal nearby injured units.</string>
@@ -5898,7 +5898,7 @@
 		<string _locid="605214">Archery Range</string>
 		<string _locid="605215">Trains, upgrades and researches upgrades for archer units.</string>	
 		<string _locid="605216">Cheshire Bowmen</string>
-		<string _locid="605217">Longsword attack and hitpoints increased and they become able to benefit from Combat promotions to receive extra hitpoints and damage for each defeated enemy military unit.</string>
+		<string _locid="605217">Longbowman attack and hitpoints increased and they become able to benefit from Combat promotions to receive extra hitpoints and damage for each defeated enemy military unit.</string>
 		<string _locid="605218">Cheshire Bowman</string>
 		<string _locid="605219">Imperial Cheshire Bowman</string>
 		<string _locid="605220">Cheshire Bowman attack and hitpoints greatly increased.</string>
@@ -6276,17 +6276,17 @@
         <string _locid="605592">Finnhorse Breeding</string>
         <string _locid="605593">Hackapell and Finnish Rider hitpoints increased. All other cavalry trains faster.</string>
 		<string _locid="605594">Sieidi</string>
-		<string _locid="605595">Task Sámi Noaidis (and Reindeers) on the Sieidi to perform unique Sámi ceremonies.</string>
-		<string _locid="605596">Sámi Noaidi</string>
+		<string _locid="605595">Task Sámi Villagers (and Reindeers) on the Sieidi to perform unique Sámi ceremonies.</string>
+		<string _locid="605596">Sámi Villager</string>
 		<string _locid="605597">VIL Sámi Villager</string>
 		<string _locid="605598">Villager that gathers resources, can build unique Sámi buildings, and costs no population.</string>
-		<string _locid="605599">2 Sámi Noaidis + 1 Reindeer</string>
-		<string _locid="605600">3 Sámi Noaidis + 1 Reindeer</string>
-		<string _locid="605601">4 Sámi Noaidis + 1 Reindeer</string>
+		<string _locid="605599">2 Sámi Villagers + 1 Reindeer</string>
+		<string _locid="605600">3 Sámi Villagers + 1 Reindeer</string>
+		<string _locid="605601">4 Sámi Villagers + 1 Reindeer</string>
 		<string _locid="605602">Kuksa</string>
-		<string _locid="605603">Ships 5 Sámi Noaidis and increases their effectiveness at the Sieidi.</string>
-		<string _locid="605604">Perform an Joik Ceremony to spawn Sámi Noaidis over time.</string>
-		<string _locid="605605">Your Villagers are performing an Joik Ceremony, spawning Sámi Noaidis over time.</string>
+		<string _locid="605603">Ships 5 Sámi Villagers and increases their effectiveness at the Sieidi.</string>
+		<string _locid="605604">Perform an Joik Ceremony to spawn Sámi Villagers over time.</string>
+		<string _locid="605605">Your Villagers are performing an Joik Ceremony, spawning Sámi Villagers over time.</string>
 		<string _locid="605606">Perform an Reindeer Marking Ceremony to increase the train rate and fattening rate of Reindeers.</string>
 		<string _locid="605607">Your Villagers are performing an Reindeer Marking Ceremony, increasing the train rate and fattening rate of Reindeers.</string>
 		<string _locid="605608">TEAM Gákti</string>
@@ -7371,6 +7371,99 @@
 		<string _locid="606685">Fully resets the Market buy and sell rates and reduces the cost of Farming and Market technologies.</string>
         <string _locid="606686">Treaty of Péronne</string>
         <string _locid="606687">Provides your Church with unique Burgundian improvements.</string>
+        <string _locid="606688">Sicilians</string>
+        <string _locid="606689" symbol="cStringCivRolloverSicilians">\n&lt;color=1.0, 1.0, 0.0&gt;Variant Civ Of:&lt;/color&gt; Italians\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nVineyards slowly produce grape vines from which they gather from automatically, each variant providing a different bonus. Calling a Levy from the Town Center spawns Flemish Militia instead of the regular Militiamen.\n&lt;color=1.0, 1.0, 0.0&gt;Royal Guard Units:&lt;/color&gt;\nPikeman (Ordonnance Pikemen), Crossbowman (Arbalétriers), Gendarme (Gendarme D'Ordonnance), Grenadier (Bombardiers)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nGendarme, Coustillier, Couleuvrinier, Flemish Militia.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\nVineyard\n\nThe Burgundians represent a powerful French offshoot inspired by the Duchy of Burgundy during the 15th century. Renowned for their immense wealth, lavish court and formidable military, the Burgundians developed a distinctive army combining heavily armoured cavalry, professional infantry and early gunpowder weapons.</string>
+        <string _locid="606690">Palermo</string>
+        <string _locid="606691">Confraternita</string>
+        <string _locid="606692">Società di Mutuo Soccorso</string>
+        <string _locid="606693">Welsh</string>
+        <string _locid="606694" symbol="cStringCivRolloverWelsh">\n&lt;color=1.0, 1.0, 0.0&gt;Variant Civ Of:&lt;/color&gt; British\n&lt;color=1.0, 1.0, 0.0&gt;Civilization bonus:&lt;/color&gt;\nWelsh Longhouses trickle Food. Pastures slowly produce Sheep. Halberdiers and Cavalry Archers are available one age earlier but Grenadiers, Falconets and Culverins are only available one age later.\n&lt;color=1.0, 1.0, 0.0&gt;Royal Guard Units:&lt;/color&gt;\nPikeman (Gwynedd Spearman), Longbowman (Gwent Longbowman), Halberdier (Red Dragon Guard)\n&lt;color=1.0, 1.0, 0.0&gt;Unique units:&lt;/color&gt;\nLongbowman, Bonnedig Javelinman, Marcher Knight, Bard.\n&lt;color=1.0, 1.0, 0.0&gt;Unique buildings:&lt;/color&gt;\Welsh Longhouse, Pasture\n\nLed by the legendary Owain Glyndŵr, the Welsh seek to reclaim their independence and restore the glory of their homeland. Masters of the longbow and fierce defenders of their rugged lands, they unite under the Red Dragon to challenge those who threaten their sovereignty.</string>
+        <string _locid="606695">Machynlleth</string>
+        <string _locid="606696">Pasture</string>
+		<string _locid="606697">Slow, infinite source of Food limited to 10 gatherers. Slowly produces Sheep and fatterns livestock.</string>
+        <string _locid="606698">Welsh Longhouse</string>
+		<string _locid="606699">Supports 15 population and trickles Food.</string>
+		<string _locid="606700">Gwent Longbowmen</string>
+		<string _locid="606701">Gwent Longbowman</string>
+		<string _locid="606702">Imperial Gwent Longbowmen</string>
+		<string _locid="606703">Imperial Gwent Longbowman</string>
+		<string _locid="606704">Gwent Longbowman attack and hitpoints increased.</string>
+		<string _locid="606705">Longbowman attack, hitpoints and damaged against buildings increased.</string>
+		<string _locid="606706">Veteran Halberdier</string>
+		<string _locid="606707">Red Dragon Guards</string>
+		<string _locid="606708">Red Dragon Guard</string>
+		<string _locid="606709">Imperial Red Dragon Guards</string>
+		<string _locid="606710">Imperial Red Dragon Guard</string>
+		<string _locid="606711">Red Dragon Guard attack and hitpoints increased.</string>
+		<string _locid="606712">Halberdier attack and hitpoints increased and they become able to benefit from Combat promotions to receive extra hitpoints and damage for each defeated enemy military unit.</string>
+		<string _locid="606713">Marcher Knight</string>
+		<string _locid="606714">Heavy and cavalry with high hitpoints. Good against light infantry.</string>
+		<string _locid="606715">Gwynedd Spearmen</string>
+		<string _locid="606716">Gwynedd Spearman</string>
+		<string _locid="606717">Imperial Gwynedd Spearmen</string>
+		<string _locid="606718">Imperial Gwynedd Spearman</string>
+		<string _locid="606719">Gwynedd Spearman attack and hitpoints increased.</string>
+		<string _locid="606721">Pikeman attack, hitpoints and range (extra) increased.</string>
+		<string _locid="606722">Bard</string>
+		<string _locid="606723">Welsh harp player whose tunes slowly heal nearby idle units and increases allies' damage.</string>
+		<string _locid="606724">Bardic Inspiration</string>
+		<string _locid="606725">Passive Ability: Slowly heals nearby idle units and increases allies' damage.</string>
+		<string _locid="606726">Bonnedig Javelinman</string>
+		<string _locid="606727">Stealthy ranged infantry. Good against cavalry in melee.</string>
+		<string _locid="606728">Veteran Marcher Knight</string>
+		<string _locid="606729">Guard Marcher Knight</string>
+		<string _locid="606730">Imperial Marcher Knight</string>
+		<string _locid="606731">Marcher Knight attack and hitpoints increased.</string>
+		<string _locid="606732">Veteran Bonnedig Javelinman</string>
+		<string _locid="606733">Guard Bonnedig Javelinman</string>
+		<string _locid="606734">Imperial Bonnedig Javelinman</string>
+		<string _locid="606735">Bonnedig Javelinman attack and hitpoints increased.</string>
+		<string _locid="606736">TEAM Welsh Cattle</string>
+		<string _locid="606737">Welsh Wool Trade</string>
+		<string _locid="606738">When this card arrives ALL your herdables are exchanged for a large amount of Coin.</string>
+		<string _locid="606739">6 Bonnedig Javelinmen</string>
+		<string _locid="606740">8 Bonnedig Javelinmen</string>
+		<string _locid="606741">14 Bonnedig Javelinmen</string>
+		<string _locid="606742">9 Bonnedig Javelinmen</string>
+		<string _locid="606743">16 Bonnedig Javelinmen</string>
+		<string _locid="606744">4 Marcher Knights</string>
+		<string _locid="606745">7 Marcher Knights</string>
+		<string _locid="606746">5 Marcher Knights</string>
+		<string _locid="606747">8 Marcher Knights</string>
+		<string _locid="606748">4 Rockets</string>
+		<string _locid="606749">Monmouth Archery</string>
+		<string _locid="606750">Archer type units deal more damage, especially against buildings.</string>
+		<string _locid="606751">Welsh Marches</string>
+		<string _locid="606752">Welsh infantry move faster.</string>
+		<string _locid="606753">Draig Goch</string>
+		<string _locid="606754">Allows your explorer to plant an Inspiring Flag and Red Dragon Guards upgrades for Halberdiers becomes cheaper.</string>
+		<string _locid="606755">Plants the Draig Goch Welsh flag to boost morale! Nearby military units (excluding artillery) and buildings inflict more damage and are created faster. Flags cannot be planted near starting Town Centers, and only one flag can be planted at a time.</string>
+		<string _locid="606756">Glyndŵr Rebellion</string>
+		<string _locid="606757">Arrives Fast! For one minute, your military units train exceptionally fast but your villager train and gather slightly slower.</string>
+		<string _locid="606758">The Glyndŵr Rebellion is in full effect!</string>
+		<string _locid="606759">Mountain Warfare</string>
+		<string _locid="606760">All your land military units gain increased vision and slowly regenerate hitpoints.</string>
+		<string _locid="606761">Gwŷr Y Gogledd</string>
+		<string _locid="606762">Bonnedig Javelimen attack and hitpoints increased.</string>
+		<string _locid="606763">The Land of Song</string>
+		<string _locid="606764">Bard build limit and area heal rate doubled.</string>
+		<string _locid="606765">Castles of Wales</string>
+		<string _locid="606766">Ships a Fort Wagon to your town, allowing you to construct a mighty Fort. Permits you to have an extra Fort and instantly researches Star Fort and Revetment.</string>
+		<string _locid="606767">The Eisteddfod</string>
+		<string _locid="606768">TEAM 2 Bards</string>
+		<string _locid="606769">4 Bards</string>
+		<string _locid="606770">TEAM gets 2 free Bards.</string>
+		<string _locid="606771">Welsh Retainer</string>
+		<string _locid="606772">Welsh Retinues</string>
+        <string _locid="606773">Delivers 12 Welsh Retainers (Hussars).</string>
+		<string _locid="606774">Bardic Traditions</string>
+        <string _locid="606775">Delivers 5 Bards. Bards become free.</string>
+		<string _locid="606776">Welsh Hillsides</string>
+        <string _locid="606777">Villagers gather faster from Pastures and herdables.</string>
+		<string _locid="606778">The Tripartite Indenture</string>
+        <string _locid="606779">Provides your Church with unique Welsh improvements.</string>
+        <string _locid="606780">Owain Glyndŵr</string>
+        <string _locid="606781">Owain Glyndŵr led the great Welsh uprising against English rule beginning in 1400. He was proclaimed Prince of Wales in 1404 and managed to unite a considerable portion of Wales behind his cause.</string>
 		
 	
 </Language>

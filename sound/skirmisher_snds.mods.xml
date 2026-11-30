@@ -64,6 +64,8 @@
               <soundset name="RomanianMilitaryAttack">
               </soundset>
             </choice>
+          </targetlogic>
+        </choice>
       </civlogic>
     </soundtype>
   </protounit>

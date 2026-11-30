@@ -1,0 +1,17 @@
+<tactics>
+  <action>
+    <name stringid="42178">Gather</name>
+    <type>Gather</type>
+    <maxrange>0.5</maxrange>
+    <addresourcestoinventory>1</addresourcestoinventory>
+  </action>
+  <action>
+    <name>NoaidiGather</name>
+    <type>Gather</type>
+    <maxrange>1</maxrange>
+    <donotdepositresources>1</donotdepositresources>
+    <rate type="deNatNoaidi">1.0</rate>
+    <rate type="deNatMercNoaidi">1.0</rate>
+  </action>
+  <tactic>Normal<action>NoaidiGather</action><action>Gather</action></tactic>
+</tactics>

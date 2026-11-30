@@ -34,6 +34,10 @@
           <soundset name="FrenchMonitorSelect">
           </soundset>
         </choice>
+        <choice name="Welsh">
+          <soundset name="WelshMilitarySelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Death">
@@ -76,6 +80,10 @@
         </choice>
         <choice name="Burgundians">
           <soundset name="FrenchMonitorAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="WelshMilitaryAcknowledge">
           </soundset>
         </choice>
       </civlogic>

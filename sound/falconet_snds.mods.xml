@@ -34,6 +34,10 @@
           <soundset name="FrenchFalconetSelect">
           </soundset>
         </choice>
+        <choice name="Welsh">
+          <soundset name="WelshMilitarySelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -142,6 +146,18 @@
             </choice>
             <choice name="enemy">
               <soundset name="FrenchFalconetAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Welsh">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="WelshMilitaryAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="WelshMilitaryAttack">
               </soundset>
             </choice>
           </targetlogic>

@@ -1,0 +1,1024 @@
+<protounitsoundmods>
+  <protounit name="Settler">
+    <soundtype name="Select">
+      <variationlogic>
+        <choice name="0">
+          <civlogic>
+            <choice name="CherokeeMain">
+              <soundset name="DEAmericanSettlerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Finnish">
+              <soundset name="FinnishVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="CircleOfOssus">
+              <soundset name="CircleOfOssusVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Georgians">
+              <soundset name="GeorgianVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Armenians">
+              <soundset name="ArmenianVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="KnightsOfStJohn">
+              <soundset name="KnightsOfStJohnVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Bohemians">
+              <soundset name="BohemianVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Scots">
+              <soundset name="ScottishVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Romanians">
+              <soundset name="RomanianVillagerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Burgundians">
+              <soundset name="FrenchSettlerMaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Welsh">
+              <soundset name="WelshVillagerMaleSelect">
+              </soundset>
+            </choice>
+          </civlogic>
+        </choice>
+        <choice name="1">
+          <civlogic>
+            <choice name="CherokeeMain">
+              <soundset name="DEAmericanSettlerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Finnish">
+              <soundset name="FinnishVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="CircleOfOssus">
+              <soundset name="CircleOfOssusVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Georgians">
+              <soundset name="GeorgianVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Armenians">
+              <soundset name="ArmenianVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="KnightsOfStJohn">
+              <soundset name="KnightsOfStJohnVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Bohemians">
+              <soundset name="BohemianVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Scots">
+              <soundset name="ScottishVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Romanians">
+              <soundset name="RomanianVillagerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Burgundians">
+              <soundset name="FrenchSettlerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Welsh">
+              <soundset name="WelshVillagerFemaleSelect">
+              </soundset>
+            </choice>
+          </civlogic>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Grunt">
+      <variationlogic>
+        <choice name="0">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="1">
+          <soundset name="GenericFemaleGrunt">
+          </soundset>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Death">
+      <variationlogic>
+        <choice name="0">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="1">
+          <soundset name="GenericFemaleDeath">
+          </soundset>
+        </choice>
+      </variationlogic>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="SettlerBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <variationlogic>
+        <choice name="0">
+          <civlogic>
+            <choice name="CherokeeMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="DEAmericanSettlerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="DEAmericanSettlerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="DEAmericanSettlerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="DEAmericanSettlerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="DEAmericanSettlerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="DEAmericanSettlerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="DEAmericanSettlerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="DEAmericanSettlerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="DEAmericanSettlerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Finnish">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="FinnishVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="FinnishVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="FinnishVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="FinnishVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="FinnishVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="FinnishVillagerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="FinnishVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="FinnishVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="FinnishVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="CircleOfOssus">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CircleOfOssusVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CircleOfOssusVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CircleOfOssusVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CircleOfOssusVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CircleOfOssusVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CircleOfOssusVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CircleOfOssusVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CircleOfOssusVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CircleOfOssusVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Georgians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="GeorgianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="GeorgianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="GeorgianVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="GeorgianVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="GeorgianVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="GeorgianVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="GeorgianVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="GeorgianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="GeorgianVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Armenians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="ArmenianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="ArmenianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="ArmenianVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="ArmenianVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="ArmenianVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="ArmenianVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="ArmenianVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="ArmenianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="ArmenianVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="KnightsOfStJohn">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="KnightsOfStJohnVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="KnightsOfStJohnVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="KnightsOfStJohnVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="KnightsOfStJohnVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="KnightsOfStJohnVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="KnightsOfStJohnVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="KnightsOfStJohnVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="KnightsOfStJohnVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="KnightsOfStJohnVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Bohemians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="BohemianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="BohemianVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="BohemianVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="BohemianVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="BohemianVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="BohemianVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="BohemianVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="BohemianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="BohemianVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Scots">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="ScottishVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="ScottishVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="ScottishVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="ScottishVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="ScottishVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="ScottishVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="ScottishVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="ScottishVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="ScottishVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Romanians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="RomanianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="RomanianVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="RomanianVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="RomanianVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="RomanianVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="RomanianVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="RomanianVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="RomanianVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="RomanianVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Burgundians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="FrenchSettlerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="FrenchSettlerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="FrenchSettlerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="FrenchSettlerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="FrenchSettlerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="FrenchSettlerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="FrenchSettlerMaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="FrenchSettlerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="FrenchSettlerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Welsh">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="WelshVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="WelshVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="WelshVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="WelshVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="WelshVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="WelshVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="WelshVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="WelshVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="WelshVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+          </civlogic>
+        </choice>
+        <choice name="1">
+          <civlogic>
+            <choice name="CherokeeMain">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="DEAmericanSettlerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="DEAmericanSettlerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="DEAmericanSettlerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="DEAmericanSettlerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="DEAmericanSettlerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="DEAmericanSettlerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="DEAmericanSettlerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="DEAmericanSettlerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="DEAmericanSettlerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Finnish">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="FinnishVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="FinnishVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="FinnishVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="FinnishVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="FinnishVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="FinnishVillagerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="FinnishVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="FinnishVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="FinnishVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="CircleOfOssus">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="CircleOfOssusVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="CircleOfOssusVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="CircleOfOssusVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="CircleOfOssusVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="CircleOfOssusVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="CircleOfOssusVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="CircleOfOssusVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="CircleOfOssusVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="CircleOfOssusVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Georgians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="GeorgianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="GeorgianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="GeorgianVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="GeorgianVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="GeorgianVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="GeorgianVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="GeorgianVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="GeorgianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="GeorgianVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Armenians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="ArmenianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="ArmenianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="ArmenianVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="ArmenianVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="ArmenianVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="ArmenianVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="ArmenianVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="ArmenianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="ArmenianVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="KnightsOfStJohn">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="KnightsOfStJohnVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="KnightsOfStJohnVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="KnightsOfStJohnVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="KnightsOfStJohnVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="KnightsOfStJohnVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="KnightsOfStJohnVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="KnightsOfStJohnVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="KnightsOfStJohnVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="KnightsOfStJohnVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Bohemians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="BohemianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="BohemianVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="BohemianVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="BohemianVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="BohemianVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="BohemianVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="BohemianVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="BohemianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="BohemianVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Scots">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="ScottishVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="ScottishVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="ScottishVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="ScottishVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="ScottishVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="ScottishVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="ScottishVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="ScottishVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="ScottishVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Romanians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="RomanianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="RomanianVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="RomanianVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="RomanianVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="RomanianVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="RomanianVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="RomanianVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="RomanianVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="RomanianVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Burgundians">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="FrenchSettlerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="FrenchSettlerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="FrenchSettlerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="FrenchSettlerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="FrenchSettlerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="FrenchSettlerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="FrenchSettlerFemaleGatherCoin">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="FrenchSettlerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="FrenchSettlerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Welsh">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="WelshVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="WelshVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="WelshVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="WelshVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="WelshVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="WelshVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="WelshVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="WelshVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="WelshVillagerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+          </civlogic>
+        </choice>
+      </variationlogic>
+    </soundtype>
+  </protounit>
+</protounitsoundmods>

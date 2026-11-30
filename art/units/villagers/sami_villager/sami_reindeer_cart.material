@@ -1,0 +1,34 @@
+<material>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\europeans\sami_gatherer\textures\sami_deer_matb_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\europeans\sami_gatherer\textures\sami_deer_matb_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\europeans\sami_gatherer\textures\sami_deer_matb_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\europeans\sami_gatherer\textures\sami_sled_matc_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\europeans\sami_gatherer\textures\sami_sled_matc_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\europeans\sami_gatherer\textures\sami_sled_matc_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="mata">
+    <materialdef name="default_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\moroccan_details\Moroccan_Invisible_BaseColor">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

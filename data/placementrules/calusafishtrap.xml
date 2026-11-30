@@ -1,0 +1,3 @@
+<placementrules>
+  <distanceatmostfromtype player="any" foundation="any" distance="0" errorstringid="602411">AbstractFishOrWhale</distanceatmostfromtype>
+</placementrules>

@@ -62,6 +62,10 @@
           <soundset name="FrenchFishingBoatSelect">
           </soundset>
         </choice>
+        <choice name="Welsh">
+          <soundset name="WelshVillagerMaleSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Death">
@@ -132,6 +136,10 @@
         </choice>
         <choice name="Burgundians">
           <soundset name="FrenchFishingBoatAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="WelshVillagerMaleAcknowledge">
           </soundset>
         </choice>
       </civlogic>

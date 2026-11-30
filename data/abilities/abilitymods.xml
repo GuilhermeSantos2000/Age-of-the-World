@@ -250,6 +250,7 @@
     <ability>PowerBalloonFrench<tech>DEHCShipBalloonsFrench</tech><rof>200</rof><activetimecooldown>true</activetimecooldown></ability>
     <ability>deRecruitGuardianDanish<tech>DEHCExplorerDanish</tech><rof>90</rof></ability>
     <ability>deUnitHealthRegen<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+    <ability>AbilityInspiringFlagWelsh<tech>HCWelshDraigGoch</tech><rof>180</rof><donotforcestop>true</donotforcestop></ability>
   </explorer>
   <xpiroquoiswarchief>
     <ability>PowerHeal<tech>BigFirepitSecretSociety</tech><rof>120</rof><activetimecooldown>true</activetimecooldown></ability>
@@ -1361,4 +1362,7 @@
   <danishchurch>
     <ability>deTriangulation<rof>630</rof><typecountrofbonus unittype="deChurchDanish">60</typecountrofbonus><typecountrofbonus unittype="Outpost">15</typecountrofbonus><typecountrofbonus unittype="deBatteryTower">15</typecountrofbonus><typecountrofbonuscap>0.90</typecountrofbonuscap><tech>DEHCTychosObservatory</tech><castonself>true</castonself><usebigabilitybutton3>true</usebigabilitybutton3><activetimecooldown>true</activetimecooldown></ability>
   </danishchurch>
+  <welshbard>
+    <ability>WelshBardAura<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+  </welshbard>
 </abilitymods>

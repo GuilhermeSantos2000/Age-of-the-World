@@ -18,6 +18,14 @@
           <soundset name="RomanianPriestSelect">
           </soundset>
         </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchSurgeonSelect">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="WelshPriestSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -48,6 +56,14 @@
         </choice>
         <choice name="Romanians">
           <soundset name="RomanianPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchSurgeonAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="WelshPriestAcknowledge">
           </soundset>
         </choice>
       </civlogic>

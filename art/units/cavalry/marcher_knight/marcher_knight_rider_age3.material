@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\cavalry\marcher_knight\textures\marcher_knight_rider_age3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\cavalry\marcher_knight\textures\marcher_knight_rider_age3_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\cavalry\marcher_knight\textures\marcher_knight_rider_age3_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\cavalry\marcher_knight\textures\marcher_knight_rider_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

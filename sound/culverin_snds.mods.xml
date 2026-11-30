@@ -1,5 +1,5 @@
 <protounitsoundmods>
-  <protounit name="Falconet">
+  <protounit name="Culverin">
     <soundtype name="Select">
       <civlogic>
         <choice name="Finnish">
@@ -32,6 +32,10 @@
         </choice>
         <choice name="Burgundians">
           <soundset name="FrenchCulverinSelect">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="WelshMilitarySelect">
           </soundset>
         </choice>
       </civlogic>
@@ -142,6 +146,18 @@
             </choice>
             <choice name="enemy">
               <soundset name="FrenchCulverinAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Welsh">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="WelshMilitaryAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="WelshMilitaryAttack">
               </soundset>
             </choice>
           </targetlogic>

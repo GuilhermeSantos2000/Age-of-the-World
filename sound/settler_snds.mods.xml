@@ -44,6 +44,10 @@
               <soundset name="FrenchSettlerMaleSelect">
               </soundset>
             </choice>
+            <choice name="Welsh">
+              <soundset name="WelshVillagerMaleSelect">
+              </soundset>
+            </choice>
           </civlogic>
         </choice>
         <choice name="1">
@@ -86,6 +90,10 @@
             </choice>
             <choice name="Burgundians">
               <soundset name="FrenchSettlerFemaleSelect">
+              </soundset>
+            </choice>
+            <choice name="Welsh">
+              <soundset name="WelshVillagerFemaleSelect">
               </soundset>
             </choice>
           </civlogic>
@@ -524,6 +532,46 @@
                 </choice>
               </targetlogic>
             </choice>
+            <choice name="Welsh">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="WelshVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="WelshVillagerMaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="WelshVillagerMaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="WelshVillagerMaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="WelshVillagerMaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="WelshVillagerMaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="WelshVillagerMaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="WelshVillagerMaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="WelshVillagerMaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
           </civlogic>
         </choice>
         <choice name="1">
@@ -924,6 +972,46 @@
                 </choice>
                 <choice name="AbstractFruit">
                   <soundset name="FrenchSettlerFemaleGatherFruit">
+                  </soundset>
+                </choice>
+              </targetlogic>
+            </choice>
+            <choice name="Welsh">
+              <targetlogic>
+                <choice name="default">
+                  <soundset name="WelshVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="enemy">
+                  <soundset name="WelshVillagerFemaleAttack">
+                  </soundset>
+                </choice>
+                <choice name="build">
+                  <soundset name="WelshVillagerFemaleBuild">
+                  </soundset>
+                </choice>
+                <choice name="Huntable">
+                  <soundset name="WelshVillagerFemaleGatherMeat">
+                  </soundset>
+                </choice>
+                <choice name="Tree">
+                  <soundset name="WelshVillagerFemaleGatherWood">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFarm">
+                  <soundset name="WelshVillagerFemaleFarm">
+                  </soundset>
+                </choice>
+                <choice name="AbstractMine">
+                  <soundset name="WelshVillagerFemaleMine">
+                  </soundset>
+                </choice>
+                <choice name="AbstractResourceCrate">
+                  <soundset name="WelshVillagerFemaleAcknowledge">
+                  </soundset>
+                </choice>
+                <choice name="AbstractFruit">
+                  <soundset name="WelshVillagerFemaleGatherFruit">
                   </soundset>
                 </choice>
               </targetlogic>

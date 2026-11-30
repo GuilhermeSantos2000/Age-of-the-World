@@ -1,0 +1,320 @@
+<protounitsoundmods>
+  <protounit name="Explorer">
+    <soundtype name="Select">
+      <civlogic>
+        <choice name="Jesuits">
+          <soundset name="SpanishExplorerSelect">
+          </soundset>
+        </choice>
+        <choice name="Finnish">
+          <soundset name="FinnishExplorerSelect">
+          </soundset>
+        </choice>
+        <choice name="Bohemians">
+          <soundset name="BohemianExplorerSelect">
+          </soundset>
+        </choice>
+        <choice name="Danes">
+          <soundset name="DanishExplorerSelect">
+          </soundset>
+        </choice>
+        <choice name="Scots">
+          <soundset name="MorganBlackSelect">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianVoivodeSelect">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchExplorerSelect">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="WelshExplorerSelect">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Grunt">
+      <civlogic>
+        <choice name="Jesuits">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="Finnish">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="Bohemians">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="Danes">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="Scots">
+          <soundset name="MorganBlackGrunt">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Death">
+      <civlogic>
+        <choice name="Jesuits">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="Finnish">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="Bohemians">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="Danes">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="Scots">
+          <soundset name="MorganBlackDeath">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Creation">
+      <soundset name="MilitaryBirth">
+      </soundset>
+    </soundtype>
+    <soundtype name="Acknowledge">
+      <civlogic>
+        <choice name="Jesuits">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="SpanishExplorerAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="SpanishExplorerAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Finnish">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="FinnishExplorerAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="FinnishExplorerAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Bohemians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="BohemianExplorerAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="BohemianExplorerAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Danes">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="DanishExplorerAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="DanishExplorerAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Scots">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="MorganBlackAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="MorganBlackAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Romanians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="RomanianVoivodeAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="RomanianVoivodeAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Burgundians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="FrenchExplorerAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="FrenchExplorerAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Welsh">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="WelshExplorerAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="WelshExplorerAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Claim">
+      <civlogic>
+        <choice name="Jesuits">
+          <soundset name="SpanishExplorerClaim">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchExplorerClaim">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="KnockOut">
+      <civlogic>
+        <choice name="Jesuits">
+          <soundset name="SpanishExplorerDisabled">
+          </soundset>
+        </choice>
+        <choice name="Finnish">
+          <soundset name="JohnBlackDeath">
+          </soundset>
+        </choice>
+        <choice name="Bohemians">
+          <soundset name="JohnBlackDeath">
+          </soundset>
+        </choice>
+        <choice name="Danes">
+          <soundset name="JohnBlackDeath">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchExplorerDisabled">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="JohnBlackDeath">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="KnockOutRevived">
+      <civlogic>
+        <choice name="Jesuits">
+          <soundset name="SpanishExplorerRevived">
+          </soundset>
+        </choice>
+        <choice name="Finnish">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+        <choice name="Bohemians">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+        <choice name="Danes">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+        <choice name="Scots">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchExplorerRevived">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+    <soundtype name="Ransomed">
+      <civlogic>
+        <choice name="Jesuits">
+          <soundset name="SpanishExplorerRansomed">
+          </soundset>
+        </choice>
+        <choice name="Finnish">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+        <choice name="Bohemians">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+        <choice name="Danes">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+        <choice name="Scots">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchExplorerRansomed">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
+      </civlogic>
+    </soundtype>
+  </protounit>
+</protounitsoundmods>

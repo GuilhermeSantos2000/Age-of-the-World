@@ -30,6 +30,10 @@
           <soundset name="FrenchExplorerSelect">
           </soundset>
         </choice>
+        <choice name="Welsh">
+          <soundset name="WelshExplorerSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -62,6 +66,10 @@
           <soundset name="GenericMaleGrunt">
           </soundset>
         </choice>
+        <choice name="Welsh">
+          <soundset name="GenericMaleGrunt">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Death">
@@ -91,6 +99,10 @@
           </soundset>
         </choice>
         <choice name="Burgundians">
+          <soundset name="GenericMaleDeath">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
           <soundset name="GenericMaleDeath">
           </soundset>
         </choice>
@@ -186,6 +198,18 @@
             </choice>
           </targetlogic>
         </choice>
+        <choice name="Welsh">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="WelshExplorerAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="WelshExplorerAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Claim">
@@ -222,6 +246,10 @@
           <soundset name="FrenchExplorerDisabled">
           </soundset>
         </choice>
+        <choice name="Welsh">
+          <soundset name="JohnBlackDeath">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="KnockOutRevived">
@@ -250,6 +278,10 @@
           <soundset name="FrenchExplorerRevived">
           </soundset>
         </choice>
+        <choice name="Welsh">
+          <soundset name="JohnBlackRevive">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Ransomed">
@@ -276,6 +308,10 @@
         </choice>
         <choice name="Burgundians">
           <soundset name="FrenchExplorerRansomed">
+          </soundset>
+        </choice>
+        <choice name="Welsh">
+          <soundset name="JohnBlackRevive">
           </soundset>
         </choice>
       </civlogic>

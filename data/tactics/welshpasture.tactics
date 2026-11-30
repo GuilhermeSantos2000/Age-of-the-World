@@ -1,0 +1,12 @@
+<tactics>
+  <action>
+    <name stringid="68971">MaintainSheep</name>
+    <type>Maintain</type>
+    <rate type="Sheep">1.0</rate>
+    <maintaintrainpoints>70</maintaintrainpoints>
+    <active>1</active>
+    <persistent>1</persistent>
+    <buildlimitsuspend>1</buildlimitsuspend>
+  </action>
+  <tactic>Normal<action>MaintainSheep</action></tactic>
+</tactics>

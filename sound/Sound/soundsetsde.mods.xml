@@ -3998,19 +3998,19 @@
     </sound>
   </soundset>
   <soundset name="ScottishPriestSelect" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Scottish\ScottishPriestSelect1.wav" volume="1.0000">
+    <sound filename="ui\Scots\ScottishPriestSelect1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Scottish\ScottishPriestSelect2.wav" volume="1.0000">
+    <sound filename="ui\Scots\ScottishPriestSelect2.wav" volume="1.0000">
     </sound>
-	<sound filename="ui\Scottish\ScottishPriestSelect3.wav" volume="1.0000">
+	<sound filename="ui\Scots\ScottishPriestSelect3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="ScottishPriestAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
-    <sound filename="ui\Scottish\ScottishPriestOrder1.wav" volume="1.0000">
+    <sound filename="ui\Scots\ScottishPriestOrder1.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Scottish\ScottishPriestOrder2.wav" volume="1.0000">
+    <sound filename="ui\Scots\ScottishPriestOrder2.wav" volume="1.0000">
     </sound>
-    <sound filename="ui\Scottish\ScottishPriestOrder3.wav" volume="1.0000">
+    <sound filename="ui\Scots\ScottishPriestOrder3.wav" volume="1.0000">
     </sound>
   </soundset>
   <soundset name="PowerCalps" volume="1.0000" maxnum="3" distance="1.0000">
@@ -4255,6 +4255,186 @@
   </soundset>
   <soundset name="UI_Select_Building_Circus" volume="1.0000" maxnum="4" distance="1.0000">
     <sound filename="ui\select_building_circus.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="UI_Select_Building_Pasture" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\select_building_pasture.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshVMAttack2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Welsh\WelshVMAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshVMSelect2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Welsh\WelshVMSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshVMOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshVMOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleBuild" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMBuild.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleFarm" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMFarm.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleMine" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMMine.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleGatherFruit" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMFruit.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleGatherMeat" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMHunt.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerMaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVMWood.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshVFAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshVFAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshVFSelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshVFSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFOrder1.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Welsh\WelshVFOrder2.wav" volume="1.0000">
+    </sound>
+	<sound filename="ui\Welsh\WelshVFOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleBuild" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFBuild.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleFarm" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFFarm.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleMine" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFMine.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleGatherFruit" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFFruit.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleGatherMeat" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFHunt.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshVillagerFemaleGatherWood" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshVFWood.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshMilitarySelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshMilitarySelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshMilitarySelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshMilitarySelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshMilitaryAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshMilitaryOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshMilitaryOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshMilitaryOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshMilitaryAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshMilitaryAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshMilitaryAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshMilitaryAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshExplorerSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshExplorerSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshExplorerSelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshExplorerSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshExplorerAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshExplorerOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshExplorerOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshExplorerOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshExplorerAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshExplorerAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshExplorerAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshExplorerAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshBardSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshBardSelect.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshBardAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshBardOrder.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshBardAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshBardAttack.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshPriestSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshPriestSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshPriestSelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshPriestSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="WelshPriestAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Welsh\WelshPriestOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshPriestOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Welsh\WelshPriestOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="PowerWelshRebellion" volume="1.0000" maxnum="3" distance="1.0000">
+    <sound filename="ui\powerwelshrebellion.wav" volume="1.0000">
     </sound>
   </soundset>
 </soundsetmods>

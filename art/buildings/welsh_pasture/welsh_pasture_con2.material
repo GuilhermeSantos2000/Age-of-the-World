@@ -1,0 +1,34 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\native_settlement\sm_fence\textures\sm_fence_mata_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\great_plains\textures\green_grass01_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\great_plains\textures\green_grass01_mata_normal">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matc">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="terrain\great_plains\textures\green_grass02_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="terrain\great_plains\textures\green_grass02_mata_normal">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

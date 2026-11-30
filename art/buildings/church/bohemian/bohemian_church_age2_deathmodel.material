@@ -1,0 +1,34 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_emissive_advanced">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\church\bohemian\textures\Bohemian_Church_age2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\church\bohemian\textures\Bohemian_Church_age2_mata_Normals">
+      </texture>
+      <texture name="Masks" override="buildings\church\bohemian\textures\Bohemian_Church_mata_Masks">
+      </texture>
+      <texture name="Details" override="buildings\church\bohemian\textures\Bohemian_Church_mata_Details">
+      </texture>
+      <texture name="Emissive" override="buildings\church\bohemian\textures\Bohemian_Church_mata_Emissive">
+      </texture>
+      <vector4 name="EmissiveColor" override="1.000, 0.780, 0.365, 1.000">
+      </vector4>
+      <float name="EmissiveIntensity" override="1.4000">
+      </float>
+    </parameters>
+  </submaterial>
+  <submaterial name="matz">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\destruction\textures\AotW_destructionsheet_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="buildings\destruction\textures\AotW_destructionsheet_mata_Masks">
+      </texture>
+      <texture name="Masks" override="buildings\destruction\textures\AotW_destructionsheet_mata_Normals">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>
