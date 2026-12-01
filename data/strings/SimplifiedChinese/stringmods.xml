@@ -25,7 +25,7 @@
 	<string _locid="35379">村民从农庄、稻田和养蜂场收集钱币变快。</string>
 	<string _locid="35379">村民从农庄、稻田和养蜂场收集钱币变快。</string>
     <string _locid="47222">在游戏剩余时间，获得稳定的钱币涓流充实库存，农庄或棉花种植园产出提升。</string>
-    <string _locid="47138">农场、农庄、放牧场和石围园地帝国时代前可获得升级变为免费。</string>
+    <string _locid="47138">农场、农庄、牧畜场和石围园地帝国时代前可获得升级变为免费。</string>
     <string _locid="110265">新时代卡片：</string>
     <string _locid="69440">每座城堡或塔楼唤来 1 武侍。</string>
     <string _locid="101565">塔楼获得火炮攻击能力并且生命值提升（不提升围墙塔楼生命值）。</string>
@@ -178,7 +178,7 @@
 	<string _locid="599325">2 船员</string>
 	<string _locid="599326">赫尔辛基</string>
     <string _locid="599328" symbol="cStringCivNameFinnish">芬兰人</string>
-    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n亡命徒类单位占用人口空间降低 1。马蒂拉农场可以同时提供两种资源。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（近卫长枪兵）、哈卡佩尔（熊城哈卡佩利塔）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n卡累利阿猎兵、卡累利阿矛兵、白卫兵、哈卡佩尔骑兵和芬兰骑手、萨米诺埃迪通灵者（家乡城市）\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n雇佣兵旅舍、马蒂拉农场、越橘果园（家乡城市）、驯鹿农场（萨米诺埃迪通灵者、家乡城市）、供灵石（萨米诺埃迪通灵者、家乡城市）\n\n在很长一段时间里，芬兰人（Finnish）和瑞典人（Swedes）的历史难以分开，芬兰人常常以雇佣兵的身份出现在瑞典人的军队之中。后来，芬兰人被俄罗斯人（Russian）征服，不久前才通过抗争获得独立。</string>
+    <string _locid="599329" symbol="cStringCivRolloverFinnish">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n亡命徒类单位占用人口空间降低 1。马蒂拉农场可以同时提供两种资源。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（近卫长枪兵）、哈卡佩尔（熊城哈卡佩利塔）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n卡累利阿猎兵、卡累利阿矛兵、白卫兵、哈卡佩尔骑兵和芬兰骑手、萨米村民（家乡城市）。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n雇佣兵旅舍、马蒂拉农场、越橘果园（家乡城市）、驯鹿农场（萨米村民、家乡城市）、供灵石（萨米村民、家乡城市）。\n\n在很长一段时间里，芬兰人（Finnish）和瑞典人（Swedes）的历史难以分开，芬兰人常常以雇佣兵的身份出现在瑞典人的军队之中。后来，芬兰人被俄罗斯人（Russian）征服，不久前才通过抗争获得独立。</string>
 	<string _locid="599330">吴哥</string>
     <string _locid="599331" symbol="cStringCivNameKhmers">柬埔寨高棉人</string>
     <string _locid="599332" symbol="cStringCivRolloverKhmers">&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n较低廉的马厩：象厩。所有骑兵和炮械由象兵组成。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n佛教弓手、斗狮刀手、普卡克长斧战士、吴哥卫兵、战象、骑象弓兵、喷火器象兵、矢炮象兵、火药桶象兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n象厩、鸡舍、塔楼\n&lt;color=1.0, 1.0, 0.0&gt;奇观：&lt;/color&gt;\n吴哥窟、巴色占空寺、胜利门、 洛莱寺、亚山\n\n高棉帝国（Khmer Empire）在 12 世纪达至鼎盛。吴哥王朝（Dynasty of Angkor）后，高棉人（Khmer）主要集中在柬埔寨（Cambodia），不断驱逐入侵者——当中包括暹罗人（Siamese）、越南人（Vietnamese）以及之后的法兰西人（French）。</string>
@@ -1101,7 +1101,7 @@
 		<string _locid="600361">伐木小屋</string>
 		<string _locid="600362">德鲁伊小屋</string>
 		<string _locid="600363">治疗邻近单位，训练德鲁伊治疗单位。</string>
-		<string _locid="600364">放牧场</string>
+		<string _locid="600364">牧畜场</string>
 		<string _locid="600365">持续生成牛。放置在该建筑的牲畜增肥变快。</string>
 		<string _locid="600366">生成牛</string>
 		<string _locid="600367">瞭望塔楼</string>
@@ -2840,7 +2840,7 @@
         <string _locid="602141">桑葚饲料</string>
         <string _locid="602142">牛在粮食围栏和药草市场增肥变快。</string>
         <string _locid="602143">祭祀屠杀</string>
-        <string _locid="602144">该卡片运抵达时，【所有】牲畜（除阿马西牛）兑换为大量经验值，重新获得发送该卡片所耗船运机会。</string>&gt;
+        <string _locid="602144">该卡片运抵达时，【所有】牲畜（除阿马西牛）兑换为大量经验值，重新获得发送该卡片所耗船运机会。</string>
         <string _locid="602145">“阿马德洛齐”守护灵</string>&gt;
         <string _locid="602146">塔楼变低廉，生命值提升。</string>&gt;
         <string _locid="602147">先人“阿巴潘西”</string>
@@ -2900,14 +2900,14 @@
         <string _locid="602201">托尔德里亚屋</string>
         <string _locid="602202">查鲁阿人居处，支持 10 人口，可以打包然后以少 100 木材成本转变为查鲁阿建筑。</string>
 		<string _locid="602203" symbol="cStringCivNameCharrua">查鲁阿人</string>
-        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n特有房舍托尔德里亚屋可以打包为查鲁阿旅人，可以免费而缓慢地转变为任意建筑。在市场有更多狩猎升级。拥有放牧场而非农场，可以生成能作为食物来源的野生牛，可以吸引猎物，可以加速牲畜增肥。放牧场同时有狩猎产出升级，最终可以将牛转变为可供无限食物的加利西亚红牛。在特有牧栏以最多 7 单位一组训练骑兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n阿皮亚兵、尼亚蒂努兵、莱德蒂飞索兵、查鲁阿掠袭兵、 骑马猎猪人、快马步枪兵、马卡内罗兵、骑马纵火者、缴获小鹰炮\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n托尔德里亚屋、放牧场、织物小屋、查鲁阿牧栏、攻坚营地\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n狩猎仪式\n\n查鲁阿人（Charrúa）是半游居狩猎采集者，分布于乌拉圭（Uruguay）、阿根廷（Argentina）东北部和巴西（Brazil）南部。查鲁阿战士擅于战斗，因此在现代乌拉圭文化中被奉为英雄群体。据称，第一次来到的西班牙人（Spanish）就被查鲁阿人全部杀死了，抵抗活动在之后的三个世纪里更是持续不断。查鲁阿人不仅仅对抗西班牙人，还曾与不列颠人（British）、葡萄牙人（Portuguese）乃至巴西人（Brazilian）交战。</string>
+        <string _locid="602204" symbol="cStringCivRolloverCharrua">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;美洲原住民\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n特有房舍托尔德里亚屋可以打包为查鲁阿旅人，可以免费而缓慢地转变为任意建筑。在市场有更多狩猎升级。拥有牧畜场而非农场，可以生成能作为食物来源的野生牛，可以吸引猎物，可以加速牲畜增肥。牧畜场同时有狩猎产出升级，最终可以将牛转变为可供无限食物的加利西亚红牛。在特有牧栏以最多 7 单位一组训练骑兵。\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n阿皮亚兵、尼亚蒂努兵、莱德蒂飞索兵、查鲁阿掠袭兵、 骑马猎猪人、快马步枪兵、马卡内罗兵、骑马纵火者、缴获小鹰炮\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n托尔德里亚屋、牧畜场、织物小屋、查鲁阿牧栏、攻坚营地\n&lt;color=1.0, 1.0, 0.0&gt;特有仪式：&lt;/color&gt;\n狩猎仪式\n\n查鲁阿人（Charrúa）是半游居狩猎采集者，分布于乌拉圭（Uruguay）、阿根廷（Argentina）东北部和巴西（Brazil）南部。查鲁阿战士擅于战斗，因此在现代乌拉圭文化中被奉为英雄群体。据称，第一次来到的西班牙人（Spanish）就被查鲁阿人全部杀死了，抵抗活动在之后的三个世纪里更是持续不断。查鲁阿人不仅仅对抗西班牙人，还曾与不列颠人（British）、葡萄牙人（Portuguese）乃至巴西人（Brazilian）交战。</string>
 	    <string _locid="602205" symbol="cStringCultureCharrua">查鲁阿人</string>
         <string _locid="602206">拉普拉塔</string>
         <string _locid="602207">原住民村民，无法收集钱币。可以收集其他各种资源。</string>
-        <string _locid="602208">放牧场</string>
+        <string _locid="602208">牧畜场</string>
         <string _locid="602209">建造完成后生成 2 野生牛，可以立即作为食物来源，同时持续产出野生牛。可以增肥其他牲畜和吸引猎物。</string>
         <string _locid="602210">野生牛</string>
-        <string _locid="602211">野生牛，可供查鲁阿人用作食物来源。每座放牧场提供 5 建造上限。</string>
+        <string _locid="602211">野生牛，可供查鲁阿人用作食物来源。每座牧畜场提供 5 建造上限。</string>
         <string _locid="602212">攻坚营地</string>
         <string _locid="602213">织物小屋</string>
         <string _locid="602214">查鲁阿牧栏</string>
@@ -3076,7 +3076,7 @@
         <string _locid="602377">4 查鲁阿旅人</string>
         <string _locid="602378">5 查鲁阿旅人和 400 木材进入库存</string>
         <string _locid="602379">7 查鲁阿旅人和建筑成本降低 30%</string>
-        <string _locid="602380">野生加利西亚红牛，可供查鲁阿人用作无限的食物来源。每座放牧场提供 5 建造上限。</string>
+        <string _locid="602380">野生加利西亚红牛，可供查鲁阿人用作无限的食物来源。每座牧畜场提供 5 建造上限。</string>
         <string _locid="602381">传教士</string>
         <string _locid="602382">VIL 传教士</string>
         <string _locid="602383">耶稣会特有村民，建造建筑和收集资源，没有远距攻击能力，不过可以缓慢治疗邻近受创单位。</string>
@@ -6276,17 +6276,17 @@
         <string _locid="605592">芬兰马育马</string>
         <string _locid="605593">哈卡佩尔和芬兰骑手生命值提升。所有其他骑兵训练变快。</string>
 		<string _locid="605594">供灵石</string>
-		<string _locid="605595">派萨米诺埃迪通灵者（和驯鹿）前往供灵石举行特有萨米仪式。</string>
-		<string _locid="605596">萨米诺埃迪通灵者</string>
+		<string _locid="605595">派萨米村民（和驯鹿）前往供灵石举行特有萨米仪式。</string>
+		<string _locid="605596">萨米村民</string>
 		<string _locid="605597">VIL 萨米村民</string>
 		<string _locid="605598">村民，收集资源，可以建造特有萨米建筑，不占用人口空间。</string>
-		<string _locid="605599">3 萨米诺埃迪通灵者 + 1 驯鹿</string>
-		<string _locid="605600">3 萨米诺埃迪通灵者 + 1 驯鹿</string>
-		<string _locid="605601">4 萨米诺埃迪通灵者 +1 驯鹿</string>
+		<string _locid="605599">2 萨米村民外加 1 驯鹿</string>
+		<string _locid="605600">3 萨米村民外加 1 驯鹿</string>
+		<string _locid="605601">4 萨米村民外加 1 驯鹿</string>
 		<string _locid="605602">“库克萨”杯子</string>
-		<string _locid="605603">运送 5 萨米诺埃迪通灵者，萨米诺埃迪通灵者在供灵石效率增强。</string>
-		<string _locid="605604">举行【约伊克歌谣仪式】从而持续生成萨米诺埃迪通灵者。</string>
-		<string _locid="605605">你的村民正在举行【约伊克歌谣仪式】从而持续生成萨米诺埃迪通灵者。</string>
+		<string _locid="605603">运送 5 萨米村民，萨米村民在供灵石效率翻倍。</string>
+		<string _locid="605604">举行【约伊克歌谣仪式】从而持续生成萨米村民。</string>
+		<string _locid="605605">你的村民正在举行【约伊克歌谣仪式】从而持续生成萨米村民。</string>
 		<string _locid="605606">举行【驯鹿标记仪式】从而提升驯鹿训练效率和增肥速度。</string>
 		<string _locid="605607">你的村民举行【驯鹿标记仪式】从而提升驯鹿训练效率和增肥速度。</string>
 		<string _locid="605608">【队伍】“加克蒂”传统服饰</string>
@@ -7267,7 +7267,7 @@
 		<string _locid="606581" symbol="cStringCivRolloverPersians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n可以在瓦尔多篷车训练罗姆农民——不占用人口空间的村民。罗姆农民建造上限随获得船运数量增加而提升，瓦尔多篷车、彩绘修道院和福尔特雷亚策堡垒建造上限随进入新时代提升。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n弩兵（乔霍达尔侍从）、散兵（多罗班特兵）、骑射弓兵（瓦拉几亚骑马弓兵）、龙骑兵（罗肖尔龙骑兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n沃伊沃德统帅、罗姆农民、受训熊、瓦尔多篷车、莱费久受雇兵、沃讷托尔兵、博亚尔贵族、骡炮兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n喀尔巴阡放牧场、彩绘修道院、巡回马戏团、福尔特雷亚策堡垒。\n\n罗马尼亚王国（Kingdom of Romania）位于东西方交汇点，其历史渊源可追溯至瓦拉几亚（Wallachia）的公国，“穿刺者”弗拉德三世（Vlad III "the Impaler"）曾在此顽强抵抗奥斯曼人（Ottoman）的扩张。罗马尼亚统治者守护着欧洲（Europe）东南界，通过持续不断的战争、外交手段以及喀尔巴阡山脉（Carpathians）坚固的山口要塞，捍卫了基督教世界（Christendom）。</string>
         <string _locid="606582">伊斯法罕</string>
         <string _locid="606583">勃艮第人</string>
-        <string _locid="606584" symbol="cStringCivRolloverBurgundians">\n&lt;color=1.0, 1.0, 0.0&gt;文化：&lt;/color&gt;欧洲人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n葡萄园缓慢种植葡萄藤并进行自动采集，每种变体提供不同效果。从城镇中心召集征募单位时获得佛兰德民兵而非常规民兵。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（法令长枪兵）、弩兵（阿巴莱特里耶弩兵）、宪骑兵（法令宪骑兵）、掷弹兵（投弹手）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n宪骑兵、简装戎兵、蛇铳手、弗拉芒民兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n葡萄园\n\n勃艮第人（Burgundian）是法兰西人（French）分支阵营，取材自 15 世纪的勃艮第公国（Duchy of Burgundy）。勃艮第人以拥有巨量财富、奢华宫廷和强大军队而闻名——他们的标志性军队由重甲骑兵、职业步兵和早期火器组成。</string>
+        <string _locid="606584" symbol="cStringCivRolloverBurgundians">\n&lt;color=1.0, 1.0, 0.0&gt;主体文明：&lt;/color&gt;法兰西人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n葡萄园缓慢种植葡萄藤并进行自动采集，每种变体提供不同效果。从城镇中心召集征募单位时获得佛兰德民兵而非常规民兵。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（法令长枪兵）、弩兵（阿巴莱特里耶弩兵）、宪骑兵（法令宪骑兵）、掷弹兵（投弹手）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n宪骑兵、简装戎兵、蛇铳手、弗拉芒民兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n葡萄园\n\n勃艮第人（Burgundian）是法兰西人（French）分支阵营，取材自 15 世纪的勃艮第公国（Duchy of Burgundy）。勃艮第人以拥有巨量财富、奢华宫廷和强大军队而闻名——他们的标志性军队由重甲骑兵、职业步兵和早期火器组成。</string>
         <string _locid="606585">勃艮第</string>
         <string _locid="606586">“大胆者”查理</string>
         <string _locid="606587">“大胆者”查理致力于将勃艮第打造成一个独立的欧洲国家，他通过军事征伐和外交手段扩张领土和增强政治影响力。查理通过军事改革实现了勃艮第军队的现代化，建立出一支纪律严明、训练有素的职业军队，该军队将传统的重骑兵与组织逐渐专业化的步兵及火器结合在了一起。</string>
@@ -7371,6 +7371,99 @@
 		<string _locid="606685">完全重设市场购买和出售兑换率，耕作和市场科技成本降低。</string>
         <string _locid="606686">佩罗讷条约</string>
         <string _locid="606687">向你的教堂提供勃艮第人特有改良。</string>
+        <string _locid="606688">西西里人</string>
+        <string _locid="606689" symbol="cStringCivRolloverSicilians">\n&lt;color=1.0, 1.0, 0.0&gt;主体文明：&lt;/color&gt;意大利人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n葡萄园缓慢种植葡萄藤并进行自动采集，每种变体提供不同效果。从城镇中心召集征募单位时获得佛兰德民兵而非常规民兵。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（法令长枪兵）、弩兵（阿巴莱特里耶弩兵）、宪骑兵（法令宪骑兵）、掷弹兵（投弹手）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n宪骑兵、简装戎兵、蛇铳手、弗拉芒民兵\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n葡萄园\n\n勃艮第人（Burgundian）是法兰西人（French）分支阵营，取材自 15 世纪的勃艮第公国（Duchy of Burgundy）。勃艮第人以拥有巨量财富、奢华宫廷和强大军队而闻名——他们的标志性军队由重甲骑兵、职业步兵和早期火器组成。</string>
+        <string _locid="606690">巴勒莫</string>
+        <string _locid="606691">善会</string>
+        <string _locid="606692">互济协会</string>
+        <string _locid="606693">威尔士人</string>
+        <string _locid="606694" symbol="cStringCivRolloverWelsh">\n&lt;color=1.0, 1.0, 0.0&gt;主体文明：&lt;/color&gt;不列颠人\n&lt;color=1.0, 1.0, 0.0&gt;文明特色：&lt;/color&gt;\n威尔士长屋提供食物涓流。放牧场缓慢产出绵羊。长戟兵和骑射弓兵可以提早一个时代获得，但是掷弹兵、小鹰炮和蛇炮推迟一个时代获得。\n&lt;color=1.0, 1.0, 0.0&gt;御用卫队单位：&lt;/color&gt;\n长枪兵（圭内斯矛兵）、长弓兵（格温特长弓兵）、长戟兵（红龙卫兵）\n&lt;color=1.0, 1.0, 0.0&gt;特有单位：&lt;/color&gt;\n长弓兵、贵族标枪手、边界骑士、吟游诗人。\n&lt;color=1.0, 1.0, 0.0&gt;特有建筑：&lt;/color&gt;\n威尔士长屋、放牧场\n\n在传奇统治者欧文·格林杜尔（Owain Glyndŵr）的带领下，威尔士人（Welsh）奋起抗争，试图重获自由和家园的荣光。他们精通长弓，是崎岖土地的坚定保卫者。威尔士人团结在红龙（Red Dragon）纹章之下，不会畏惧那些威胁其主权的势力。</string>
+        <string _locid="606695">马汉莱斯</string>
+        <string _locid="606696">放牧场</string>
+		<string _locid="606697">缓慢、无限的食物来源，收集者上限 10。缓慢产出绵羊和加快牲畜增肥。</string>
+        <string _locid="606698">威尔士长屋</string>
+		<string _locid="606699">支持 15 人口，提供食物涓流。</string>
+		<string _locid="606700">革新格温特长弓兵</string>
+		<string _locid="606701">格温特长弓兵</string>
+		<string _locid="606702">帝国级格温特长弓兵</string>
+		<string _locid="606703">帝国格温特长弓兵</string>
+		<string _locid="606704">格温特长弓兵攻击力和生命值提升。</string>
+		<string _locid="606705">长弓兵攻击里、生命值和对建筑伤害力提升。</string>
+		<string _locid="606706">骨干长戟兵</string>
+		<string _locid="606707">革新红龙卫兵</string>
+		<string _locid="606708">红龙卫兵</string>
+		<string _locid="606709">帝国级红龙卫兵</string>
+		<string _locid="606710">帝国红龙卫兵</string>
+		<string _locid="606711">红龙卫兵攻击力和生命值提升。</string>
+		<string _locid="606712">长戟兵攻击力和生命值提升，可以通过战斗晋升提升能力，每次消灭敌方军事单位增强生命值和伤害力。</string>
+		<string _locid="606713">边界骑士</string>
+		<string _locid="606714">重骑兵，拥有较高生命值。擅于对付轻步兵。</string>
+		<string _locid="606715">革新圭内斯矛兵</string>
+		<string _locid="606716">圭内斯矛兵</string>
+		<string _locid="606717">帝国级圭内斯矛兵</string>
+		<string _locid="606718">帝国圭内斯矛兵</string>
+		<string _locid="606719">圭内斯矛兵攻击力和生命值提升。</string>
+		<string _locid="606721">长枪兵攻击力、生命值和可及范围（进一步）提升。</string>
+		<string _locid="606722">吟游诗人</string>
+		<string _locid="606723">威尔士竖琴演奏者，其乐声缓慢治疗临近空闲单位和提升友方单位伤害力。</string>
+		<string _locid="606724">诗人鼓舞</string>
+		<string _locid="606725">被动能力：缓慢治疗临近空闲单位和提升友方单位伤害力。</string>
+		<string _locid="606726">贵族标枪手</string>
+		<string _locid="606727">鬼祟的远距步兵。擅于近身对付骑兵。</string>
+		<string _locid="606728">骨干边界骑士</string>
+		<string _locid="606729">卫队边界骑士</string>
+		<string _locid="606730">帝国边界骑士</string>
+		<string _locid="606731">边界骑士攻击力和生命值提升。</string>
+		<string _locid="606732">骨干贵族标枪手</string>
+		<string _locid="606733">卫队贵族标枪手</string>
+		<string _locid="606734">帝国贵族标枪手</string>
+		<string _locid="606735">贵族标枪手攻击力和生命值提升。</string>
+		<string _locid="606736">【队伍】威尔士牛</string>
+		<string _locid="606737">威尔士毛料贸易</string>
+		<string _locid="606738">该卡片运抵达时，【所有】牲畜兑换为大量钱币。</string>
+		<string _locid="606739">6 贵族标枪手</string>
+		<string _locid="606740">8 贵族标枪手</string>
+		<string _locid="606741">14 贵族标枪手</string>
+		<string _locid="606742">9 贵族标枪手</string>
+		<string _locid="606743">16 贵族标枪手</string>
+		<string _locid="606744">4 边界骑士</string>
+		<string _locid="606745">7 边界骑士</string>
+		<string _locid="606746">5 边界骑士</string>
+		<string _locid="606747">8 边界骑士</string>
+		<string _locid="606748">4 火箭</string>
+		<string _locid="606749">蒙茅斯射术</string>
+		<string _locid="606750">弓弩手类单位伤害力提升，对付建筑尤其明显。</string>
+		<string _locid="606751">威尔士边区</string>
+		<string _locid="606752">威尔士步兵移动变快。</string>
+		<string _locid="606753">红龙“德赖格·戈赫”</string>
+		<string _locid="606754">探险家可以竖立振奋之旗，长戟兵革新红龙卫兵升级变低廉。</string>
+		<string _locid="606755">竖立威尔士红龙旗帜从而提升士气！邻近的军事单位（除炮械）和建筑伤害力提升和创建变快。旗帜无法竖立在起始城镇中心附近，同一时间只能竖立一面旗帜。</string>
+		<string _locid="606756">格林杜尔之乱</string>
+		<string _locid="606757">迅速抵达！军事单位训练速度变快，但是村民训练速度和收集效率降低，维持一分钟。</string>
+		<string _locid="606758">格林杜尔之乱的影响已然最大化！</string>
+		<string _locid="606759">山区作战</string>
+		<string _locid="606760">所有陆地军事单位可视范围提升，缓慢自动回复生命值。</string>
+		<string _locid="606761">北方男儿“圭尔·伊·戈格莱德”</string>
+		<string _locid="606762">贵族标枪手攻击力和生命值提升。</string>
+		<string _locid="606763">歌谣之地</string>
+		<string _locid="606764">吟游诗人建造上限和区域治疗速度翻倍。</string>
+		<string _locid="606765">威尔士诸堡</string>
+		<string _locid="606766">运送 1 堡垒运载车至你的城镇，允许你建造一座威猛的堡垒。容许你拥有多一座堡垒，同时【星形要塞 】和【护坡 】瞬间完成研究。</string>
+		<string _locid="606767">埃斯特德沃德节</string>
+		<string _locid="606768">【队伍】2 吟游诗人</string>
+		<string _locid="606769">4 吟游诗人</string>
+		<string _locid="606770">【队伍】获得 2 免费吟游诗人。</string>
+		<string _locid="606771">威尔士扈从</string>
+		<string _locid="606772">威尔士扈从队</string>
+        <string _locid="606773">运送 12 威尔士扈从（胡萨尔骑兵）。</string>
+		<string _locid="606774">吟游传统</string>
+        <string _locid="606775">运送 5 吟游诗人。吟游诗人免费。</string>
+		<string _locid="606776">威尔士山坡</string>
+        <string _locid="606777">村民从放牧场和牲畜收集资源变快。</string>
+		<string _locid="606778">三方契约</string>
+        <string _locid="606779">向你的教堂提供威尔士人特有改良。</string>
+        <string _locid="606780">欧文·格林杜尔</string>
+        <string _locid="606781">欧文·格林杜尔在 15 世纪初带领威尔士人发起了针对英格兰人的大起义。他在 1404 年成为威尔士亲王，让威尔士地区大部分地区团结起来支持他的事业。</string>
 		
 	
 </Language>
