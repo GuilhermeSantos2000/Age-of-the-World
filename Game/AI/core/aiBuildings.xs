@@ -2792,7 +2792,7 @@ inactive
 minInterval 60
 {
    int saloonPUID = -1;
-   if (cMyCiv == cCivDEItalians)
+   if ((cMyCiv == cCivDEItalians) || (cMyCiv == cCivSicilians))
    {
       saloonPUID = cUnitTypedeLombard;
    }
@@ -3158,6 +3158,10 @@ minInterval 60
    if (civIsEuropean() == true)
    {
       createSimpleBuildPlan(cUnitTypeArsenal, 1, 50, false, cEconomyEscrowID, mainBaseID);
+   }
+   else if (cMyCiv == cCivBohemians)
+   {
+      createSimpleBuildPlan(cUnitTypeBohemianMuseum, 1, 50, false, cEconomyEscrowID, mainBaseID);
    }
    else
    {

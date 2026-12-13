@@ -842,6 +842,18 @@
 	<allowduringnorush>1</allowduringnorush>
     <placement forceonmap="1" ally="">full</placement>
   </power>
+  <power name="CalusaSacredRain" type="TechActivate">
+    <displaynameid>603969</displaynameid>
+    <rolloverid>603971</rolloverid>
+	<icon>resources\images\icons\abilities\CalusaSacredRain.png</icon>
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>20</activetime>
+    <Tech>CalusaSacredRainShadow</Tech>
+	<allowduringnorush>1</allowduringnorush>
+    <auxiliarypower>CalusaSacredRainAux</auxiliarypower>
+    <auxiliarypowertargettype>self</auxiliarypowertargettype>
+    <placement forceonmap="1" ally="">full</placement>
+  </power>
   <power name="CalusaSacredRainAux" type="UnitModify">
     <displaynameid>603969</displaynameid>
     <rolloverid>603971</rolloverid>
@@ -862,18 +874,6 @@
     <placement forceonmap="1" ally="">full</placement>
     <alwaysaddtoplayer>1</alwaysaddtoplayer>
 	<startsoundset>RainPowerAmbience</startsoundset>
-  </power>
-  <power name="CalusaSacredRain" type="TechActivate">
-    <displaynameid>603969</displaynameid>
-    <rolloverid>603971</rolloverid>
-	<icon>resources\images\icons\abilities\CalusaSacredRain.png</icon>
-    <minimapeventtime sendalertto="none">1</minimapeventtime>
-    <activetime>20</activetime>
-    <Tech>CalusaSacredRainShadow</Tech>
-	<allowduringnorush>1</allowduringnorush>
-    <auxiliarypower>CalusaSacredRainAux</auxiliarypower>
-    <auxiliarypowertargettype>self</auxiliarypowertargettype>
-    <placement forceonmap="1" ally="">full</placement>
   </power>
   <power name="CaucasianLordRoyalAura" type="UnitAction">
     <displaynameid>604104</displaynameid>
@@ -1402,6 +1402,58 @@
 	<allowduringnorush>1</allowduringnorush>
     <placement forceonmap="1" ally="">full</placement>
     <soundset type="StartSound" listenertype="All">PowerWelshRebellion</soundset>
+  </power>
+  <power name="MafiaCapoAura" type="GeneralEffect">
+    <displaynameid>606797</displaynameid>
+    <rolloverid>606798</rolloverid>
+    <icon>resources\images\icons\abilities\passive_capo.png</icon>
+    <allowduringnorush>1</allowduringnorush>
+  </power>
+  <power name="PowerAssassinateMafia" type="UnitAction">
+    <displaynameid>606799</displaynameid>
+    <rolloverid>606800</rolloverid>
+    <icon>resources\images\icons\abilities\AssassinateMafia.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>15</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="" allowgaia="">unit</placement>
+    <abstractattacktargettype>LogicalTypeValidSharpshoot</abstractattacktargettype>
+    <explicitlyrestrictedattacktargettype>WaterGuardian</explicitlyrestrictedattacktargettype>
+    <unitaction>CrackshotAttack</unitaction>
+    <auxiliarypower>PowerAssassinateMafiaAux</auxiliarypower>
+    <auxiliarypowertargettype>self</auxiliarypowertargettype>
+  </power>
+  <power name="PowerAssassinateMafiaAux" type="GeneralEffect">
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>15</activetime>
+    <effect type="ActionEnable" action="ExtraAttackSpeedMafia">
+      <target type="ProtoUnit">SicilianCapo</target>
+    </effect>
+    <isauxiliarypower>1</isauxiliarypower>
+    <placement forceonmap="1" ally="">full</placement>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
+  </power>
+  <power name="PowerOrderAHitMafia" type="UnitAction">
+    <displaynameid>606801</displaynameid>
+    <rolloverid>606802</rolloverid>
+    <icon>resources\images\icons\abilities\PowerOrderAHitMafia.png</icon>
+    <minimapeventtime sendalertto="player">1</minimapeventtime>
+    <activetime>8</activetime>
+    <radius>5.0</radius>
+    <placement forceonmap="1" enemy="">unit</placement>
+    <abstractattacktargettype>Building</abstractattacktargettype>
+    <unitaction>OrderAHit</unitaction>
+    <auxiliarypower>PowerOrderAHitMafiaAux</auxiliarypower>
+  </power>
+  <power name="PowerOrderAHitMafiaAux" type="GeneralEffect">
+    <minimapeventtime sendalertto="none">1</minimapeventtime>
+    <activetime>8</activetime>
+    <effect type="ActionEnable" action="ExtraSiegeDamageMafia">
+      <target type="ProtoUnit">SicilianCapo</target>
+    </effect>
+    <isauxiliarypower>1</isauxiliarypower>
+    <placement forceonmap="1" ally="">full</placement>
+    <alwaysaddtoplayer>1</alwaysaddtoplayer>
   </power>
   
 </powermods>    

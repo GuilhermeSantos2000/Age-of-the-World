@@ -1,0 +1,16 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\explorers\sicilian_capo\textures\sicilian_capo_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\spc\sheriff_holmes\textures\spc_sheriff_holmes_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\spc\sheriff_holmes\textures\spc_sheriff_holmes_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\explorers\sicilian_capo\textures\sicilian_capo_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

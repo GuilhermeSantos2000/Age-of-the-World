@@ -1,0 +1,147 @@
+<tactics>
+  <action>
+    <name stringid="69148">Discover</name>
+    <type>Discover</type>
+    <anim>Pickup</anim>
+    <maxrange>0.2</maxrange>
+    <rate type="AbstractNuggetLand">1.0</rate>
+  </action>
+  <action>
+    <name stringid="69147">Build</name>
+    <type>Build</type>
+    <anim>Build</anim>
+    <maxrange>0.2</maxrange>
+    <rate type="Building">1.0</rate>
+  </action>
+  <action>
+    <name stringid="38133">VolleyRangedAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <anim>RangedAttack</anim>
+    <reloadanim>Reload</reloadanim>
+    <idleanim>Reload</idleanim>
+    <maxheight>0</maxheight>
+    <accuracy>1.0</accuracy>
+    <trackrating>12</trackrating>
+    <projectile>InvisibleProjectile</projectile>
+    <impacteffect>effects\impacts\gun</impacteffect>
+    <minrange>2</minrange>
+    <rate type="Unit">1.0</rate>
+    <instantballistics>1</instantballistics>
+  </action>
+  <action>
+    <name stringid="38134">HandAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <handlogic>1</handlogic>
+    <anim>HandAttack</anim>
+    <idleanim>Charge_Idle</idleanim>
+    <maxrange>1.75</maxrange>
+    <impacteffect>effects\impacts\melee</impacteffect>
+    <rate type="Unit">1.0</rate>
+    <targetspeedboost>1</targetspeedboost>
+  </action>
+  <action>
+    <name stringid="38118">BuildingAttack</name>
+    <type>Attack</type>
+    <rangedlogic>1</rangedlogic>
+    <maxrange>6</maxrange>
+    <rate type="LogicalTypeShipsAndBuildings">1.0</rate>
+    <attackaction>1</attackaction>
+    <speedboost>1</speedboost>
+    <anim>Raze_Attack</anim>
+    <idleanim>Raze_Idle</idleanim>
+    <impacteffect>effects\impacts\torch</impacteffect>
+    <projectile>TorchProjectile</projectile>
+  </action>
+  <action>
+    <name stringid="38124">SharpshooterAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <anim>RangedAttack</anim>
+    <reloadanim>Reload</reloadanim>
+    <idleanim>Reload</idleanim>
+    <maxheight>0</maxheight>
+    <accuracy>1.0</accuracy>
+    <perfectaccuracy>1</perfectaccuracy>
+    <trackrating>120</trackrating>
+    <rate type="Guardian">1.0</rate>
+    <impacteffect>effects\impacts\gun</impacteffect>
+    <projectile>InvisibleProjectile</projectile>
+    <rof>1.000000</rof>
+    <instantballistics>1</instantballistics>
+  </action>
+  <action>
+    <name stringid="606799">CrackshotAttack</name>
+    <type>Attack</type>
+    <attackaction>1</attackaction>
+    <rangedlogic>1</rangedlogic>
+    <anim>RangedAttack</anim>
+    <reloadanim>Reload</reloadanim>
+    <idleanim>Reload</idleanim>
+    <maxheight>0</maxheight>
+    <accuracy>1.0</accuracy>
+    <perfectaccuracy>1</perfectaccuracy>
+    <trackrating>120</trackrating>
+    <rate type="LogicalTypeValidSharpshoot">1.0</rate>
+    <impacteffect>effects\impacts\gun</impacteffect>
+    <projectile>InvisibleProjectile</projectile>
+    <rof>1.000000</rof>
+    <instantballistics>1</instantballistics>
+  </action>
+  <action>
+    <name stringid="606801">OrderAHit</name>
+    <type>Attack</type>
+    <rangedlogic>1</rangedlogic>
+    <rate type="Building">1.0</rate>
+    <attackaction>1</attackaction>
+    <speedboost>1</speedboost>
+    <anim>Hit</anim>
+    <idleanim>Idle</idleanim>
+    <impacteffect>effects\impacts\mortar</impacteffect>
+    <projectile>InvisibleProjectileNoTracer</projectile>
+  </action>
+  <action>
+    <name stringid="80562">ExtraDamageMafia</name>
+    <type>AutoRangedModify</type>
+    <active>1</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractMafia</modifyabstracttype>
+    <modifytype>Damage</modifytype>
+    <modifymultiplier>1.10</modifymultiplier>
+    <modelattachment>effects\ypack_auras\papal_guard_power.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="80562">ExtraAttackSpeedMafia</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractMafia</modifyabstracttype>
+    <modifytype>ROF</modifytype>
+    <modifymultiplier>1.20</modifymultiplier>
+    <modelattachment>effects\ypack_auras\papal_guard_power.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <action>
+    <name stringid="80562">ExtraSiegeDamageMafia</name>
+    <type>AutoRangedModify</type>
+    <active>0</active>
+    <maxrange>24</maxrange>
+    <persistent>1</persistent>
+    <modifyabstracttype>AbstractMafia</modifyabstracttype>
+    <modifytype>SiegeDamage</modifytype>
+    <modifymultiplier>1.15</modifymultiplier>
+    <modelattachment>effects\ypack_auras\papal_guard_power.xml</modelattachment>
+    <modelattachmentbone>bonethatdoesntexist</modelattachmentbone>
+  </action>
+  <tactic>Volley<action priority="100">VolleyRangedAttack</action><action priority="75">BuildingAttack</action><action priority="25">HandAttack</action><action priority="9">OrderAHit</action><action priority="6">CrackshotAttack</action><action priority="3">SharpshooterAttack</action><action>ExtraDamageMafia</action><action>ExtraAttackSpeedMafia</action><action>ExtraSiegeDamageMafia</action><action>Build</action><action>Discover</action><action>SpawnKnockout</action><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><idleanim>Idle</idleanim><boredanim>Bored</boredanim><deathanim>Death</deathanim><walkanim>Walk</walkanim><joganim>Jog</joganim><runanim>Run</runanim></tactic>
+  <tactic>Melee<action priority="100">BuildingAttack</action><action priority="75">HandAttack</action><action priority="9">OrderAHit</action><action priority="6">CrackshotAttack</action><action priority="3">SharpshooterAttack</action><action>ExtraDamageMafia</action><action>ExtraAttackSpeedMafia</action><action>ExtraSiegeDamageMafia</action><action>Build</action><action>Discover</action><action>SpawnKnockout</action><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><idleanim>Charge_Idle</idleanim><boredanim>Charge_Bored</boredanim><deathanim>Death</deathanim><walkanim>Charge_Walk</walkanim><joganim>Charge_Jog</joganim><runanim>Charge_Run</runanim></tactic>
+  <tactic>Defend<action priority="100">VolleyRangedAttack</action><action priority="75">BuildingAttack</action><action priority="25">HandAttack</action><action priority="9">OrderAHit</action><action priority="6">CrackshotAttack</action><action priority="3">SharpshooterAttack</action><action>ExtraDamageMafia</action><action>ExtraAttackSpeedMafia</action><action>ExtraSiegeDamageMafia</action><action>Build</action><action>Discover</action><action>SpawnKnockout</action><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><idleanim>Idle</idleanim><boredanim>Bored</boredanim><deathanim>Death</deathanim><walkanim>Walk</walkanim><joganim>Jog</joganim><runanim>Run</runanim></tactic>
+  <tactic>Stagger<action priority="100">VolleyRangedAttack</action><action priority="75">BuildingAttack</action><action priority="25">HandAttack</action><action priority="9">OrderAHit</action><action priority="6">CrackshotAttack</action><action priority="3">SharpshooterAttack</action><action>ExtraDamageMafia</action><action>ExtraAttackSpeedMafia</action><action>ExtraSiegeDamageMafia</action><action>Build</action><action>Discover</action><action>SpawnKnockout</action><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><idleanim>Idle</idleanim><boredanim>Bored</boredanim><deathanim>Death</deathanim><walkanim>Walk</walkanim><joganim>Jog</joganim><runanim>Run</runanim></tactic>
+  <tactic>StandGround<action priority="100">VolleyRangedAttack</action><action priority="75">BuildingAttack</action><action priority="25">HandAttack</action><action priority="9">OrderAHit</action><action priority="6">CrackshotAttack</action><action priority="3">SharpshooterAttack</action><action>ExtraDamageMafia</action><action>ExtraAttackSpeedMafia</action><action>ExtraSiegeDamageMafia</action><action>Build</action><action>Discover</action><action>SpawnKnockout</action><attacktype>LogicalTypeRangedUnitsAttack</attacktype><autoattacktype>LogicalTypeRangedUnitsAutoAttack</autoattacktype><attackresponsetype>LogicalTypeRangedUnitsAttack</attackresponsetype><runaway>0</runaway><autoretarget>1</autoretarget><idleanim>Idle</idleanim><boredanim>Bored</boredanim><deathanim>Death</deathanim><walkanim>Walk</walkanim><joganim>Jog</joganim><runanim>Run</runanim></tactic>
+</tactics>

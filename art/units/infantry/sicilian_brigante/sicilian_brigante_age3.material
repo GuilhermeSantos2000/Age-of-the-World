@@ -1,0 +1,30 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units/infantry/sicilian_brigante/textures/sicilian_brigante_age3_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units/infantry/sicilian_brigante/textures/sicilian_brigante_age3_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units/infantry/sicilian_brigante/textures/sicilian_brigante_age3_matA_Masks">
+      </texture>
+      <texture name="Details" override="units/infantry/sicilian_brigante/textures/sicilian_brigante_age3_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\mercenaries\highwayman\textures\highwayman_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\mercenaries\highwayman\textures\highwayman_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\mercenaries\highwayman\textures\highwayman_matA_Masks">
+      </texture>
+      <texture name="Details" override="units\mercenaries\highwayman\textures\highwayman_matA_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>

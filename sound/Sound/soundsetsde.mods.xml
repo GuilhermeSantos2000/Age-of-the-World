@@ -4437,4 +4437,52 @@
     <sound filename="ui\powerwelshrebellion.wav" volume="1.0000">
     </sound>
   </soundset>
+  <soundset name="SicilianMafiaSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Sicilians\MafiaMilitarySelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaMilitarySelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaMilitarySelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="SicilianMafiaAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Sicilians\MafiaMilitaryOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaMilitaryOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaMilitaryOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="SicilianMafiaAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Sicilians\MafiaMilitaryAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaMilitaryAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaMilitaryAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="SicilianCapoSelect" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Sicilians\MafiaCapoSelect1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaCapoSelect2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaCapoSelect3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="SicilianCapoAcknowledge" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Sicilians\MafiaCapoOrder1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaCapoOrder2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaCapoOrder3.wav" volume="1.0000">
+    </sound>
+  </soundset>
+  <soundset name="SicilianCapoAttack" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\Sicilians\MafiaCapoAttack1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaCapoAttack2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\Sicilians\MafiaCapoAttack3.wav" volume="1.0000">
+    </sound>
+  </soundset>
 </soundsetmods>

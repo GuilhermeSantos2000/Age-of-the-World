@@ -18,6 +18,10 @@
           <soundset name="WelshMilitarySelect">
           </soundset>
         </choice>
+        <choice name="Sicilians">
+          <soundset name="DEItalianHussarSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -78,6 +82,18 @@
             </choice>
             <choice name="enemy">
               <soundset name="WelshMilitaryAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Sicilians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="DEItalianHussarAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="DEItalianHussarAttack">
               </soundset>
             </choice>
           </targetlogic>

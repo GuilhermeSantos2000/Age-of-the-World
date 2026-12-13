@@ -15,6 +15,8 @@
     <maxrange>34</maxrange>
     <modifyabstracttype>LogicalTypeHealed</modifyabstracttype>
     <persistent>1</persistent>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
     <modifytype>HealRate</modifytype>
     <modifyamount>4</modifyamount>
     <modifytargetlimit>50</modifytargetlimit>
@@ -31,6 +33,8 @@
     <active>1</active>
     <maxrange>34</maxrange>
     <persistent>1</persistent>
+    <nostack>1</nostack>
+    <nostackignorepuid>1</nostackignorepuid>
     <modifytype>Damage</modifytype>
     <modifymultiplier>1.075</modifymultiplier>
     <modelattachment>effects\ypack_auras\speed_power.xml</modelattachment>

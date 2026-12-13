@@ -967,4 +967,22 @@
     <activerollovertextid>606636</activerollovertextid>
     <command>unitSetTactic("PinotNoir")</command>
   </protounitcommand>
+  <protounitcommand>
+    <name>LatifundiaCoin</name>
+    <icon>resources\images\icons\command\tactic_rice_paddy_coin_off.png</icon>
+    <activeicon>resources\images\icons\command\tactic_rice_paddy_coin_on.png</activeicon>
+    <disabledicon>resources\images\icons\command\tactic_rice_paddy_coin_off.png</disabledicon>
+    <rollovertextid>606785</rollovertextid>
+    <activerollovertextid>606786</activerollovertextid>
+    <command>unitSetTactic("FieldCoin")</command>
+  </protounitcommand>
+  <protounitcommand>
+    <name>LatifundiaWood</name>
+    <icon>resources\images\icons\command\generate_wood_off.png</icon>
+    <activeicon>resources\images\icons\command\generate_wood_on.png</activeicon>
+    <disabledicon>resources\images\icons\command\generate_wood_off.png</disabledicon>
+    <rollovertextid>606787</rollovertextid>
+    <activerollovertextid>606788</activerollovertextid>
+    <command>unitSetTactic("FieldWood")</command>
+  </protounitcommand>
 </protounitcommandmods>

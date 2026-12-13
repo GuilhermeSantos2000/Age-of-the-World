@@ -30,6 +30,10 @@
           <soundset name="WelshMilitarySelect">
           </soundset>
         </choice>
+        <choice name="Sicilians">
+          <soundset name="DEItalianFalconetSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Death">
@@ -68,6 +72,10 @@
         </choice>
         <choice name="Welsh">
           <soundset name="WelshMilitaryAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Sicilians">
+          <soundset name="DEItalianCaravelAcknowledge">
           </soundset>
         </choice>
       </civlogic>

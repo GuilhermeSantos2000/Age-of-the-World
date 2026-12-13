@@ -1,0 +1,13 @@
+﻿<AI>
+   <version>2</version>
+   <script>aiLoaderStandard</script>
+   <nameID>606837</nameID>
+   <tooltipID>606838</tooltipID>
+   <forcedciv>Sicilians</forcedciv>
+   <rushboom>0</rushboom>
+   <icon>resources/images/icons/singleplayer/cpai_avatar_sicilians.png</icon>
+   <chatset>Garibaldi</chatset>
+   <playerNames>
+      <nameID>606837<civ>Sicilians</civ></nameID> 
+    </playerNames>
+</AI>

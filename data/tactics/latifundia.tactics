@@ -1,0 +1,22 @@
+<tactics>
+  <action>
+    <name stringid="43294">ModifyGatherCoin</name>
+    <type>ModifyGather</type>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43294">ModifyGatherWood</name>
+    <type>ModifyGather</type>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
+    <name stringid="43019">AutoGatherGold</name>
+    <type>AutoGather</type>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <tactic>FieldCoin<action>ModifyGatherCoin</action><action>AutoGatherGold</action><transition><tactic>FieldWood</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleCoin</idleanim><deathanim>Death</deathanim></tactic>
+  <tactic>FieldWood<action>ModifyGatherWood</action><action>AutoGatherGold</action><transition><tactic>FieldCoin</tactic><length>2</length><exit>1</exit></transition><idleanim>IdleWood</idleanim><deathanim>Death</deathanim></tactic>
+</tactics>
