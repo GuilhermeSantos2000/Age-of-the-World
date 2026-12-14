@@ -2195,7 +2195,7 @@
         <target type="ProtoUnit">InuitIceFishingHole</target>
       </effect>
 	  <effect type="TechStatus" status="obtainable">FishWeir</effect>
-	  <effect type="TechStatus" status="obtainable">inuit</effect>
+	  <effect type="TechStatus" status="obtainable">SealskinFloat</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CommunityPlaza</target>
       </effect>
