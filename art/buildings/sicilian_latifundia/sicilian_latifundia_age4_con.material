@@ -11,6 +11,18 @@
       </texture>
     </parameters>
   </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default_doublesided_cutout">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="buildings\lombard\textures\lombard_age4_mata_basecolor">
+      </texture>
+      <texture name="Normals" override="buildings\lombard\textures\lombard_age4_mata_normals">
+      </texture>
+      <texture name="Masks" override="buildings\lombard\textures\lombard_age4_mata_masks">
+      </texture>
+    </parameters>
+  </submaterial>
   <submaterial name="matc">
     <materialdef name="default_doublesided_cutout">
     </materialdef>

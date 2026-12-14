@@ -7343,7 +7343,7 @@
       <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
         <target type="ProtoUnit">HouseMed</target>
       </effect>
-      <effect type="Data" action="AutoGatherGold" amount="0.07" subtype="WorkRate" unittype="Gold" relativity="Assign">
+      <effect type="Data" action="AutoGatherGold" amount="0.10" subtype="WorkRate" unittype="Gold" relativity="Assign">
         <target type="ProtoUnit">HouseMed</target>
       </effect>
       <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
@@ -7405,6 +7405,12 @@
       </effect>
       <effect type="Data" action="AutoGatherGold" amount="0.20" subtype="WorkRate" unittype="Gold" relativity="Assign">
         <target type="ProtoUnit">Capitol</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.10" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
       </effect>
       <effect type="TechStatus" status="active">XPTrickle</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -7558,8 +7564,14 @@
       <effect type="TechStatus" status="obtainable">VeteranGrenadiers</effect>
       <effect type="TechStatus" status="obtainable">RGZolfaratos</effect>
       <effect type="TechStatus" status="obtainable">ImperialZolfaratos</effect>
-      <effect type="TechStatus" status="unobtainable">VeteranGrenadiers</effect>
+      <effect type="TechStatus" status="unobtainable">GuardGrenadiers</effect>
       <effect type="TechStatus" status="unobtainable">ImperialGrenadiers</effect>
+      <effect type="CommandRemove" tech="GuardGrenadiers">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="CommandRemove" tech="ImperialGrenadiers">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Frigate</target>
       </effect>
@@ -18763,15 +18775,9 @@
   </tech>
   <tech name="EliteInuitTorchman" type="Normal">
     <dbid>800580</dbid>
-    <displaynameid>601199</displaynameid>
-    <cost resourcetype="Wood">200.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
-    <researchpoints>30.0000</researchpoints>
+    <researchpoints>0.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\native\elite_siege.png</icon>
-    <rollovertextid>601202</rollovertextid>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
     <prereqs>
       <techstatus status="Active">Fortressize</techstatus>
     </prereqs>
@@ -18799,7 +18805,6 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">EliteInuitTorchman</techstatus>
     </prereqs>
     <effects>
       <effect type="SetName" proto="InuitTorchman" culture="none" newname="601200">
@@ -18809,6 +18814,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">InuitTorchman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="InuitTorchman" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -21684,87 +21693,6 @@
       <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="NatInuitHarpooner" relativity="Absolute">
         <target type="Player">
         </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="WarriorSocietyInuit" type="Normal">
-    <dbid>800731</dbid>
-    <displaynameid>601663</displaynameid>
-    <cost resourcetype="Wood">100.0000</cost>
-    <cost resourcetype="Gold">75.0000</cost>
-    <researchpoints>10.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\warrior_society\warrior_society.png</icon>
-    <rollovertextid>601665</rollovertextid>
-    <flag>YPNativeImprovement</flag>
-    <flag>UpgradeTech</flag>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>DENativeUnitUpgrade</flag>
-    <flag>DENoTextMessageIfFree</flag>
-    <prereqs>
-      <techstatus status="Active">Fortressize</techstatus>
-    </prereqs>
-    <effects>
-      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
-      </effect>
-      <effect type="SetName" proto="NatInuitHarpooner" culture="none" newname="601666">
-      </effect>
-      <effect type="SetName" proto="NatInuitHarpooner" culture="none" newname="601675" reqtech="ImpLegendaryNativesShadow">
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">NatMercInuitHarpooner</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">NatMercInuitHarpooner</target>
-      </effect>
-      <effect type="SetName" proto="NatMercInuitHarpooner" culture="none" newname="601666">
-      </effect>
-      <effect type="SetName" proto="NatMercInuitHarpooner" culture="none" newname="601675" reqtech="ImpLegendaryNativesShadow">
-      </effect>
-    </effects>
-  </tech>
-  <tech name="ChampionInuit" type="Normal">
-    <dbid>800732</dbid>
-    <displaynameid>601664</displaynameid>
-    <cost resourcetype="Wood">400.0000</cost>
-    <cost resourcetype="Gold">300.0000</cost>
-    <researchpoints>10.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
-    <rollovertextid>601665</rollovertextid>
-    <flag>UpgradeTech</flag>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>YPNativeImprovement</flag>
-    <flag>DENativeUnitUpgrade</flag>
-    <flag>DENoTextMessageIfFree</flag>
-    <prereqs>
-      <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">WarriorSocietyInuit</techstatus>
-    </prereqs>
-    <effects>
-      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
-      </effect>
-      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
-      </effect>
-      <effect type="SetName" proto="NatInuitHarpooner" culture="none" newname="601674">
-      </effect>
-      <effect type="SetName" proto="NatInuitHarpooner" culture="none" newname="601675" reqtech="ImpLegendaryNativesShadow">
-      </effect>
-      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">NatMercInuitHarpooner</target>
-      </effect>
-      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">NatMercInuitHarpooner</target>
-      </effect>
-      <effect type="SetName" proto="NatMercInuitHarpooner" culture="none" newname="601674">
-      </effect>
-      <effect type="SetName" proto="NatMercInuitHarpooner" culture="none" newname="601675" reqtech="ImpLegendaryNativesShadow">
       </effect>
     </effects>
   </tech>
@@ -53441,7 +53369,7 @@
     <flag>Shadow</flag>
     <effects>
       <effect type="SetAge">Age1</effect>
-      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="Settler" relativity="Absolute">
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="SicilianGabellotto" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -53449,7 +53377,7 @@
         <target type="Player">
         </target>
       </effect>
-      <effect tech="deAdvancedPoliticiansShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="Settler" relativity="Absolute">
+      <effect tech="deAdvancedPoliticiansShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="SicilianGabellotto" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
@@ -53545,7 +53473,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -53560,7 +53488,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -53575,7 +53503,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="20.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -53590,7 +53518,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -53605,7 +53533,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -59865,17 +59793,17 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\Infinite_InuitHarpooner.png</icon>
+    <icon>resources\images\icons\techs\Infinite_InuitHunter.png</icon>
     <flag>YPInfiniteTech</flag>
     <flag>HomeCity</flag>
-    <flag>DEColonialMercShipment</flag>
+    <flag>DEIndustrialMercShipment</flag>
     <effects>
-      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="NatMercInuitHarpooner" relativity="Absolute">
+      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="deNatMercInuitHunter" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="TechStatus" status="active">WarriorSocietyInuit</effect>
-      <effect type="TechStatus" status="active">ChampionInuit</effect>
+      <effect type="TechStatus" status="active">DEWarriorSocietyInuit</effect>
+      <effect type="TechStatus" status="active">DEChampionInuit</effect>
     </effects>
   </tech>
   <tech name="HCShipFinnishHakkapel3" type="Normal">
@@ -66572,7 +66500,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <rollovertextid>603362</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
@@ -66645,7 +66573,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <rollovertextid>603368</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
@@ -80811,7 +80739,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="ElkRider" relativity="Absolute">
@@ -80826,7 +80754,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="ElkRider" relativity="Absolute">
@@ -80841,7 +80769,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="ElkRider" relativity="Absolute">
@@ -80856,7 +80784,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="ElkRider" relativity="Absolute">

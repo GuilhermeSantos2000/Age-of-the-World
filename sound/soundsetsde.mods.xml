@@ -4485,4 +4485,12 @@
     <sound filename="ui\Sicilians\MafiaCapoAttack3.wav" volume="1.0000">
     </sound>
   </soundset>
+  <soundset name="HarpoonFire" volume="1.0000" maxnum="4" distance="1.0000">
+    <sound filename="ui\harpoonfire1.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\harpoonfire2.wav" volume="1.0000">
+    </sound>
+    <sound filename="ui\harpoonfire3.wav" volume="1.0000">
+    </sound>
+  </soundset>
 </soundsetmods>

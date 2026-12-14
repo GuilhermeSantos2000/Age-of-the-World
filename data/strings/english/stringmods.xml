@@ -1043,9 +1043,9 @@
 		<string _locid="600302">Double Hand Infantry</string>
 		<string _locid="600303">Inuit traveler and his wolf companion. Very effective at close range, especially against infantry.</string>
 		<string _locid="600304">Inuit scout that carries a spear. Good against cavalry.</string>
-		<string _locid="600305">Inuit fisherman that throws fishing nets at enemies to entangle them.</string>
+		<string _locid="600305">Harpoon infantry with a long range, especially against buildings. Shots pierce through units. Good against artillery and buildings.</string>
 		<string _locid="600306">Ranged Infantry</string>
-		<string _locid="600307">Skirmisher type infantry that shoots a harpoon.</string>
+		<string _locid="600307">Javelin warrior with low hitpoints, but a long-ranged attack. Good against infantry.</string>
 		<string _locid="600308">Special Siege Unit</string>
 		<string _locid="600309">A polar bear summoned by the shamans to maul the Inuits' enemies.</string>
 		<string _locid="600310">Inuit sleigh pulled by wolfs or Huskies. Ranged cavalry with an even better melee attack. Good against Cavalry.</string>
@@ -2197,7 +2197,7 @@
 		<string _locid="601496">Transforms into a Lingonberry Orchard</string>
         <string _locid="601497">Transforms into a Lingonberry Orchard for Food production.</string>
 		<string _locid="601498">1 Lingonberry Orchard Wagon</string>
-		<string _locid="601499">9 Inuit Allies</string>
+		<string _locid="601499">15 Inuit Allies</string>
 		<string _locid="601500">5 Hackapels</string>
 		<string _locid="601501">8 Hackapels</string>
 		<string _locid="601502">4 Finnish Riders</string>

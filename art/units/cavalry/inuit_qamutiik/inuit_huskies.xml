@@ -1,0 +1,16 @@
+<animfile>
+  <definebone>BIP01 PROP1</definebone>
+  <attachment>husky0<component>husky</component><include>units\cavalry\inuit_qamutiik\husky0.xml</include></attachment>
+  <attachment>husky1<component>husky</component><include>units\cavalry\inuit_qamutiik\husky1.xml</include></attachment>
+  <attachment>husky2<component>husky</component><include>units\cavalry\inuit_qamutiik\husky2.xml</include></attachment>
+  <attachment>husky3<component>husky</component><include>units\cavalry\inuit_qamutiik\husky3.xml</include></attachment>
+  <component>huskies<assetreference type="GrannyModel"><file>units\natives\europeans\inuit_sled\bone_master</file></assetreference><attach a="husky1" frombone="bone_master" tobone="bone_dog1" syncanims="1"></attach><attach a="husky0" frombone="bone_master" tobone="bone_dog2" syncanims="1"></attach><attach a="husky2" frombone="bone_master" tobone="bone_dog4" syncanims="1"></attach><attach a="husky3" frombone="bone_master" tobone="bone_dog3" syncanims="1"></attach></component>
+  <anim>Idle<component>huskies</component></anim>
+  <anim>Bored<component>huskies</component></anim>
+  <anim>Volley_standing_attack<component>huskies</component></anim>
+  <anim>Walk<component>huskies</component></anim>
+  <anim>Cheer<component>huskies</component></anim>
+  <anim>Death<component>huskies</component></anim>
+  <anim>Raze_idle<component>huskies</component></anim>
+  <anim>Raze_attack<component>huskies</component></anim>
+</animfile>

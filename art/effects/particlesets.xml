@@ -271,6 +271,22 @@
 	<particle filename="impacts\cannonball_impact_whoosh_smoke.pkfx">
     </particle>
   </particleset>
+  <particleset name="harpoon_wood_impact">
+	<particle filename="effects\impacts\grenade_impact_shockwave.particle">
+    </particle>
+	<particle filename="effects\impacts\grenade_impact_whoosh_smoke.particle">
+    </particle>
+	<particle filename="effects\projectiles\building_debris_wood.particle">
+    </particle>
+  </particleset>
+  <particleset name="harpoon_stone_impact">
+	<particle filename="effects\impacts\grenade_impact_shockwave.particle">
+    </particle>
+	<particle filename="effects\impacts\grenade_impact_whoosh_smoke.particle">
+    </particle>
+	<particle filename="effects\projectiles\building_debris_stone.particle">
+    </particle>
+  </particleset>
   <particleset name="molotov_impact">
 	<particle filename="effects\impacts\grenade_impact_shockwave.particle">
     </particle>

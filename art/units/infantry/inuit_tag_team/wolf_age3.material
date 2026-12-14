@@ -1,0 +1,82 @@
+<material>
+  <submaterial name="mata">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\natives\europeans\husky\textures\husky_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\europeans\husky\textures\husky_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\europeans\husky\textures\husky_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\europeans\husky\textures\husky_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\natives\europeans\husky\textures\husky1_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\europeans\husky\textures\husky_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\europeans\husky\textures\husky_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\europeans\husky\textures\husky_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\natives\europeans\husky\textures\husky2_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\europeans\husky\textures\husky_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\europeans\husky\textures\husky_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\europeans\husky\textures\husky_mata_Details">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="units\natives\europeans\husky\textures\husky3_mata_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\natives\europeans\husky\textures\husky_mata_Normals">
+      </texture>
+      <texture name="Masks" override="units\natives\europeans\husky\textures\husky_mata_Masks">
+      </texture>
+      <texture name="Details" override="units\natives\europeans\husky\textures\husky_mata_Details">
+      </texture>
+    </parameters>
+  </submaterial>
+  <submaterial name="matb">
+    <materialdef name="default">
+    </materialdef>
+    <parameters>
+      <texture name="BaseColor" override="units\animals\wolf_pack\textures\wolf_spikes_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\wolf_pack\textures\wolf_spikes_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\wolf_pack\textures\wolf_spikes_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="1">
+      <texture name="BaseColor" override="units\animals\wolf_pack\textures\wolf_spikes_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\wolf_pack\textures\wolf_spikes_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\wolf_pack\textures\wolf_spikes_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="2">
+      <texture name="BaseColor" override="units\animals\wolf_pack\textures\wolf_spikes_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\wolf_pack\textures\wolf_spikes_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\wolf_pack\textures\wolf_spikes_matA_Masks">
+      </texture>
+    </parameters>
+    <parameters variant="3">
+      <texture name="BaseColor" override="units\animals\wolf_pack\textures\wolf_spikes_matA_BaseColor">
+      </texture>
+      <texture name="Normals" override="units\animals\wolf_pack\textures\wolf_spikes_matA_Normals">
+      </texture>
+      <texture name="Masks" override="units\animals\wolf_pack\textures\wolf_spikes_matA_Masks">
+      </texture>
+    </parameters>
+  </submaterial>
+</material>
