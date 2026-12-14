@@ -21683,6 +21683,7 @@
       <damagetype>Ranged</damagetype>
       <maxrange>16.000000</maxrange>
       <rof>3.000000</rof>
+      <projectile>deHarpoonArrow</projectile>
     </protoaction>
     <protoaction>
       <name>CrackshotAttack</name>
@@ -21715,6 +21716,8 @@
       <maxrange>16.000000</maxrange>
       <rof>3.000000</rof>
       <damagebonus type="Guardian">3.000000</damagebonus>
+      <projectile>deHarpoonArrow</projectile>
+      <passthrough>1</passthrough>
     </protoaction>
   </unit>
   <unit id="6262" name="OliveTree">

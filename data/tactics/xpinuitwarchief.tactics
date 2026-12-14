@@ -28,7 +28,7 @@
     <spreadfactor>0.25</spreadfactor>
     <trackrating>12</trackrating>
     <unintentionaldamagemultiplier>0.7</unintentionaldamagemultiplier>
-    <projectile>harpoon</projectile>
+    <projectile>deHarpoonArrow</projectile>
     <impacteffect>effects\impacts\gun</impacteffect>
     <minrange>2</minrange>
     <rate type="Unit">1.0</rate>
@@ -75,7 +75,7 @@
     <trackrating>12</trackrating>
     <rate type="Guardian">1.0</rate>
     <impacteffect>effects\impacts\gun</impacteffect>
-    <projectile>harpoon</projectile>
+    <projectile>deHarpoonArrow</projectile>
     <perfectaccuracy>1</perfectaccuracy>
     <rof>1.000000</rof>
   </action>
