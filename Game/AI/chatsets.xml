@@ -46725,4 +46725,132 @@
 			</Sentence>
 		</Tag>
 	</Chatset>
+	<Chatset name="Owain">
+	   <Tag type="AiChat" name="ToEnemyMayIResign" priority="Emergency">
+			<Sentence>
+				<String>You have overwhelmed our defenses... Take this victory, but spare my people so that Wales can live on.</String>
+				<Sound>chats\OwainSurrender.mp3</Sound>
+				<StringID>606906</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyIntro" priority="Background">
+			<Sentence>
+				<String>I am Owain Glyndŵr, Prince of Wales. You will stand down and recognize our sovereignty, or fall by my sword.</String>
+				<Sound>chats\OwainIntro.mp3</Sound>
+				<StringID>606907</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetFood" priority="Background">
+			<Sentence>
+				<String>A great compliment to our Pastures.</String>
+				<Sound>chats\OwainNuggetFood.mp3</Sound>
+				<StringID>606908</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetCoin" priority="Background">
+			<Sentence>
+				<String>I take this boon of Coin without greed.</String>
+				<Sound>chats\OwainNuggetCoin.mp3</Sound>
+				<StringID>606909</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetWood" priority="Background">
+			<Sentence>
+				<String>We wiil use this Wood to craft more arrows. Our archers' bows will sing in battle.</String>
+				<Sound>chats\OwainNuggetWood.mp3</Sound>
+				<StringID>606910</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNugget" priority="Background">
+			<Sentence>
+				<String>This land has elected its victor by granting us this bounty.</String>
+				<Sound>chats\OwainSelfNugget.mp3</Sound>
+				<StringID>606911</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenIGatherNuggetIAmAhead" priority="Background">
+			<Sentence>
+				<String>You reject the gifts of the earth. Whether for pride or for foolishness, it shall prove your undoing.</String>
+				<Sound>chats\OwainSelfNuggetAhead.mp3</Sound>
+				<StringID>606912</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenHeGathersNugget" priority="Background">
+			<Sentence>
+				<String>A great find. But will you be able to put it to good use?</String>
+				<Sound>chats\OwainEnemyNugget.mp3</Sound>
+				<StringID>606913</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenHeGathersNuggetHeIsAhead" priority="Background">
+			<Sentence>
+				<String>A great find. But will you be able to put it to good use?</String>
+				<Sound>chats\OwainEnemyNugget.mp3</Sound>
+				<StringID>606913</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyIDestroyedHisNativeSite" priority="Emergency">
+			<Sentence>
+				<String>These natives shall know the weight of tyranny no longer. I shall offer them sanctuary.</String>
+				<Sound>chats\OwainNativeSite.mp3</Sound>
+				<StringID>606914</StringID>
+			</Sentence>
+		</Tag>	
+		<Tag type="AiChat" name="ToEnemyIDestroyedHisTradeSite" priority="Emergency">
+			<Sentence>
+				<String>Your influence spreads no longer!</String>
+				<Sound>chats\OwainTradeSite.mp3</Sound>
+				<StringID>606915</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstNative" priority="Background">
+			<Sentence>
+				<String>You claim the natives for your benefit, but I shall free them for theirs.</String>
+				<Sound>chats\OwainFirstNative.mp3</Sound>
+				<StringID>606916</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyWhenTheyClaimFirstTrade" priority="Background">
+			<Sentence>
+				<String>Claim that trade site, if you want, but your control of the battle shall remain ephemerous.</String>
+				<Sound>chats\OwainFirstTrade.mp3</Sound>
+				<StringID>606917</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyNative" priority="Background">
+			<Sentence>
+				<String>Each strike against us, is one more cut my blade will inflict upon you. Remember this.</String>
+				<Sound>chats\OwainDestroyedSite.mp3</Sound>
+				<StringID>606918</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTrade" priority="Background">
+			<Sentence>
+				<String>Each strike against us, is one more cut my blade will inflict upon you. Remember this.</String>
+				<Sound>chats\OwainDestroyedSite.mp3</Sound>
+				<StringID>606918</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeIsAge1Late" priority="Background">
+			<Sentence>
+				<String>There's no shame in clinging to tradition, but there is wisdom in advancing forward.</String>
+				<Sound>chats\OwainLateAgeUp.mp3</Sound>
+				<StringID>606919</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeAdvancesAhead" priority="Background">
+			<Sentence>
+				<String>Bold? Enlightened? Or purely reckless?</String>
+				<Sound>chats\OwainEarlyAgeUp.mp3</Sound>
+				<StringID>606920</StringID>
+			</Sentence>
+		</Tag>
+		<Tag type="AiChat" name="ToEnemyHeDestroyedMyTC" priority="Background">
+			<Sentence>
+				<String>You strike at our capital, but we shall strike at your heart!</String>
+				<Sound>chats\OwainDestroyedTC.mp3</Sound>
+				<StringID>606921</StringID>
+			</Sentence>
+		</Tag>
+	</Chatset>
 </ChatSets>
