@@ -2195,7 +2195,7 @@
         <target type="ProtoUnit">InuitIceFishingHole</target>
       </effect>
 	  <effect type="TechStatus" status="obtainable">FishWeir</effect>
-	  <effect type="TechStatus" status="obtainable">inuit</effect>
+	  <effect type="TechStatus" status="obtainable">SealskinFloat</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CommunityPlaza</target>
       </effect>
@@ -7334,78 +7334,116 @@
     <status>UNOBTAINABLE</status>
     <flag>Shadow</flag>
     <effects>
-      <effect type="SetOnTechResearchedTech" amount="1.00">DEShipItalianVillager</effect>
+      <effect type="Data" action="AutoGatherGold" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.15" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">TownCenter</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">HouseMed</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.10" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">HouseMed</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">deLombard</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.20" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">deLombard</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">SicilianRifugio</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.20" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">SicilianRifugio</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Mill</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.15" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">Mill</target>
+      </effect>
+      <effect type="Data" action="AutoGather" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Stable</target>
+      </effect>
+      <effect type="Data" action="AutoGather" amount="0.10" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">Stable</target>
+      </effect>
+      <effect type="Data" action="AutoGather" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="Data" action="AutoGather" amount="0.10" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Dock</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.10" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">Dock</target>
+      </effect>
+      <effect type="Data" action="AutoGather" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">LivestockPen</target>
+      </effect>
+      <effect type="Data" action="AutoGather" amount="0.15" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">LivestockPen</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Arsenal</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.10" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">Arsenal</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Market</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.15" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">Market</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Capitol</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.20" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">Capitol</target>
+      </effect>
+      <effect type="Data" protoaction="AutoGatherGold" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect type="Data" action="AutoGatherGold" amount="0.10" subtype="WorkRate" unittype="Gold" relativity="Assign">
+        <target type="ProtoUnit">Outpost</target>
+      </effect>
+      <effect type="TechStatus" status="active">XPTrickle</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Explorer</target>
-      </effect>
-      <effect type="Data" action="HandAttack" amount="0.50" subtype="DamageBonus" unittype="AbstractPet" relativity="Absolute">
-        <target type="ProtoUnit">Explorer</target>
-      </effect>
-      <effect type="Data" action="HandAttack" amount="0.50" subtype="DamageBonus" unittype="Guardian" relativity="Absolute">
-        <target type="ProtoUnit">Explorer</target>
-      </effect>
-      <effect type="Data" action="VolleyRangedAttack" amount="0.25" subtype="DamageBonus" unittype="AbstractPet" relativity="Absolute">
-        <target type="ProtoUnit">Explorer</target>
-      </effect>
-      <effect type="Data" action="VolleyRangedAttack" amount="0.25" subtype="DamageBonus" unittype="Guardian" relativity="Absolute">
-        <target type="ProtoUnit">Explorer</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Hussar</target>
+        <target type="ProtoUnit">SicilianCapo</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">TownCenter</target>
       </effect>
+      <effect type="Data2" amount="1.00" subtype="BountyResourceOverride" unittype="AbstractFarmBuilding" resource="Gold" extrabounty="true" bountyrate="50.00" relativity="Assign">
+        <target type="Player">
+        </target>
+      </effect>
       <effect type="TechStatus" status="active">AAStandardStartingTechs</effect>
       <effect type="TechStatus" status="active">DEEuropeanStandardTechs</effect>
+      <effect type="TechStatus" status="active">Levy</effect>
       <effect type="TechStatus" status="active">DEGrenadierEnable</effect>
-      <effect type="TechStatus" status="obtainable">DEChurchCarabinieri</effect>
-      <effect type="TechStatus" status="obtainable">deChurchCarabinieriIndependence</effect>
-      <effect type="TechStatus" status="obtainable">DEChurchRisorgimento</effect>
-      <effect type="TechStatus" status="obtainable">DEChurchPapacy</effect>
-      <effect type="TechStatus" status="obtainable">GuardHussars</effect>
-      <effect type="TechStatus" status="obtainable">VeteranHussars</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Sheep</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">HouseMed</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">VeteranMusketeers</effect>
-      <effect type="TechStatus" status="obtainable">GuardMusketeers</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Musketeer</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Halberdier</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Grenadier</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Settler</target>
+        <target type="ProtoUnit">SicilianGabellotto</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Mill</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">ImperialMusketeers</effect>
-      <effect type="TechStatus" status="obtainable">GuardHalberdiers</effect>
-      <effect type="TechStatus" status="obtainable">ImperialHalberdiers</effect>
-      <effect type="TechStatus" status="obtainable">VeteranPikemen</effect>
-      <effect type="TechStatus" status="obtainable">ImperialHussars</effect>
-      <effect type="TechStatus" status="obtainable">VeteranGrenadiers</effect>
-      <effect type="TechStatus" status="obtainable">GuardGrenadiers</effect>
-      <effect type="TechStatus" status="obtainable">ImperialGrenadiers</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Capitol</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">GuardDragoons</effect>
-      <effect type="TechStatus" status="obtainable">ImperialDragoons</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Barracks</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Falconet</target>
+        <target type="ProtoUnit">SicilianRifugio</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Stable</target>
@@ -7414,8 +7452,10 @@
         <target type="ProtoUnit">ArtilleryDepot</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Plantation</target>
+        <target type="ProtoUnit">SicilianLatifundia</target>
       </effect>
+      <effect type="TechStatus" status="obtainable">SicilianLatifundiaCostIncrease1</effect>
+      <effect type="TechStatus" status="obtainable">SicilianLatifundiaCostIncrease2</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">TradingPost</target>
       </effect>
@@ -7440,37 +7480,21 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Market</target>
       </effect>
-      <effect type="TechStatus" status="active">XPTrickle</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Arsenal</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">DEVeteranBersagliereShadow</effect>
-      <effect type="TechStatus" status="obtainable">DEGuardBersaglieriShadow</effect>
-      <effect type="TechStatus" status="obtainable">DEImperialBersaglieri</effect>
-      <effect type="TechStatus" status="obtainable">DEVeteranPavisiers</effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">dePavisier</target>
-      </effect>
+      <effect type="TechStatus" status="obtainable">Bayonet</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">CWallGate</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">deBasilica</target>
+        <target type="ProtoUnit">Church</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">LivestockPen</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">FishingBoat</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Pikeman</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Mortar</target>
-      </effect>
-      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">deBersagliere</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">FieldHospital</target>
@@ -7488,6 +7512,67 @@
         <target type="ProtoUnit">Priest</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Surgeon</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">FieldHospital</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranCampiere</effect>
+      <effect type="TechStatus" status="obtainable">GuardCampiere</effect>
+      <effect type="TechStatus" status="obtainable">ImperialCampiere</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranPicciotto</effect>
+      <effect type="TechStatus" status="obtainable">GuardPicciotto</effect>
+      <effect type="TechStatus" status="obtainable">ImperialPicciotto</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranBrigante</effect>
+      <effect type="TechStatus" status="obtainable">GuardBrigante</effect>
+      <effect type="TechStatus" status="obtainable">ImperialBrigante</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranMafioso</effect>
+      <effect type="TechStatus" status="obtainable">GuardMafioso</effect>
+      <effect type="TechStatus" status="obtainable">ImperialMafioso</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deBersagliere</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">DEVeteranBersagliereShadow</effect>
+      <effect type="TechStatus" status="obtainable">DEGuardBersaglieriShadow</effect>
+      <effect type="TechStatus" status="obtainable">DEImperialBersaglieri</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Hussar</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">GuardHussars</effect>
+      <effect type="TechStatus" status="obtainable">VeteranHussars</effect>
+      <effect type="TechStatus" status="obtainable">ImperialHussars</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Dragoon</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">GuardDragoons</effect>
+      <effect type="TechStatus" status="obtainable">ImperialDragoons</effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="TechStatus" status="obtainable">VeteranGrenadiers</effect>
+      <effect type="TechStatus" status="obtainable">RGZolfaratos</effect>
+      <effect type="TechStatus" status="obtainable">ImperialZolfaratos</effect>
+      <effect type="TechStatus" status="unobtainable">GuardGrenadiers</effect>
+      <effect type="TechStatus" status="unobtainable">ImperialGrenadiers</effect>
+      <effect type="CommandRemove" tech="GuardGrenadiers">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="CommandRemove" tech="ImperialGrenadiers">
+        <target type="ProtoUnit">ArtilleryDepot</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Frigate</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
@@ -7497,7 +7582,10 @@
         <target type="ProtoUnit">Culverin</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
-        <target type="ProtoUnit">Dragoon</target>
+        <target type="ProtoUnit">Mortar</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">Falconet</target>
       </effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Caravel</target>
@@ -7505,8 +7593,6 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">Monitor</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">Bayonet</effect>
-      <effect type="TechStatus" status="active">Levy</effect>
       <effect type="Data" action="SpawnPapalBombard" amount="1.00" subtype="ActionEnable" relativity="Absolute">
         <target type="ProtoUnit">Factory</target>
       </effect>
@@ -7519,10 +7605,6 @@
       <effect type="TechStatus" status="obtainable">VeteranDragoonsShadow</effect>
       <effect type="TechStatus" status="obtainable">ImperialManOWar</effect>
       <effect type="TechStatus" status="obtainable">ImperialMonitors</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionBarbaryStates</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionArgentina</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionUSA</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionBrazil</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpPetard</target>
       </effect>
@@ -7556,38 +7638,26 @@
         <target type="Player">
         </target>
       </effect>
-      <effect type="Data2" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="Explorer" skinid="1" relativity="Absolute">
-        <target type="ProtoUnit">deIconFemaleExplorerITVenetian</target>
-      </effect>
-      <effect type="Data2" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="Explorer" skinid="2" relativity="Absolute">
-        <target type="ProtoUnit">deIconFemaleGrandMaster</target>
-      </effect>
-      <effect type="Data2" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="Explorer" skinid="3" relativity="Absolute">
-        <target type="ProtoUnit">deIconExplorerITCenturion</target>
-      </effect>
-      <effect type="Data2" amount="0.00" subtype="CopyUnitPortraitAndIcon" unittype="Explorer" skinid="4" relativity="Absolute">
-        <target type="ProtoUnit">deIconExplorerArctic</target>
-      </effect>
       <effect type="TechStatus" status="obtainable">PoliticianGovernor</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianMediciItalian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianMediciSicilians</effect>
       <effect type="TechStatus" status="obtainable">PoliticianPhilosopherPrince</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianLogisticianItalian</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianInventorColonial</effect>
       <effect type="TechStatus" status="obtainable">PoliticianPirate</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianAdventurerItalian</effect>
-      <effect type="TechStatus" status="obtainable">PoliticianMarksmanItalian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianExiledPrince</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianNotabileSicilians</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianMercContractorFortressItalian</effect>
       <effect type="TechStatus" status="obtainable">PoliticianBishopFortress</effect>
       <effect type="TechStatus" status="obtainable">PoliticianCavalierItalian</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianLogistician</effect>
       <effect type="TechStatus" status="obtainable">PoliticianEngineer</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianPope</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianPapalGuardItalian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianDonSicilians</effect>
       <effect type="TechStatus" status="obtainable">PoliticianPresidente</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianGeneralItalian</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianMercContractor</effect>
       <effect type="TechStatus" status="obtainable">DEPoliticianInventor</effect>
-      <effect type="TechStatus" status="obtainable">DEPoliticianRoyalistItalian</effect>
+      <effect type="TechStatus" status="obtainable">PoliticianGodfatherSicilians</effect>
       <effect type="TechStatus" status="obtainable">DERevolutionRestoreShipmentRate</effect>
       <effect type="Data" amount="0.80" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">MercStradiot</target>
@@ -18705,15 +18775,9 @@
   </tech>
   <tech name="EliteInuitTorchman" type="Normal">
     <dbid>800580</dbid>
-    <displaynameid>601199</displaynameid>
-    <cost resourcetype="Wood">200.0000</cost>
-    <cost resourcetype="Gold">100.0000</cost>
-    <researchpoints>30.0000</researchpoints>
+    <researchpoints>0.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\native\elite_siege.png</icon>
-    <rollovertextid>601202</rollovertextid>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
     <prereqs>
       <techstatus status="Active">Fortressize</techstatus>
     </prereqs>
@@ -18741,7 +18805,6 @@
     <flag>CountsTowardMilitaryScore</flag>
     <prereqs>
       <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">EliteInuitTorchman</techstatus>
     </prereqs>
     <effects>
       <effect type="SetName" proto="InuitTorchman" culture="none" newname="601200">
@@ -18751,6 +18814,10 @@
       </effect>
       <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
         <target type="ProtoUnit">InuitTorchman</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="InuitTorchman" relativity="Absolute">
+        <target type="Player">
+        </target>
       </effect>
     </effects>
   </tech>
@@ -21106,7 +21173,7 @@
       <techstatus status="Active">EvergreenPlants</techstatus>
     </prereqs>
     <effects>
-      <effect type="Data2" action="Gather" amount="1.40" subtype="WorkRateSpecific" resource="Wood" unittype="InuitPlantation" relativity="BasePercent">
+      <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Wood" unittype="InuitPlantation" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
       <effect type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Gold" unittype="InuitPlantation" relativity="BasePercent">
@@ -21626,87 +21693,6 @@
       <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="NatInuitHarpooner" relativity="Absolute">
         <target type="Player">
         </target>
-      </effect>
-    </effects>
-  </tech>
-  <tech name="WarriorSocietyInuit" type="Normal">
-    <dbid>800731</dbid>
-    <displaynameid>601663</displaynameid>
-    <cost resourcetype="Wood">100.0000</cost>
-    <cost resourcetype="Gold">75.0000</cost>
-    <researchpoints>10.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\warrior_society\warrior_society.png</icon>
-    <rollovertextid>601665</rollovertextid>
-    <flag>YPNativeImprovement</flag>
-    <flag>UpgradeTech</flag>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>DENativeUnitUpgrade</flag>
-    <flag>DENoTextMessageIfFree</flag>
-    <prereqs>
-      <techstatus status="Active">Fortressize</techstatus>
-    </prereqs>
-    <effects>
-      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
-      </effect>
-      <effect type="SetName" proto="NatInuitHarpooner" culture="none" newname="601666">
-      </effect>
-      <effect type="SetName" proto="NatInuitHarpooner" culture="none" newname="601675" reqtech="ImpLegendaryNativesShadow">
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">NatMercInuitHarpooner</target>
-      </effect>
-      <effect type="Data" amount="1.25" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">NatMercInuitHarpooner</target>
-      </effect>
-      <effect type="SetName" proto="NatMercInuitHarpooner" culture="none" newname="601666">
-      </effect>
-      <effect type="SetName" proto="NatMercInuitHarpooner" culture="none" newname="601675" reqtech="ImpLegendaryNativesShadow">
-      </effect>
-    </effects>
-  </tech>
-  <tech name="ChampionInuit" type="Normal">
-    <dbid>800732</dbid>
-    <displaynameid>601664</displaynameid>
-    <cost resourcetype="Wood">400.0000</cost>
-    <cost resourcetype="Gold">300.0000</cost>
-    <researchpoints>10.0000</researchpoints>
-    <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\champion_natives\champion_natives.png</icon>
-    <rollovertextid>601665</rollovertextid>
-    <flag>UpgradeTech</flag>
-    <flag>CountsTowardMilitaryScore</flag>
-    <flag>YPNativeImprovement</flag>
-    <flag>DENativeUnitUpgrade</flag>
-    <flag>DENoTextMessageIfFree</flag>
-    <prereqs>
-      <techstatus status="Active">Industrialize</techstatus>
-      <techstatus status="Active">WarriorSocietyInuit</techstatus>
-    </prereqs>
-    <effects>
-      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
-      </effect>
-      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">NatInuitHarpooner</target>
-      </effect>
-      <effect type="SetName" proto="NatInuitHarpooner" culture="none" newname="601674">
-      </effect>
-      <effect type="SetName" proto="NatInuitHarpooner" culture="none" newname="601675" reqtech="ImpLegendaryNativesShadow">
-      </effect>
-      <effect type="Data" amount="1.35" subtype="Hitpoints" relativity="BasePercent">
-        <target type="ProtoUnit">NatMercInuitHarpooner</target>
-      </effect>
-      <effect type="Data" amount="1.35" subtype="Damage" allactions="1" relativity="BasePercent">
-        <target type="ProtoUnit">NatMercInuitHarpooner</target>
-      </effect>
-      <effect type="SetName" proto="NatMercInuitHarpooner" culture="none" newname="601674">
-      </effect>
-      <effect type="SetName" proto="NatMercInuitHarpooner" culture="none" newname="601675" reqtech="ImpLegendaryNativesShadow">
       </effect>
     </effects>
   </tech>
@@ -31881,6 +31867,12 @@
 	  <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
 	  <effect type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="ZuluKraal" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
@@ -41760,7 +41752,8 @@
   <tech name="ChurchBardicTraditions" type="Normal">
     <dbid>801520</dbid>
     <displaynameid>606774</displaynameid>
-    <cost resourcetype="Food">1500.0000</cost>
+    <cost resourcetype="Food">250.0000</cost>
+    <cost resourcetype="Gold">250.0000</cost>
     <researchpoints>15.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\ChurchBardicTraditions.png</icon>
@@ -41785,7 +41778,8 @@
   <tech name="ChurchWelshHillsides" type="Normal">
     <dbid>801521</dbid>
     <displaynameid>606776</displaynameid>
-    <cost resourcetype="Food">1500.0000</cost>
+    <cost resourcetype="Wood">250.0000</cost>
+    <cost resourcetype="Gold">250.0000</cost>
     <researchpoints>15.0000</researchpoints>
     <status>UNOBTAINABLE</status>
     <icon>resources\images\icons\techs\ChurchWelshHillsides.png</icon>
@@ -41800,6 +41794,515 @@
       </effect>
       <effect type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="WelshPasture" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="SicilianLatifundiaCostIncrease1" type="Normal">
+    <dbid>801522</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <typecount unit="SicilianLatifundia" count="1" operator="gte" state="deadState,aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="100.00" subtype="Cost" resource="Gold" relativity="Absolute">
+        <target type="ProtoUnit">SicilianLatifundia</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="SicilianLatifundiaCostIncrease2" type="Normal">
+    <dbid>801523</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <typecount unit="SicilianLatifundia" count="2" operator="gte" state="deadState,aliveState">
+      </typecount>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="100.00" subtype="Cost" resource="Gold" relativity="Absolute">
+        <target type="ProtoUnit">SicilianLatifundia</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranCampiere" type="Normal">
+    <dbid>801524</dbid>
+    <displaynameid>606812</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\veteran_spear_mafia.png</icon>
+    <rollovertextid>606815</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+      <effect type="SetName" proto="SicilianCampiere" culture="none" newname="606812">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="SicilianCampiere" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardCampiere" type="Normal">
+    <dbid>801525</dbid>
+    <displaynameid>606813</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\guard_spear_mafia.png</icon>
+    <rollovertextid>606815</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranCampiere</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="SicilianCampiere" culture="none" newname="606813">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="SicilianCampiere" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialCampiere" type="Normal">
+    <dbid>801526</dbid>
+    <displaynameid>606814</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\imperial_spear_mafia.png</icon>
+    <rollovertextid>606815</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardCampiere</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+      <effect type="SetName" proto="SicilianCampiere" culture="none" newname="606814">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranPicciotto" type="Normal">
+    <dbid>801527</dbid>
+    <displaynameid>606816</displaynameid>
+    <cost resourcetype="Wood">200.0000</cost>
+    <cost resourcetype="Gold">200.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\veteran_gunpowder_mafia.png</icon>
+    <rollovertextid>606819</rollovertextid>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>UpgradeTech</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="SetName" proto="SicilianPicciotto" culture="none" newname="606816">
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="SicilianPicciotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardPicciotto" type="Normal">
+    <dbid>801528</dbid>
+    <displaynameid>606817</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\guard_gunpowder_mafia.png</icon>
+    <rollovertextid>606819</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+	  <techstatus status="Active">VeteranPicciotto</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="SicilianPicciotto" culture="none" newname="606817">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="SicilianPicciotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialPicciotto" type="Normal">
+    <dbid>801529</dbid>
+    <displaynameid>606818</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\imperial_gunpowder_mafia.png</icon>
+    <rollovertextid>606819</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardPicciotto</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="SetName" proto="SicilianPicciotto" culture="none" newname="606818">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranBrigante" type="Normal">
+    <dbid>801530</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+      <effect type="SetName" proto="SicilianBrigante" culture="none" newname="606820">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardBrigante" type="Normal">
+    <dbid>801531</dbid>
+    <displaynameid>606821</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\guard_sword_mafia.png</icon>
+    <rollovertextid>606823</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="SicilianBrigante" culture="none" newname="606821">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="SicilianBrigante" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialBrigante" type="Normal">
+    <dbid>801532</dbid>
+    <displaynameid>606822</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\imperial_sword_mafia.png</icon>
+    <rollovertextid>606823</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardBrigante</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+      <effect type="SetName" proto="SicilianBrigante" culture="none" newname="606822">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="VeteranMafioso" type="Normal">
+    <dbid>801533</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.20" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="Data" amount="1.20" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="SetName" proto="SicilianMafioso" culture="none" newname="606824">
+      </effect>
+    </effects>
+  </tech>
+  <tech name="GuardMafioso" type="Normal">
+    <dbid>801534</dbid>
+    <displaynameid>606825</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\guard_gunpowder_mafia.png</icon>
+    <rollovertextid>606827</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="SicilianMafioso" culture="none" newname="606825">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="SicilianMafioso" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialMafioso" type="Normal">
+    <dbid>801535</dbid>
+    <displaynameid>606826</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\mafia\imperial_gunpowder_mafia.png</icon>
+    <rollovertextid>606827</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">GuardMafioso</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="SetName" proto="SicilianMafioso" culture="none" newname="606826">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="RGZolfaratos" type="Normal">
+    <dbid>801536</dbid>
+    <displaynameid>606849</displaynameid>
+    <cost resourcetype="Wood">600.0000</cost>
+    <cost resourcetype="Gold">600.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\guard_grenadier_artillery\guard_grenadier_artillery.png</icon>
+    <rollovertextid>606854</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">VeteranGrenadiers</techstatus>
+      <techstatus status="Active">Industrialize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="SetName" proto="Grenadier" culture="none" newname="606850">
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="1.30" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="0.00" subtype="UpdateVisual" unittype="Grenadier" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" action="BuildingAttackDynamite" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttackDynamite" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttackDynamite" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttackDynamite" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="BuildingAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="0.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="SetUnitType" unittype="AbstractMafia" relativity="Assign">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.85" subtype="WorkRate" unittype="AbstractMine" relativity="Assign">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="Gather" amount="0.00" subtype="WorkRate" unittype="Tree" relativity="Assign">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="Data" action="NoWork" amount="1.00" subtype="WorkRate" unittype="Tree" relativity="Assign">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ImperialZolfaratos" type="Normal">
+    <dbid>801537</dbid>
+    <displaynameid>606851</displaynameid>
+    <cost resourcetype="Wood">1500.0000</cost>
+    <cost resourcetype="Gold">1500.0000</cost>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\imperial_grenadier_artillery\imperial_grenadier_artillery.png</icon>
+    <rollovertextid>606853</rollovertextid>
+    <flag>UpgradeTech</flag>
+    <flag>CountsTowardMilitaryScore</flag>
+    <prereqs>
+      <techstatus status="Active">Imperialize</techstatus>
+      <techstatus status="Active">RGZolfaratos</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+      <effect type="SetName" proto="Grenadier" culture="none" newname="606852">
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Grenadier</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchBourbonSoldiers" type="Normal">
+    <dbid>801538</dbid>
+    <displaynameid>606893</displaynameid>
+    <cost resourcetype="Food">1500.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\natives\europeans\royal_musketeer_icon.png</icon>
+    <rollovertextid>606894</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="deNatMercRoyalMusketeer" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TechStatus" status="active">DEVeteranBourbon</effect>
+      <effect type="TechStatus" status="active">DEGuardBourbon</effect>
+    </effects>
+  </tech>
+  <tech name="ChurchBrotherhood" type="Normal">
+    <dbid>801539</dbid>
+    <displaynameid>606895</displaynameid>
+    <cost resourcetype="Food">250.0000</cost>
+    <cost resourcetype="Gold">250.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchBrotherhood.png</icon>
+    <rollovertextid>606896</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+	  <effect type="Data" protoaction="MafiaHPBonus" amount="1.00" subtype="ProtoActionAdd" unittype="BuildingHPDecoy" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="ChurchSwitchblades" type="Normal">
+    <dbid>801540</dbid>
+    <displaynameid>606897</displaynameid>
+    <cost resourcetype="Wood">250.0000</cost>
+    <cost resourcetype="Gold">250.0000</cost>
+    <researchpoints>15.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\ChurchSwitchblades.png</icon>
+    <rollovertextid>606898</rollovertextid>
+    <flag>UniqueTech</flag>
+    <prereqs>
+      <techstatus status="Active">Fortressize</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="DamageForAllHandLogicActions" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractMafia</target>
       </effect>
     </effects>
   </tech>
@@ -52783,6 +53286,103 @@
       <effect type="SetAge">Age3</effect>
     </effects>
   </tech>
+  <tech name="PoliticianNotabileSicilians" type="Normal">
+    <dbid>300486</dbid>
+    <displaynameid>606899</displaynameid>
+    <cost resourcetype="Food">1200.0000</cost>
+    <cost resourcetype="Gold">1000.0000</cost>
+    <researchpoints>105.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iii.png</icon>
+    <rollovertextid>606900</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="SetAge">Age2</effect>
+	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="Mill" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianDonSicilians" type="Normal">
+    <dbid>300487</dbid>
+    <displaynameid>606901</displaynameid>
+    <cost resourcetype="Food">2000.0000</cost>
+    <cost resourcetype="Gold">1200.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_iv.png</icon>
+    <rollovertextid>606902</rollovertextid>
+    <flag>Shadow</flag>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="SicilianMafioso" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="SetAge">Age3</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianGodfatherSicilians" type="Normal">
+    <dbid>300488</dbid>
+    <displaynameid>606903</displaynameid>
+    <cost resourcetype="Food">4000.0000</cost>
+    <cost resourcetype="Gold">4000.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_v.png</icon>
+    <rollovertextid>606904</rollovertextid>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <effects>      
+      <effect type="Data" amount="20.00" subtype="FreeHomeCityUnitRandom" relativity="Absolute">
+        <target type="Player">
+        </target>
+        <units>
+          <unit>SicilianCampiere</unit>
+          <unit>SicilianPicciotto</unit>
+          <unit>SicilianBrigante</unit>
+          <unit>SicilianMafioso</unit>
+        </units>
+      </effect>
+      <effect type="SetAge">Age4</effect>
+    </effects>
+  </tech>
+  <tech name="PoliticianMediciSicilians" type="Normal">
+    <dbid>300489</dbid>
+    <displaynameid>125002</displaynameid>
+    <cost resourcetype="Food">800.0000</cost>
+    <researchpoints>90.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\ingame\icon_age_ii.png</icon>
+    <rollovertextid>606905</rollovertextid>
+    <flag>AgeUpgrade</flag>
+    <flag>CountsTowardEconomicScore</flag>
+    <flag>Shadow</flag>
+    <effects>
+      <effect type="SetAge">Age1</effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="SicilianGabellotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deLombardWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect tech="deAdvancedPoliticiansShadow" type="Data" amount="1.00" subtype="FreeHomeCityUnitIfTechObtainable" unittype="SicilianGabellotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
   <tech name="HCInuitShipFishingBoats2" type="Normal">
     <dbid>950000</dbid>
     <displaynameid>601428</displaynameid>
@@ -52819,7 +53419,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitdogvillager_icon.png</icon>
+    <icon>resources\art\units\wardogs\husky_icon.png</icon>
 	<rollovertextid>599567</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
@@ -52838,7 +53438,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitdogvillager_icon.png</icon>
+    <icon>resources\art\units\wardogs\husky_icon.png</icon>
 	<rollovertextid>599566</rollovertextid>
     <flag>HomeCity</flag>
 	<flag>YPIgnorePopCostBuildLimitFreeHCUnitIfTechObtainable</flag>
@@ -52873,7 +53473,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -52888,7 +53488,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -52903,7 +53503,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="20.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -52918,7 +53518,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -52933,7 +53533,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="InuitNetter" relativity="Absolute">
@@ -59193,17 +59793,17 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>60.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\images\icons\techs\Infinite_InuitHarpooner.png</icon>
+    <icon>resources\images\icons\techs\Infinite_InuitHunter.png</icon>
     <flag>YPInfiniteTech</flag>
     <flag>HomeCity</flag>
-    <flag>DEColonialMercShipment</flag>
+    <flag>DEIndustrialMercShipment</flag>
     <effects>
-      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="NatMercInuitHarpooner" relativity="Absolute">
+      <effect type="Data" amount="15.00" subtype="FreeHomeCityUnit" unittype="deNatMercInuitHunter" relativity="Absolute">
         <target type="Player">
         </target>
       </effect>
-      <effect type="TechStatus" status="active">WarriorSocietyInuit</effect>
-      <effect type="TechStatus" status="active">ChampionInuit</effect>
+      <effect type="TechStatus" status="active">DEWarriorSocietyInuit</effect>
+      <effect type="TechStatus" status="active">DEChampionInuit</effect>
     </effects>
   </tech>
   <tech name="HCShipFinnishHakkapel3" type="Normal">
@@ -65900,7 +66500,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuitnetter_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_hunter_icon.png</icon>
     <rollovertextid>603362</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
@@ -65973,7 +66573,7 @@
     <cost resourcetype="Gold">1000.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <rollovertextid>603368</rollovertextid>
     <flag>HomeCity</flag>
     <effects>
@@ -80139,7 +80739,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="ElkRider" relativity="Absolute">
@@ -80154,7 +80754,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="6.00" subtype="FreeHomeCityUnit" unittype="ElkRider" relativity="Absolute">
@@ -80169,7 +80769,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="ElkRider" relativity="Absolute">
@@ -80184,7 +80784,7 @@
     <cost resourcetype="Ships">1.0000</cost>
     <researchpoints>40.0000</researchpoints>
     <status>UNOBTAINABLE</status>
-    <icon>resources\art\units\inuit_qamutiik_icon.png</icon>
+    <icon>resources\art\units\natives\inuit_qamutik_icon.png</icon>
     <flag>HomeCity</flag>
     <effects>
       <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="ElkRider" relativity="Absolute">
@@ -86755,6 +87355,853 @@
       <effect type="TextOutputTechName">110130</effect>
     </effects>
   </tech>
+  <tech name="HCSiciliansShipGabellottos1" type="Normal">
+    <dbid>105671</dbid>
+    <displaynameid>606828</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_Gabellotto.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="2.00" subtype="FreeHomeCityUnit" unittype="SicilianGabellotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipGabellottos2" type="Normal">
+    <dbid>105672</dbid>
+    <displaynameid>606829</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\gabellotto_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="4.00" subtype="FreeHomeCityUnit" unittype="SicilianGabellotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipGabellottos3" type="Normal">
+    <dbid>105673</dbid>
+    <displaynameid>606830</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\gabellotto_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="3.00" subtype="FreeHomeCityUnit" unittype="SicilianGabellotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipGabellottos4" type="Normal">
+    <dbid>105674</dbid>
+    <displaynameid>606831</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\gabellotto_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="FreeHomeCityUnit" unittype="SicilianGabellotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipGabellottos5" type="Normal">
+    <dbid>105675</dbid>
+    <displaynameid>606832</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\gabellotto_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="SicilianGabellotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansCapomafia" type="Normal">
+    <dbid>105676</dbid>
+    <displaynameid>606833</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansCapomafia.png</icon>
+    <rollovertextid>606834</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="ExplorerDog" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Damage" allactions="1" relativity="BasePercent">
+        <target type="ProtoUnit">Hero</target>
+      </effect>
+      <effect type="Data" amount="1.50" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">Hero</target>
+      </effect>
+      <effect type="CommandAdd" proto="SicilianRifugio" page="6" column="2">
+        <target type="ProtoUnit">SicilianCapo</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansConcealedCarry" type="Normal">
+    <dbid>105677</dbid>
+    <displaynameid>606835</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansConcealedCarry.png</icon>
+    <rollovertextid>606836</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="ChargePistolAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+      <effect type="Data" action="ChargePistolCoverAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">SicilianCampiere</target>
+      </effect>
+      <effect type="Data" action="ChargePistolAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+      <effect type="Data" action="ChargePistolCoverAttack" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">SicilianBrigante</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianPicciotto</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="0.80" subtype="RateOfFire" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianMafioso</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansPizzo" type="Normal">
+    <dbid>105678</dbid>
+    <displaynameid>606839</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansPizzo.png</icon>
+    <rollovertextid>606840</rollovertextid>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardDynamicCountResource</flag>
+    <effects>
+      <effect type="Data" amount="150.00" subtype="ResourceByUnitCount" unittype="Mill" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="250.00" subtype="ResourceByUnitCount" unittype="SicilianLatifundia" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data2" amount="0.25" subtype="ResourceByKBStat" kbstat="buildingsKilledCost" resource="Gold" resourcecap="2000.00" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansCosaNostra" type="Normal">
+    <dbid>105679</dbid>
+    <displaynameid>606841</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\buildings\lombard\lombard_icon.png</icon>
+    <rollovertextid>125065</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deLombardWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="850.00" subtype="InvestResource" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansProtectionRacket" type="Normal">
+    <dbid>105680</dbid>
+    <displaynameid>606842</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansProtectionRacket.png</icon>
+    <rollovertextid>125174</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="800.00" subtype="InvestResource" resource="Food" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansBlackHand" type="Normal">
+    <dbid>105681</dbid>
+    <displaynameid>606843</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansBlackHand.png</icon>
+    <rollovertextid>125178</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1200.00" subtype="InvestResource" resource="Wood" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansExtortion" type="Normal">
+    <dbid>105682</dbid>
+    <displaynameid>606844</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansExtortion.png</icon>
+    <rollovertextid>125067</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1200.00" subtype="InvestResource" resource="Gold" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansReligiousPatronage" type="Normal">
+    <dbid>105683</dbid>
+    <displaynameid>606845</displaynameid>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\italians\uffizi.png</icon>
+    <rollovertextid>606846</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="ypChurchWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.00" subtype="BuildLimit" relativity="Absolute">
+        <target type="ProtoUnit">Church</target>
+      </effect>
+      <effect type="SetName" proto="ypChurchWagon" newname="124623">
+      </effect>
+      <effect type="Data" action="AutoGatherXP" amount="1.00" subtype="ActionEnable" relativity="Absolute">
+        <target type="ProtoUnit">deLombard</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansOmertà" type="Normal">
+    <dbid>105684</dbid>
+    <displaynameid>606847</displaynameid>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansOmertà.png</icon>
+    <rollovertextid>606848</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <flag>DEHCCardDynamicCountResource</flag>
+    <effects>
+      <effect type="Data" amount="5.00" subtype="ResourceByKBStat" kbstat="unitsLost" resource="XP" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="KillBounty" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansSulphurMining" type="Normal">
+    <dbid>105684</dbid>
+    <displaynameid>606855</displaynameid>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansSulphurMining.png</icon>
+    <rollovertextid>606856</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deProspectorWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">RGZolfaratos</target>
+      </effect> 
+      <effect type="Data" amount="0.50" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">RGZolfaratos</target>
+      </effect>
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="Tech">ImperialZolfaratos</target>
+      </effect> 
+      <effect type="Data" amount="0.75" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="Tech">ImperialZolfaratos</target>
+      </effect>
+      <effect type="SetName" proto="deMineCopperBuildable" culture="none" newname="606857">
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansCoscaOrganization" type="Normal">
+    <dbid>105685</dbid>
+    <displaynameid>606858</displaynameid>
+    <researchpoints>5.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansCoscaOrganization.png</icon>
+    <rollovertextid>606859</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.75" subtype="ResearchPoints" relativity="Assign">
+        <target type="techWithFlag">HomeCity</target>
+      </effect>
+      <effect type="CommandAdd" command="SetUnitAsHomeCityGatherPointEconomic" page="11" column="4">
+        <target type="ProtoUnit">SicilianCapo</target>
+      </effect>
+      <effect type="CommandAdd" command="SetUnitAsHomeCityGatherPointMilitary" page="11" column="5">
+        <target type="ProtoUnit">SicilianCapo</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansTheFamily" type="Normal">
+    <dbid>105686</dbid>
+    <displaynameid>606860</displaynameid>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansTheFamily.png</icon>
+    <rollovertextid>606861</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.15" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansContrabandFirearms" type="Normal">
+    <dbid>105687</dbid>
+    <displaynameid>606862</displaynameid>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansContrabandFirearms.png</icon>
+    <rollovertextid>606863</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.70" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractGunpowderTrooper</target>
+      </effect>
+      <effect type="Data" amount="0.70" subtype="TrainPoints" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractGunpowderCavalry</target>
+      </effect>
+      <effect type="Data" amount="0.80" subtype="Cost" resource="Food" relativity="Percent">
+        <target type="ProtoUnit">AbstractGunpowderTrooper</target>
+      </effect>
+      <effect type="Data" amount="0.80" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="ProtoUnit">AbstractGunpowderTrooper</target>
+      </effect>
+      <effect type="Data" amount="0.80" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="ProtoUnit">AbstractGunpowderTrooper</target>
+      </effect>
+      <effect type="Data" amount="0.80" subtype="Cost" resource="Food" relativity="Percent">
+        <target type="ProtoUnit">AbstractGunpowderCavalry</target>
+      </effect>
+      <effect type="Data" amount="0.80" subtype="Cost" resource="Wood" relativity="Percent">
+        <target type="ProtoUnit">AbstractGunpowderCavalry</target>
+      </effect>
+      <effect type="Data" amount="0.80" subtype="Cost" resource="Gold" relativity="Percent">
+        <target type="ProtoUnit">AbstractGunpowderCavalry</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansVendetta" type="Normal">
+    <dbid>105688</dbid>
+    <displaynameid>606864</displaynameid>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansVendetta.png</icon>
+    <rollovertextid>606865</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" action="CoverHandAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="CoverHandAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="DefendHandAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="DefendHandAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="MeleeHandAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="ChargePistolAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="ChargePistolAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="ChargePistolCoverAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="ChargePistolCoverAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="DefendRangedAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="StaggerHandAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="StaggerHandAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="StaggerRangedAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="VolleyHandAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="VolleyHandAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="0.00" subtype="HitPercentType" relativity="Absolute" hitpercenttype="CriticalAttack">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="Data" action="VolleyRangedAttack" amount="10.00" subtype="HitPercent" relativity="Assign">
+        <target type="ProtoUnit">AbstractMafia</target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansBlackMarket" type="Normal">
+    <dbid>105689</dbid>
+    <displaynameid>606866</displaynameid>
+    <researchpoints>30.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansBlackMarket.png</icon>
+    <rollovertextid>606867</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="MarketReset" relativity="Assign">
+        <target type="Player">
+        </target>
+      </effect>
+	  <effect type="Data" amount="0.75" subtype="Market" component="BuyFactor" relativity="Percent">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="1.25" subtype="Market" component="SellFactor" relativity="Percent">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansRuralInsurrection" type="Normal">
+    <dbid>105690</dbid>
+    <displaynameid>606868</displaynameid>
+    <researchpoints>5.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansRuralInsurrection.png</icon>
+    <rollovertextid>606869</rollovertextid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="0.50" subtype="FreeHomeCityUnitByUnitCount" counttype="SicilianGabellotto" unittype="SicilianCampiere" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.50" subtype="FreeHomeCityUnitByUnitCount" counttype="SicilianGabellotto" unittype="SicilianPicciotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="TransformUnit" toprotoid="InvisibleProjectileNoTracer" fromprotoid="SicilianGabellotto">
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansAdvancedLatifundia" type="Normal">
+    <dbid>105691</dbid>
+    <displaynameid>606870</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\SiciliansAdvancedLatifundia.png</icon>
+    <rollovertextid>606871</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="FreeHomeCityUnit" unittype="deHomesteadWagon" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+      <effect type="Data" amount="0.66" subtype="Cost" resource="Wood" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianLatifundia</target>
+      </effect>
+      <effect type="Data" amount="0.66" subtype="Cost" resource="Gold" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianLatifundia</target>
+      </effect>
+      <effect type="Data" amount="2.00" subtype="Hitpoints" relativity="BasePercent">
+        <target type="ProtoUnit">SicilianLatifundia</target>
+      </effect>
+      <effect type="Data" amount="-2.00" subtype="AllowedAge" relativity="Absolute">
+        <target type="ProtoUnit">SicilianLatifundia</target>
+      </effect>
+      <effect type="SetName" proto="SicilianLatifundia" culture="none" newname="606870">
+      </effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipCampieri1" type="Normal">
+    <dbid>105692</dbid>
+    <displaynameid>606872</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\siciliancampiere_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="SicilianCampiere" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipCampieri2" type="Normal">
+    <dbid>105693</dbid>
+    <displaynameid>606873</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\siciliancampiere_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="SicilianCampiere" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipCampieri3" type="Normal">
+    <dbid>105694</dbid>
+    <displaynameid>606874</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\siciliancampiere_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="SicilianCampiere" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipCampieri4" type="Normal">
+    <dbid>105695</dbid>
+    <displaynameid>606875</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\siciliancampiere_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="24.00" subtype="FreeHomeCityUnit" unittype="SicilianCampiere" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipPicciotti1" type="Normal">
+    <dbid>105696</dbid>
+    <displaynameid>606876</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianpicciotto_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="SicilianPicciotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipPicciotti2" type="Normal">
+    <dbid>105697</dbid>
+    <displaynameid>606877</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\Infinite_Picciotto.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="SicilianPicciotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipPicciotti3" type="Normal">
+    <dbid>105698</dbid>
+    <displaynameid>606878</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianpicciotto_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="24.00" subtype="FreeHomeCityUnit" unittype="SicilianPicciotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipPicciotti4" type="Normal">
+    <dbid>105699</dbid>
+    <displaynameid>606879</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianpicciotto_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="SicilianPicciotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipPicciotti5" type="Normal">
+    <dbid>105700</dbid>
+    <displaynameid>606880</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianpicciotto_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="20.00" subtype="FreeHomeCityUnit" unittype="SicilianPicciotto" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipBriganti1" type="Normal">
+    <dbid>105701</dbid>
+    <displaynameid>606881</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianbrigante_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="SicilianBrigante" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipBriganti2" type="Normal">
+    <dbid>105702</dbid>
+    <displaynameid>606882</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianbrigante_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="10.00" subtype="FreeHomeCityUnit" unittype="SicilianBrigante" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipBriganti3" type="Normal">
+    <dbid>105703</dbid>
+    <displaynameid>606883</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianbrigante_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="SicilianBrigante" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipBriganti4" type="Normal">
+    <dbid>105704</dbid>
+    <displaynameid>606884</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianbrigante_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="11.00" subtype="FreeHomeCityUnit" unittype="SicilianBrigante" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipBriganti5" type="Normal">
+    <dbid>105705</dbid>
+    <displaynameid>606885</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianbrigante_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="13.00" subtype="FreeHomeCityUnit" unittype="SicilianBrigante" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipMafiosi1" type="Normal">
+    <dbid>105706</dbid>
+    <displaynameid>606886</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianmafioso_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="7.00" subtype="FreeHomeCityUnit" unittype="SicilianMafioso" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipMafiosi2" type="Normal">
+    <dbid>105707</dbid>
+    <displaynameid>606887</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianmafioso_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="9.00" subtype="FreeHomeCityUnit" unittype="SicilianMafioso" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipMafiosi3" type="Normal">
+    <dbid>105708</dbid>
+    <displaynameid>606888</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianmafioso_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="8.00" subtype="FreeHomeCityUnit" unittype="SicilianMafioso" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipMafiosi4" type="Normal">
+    <dbid>105709</dbid>
+    <displaynameid>606889</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianmafioso_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="12.00" subtype="FreeHomeCityUnit" unittype="SicilianMafioso" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCSiciliansShipMafiosi5" type="Normal">
+    <dbid>105710</dbid>
+    <displaynameid>606890</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\art\units\sicilianmafioso_icon.png</icon>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="Data" amount="14.00" subtype="FreeHomeCityUnit" unittype="SicilianMafioso" relativity="Absolute">
+        <target type="Player">
+        </target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRoyalDecreeSicilians" type="Normal">
+    <dbid>105711</dbid>
+    <displaynameid>606891</displaynameid>
+    <cost resourcetype="Ships">1.0000</cost>
+    <researchpoints>40.0000</researchpoints>
+    <status>UNOBTAINABLE</status>
+    <icon>resources\images\icons\techs\hc_royal_decree\hc_royal_decree.png</icon>
+    <rollovertextid>606892</rollovertextid>
+    <flag>HomeCity</flag>
+    <effects>
+      <effect type="TechStatus" status="obtainable">ChurchBrotherhood</effect>
+	  <effect type="TechStatus" status="obtainable">ChurchSwitchblades</effect>
+	  <effect type="TechStatus" status="obtainable">ChurchBourbonSoldiers</effect>
+      <effect type="TextOutputTechName">110130</effect>
+    </effects>
+  </tech>
   <tech name="ColonializePirates" type="Normal">
     <dbid>4000000</dbid>
     <status>UNOBTAINABLE</status>
@@ -90452,6 +91899,9 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
     </effects>
   </tech>
   <tech name="NatXPZapotecFoodOfTheGods">
@@ -90493,6 +91943,12 @@
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="ZuluKraal" relativity="BasePercent">
@@ -90574,6 +92030,9 @@
       <effect mergeMode="add" type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.05" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="FishermanBounty" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
@@ -90611,6 +92070,9 @@
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.05" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.05" subtype="WorkRate" unittype="ZuluKraal" relativity="BasePercent">
@@ -90698,6 +92160,9 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
       <effect mergeMode="add" type="Data" action="GatherHerbalistMarket" amount="1.20" subtype="WorkRate" unittype="ZuluHerbalistMarket" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
@@ -90724,6 +92189,12 @@
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
       <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="FishermanBounty" relativity="BasePercent">
@@ -90977,6 +92448,49 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCTextileMills">
+    <effects>
+	  <effect mergeMode="add" type="Data" action="Gather" amount="1.25" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.25" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCCigarRoller">
+    <effects>
+	  <effect mergeMode="add" type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRumDistillery">
+    <effects>
+	  <effect mergeMode="add" type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="HCRumDistilleryTeam">
+    <effects>
+	  <effect mergeMode="add" type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.15" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
     </effects>
   </tech>
   <tech name="HCFoodSilos">
@@ -91029,6 +92543,9 @@
 	  <effect type="Data2" action="Gather" amount="1.15" subtype="WorkRateSpecific" resource="Wood" unittype="YorubaField" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.15" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
     </effects>
   </tech>
   <tech name="HCSawmillsTeam">
@@ -91042,11 +92559,17 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="OssusLibrary" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
     </effects>
   </tech>
   <tech name="HCSawmillsGerman">
     <effects>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.15" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -91056,11 +92579,17 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.15" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
     </effects>
   </tech>
   <tech name="ypHCSawmills">
     <effects>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.15" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -91079,11 +92608,17 @@
 	  <effect type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Wood" unittype="YorubaField" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
     </effects>
   </tech>
   <tech name="HCExoticHardwoodsGerman">
     <effects>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -91097,6 +92632,9 @@
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.15" subtype="WorkRate" unittype="OssusLibrary" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.15" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -91117,6 +92655,9 @@
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Wood" unittype="YorubaField" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -91155,9 +92696,33 @@
       </effect>
     </effects>
   </tech>
+  <tech name="Bookkeeping">
+    <effects>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="Homesteading">
+    <effects>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech name="OreRefining">
+    <effects>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.30" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
   <tech name="Gangsaw">
     <effects>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
       <effect mergeMode="add" type="TechStatus" status="unobtainable">DEGangsawRefund</effect>
@@ -91168,12 +92733,18 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.20" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.20" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
       <effect mergeMode="add" type="TechStatus" status="unobtainable">DELogFlumeRefund</effect>
     </effects>
   </tech>
   <tech name="CircularSaw">
     <effects>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.30" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.30" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -91274,12 +92845,22 @@
       </effect>
     </effects>
   </tech>
+  <tech name="ImpExcessiveTaxation">
+    <effects>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
   <tech name="ImpDeforestation">
     <effects>
       <effect mergeMode="add" type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
       <effect mergeMode="add" type="Data" action="Gather" amount="1.50" subtype="WorkRate" unittype="OssusLibrary" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.50" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
     </effects>
@@ -91934,6 +93515,9 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="FishermanBounty" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
@@ -91971,6 +93555,9 @@
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.10" subtype="WorkRate" unittype="ZuluKraal" relativity="BasePercent">
@@ -92058,6 +93645,9 @@
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.08" subtype="WorkRate" unittype="PlantedForest" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.08" subtype="WorkRateSpecific" resource="Wood" unittype="SicilianLatifundia" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.08" subtype="WorkRate" unittype="FishermanBounty" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
@@ -92095,6 +93685,9 @@
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.08" subtype="WorkRate" unittype="CowboyCoalMine" relativity="BasePercent">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect mergeMode="add" type="Data2" action="Gather" amount="1.08" subtype="WorkRateSpecific" resource="Gold" unittype="SicilianLatifundia" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
       </effect>
 	  <effect mergeMode="add" type="Data" action="Gather" amount="1.08" subtype="WorkRate" unittype="ZuluKraal" relativity="BasePercent">

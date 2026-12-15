@@ -6,6 +6,26 @@
           <soundset name="DEAmericanSurgeonSelect">
           </soundset>
         </choice>
+        <choice name="Bohemians">
+          <soundset name="BohemianPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="Scots">
+          <soundset name="ScottishPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchSurgeonSelect">
+          </soundset>
+        </choice>
+        <choice name="Sicilians">
+          <soundset name="DEItalianSurgeonSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -24,6 +44,26 @@
       <civlogic>
         <choice name="Cowboys">
           <soundset name="DEAmericanSurgeonAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Bohemians">
+          <soundset name="BohemianPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Scots">
+          <soundset name="ScottishPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Romanians">
+          <soundset name="RomanianPriestAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Burgundians">
+          <soundset name="FrenchSurgeonAcknowledge">
+          </soundset>
+        </choice>
+        <choice name="Sicilians">
+          <soundset name="DEItalianSurgeonAcknowledge">
           </soundset>
         </choice>
       </civlogic>

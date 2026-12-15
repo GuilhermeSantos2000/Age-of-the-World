@@ -70,7 +70,7 @@ void initCivUnitTypes()
          gHouseUnit = cUnitTypeHouseEast;
       }
       else if ((cMyCiv == cCivSpanish) || (cMyCiv == cCivPortuguese) || (cMyCiv == cCivOttomans) ||
-         (cMyCiv == cCivDEItalians) || (cMyCiv == cCivDEMaltese) || (cMyCiv == cCivKnightsOfStJohn))
+         (cMyCiv == cCivDEItalians) || (cMyCiv == cCivDEMaltese) || (cMyCiv == cCivKnightsOfStJohn) || (cMyCiv == cCivSicilians))
       {
          gHouseUnit = cUnitTypeHouseMed;
       }
@@ -138,6 +138,21 @@ void initCivUnitTypes()
 		 gLivestockPenUnit = cUnitTypeWelshPasture;
 		 		 
 		 cMaxSettlersPerFarm = 10;
+      }
+	  
+	  if (cMyCiv == cCivSicilians)
+      {
+         gEconUnit = cUnitTypeSicilianGabellotto;
+	     gPlantationUnit = cUnitTypeSicilianLatifundia;
+	     gWoodUnit = cUnitTypeSicilianLatifundia;
+		 
+         gGalleonUnit = cUnitTypedeGalleass;
+		 
+         gFarmGoldTactic = cTacticFieldCoin;
+         gFarmWoodTactic = cTacticFieldWood;
+		 		 
+         cMaxSettlersPerPlantation = 20;
+         cMaxSettlersPerWoodBuilding = 20;
       }
 	    
 	  if (cMyCiv == cCivRapaNuy)
@@ -945,7 +960,6 @@ void initArrays()
       xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeOssusBoneyard);
       xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeArtilleryDepot);
       xsArraySetInt(gMilitaryBuildings, 3, cUnitTypeOssusEnclave);
-      xsArraySetInt(gMilitaryBuildings, 4, cUnitTypedeTavern);
    }
    else if (cMyCiv == cCivCalusa)
    {
@@ -960,17 +974,6 @@ void initArrays()
       xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeGeorgianArmyCamp);
       xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeGeorgianKeep);
       xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeArtilleryDepot);
-      xsArraySetInt(gMilitaryBuildings, 3, cUnitTypedeTavern);
-   }   
-   else if (cMyCiv == cCivBohemians)
-   {
-      gMilitaryBuildings = xsArrayCreateInt(6, -1, "Military Buildings");
-      xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeBarracks);
-      xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeStable);
-      xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeArtilleryDepot);
-      xsArraySetInt(gMilitaryBuildings, 3, cUnitTypedeTavern);
-      xsArraySetInt(gMilitaryBuildings, 4, cUnitTypeBohemianMuseum);
-      xsArraySetInt(gMilitaryBuildings, 5, cUnitTypeBohemianWagenburg);
    }
    else if (cMyCiv == cCivMuisca)
    {
@@ -978,6 +981,13 @@ void initArrays()
       xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeGuechaSettlement);
       xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeNativeEmbassy);
    }   
+   else if (cMyCiv == cCivSicilians)
+   {
+      gMilitaryBuildings = xsArrayCreateInt(3, -1, "Military Buildings");
+      xsArraySetInt(gMilitaryBuildings, 0, cUnitTypeSicilianRifugio);
+      xsArraySetInt(gMilitaryBuildings, 1, cUnitTypeStable);
+      xsArraySetInt(gMilitaryBuildings, 2, cUnitTypeArtilleryDepot);
+   } 
    else // Default EU.
    {
       gMilitaryBuildings = xsArrayCreateInt(3, -1, "Military Buildings");

@@ -1,6 +1,0 @@
-<animfile>
-  <definebone>ashanti_prop</definebone>
-  <attachment>flame<component>torch<assetreference type="popcornFx"><file>fire\fire_torch_a.pkfx</file></assetreference></component><anim>None<component>torch</component></anim></attachment>
-  <component>attachment<assetreference type="GrannyModel"><file>units\infantry\inuit_firestaff\firestaff_Model</file></assetreference><attach a="flame" frombone="MASTER" tobone="ashanti_prop" syncanims="0"></attach></component>
-  <anim>Idle<component>attachment</component></anim>
-</animfile>

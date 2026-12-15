@@ -45,6 +45,51 @@
   </coffers>
   <cards>
     <card>
+      <name>HCSiciliansShipGabellottos1</name>
+      <maxcount>-1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+      <displayunitcount>2</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipGabellottos3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCSiciliansShipGabellottos2</prereqtech>
+      <age>0</age>
+      <displayunitcount>3</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipGabellottos2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCSiciliansShipGabellottos1</prereqtech>
+      <age>1</age>
+      <displayunitcount>4</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipGabellottos4</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCSiciliansShipGabellottos3</prereqtech>
+      <age>1</age>
+      <displayunitcount>5</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipGabellottos5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCSiciliansShipGabellottos4</prereqtech>
+      <age>2</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
       <name>HCXPCapitalism</name>
       <maxcount>1</maxcount>
       <level>25</level>
@@ -52,27 +97,7 @@
       <age>0</age>
     </card>
     <card>
-      <name>DEHCLevantineTrade</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>HCShipSettlers1</prereqtech>
-      <age>0</age>
-    </card>
-    <card>
-      <name>DEHCGondolas</name>
-      <maxcount>1</maxcount>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>DEHCExplorerItalian</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>0</age>
-    </card>
-    <card>
-      <name>DEHCMarcoPoloVoyages</name>
+      <name>HCSiciliansBlackMarket</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -96,7 +121,7 @@
       <bindtotech>DEHCTrattoria</bindtotech>
     </card>
     <card>
-      <name>DEHCUffizi</name>
+      <name>HCSiciliansReligiousPatronage</name>
       <maxcount>1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
@@ -113,22 +138,29 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCGuardiaFinanza</name>
+      <name>HCSiciliansRuralInsurrection</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>DEHCRoyalDecreeItalians</prereqtech>
+      <prereqtech>HCRoyalDecreeSicilians</prereqtech>
+      <age>3</age>
+    </card>
+    <card>
+      <name>HCSiciliansPizzo</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
       <age>0</age>
     </card>
     <card>
-      <name>DEHCMonteDiPieta</name>
+      <name>HCSiciliansCosaNostra</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
-      <displayunitcount>600</displayunitcount>
+      <displayunitcount>850</displayunitcount>
     </card>
     <card>
-      <name>DEHCSieneseFinancers</name>
+      <name>HCSiciliansProtectionRacket</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -136,7 +168,7 @@
       <displayunitcount>800</displayunitcount>
     </card>
     <card>
-      <name>DEHCLuccanFinancers</name>
+      <name>HCSiciliansBlackHand</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
@@ -144,20 +176,12 @@
       <displayunitcount>1200</displayunitcount>
     </card>
     <card>
-      <name>DEHCGenoeseFinancers</name>
+      <name>HCSiciliansExtortion</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>2</age>
       <displayunitcount>1200</displayunitcount>
-    </card>
-    <card>
-      <name>DEHCFlorentineFinancers</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-      <displayunitcount>2300</displayunitcount>
     </card>
     <card>
       <name>HCShipFoodCrates1</name>
@@ -336,117 +360,182 @@
       <age>1</age>
     </card>
     <card>
-      <name>DEHCShipHalberdiersRepeat</name>
-      <maxcount>-1</maxcount>
-      <age>2</age>
-      <displayunitcount>7</displayunitcount>
-    </card>
-    <card>
-      <name>HCShipHalberdiers4</name>
+      <name>HCSiciliansShipCampieri1</name>
       <maxcount>1</maxcount>
       <level>0</level>
-      <prereqtech>HCShipMusketeers1</prereqtech>
-      <age>3</age>
-      <displayunitcount>11</displayunitcount>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+      <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipHalberdiers3</name>
+      <name>HCSiciliansShipCampieri2</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>HCShipDragoons1</prereqtech>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>10</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipCampieri3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>12</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipCampieri4</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>24</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipPicciotti1</name>
+      <maxcount>1</maxcount>
+      <age>1</age>
+      <displayunitcount>8</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipPicciotti2</name>
+      <maxcount>-1</maxcount>
+      <age>2</age>
+      <displayunitcount>10</displayunitcount>
+    </card>
+    <card>
+      <name>HCSiciliansShipPicciotti4</name>
+      <maxcount>1</maxcount>
+      <age>2</age>
+      <displayunitcount>12</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipPicciotti5</name>
+      <maxcount>1</maxcount>
+      <age>3</age>
+      <displayunitcount>20</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipPicciotti3</name>
+      <maxcount>1</maxcount>
+      <age>3</age>
+      <displayunitcount>24</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansContrabandFirearms</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
+    </card>
+    <card>
+      <name>HCSiciliansVendetta</name>
+      <maxcount>1</maxcount>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCSiciliansShipBriganti1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>7</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipBriganti3</name>
+      <maxcount>1</maxcount>
+      <level>10</level>
+      <prereqtech>HCSiciliansShipBriganti2</prereqtech>
       <age>2</age>
       <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipHalberdiers5</name>
+      <name>HCSiciliansShipBriganti2</name>
       <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>HCShipDragoons1</prereqtech>
+      <level>0</level>
+      <prereqtech>HCSiciliansShipBriganti1</prereqtech>
+      <age>3</age>
+      <displayunitcount>10</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipBriganti4</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>3</age>
+      <displayunitcount>11</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipBriganti5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCSiciliansShipBriganti4</prereqtech>
       <age>3</age>
       <displayunitcount>13</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCShipPavisiers1</name>
+      <name>HCSiciliansConcealedCarry</name>
       <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCShipDragoons3</prereqtech>
-      <age>1</age>
-      <displayunitcount>8</displayunitcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+    </card>
+    <card>
+      <name>HCSiciliansShipMafiosi1</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>2</age>
+      <displayunitcount>7</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCShipPavisiersRepeat</name>
-      <maxcount>-1</maxcount>
-      <level>10</level>
-      <prereqtech>HCShipGrenadiers2</prereqtech>
-      <age>2</age>
+      <name>HCSiciliansShipMafiosi2</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>HCSiciliansShipMafiosi1</prereqtech>
+      <age>3</age>
       <displayunitcount>9</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCShipPavisiers2</name>
+      <name>HCSiciliansShipMafiosi3</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>HCShipGrenadiers2</prereqtech>
-      <age>2</age>
-      <displayunitcount>11</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>DEHCShipPavisiers4</name>
-      <maxcount>1</maxcount>
-      <level>25</level>
-      <prereqtech>HCShipGrenadiers1</prereqtech>
-      <age>3</age>
-      <displayunitcount>19</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>DEHCHeavyPaveses</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>DEHCImprovedCrossbowsItalians</name>
-      <maxcount>1</maxcount>
-      <age>2</age>
-    </card>
-    <card>
-      <name>DEHCRomanTactics</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>3</age>
-    </card>
-    <card>
-      <name>HCShipMusketeers1</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>1</age>
-      <displayunitcount>6</displayunitcount>
-      <infiniteinlastage>1</infiniteinlastage>
-    </card>
-    <card>
-      <name>HCShipMusketeers2</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>HCShipDragoons4</prereqtech>
+      <prereqtech>HCSiciliansShipMafiosi2</prereqtech>
       <age>2</age>
       <displayunitcount>8</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>HCShipMusketeers4</name>
+      <name>HCSiciliansShipMafiosi4</name>
       <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>HCShipMusketeers1</prereqtech>
-      <age>2</age>
-      <displayunitcount>9</displayunitcount>
+      <level>10</level>
+      <prereqtech>HCSiciliansShipMafiosi3</prereqtech>
+      <age>3</age>
+      <displayunitcount>12</displayunitcount>
+      <infiniteinlastage>1</infiniteinlastage>
+    </card>
+    <card>
+      <name>HCSiciliansShipMafiosi5</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>HCSiciliansShipMafiosi4</prereqtech>
+      <age>3</age>
+      <displayunitcount>14</displayunitcount>
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
@@ -471,11 +560,6 @@
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
-      <age>3</age>
-    </card>
-    <card>
-      <name>DEHCRedshirts</name>
-      <maxcount>1</maxcount>
       <age>3</age>
     </card>
     <card>
@@ -514,24 +598,10 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCHandMortar</name>
+      <name>HCSiciliansTheFamily</name>
       <maxcount>1</maxcount>
-      <level>0</level>
+      <level>10</level>
       <prereqtech>-1</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
-      <name>DEHCInfantryHitpointsItalian</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>DEHCInfantryDamageItalian</prereqtech>
-      <age>1</age>
-    </card>
-    <card>
-      <name>DEHCSchiavoniSwords</name>
-      <maxcount>1</maxcount>
-      <level>10</level>
-      <prereqtech>DEHCCavalryDamageItalianTeam</prereqtech>
       <age>1</age>
     </card>
     <card>
@@ -543,7 +613,7 @@
       <name>DEHCCavalryCombatItalian</name>
       <maxcount>1</maxcount>
       <level>25</level>
-      <prereqtech>DEHCSchiavoniSwords</prereqtech>
+      <prereqtech>-1</prereqtech>
       <age>2</age>
     </card>
     <card>
@@ -793,7 +863,7 @@
       <name>HCImprovedBuildings</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>DEHCPioneersItalian</prereqtech>
+      <prereqtech>HCPioneers</prereqtech>
       <age>3</age>
     </card>
     <card>
@@ -807,7 +877,7 @@
       <name>HCFrontierDefensesItalian</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>DEHCMilaneseArsenal</prereqtech>
+      <prereqtech>-1</prereqtech>
       <age>2</age>
       <displayunitcount>4</displayunitcount>
     </card>
@@ -837,7 +907,7 @@
       <infiniteinlastage>1</infiniteinlastage>
     </card>
     <card>
-      <name>DEHCRoyalDecreeItalians</name>
+      <name>HCRoyalDecreeSicilians</name>
       <maxcount>1</maxcount>
       <level>10</level>
       <prereqtech>-1</prereqtech>
@@ -847,7 +917,7 @@
       <name>HCFencingSchool</name>
       <maxcount>1</maxcount>
       <level>10</level>
-      <prereqtech>DEHCHeavyPaveses</prereqtech>
+      <prereqtech>HCSiciliansContrabandFirearms</prereqtech>
       <age>1</age>
     </card>
     <card>
@@ -858,27 +928,25 @@
       <age>1</age>
     </card>
     <card>
-      <name>DEHCPapalArsenal</name>
+      <name>HCSiciliansOmertà</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
-      <age>2</age>
+      <age>0</age>
     </card>
     <card>
-      <name>DEHCMilaneseArsenal</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-      <displayunitcount>1</displayunitcount>
-    </card>
-    <card>
-      <name>DEHCVenetianArsenal</name>
+      <name>HCSiciliansCoscaOrganization</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>-1</prereqtech>
       <age>1</age>
-      <displayunitcount>1</displayunitcount>
+    </card>
+    <card>
+      <name>HCAdvancedArsenal</name>
+      <maxcount>1</maxcount>
+      <level>0</level>
+      <prereqtech>-1</prereqtech>
+      <age>1</age>
     </card>
     <card>
       <name>DEHCExtensiveFortificationsEuropean</name>
@@ -1026,7 +1094,7 @@
       <age>2</age>
     </card>
     <card>
-      <name>DEHCPioneersItalian</name>
+      <name>HCPioneers</name>
       <maxcount>1</maxcount>
       <level>0</level>
       <prereqtech>HCFrontierDefenses</prereqtech>
@@ -1055,7 +1123,7 @@
       <displayunitcount>1</displayunitcount>
     </card>
     <card>
-      <name>HCAdvancedPlantations</name>
+      <name>HCSiciliansAdvancedLatifundia</name>
       <maxcount>1</maxcount>
       <level>25</level>
       <prereqtech>-1</prereqtech>
@@ -1152,6 +1220,12 @@
       <age>0</age>
     </card>
     <card>
+      <name>HCSiciliansSulphurMining</name>
+      <maxcount>1</maxcount>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
+    </card>
+    <card>
       <name>HCIronmonger</name>
       <maxcount>1</maxcount>
       <level>0</level>
@@ -1236,13 +1310,6 @@
       <age>0</age>
     </card>
     <card>
-      <name>DEHCFreemasonry</name>
-      <maxcount>1</maxcount>
-      <level>0</level>
-      <prereqtech>-1</prereqtech>
-      <age>2</age>
-    </card>
-    <card>
       <name>DEHCFeitorias</name>
       <maxcount>1</maxcount>
       <level>10</level>
@@ -1305,6 +1372,13 @@
       <level>25</level>
       <prereqtech>-1</prereqtech>
       <age>3</age>
+    </card>
+    <card>
+      <name>HCSiciliansCapomafia</name>
+      <maxcount>1</maxcount>
+      <level>25</level>
+      <prereqtech>-1</prereqtech>
+      <age>0</age>
     </card>
     <card>
       <name>HCREVShipGatlingGuns</name>
@@ -2248,14 +2322,13 @@
         <card dbid="2220">HCShipCows</card>
         <card dbid="2037">HCFencingSchool</card>
         <card dbid="2038">HCRidingSchool</card>
-        <card dbid="9320">DEHCUffizi</card>
+        <card dbid="9320">HCSiciliansReligiousPatronage</card>
         <card dbid="9321">DEHCShipPizzaCratesTeam</card>
-        <card dbid="10016">DEHCFreemasonry</card>
         <card dbid="9410">DEHCAdvancedLombard</card>
         <card dbid="10010">DEHCShipPapalBombardsRepeat</card>
         <card dbid="9467">HCShipMortars3</card>
         <card dbid="10012">DEHCLombardy</card>
-        <card dbid="10029">DEHCFlorentineFinancers</card>
+        <card dbid="10029">HCSiciliansPizzo</card>
       </cards>
     </deck>
     <deck>
@@ -2265,7 +2338,6 @@
         <card dbid="9160">DEHCShipPavisiers1</card>
         <card dbid="2212">HCShipWoodCrates3</card>
         <card dbid="2215">HCShipCoinCrates3</card>
-        <card dbid="9087">DEHCSchiavoniSwords</card>
         <card dbid="2037">HCFencingSchool</card>
         <card dbid="2038">HCRidingSchool</card>
         <card dbid="2236">HCShipFalconets3</card>
@@ -2278,13 +2350,12 @@
         <card dbid="9410">DEHCAdvancedLombard</card>
         <card dbid="2414">HCShipHalberdiers3</card>
         <card dbid="2292">DEHCShipHalberdiersRepeat</card>
-        <card dbid="10068">DEHCPapalArsenal</card>
         <card dbid="9550">DEHCLevantineTrade</card>
         <card dbid="10018">DEHCAdvancedPoliticians</card>
-        <card dbid="9320">DEHCUffizi</card>
-        <card dbid="10027">DEHCMonteDiPieta</card>
+        <card dbid="9320">HCSiciliansReligiousPatronage</card>
+        <card dbid="10027">HCSiciliansCosaNostra</card>
         <card dbid="9321">DEHCShipPizzaCratesTeam</card>
-        <card dbid="10028">DEHCGenoeseFinancers</card>
+        <card dbid="10028">HCSiciliansExtortion</card>
         <card dbid="10045">DEHCBrokenCompany</card>
       </cards>
     </deck>
@@ -2297,7 +2368,7 @@
         <card dbid="2038">HCRidingSchool</card>
         <card dbid="2236">HCShipFalconets3</card>
         <card dbid="2031">HCRobberBarons</card>
-        <card dbid="9111">DEHCGondolas</card>
+        <card dbid="9111">HCSiciliansSulphurMining</card>
         <card dbid="814">HCUnlockFort</card>
         <card dbid="2223">HCShipFrigates</card>
         <card dbid="8526">DEHCShipBattleshipRepeat</card>
@@ -2308,13 +2379,11 @@
         <card dbid="469">HCFishMarket</card>
         <card dbid="3438">HCXPCapitalism</card>
         <card dbid="10017">DEHCExplorerItalian</card>
-        <card dbid="10038">DEHCMarcoPoloVoyages</card>
-        <card dbid="10031">DEHCVenetianArsenal</card>
-        <card dbid="10016">DEHCFreemasonry</card>
+        <card dbid="10038">HCSiciliansBlackMarket</card>
+        <card dbid="10031">HCAdvancedArsenal</card>
         <card dbid="10076">DEHCShipPavisiersRepeat</card>
         <card dbid="10080">DEHCRoundelAttack</card>
-        <card dbid="10030">DEHCMilaneseArsenal</card>
-        <card dbid="9323">DEHCGuardiaFinanza</card>
+        <card dbid="9323">HCSiciliansRuralInsurrection</card>
         <card dbid="9160">DEHCShipPavisiers1</card>
       </cards>
     </deck>
@@ -2336,15 +2405,15 @@
         <card dbid="2091">HCExoticHardwoods</card>
         <card dbid="1950">HCIronmonger</card>
         <card dbid="2032">HCFurrier</card>
-        <card dbid="10027">DEHCMonteDiPieta</card>
+        <card dbid="10027">HCSiciliansCosaNostra</card>
         <card dbid="6691">DEHCExtensiveFortificationsEuropean</card>
         <card dbid="814">HCUnlockFort</card>
         <card dbid="2093">HCRoyalMint</card>
         <card dbid="2041">HCRefrigeration</card>
         <card dbid="2031">HCRobberBarons</card>
         <card dbid="2102">HCTextileMills</card>
-        <card dbid="10029">DEHCFlorentineFinancers</card>
-        <card dbid="9320">DEHCUffizi</card>
+        <card dbid="10029">HCSiciliansPizzo</card>
+        <card dbid="9320">HCSiciliansReligiousPatronage</card>
         <card dbid="474">HCCigarRoller</card>
       </cards>
     </deck>
@@ -2352,29 +2421,23 @@
       <name>$$90974$$TreatyNoNat</name>
       <cards>
         <card dbid="3438">HCXPCapitalism</card>
-        <card dbid="9320">DEHCUffizi</card>
+        <card dbid="9320">HCSiciliansReligiousPatronage</card>
         <card dbid="2037">HCFencingSchool</card>
         <card dbid="2038">HCRidingSchool</card>
-        <card dbid="9484">DEHCInfantryHitpointsItalian</card>
-        <card dbid="9087">DEHCSchiavoniSwords</card>
-        <card dbid="9109">DEHCRoyalDecreeItalians</card>
+        <card dbid="9484">HCSiciliansTheFamily</card>
+        <card dbid="9109">HCRoyalDecreeSicilians</card>
         <card dbid="2095">HCSustainableAgriculture</card>
         <card dbid="9086">DEHCCavalryCombatItalian</card>
         <card dbid="2093">HCRoyalMint</card>
         <card dbid="2041">HCRefrigeration</card>
         <card dbid="2102">HCTextileMills</card>
-        <card dbid="10030">DEHCMilaneseArsenal</card>
         <card dbid="2031">HCRobberBarons</card>
         <card dbid="9318">DEHCUsury</card>
         <card dbid="9322">DEHCAlpini</card>
         <card dbid="2101">HCRumDistillery</card>
         <card dbid="9410">DEHCAdvancedLombard</card>
-        <card dbid="10031">DEHCVenetianArsenal</card>
+        <card dbid="10031">HCAdvancedArsenal</card>
         <card dbid="474">HCCigarRoller</card>
-        <card dbid="10152">DEHCRedshirts</card>
-        <card dbid="10151">DEHCRomanTactics</card>
-        <card dbid="10016">DEHCFreemasonry</card>
-        <card dbid="10068">DEHCPapalArsenal</card>
         <card dbid="2574">HCShipCoinCrates1</card>
       </cards>
     </deck>
@@ -2382,30 +2445,25 @@
       <name>$$90975$$TreatyNative</name>
       <cards>
         <card dbid="3438">HCXPCapitalism</card>
-        <card dbid="9320">DEHCUffizi</card>
+        <card dbid="9320">HCSiciliansReligiousPatronage</card>
         <card dbid="2037">HCFencingSchool</card>
         <card dbid="2038">HCRidingSchool</card>
-        <card dbid="9484">DEHCInfantryHitpointsItalian</card>
-        <card dbid="9087">DEHCSchiavoniSwords</card>
-        <card dbid="9109">DEHCRoyalDecreeItalians</card>
+        <card dbid="9484">HCSiciliansTheFamily</card>
+        <card dbid="9109">HCRoyalDecreeSicilians</card>
         <card dbid="2095">HCSustainableAgriculture</card>
         <card dbid="9086">DEHCCavalryCombatItalian</card>
         <card dbid="2093">HCRoyalMint</card>
         <card dbid="2041">HCRefrigeration</card>
         <card dbid="2102">HCTextileMills</card>
-        <card dbid="10030">DEHCMilaneseArsenal</card>
         <card dbid="2031">HCRobberBarons</card>
         <card dbid="9318">DEHCUsury</card>
         <card dbid="9322">DEHCAlpini</card>
         <card dbid="2101">HCRumDistillery</card>
         <card dbid="9410">DEHCAdvancedLombard</card>
-        <card dbid="10031">DEHCVenetianArsenal</card>
+        <card dbid="10031">HCAdvancedArsenal</card>
         <card dbid="474">HCCigarRoller</card>
-        <card dbid="10152">DEHCRedshirts</card>
-        <card dbid="10068">DEHCPapalArsenal</card>
         <card dbid="10010">DEHCShipPapalBombardsRepeat</card>
         <card dbid="1847">HCNativeWarriors</card>
-        <card dbid="10016">DEHCFreemasonry</card>
       </cards>
     </deck>
     <revoltdeck>
@@ -2580,7 +2638,11 @@
     <displaynamestringid>24970</displaynamestringid>
     <rolloverstringid>25536</rolloverstringid>
     <obtainabletechs>
-      <tech x="2.0" y="1.0">DEHCLevantineTrade</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos1</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos2</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos3</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos4</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos5</tech>
       <tech x="2.0" y="1.0">HCShipFoodCrates1</tech>
       <tech x="2.7" y="1.0">HCShipWoodCrates1</tech>
       <tech x="3.4" y="1.0">HCShipCoinCrates1</tech>
@@ -2608,14 +2670,19 @@
       <tech x="7.0" y="5.0">HCShipBalloons</tech>
       <tech x="7.0" y="5.0">DEHCLombardy</tech>
       <tech x="7.0" y="5.0">DEHCTrattoria</tech>
-      <tech x="7.0" y="5.0">DEHCMonteDiPieta</tech>
-      <tech x="7.0" y="5.0">DEHCSieneseFinancers</tech>
-      <tech x="7.0" y="5.0">DEHCLuccanFinancers</tech>
-      <tech x="7.0" y="5.0">DEHCGenoeseFinancers</tech>
-      <tech x="7.0" y="5.0">DEHCFlorentineFinancers</tech>
+      <tech x="7.0" y="5.0">HCSiciliansCosaNostra</tech>
+      <tech x="7.0" y="5.0">HCSiciliansProtectionRacket</tech>
+      <tech x="7.0" y="5.0">HCSiciliansBlackHand</tech>
+      <tech x="7.0" y="5.0">HCSiciliansExtortion</tech>
+      <tech x="7.0" y="5.0">HCSiciliansPizzo</tech>
+      <tech x="7.0" y="5.0">HCSiciliansCapomafia</tech>
     </obtainabletechs>
     <activetechs>
-      <tech x="2.0" y="1.0">DEHCLevantineTrade</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos1</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos2</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos3</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos4</tech>
+      <tech x="2.0" y="1.0">HCSiciliansShipGabellottos5</tech>
       <tech x="2.0" y="1.0">HCShipFoodCrates1</tech>
       <tech x="2.7" y="1.0">HCShipWoodCrates1</tech>
       <tech x="3.4" y="1.0">HCShipCoinCrates1</tech>
@@ -2643,11 +2710,12 @@
       <tech x="7.0" y="5.0">HCShipBalloons</tech>
       <tech x="7.0" y="5.0">DEHCLombardy</tech>
       <tech x="7.0" y="5.0">DEHCTrattoria</tech>
-      <tech x="7.0" y="5.0">DEHCMonteDiPieta</tech>
-      <tech x="7.0" y="5.0">DEHCSieneseFinancers</tech>
-      <tech x="7.0" y="5.0">DEHCLuccanFinancers</tech>
-      <tech x="7.0" y="5.0">DEHCGenoeseFinancers</tech>
-      <tech x="7.0" y="5.0">DEHCFlorentineFinancers</tech>
+      <tech x="7.0" y="5.0">HCSiciliansCosaNostra</tech>
+      <tech x="7.0" y="5.0">HCSiciliansProtectionRacket</tech>
+      <tech x="7.0" y="5.0">HCSiciliansBlackHand</tech>
+      <tech x="7.0" y="5.0">HCSiciliansExtortion</tech>
+      <tech x="7.0" y="5.0">HCSiciliansPizzo</tech>
+      <tech x="7.0" y="5.0">HCSiciliansCapomafia</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -2673,30 +2741,36 @@
       <tech x="0.0" y="3.0">DEHCAlpini</tech>
       <tech x="0.0" y="4.0">DEHCShipBersaglieri1</tech>
       <tech x="1.0" y="5.0">HCShipSpanishSquare</tech>
-      <tech x="2.5" y="1.0">HCShipMusketeers1</tech>
-      <tech x="2.5" y="1.0">HCShipMusketeers2</tech>
-      <tech x="2.5" y="1.0">HCShipMusketeers4</tech>
-      <tech x="2.5" y="1.0">DEHCRedshirts</tech>
-      <tech x="2.5" y="5.0">DEHCShipHalberdiersRepeat</tech>
-      <tech x="2.5" y="5.0">HCShipHalberdiers4</tech>
-      <tech x="2.5" y="5.0">HCShipHalberdiers3</tech>
-      <tech x="2.5" y="5.0">HCShipHalberdiers5</tech>
-      <tech x="2.5" y="5.0">DEHCShipPavisiers1</tech>
-      <tech x="0.9" y="1.0">DEHCHeavyPaveses</tech>
-      <tech x="0.9" y="1.0">DEHCImprovedCrossbowsItalians</tech>
-      <tech x="0.9" y="1.0">DEHCRomanTactics</tech>
-      <tech x="1.8" y="4.0">DEHCInfantryHitpointsItalian</tech>
-      <tech x="5.3" y="4.0">DEHCGuardiaFinanza</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipCampieri1</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipCampieri2</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipCampieri3</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipCampieri4</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti1</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti2</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti3</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti4</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti5</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipBriganti1</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipBriganti2</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipBriganti3</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipBriganti4</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipBriganti5</tech>
+      <tech x="2.5" y="5.0">HCSiciliansConcealedCarry</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi1</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi2</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi3</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi4</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi5</tech>
+      <tech x="0.9" y="1.0">HCSiciliansContrabandFirearms</tech>
+      <tech x="0.9" y="1.0">HCSiciliansVendetta</tech>
+      <tech x="1.8" y="4.0">HCSiciliansTheFamily</tech>
+      <tech x="5.3" y="4.0">HCSiciliansRuralInsurrection</tech>
       <tech x="3.2" y="3.0">DEHCShipBersaglieriRepeat</tech>
       <tech x="4.6" y="3.0">DEHCCavalryDamageItalianTeam</tech>
-      <tech x="4.6" y="4.0">DEHCSchiavoniSwords</tech>
       <tech x="4.6" y="5.0">DEHCCavalryCombatItalian</tech>
       <tech x="5.7" y="2.0">HCShipGrenadiers2</tech>
       <tech x="5.7" y="2.0">HCShipGrenadiers4</tech>
-      <tech x="5.7" y="3.0">DEHCShipPavisiers2</tech>
       <tech x="5.3" y="4.0">HCShipGrenadiers1</tech>
-      <tech x="5.3" y="5.0">DEHCShipPavisiers4</tech>
-      <tech x="5.3" y="5.0">DEHCShipPavisiersRepeat</tech>
       <tech x="6.7" y="1.0">HCShipFalconets1</tech>
       <tech x="6.7" y="2.0">HCShipGrenadiers3</tech>
       <tech x="6.7" y="3.0">HCShipFalconets3</tech>
@@ -2710,35 +2784,41 @@
       <tech x="7.4" y="4.0">DEHCShipPapalBombards</tech>
       <tech x="7.4" y="4.0">DEHCShipPapalBombardsRepeat</tech>
       <tech x="7.4" y="7.0">HCXPShipMortarsTeam</tech>
-      <tech x="7.2" y="7.0">DEHCHandMortar</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="0.0" y="3.0">DEHCAlpini</tech>
       <tech x="0.0" y="4.0">DEHCShipBersaglieri1</tech>
-      <tech x="2.5" y="1.0">HCShipMusketeers1</tech>
-      <tech x="2.5" y="1.0">HCShipMusketeers2</tech>
-      <tech x="2.5" y="1.0">HCShipMusketeers4</tech>
-      <tech x="2.5" y="1.0">DEHCRedshirts</tech>
-      <tech x="2.5" y="5.0">DEHCShipHalberdiersRepeat</tech>
-      <tech x="2.5" y="5.0">HCShipHalberdiers4</tech>
-      <tech x="2.5" y="5.0">HCShipHalberdiers3</tech>
-      <tech x="2.5" y="5.0">HCShipHalberdiers5</tech>
-      <tech x="2.5" y="5.0">DEHCShipPavisiers1</tech>
-      <tech x="0.9" y="1.0">DEHCHeavyPaveses</tech>
-      <tech x="0.9" y="1.0">DEHCImprovedCrossbowsItalians</tech>
-      <tech x="0.9" y="1.0">DEHCRomanTactics</tech>
-      <tech x="1.8" y="4.0">DEHCInfantryHitpointsItalian</tech>
-      <tech x="5.3" y="4.0">DEHCGuardiaFinanza</tech>
+      <tech x="1.0" y="5.0">HCShipSpanishSquare</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipCampieri1</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipCampieri2</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipCampieri3</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipCampieri4</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti1</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti2</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti3</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti4</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipPicciotti5</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipBriganti1</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipBriganti2</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipBriganti3</tech>
+      <tech x="2.5" y="1.0">HCSiciliansShipBriganti4</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipBriganti5</tech>
+      <tech x="2.5" y="5.0">HCSiciliansConcealedCarry</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi1</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi2</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi3</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi4</tech>
+      <tech x="2.5" y="5.0">HCSiciliansShipMafiosi5</tech>
+      <tech x="0.9" y="1.0">HCSiciliansContrabandFirearms</tech>
+      <tech x="0.9" y="1.0">HCSiciliansVendetta</tech>
+      <tech x="1.8" y="4.0">HCSiciliansTheFamily</tech>
+      <tech x="5.3" y="4.0">HCSiciliansRuralInsurrection</tech>
       <tech x="3.2" y="3.0">DEHCShipBersaglieriRepeat</tech>
       <tech x="4.6" y="3.0">DEHCCavalryDamageItalianTeam</tech>
-      <tech x="4.6" y="4.0">DEHCSchiavoniSwords</tech>
       <tech x="4.6" y="5.0">DEHCCavalryCombatItalian</tech>
       <tech x="5.7" y="2.0">HCShipGrenadiers2</tech>
       <tech x="5.7" y="2.0">HCShipGrenadiers4</tech>
-      <tech x="5.7" y="3.0">DEHCShipPavisiers2</tech>
       <tech x="5.3" y="4.0">HCShipGrenadiers1</tech>
-      <tech x="5.3" y="5.0">DEHCShipPavisiers4</tech>
-      <tech x="5.3" y="5.0">DEHCShipPavisiersRepeat</tech>
       <tech x="6.7" y="1.0">HCShipFalconets1</tech>
       <tech x="6.7" y="2.0">HCShipGrenadiers3</tech>
       <tech x="6.7" y="3.0">HCShipFalconets3</tech>
@@ -2752,7 +2832,6 @@
       <tech x="7.4" y="4.0">DEHCShipPapalBombards</tech>
       <tech x="7.4" y="4.0">DEHCShipPapalBombardsRepeat</tech>
       <tech x="7.4" y="7.0">HCXPShipMortarsTeam</tech>
-      <tech x="7.2" y="7.0">DEHCHandMortar</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -2782,12 +2861,12 @@
       <tech x="1.6" y="3.0">HCRidingSchool</tech>
       <tech x="2.8" y="1.0">HCFrontierDefenses</tech>
       <tech x="3.2" y="2.0">HCColonialMilitia</tech>
-      <tech x="2.5" y="2.0">DEHCPioneersItalian</tech>
+      <tech x="2.5" y="2.0">HCPioneers</tech>
       <tech x="2.5" y="3.0">HCImprovedBuildings</tech>
       <tech x="3.9" y="5.0">HCHeavyFortifications</tech>
-      <tech x="3.2" y="3.0">DEHCMilaneseArsenal</tech>
-      <tech x="3.2" y="3.0">DEHCVenetianArsenal</tech>
-      <tech x="3.2" y="3.0">DEHCPapalArsenal</tech>
+      <tech x="3.2" y="3.0">HCSiciliansOmertà</tech>
+      <tech x="3.2" y="3.0">HCSiciliansCoscaOrganization</tech>
+      <tech x="3.2" y="3.0">HCAdvancedArsenal</tech>
       <tech x="3.2" y="4.0">HCFrontierDefensesItalian</tech>
       <tech x="3.9" y="1.0">HCUnlockFort</tech>
       <tech x="3.9" y="1.0">HCXPUnlockFort2</tech>
@@ -2797,18 +2876,17 @@
       <tech x="4.6" y="3.0">HCXPShipSpies2</tech>
       <tech x="4.6" y="7.0">HCXPShipSpies3</tech>
       <tech x="5.3" y="1.0">HCXPRanching</tech>
-      <tech x="5.3" y="3.0">DEHCRoyalDecreeItalians</tech>
+      <tech x="5.3" y="3.0">HCRoyalDecreeSicilians</tech>
       <tech x="6.0" y="1.0">HCAdvancedMill</tech>
       <tech x="6.7" y="1.0">HCAdvancedMarket</tech>
-      <tech x="6.0" y="5.0">HCAdvancedPlantations</tech>
+      <tech x="6.0" y="5.0">HCSiciliansAdvancedLatifundia</tech>
       <tech x="6.7" y="3.0">HCAdvancedDock</tech>
       <tech x="7.4" y="1.0">HCRobberBarons</tech>
-      <tech x="7.4" y="5.0">DEHCUffizi</tech>
+      <tech x="7.4" y="5.0">HCSiciliansReligiousPatronage</tech>
       <tech x="7.4" y="5.0">DEHCUsury</tech>
       <tech x="7.4" y="5.0">DEHCAdvancedLombard</tech>
-      <tech x="7.4" y="5.0">DEHCFreemasonry</tech>
       <tech x="7.4" y="5.0">DEHCAdvancedPoliticians</tech>
-      <tech x="7.4" y="5.0">DEHCMarcoPoloVoyages</tech>
+      <tech x="7.4" y="5.0">HCSiciliansBlackMarket</tech>
     </obtainabletechs>
     <activetechs>
       <tech x="0.0" y="2.0">HCNativeTreaties</tech>
@@ -2818,12 +2896,12 @@
       <tech x="1.6" y="3.0">HCRidingSchool</tech>
       <tech x="2.8" y="1.0">HCFrontierDefenses</tech>
       <tech x="3.2" y="2.0">HCColonialMilitia</tech>
-      <tech x="2.5" y="2.0">DEHCPioneersItalian</tech>
+      <tech x="2.5" y="2.0">HCPioneers</tech>
       <tech x="2.5" y="3.0">HCImprovedBuildings</tech>
       <tech x="3.9" y="5.0">HCHeavyFortifications</tech>
-      <tech x="3.2" y="3.0">DEHCMilaneseArsenal</tech>
-      <tech x="3.2" y="3.0">DEHCVenetianArsenal</tech>
-      <tech x="3.2" y="3.0">DEHCPapalArsenal</tech>
+      <tech x="3.2" y="3.0">HCSiciliansOmertà</tech>
+      <tech x="3.2" y="3.0">HCSiciliansCoscaOrganization</tech>
+      <tech x="3.2" y="3.0">HCAdvancedArsenal</tech>
       <tech x="3.2" y="4.0">HCFrontierDefensesItalian</tech>
       <tech x="3.9" y="1.0">HCUnlockFort</tech>
       <tech x="3.9" y="1.0">HCXPUnlockFort2</tech>
@@ -2833,18 +2911,17 @@
       <tech x="4.6" y="3.0">HCXPShipSpies2</tech>
       <tech x="4.6" y="7.0">HCXPShipSpies3</tech>
       <tech x="5.3" y="1.0">HCXPRanching</tech>
-      <tech x="5.3" y="3.0">DEHCRoyalDecreeItalians</tech>
+      <tech x="5.3" y="3.0">HCRoyalDecreeSicilians</tech>
       <tech x="6.0" y="1.0">HCAdvancedMill</tech>
       <tech x="6.7" y="1.0">HCAdvancedMarket</tech>
-      <tech x="6.0" y="5.0">HCAdvancedPlantations</tech>
+      <tech x="6.0" y="5.0">HCSiciliansAdvancedLatifundia</tech>
       <tech x="6.7" y="3.0">HCAdvancedDock</tech>
       <tech x="7.4" y="1.0">HCRobberBarons</tech>
-      <tech x="7.4" y="5.0">DEHCUffizi</tech>
+      <tech x="7.4" y="5.0">HCSiciliansReligiousPatronage</tech>
       <tech x="7.4" y="5.0">DEHCUsury</tech>
       <tech x="7.4" y="5.0">DEHCAdvancedLombard</tech>
-      <tech x="7.4" y="5.0">DEHCFreemasonry</tech>
       <tech x="7.4" y="5.0">DEHCAdvancedPoliticians</tech>
-      <tech x="7.4" y="5.0">DEHCMarcoPoloVoyages</tech>
+      <tech x="7.4" y="5.0">HCSiciliansBlackMarket</tech>
     </activetechs>
     <validunits>
     </validunits>
@@ -2872,7 +2949,7 @@
       <tech x="1.3" y="1.0">HCFishMarket</tech>
       <tech x="0.9" y="3.0">HCRenderingPlant</tech>
       <tech x="1.6" y="3.0">HCSchooners</tech>
-      <tech x="7.0" y="5.0">DEHCGondolas</tech>
+      <tech x="7.0" y="5.0">HCSiciliansSulphurMining</tech>
       <tech x="2.5" y="3.0">HCSawmills</tech>
       <tech x="2.5" y="5.0">HCExoticHardwoods</tech>
       <tech x="3.4" y="1.0">HCIronmonger</tech>
@@ -2895,7 +2972,7 @@
       <tech x="1.3" y="1.0">HCFishMarket</tech>
       <tech x="0.9" y="3.0">HCRenderingPlant</tech>
       <tech x="1.6" y="3.0">HCSchooners</tech>
-      <tech x="7.0" y="5.0">DEHCGondolas</tech>
+      <tech x="7.0" y="5.0">HCSiciliansSulphurMining</tech>
       <tech x="2.5" y="3.0">HCSawmills</tech>
       <tech x="2.5" y="5.0">HCExoticHardwoods</tech>
       <tech x="3.4" y="1.0">HCIronmonger</tech>

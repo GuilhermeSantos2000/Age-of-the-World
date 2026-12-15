@@ -1365,4 +1365,20 @@
   <welshbard>
     <ability>WelshBardAura<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
   </welshbard>
+  <siciliancapo>
+    <ability>deUnitHealthRegen<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+    <ability>MafiaCapoAura<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+    <ability>PowerSharpshooter<rof>60</rof></ability>
+    <ability>PowerAssassinateMafia<tech>Fortressize</tech><rof>90</rof></ability>
+    <ability>PowerOrderAHitMafia<tech>Industrialize</tech><rof>90</rof></ability>
+  </siciliancapo>
+  <sicilianmafioso>
+    <ability>dePromotionDamage<alwaysdisabledingrid>true</alwaysdisabledingrid><forceshowrollover>true</forceshowrollover></ability>
+  </sicilianmafioso>
+  <siciliancampiere>
+    <ability>deChargeAbilityChargedPistol<tech>HCSiciliansConcealedCarry</tech><bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
+  </siciliancampiere>
+  <sicilianbrigante>
+    <ability>deChargeAbilityChargedPistol<tech>HCSiciliansConcealedCarry</tech><bindtochargeaction>true</bindtochargeaction><forceshowrollover>true</forceshowrollover></ability>
+  </sicilianbrigante>
 </abilitymods>

@@ -1,5 +1,11 @@
 <tactics>
   <action>
+    <name stringid="43019">AutoGatherGold</name>
+    <type>AutoGather</type>
+    <active>1</active>
+    <persistent>1</persistent>
+  </action>
+  <action>
     <name stringid="124987">IncreaseHPWithBuildings</name>
     <type>LikeBonus</type>
     <modifyratebytype>1</modifyratebytype>
@@ -286,5 +292,17 @@
     <modifytype>HealRate</modifytype>
     <modifybase>0.0</modifybase>
     <modifyratecap>2.0</modifyratecap>
+  </action>
+  <action>
+    <name stringid="110152">MafiaHPBonus</name>
+    <type>LikeBonus</type>
+    <modifyratebytype>1</modifyratebytype>
+    <modifyabstracttype>Unit</modifyabstracttype>
+    <maxrange>17</maxrange>
+    <rate type="AbstractMafia">0.01</rate>
+    <persistent>1</persistent>
+    <modifytype>MaxHP</modifytype>
+    <modifybase>1.0</modifybase>
+    <modifyratecap>1.10</modifyratecap>
   </action>
 </tactics>

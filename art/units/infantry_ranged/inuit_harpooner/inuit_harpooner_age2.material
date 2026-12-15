@@ -1,15 +1,15 @@
 <material>
   <submaterial name="mata">
-    <materialdef name="default_doublesided_cutout">
+    <materialdef name="default_doublesided">
     </materialdef>
     <parameters>
-      <texture name="BaseColor" override="units\infantry_ranged\inuit_harpooner\textures\inuit_harpooner_age2_matA_BaseColor">
+      <texture name="BaseColor" override="units\infantry_ranged\inuit_harpooner\textures\inuit_harpooner_age2_mata_BaseColor">
       </texture>
-      <texture name="Normals" override="units\infantry_ranged\inuit_harpooner\textures\inuit_harpooner_matA_Normals">
+      <texture name="Normals" override="units\natives\europeans\inuit_sled\textures\inuit_sled_rider_mata_Normals">
       </texture>
-      <texture name="Masks" override="units\infantry_ranged\inuit_harpooner\textures\inuit_harpooner_matA_Masks">
+      <texture name="Masks" override="units\natives\europeans\inuit_sled\textures\inuit_sled_rider_mata_Masks">
       </texture>
-      <texture name="Details" override="units\infantry_ranged\inuit_harpooner\textures\inuit_harpooner_age2_matA_Details">
+      <texture name="Details" override="units\infantry_ranged\inuit_harpooner\textures\inuit_harpooner_age2_mata_Details">
       </texture>
     </parameters>
   </submaterial>

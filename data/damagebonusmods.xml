@@ -43,4 +43,13 @@
     <defaulttypestringskip>
     </defaulttypestringskip>
   </damagebonus>
+  <damagebonus>
+    <unittype>AbstractMafia</unittype>
+    <icon>resources/images/hud/stat_icon_outlaw.png</icon>
+    <displaynameid>606803</displaynameid>
+    <showrollover>
+    </showrollover>
+    <defaulttypestringskip>
+    </defaulttypestringskip>
+  </damagebonus>
 </damagebonusmods>

@@ -957,4 +957,12 @@
   </politicianmarksmanburgundians>
   <politicianmarksmanwelsh portraitfilename="ui\ingame\politicians\politician_marksman_welsh" portraitfilenamewpf="resources/images/icons/politicians/politician_marksman_welsh.png">
   </politicianmarksmanwelsh>
+  <politiciannotabilesicilians portraitfilename="ui\ingame\politicians\politician_notabile_sicilians" portraitfilenamewpf="resources/images/icons/politicians/politician_notabile_sicilians.png">
+  </politiciannotabilesicilians>
+  <politiciandonsicilians portraitfilename="ui\ingame\politicians\politician_don_sicilians" portraitfilenamewpf="resources/images/icons/politicians/politician_don_sicilians.png">
+  </politiciandonsicilians>
+  <politiciangodfathersicilians portraitfilename="ui\ingame\politicians\politician_godfather_sicilians" portraitfilenamewpf="resources/images/icons/politicians/politician_godfather_sicilians.png">
+  </politiciangodfathersicilians>
+  <politicianmedicisicilians portraitfilename="" portraitfilenamewpf="resources/images/icons/politicians/politician_medici.png">
+  </politicianmedicisicilians>
 </politicianmods>

@@ -14,6 +14,10 @@
           <soundset name="FrenchDragoonSelect">
           </soundset>
         </choice>
+        <choice name="Sicilians">
+          <soundset name="DEItalianDragoonSelect">
+          </soundset>
+        </choice>
       </civlogic>
     </soundtype>
     <soundtype name="Grunt">
@@ -62,6 +66,18 @@
             </choice>
             <choice name="enemy">
               <soundset name="FrenchDragoonAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
+        </choice>
+        <choice name="Sicilians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="DEItalianDragoonAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="DEItalianDragoonAttack">
               </soundset>
             </choice>
           </targetlogic>

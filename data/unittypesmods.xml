@@ -14,4 +14,5 @@
   <unittype>AbstractAnimalVillager</unittype>
   <unittype>AbstractFarmBoosterBuilding</unittype>
   <unittype>AbstractJesuitUnit</unittype>
+  <unittype>AbstractMafia</unittype>
 </unittypesmods>

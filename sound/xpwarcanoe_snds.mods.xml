@@ -10,7 +10,7 @@
           <soundset name="CherokeeRiflemanSelect">
           </soundset>
         </choice>
-        <choice name="Inuit">
+        <choice name="InuitsMain">
           <soundset name="InuitMilitarySelect">
           </soundset>
         </choice>
@@ -50,7 +50,7 @@
           <soundset name="CherokeeRiflemanAcknowledge">
           </soundset>
         </choice>
-        <choice name="Inuit">
+        <choice name="InuitsMain">
           <soundset name="InuitMilitaryAcknowledge">
           </soundset>
         </choice>

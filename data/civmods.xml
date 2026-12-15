@@ -72,11 +72,12 @@
     <townstartingunit>Crewmate</townstartingunit>
     <townstartingunit>Crewmate</townstartingunit>
     <townstartingunit>Crewmate</townstartingunit>
-    <townstartingunit>CrateofFood</townstartingunit>
-    <townstartingunit>CrateofWood</townstartingunit>
-    <townstartingunit>CrateofWood</townstartingunit>
     <townstartingunit>CrateofCoin</townstartingunit>
     <townstartingunit>CrateofCoin</townstartingunit>
+    <townstartingunit>CrateofCoin</townstartingunit>
+    <townstartingunit>CrateofCoin</townstartingunit>
+    <townstartingunit>CrateofWood</townstartingunit>
+    <townstartingunit>CrateofWood</townstartingunit>
     <homecityfilename>homecitypirates.xml</homecityfilename>
     <homecityflagtexture>objects\flags\pirates</homecityflagtexture>
     <homecityflagiconwpf>resources/images/icons/flags/flag_pirates.png</homecityflagiconwpf>
@@ -1921,9 +1922,11 @@
     <townstartingunit>CowboyFarmhand</townstartingunit>
     <townstartingunit>CowboyFarmhand</townstartingunit>
     <townstartingunit>CrateofFood</townstartingunit>
+    <townstartingunit>CrateofFood</townstartingunit>
+    <townstartingunit>CrateofFood</townstartingunit>
+    <townstartingunit>CrateofFood</townstartingunit>
     <townstartingunit>CrateofWood</townstartingunit>
     <townstartingunit>CrateofWood</townstartingunit>
-    <townstartingunit>CrateofCoin</townstartingunit>
     <townstartingunit>CrateofCoin</townstartingunit>
     <homecityfilename>homecitycowboys.xml</homecityfilename>
     <useextendeddeckui>
@@ -2115,8 +2118,8 @@
         <count>1</count>
       </unitcounts>
     </multipleblocktrain>
-    <visible>1</visible>
-    <visibleineditor>1</visibleineditor>
+    <visible>0</visible>
+    <visibleineditor>0</visibleineditor>
   </civ>
   <civ>
     <name>Calusa</name>
@@ -2878,6 +2881,8 @@
         <count>12</count>
       </unitcounts>
     </multipleblocktrain>
+    <visible>0</visible>
+    <visibleineditor>0</visibleineditor>
   </civ>
   <civ>
     <name>Bohemians</name>
@@ -4340,33 +4345,31 @@
     <gold>0</gold>
     <food>0</food>
     <wood>0</wood>
-    <startingunit>Explorer</startingunit>
-    <townstartingunit>Settler</townstartingunit>
-    <townstartingunit>Settler</townstartingunit>
-    <townstartingunit>Settler</townstartingunit>
-    <townstartingunit>Settler</townstartingunit>
-    <townstartingunit>Settler</townstartingunit>
-    <townstartingunit>Settler</townstartingunit>
-    <townstartingunit>CrateofFood</townstartingunit>
-    <townstartingunit>CrateofFood</townstartingunit>
-    <townstartingunit>CrateofFood</townstartingunit>
-    <townstartingunit>CrateofFood</townstartingunit>
-    <townstartingunit>CrateofFood</townstartingunit>
-    <townstartingunit>CrateofFood</townstartingunit>
+    <startingunit>SicilianCapo</startingunit>
+    <townstartingunit>SicilianGabellotto</townstartingunit>
+    <townstartingunit>SicilianGabellotto</townstartingunit>
+    <townstartingunit>SicilianGabellotto</townstartingunit>
+    <townstartingunit>SicilianGabellotto</townstartingunit>
+    <townstartingunit>SicilianGabellotto</townstartingunit>
+    <townstartingunit>SicilianGabellotto</townstartingunit>
+    <townstartingunit>CrateofCoin</townstartingunit>
+    <townstartingunit>CrateofCoin</townstartingunit>
+    <townstartingunit>CrateofCoin</townstartingunit>
+    <townstartingunit>CrateofCoin</townstartingunit>
     <townstartingunit>CrateofWood</townstartingunit>
     <townstartingunit>CrateofWood</townstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
-    <empirewarsstartingunit>Settler</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
+    <empirewarsstartingunit>SicilianGabellotto</empirewarsstartingunit>
     <empirewarsstartingunit>OutpostWagon</empirewarsstartingunit>
     <empirewarsstartingunit>deCrateofFoodLarge600</empirewarsstartingunit>
     <empirewarsstartingunit>CrateofFoodLarge</empirewarsstartingunit>

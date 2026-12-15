@@ -6,10 +6,6 @@
           <soundset name="BohemianPriestSelect">
           </soundset>
         </choice>
-        <choice name="Danes">
-          <soundset name="DanishPriestSelect">
-          </soundset>
-        </choice
         <choice name="Scots">
           <soundset name="ScottishPriestSelect">
           </soundset>
@@ -24,6 +20,10 @@
         </choice>
         <choice name="Welsh">
           <soundset name="WelshPriestSelect">
+          </soundset>
+        </choice>
+        <choice name="Sicilians">
+          <soundset name="DEItalianPriestSelect">
           </soundset>
         </choice>
       </civlogic>
@@ -46,10 +46,6 @@
           <soundset name="BohemianPriestAcknowledge">
           </soundset>
         </choice>
-        <choice name="Danes">
-          <soundset name="DanishPriestAcknowledge">
-          </soundset>
-        </choice>
         <choice name="Scots">
           <soundset name="ScottishPriestAcknowledge">
           </soundset>
@@ -65,6 +61,18 @@
         <choice name="Welsh">
           <soundset name="WelshPriestAcknowledge">
           </soundset>
+        </choice>
+        <choice name="Sicilians">
+          <targetlogic>
+            <choice name="default">
+              <soundset name="DEItalianPriestAcknowledge">
+              </soundset>
+            </choice>
+            <choice name="enemy">
+              <soundset name="DEItalianPriestAttack">
+              </soundset>
+            </choice>
+          </targetlogic>
         </choice>
       </civlogic>
     </soundtype>

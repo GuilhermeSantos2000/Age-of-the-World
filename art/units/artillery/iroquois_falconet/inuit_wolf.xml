@@ -1,5 +1,5 @@
 <animfile>
-  <component>ModelComp<assetreference type="GrannyModel"><file>units\animals\wolf\wolf</file></assetreference></component>
+  <component>ModelComp<logic type="Variation"><data><assetreference type="GrannyModel"><file>units\natives\europeans\husky\husky</file></assetreference></data><data><assetreference type="GrannyModel"><file>units\natives\europeans\husky\husky</file><materialvariant index="1"></materialvariant></assetreference></data><data><assetreference type="GrannyModel"><file>units\natives\europeans\husky\husky</file><materialvariant index="2"></materialvariant></assetreference></data><data><assetreference type="GrannyModel"><file>units\natives\europeans\husky\husky</file><materialvariant index="3"></materialvariant></assetreference></data></logic></component>
   <anim>Walk<assetreference type="GrannyAnim"><file>animation_library\quads\wolf_walka</file></assetreference><component>ModelComp</component></anim>
   <anim>Jog<assetreference type="GrannyAnim"><file>animation_library\quads\wolf_walka</file></assetreference><component>ModelComp</component></anim>
   <anim>Run<assetreference type="GrannyAnim"><file>animation_library\quads\wolf_walka</file></assetreference><component>ModelComp</component></anim>

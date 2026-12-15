@@ -8,7 +8,7 @@
               <soundset name="CherokeeVillagerMaleSelect">
               </soundset>
             </choice>
-            <choice name="Inuit">
+            <choice name="InuitsMain">
               <soundset name="InuitVillagerMaleSelect">
               </soundset>
             </choice>
@@ -52,7 +52,7 @@
               <soundset name="CherokeeVillagerFemaleSelect">
               </soundset>
             </choice>
-            <choice name="Inuit">
+            <choice name="InuitsMain">
               <soundset name="InuitVillagerFemaleSelect">
               </soundset>
             </choice>
@@ -124,7 +124,7 @@
       <variationlogic>
         <choice name="0">
           <civlogic>
-            <choice name="Inuit">
+            <choice name="InuitsMain">
               <targetlogic>
                 <choice name="default">
                   <soundset name="InuitVillagerMaleAcknowledge">
@@ -528,7 +528,7 @@
         </choice>
         <choice name="1">
           <civlogic>
-            <choice name="Inuit">
+            <choice name="InuitsMain">
               <targetlogic>
                 <choice name="default">
                   <soundset name="InuitVillagerFemaleAcknowledge">
