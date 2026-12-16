@@ -70329,7 +70329,7 @@
     <bounty>10.0000</bounty>
     <buildbounty>10.0000</buildbounty>
     <cost resourcetype="Gold">100.0000</cost>
-    <allowedage>1</allowedage>
+    <allowedage>2</allowedage>
     <armor type="Hand" value="0.2000">
     </armor>
     <veterancybonus>

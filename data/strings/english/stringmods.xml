@@ -7397,7 +7397,7 @@
 		<string _locid="606711">Red Dragon Guard attack and hitpoints increased.</string>
 		<string _locid="606712">Halberdier attack and hitpoints increased and they become able to benefit from Combat promotions to receive extra hitpoints and damage for each defeated enemy military unit.</string>
 		<string _locid="606713">Marcher Knight</string>
-		<string _locid="606714">Heavy and cavalry with high hitpoints. Good against light infantry.</string>
+		<string _locid="606714">Heavy hand cavalry with high hitpoints. Good against light infantry.</string>
 		<string _locid="606715">Gwynedd Spearmen</string>
 		<string _locid="606716">Gwynedd Spearman</string>
 		<string _locid="606717">Imperial Gwynedd Spearmen</string>
@@ -7588,6 +7588,22 @@
 		<string _locid="606903">The Godfather</string>
         <string _locid="606904">20 Random Mafia Units</string>
 		<string _locid="606905">1 Gabellotto and 1 Lombard Wagon</string>
+		<string _locid="606906">You have overwhelmed our defenses... Take this victory, but spare my people so that Wales can live on.</string>
+		<string _locid="606907">I am Owain Glyndŵr, Prince of Wales. You will stand down and recognize our sovereignty, or fall by my sword.</string>
+		<string _locid="606908">A great compliment to our Pastures.</string>
+		<string _locid="606909">I take this boon of Coin without greed.</string>
+		<string _locid="606910">We wiil use this Wood to craft more arrows. Our archers' bows will sing in battle.</string>
+		<string _locid="606911">This land has elected its victor by granting us this bounty.</string>
+		<string _locid="606912">You reject the gifts of the earth. Whether for pride or for foolishness, it shall prove your undoing.</string>
+		<string _locid="606913">A great find. But will you be able to put it to good use?</string>
+		<string _locid="606914">These natives shall know the weight of tyranny no longer. I shall offer them sanctuary.</string>
+		<string _locid="606915">Your influence spreads no longer!</string>
+		<string _locid="606916">You claim the natives for your benefit, but I shall free them for theirs.</string>
+		<string _locid="606917">Claim that trade site, if you want, but your control of the battle shall remain ephemerous.</string>
+		<string _locid="606918">Each strike against us, is one more cut my blade will inflict upon you. Remember this.</string>
+		<string _locid="606919">There's no shame in clinging to tradition, but there is wisdom in advancing forward.</string>
+		<string _locid="606920">Bold? Enlightened? Or purely reckless?</string>
+		<string _locid="606921">You strike at our capital, but we shall strike at your heart!</string>
 		
 	
 </Language>

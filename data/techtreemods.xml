@@ -7282,10 +7282,6 @@
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">deTavern</target>
       </effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionHaiti</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionUSA</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionCanadaFrench</effect>
-      <effect type="TechStatus" status="obtainable">DERevolutionFrance</effect>
       <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
         <target type="ProtoUnit">xpPetard</target>
       </effect>
@@ -92393,6 +92389,28 @@
       </effect>
       <effect mergeMode="add" type="Data2" action="Gather" amount="1.10" subtype="WorkRateSpecific" resource="Food" unittype="YorubaField" relativity="BasePercent">
         <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+    </effects>
+  </tech>
+  <tech mergeMode="replace" name="DELombardyLombardEnabler" type="Normal">
+    <dbid>10014</dbid>
+    <researchpoints>0.0000</researchpoints>
+    <status>OBTAINABLE</status>
+    <flag>Shadow</flag>
+    <prereqs>
+      <techstatus status="Active">DELombardyShadow</techstatus>
+      <techstatus status="Unobtainable">DEAge0Italians</techstatus>
+      <techstatus status="Unobtainable">Age0Sicilians</techstatus>
+    </prereqs>
+    <effects>
+      <effect type="Data" amount="1.00" subtype="Enable" relativity="Absolute">
+        <target type="ProtoUnit">deLombard</target>
+      </effect>
+      <effect type="CommandRemove" proto="deLombard">
+        <target type="ProtoUnit">AbstractVillager</target>
+      </effect>
+      <effect type="CommandRemove" proto="deLombard">
+        <target type="ProtoUnit">deImperialWagon</target>
       </effect>
     </effects>
   </tech>
