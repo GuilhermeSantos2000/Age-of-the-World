@@ -7397,7 +7397,7 @@
 		<string _locid="606711">红龙卫兵攻击力和生命值提升。</string>
 		<string _locid="606712">长戟兵攻击力和生命值提升，可以通过战斗晋升提升能力，每次消灭敌方军事单位增强生命值和伤害力。</string>
 		<string _locid="606713">边界骑士</string>
-		<string _locid="606714">重骑兵，拥有较高生命值。擅于对付轻步兵。</string>
+		<string _locid="606714">近距重骑兵，拥有较高生命值。擅于对付轻步兵。</string>
 		<string _locid="606715">革新圭内斯矛兵</string>
 		<string _locid="606716">圭内斯矛兵</string>
 		<string _locid="606717">帝国级圭内斯矛兵</string>
@@ -7524,8 +7524,8 @@
 		<string _locid="606839">“皮佐”保护费</string>
 		<string _locid="606840">根据当前拥有的磨坊和地主庄园数量以及本场游戏中玩家自己摧毁的敌方建筑成本，获得黄金。</string>
 		<string _locid="606841">“拉·科萨·诺斯特拉”黑手党</string>
-		<string _locid="606842">敲诈</string>
-		<string _locid="606843">讹诈</string>
+		<string _locid="606842">胁迫</string>
+		<string _locid="606843">敲诈</string>
 		<string _locid="606844">勒索</string>
 		<string _locid="606845">宗教赞助</string>
 		<string _locid="606846">运送 1 教堂运载车，典当行转换资源时给予经验值涓流。</string>
@@ -7538,7 +7538,7 @@
 		<string _locid="606853">硫磺矿工攻击力和生命值提升。</string>
 		<string _locid="606854">掷弹兵攻击速度降低，伤害区域和伤害力提升，对付建筑尤其明显。同时掷弹兵可以从矿区收集资源，成为黑手党类单位。</string>
 		<string _locid="606855">硫磺开采</string>
-		<string _locid="606856">运送 1 探矿者运载车，掷弹兵革新硫磺矿工升级成本降低。</string>
+		<string _locid="606856">运送 1 探矿者运载车，掷弹兵【革新硫磺矿工】升级成本降低。</string>
 		<string _locid="606857">硫磺矿</string>
 		<string _locid="606858">家族组织</string>
 		<string _locid="606859">迅速抵达！主城船运抵达变快，分舵头领可以接收主城船运。</string>
@@ -7588,6 +7588,22 @@
 		<string _locid="606903">教父</string>
         <string _locid="606904">20 随机黑手党单位</string>
 		<string _locid="606905">1 包租人和 1 典当行运载车</string>
+		<string _locid="606906">你突破了我们的防御……收下这份胜利吧，只求放过我的人民，让威尔士得以延续。</string>
+		<string _locid="606907">我是威尔士亲王欧文·格林杜尔。你们要么退下并承认我们的主权，要么准备好死于我的利剑。</string>
+		<string _locid="606908">这是对我们那些放牧场的高度赞誉。</string>
+		<string _locid="606909">我不带贪念地接受这份钱币恩赐。</string>
+		<string _locid="606910">我们会用这些木材制作更多箭矢。我们射手的弓将在战场上高歌。</string>
+		<string _locid="606911">这片土地给予我们这份恩赐，选出了胜者。</string>
+		<string _locid="606912">你回绝了大地的赠礼。不管这是因为高傲或是愚蠢，都预兆了你的毁灭。</string>
+		<string _locid="606913">不错的发现。不过你懂得怎么利用好吗？</string>
+		<string _locid="606914">这些原住民总算能摆脱暴政的重压了。我会为他们提供庇护。</string>
+		<string _locid="606915">你的影响力到此为止！</string>
+		<string _locid="606916">你是为了私利而靠近原住民，我理应为了他们的福祉解放他们。</string>
+		<string _locid="606917">你想要的话，就把贸易点拿去吧。但你仍然掌控不了战场多长时间。</string>
+		<string _locid="606918">你对我们的每一次袭击，都会化作我刀刃加诸你身的一道道伤痕。别忘记我这句话。</string>
+		<string _locid="606919">坚持传统并不可耻，只是迈步向前蕴含着智慧。</string>
+		<string _locid="606920">勇敢？开明？或单纯是鲁莽？</string>
+		<string _locid="606921">你朝着我们的要地袭来，而我们将朝着你的心脏攻去！</string>
 		
 	
 </Language>
